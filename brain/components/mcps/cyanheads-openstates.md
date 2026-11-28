@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-13T11:13:10Z"
+pushed_at: "2026-11-21T18:07:45Z"
 ---
 ## What it is
 MCP server `OpenStates`, catalogued on PulseMCP. Searches and retrieves U.S. state legislature bills, votes, legislators, and committee information via the OpenStates API.

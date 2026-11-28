@@ -7,14 +7,14 @@ source_url: https://github.com/stripe/link-cli
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 916
+stars: 918
 eval_score: 1
 mentions: null
 verified_at: 
 related: []
 tags: [identity]
-forks: 174
-pushed_at: "2026-11-20T16:41:06Z"
+forks: 184
+pushed_at: "2026-11-25T17:30:03Z"
 ---
 
 # stripe-link-cli

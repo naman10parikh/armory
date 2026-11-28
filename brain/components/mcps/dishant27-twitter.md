@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-19T05:03:13Z"
+pushed_at: "2026-11-27T07:12:44Z"
 ---
 ## What it is
 MCP server `Twitter`, catalogued on PulseMCP. Integrates with Twitter's API to enable posting tweets, searching content, managing profiles, and handling follower relationships with robust error handling for rate limits and authentication issues.

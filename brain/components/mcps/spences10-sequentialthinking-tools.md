@@ -8,12 +8,12 @@ source_url: https://github.com/spences10/mcp-sequentialthinking-tools
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 589
+stars: 587
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 82
-pushed_at: "2026-11-19T06:31:22Z"
+forks: 81
+pushed_at: "2026-11-28T03:07:48Z"
 ---
 ## What it is
 MCP server `Sequential Thinking Tools`, catalogued on PulseMCP. Provides structured problem-solving tools for step-by-step analysis, branching thoughts, and adaptive reasoning strategies in complex decision-making processes.

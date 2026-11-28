@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T07:49:55Z"
+pushed_at: "2026-11-25T17:06:56Z"
 ---
 ## What it is
 A native Gmail MCP server providing full mailbox control via the live Gmail API, including unique snooze functionality.

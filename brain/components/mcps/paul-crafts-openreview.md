@@ -8,12 +8,12 @@ source_url: https://github.com/paul-crafts/openreview-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-28T21:01:14Z"
+pushed_at: "2026-11-25T10:20:58Z"
 ---
 ## What it is
 MCP server `OpenReview`, catalogued on PulseMCP. MCP server for interacting with the OpenReview academic conference management platform for Area Chairs, Reviewers, and Authors.

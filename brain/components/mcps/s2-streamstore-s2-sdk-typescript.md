@@ -13,7 +13,7 @@ related: []
 tags: [mcp, databases]
 stars: 37
 forks: 10
-pushed_at: "2026-11-21T05:56:31Z"
+pushed_at: "2026-11-28T00:04:50Z"
 ---
 ## What it is
 Official MCP server for the S2.dev serverless stream platform.

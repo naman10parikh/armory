@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T15:17:55Z"
+pushed_at: "2026-11-22T12:54:42Z"
 ---
 ## What it is
 Enables comparison of mobile app screenshots against design mockups, with Calorix as the first integration target.

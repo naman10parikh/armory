@@ -8,14 +8,14 @@ source_url: https://github.com/guardrails-ai/guardrails
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7634
+stars: 7648
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 747
-pushed_at: "2026-11-18T03:35:21Z"
+forks: 751
+pushed_at: "2026-11-24T17:24:06Z"
 ---
 ## What it is
 Adding guardrails to large language models.

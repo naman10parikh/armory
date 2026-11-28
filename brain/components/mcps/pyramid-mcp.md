@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-22T18:32:56Z"
+pushed_at: "2026-11-26T16:49:31Z"
 ---
 ## What it is
 Exposes Pyramid web application endpoints as Model Context Protocol (MCP) tools, enabling AI assistants to interact with Pyramid apps via natural language.

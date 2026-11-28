@@ -8,7 +8,7 @@ source_url: https://github.com/miroapp/miro-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 171
+stars: 174
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

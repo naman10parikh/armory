@@ -8,13 +8,13 @@ source_url: https://github.com/traceloop/openllmetry
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 7546
+stars: 7559
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, opentelemetry, tracing]
-forks: 1199
-pushed_at: "2026-11-19T14:41:30Z"
+forks: 1202
+pushed_at: "2026-11-26T12:51:33Z"
 mentions: 1
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/wonderwhy-er/desktopcommandermcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10383
+stars: 10451
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1304
-pushed_at: "2026-11-20T20:55:08Z"
+forks: 1318
+pushed_at: "2026-11-26T23:29:00Z"
 ---
 ## What it is
 MCP server `Desktop Commander`, catalogued on PulseMCP. Integrates terminal and filesystem capabilities for executing system commands, managing processes, and performing advanced file operations on the local system.

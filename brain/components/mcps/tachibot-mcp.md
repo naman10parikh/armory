@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-10-22T17:28:29Z"
+forks: 3
+pushed_at: "2026-11-26T15:05:10Z"
 ---
 ## What it is
 Multi-model AI orchestration platform with 64 tools across 12 AI providers, enabling intelligent workflows from any MCP client.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-20T14:39:08Z"
+pushed_at: "2026-11-27T05:49:12Z"
 ---
 ## What it is
 MCP server `SODAX Builders`, catalogued on PulseMCP. Live cross-network DeFi API data and SDK docs for 17+ blockchain networks.

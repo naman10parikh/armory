@@ -8,12 +8,12 @@ source_url: https://github.com/rcs-kz/mcp-1c
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-21T11:38:58Z"
+pushed_at: "2026-11-21T19:10:01Z"
 ---
 ## What it is
 MCP server `1C Enterprise`, catalogued on PulseMCP. Connects AI agents to 1C:Enterprise databases for reading and creating business documents.

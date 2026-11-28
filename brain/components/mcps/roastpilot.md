@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T14:47:05Z"
+pushed_at: "2026-11-22T23:40:49Z"
 ---
 ## What it is
 RoastPilot is a spec-driven MCP server for autonomous coffee roasting.

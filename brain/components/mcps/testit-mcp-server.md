@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T06:23:03Z"
+pushed_at: "2026-11-28T06:23:28Z"
 ---
 ## What it is
 Enables interaction with TestIT test management platform, allowing management of projects, work items, test runs, test plans, and analytics.

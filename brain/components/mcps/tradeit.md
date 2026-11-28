@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-11-20T04:56:27Z"
+pushed_at: "2026-11-25T19:07:59Z"
 ---
 ## What it is
 MCP server `Trade It`, catalogued on PulseMCP. Execute stock, crypto, and options trades through natural language commands

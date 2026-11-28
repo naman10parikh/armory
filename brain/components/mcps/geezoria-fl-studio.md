@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-06-17T18:07:07Z"
+pushed_at: "2026-11-22T23:14:20Z"
 ---
 ## What it is
 MCP server `FL Studio`, catalogued on PulseMCP. Control FL Studio 2025 from AI assistants with 160+ tools covering transport, patterns, piano roll, mixer, and voice-to-MIDI.

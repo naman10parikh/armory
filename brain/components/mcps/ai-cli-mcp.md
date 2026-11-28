@@ -8,13 +8,13 @@ source_url: https://github.com/mkXultra/ai-cli-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 27
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-09-30T08:18:30Z"
+pushed_at: "2026-11-23T06:07:54Z"
 ---
 ## What it is
 Enables running multiple AI CLI tools (Claude, Codex, Gemini, Forge, OpenCode) as background processes with automatic permission handling, allowing LLMs to execute async multitasking and combine different AI models.

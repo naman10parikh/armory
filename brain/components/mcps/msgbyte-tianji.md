@@ -8,12 +8,12 @@ source_url: https://github.com/msgbyte/tianji
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3123
+stars: 3127
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 199
-pushed_at: "2026-11-16T16:00:36Z"
+forks: 203
+pushed_at: "2026-11-28T11:18:45Z"
 ---
 ## What it is
 MCP server `Tianji`, catalogued on PulseMCP. Bridges AI assistants with the Tianji platform to enable survey management, including querying results, retrieving detailed information, and listing workspace surveys without navigating the Tianji interface.

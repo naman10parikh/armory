@@ -8,11 +8,11 @@ source_url: https://github.com/hect0x7/jmcomic-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 132
+stars: 138
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 13
 pushed_at: "2026-11-17T11:18:35Z"
 ---
 ## What it is

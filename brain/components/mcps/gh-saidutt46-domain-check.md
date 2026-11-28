@@ -12,8 +12,8 @@ stars: 310
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
-pushed_at: "2026-11-09T13:10:24Z"
+forks: 20
+pushed_at: "2026-11-23T13:10:18Z"
 ---
 ## What it is
 MCP server `Domain Check`, catalogued on PulseMCP. Universal domain availability checker with RDAP/WHOIS, batch checks, TLD presets, and name generation.

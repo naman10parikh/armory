@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-04T09:58:00Z"
+pushed_at: "2026-11-25T16:15:40Z"
 ---
 ## What it is
 Enables AI agents to review code diffs for bugs, security issues, and bad patterns, and generate fixes.

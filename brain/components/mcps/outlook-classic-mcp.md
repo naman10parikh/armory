@@ -8,12 +8,12 @@ source_url: https://github.com/anasahmed07/Outlook-Classic-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 43
+stars: 45
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
+forks: 26
 pushed_at: "2026-11-11T21:15:30Z"
 ---
 ## What it is

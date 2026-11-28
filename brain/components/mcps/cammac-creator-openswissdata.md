@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-21T12:42:15Z"
+pushed_at: "2026-11-28T13:01:57Z"
 ---
 ## What it is
 MCP server `Open Swiss Data`, catalogued on PulseMCP. Swiss federal open data MCP server covering TARES tariffs, FINMA registry, and NOGA codes via 9 specialized tools.

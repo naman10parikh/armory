@@ -12,7 +12,7 @@ stars: 88
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-11-13T14:26:00Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/unclecode/crawl4ai
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 87631
+stars: 88080
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, crawl]
-forks: 9137
-pushed_at: "2026-11-20T12:51:39Z"
+forks: 9192
+pushed_at: "2026-11-23T06:00:27Z"
 ---
 ## What it is
 Open-source async web crawling library optimised for LLM data extraction: Playwright-backed, outputs clean Markdown, supports CSS/XPath selectors and chunking; popular for feeding AI pipelines.

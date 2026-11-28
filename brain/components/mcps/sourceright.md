@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-20T23:10:38Z"
+pushed_at: "2026-11-27T14:14:35Z"
 ---
 ## What it is
 reference and citation validation, verification, enrichment, replacement and improvement

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 20
+stars: 19
 forks: 10
-pushed_at: "2026-11-17T02:08:23Z"
+pushed_at: "2026-11-22T23:36:31Z"
 ---
 ## What it is
 Self-hosted MCP server for Obsidian with semantic + full-text search over PostgreSQL/pgvector, wikilink graph traversal, atomic note CRUD, OAuth 2.0, and a self-describing vault guide.

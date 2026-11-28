@@ -8,11 +8,11 @@ source_url: https://github.com/utensils/mcp-nixos
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 890
+stars: 892
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
+forks: 52
 pushed_at: "2026-11-16T19:10:35Z"
 ---
 ## What it is

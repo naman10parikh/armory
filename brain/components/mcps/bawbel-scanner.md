@@ -8,12 +8,12 @@ source_url: https://github.com/bawbel/scanner
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-11-20T22:17:58Z"
+pushed_at: "2026-11-28T11:29:08Z"
 ---
 ## What it is
 MCP server `Bawbel Scanner`, catalogued on PulseMCP. Security scanner for MCP servers and skill files that detects AVE vulnerabilities before production.

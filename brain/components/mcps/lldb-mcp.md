@@ -8,12 +8,12 @@ source_url: https://github.com/ant4g0nist/lisa.py
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 756
+stars: 757
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 111
+forks: 112
 pushed_at: "2025-03-29T17:29:43Z"
 ---
 ## What it is

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-08-06T06:19:08Z"
+forks: 17
+pushed_at: "2026-11-26T11:53:09Z"
 ---
 ## What it is
 A complete MCP server for Dolibarr ERP/CRM, enabling AI assistants to perform billing, accounting, CRM, project, stock, and contract management.

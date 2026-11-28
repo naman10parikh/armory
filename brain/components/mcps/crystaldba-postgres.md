@@ -8,12 +8,12 @@ source_url: https://github.com/crystaldba/postgres-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3493
+stars: 3503
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 398
-pushed_at: "2026-08-17T05:06:35Z"
+forks: 399
+pushed_at: "2026-11-28T05:33:50Z"
 ---
 ## What it is
 MCP server `PostgreSQL`, catalogued on PulseMCP. Helps you and your AI agents throughout the entire development process—from writing SQL to tuning performance safely.

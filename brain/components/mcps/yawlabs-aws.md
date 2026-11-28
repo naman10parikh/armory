@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-16T13:52:14Z"
+pushed_at: "2026-11-23T11:12:32Z"
 ---
 ## What it is
 MCP server `AWS`, catalogued on PulseMCP. Calls any AWS API from AI agents with built-in SSO re-login via device-code flow.

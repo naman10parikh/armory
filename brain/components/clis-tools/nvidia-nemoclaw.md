@@ -8,14 +8,14 @@ source_url: https://github.com/NVIDIA/NemoClaw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23061
+stars: 23113
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3228
-pushed_at: "2026-11-21T14:44:43Z"
+forks: 3235
+pushed_at: "2026-11-28T03:36:42Z"
 ---
 ## What it is
 Run agents like Hermes, LangChain Deep Agents, and OpenClaw more securely inside NVIDIA OpenShell with managed inference

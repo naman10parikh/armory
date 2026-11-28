@@ -8,13 +8,13 @@ source_url: https://github.com/FootprintAI/Containarium
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 318
+stars: 320
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 60
-pushed_at: "2026-11-21T13:12:12Z"
+forks: 61
+pushed_at: "2026-11-28T15:30:18Z"
 ---
 ## What it is
 Persistent, secure LXC sandbox environments for AI agents with native MCP support.

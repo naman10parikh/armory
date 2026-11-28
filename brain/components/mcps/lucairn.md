@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-11T07:03:06Z"
+pushed_at: "2026-11-24T14:47:50Z"
 ---
 ## What it is
 MCP server `Lucairn`, catalogued on PulseMCP. Pseudonymizes personally identifiable information in prompts before sending to LLMs, with cryptographically signed compliance receipts per response.

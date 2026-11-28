@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-11-05T20:23:39Z"
+pushed_at: "2026-11-22T14:22:49Z"
 ---
 ## What it is
 MCP server `DBLP`, catalogued on PulseMCP. Integrates with the DBLP computer science bibliography database to enable searching publications, processing citations, generating BibTeX entries, and analyzing research trends.

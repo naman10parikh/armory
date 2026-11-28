@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-21T01:49:20Z"
+pushed_at: "2026-11-28T01:11:10Z"
 ---
 ## What it is
 MCP server `BrAPI`, catalogued on PulseMCP. Provides AI agents access to agricultural breeding data across BrAPI-compliant platforms including Breedbase and T3.

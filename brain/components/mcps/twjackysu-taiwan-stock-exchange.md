@@ -8,11 +8,11 @@ source_url: https://github.com/twjackysu/twsemcpserver
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 189
+stars: 191
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
+forks: 53
 pushed_at: "2026-10-22T13:59:36Z"
 ---
 ## What it is

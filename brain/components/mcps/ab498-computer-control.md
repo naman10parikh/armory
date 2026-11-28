@@ -12,8 +12,8 @@ stars: 176
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 39
-pushed_at: "2026-11-04T16:12:49Z"
+forks: 40
+pushed_at: "2026-11-22T18:30:43Z"
 ---
 ## What it is
 MCP server `Computer Control`, catalogued on PulseMCP. Enables desktop automation through mouse control, keyboard input, screenshots, OCR, and window management for direct interaction with graphical user interfaces

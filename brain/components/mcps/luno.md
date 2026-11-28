@@ -8,11 +8,11 @@ source_url: https://github.com/luno/luno-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
+forks: 8
 pushed_at: "2026-11-19T06:37:23Z"
 ---
 ## What it is

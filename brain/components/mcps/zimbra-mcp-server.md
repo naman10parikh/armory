@@ -8,13 +8,13 @@ source_url: https://github.com/jeremie-lesage/zimbra-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-11-20T15:35:44Z"
+pushed_at: "2026-11-23T16:36:21Z"
 ---
 ## What it is
 Enables to manage Zimbra emails, tags, calendar, and contacts through natural language. Supports searching, sending, drafting emails, managing contacts, tags, and calendar events.

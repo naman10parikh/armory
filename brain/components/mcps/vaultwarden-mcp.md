@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-07T00:23:33Z"
+pushed_at: "2026-11-26T12:46:17Z"
 ---
 ## What it is
 MCP server for accessing Vaultwarden servers with multi-account support.

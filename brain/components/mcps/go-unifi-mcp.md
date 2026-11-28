@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-20T23:39:33Z"
+pushed_at: "2026-11-24T15:51:05Z"
 ---
 ## What it is
 MCP server `Go UniFi`, catalogued on PulseMCP. Manage UniFi sites, devices, clients, networks, port forwarding, DNS, and firewall rules.

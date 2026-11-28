@@ -8,13 +8,13 @@ source_url: https://github.com/Anakior/atlas-mind
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-18T07:29:08Z"
+pushed_at: "2026-11-25T18:43:02Z"
 ---
 ## What it is
 Atlas Mind MCP server exposes 24 tools to read, write, triage, map, rewind, and audit a knowledge base stored as plain files in a git repository, enabling AI assistants to act as an external brain.

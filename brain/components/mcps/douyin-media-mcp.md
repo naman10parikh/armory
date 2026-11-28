@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-20T04:02:43Z"
+pushed_at: "2026-11-23T16:37:45Z"
 ---
 ## What it is
 Parses Douyin share links to download video and audio streams, remuxes them with FFmpeg, and validates the output locally.

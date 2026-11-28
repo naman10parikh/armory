@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-28T10:05:23Z"
+pushed_at: "2026-11-28T10:15:52Z"
 ---
 ## What it is
 MCP server `Beget Hosting`, catalogued on PulseMCP. MCP server providing 72 tools for complete management of Beget hosting services via the Beget REST API.

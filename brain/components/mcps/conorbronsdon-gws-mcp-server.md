@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, workplace-productivity]
 stars: 13
-forks: 10
+forks: 11
 pushed_at: "2026-11-17T23:54:34Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-15T03:49:23Z"
+pushed_at: "2026-11-22T21:11:17Z"
 ---
 ## What it is
 Enables AI assistants to interact with the Zandronum game engine for development, including running commands, spawning actors, and loading maps.

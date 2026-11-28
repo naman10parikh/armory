@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-25T22:07:18Z"
+pushed_at: "2026-11-28T06:55:57Z"
 ---
 ## What it is
 MCP server for Jira Cloud — gives AI agents full context and control over Jira issues, projects, sprints, and workflows.

@@ -8,13 +8,13 @@ source_url: https://github.com/virattt/ai-hedge-fund
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 64793
+stars: 64882
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11375
+forks: 11396
 pushed_at: "2026-11-09T19:10:00Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/regen-network/regen-compute
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-10-10T01:23:58Z"
+pushed_at: "2026-11-27T22:19:21Z"
 ---
 ## What it is
 Enables AI coding assistants to estimate session energy footprint and retire verified ecocredits on Regen Network, providing on-chain proof of regenerative contribution.

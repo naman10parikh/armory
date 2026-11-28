@@ -8,7 +8,7 @@ source_url: https://github.com/JasonJarvan/Zhihu-Collections-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 188
+stars: 189
 eval_score: null
 verified_at: 2026-05-27
 related: []

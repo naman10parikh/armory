@@ -8,13 +8,13 @@ source_url: https://github.com/trevhud/rote
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-20T20:48:49Z"
+pushed_at: "2026-11-27T00:54:07Z"
 ---
 ## What it is
 MCP server that exposes compiled rote pipelines as callable tools. The rote CLI compiles a proven agent skill into a deterministic workflow, and rote serve lets any MCP client trigger the deployed pipelines and poll their status.

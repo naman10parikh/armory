@@ -8,12 +8,12 @@ source_url: https://github.com/mharnett/mcp-bing-ads
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-11-14T02:37:26Z"
+pushed_at: "2026-11-26T07:16:32Z"
 ---
 ## What it is
 MCP server `Microsoft Advertising (Bing Ads)`, catalogued on PulseMCP. Integrates with the Microsoft Advertising (Bing Ads) API for campaign management, keyword performance analysis, bid automation, and negative keyword management.

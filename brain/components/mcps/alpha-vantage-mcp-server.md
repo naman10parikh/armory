@@ -8,12 +8,12 @@ source_url: https://github.com/alphavantage/alpha_vantage_mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 227
+stars: 229
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 57
+forks: 58
 pushed_at: "2026-10-03T00:09:33Z"
 ---
 ## What it is

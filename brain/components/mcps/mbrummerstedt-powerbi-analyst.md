@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-04-15T14:37:46Z"
+pushed_at: "2026-11-26T15:21:45Z"
 ---
 ## What it is
 MCP server `Power BI Analyst`, catalogued on PulseMCP. Connects to Power BI semantic models to browse workspaces, run DAX queries, and automatically page large result sets through local CSV files.

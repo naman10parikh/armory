@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-13T16:40:29Z"
+pushed_at: "2026-11-27T18:56:49Z"
 ---
 ## What it is
 Search, compare, and analyze U.S. college data — costs, earnings, programs, and outcomes — via MCP.

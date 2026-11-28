@@ -8,12 +8,12 @@ source_url: https://github.com/jgravelle/jdocmunch-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 207
+stars: 208
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 49
-pushed_at: "2026-11-18T15:47:01Z"
+forks: 50
+pushed_at: "2026-11-25T12:17:40Z"
 ---
 ## What it is
 MCP server `jDocMunch by jgravelle`, catalogued on PulseMCP. Section-level documentation search supporting Markdown, RST, AsciiDoc, Jupyter, HTML, YAML, JSON, and OpenAPI specs.

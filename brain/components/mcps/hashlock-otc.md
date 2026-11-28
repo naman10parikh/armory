@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-18T23:10:51Z"
+pushed_at: "2026-11-27T15:42:59Z"
 ---
 ## What it is
 MCP server `HashLock OTC`, catalogued on PulseMCP. OTC crypto trading with HTLC atomic settlement on Ethereum and Bitcoin.

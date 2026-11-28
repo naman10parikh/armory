@@ -8,7 +8,7 @@ source_url: https://github.com/maferrag/physai-bench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-10

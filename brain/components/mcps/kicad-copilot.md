@@ -8,13 +8,13 @@ source_url: https://github.com/biosshot/kicad-copilot
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-08-23T06:54:32Z"
+forks: 4
+pushed_at: "2026-11-25T14:48:17Z"
 ---
 ## What it is
 AI-powered MCP server for KiCad that enables creating and modifying schematics, searching components, managing hierarchical projects, generating PCB placement, routing boards locally, and creating copper pours through natural language.

@@ -8,13 +8,13 @@ source_url: https://github.com/yugui923/db-connect-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-01T02:33:26Z"
+pushed_at: "2026-11-27T22:46:13Z"
 ---
 ## What it is
 A read-only MCP server for exploratory data analysis across PostgreSQL, MySQL, and ClickHouse databases, providing safe, read-only access with comprehensive analysis capabilities.

@@ -8,13 +8,13 @@ source_url: https://github.com/tobi/qmd
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31319
+stars: 31686
 eval_score: null
 mentions: 10
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 1976
+forks: 1996
 pushed_at: "2026-11-20T21:34:04Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/stumason/coolify-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 628
+stars: 632
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 99
-pushed_at: "2026-11-20T06:08:35Z"
+forks: 100
+pushed_at: "2026-11-27T06:08:08Z"
 ---
 ## What it is
 MCP server `Coolify`, catalogued on PulseMCP. Integrates with Coolify to enable natural language management of servers, projects, applications, and databases through the Coolify API, allowing users to perform DevOps operations without leaving their conversation interface.

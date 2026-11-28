@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-16T16:07:48Z"
+pushed_at: "2026-11-23T16:07:28Z"
 ---
 ## What it is
 Provides web search and local document RAG using Ollama, enabling privacy-preserving AI assistance in Cursor IDE.

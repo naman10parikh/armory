@@ -8,12 +8,12 @@ source_url: https://github.com/smaniches/semantic-scholar-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-12T19:32:39Z"
+pushed_at: "2026-11-23T07:17:54Z"
 ---
 ## What it is
 MCP server `Semantic Scholar`, catalogued on PulseMCP. Integrates with Semantic Scholar's database of 200+ million academic papers to enable searching with filters, retrieving detailed paper information including citations, and finding authors for literature reviews and research discovery.

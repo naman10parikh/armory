@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-11-21T14:57:52Z"
+forks: 3
+pushed_at: "2026-11-25T22:42:38Z"
 ---
 ## What it is
 Enables AI agents to access and interact with a Twist workspace, managing threads, conversations, inbox, and more through natural language.

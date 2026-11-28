@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-20T17:42:30Z"
+pushed_at: "2026-11-27T11:03:32Z"
 ---
 ## What it is
 Enables product search and shopping assistance through natural language, with a free tier available without API key.

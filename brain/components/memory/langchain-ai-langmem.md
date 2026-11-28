@@ -8,7 +8,7 @@ source_url: https://github.com/langchain-ai/langmem
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1781
+stars: 1793
 eval_score: null
 mentions: 0
 verified_at: 2026-09-02

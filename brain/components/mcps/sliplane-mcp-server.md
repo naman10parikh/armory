@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-18T13:08:57Z"
+pushed_at: "2026-11-25T09:55:35Z"
 ---
 ## What it is
 Enables managing Sliplane deployments, projects, and application status through natural language, with OAuth or API key auth.

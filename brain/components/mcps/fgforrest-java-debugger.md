@@ -8,12 +8,12 @@ source_url: https://github.com/fgforrest/mcp-jdwp-java
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-11-14T22:06:08Z"
+forks: 7
+pushed_at: "2026-11-25T09:30:23Z"
 ---
 ## What it is
 MCP server `Java JDWP Debugger`, catalogued on PulseMCP. Gives AI agents full Java debugger control via JDWP with 40 tools for breakpoints, expression evaluation, and value mutation.

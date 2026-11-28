@@ -8,11 +8,11 @@ source_url: https://github.com/yctimlin/mcp_excalidraw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2672
+stars: 2696
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 300
+forks: 305
 pushed_at: "2026-11-10T10:59:29Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-22T08:01:13Z"
+pushed_at: "2026-11-25T07:04:06Z"
 ---
 ## What it is
 MCP server `Vibe Coding`, catalogued on PulseMCP. Auto-document vibe coding sessions by collecting, summarizing, and publishing to multiple platforms.

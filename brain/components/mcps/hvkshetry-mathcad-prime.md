@@ -8,11 +8,11 @@ source_url: https://github.com/puran-water/mathcad-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 25
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 7
 pushed_at: "2026-11-07T20:29:13Z"
 ---
 ## What it is

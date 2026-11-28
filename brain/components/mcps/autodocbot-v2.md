@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-25T13:42:55Z"
+pushed_at: "2026-11-26T15:08:28Z"
 ---
 ## What it is
 MCP server that converts natural language process descriptions into structured Confluence process articles with SVG diagrams and publishes them under the authenticated user's Atlassian identity.

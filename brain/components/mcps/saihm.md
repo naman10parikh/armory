@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-11T07:51:28Z"
+pushed_at: "2026-11-25T11:28:48Z"
 ---
 ## What it is
 MCP server `SAIHM`, catalogued on PulseMCP. Sovereign encrypted persistent memory for AI agents with GDPR erasure and Filecoin-backed storage.

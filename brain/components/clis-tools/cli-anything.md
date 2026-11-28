@@ -8,13 +8,13 @@ source_url: https://github.com/HKUDS/CLI-Anything
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 61837
+stars: 67329
 eval_score: 1
 mentions: 2
 verified_at: 
 related: []
 tags: [connectors]
-forks: 5602
+forks: 6202
 pushed_at: "2026-11-20T10:05:15Z"
 ---
 

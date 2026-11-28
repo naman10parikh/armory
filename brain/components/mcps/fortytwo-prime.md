@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-04-07T13:38:52Z"
+pushed_at: "2026-11-25T14:07:13Z"
 ---
 ## What it is
 MCP server `Fortytwo Prime`, catalogued on PulseMCP. Collective AI inference via swarm of frontier models with x402 micropayments.

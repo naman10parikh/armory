@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-16T08:29:41Z"
+pushed_at: "2026-11-27T15:23:50Z"
 ---
 ## What it is
 MCP server `Outscraper`, catalogued on PulseMCP. Official Outscraper MCP server for Google Maps business data, reviews, email validation, and web extraction.

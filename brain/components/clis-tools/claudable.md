@@ -13,8 +13,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-esp, claude-tmux]
 tags: [client, cli]
-stars: 4052
-forks: 618
+stars: 4053
+forks: 617
 pushed_at: "2026-04-11T03:03:40Z"
 ---
 ## What it is

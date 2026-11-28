@@ -8,13 +8,13 @@ source_url: https://github.com/alpadalar/ActiveDirectoryMCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 54
+stars: 55
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 14
-pushed_at: "2026-11-11T07:25:01Z"
+pushed_at: "2026-11-25T07:28:25Z"
 ---
 ## What it is
 A comprehensive MCP server for managing Active Directory environments through LDAP, enabling user, group, computer, and OU management, as well as security auditing and policy compliance checks.

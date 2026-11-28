@@ -8,13 +8,13 @@ source_url: https://github.com/fixed-width/glass
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-19T21:59:26Z"
+forks: 1
+pushed_at: "2026-11-21T19:21:11Z"
 ---
 ## What it is
 Build -> See -> Interact -> Debug over native GUI apps.

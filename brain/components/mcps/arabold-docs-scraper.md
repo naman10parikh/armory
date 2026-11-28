@@ -8,12 +8,12 @@ source_url: https://github.com/arabold/docs-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1908
+stars: 1922
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 203
-pushed_at: "2026-11-09T23:45:24Z"
+forks: 204
+pushed_at: "2026-11-22T17:02:59Z"
 ---
 ## What it is
 MCP server `Documentation Scraper`, catalogued on PulseMCP. Provides specialized documentation scraping and retrieval from GitHub, NPM, PyPI, and web pages, enabling accurate reference to up-to-date library documentation without disrupting workflow.

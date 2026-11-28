@@ -8,12 +8,12 @@ source_url: https://github.com/mjknowles/matrix-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 57
+stars: 58
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
+forks: 26
 pushed_at: "2025-08-20T04:06:52Z"
 ---
 ## What it is

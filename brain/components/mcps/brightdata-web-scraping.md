@@ -8,12 +8,12 @@ source_url: https://github.com/brightdata/brightdata-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2733
+stars: 2741
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 337
-pushed_at: "2026-11-18T10:14:16Z"
+pushed_at: "2026-11-26T11:05:11Z"
 ---
 ## What it is
 MCP server `Bright Data`, catalogued on PulseMCP. Integrates with Bright Data's web scraping infrastructure to provide real-time access to public web data through specialized tools for search engine scraping, webpage extraction, and structured data retrieval from popular websites.

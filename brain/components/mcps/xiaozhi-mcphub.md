@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-17T07:44:05Z"
+pushed_at: "2026-11-24T14:24:44Z"
 ---
 ## What it is
 Multi-user MCP server with user isolation, permissions, resource sharing, and an admin console for managing MCP tools across users.

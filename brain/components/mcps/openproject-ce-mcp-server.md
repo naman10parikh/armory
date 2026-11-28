@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-01T13:57:47Z"
+pushed_at: "2026-11-25T00:02:13Z"
 ---
 ## What it is
 Open source MCP server for open project aimed at community edition users

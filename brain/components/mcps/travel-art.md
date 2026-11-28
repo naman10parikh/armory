@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-21T13:26:51Z"
+pushed_at: "2026-11-21T15:37:45Z"
 ---
 ## What it is
 MCP server `Travel Art`, catalogued on PulseMCP. Art-tourism data for AI agents: biennales, art fairs, and museums with current prices and dates.

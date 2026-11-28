@@ -8,13 +8,13 @@ source_url: https://github.com/spkane/freecad-addon-robust-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 276
+stars: 281
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 65
-pushed_at: "2026-11-21T06:52:38Z"
+forks: 66
+pushed_at: "2026-11-26T03:57:42Z"
 ---
 ## What it is
 An MCP server that enables AI assistants to interact with FreeCAD for 3D modeling, macro development, and debugging through 150+ tools supporting multiple connection modes.

@@ -8,13 +8,13 @@ source_url: https://github.com/GoogleCloudPlatform/agent-starter-pack
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6572
+stars: 6575
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, evals]
-forks: 1495
+forks: 1496
 pushed_at: "2026-11-15T15:12:27Z"
 ---
 ## What it is

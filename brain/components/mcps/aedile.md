@@ -8,13 +8,13 @@ source_url: https://github.com/aaryanrwt/aedile
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-20T14:37:06Z"
+pushed_at: "2026-11-22T10:31:29Z"
 ---
 ## What it is
 Enables AI coding assistants to analyze codebases locally before generating code, reducing duplication and enforcing architecture boundaries.

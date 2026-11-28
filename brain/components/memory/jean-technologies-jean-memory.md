@@ -8,14 +8,14 @@ source_url: https://github.com/jean-technologies/jean-memory
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 171
+stars: 173
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
 forks: 13
-pushed_at: "2026-01-06T20:30:18Z"
+pushed_at: "2026-11-22T21:34:51Z"
 ---
 ## What it is
 Use when you want mem0-style and graph-style memory combined behind one interface.

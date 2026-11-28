@@ -8,11 +8,11 @@ source_url: https://github.com/pacifio/cersei
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 467
+stars: 466
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 78
+forks: 77
 pushed_at: "2026-08-06T19:19:33Z"
 ---
 ## What it is

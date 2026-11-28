@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2025-06-04T16:42:16Z"
+pushed_at: "2026-11-21T21:38:37Z"
 ---
 ## What it is
 A service for calculating Islamic prayer times, Qiblah direction, and moon visibility using the islamic_times library.

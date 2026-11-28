@@ -8,11 +8,11 @@ source_url: https://github.com/postrv/narsil-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 191
+stars: 190
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
+forks: 28
 pushed_at: "2026-10-07T16:09:39Z"
 ---
 ## What it is
