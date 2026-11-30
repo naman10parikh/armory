@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-11-22T19:52:36Z"
+pushed_at: "2026-11-30T16:06:03Z"
 ---
 ## What it is
 Cisco ISE MCP Server

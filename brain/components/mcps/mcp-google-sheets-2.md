@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-08T13:45:46Z"
+pushed_at: "2026-11-24T13:28:46Z"
 ---
 ## What it is
 Enables AI assistants to interact with Google Sheets, allowing CRUD operations, sheet management, and data manipulation through natural language.

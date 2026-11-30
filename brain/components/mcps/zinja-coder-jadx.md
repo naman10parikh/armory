@@ -8,11 +8,11 @@ source_url: https://github.com/zinja-coder/jadx-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 855
+stars: 861
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 137
+forks: 138
 pushed_at: "2026-10-19T00:23:17Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 1
 forks: 0
-pushed_at: "2026-11-16T14:53:26Z"
+pushed_at: "2026-11-24T12:12:06Z"
 ---
 ## What it is
 Deterministic risk governance for crypto trading agents. 5-level policy engine with position sizing, leverage limits, and trade blocking. BTC + ETH.

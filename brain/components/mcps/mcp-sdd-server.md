@@ -8,13 +8,13 @@ source_url: https://github.com/yi-john-huang/sdd-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 54
+stars: 56
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-22T09:26:42Z"
+pushed_at: "2026-11-24T23:17:32Z"
 ---
 ## What it is
 An MCP server implementing Spec-Driven Development workflows for AI-agent CLIs and IDEs like Claude Code and Cursor, enabling spec-first development with automated workflow guidance and quality checks.

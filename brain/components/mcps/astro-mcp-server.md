@@ -8,12 +8,12 @@ source_url: https://github.com/aryaminus/astro
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 8
 pushed_at: "2026-06-08T02:54:58Z"
 ---
 ## What it is

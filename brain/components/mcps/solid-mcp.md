@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-18T22:04:11Z"
+pushed_at: "2026-11-27T22:03:58Z"
 ---
 ## What it is
 MCP server for the Solid protocol enabling AI models to read, write, search, and manage resources in Solid pods.

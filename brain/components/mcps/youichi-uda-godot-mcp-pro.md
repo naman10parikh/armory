@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, gaming]
-stars: 649
+stars: 650
 forks: 80
-pushed_at: "2026-09-24T17:35:06Z"
+pushed_at: "2026-11-26T16:23:16Z"
 ---
 ## What it is
 Premium MCP server for Godot game engine with 84 tools for scene editing, scripting, animation, tilemap, shader, input simulation, and runtime debugging.

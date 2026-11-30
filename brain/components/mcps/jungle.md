@@ -8,12 +8,12 @@ source_url: https://github.com/mcpjungle/mcpjungle
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1639
+stars: 1643
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 205
-pushed_at: "2026-11-19T22:21:13Z"
+forks: 209
+pushed_at: "2026-11-29T16:11:13Z"
 ---
 ## What it is
 MCP server `MCPJungle`, catalogued on PulseMCP. Self-hosted MCP tool registry and proxy server that enables centralized discovery, management, and secure access to multiple MCP servers through a unified gateway with authentication, access control, and audit trails.

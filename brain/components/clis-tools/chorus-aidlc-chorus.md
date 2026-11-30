@@ -8,14 +8,14 @@ source_url: https://github.com/Chorus-AIDLC/Chorus
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1231
+stars: 1239
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 112
-pushed_at: "2026-11-14T06:45:09Z"
+pushed_at: "2026-11-29T12:36:44Z"
 ---
 ## What it is
 The Agent Harness for AI-Human Collaboration, inspired by the AI-DLC (AI-Driven Development Lifecycle)

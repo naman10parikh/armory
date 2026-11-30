@@ -8,11 +8,11 @@ source_url: https://github.com/ditrixnew/mcp-db-client
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 44
+stars: 45
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 7
 pushed_at: "2026-06-23T02:20:43Z"
 ---
 ## What it is

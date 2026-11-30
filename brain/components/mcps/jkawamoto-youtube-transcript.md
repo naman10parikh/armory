@@ -8,11 +8,11 @@ source_url: https://github.com/jkawamoto/mcp-youtube-transcript
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 499
+stars: 502
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 79
+forks: 77
 pushed_at: "2026-11-14T06:08:55Z"
 ---
 ## What it is

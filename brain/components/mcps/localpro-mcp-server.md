@@ -8,13 +8,13 @@ source_url: https://github.com/LocalProDev/mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T11:34:57Z"
+pushed_at: "2026-11-30T11:35:44Z"
 ---
 ## What it is
 Provides verified local trade and service business data (e.g., radon mitigation, foundation repair) to AI agents via tools like search_providers and list_niches.

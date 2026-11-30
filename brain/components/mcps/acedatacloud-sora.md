@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-15T09:24:48Z"
+pushed_at: "2026-11-24T17:56:00Z"
 ---
 ## What it is
 MCP server `AceDataCloud Sora`, catalogued on PulseMCP. OpenAI Sora AI video generation through the AceDataCloud API platform.

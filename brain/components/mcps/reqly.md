@@ -8,13 +8,13 @@ source_url: https://github.com/RutvikPansare/Reqly
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T17:47:29Z"
+pushed_at: "2026-11-30T18:51:02Z"
 ---
 ## What it is
 API client with an MCP server. Your agent builds collections from your codebase, runs requests, writes e2e flows, and exports them to GitHub Actions CI automatically. Category: Developer Tools

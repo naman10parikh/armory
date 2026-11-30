@@ -8,13 +8,13 @@ source_url: https://github.com/tamojit-123/project-context-map-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-25T12:08:08Z"
+pushed_at: "2026-11-29T06:49:50Z"
 ---
 ## What it is
 Generates structured project memory and exposes MCP tools for AI coding agents to query topology, read relevant files, and log changes in a repository.

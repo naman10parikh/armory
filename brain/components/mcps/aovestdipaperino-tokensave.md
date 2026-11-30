@@ -8,12 +8,12 @@ source_url: https://github.com/aovestdipaperino/tokensave
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 715
+stars: 735
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 78
-pushed_at: "2026-11-23T09:11:02Z"
+forks: 81
+pushed_at: "2026-11-30T17:07:02Z"
 ---
 ## What it is
 MCP server `TokenSave`, catalogued on PulseMCP. Builds semantic code knowledge graphs from codebases in 15+ languages, giving AI agents pre-indexed symbol relationships and call graphs through 37 tools.

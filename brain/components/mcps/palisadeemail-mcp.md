@@ -8,13 +8,13 @@ source_url: https://github.com/palisadeemail/palisade-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-11T14:10:22Z"
+pushed_at: "2026-11-24T02:09:57Z"
 ---
 ## What it is
 Enables monitoring and management of email authentication for domains, including SPF, DKIM, DMARC, MTA-STS, and BIMI, through an MCP server.

@@ -8,13 +8,13 @@ source_url: https://github.com/hobbytp/hobbytp.github.io
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 15
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
 forks: 1
-pushed_at: "2026-11-23T07:06:06Z"
+pushed_at: "2026-11-30T07:55:00Z"
 ---
 ## What it is
 Personal hobby blog

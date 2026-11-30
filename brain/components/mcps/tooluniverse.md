@@ -8,12 +8,12 @@ source_url: https://github.com/mims-harvard/tooluniverse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1802
+stars: 1813
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 279
-pushed_at: "2026-11-23T14:39:19Z"
+forks: 283
+pushed_at: "2026-11-30T07:20:19Z"
 ---
 ## What it is
 MCP server `ToolUniverse`, catalogued on PulseMCP. Provides scientific tools for AI scientists spanning life science, research, literature search, drug discovery, and more.

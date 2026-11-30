@@ -8,11 +8,11 @@ source_url: https://github.com/cpkt9762/ida-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-10-25T10:33:20Z"
 ---
 ## What it is

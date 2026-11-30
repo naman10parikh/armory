@@ -8,7 +8,7 @@ source_url: https://github.com/qualixar/superlocalmemory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 290
+stars: 292
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

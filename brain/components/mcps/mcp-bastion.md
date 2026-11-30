@@ -8,13 +8,13 @@ source_url: https://github.com/Gowthaman90/mcp-bastion
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-23T16:19:42Z"
+pushed_at: "2026-11-30T07:29:11Z"
 ---
 ## What it is
 A reliability & security proxy for the Model Context Protocol (MCP) that provides self-healing connections, runtime tool-security, and compliance-mapped audit trails.

@@ -8,11 +8,11 @@ source_url: https://github.com/blazickjp/arxiv-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3295
+stars: 3315
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 265
+forks: 266
 pushed_at: "2026-11-14T17:47:28Z"
 ---
 ## What it is

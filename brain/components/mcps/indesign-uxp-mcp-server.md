@@ -8,13 +8,13 @@ source_url: https://github.com/theloniuser/indesign-uxp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 113
+stars: 114
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 26
-pushed_at: "2026-11-17T15:59:09Z"
+forks: 27
+pushed_at: "2026-11-23T23:38:33Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server that gives AI assistants direct, native control over Adobe InDesign via a UXP plugin bridge, with ~130 tools covering documents, pages, text, graphics, styles, master spreads, books, and export.

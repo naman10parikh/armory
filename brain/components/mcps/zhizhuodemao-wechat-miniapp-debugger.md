@@ -8,11 +8,11 @@ source_url: https://github.com/zhizhuodemao/miniapp-cdp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 266
+stars: 274
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
+forks: 53
 pushed_at: "2026-04-22T14:04:09Z"
 ---
 ## What it is

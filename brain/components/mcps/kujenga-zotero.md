@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 27
-pushed_at: "2026-08-07T03:32:04Z"
+pushed_at: "2026-11-30T02:27:56Z"
 ---
 ## What it is
 MCP server `Zotero`, catalogued on PulseMCP. Integrates with Zotero to enable searching libraries, retrieving metadata, and accessing full-text content for scholarly research workflows.

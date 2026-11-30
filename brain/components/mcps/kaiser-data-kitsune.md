@@ -8,12 +8,12 @@ source_url: https://github.com/kaiser-data/kitsune-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-11-22T13:27:56Z"
+forks: 4
+pushed_at: "2026-11-29T17:19:52Z"
 ---
 ## What it is
 MCP server `Kitsune`, catalogued on PulseMCP. Dynamic MCP hub that loads and unloads servers at runtime without restarts, accessing 130,000+ servers across 7 registries.

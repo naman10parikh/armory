@@ -8,13 +8,13 @@ source_url: https://github.com/Battam1111/omniseek
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 100
+stars: 101
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-11-20T02:37:15Z"
+forks: 14
+pushed_at: "2026-11-24T19:25:07Z"
 ---
 ## What it is
 Your agent seeks what search can't find. A self-hosted perception MCP server that transcribes speech, reads behind logins, sees images and video frames, crosses languages, and remembers.

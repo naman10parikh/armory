@@ -8,12 +8,12 @@ source_url: https://github.com/themaximoguys/max_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-04-15T19:41:27Z"
+forks: 4
+pushed_at: "2026-11-24T15:20:17Z"
 ---
 ## What it is
 MCP server `IBM Maximo MAS 9.x`, catalogued on PulseMCP. Comprehensive integration with IBM Maximo Application Suite 9.x covering work orders, assets, inventory, service requests, purchase orders, preventive maintenance, and analytics.

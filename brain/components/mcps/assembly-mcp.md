@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-19T22:26:22Z"
+pushed_at: "2026-11-24T04:13:48Z"
 ---
 ## What it is
 Converts PDF to Markdown and Markdown to PDF using PyMuPDF and WeasyPrint engines.

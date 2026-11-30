@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-18T15:17:19Z"
+pushed_at: "2026-11-30T04:34:57Z"
 ---
 ## What it is
 MCP server `Pabal`, catalogued on PulseMCP. Manages App Store Connect and Google Play Console workflows for app store optimization

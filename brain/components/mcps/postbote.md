@@ -8,13 +8,13 @@ source_url: https://github.com/JumpLink/postbote
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T17:26:17Z"
+pushed_at: "2026-11-27T20:28:00Z"
 ---
 ## What it is
 An MCP server that enables AI assistants to read-only search and retrieve GNOME mail, contacts, and calendar data using IMAP and Evolution Data Server, with no password storage.

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, databases]
 stars: 39
 forks: 14
-pushed_at: "2026-11-17T15:40:16Z"
+pushed_at: "2026-11-30T19:24:06Z"
 ---
 ## What it is
 Official MCP server for InfluxDB 3 Core/Enterprise/Cloud Dedicated

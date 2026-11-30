@@ -8,12 +8,12 @@ source_url: https://github.com/alpacahq/alpaca-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1112
+stars: 1134
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 369
-pushed_at: "2026-11-13T15:40:08Z"
+forks: 374
+pushed_at: "2026-11-24T14:51:51Z"
 ---
 ## What it is
 MCP server `Alpaca Trading`, catalogued on PulseMCP. Integrates with Alpaca trading platform to manage stock and options accounts through paper and live trading environments, enabling order execution, portfolio monitoring, market data retrieval, and watchlist management for algorithmic trading and financial analysis workflows.

@@ -8,11 +8,11 @@ source_url: https://github.com/aigen-protocol/aigen-protocol
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 13
 pushed_at: "2026-10-03T22:25:06Z"
 ---
 ## What it is

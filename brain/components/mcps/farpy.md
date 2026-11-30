@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-03T19:23:53Z"
+pushed_at: "2026-11-24T22:55:40Z"
 ---
 ## What it is
 Verified GPU compute for Blender rendering with signed receipts and proof.

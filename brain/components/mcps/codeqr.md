@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-22T19:26:34Z"
+pushed_at: "2026-11-30T00:40:42Z"
 ---
 ## What it is
 MCP server `CodeQR`, catalogued on PulseMCP. Manages short links, QR codes, analytics, and lead tracking through the CodeQR platform.

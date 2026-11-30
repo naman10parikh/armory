@@ -8,12 +8,12 @@ source_url: https://github.com/DeHor-Labs/mcp-juridico-brasil
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 143
+stars: 144
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 32
+forks: 34
 pushed_at: "2026-11-16T22:45:34Z"
 ---
 ## What it is

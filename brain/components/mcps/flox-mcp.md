@@ -8,12 +8,12 @@ source_url: https://github.com/FLOX-Foundation/flox
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 231
+stars: 233
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 40
+forks: 41
 pushed_at: "2026-11-23T05:37:06Z"
 ---
 ## What it is

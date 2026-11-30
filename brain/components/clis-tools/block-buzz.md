@@ -8,14 +8,14 @@ source_url: https://github.com/block/buzz
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 37696
+stars: 37851
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4965
-pushed_at: "2026-11-23T19:06:21Z"
+forks: 4967
+pushed_at: "2026-11-30T20:02:52Z"
 ---
 ## What it is
 A hive mind communication platform

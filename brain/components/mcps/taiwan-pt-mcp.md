@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-18T03:40:51Z"
+pushed_at: "2026-11-25T09:24:04Z"
 ---
 ## What it is
 Enables AI assistants to query Taiwan physical therapy evidence, clinical guidelines, and regulations, avoiding fabrication of rehabilitation advice.

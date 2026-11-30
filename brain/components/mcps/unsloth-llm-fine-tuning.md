@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-08-03T06:25:04Z"
+pushed_at: "2026-11-26T04:52:49Z"
 ---
 ## What it is
 MCP server `Unsloth`, catalogued on PulseMCP. Unsloth's MCP server optimizes large language model fine-tuning by reducing VRAM usage and training time, supporting 4-bit quantization and extended context length for models like Llama, Mistral, and Phi.

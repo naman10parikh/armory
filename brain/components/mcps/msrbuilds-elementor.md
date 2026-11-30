@@ -8,12 +8,12 @@ source_url: https://github.com/msrbuilds/elementor-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 768
+stars: 774
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 162
-pushed_at: "2026-11-23T14:39:23Z"
+forks: 164
+pushed_at: "2026-11-24T21:57:43Z"
 ---
 ## What it is
 MCP server `Elementor`, catalogued on PulseMCP. Extends WordPress MCP Adapter to expose Elementor page builder tools for programmatic page design, widget management, and template handling.

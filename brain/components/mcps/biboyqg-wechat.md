@@ -8,7 +8,7 @@ source_url: https://github.com/biboyqg/wechat-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 303
+stars: 309
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

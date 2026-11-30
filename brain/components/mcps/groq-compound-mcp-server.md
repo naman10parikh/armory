@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
-pushed_at: "2026-11-18T18:18:35Z"
+forks: 17
+pushed_at: "2026-11-25T17:55:01Z"
 ---
 ## What it is
 Enables interaction with Groq models, including compound models, through tools for asking questions with real-time information and code execution.

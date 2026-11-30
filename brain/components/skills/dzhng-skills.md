@@ -8,7 +8,7 @@ source_url: https://github.com/dzhng/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1516
+stars: 1523
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-11-13T04:01:45Z"
+pushed_at: "2026-11-27T12:05:43Z"
 ---
 ## What it is
 MCP server `Engram`, catalogued on PulseMCP. Provides a persistent identity layer for AI tools with tools for user profiles, lessons, and decisions.

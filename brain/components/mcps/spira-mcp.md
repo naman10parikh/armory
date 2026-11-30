@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-07T04:28:01Z"
+pushed_at: "2026-11-26T10:14:38Z"
 ---
 ## What it is
 Read-only MCP for retrieving daily Spira incident digests and filter options using the Inflectra Spira API.

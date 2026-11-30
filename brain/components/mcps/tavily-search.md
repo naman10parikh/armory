@@ -8,12 +8,12 @@ source_url: https://github.com/tavily-ai/tavily-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2497
+stars: 2509
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 312
+forks: 317
 pushed_at: "2026-11-18T12:15:06Z"
 ---
 ## What it is

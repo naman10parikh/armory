@@ -13,7 +13,7 @@ related: [agnix, auto-claude]
 tags: [claude-code, tooling]
 stars: 51
 forks: 6
-pushed_at: "2026-11-09T19:25:31Z"
+pushed_at: "2026-11-30T05:28:18Z"
 ---
 ## What it is
 High-performance Go implementation of Claude Code hooks and utilities. Provides smart linting, testing, and statusline generation with minimal overhead.

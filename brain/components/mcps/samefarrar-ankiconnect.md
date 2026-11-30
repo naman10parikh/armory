@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-11-23T15:18:54Z"
+pushed_at: "2026-11-24T17:07:22Z"
 ---
 ## What it is
 MCP server `AnkiConnect`, catalogued on PulseMCP. Integrates Anki flashcard functionality, enabling natural language interactions for spaced repetition learning within conversations.

@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, e-commerce]
-stars: 26
-forks: 8
+stars: 27
+forks: 10
 pushed_at: "2026-04-17T13:43:23Z"
 ---
 ## What it is

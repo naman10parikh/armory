@@ -8,12 +8,12 @@ source_url: https://github.com/sieteunoseis/mcp-cisco-support
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-19T17:50:26Z"
+pushed_at: "2026-11-25T18:06:15Z"
 ---
 ## What it is
 MCP server `Cisco Support APIs`, catalogued on PulseMCP. Integrates with Cisco's Support APIs to search bug databases, retrieve case information, and access product lifecycle data with OAuth2 authentication and rate limiting for technical support workflows and incident investigation.

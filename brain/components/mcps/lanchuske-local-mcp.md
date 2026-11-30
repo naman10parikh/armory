@@ -8,12 +8,12 @@ source_url: https://github.com/lanchuske/local-mcp-releases
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 83
+stars: 85
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-11-22T09:10:50Z"
+forks: 10
+pushed_at: "2026-11-29T20:05:46Z"
 ---
 ## What it is
 MCP server `Local MCP`, catalogued on PulseMCP. Native macOS app exposing 82 system-level tools via MCP for AI assistant integration.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-22T05:08:15Z"
+pushed_at: "2026-11-26T00:21:31Z"
 ---
 ## What it is
 A Discord MCP server with multi-guild project routing, enabling messaging, moderation, and notification management across multiple Discord servers via natural language.

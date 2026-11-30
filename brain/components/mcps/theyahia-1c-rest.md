@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-09-05T13:51:49Z"
+pushed_at: "2026-11-24T17:09:43Z"
 ---
 ## What it is
 MCP server `1C Enterprise REST`, catalogued on PulseMCP. Integrates with 1C:Enterprise REST API for catalogs and documents.

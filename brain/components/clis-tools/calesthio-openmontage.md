@@ -8,13 +8,13 @@ source_url: https://github.com/calesthio/OpenMontage
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 82675
+stars: 84560
 eval_score: null
 mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 11270
+forks: 11534
 pushed_at: "2026-11-16T06:55:27Z"
 ---
 ## What it is

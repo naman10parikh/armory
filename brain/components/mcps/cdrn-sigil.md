@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-20T02:17:10Z"
+pushed_at: "2026-11-25T12:25:01Z"
 ---
 ## What it is
 MCP server `Sigil`, catalogued on PulseMCP. Local keystore enabling AI agents to sign EVM transactions without exposing private keys.

@@ -8,13 +8,13 @@ source_url: https://github.com/Luizcc87/glpi-mcp-v2
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-28T17:11:21Z"
+pushed_at: "2026-11-25T21:08:58Z"
 ---
 ## What it is
 MCP server for GLPI integration, providing tools for ITIL management (tickets, problems, changes, knowledge base, stats, assets, and administration) via the GLPI API.

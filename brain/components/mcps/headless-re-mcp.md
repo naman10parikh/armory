@@ -8,12 +8,12 @@ source_url: https://github.com/kumburovicbranko682-boop/headless-re-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 3
 pushed_at: "2026-08-29T04:48:28Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/neka-nat/freecad-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3454
+stars: 3543
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 401
-pushed_at: "2026-11-16T14:12:30Z"
+forks: 406
+pushed_at: "2026-11-29T15:53:59Z"
 ---
 ## What it is
 MCP server `FreeCAD`, catalogued on PulseMCP. Enables AI-driven CAD modeling by providing a remote procedure call (RPC) server that allows programmatic control of FreeCAD, supporting operations like creating documents, inserting parts, editing objects, and executing Python code for generative design workflows.

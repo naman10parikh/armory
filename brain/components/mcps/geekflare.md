@@ -8,13 +8,13 @@ source_url: https://github.com/geekflare/geekflare-api-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-05T13:14:32Z"
+pushed_at: "2026-11-27T19:14:39Z"
 ---
 ## What it is
 Geekflare MCP server connects your AI agents to the live web for scraping, search, screenshots, DNS lookup, site uptime and more.

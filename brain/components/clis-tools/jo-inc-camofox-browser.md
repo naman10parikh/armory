@@ -8,14 +8,14 @@ source_url: https://github.com/jo-inc/camofox-browser
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12467
+stars: 12565
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1276
-pushed_at: "2026-11-23T03:26:38Z"
+forks: 1283
+pushed_at: "2026-11-24T03:25:35Z"
 ---
 ## What it is
 Stealth headless browser for AI agents — bypass Cloudflare, bot detection, and anti-scraping. Drop-in Puppeteer/Playwright replacement.

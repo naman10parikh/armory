@@ -8,11 +8,11 @@ source_url: https://github.com/pdcolandrea/mobbin-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 47
+stars: 49
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 16
 pushed_at: "2026-05-15T19:38:40Z"
 ---
 ## What it is

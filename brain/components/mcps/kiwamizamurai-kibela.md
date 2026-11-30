@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-09-05T04:50:55Z"
+pushed_at: "2026-11-24T20:44:45Z"
 ---
 ## What it is
 MCP server `Kibela`, catalogued on PulseMCP. Integrates with Kibela API to enable searching, retrieving, and accessing collaborative documentation for knowledge management and AI-assisted workflows.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-30T20:30:14Z"
+pushed_at: "2026-11-30T02:59:32Z"
 ---
 ## What it is
 An MCP server that provides read, label, and draft access to multiple Gmail accounts from a single server, never sending email.

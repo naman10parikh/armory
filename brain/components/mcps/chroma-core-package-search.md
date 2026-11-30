@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-05-14T01:03:41Z"
+pushed_at: "2026-11-27T18:04:35Z"
 ---
 ## What it is
 MCP server `Package Search`, catalogued on PulseMCP. Provides access to versioned source code from major open-source projects including Go, Python, Rust, and LLVM through GitHub releases integration with automatic tracking and indexing of tagged releases for canonical code examples and language evolution analysis.

@@ -8,13 +8,13 @@ source_url: https://github.com/YoungCan-Wang/WyckoffTradingAgent
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 782
+stars: 783
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 219
-pushed_at: "2026-11-23T11:10:16Z"
+forks: 221
+pushed_at: "2026-11-30T13:38:05Z"
 ---
 ## What it is
 Provides 10 tools for Wyckoff volume-price analysis across A-shares, Hong Kong, and US stocks, enabling natural language interactions for stock screening, diagnosis, and reporting.

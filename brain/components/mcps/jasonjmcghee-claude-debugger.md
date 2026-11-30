@@ -8,11 +8,11 @@ source_url: https://github.com/jasonjmcghee/claude-debugs-for-you
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 518
+stars: 517
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 50
+forks: 49
 pushed_at: "2025-12-20T01:43:03Z"
 ---
 ## What it is

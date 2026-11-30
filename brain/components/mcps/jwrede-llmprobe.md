@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, monitoring]
-stars: 8
+stars: 9
 forks: 0
 pushed_at: "2026-10-18T06:27:02Z"
 ---

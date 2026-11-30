@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2025-03-30T13:00:44Z"
+pushed_at: "2026-11-30T08:54:33Z"
 ---
 ## What it is
 MCP server `VRChat OSC`, catalogued on PulseMCP. Provides a bridge between AI assistants and VRChat, enabling direct avatar parameter manipulation, movement control, and interaction through WebSocket and OSC protocols.

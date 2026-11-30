@@ -8,12 +8,12 @@ source_url: https://github.com/acedatacloud/nanobananamcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-22T22:53:03Z"
+pushed_at: "2026-11-30T17:16:17Z"
 ---
 ## What it is
 MCP server `AceDataCloud NanoBanana`, catalogued on PulseMCP. NanoBanana AI image generation and editing through the AceDataCloud API platform.

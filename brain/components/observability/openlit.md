@@ -8,13 +8,13 @@ source_url: https://github.com/openlit/openlit
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 3099
+stars: 3113
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, opentelemetry, gpu]
-forks: 496
-pushed_at: "2026-11-23T10:33:57Z"
+forks: 500
+pushed_at: "2026-11-30T17:15:10Z"
 ---
 ## What it is
 OpenLIT is an OpenTelemetry-native LLM observability toolkit with GPU monitoring, cost tracking, and a prompt hub (one-line setup for 20+ providers).

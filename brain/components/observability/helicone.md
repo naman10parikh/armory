@@ -8,13 +8,13 @@ source_url: https://github.com/Helicone/helicone
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 6293
+stars: 6296
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, proxy, logging]
-forks: 709
-pushed_at: "2026-11-17T22:26:36Z"
+forks: 713
+pushed_at: "2026-11-26T03:35:40Z"
 mentions: 2
 ---
 ## What it is

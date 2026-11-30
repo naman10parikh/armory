@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-22T05:30:48Z"
+pushed_at: "2026-11-30T16:40:01Z"
 ---
 ## What it is
 MCP server `AceDataCloud Wan`, catalogued on PulseMCP. AI video generation through the Wan model on the AceDataCloud platform.

@@ -8,13 +8,13 @@ source_url: https://github.com/nso-india/esankhyiki-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 149
+stars: 150
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 29
-pushed_at: "2026-11-23T10:15:06Z"
+pushed_at: "2026-11-27T09:10:11Z"
 ---
 ## What it is
 Provides AI-ready access to Indian government statistics through MCP, enabling natural language queries for economic, demographic, and social indicators.

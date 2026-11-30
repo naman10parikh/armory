@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, frameworks]
 forks: 4
-pushed_at: "2026-11-20T05:28:09Z"
+pushed_at: "2026-11-30T01:04:35Z"
 ---
 ## What it is
 Mock HTTP/SSE and LLM servers, inspired by wiremock, with response streaming and SSE

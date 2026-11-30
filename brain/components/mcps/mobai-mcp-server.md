@@ -8,7 +8,7 @@ source_url: https://github.com/MobAI-App/mobai-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 255
+stars: 256
 eval_score: null
 verified_at: 2026-05-27
 related: []

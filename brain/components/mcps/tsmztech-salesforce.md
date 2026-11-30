@@ -12,8 +12,8 @@ stars: 166
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 94
-pushed_at: "2026-11-20T02:43:31Z"
+forks: 95
+pushed_at: "2026-11-27T02:43:23Z"
 ---
 ## What it is
 MCP server `Salesforce`, catalogued on PulseMCP. Integrates with Salesforce CRM for natural language-driven data management, querying, and administration tasks.

@@ -8,14 +8,14 @@ source_url: https://github.com/heygen-com/heygen-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 185
+stars: 189
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 30
-pushed_at: "2026-11-23T02:34:48Z"
+forks: 29
+pushed_at: "2026-11-30T19:39:59Z"
 ---
 ## What it is
 Create AI videos from the terminal. Official CLI for the HeyGen video generation API.

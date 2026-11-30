@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
-forks: 15
+forks: 14
 pushed_at: "2026-10-26T10:29:18Z"
 ---
 ## What it is

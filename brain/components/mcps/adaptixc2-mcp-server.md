@@ -8,12 +8,12 @@ source_url: https://github.com/Faceless0x7/AdaptixC2-MCP-Server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 34
+stars: 35
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 7
 pushed_at: "2026-09-14T19:58:28Z"
 ---
 ## What it is

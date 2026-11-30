@@ -8,12 +8,12 @@ source_url: https://github.com/cursortouch/windows-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12059
+stars: 12345
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1284
-pushed_at: "2026-11-23T16:36:27Z"
+forks: 1308
+pushed_at: "2026-11-30T16:36:21Z"
 ---
 ## What it is
 MCP server `Windows Desktop Control`, catalogued on PulseMCP. Enables AI to control Windows desktop applications through UIAutomation and PyAutoGUI, providing capabilities for launching programs, executing commands, and performing mouse/keyboard actions with tree-based UI element identification.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-02T12:49:09Z"
+pushed_at: "2026-11-25T20:49:38Z"
 ---
 ## What it is
 Enables AI assistants to execute R code, create visualizations, analyze data, and manage packages through a local Rscript CLI.

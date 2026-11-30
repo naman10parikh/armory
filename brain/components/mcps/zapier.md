@@ -8,12 +8,12 @@ source_url: https://github.com/zapier/zapier-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 465
+stars: 467
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: 1
-forks: 79
+forks: 81
 pushed_at: "2026-11-20T16:24:10Z"
 ---
 ## What it is

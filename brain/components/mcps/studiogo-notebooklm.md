@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-14T06:22:56Z"
+pushed_at: "2026-11-24T13:17:53Z"
 ---
 ## What it is
 MCP server `NotebookLM Extended`, catalogued on PulseMCP. Fork of the NotebookLM MCP server with 12 additional tools, automatic cookie refresh, and compatibility fixes for notebooklm-py 0.3.4+.

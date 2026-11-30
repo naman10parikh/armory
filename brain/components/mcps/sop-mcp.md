@@ -8,13 +8,13 @@ source_url: https://github.com/ValueArchitectsAI/sop-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T15:46:20Z"
+pushed_at: "2026-11-28T15:49:43Z"
 ---
 ## What it is
 Enables AI agents to execute multi-step Standard Operating Procedures step by step, with enforcement of completion at each step, making LLM behavior predictable and auditable.

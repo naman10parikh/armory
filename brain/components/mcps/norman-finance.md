@@ -8,12 +8,12 @@ source_url: https://github.com/norman-finance/norman-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 65
+stars: 66
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-11-22T13:26:20Z"
+pushed_at: "2026-11-29T12:36:51Z"
 ---
 ## What it is
 MCP server `Norman Finance`, catalogued on PulseMCP. Enables interaction with the Norman Finance API, offering access to accounting, invoices, companies, clients, taxes, and more.

@@ -8,12 +8,12 @@ source_url: https://github.com/geiserx/duplicacy-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-11-11T19:14:03Z"
+forks: 0
+pushed_at: "2026-11-25T16:40:51Z"
 ---
 ## What it is
 MCP server `Duplicacy`, catalogued on PulseMCP. Monitor Duplicacy backup status and Prometheus metrics via MCP.

@@ -8,12 +8,12 @@ source_url: https://github.com/artokun/comfyui-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 952
+stars: 971
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 151
-pushed_at: "2026-11-23T09:28:56Z"
+forks: 158
+pushed_at: "2026-11-30T20:00:58Z"
 ---
 ## What it is
 MCP server `ComfyUI`, catalogued on PulseMCP. MCP server and Claude Code plugin for ComfyUI: run workflows, generate images, and manage models.

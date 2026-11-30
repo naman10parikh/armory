@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 mentions: 1
-forks: 96
+forks: 95
 pushed_at: "2025-03-29T23:21:38Z"
 ---
 ## What it is

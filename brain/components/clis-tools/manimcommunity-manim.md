@@ -8,14 +8,14 @@ source_url: https://github.com/ManimCommunity/manim
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 42851
+stars: 43160
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3397
-pushed_at: "2026-11-23T16:33:10Z"
+forks: 3453
+pushed_at: "2026-11-30T10:10:34Z"
 ---
 ## What it is
 A community-maintained Python framework for creating mathematical animations.

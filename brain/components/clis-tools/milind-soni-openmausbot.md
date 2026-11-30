@@ -8,14 +8,14 @@ source_url: https://github.com/milind-soni/OpenMausBot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27138
+stars: 29338
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3867
-pushed_at: "2026-11-23T19:04:20Z"
+forks: 4170
+pushed_at: "2026-11-30T19:39:59Z"
 ---
 ## What it is
 Open-source Grok Bot alternative with a virtual machine that bots can use

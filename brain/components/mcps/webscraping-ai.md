@@ -8,12 +8,12 @@ source_url: https://github.com/webscraping-ai/webscraping-ai-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 45
+stars: 44
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-11-23T03:00:10Z"
+pushed_at: "2026-11-29T02:16:28Z"
 ---
 ## What it is
 MCP server `WebScraping.AI`, catalogued on PulseMCP. Integrates with Instagram through the private API to provide authentication, profile management, content discovery, and automated engagement actions like liking posts with session persistence and rate limit handling.

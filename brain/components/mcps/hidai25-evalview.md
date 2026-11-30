@@ -8,7 +8,7 @@ source_url: https://github.com/hidai25/eval-view
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 142
+stars: 143
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

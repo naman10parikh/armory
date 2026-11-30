@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-08-24T12:58:56Z"
+pushed_at: "2026-11-30T00:50:06Z"
 ---
 ## What it is
 MCP server `Cloudwright`, catalogued on PulseMCP. Converts natural language infrastructure descriptions into cloud infrastructure specifications and IaC templates with 18 tools.

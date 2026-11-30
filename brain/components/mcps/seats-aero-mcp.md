@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-17T01:07:05Z"
+pushed_at: "2026-11-27T04:31:41Z"
 ---
 ## What it is
 Enables MCP clients to query the Seats.aero partner API for seat availability, trips, routes, and destinations, including cached and live search options.

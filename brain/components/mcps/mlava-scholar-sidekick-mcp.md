@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-04T03:47:23Z"
+pushed_at: "2026-11-30T03:12:35Z"
 ---
 ## What it is
 MCP server `Scholar Sidekick`, catalogued on PulseMCP. Resolve, format, and export academic citations.

@@ -8,11 +8,11 @@ source_url: https://github.com/timecyber/email-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 98
+stars: 100
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 14
 pushed_at: "2026-11-04T03:47:50Z"
 ---
 ## What it is
