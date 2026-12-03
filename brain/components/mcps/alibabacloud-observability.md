@@ -8,12 +8,12 @@ source_url: https://github.com/aliyun/alibabacloud-observability-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 173
+stars: 174
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 42
-pushed_at: "2026-08-12T03:12:45Z"
+pushed_at: "2026-12-02T01:59:04Z"
 ---
 ## What it is
 MCP server `Alibaba Cloud Observability`, catalogued on PulseMCP. Integrates with Alibaba Cloud's monitoring and logging services, enabling log structure queries, log searches, application monitoring, and trace data analysis for troubleshooting cloud applications

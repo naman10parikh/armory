@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-23T16:06:48Z"
+pushed_at: "2026-12-02T22:27:23Z"
 ---
 ## What it is
 An MCP server that lets coding agents ask their human via interactive UIs like sliders, forms, diffs, and live previews.

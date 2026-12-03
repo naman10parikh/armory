@@ -8,12 +8,12 @@ source_url: https://github.com/neverinfamous/mysql-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-23T05:47:53Z"
+pushed_at: "2026-11-30T05:49:26Z"
 ---
 ## What it is
 MCP server `MySQL`, catalogued on PulseMCP. Enterprise-grade MySQL server with OAuth 2.0 and Docker deployment

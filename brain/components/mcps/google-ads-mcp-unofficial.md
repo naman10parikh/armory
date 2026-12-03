@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-02T09:22:52Z"
+pushed_at: "2026-12-01T19:37:15Z"
 ---
 ## What it is
 Unofficial Google Ads MCP for campaigns, keywords, budgets, reports and gated mutations.

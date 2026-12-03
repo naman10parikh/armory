@@ -8,12 +8,12 @@ source_url: https://github.com/dmontgomery40/mcp-3d-printer-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 272
+stars: 278
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 53
-pushed_at: "2026-11-24T16:26:53Z"
+pushed_at: "2026-12-02T15:25:20Z"
 ---
 ## What it is
 MCP server `3D Printer Manager`, catalogued on PulseMCP. Integrates with multiple 3D printer management systems to enable remote control, file handling, and advanced STL manipulation for automated print job management and custom model modifications.

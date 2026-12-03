@@ -8,13 +8,13 @@ source_url: https://github.com/Egonex-AI/Understand-Anything
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 94581
+stars: 95245
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 8051
+forks: 8115
 pushed_at: "2026-11-25T06:30:57Z"
 ---
 ## What it is

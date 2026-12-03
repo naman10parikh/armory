@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, other-tools-and-integrations]
-stars: 1363
-forks: 145
-pushed_at: "2026-09-20T00:39:34Z"
+stars: 1368
+forks: 146
+pushed_at: "2026-11-30T02:41:02Z"
 ---
 ## What it is
 Wenyan MCP Server, which lets AI automatically format Markdown articles and publish them to WeChat GZH.

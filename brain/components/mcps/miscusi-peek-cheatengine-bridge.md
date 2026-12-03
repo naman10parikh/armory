@@ -8,11 +8,11 @@ source_url: https://github.com/miscusi-peek/cheatengine-mcp-bridge
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1863
+stars: 1886
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 271
+forks: 272
 pushed_at: "2026-08-14T08:14:14Z"
 ---
 ## What it is

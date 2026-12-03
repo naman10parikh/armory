@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, workplace-productivity]
-stars: 2
+stars: 3
 forks: 0
-pushed_at: "2026-11-23T11:01:16Z"
+pushed_at: "2026-12-01T05:25:38Z"
 ---
 ## What it is
 Local-first desktop context server for AI agents. Captures screen (OCR), voice (Whisper), keyboard/mouse activity, and clipboard. Exposes 35 MCP tools for screen capture, voice transcription, activity history, semantic memory, and project detection. Zero cloud dependency. AGPL-3.0.

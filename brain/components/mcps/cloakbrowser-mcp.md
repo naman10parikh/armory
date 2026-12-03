@@ -8,13 +8,13 @@ source_url: https://github.com/swimmwatch/cloakbrowser-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 182
+stars: 184
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 20
-pushed_at: "2026-11-19T23:45:45Z"
+pushed_at: "2026-11-26T23:46:16Z"
 ---
 ## What it is
 CloakBrowser MCP server for AI agents: Playwright-powered browsing, clean tool forwarding, Docker support, and multi-session HTTP transport.

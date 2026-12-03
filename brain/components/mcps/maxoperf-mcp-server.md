@@ -8,13 +8,13 @@ source_url: https://github.com/MaxoPerf/mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-25T09:58:30Z"
+pushed_at: "2026-12-03T06:07:27Z"
 ---
 ## What it is
 Remote MCP server enabling AI agents to manage the MaxoPerf performance testing platform via natural language, including creating tests, launching cloud load runs, viewing results, and diagnosing failures.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-04-22T09:59:48Z"
+pushed_at: "2026-12-01T10:00:50Z"
 ---
 ## What it is
 Provides AI assistants access to over 5,000 OECD economic and statistical datasets via the SDMX API for search, analysis, and comparison across 38 countries.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-12T06:54:27Z"
+pushed_at: "2026-12-01T03:29:41Z"
 ---
 ## What it is
 Enables visual web access and browser automation through Safari, with tools for navigation, screenshots, element interaction, and tab management.

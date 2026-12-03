@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, workflows-knowledge-guides]
-stars: 333
-forks: 34
-pushed_at: "2026-07-11T10:18:31Z"
+stars: 335
+forks: 35
+pushed_at: "2026-11-29T20:29:07Z"
 ---
 ## What it is
 A collection of agentic patterns from Anthropic's docs, each with a Mermaid diagram and a code example: sub-agent orchestration, progressive skills, parallel tool calling, master-clone architecture, wizard workflows and more. Also works with other providers.

@@ -8,12 +8,12 @@ source_url: https://github.com/autorfp/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-05-18T02:12:07Z"
+pushed_at: "2026-12-02T03:22:50Z"
 ---
 ## What it is
 MCP server `AutoRFP`, catalogued on PulseMCP. Search and analyze AutoRFP projects, requirements, and content library for procurement Q&A.

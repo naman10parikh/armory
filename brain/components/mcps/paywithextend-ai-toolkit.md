@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-21T04:36:32Z"
+pushed_at: "2026-11-28T04:36:10Z"
 ---
 ## What it is
 MCP server `Extend AI Toolkit`, catalogued on PulseMCP. Enabling agentic spend and expense management workflows using Extend's AIs

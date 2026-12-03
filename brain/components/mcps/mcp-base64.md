@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-20T01:44:35Z"
+pushed_at: "2026-12-03T07:28:34Z"
 ---
 ## What it is
 Provides tools to encode files to Base64 strings and decode Base64 content back to files, supporting both text and binary formats.

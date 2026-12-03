@@ -8,13 +8,13 @@ source_url: https://github.com/dawnight0x/ENSP-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-10-16T12:34:27Z"
+pushed_at: "2026-12-02T05:42:21Z"
 ---
 ## What it is
 Enables AI clients to manage Huawei eNSP simulated network devices, execute CLI commands, apply configurations, and perform network diagnostics through natural language, with topology upload and visualization via a web UI.

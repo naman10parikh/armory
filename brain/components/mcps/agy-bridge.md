@@ -8,12 +8,12 @@ source_url: https://github.com/sshahzaiib/agy-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 72
+stars: 75
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 15
+forks: 16
 pushed_at: "2026-11-22T10:31:16Z"
 ---
 ## What it is

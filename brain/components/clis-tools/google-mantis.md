@@ -8,14 +8,14 @@ source_url: https://github.com/google/mantis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2828
+stars: 2929
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 245
-pushed_at: "2026-11-23T18:43:44Z"
+forks: 252
+pushed_at: "2026-12-03T08:49:11Z"
 ---
 ## What it is
 A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.

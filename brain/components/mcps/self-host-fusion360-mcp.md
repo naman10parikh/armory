@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-16T10:28:56Z"
+pushed_at: "2026-11-30T09:35:56Z"
 ---
 ## What it is
 A self-hosted MCP server that lets Claude (or any MCP client) drive Autodesk Fusion 360 on your own machine.

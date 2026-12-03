@@ -8,12 +8,12 @@ source_url: https://github.com/zig-wasm/zig-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 177
+stars: 179
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
+forks: 9
 pushed_at: "2026-03-23T18:28:46Z"
 ---
 ## What it is

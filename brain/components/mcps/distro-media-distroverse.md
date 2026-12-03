@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-15T01:08:12Z"
+pushed_at: "2026-12-02T16:08:32Z"
 ---
 ## What it is
 MCP server `Distro Publisher`, catalogued on PulseMCP. Agentic press platform for managing publications, writing stories, and browsing content feeds.

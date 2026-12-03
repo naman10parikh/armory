@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 22
-pushed_at: "2026-11-13T18:46:55Z"
+pushed_at: "2026-12-01T04:36:50Z"
 ---
 ## What it is
 MCP server `OpenEvidence`, catalogued on PulseMCP. Queries the OpenEvidence medical evidence platform using browser cookie authentication.

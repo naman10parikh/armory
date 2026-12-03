@@ -8,11 +8,11 @@ source_url: https://github.com/doriandarko/sora-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 207
+stars: 208
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
+forks: 25
 pushed_at: "2025-10-08T20:41:55Z"
 ---
 ## What it is

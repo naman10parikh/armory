@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, coding-agents]
-stars: 60
+stars: 63
 forks: 16
 pushed_at: "2026-11-22T12:48:07Z"
 ---

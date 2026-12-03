@@ -8,13 +8,13 @@ source_url: https://github.com/5dive-ai/5dive-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-11T10:29:49Z"
+pushed_at: "2026-11-29T09:30:01Z"
 ---
 ## What it is
 Exposes the 5dive agent-fleet CLI (tasks, agents, digest) as stdio MCP tools. MIT.

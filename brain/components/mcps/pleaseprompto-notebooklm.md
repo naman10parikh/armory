@@ -8,11 +8,11 @@ source_url: https://github.com/pleaseprompto/notebooklm-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3451
+stars: 3456
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 582
+forks: 583
 pushed_at: "2026-09-10T07:43:58Z"
 ---
 ## What it is

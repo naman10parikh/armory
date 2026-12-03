@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-23T11:23:13Z"
+pushed_at: "2026-11-30T11:24:24Z"
 ---
 ## What it is
 MCP server `Agent Trace Inspector`, catalogued on PulseMCP. Local-first observability for agent workflows with tool call tracing, token cost estimation, trace comparison, and exportable HTML dashboards.

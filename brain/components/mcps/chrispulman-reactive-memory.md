@@ -12,8 +12,8 @@ stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-11-20T05:12:22Z"
+forks: 2
+pushed_at: "2026-12-01T19:48:12Z"
 ---
 ## What it is
 MCP server `Reactive Memory`, catalogued on PulseMCP. Persistent, queryable memory system for AI assistants backed by vector search, temporal knowledge graphs, and vault-structured storage.

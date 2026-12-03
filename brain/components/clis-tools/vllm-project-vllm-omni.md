@@ -8,14 +8,14 @@ source_url: https://github.com/vllm-project/vllm-omni
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7976
+stars: 8084
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2217
-pushed_at: "2026-11-26T17:19:39Z"
+forks: 2272
+pushed_at: "2026-12-03T08:00:23Z"
 ---
 ## What it is
 A framework for efficient model inference with omni-modality models

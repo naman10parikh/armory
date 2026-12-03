@@ -8,14 +8,14 @@ source_url: https://github.com/highflame-ai/zeroid
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 214
+stars: 216
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
 forks: 24
-pushed_at: "2026-11-26T06:51:58Z"
+pushed_at: "2026-12-03T04:11:01Z"
 ---
 ## What it is
 Use when a fleet of autonomous agents needs issued identities with a lifecycle — created, rotated and revoked.

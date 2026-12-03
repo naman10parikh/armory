@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-11-15T09:24:25Z"
+pushed_at: "2026-12-01T10:52:43Z"
 ---
 ## What it is
 Enables deep Bible study through tools for original language lexicons, morphological analysis, cross-references, and contextual notes.

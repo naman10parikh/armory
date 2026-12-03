@@ -8,13 +8,13 @@ source_url: https://github.com/qarnet/serial-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-15T02:33:56Z"
+pushed_at: "2026-12-01T19:19:33Z"
 ---
 ## What it is
 MCP server for serial ports — non-blocking reads, DTR/RTS, streaming subscriptions, port allowlist.

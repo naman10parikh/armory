@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-11-26T09:26:15Z"
+forks: 3
+pushed_at: "2026-12-03T06:46:51Z"
 ---
 ## What it is
 An MCP server providing discovery of x402 paid services, MCP servers, and A2A agents, with safety scanning capabilities.

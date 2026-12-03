@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 4
+stars: 5
 forks: 2
-pushed_at: "2026-11-20T23:06:54Z"
+pushed_at: "2026-12-03T04:53:21Z"
 ---
 ## What it is
 Manage test cases in TestCollab directly from your AI coding assistant. List, create, and update test cases with filtering, sorting, and pagination support.

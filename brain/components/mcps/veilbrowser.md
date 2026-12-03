@@ -8,12 +8,12 @@ source_url: https://github.com/acunningham-ship-it/veilbrowser
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 50
+stars: 51
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
+forks: 9
 pushed_at: "2026-11-23T13:54:05Z"
 ---
 ## What it is

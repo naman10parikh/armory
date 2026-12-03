@@ -8,13 +8,13 @@ source_url: https://github.com/Hardik500/quick-commerce-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-02T18:09:35Z"
+pushed_at: "2026-11-29T05:58:42Z"
 ---
 ## What it is
 Aggregates quick commerce platforms like Zepto, Swiggy Instamart, and BigBasket for searching, comparing prices, and ordering through a single MCP interface.

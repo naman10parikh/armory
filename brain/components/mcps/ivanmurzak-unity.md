@@ -8,12 +8,12 @@ source_url: https://github.com/ivanmurzak/unity-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4704
+stars: 4772
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 421
-pushed_at: "2026-11-24T22:25:50Z"
+forks: 427
+pushed_at: "2026-12-03T00:59:53Z"
 ---
 ## What it is
 MCP server `Unity`, catalogued on PulseMCP. Server + Plugin for Unity Editor and Unity game. The Plugin allows to connect to MCP clients like Claude Desktop or others.

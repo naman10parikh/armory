@@ -8,12 +8,12 @@ source_url: https://github.com/datalayer/jupyter-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1333
+stars: 1335
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 210
-pushed_at: "2026-11-21T05:09:56Z"
+pushed_at: "2026-12-01T16:32:09Z"
 ---
 ## What it is
 MCP server `Jupyter Notebook`, catalogued on PulseMCP. Integrates Jupyter notebooks with MCP to enable code execution, content manipulation, and interactive data exploration within notebook environments.

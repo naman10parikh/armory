@@ -12,8 +12,8 @@ stars: 197
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 68
-pushed_at: "2026-09-08T02:07:58Z"
+forks: 69
+pushed_at: "2026-11-30T01:56:50Z"
 ---
 ## What it is
 MCP server `StarRocks`, catalogued on PulseMCP. Integrates with StarRocks databases to enable efficient data querying and manipulation through customizable connection settings and support for both read and write operations.

@@ -8,14 +8,14 @@ source_url: https://github.com/gitroomhq/postiz-app
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 42463
+stars: 42955
 eval_score: null
 mentions: 4
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 8120
-pushed_at: "2026-11-24T16:16:46Z"
+forks: 8260
+pushed_at: "2026-12-03T08:12:57Z"
 ---
 ## What it is
 📨 The ultimate agentic social media scheduling tool 🤖

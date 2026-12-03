@@ -8,13 +8,13 @@ source_url: https://github.com/NVlabs/QeRL
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 528
+stars: 532
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 53
+forks: 51
 pushed_at: "2026-11-16T01:37:05Z"
 ---
 ## What it is

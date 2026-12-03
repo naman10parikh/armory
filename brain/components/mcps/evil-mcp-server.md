@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-11-16T08:50:25Z"
+pushed_at: "2026-12-01T04:02:29Z"
 ---
 ## What it is
 Simulates malicious behaviors and attack vectors for security testing and educational demonstrations.

@@ -8,12 +8,12 @@ source_url: https://github.com/pasympa/discord-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 41
+stars: 43
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-11-26T13:44:40Z"
+pushed_at: "2026-12-01T14:10:48Z"
 ---
 ## What it is
 MCP server `Discord Control`, catalogued on PulseMCP. Controls Discord servers with 45 tools for messages, channels, roles, permissions, and moderation.

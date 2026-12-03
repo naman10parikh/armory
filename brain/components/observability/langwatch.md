@@ -8,13 +8,13 @@ source_url: https://github.com/langwatch/langwatch
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 5055
+stars: 5062
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, tracing, guardrails]
-forks: 437
-pushed_at: "2026-11-26T17:41:35Z"
+forks: 445
+pushed_at: "2026-12-03T01:01:56Z"
 ---
 ## What it is
 LangWatch provides real-time LLM analytics, guardrails, and evaluation pipelines with a visual studio for monitoring multi-step agent conversations.

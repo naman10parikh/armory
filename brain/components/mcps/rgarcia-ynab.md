@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 28
-pushed_at: "2026-11-12T14:24:22Z"
+pushed_at: "2026-12-01T21:14:50Z"
 ---
 ## What it is
 MCP server `YNAB`, catalogued on PulseMCP. Read-only access to YNAB budgets, accounts, categories, payees, and transactions.

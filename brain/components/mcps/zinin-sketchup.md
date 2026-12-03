@@ -8,11 +8,11 @@ source_url: https://github.com/zinin/sketchup-mcp2
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 75
+stars: 84
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 14
 pushed_at: "2026-11-26T02:55:09Z"
 ---
 ## What it is

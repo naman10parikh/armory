@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, frameworks]
 stars: 84
-forks: 13
-pushed_at: "2026-11-26T13:58:55Z"
+forks: 15
+pushed_at: "2026-12-03T00:07:43Z"
 ---
 ## What it is
 AI Agent Mission Control with 200+ MCP tools. Manage agents, experiments, workflows, crews, skills, and more via stdio + HTTP/SSE. Self-hosted, open-source (AGPL-3.0). Remote server: `https://fleetq.net/mcp`

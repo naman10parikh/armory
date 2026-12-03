@@ -8,11 +8,11 @@ source_url: https://github.com/hybirdss/smartest-tv
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 60
+stars: 62
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 7
 pushed_at: "2026-11-13T20:08:46Z"
 ---
 ## What it is

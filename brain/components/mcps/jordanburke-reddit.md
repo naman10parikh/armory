@@ -8,12 +8,12 @@ source_url: https://github.com/jordanburke/reddit-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 349
+stars: 355
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 50
-pushed_at: "2026-11-25T17:50:34Z"
+pushed_at: "2026-11-27T00:51:41Z"
 ---
 ## What it is
 MCP server `Reddit`, catalogued on PulseMCP. Integrates with Reddit's API to provide read and write access for fetching posts, comments, user profiles, subreddit information, searching content, creating posts and replies, with OAuth authentication, rate limiting, and engagement analytics.

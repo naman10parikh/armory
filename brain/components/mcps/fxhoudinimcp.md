@@ -8,7 +8,7 @@ source_url: https://github.com/healkeiser/fxhoudinimcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 440
+stars: 460
 eval_score: null
 verified_at: 2026-05-27
 related: []

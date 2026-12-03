@@ -1,6 +1,6 @@
 # identity/: 37 components (catalog view)
 
-**Last updated:** 2026-11-30T20:08:21.696Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-03T08:53:43.008Z (UTC), when `catalog.json` was last generated.
 
 Each `<slug>.md` is a slim install card generated from `brain/components/identity/`.
 

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T15:21:49Z"
+pushed_at: "2026-12-02T15:48:39Z"
 ---
 ## What it is
 The control plane for AI prompts that scores, enforces policy, locks config, and audits every prompt decision.

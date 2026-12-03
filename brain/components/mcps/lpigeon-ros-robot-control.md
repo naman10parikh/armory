@@ -8,12 +8,12 @@ source_url: https://github.com/robotmcp/ros-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1537
+stars: 1550
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 219
-pushed_at: "2026-11-25T18:16:59Z"
+forks: 222
+pushed_at: "2026-12-02T05:12:13Z"
 ---
 ## What it is
 MCP server `ROS Robot Control`, catalogued on PulseMCP. Provides a bridge between natural language commands and Robot Operating System (ROS) for controlling robot movement through WebSocket communication with velocity commands.

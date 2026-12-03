@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
-forks: 24
-pushed_at: "2026-11-21T20:40:42Z"
+forks: 23
+pushed_at: "2026-11-28T06:58:10Z"
 ---
 ## What it is
 MCP server for the ClinicalTrials.gov v2 API. Search trials, retrieve study details and results, and match patients to eligible trials.

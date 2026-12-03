@@ -8,12 +8,12 @@ source_url: https://github.com/stefanoshea/rlm-tools
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-11-26T10:19:30Z"
+forks: 3
+pushed_at: "2026-11-27T23:27:19Z"
 ---
 ## What it is
 MCP server `RLM Tools`, catalogued on PulseMCP. Persistent Python sandbox for codebase exploration.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-26T17:27:15Z"
+forks: 3
+pushed_at: "2026-11-27T00:42:34Z"
 ---
 ## What it is
 A comprehensive MCP server for interacting with Zenodo records, enabling search, retrieval, citation generation, and file downloads.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 10
-pushed_at: "2026-11-26T07:03:40Z"
+pushed_at: "2026-11-29T06:24:22Z"
 ---
 ## What it is
 Access Korea's national tax law information system to search rulings, precedents, statutes, and more using natural language queries via Claude.

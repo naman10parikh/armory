@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T10:44:38Z"
+pushed_at: "2026-11-29T10:59:28Z"
 ---
 ## What it is
 Read-only MCP server providing curated SAP analytics market data, including firms, opportunities, news, concepts, and day-rate benchmarks, with citations and public tools requiring no credentials.

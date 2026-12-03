@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-26T03:06:14Z"
+pushed_at: "2026-12-03T03:08:38Z"
 ---
 ## What it is
 MCP server `OpenManus`, catalogued on PulseMCP. Bridges OpenManus AI agent framework with editor workflows, providing prompt execution, job polling, a web dashboard, and local LLM chat integration.

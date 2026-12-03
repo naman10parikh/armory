@@ -8,12 +8,12 @@ source_url: https://github.com/socialcrawl/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 28
+stars: 29
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-23T23:47:49Z"
+pushed_at: "2026-12-01T23:15:58Z"
 ---
 ## What it is
 MCP server `Socialcrawl`, catalogued on PulseMCP. MCP server for the SocialCrawl API providing unified access to social media data across 21 platforms and 108 endpoints.

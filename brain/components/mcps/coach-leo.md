@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-15T17:05:47Z"
+pushed_at: "2026-12-02T16:43:49Z"
 ---
 ## What it is
 MCP server `Coach Leo`, catalogued on PulseMCP. AI running coach powered by Strava data, science-backed training plans, and personalized coaching recommendations.

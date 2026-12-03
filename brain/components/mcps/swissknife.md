@@ -8,13 +8,13 @@ source_url: https://github.com/daltonnyx/swissknife
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 226
+stars: 227
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, communication-services]
-forks: 46
-pushed_at: "2026-11-25T09:29:23Z"
+forks: 47
+pushed_at: "2026-12-03T07:56:04Z"
 ---
 ## What it is
 Chat application with multi-agents system supporting multiple models and MCP

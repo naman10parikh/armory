@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T06:42:50Z"
+pushed_at: "2026-11-30T06:47:18Z"
 ---
 ## What it is
 Analyze GitHub repositories with health scores, issue triage, and action items through MCP tools.

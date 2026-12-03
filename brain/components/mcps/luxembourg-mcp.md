@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-23T17:36:31Z"
+pushed_at: "2026-12-01T19:00:06Z"
 ---
 ## What it is
 Keyless MCP server providing 21 tools to access Luxembourg public data including laws, statistics, mobility, environment, and more, with no API keys or accounts required.

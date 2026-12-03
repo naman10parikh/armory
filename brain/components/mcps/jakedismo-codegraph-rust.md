@@ -8,11 +8,11 @@ source_url: https://github.com/jakedismo/codegraph-rust
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 922
+stars: 927
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 99
+forks: 100
 pushed_at: "2026-10-12T17:58:12Z"
 ---
 ## What it is

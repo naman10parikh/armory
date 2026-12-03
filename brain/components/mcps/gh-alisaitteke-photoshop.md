@@ -8,12 +8,12 @@ source_url: https://github.com/alisaitteke/photoshop-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 972
+stars: 1015
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 90
-pushed_at: "2026-11-14T00:31:27Z"
+pushed_at: "2026-11-27T14:45:42Z"
 ---
 ## What it is
 MCP server `Adobe Photoshop by alisaitteke`, catalogued on PulseMCP. Automate Adobe Photoshop operations including layer management, filters, and image manipulation.

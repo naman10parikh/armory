@@ -13,7 +13,7 @@ related: []
 tags: [mcp, multimedia-process]
 stars: 18
 forks: 4
-pushed_at: "2026-09-07T20:23:00Z"
+pushed_at: "2026-11-28T19:35:12Z"
 ---
 ## What it is
 Search and discover movies and TV shows with torrent links, quality scoring, streaming availability, and cast/crew metadata.

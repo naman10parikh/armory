@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-24T02:40:47Z"
+pushed_at: "2026-11-28T16:33:03Z"
 ---
 ## What it is
 MCP server `Remembra`, catalogued on PulseMCP. Persistent memory layer with entity resolution, temporal decay, and graph-aware recall.

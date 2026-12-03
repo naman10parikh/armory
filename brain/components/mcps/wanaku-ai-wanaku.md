@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, other-tools-and-integrations]
 stars: 139
-forks: 57
-pushed_at: "2026-11-26T16:14:54Z"
+forks: 56
+pushed_at: "2026-12-03T08:32:49Z"
 ---
 ## What it is
 ☁️ 🏠 The Wanaku MCP Router is a SSE-based MCP server that provides an extensible routing engine that allows integrating your enterprise systems with AI agents.

@@ -8,12 +8,12 @@ source_url: https://github.com/nowork-studio/notfair
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4312
+stars: 4363
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 539
-pushed_at: "2026-11-17T20:25:09Z"
+forks: 545
+pushed_at: "2026-12-01T18:31:56Z"
 ---
 ## What it is
 MCP server `AdsAgent`, catalogued on PulseMCP. Google Ads analysis and management — read performance, manage keywords, bids, and campaigns via AI agents.

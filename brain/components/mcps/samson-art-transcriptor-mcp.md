@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 25
-forks: 5
-pushed_at: "2026-11-20T20:58:40Z"
+stars: 28
+forks: 7
+pushed_at: "2026-11-30T01:22:05Z"
 ---
 ## What it is
 Transcriptor MCP is your choice when you need transcripts and metadata for AI, summarization, or content analysis

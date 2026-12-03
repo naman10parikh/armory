@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
-stars: 3040
-forks: 285
-pushed_at: "2026-10-19T00:39:37Z"
+stars: 3072
+forks: 293
+pushed_at: "2026-12-01T06:23:21Z"
 ---
 ## What it is
 JADX-AI-MCP is a plugin and MCP Server for the JADX decompiler that integrates directly with Model Context Protocol (MCP) to provide live reverse engineering support with LLMs like Claude.

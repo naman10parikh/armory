@@ -8,12 +8,12 @@ source_url: https://github.com/farzadnadiri/mcp-can
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 26
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-10-09T18:47:05Z"
+forks: 6
+pushed_at: "2026-12-02T23:35:59Z"
 ---
 ## What it is
 MCP server `CAN Bus Simulator`, catalogued on PulseMCP. Bridges CAN bus networks with virtual ECU simulation and DBC file decoding for automotive diagnostics, signal monitoring, and vehicle data analysis without physical hardware.

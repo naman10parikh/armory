@@ -11,10 +11,10 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, agent-skills]
-stars: 327267
+stars: 331750
 mentions: 4
-forks: 29020
-pushed_at: "2026-11-26T11:33:33Z"
+forks: 29682
+pushed_at: "2026-11-28T05:13:56Z"
 ---
 ## What it is
 A bundle of skills for software engineering that covers much of the development life cycle: planning, reviewing, testing and debugging. Many consolidate standard engineering practice.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-20T22:49:13Z"
+pushed_at: "2026-12-03T07:25:15Z"
 ---
 ## What it is
 MCP server `Tenets`, catalogued on PulseMCP. Local-first code context aggregation using BM25, TF-IDF, and embeddings with automatic injection of project principles

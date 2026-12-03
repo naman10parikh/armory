@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-25T20:51:54Z"
+pushed_at: "2026-12-03T03:45:20Z"
 ---
 ## What it is
 MCP server `Google Gemini by crunchtools`, catalogued on PulseMCP. Integrates Google Gemini AI for text generation, image creation, video generation, web research, and document analysis.

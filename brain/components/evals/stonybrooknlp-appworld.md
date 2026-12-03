@@ -8,13 +8,13 @@ source_url: https://github.com/StonyBrookNLP/appworld
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 561
+stars: 569
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 94
+forks: 96
 pushed_at: "2026-11-15T19:05:43Z"
 ---
 ## What it is

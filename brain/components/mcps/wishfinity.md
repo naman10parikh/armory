@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-23T18:11:06Z"
+pushed_at: "2026-12-01T17:46:42Z"
 ---
 ## What it is
 MCP server `Wishfinity`, catalogued on PulseMCP. Save any product URL to your Wishfinity wishlist
