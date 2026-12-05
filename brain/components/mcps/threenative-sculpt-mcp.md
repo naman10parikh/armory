@@ -8,13 +8,13 @@ source_url: https://github.com/jonit-dev/threenative-sculpt-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-27T15:46:09Z"
+forks: 1
+pushed_at: "2026-12-05T02:56:10Z"
 ---
 ## What it is
 Provides five fail-closed MCP tools for validating reference images and sculpting plans, enabling user-owned procedural Three.js source creation through validated gates and grimoire lookups.

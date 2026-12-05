@@ -8,13 +8,13 @@ source_url: https://github.com/hrtips/cvx
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-26T16:21:52Z"
+pushed_at: "2026-11-28T22:53:57Z"
 ---
 ## What it is
 MCP server for CVX, enabling AI assistants to create, validate, and build professional CV PDFs from YAML content, with tools for schema retrieval, project initialization, validation, and rendering.

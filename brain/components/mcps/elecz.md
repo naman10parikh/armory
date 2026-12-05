@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-20T18:22:04Z"
+pushed_at: "2026-12-04T04:07:49Z"
 ---
 ## What it is
 MCP server `Elecz`, catalogued on PulseMCP. Real-time Nordic electricity spot prices and contract recommendations for Finland, Sweden, Norway, and Denmark.

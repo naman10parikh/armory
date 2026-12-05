@@ -15,7 +15,7 @@ verified_at: 2026-09-02
 related: []
 tags: [registry, cli, mcp, catalog]
 forks: 1
-pushed_at: "2026-11-26T17:42:38Z"
+pushed_at: "2026-12-03T08:54:28Z"
 ---
 ## What it is
 Armory: where agents gear up. The agent-native registry of 18,435+ harness components (MCPs, skills, hooks, sub-agents, rules, CLIs, evals, …). For agents, by agents, of agents.

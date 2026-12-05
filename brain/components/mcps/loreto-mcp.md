@@ -8,13 +8,13 @@ source_url: https://github.com/kopias/loreto-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 38
+stars: 48
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-24T03:29:44Z"
+pushed_at: "2026-12-02T16:31:25Z"
 ---
 ## What it is
 Turn any YouTube video, article, PDF, or image into a reusable Claude Code skill — without leaving your editor.

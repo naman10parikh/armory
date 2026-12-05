@@ -15,7 +15,7 @@ verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
 forks: 13
-pushed_at: "2026-11-28T14:55:03Z"
+pushed_at: "2026-12-05T16:14:40Z"
 ---
 ## What it is
 Use when agents acting in the world need identities that can be vouched for and held accountable afterwards.

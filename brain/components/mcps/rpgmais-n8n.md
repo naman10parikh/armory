@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-04T14:54:22Z"
+pushed_at: "2026-12-04T19:39:01Z"
 ---
 ## What it is
 MCP server `n8n by NexTool Solutions`, catalogued on PulseMCP. Comprehensive n8n workflow automation integration with 43 tools covering workflows, data tables, tags, credentials, users, and audit.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-29T18:45:56Z"
+pushed_at: "2026-12-04T04:54:12Z"
 ---
 ## What it is
 MCP server `SurgicalFS`, catalogued on PulseMCP. High-performance Rust filesystem server with 47 tools optimizing context efficiency through partial reads and structured format support.

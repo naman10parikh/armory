@@ -12,8 +12,8 @@ stars: 1615
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 291
-pushed_at: "2026-11-18T05:52:03Z"
+forks: 293
+pushed_at: "2026-12-03T03:57:27Z"
 ---
 ## What it is
 MCP server `Kubernetes Manager`, catalogued on PulseMCP. Manage Kubernetes cluster resources and deployments.

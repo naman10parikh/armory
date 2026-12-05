@@ -8,13 +8,13 @@ source_url: https://github.com/quantidexyz/openllmc
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-28T00:46:22Z"
+pushed_at: "2026-12-04T15:15:53Z"
 ---
 ## What it is
 Unified MCP server exposing the full OpenLLM gateway API (one tool per operation), semantic code/docs search, and cross-session memory.

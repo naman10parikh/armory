@@ -8,14 +8,14 @@ source_url: https://github.com/mvschwarz/openrig
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9005
+stars: 9038
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 784
-pushed_at: "2026-11-28T16:01:22Z"
+forks: 791
+pushed_at: "2026-12-05T16:13:52Z"
 ---
 ## What it is
 Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.

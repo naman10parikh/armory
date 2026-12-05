@@ -8,12 +8,12 @@ source_url: https://github.com/nulab/backlog-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 250
+stars: 251
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 71
-pushed_at: "2026-11-24T01:42:24Z"
+forks: 72
+pushed_at: "2026-12-03T02:18:38Z"
 ---
 ## What it is
 MCP server `Backlog`, catalogued on PulseMCP. Integrates with Backlog project management platform to enable direct management of projects, issues, wikis, git repositories, pull requests, and notifications without switching contexts.

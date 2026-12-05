@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-04-22T09:20:56Z"
+pushed_at: "2026-12-01T09:56:04Z"
 ---
 ## What it is
 MCP server `Skolverket`, catalogued on PulseMCP. Integrates Swedish education data including curricula, school units, and adult education programs

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-11-26T16:46:42Z"
+pushed_at: "2026-12-03T17:34:22Z"
 ---
 ## What it is
 MCP server `Vantage Cloud Cost Management`, catalogued on PulseMCP. Provides real-time cloud cost management data across multiple providers (AWS, Azure, etc.) for analyzing spending patterns, tracking budgets, detecting anomalies, and optimizing cloud infrastructure costs.

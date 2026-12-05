@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-15T13:48:59Z"
+pushed_at: "2026-12-01T12:15:17Z"
 ---
 ## What it is
 Enables local querying of WhatsApp message history via SQLite, with profile separation, media transcription, and operational summaries.

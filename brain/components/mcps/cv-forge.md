@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2025-12-19T07:45:54Z"
+pushed_at: "2026-12-03T00:09:12Z"
 ---
 ## What it is
 An MCP server that analyzes job postings and generates tailored, ATS-friendly CVs, cover letters, and email templates in multiple formats including PDF.

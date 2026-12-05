@@ -13,9 +13,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-esp, claude-tmux]
 tags: [client, cli]
-stars: 4053
-forks: 617
-pushed_at: "2026-04-11T03:03:40Z"
+stars: 4051
+forks: 618
+pushed_at: "2026-11-30T06:54:48Z"
 ---
 ## What it is
 A community CLI tool by Ethan Park, catalogued in awesome-claude-code. Claudable is an open-source web builder that leverages local CLI agents, such as Claude Code and Cursor Agent, to build and deploy products effortlessly.

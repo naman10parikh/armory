@@ -12,8 +12,8 @@ stars: 46
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
-pushed_at: "2026-11-27T08:38:09Z"
+forks: 17
+pushed_at: "2026-12-05T10:44:01Z"
 ---
 ## What it is
 MCP server `Rigol DS1000Z Oscilloscope`, catalogued on PulseMCP. Controls Rigol DS1000Z series oscilloscopes over LAN for measurements, waveform capture, and instrument configuration.

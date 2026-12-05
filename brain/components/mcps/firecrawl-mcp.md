@@ -9,13 +9,13 @@ source_url: https://github.com/firecrawl/firecrawl-mcp-server
 license: MIT
 cli_compat: [claude, codex, cursor]
 maturity: stable
-stars: 7940
+stars: 7996
 eval_score: 1
 verified_at: 2026-05-31
 related: [context7-mcp, research-agent, browserbase-bb]
 tags: [web-scraping, crawling, extraction, content, research]
-forks: 952
-pushed_at: "2026-11-27T18:43:32Z"
+forks: 955
+pushed_at: "2026-12-05T15:29:56Z"
 ---
 
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/appeeky/google-play-console-cli
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 40
+stars: 42
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T19:42:31Z"
+pushed_at: "2026-12-01T17:02:54Z"
 ---
 ## What it is
 MCP server for automating Google Play Android app management - releases, reviews, listings, and monetization via natural language or CLI.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-29T22:15:06Z"
+pushed_at: "2026-12-03T23:45:24Z"
 ---
 ## What it is
 MCP server `SkillNet`, catalogued on PulseMCP. Searches, downloads, and manages AI agent skills from the SkillNet community library.

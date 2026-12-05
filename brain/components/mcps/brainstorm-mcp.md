@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-04T04:38:47Z"
+pushed_at: "2026-12-04T05:25:23Z"
 ---
 ## What it is
 Connects Claude or any MCP client to a Brainstorm Board workspace via SSO, enabling note management, reading/writing markdown notes, and fetching attachments through natural language.

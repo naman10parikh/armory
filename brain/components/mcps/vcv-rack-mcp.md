@@ -8,13 +8,13 @@ source_url: https://github.com/sandraschi/vcv-rack-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-28T03:08:36Z"
+forks: 1
+pushed_at: "2026-12-05T03:09:49Z"
 ---
 ## What it is
 Enables LLMs to compose VCV Rack modular synth patches by generating plain JSON, with tools for patch creation, catalog search, and live OSC control.

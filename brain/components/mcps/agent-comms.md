@@ -8,13 +8,13 @@ source_url: https://github.com/ExaDev/agent-comms
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 41
+stars: 42
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 12
-pushed_at: "2026-11-26T11:10:23Z"
+pushed_at: "2026-12-04T22:11:53Z"
 ---
 ## What it is
 Cross-harness communication mesh for LLM agents enabling rooms, DMs, presence, and visibility over TCP.

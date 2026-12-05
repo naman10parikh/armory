@@ -14,8 +14,8 @@ mentions: 12
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, infrastructure]
-forks: 149
-pushed_at: "2026-11-27T16:22:32Z"
+forks: 150
+pushed_at: "2026-12-05T06:16:56Z"
 eval_score_from: infrastructure/modal
 ---
 ## What it is

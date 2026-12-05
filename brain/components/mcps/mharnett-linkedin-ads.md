@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-26T06:39:25Z"
+pushed_at: "2026-12-05T01:46:27Z"
 ---
 ## What it is
 MCP server `LinkedIn Ads`, catalogued on PulseMCP. Integrates with the LinkedIn Campaign Manager API for campaign management, audience targeting, creative management, and performance analytics.

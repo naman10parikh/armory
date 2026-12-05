@@ -8,13 +8,13 @@ source_url: https://github.com/icyberdeveloper/tbank-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 57
+stars: 61
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 10
-pushed_at: "2026-11-20T18:06:16Z"
+pushed_at: "2026-12-01T11:32:55Z"
 ---
 ## What it is
 Mobile banking API server for MCP-capable agents that provides 32 tools for accounts, operations, grocery ordering, transfers, and investments with secure login.

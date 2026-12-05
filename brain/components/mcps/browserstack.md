@@ -8,12 +8,12 @@ source_url: https://github.com/browserstack/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 154
+stars: 155
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 60
-pushed_at: "2026-11-27T13:31:25Z"
+pushed_at: "2026-12-04T14:21:02Z"
 ---
 ## What it is
 MCP server `BrowserStack`, catalogued on PulseMCP. Integrates with BrowserStack's testing infrastructure to enable automated and manual testing across browsers, devices, and platforms for debugging cross-browser issues and verifying mobile app functionality.

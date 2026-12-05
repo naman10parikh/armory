@@ -8,14 +8,14 @@ source_url: https://github.com/semantica-agi/semantica
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14881
+stars: 14959
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 1774
-pushed_at: "2026-11-26T07:10:22Z"
+forks: 1790
+pushed_at: "2026-11-30T09:14:16Z"
 ---
 ## What it is
 Use when an agent's stored context needs provenance — you must be able to say where a remembered fact came from.

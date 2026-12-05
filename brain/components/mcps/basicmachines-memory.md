@@ -8,12 +8,12 @@ source_url: https://github.com/basicmachines-co/basic-memory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4750
+stars: 4848
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 378
-pushed_at: "2026-11-27T09:41:37Z"
+forks: 394
+pushed_at: "2026-12-04T22:33:04Z"
 ---
 ## What it is
 MCP server `Basic Memory`, catalogued on PulseMCP. Knowledge management system that builds a persistent semantic graph in markdown, locally.

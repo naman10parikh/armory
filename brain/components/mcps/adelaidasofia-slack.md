@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-23T10:22:31Z"
+pushed_at: "2026-11-30T10:17:48Z"
 ---
 ## What it is
 MCP server `Slack (adelaidasofia)`, catalogued on PulseMCP. Multi-workspace Slack MCP with draft-and-confirm safety, vault auto-export, and triple-mode auth.

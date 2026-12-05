@@ -12,8 +12,8 @@ stars: 447
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 143
-pushed_at: "2026-11-20T00:53:41Z"
+forks: 142
+pushed_at: "2026-11-30T06:23:29Z"
 ---
 ## What it is
 MCP server `Trello`, catalogued on PulseMCP. Enables Trello board interactions for task and project management using the Trello REST API.

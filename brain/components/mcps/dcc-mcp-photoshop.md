@@ -8,13 +8,13 @@ source_url: https://github.com/loonghao/dcc-mcp-photoshop
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-11-26T06:23:04Z"
+forks: 3
+pushed_at: "2026-12-05T02:03:40Z"
 ---
 ## What it is
 Adobe Photoshop adapter bridging AI agents (Claude, Cursor, Copilot) to Photoshop via UXP WebSocket for document and layer management.

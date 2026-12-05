@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-31T09:15:37Z"
+pushed_at: "2026-12-01T05:51:29Z"
 ---
 ## What it is
 Enables interaction with Shiori, a self-hosted bookmark and read-it-later manager, for managing bookmarks and tags.

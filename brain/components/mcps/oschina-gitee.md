@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-11-09T10:21:16Z"
+pushed_at: "2026-12-03T08:13:51Z"
 ---
 ## What it is
 MCP server `Gitee`, catalogued on PulseMCP. Bridges Claude with Gitee's API for repository management, issue tracking, pull request workflows, and user notifications on the Gitee platform.

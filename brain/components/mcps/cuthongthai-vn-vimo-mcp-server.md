@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 1
 forks: 0
-pushed_at: "2026-04-25T03:39:34Z"
+pushed_at: "2026-11-30T07:43:39Z"
 ---
 ## What it is
 Vietnam stock market intelligence — 35 tools: real-time SSI quotes, technical analysis, financial statements, stock screener (13 strategies), AI picks, foreign flow, macro indicators, and 13 investment playbook categories

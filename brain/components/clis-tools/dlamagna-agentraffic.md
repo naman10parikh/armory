@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 0
-pushed_at: "2026-10-13T19:41:30Z"
+forks: 2
+pushed_at: "2026-11-30T18:51:16Z"
 ---
 ## What it is
 Measurement framework for studying how coordination topology shapes LLM-call traffic in multi-agent systems. Open-source release for NAIC 2026

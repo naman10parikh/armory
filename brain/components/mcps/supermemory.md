@@ -8,12 +8,12 @@ source_url: https://github.com/supermemoryai/supermemory-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1736
+stars: 1735
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 170
+forks: 168
 pushed_at: "2026-10-02T18:38:46Z"
 ---
 ## What it is

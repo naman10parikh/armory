@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-11-02T02:22:36Z"
+pushed_at: "2026-12-01T19:39:31Z"
 ---
 ## What it is
 A local guardrail MCP server that checks agent-written code against a repo's own patterns — learned statistically from its git history, no LLM.

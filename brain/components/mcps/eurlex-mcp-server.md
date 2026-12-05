@@ -8,13 +8,13 @@ source_url: https://github.com/Honeyfield-Org/eurlex-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-26T20:25:00Z"
+pushed_at: "2026-12-04T10:16:50Z"
 ---
 ## What it is
 Enables searching and retrieving EU legal documents (regulations, directives, court decisions) via the EUR-Lex Cellar API, supporting full-text search, metadata, citations, and consolidated versions without requiring an API key.

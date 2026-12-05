@@ -8,11 +8,11 @@ source_url: https://github.com/catlog22/maestro-flow
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 581
+stars: 583
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 72
+forks: 74
 pushed_at: "2026-10-26T15:30:14Z"
 ---
 ## What it is

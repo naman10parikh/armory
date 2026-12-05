@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-24T15:27:19Z"
+pushed_at: "2026-11-30T13:23:46Z"
 ---
 ## What it is
 MCP server for Path of Building that enables querying and managing PoB builds and trade data through the Lua bridge and official APIs.

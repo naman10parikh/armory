@@ -8,14 +8,14 @@ source_url: https://github.com/coleam00/Archon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 24019
+stars: 24068
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 3542
-pushed_at: "2026-11-28T15:53:34Z"
+pushed_at: "2026-12-05T16:11:34Z"
 ---
 ## What it is
 The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.

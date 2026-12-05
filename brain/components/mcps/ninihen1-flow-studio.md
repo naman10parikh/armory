@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-11-22T10:45:41Z"
+pushed_at: "2026-12-02T11:40:48Z"
 ---
 ## What it is
 MCP server `Flow Studio`, catalogued on PulseMCP. Debug, build, and manage Microsoft Power Automate cloud flows via AI agents.

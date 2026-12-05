@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-15T05:49:59Z"
+pushed_at: "2026-12-04T19:19:42Z"
 ---
 ## What it is
 Enables AI agents to lint, search documentation, and perform metadata scaffolding for 1C:Element projects.

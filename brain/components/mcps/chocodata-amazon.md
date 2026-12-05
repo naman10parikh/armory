@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-27T10:20:09Z"
+pushed_at: "2026-12-01T09:04:43Z"
 ---
 ## What it is
 MCP server `Amazon Scraper API`, catalogued on PulseMCP. Scrape Amazon product listings, search results, and ASINs across 20 marketplaces via ChocoData's cloud scraping service.

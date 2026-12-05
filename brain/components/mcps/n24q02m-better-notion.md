@@ -8,12 +8,12 @@ source_url: https://github.com/n24q02m/better-notion-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 38
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-28T13:09:49Z"
+pushed_at: "2026-12-05T00:07:33Z"
 ---
 ## What it is
 MCP server `Better Notion`, catalogued on PulseMCP. Integrates with Notion through composite tools that combine multiple operations into unified workflows for page management, database operations, content conversion, and workspace exploration

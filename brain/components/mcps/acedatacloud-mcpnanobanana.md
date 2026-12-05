@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, art-culture]
-stars: 10
+stars: 11
 forks: 1
-pushed_at: "2026-11-28T03:47:58Z"
+pushed_at: "2026-11-30T17:16:17Z"
 ---
 ## What it is
 NanoBanana AI image generation and editing with virtual try-on and product placement in realistic scenes.

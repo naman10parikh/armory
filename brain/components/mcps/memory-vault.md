@@ -8,12 +8,12 @@ source_url: https://github.com/mihaibuilds/memory-vault
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 67
+stars: 68
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-11-23T04:10:48Z"
+pushed_at: "2026-11-30T04:10:59Z"
 ---
 ## What it is
 MCP server `Memory Vault`, catalogued on PulseMCP. Self-hosted AI memory layer with hybrid semantic and keyword search, backed by Postgres and pgvector.

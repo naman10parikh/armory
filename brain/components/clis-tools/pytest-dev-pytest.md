@@ -8,14 +8,14 @@ source_url: https://github.com/pytest-dev/pytest
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14784
+stars: 14891
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3825
-pushed_at: "2026-11-28T13:15:09Z"
+forks: 3868
+pushed_at: "2026-12-05T15:10:24Z"
 ---
 ## What it is
 The pytest framework makes it easy to write small tests, yet scales to support complex functional testing

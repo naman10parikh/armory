@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-28T15:47:27Z"
+pushed_at: "2026-12-05T03:24:32Z"
 ---
 ## What it is
 Provides project-specific guides and instructions by selecting modules based on a project profile, enabling developers to get contextual instructions for their tech stack and architecture.

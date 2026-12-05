@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-25T10:08:01Z"
+pushed_at: "2026-11-30T04:30:30Z"
 ---
 ## What it is
 MCP server `WhatsApp (adelaidasofia)`, catalogued on PulseMCP. WhatsApp MCP with SQLCipher-encrypted storage, scrubber CI, draft-and-confirm sends, and voice transcription.

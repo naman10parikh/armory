@@ -8,13 +8,13 @@ source_url: https://github.com/agent-sh/computer-use-linux
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 959
+stars: 992
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 114
-pushed_at: "2026-11-27T12:39:00Z"
+forks: 118
+pushed_at: "2026-12-04T16:45:51Z"
 ---
 ## What it is
 Controls a real Linux desktop from any MCP host. Reads accessibility trees, takes screenshots, and drives clicks, scrolls, and keystrokes across GNOME, KDE/KWin, Hyprland, i3, and COSMIC.

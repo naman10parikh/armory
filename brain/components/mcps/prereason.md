@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-31T01:24:46Z"
+pushed_at: "2026-11-30T02:45:57Z"
 ---
 ## What it is
 MCP server `PreReason`, catalogued on PulseMCP. Delivers pre-reasoned financial market briefings with trend signals, regime classification, and cross-asset correlations.

@@ -8,11 +8,11 @@ source_url: https://github.com/saidsurucu/yargi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 4
 pushed_at: "2026-10-28T07:03:38Z"
 ---
 ## What it is

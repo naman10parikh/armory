@@ -8,12 +8,12 @@ source_url: https://github.com/arm/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 96
+stars: 98
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-11-25T18:15:40Z"
+pushed_at: "2026-12-03T20:52:36Z"
 ---
 ## What it is
 MCP server `Arm`, catalogued on PulseMCP. Code migration, optimization, and architecture guidance for Arm development

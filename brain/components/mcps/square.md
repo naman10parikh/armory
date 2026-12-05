@@ -8,13 +8,13 @@ source_url: https://github.com/square/square-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 111
+stars: 112
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
 forks: 27
-pushed_at: "2026-10-14T12:10:16Z"
+pushed_at: "2026-12-04T22:06:57Z"
 ---
 ## What it is
 MCP server `Square`, catalogued on PulseMCP. Provides a bridge between Square's complete API ecosystem and conversational interfaces, enabling comprehensive e-commerce and payment processing capabilities including payments, orders, inventory, and customer management.

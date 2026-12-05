@@ -13,9 +13,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-code-statusline, claude-hud]
 tags: [statusline, observability]
-stars: 13702
-forks: 614
-pushed_at: "2026-11-23T08:45:39Z"
+stars: 13736
+forks: 621
+pushed_at: "2026-11-30T08:45:41Z"
 ---
 ## What it is
 A community statusline, catalogued in awesome-claude-code. A highly customizable status line formatter for Claude Code CLI that displays model info, git branch, token usage, and other metrics in your terminal.

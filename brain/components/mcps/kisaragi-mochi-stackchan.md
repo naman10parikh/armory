@@ -8,12 +8,12 @@ source_url: https://github.com/kisaragi-mochi/stackchan-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 187
+stars: 192
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 68
-pushed_at: "2026-11-26T18:15:02Z"
+forks: 70
+pushed_at: "2026-12-03T18:17:40Z"
 ---
 ## What it is
 MCP server `StackChan`, catalogued on PulseMCP. Control StackChan ESP32 robot via MCP with 12 tools for head movement, photos, touch sensors, and avatar expressions.

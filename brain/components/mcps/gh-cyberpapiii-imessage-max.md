@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-09T22:10:11Z"
+pushed_at: "2026-12-01T01:30:08Z"
 ---
 ## What it is
 MCP server `iMessage Max`, catalogued on PulseMCP. Read, search, and send iMessage messages on macOS through AI assistants.

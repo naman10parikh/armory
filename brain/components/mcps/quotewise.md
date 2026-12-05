@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-24T21:28:07Z"
+pushed_at: "2026-11-28T20:30:20Z"
 ---
 ## What it is
 MCP server `Quotewise`, catalogued on PulseMCP. Semantic quote search across 600K+ quotes with attribution verification and source transparency.

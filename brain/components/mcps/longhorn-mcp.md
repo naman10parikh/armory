@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-27T04:35:49Z"
+pushed_at: "2026-12-03T04:43:26Z"
 ---
 ## What it is
 MCP server for the Longhorn distributed storage manager API, enabling full read/write management of volumes, snapshots, backups, and other resources, with optional read-only mode and stdio/HTTP transports.

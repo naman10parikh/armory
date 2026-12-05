@@ -8,11 +8,11 @@ source_url: https://github.com/hey-jian-wei/jianying-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 343
+stars: 344
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 69
+forks: 71
 pushed_at: "2025-08-22T09:55:44Z"
 ---
 ## What it is

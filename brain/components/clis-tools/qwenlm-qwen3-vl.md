@@ -8,13 +8,13 @@ source_url: https://github.com/QwenLM/Qwen3-VL
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20272
+stars: 20302
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1909
+forks: 1912
 pushed_at: "2026-01-30T04:47:30Z"
 ---
 ## What it is

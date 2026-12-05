@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-28T11:31:50Z"
+pushed_at: "2026-12-05T11:44:07Z"
 ---
 ## What it is
 MCP server `Open Eagle Eye`, catalogued on PulseMCP. Live snapshots from approximately 29,000 public cameras across 11 countries for traffic, weather, and scenic monitoring.

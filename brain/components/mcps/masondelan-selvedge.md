@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 27
+stars: 28
 forks: 1
-pushed_at: "2026-11-23T04:49:55Z"
+pushed_at: "2026-12-05T06:05:38Z"
 ---
 ## What it is
 Change tracking for AI-era codebases. AI agents call it to log structured change events (entity + diff + reasoning) before the session ends, then query history with diff, blame, history, changeset, and search. Captures the intent that would otherwise evaporate.

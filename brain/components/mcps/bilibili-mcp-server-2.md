@@ -8,12 +8,12 @@ source_url: https://github.com/Iseenope/bilibili-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 6
 pushed_at: "2026-11-20T11:19:34Z"
 ---
 ## What it is

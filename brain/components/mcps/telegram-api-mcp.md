@@ -8,13 +8,13 @@ source_url: https://github.com/timoncool/telegram-api-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 38
+stars: 39
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
-pushed_at: "2026-11-28T11:44:33Z"
+forks: 14
+pushed_at: "2026-12-05T11:57:10Z"
 ---
 ## What it is
 Ultimate MCP server for Telegram Bot API — 169 methods, full v9.6 coverage, meta-mode, rate limiting, and circuit breaker, enabling AI to control Telegram bots with natural language.

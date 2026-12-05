@@ -8,14 +8,14 @@ source_url: https://github.com/Evermemoai/evermemo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, mcps]
 forks: 0
-pushed_at: "2026-11-15T15:32:56Z"
+pushed_at: "2026-11-29T15:32:49Z"
 ---
 ## What it is
 A tiny, universal memory engine for humans and AI agents — CLI, HTTP API, MCP server, and shared memory hub in one small Go binary

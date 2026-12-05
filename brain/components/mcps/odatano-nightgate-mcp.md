@@ -8,13 +8,13 @@ source_url: https://github.com/ODATANO/NIGHTGATE-MCP
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-26T12:14:30Z"
+pushed_at: "2026-12-04T13:38:41Z"
 ---
 ## What it is
 MCP server that lets AI agents interact with NIGHTGATE, the Midnight blockchain attestation layer, to anchor documents, verify zero-knowledge predicates, manage disclosure grants, and poll async jobs.

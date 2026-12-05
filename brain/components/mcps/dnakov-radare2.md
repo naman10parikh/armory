@@ -8,11 +8,11 @@ source_url: https://github.com/radareorg/radare2-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 367
+stars: 389
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 49
+forks: 55
 pushed_at: "2026-11-26T11:21:40Z"
 ---
 ## What it is

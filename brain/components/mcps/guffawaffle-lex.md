@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-03T05:47:16Z"
+pushed_at: "2026-12-01T06:20:24Z"
 ---
 ## What it is
 MCP server `Lex`, catalogued on PulseMCP. Provides episodic memory and architectural policy enforcement for AI agents.

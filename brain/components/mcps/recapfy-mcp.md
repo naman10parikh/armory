@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-29T23:52:33Z"
+pushed_at: "2026-12-05T12:17:42Z"
 ---
 ## What it is
 Exposes Recapfy's paid endpoints as MCP tools to ask questions about YouTube videos and fetch full transcripts, with automatic USDC payment on Solana per call.

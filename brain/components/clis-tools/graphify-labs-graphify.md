@@ -8,14 +8,14 @@ source_url: https://github.com/Graphify-Labs/graphify
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 154496
+stars: 157329
 eval_score: null
 mentions: 8
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 14865
-pushed_at: "2026-11-28T04:04:49Z"
+forks: 15132
+pushed_at: "2026-12-03T21:34:32Z"
 ---
 ## What it is
 Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.

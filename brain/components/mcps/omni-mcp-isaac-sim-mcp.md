@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, art-culture]
 stars: 205
-forks: 67
+forks: 68
 pushed_at: "2026-10-13T13:03:52Z"
 ---
 ## What it is

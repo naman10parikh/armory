@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-28T07:06:26Z"
+pushed_at: "2026-11-30T00:39:54Z"
 ---
 ## What it is
 Modern quote to cash powered by AI

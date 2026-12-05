@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-11-25T06:03:29Z"
+pushed_at: "2026-12-05T00:04:07Z"
 ---
 ## What it is
 MCP server `Claude Octopus`, catalogued on PulseMCP. Spawn multiple specialized Claude Code agents as MCP servers, each independently configured.

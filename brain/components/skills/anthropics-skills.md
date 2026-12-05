@@ -8,11 +8,11 @@ source_url: https://github.com/anthropics/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 201799
-forks: 23617
+stars: 204654
+forks: 23992
 eval_score: null
 mentions: null
-pushed_at: "2026-11-16T14:22:50Z"
+pushed_at: "2026-12-04T17:29:03Z"
 verified_at: 2026-09-07
 related: []
 tags: [sentinel-feed, skills]

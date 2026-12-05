@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-28T02:04:37Z"
+pushed_at: "2026-12-04T15:06:54Z"
 ---
 ## What it is
 MCP server `Fodda`, catalogued on PulseMCP. Expert-curated knowledge graphs for retail, beauty, and sports.

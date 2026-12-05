@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-23T17:00:16Z"
+pushed_at: "2026-11-30T17:58:03Z"
 ---
 ## What it is
 MCP server `pvliesdonk Image Generation`, catalogued on PulseMCP. Multi-provider image generation supporting OpenAI, Stable Diffusion WebUI, and placeholder providers.

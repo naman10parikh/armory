@@ -8,13 +8,13 @@ source_url: https://github.com/JasonJarvan/Zhihu-Collections-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 189
+stars: 191
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 32
-pushed_at: "2026-04-25T04:23:12Z"
+pushed_at: "2026-12-02T18:11:32Z"
 ---
 ## What it is
 This MCP server enables AI agents to list, export, and search Zhihu collections, converting them to Markdown files with images.

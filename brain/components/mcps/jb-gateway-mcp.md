@@ -8,13 +8,13 @@ source_url: https://github.com/jitheshb83/jb_gateway_mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-06T21:36:13Z"
+pushed_at: "2026-11-30T20:02:16Z"
 ---
 ## What it is
 A local MCP server that acts as a secure credential-holding gateway to Google APIs (Gmail, Calendar, Drive), with deny-by-default policy enforcement so agents never see OAuth tokens.

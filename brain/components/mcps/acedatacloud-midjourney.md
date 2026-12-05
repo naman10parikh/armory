@@ -8,12 +8,12 @@ source_url: https://github.com/acedatacloud/midjourneymcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 22
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-11-24T17:56:39Z"
+forks: 2
+pushed_at: "2026-12-03T01:21:21Z"
 ---
 ## What it is
 MCP server `AceDataCloud Midjourney`, catalogued on PulseMCP. Midjourney AI image generation and editing through the AceDataCloud API platform.

@@ -8,12 +8,12 @@ source_url: https://github.com/revolist/revogrid
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3467
+stars: 3473
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 214
-pushed_at: "2026-11-27T19:28:23Z"
+pushed_at: "2026-12-04T16:41:55Z"
 ---
 ## What it is
 MCP server `RevoGrid`, catalogued on PulseMCP. High-performance virtual grid component library with AI assistant integration.

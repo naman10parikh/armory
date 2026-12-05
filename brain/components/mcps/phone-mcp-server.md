@@ -8,13 +8,13 @@ source_url: https://github.com/Ctrl-Creeper/phone-mcp-server
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T11:10:03Z"
+pushed_at: "2026-12-05T12:02:13Z"
 ---
 ## What it is
 Enables AI agents to control Android phones via MCP and HTTP. Supports screen capture, taps, swipes, text input, and app management.

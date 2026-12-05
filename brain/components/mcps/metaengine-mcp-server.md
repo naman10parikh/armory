@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-26T19:51:02Z"
+pushed_at: "2026-12-01T11:27:50Z"
 ---
 ## What it is
 Enables agents to generate typed client code from OpenAPI, GraphQL, Protobuf, and SQL specs using MetaEngine's code-generation platform.

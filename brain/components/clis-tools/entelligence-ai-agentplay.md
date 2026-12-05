@@ -8,13 +8,13 @@ source_url: https://github.com/Entelligence-AI/agentplay
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 376
+stars: 379
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 48
+forks: 50
 pushed_at: "2026-11-11T21:06:04Z"
 ---
 ## What it is

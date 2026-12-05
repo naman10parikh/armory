@@ -8,12 +8,12 @@ source_url: https://github.com/hect0x7/jmcomic-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 138
+stars: 144
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-11-17T11:18:35Z"
+pushed_at: "2026-12-03T10:08:19Z"
 ---
 ## What it is
 MCP server `JMComic`, catalogued on PulseMCP. Integrates with JMComic platforms for manga searching, downloading, and collection management with batch operations and PDF generation.

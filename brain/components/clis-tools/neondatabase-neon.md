@@ -8,13 +8,13 @@ source_url: https://github.com/neondatabase/neon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23421
+stars: 23466
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1153
+forks: 1157
 pushed_at: "2026-08-31T11:03:14Z"
 ---
 ## What it is

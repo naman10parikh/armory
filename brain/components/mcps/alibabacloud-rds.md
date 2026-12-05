@@ -8,11 +8,11 @@ source_url: https://github.com/aliyun/alibabacloud-rds-openapi-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 54
+stars: 55
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
+forks: 21
 pushed_at: "2026-10-23T01:12:03Z"
 ---
 ## What it is

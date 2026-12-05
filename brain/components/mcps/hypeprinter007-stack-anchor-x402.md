@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-17T20:22:16Z"
+pushed_at: "2026-12-03T17:57:02Z"
 ---
 ## What it is
 MCP server `Anchor X402`, catalogued on PulseMCP. MCP server exposing nine blockchain services — including hash anchoring, wallet screening, and token price lookup — via pay-per-call USDC micropayments.

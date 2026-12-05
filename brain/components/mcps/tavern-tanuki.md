@@ -8,13 +8,13 @@ source_url: https://github.com/fannnnnnn5822/tavern-tanuki
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 39
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-09-16T20:07:32Z"
+forks: 5
+pushed_at: "2026-12-02T06:54:54Z"
 ---
 ## What it is
 MCP server for managing and playing a running SillyTavern instance, enabling AI coding assistants to read/write character cards, worldbooks, and chats, and to interact as a player via the full generation pipeline.

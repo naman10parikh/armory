@@ -8,14 +8,14 @@ source_url: https://github.com/excalidraw/excalidraw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 136449
+stars: 136937
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 16344
-pushed_at: "2026-11-28T14:39:37Z"
+forks: 16491
+pushed_at: "2026-12-05T14:26:24Z"
 ---
 ## What it is
 Virtual whiteboard for sketching hand-drawn like diagrams

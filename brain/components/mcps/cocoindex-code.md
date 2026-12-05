@@ -8,12 +8,12 @@ source_url: https://github.com/cocoindex-io/cocoindex-code
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2999
+stars: 3007
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 257
+forks: 256
 pushed_at: "2026-11-25T17:41:41Z"
 ---
 ## What it is

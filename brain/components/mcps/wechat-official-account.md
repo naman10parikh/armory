@@ -8,11 +8,11 @@ source_url: https://github.com/xwang152-jack/wechat-official-account-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 68
+stars: 70
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 27
 pushed_at: "2026-11-28T14:27:46Z"
 ---
 ## What it is

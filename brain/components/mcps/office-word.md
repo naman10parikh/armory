@@ -8,7 +8,7 @@ source_url: https://github.com/gongrzhe/office-word-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2114
+stars: 2113
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

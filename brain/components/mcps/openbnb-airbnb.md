@@ -8,11 +8,11 @@ source_url: https://github.com/openbnb-org/mcp-server-airbnb
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 568
+stars: 571
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 135
+forks: 137
 pushed_at: "2026-08-06T05:21:57Z"
 ---
 ## What it is

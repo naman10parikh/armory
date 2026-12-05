@@ -9,13 +9,13 @@ source_url: https://github.com/microsandbox/microsandbox
 license: Apache-2.0
 cli_compat: [claude, codex]
 maturity: beta
-stars: 9251
+stars: 9326
 eval_score: null
 verified_at: 2026-05-26
 related: [e2b-sandbox, claude-managed-agents-selfhost]
 tags: [sandbox, self-hosted, libkrun, microvm, oss]
-forks: 537
-pushed_at: "2026-11-27T23:31:46Z"
+forks: 552
+pushed_at: "2026-12-05T09:05:01Z"
 ---
 
 ## What it is

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, search-data-extraction]
 stars: 62
 forks: 10
-pushed_at: "2026-09-27T03:23:44Z"
+pushed_at: "2026-12-04T01:53:45Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server that enables Claude Desktop to check domain availability across 50+ TLDs. Features DNS/WHOIS verification, bulk checking, and smart suggestions. Zero-clone installation via uvx.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 21
-pushed_at: "2026-09-15T23:38:17Z"
+pushed_at: "2026-12-04T10:18:32Z"
 ---
 ## What it is
 MCP server `Binance`, catalogued on PulseMCP. Integrates with Binance cryptocurrency exchange to provide real-time market data, account management, trading operations, and transaction history through 17 specialized tools for automated trading workflows, portfolio monitoring, and financial analysis.

@@ -13,9 +13,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [workflow, guide]
-stars: 309
-forks: 200
-pushed_at: "2026-11-03T00:45:47Z"
+stars: 308
+forks: 218
+pushed_at: "2026-12-03T07:49:35Z"
 ---
 ## What it is
 A community workflow/command, catalogued in awesome-claude-code. Well-crafted, wide selection of Claude Code hooks, slash commands, subagent files, and more, covering a range of specialized tasks and workflows. Better resources than your average "Claude-template-for-everything" site.

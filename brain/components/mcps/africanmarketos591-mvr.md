@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-20T21:21:15Z"
+pushed_at: "2026-12-02T23:06:47Z"
 ---
 ## What it is
 MCP server `MVR API`, catalogued on PulseMCP. Minimum Viable Relationships API — relational-readiness tools for high-context market decisions in African and emerging markets.

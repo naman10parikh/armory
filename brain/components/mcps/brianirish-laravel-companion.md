@@ -8,12 +8,12 @@ source_url: https://github.com/brianirish/laravel-mcp-companion
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39
+stars: 38
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-28T07:52:28Z"
+pushed_at: "2026-12-05T07:48:04Z"
 ---
 ## What it is
 MCP server `Laravel Companion`, catalogued on PulseMCP. Integrates with Laravel documentation and package ecosystem to provide intelligent search across multiple framework versions, external service docs, and curated package recommendations based on use case descriptions.

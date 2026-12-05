@@ -8,13 +8,13 @@ source_url: https://github.com/bobby060/anylist-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 36
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 36
-pushed_at: "2026-11-28T15:40:22Z"
+forks: 37
+pushed_at: "2026-11-29T19:56:33Z"
 ---
 ## What it is
 MCP server that integrates with AnyList for managing shopping lists, recipes, and meal planning via natural language.

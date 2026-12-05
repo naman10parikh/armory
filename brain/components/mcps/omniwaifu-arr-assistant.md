@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-26T21:24:28Z"
+pushed_at: "2026-12-03T21:31:24Z"
 ---
 ## What it is
 MCP server `Arr Assistant (Radarr/Sonarr)`, catalogued on PulseMCP. Integrates with Radarr and Sonarr media management systems to search movies and TV shows, add content with automatic root folder detection, and monitor server connectivity for streamlined home media automation.

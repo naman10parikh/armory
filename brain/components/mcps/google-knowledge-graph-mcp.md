@@ -8,13 +8,13 @@ source_url: https://github.com/houtini-ai/google-knowledge-graph-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-28T07:33:14Z"
+pushed_at: "2026-12-05T07:32:25Z"
 ---
 ## What it is
 Enables searching Google's Knowledge Graph for real-world entities via two tools: search by query or lookup by Machine ID, returning structured data including entity types, descriptions, and URLs.

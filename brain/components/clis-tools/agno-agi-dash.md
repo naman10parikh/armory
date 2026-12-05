@@ -8,13 +8,13 @@ source_url: https://github.com/agno-agi/dash
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2279
+stars: 2278
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 256
+forks: 255
 pushed_at: "2026-07-10T10:21:52Z"
 ---
 ## What it is

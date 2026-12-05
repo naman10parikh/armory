@@ -8,12 +8,12 @@ source_url: https://github.com/upstash/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 61
+stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-11-20T07:01:10Z"
+pushed_at: "2026-12-04T08:36:05Z"
 ---
 ## What it is
 MCP server `Upstash`, catalogued on PulseMCP. Integrates with Upstash's Developer APIs to enable natural language management of Redis databases.

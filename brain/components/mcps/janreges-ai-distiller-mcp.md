@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 176
 forks: 22
-pushed_at: "2026-11-16T21:52:56Z"
+pushed_at: "2026-12-01T11:29:22Z"
 ---
 ## What it is
 Extracts essential code structure from large codebases into AI-digestible format, helping AI agents write code that correctly uses existing APIs on the first attempt.

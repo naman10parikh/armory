@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-23T14:23:18Z"
+pushed_at: "2026-12-02T16:44:52Z"
 ---
 ## What it is
 MCP server `CtxLint`, catalogued on PulseMCP. Lints AI agent context files (CLAUDE.md, AGENTS.md, etc.) against your actual codebase to catch broken paths, outdated commands, and contradictions.

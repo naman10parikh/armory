@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-26T04:11:03Z"
+pushed_at: "2026-12-01T00:11:50Z"
 ---
 ## What it is
 Enables AI models to access Swiss weather and climate data from MeteoSwiss, including current observations, forecasts, and warnings.

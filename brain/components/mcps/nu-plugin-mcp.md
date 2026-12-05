@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-03T11:30:24Z"
+pushed_at: "2026-12-01T22:33:15Z"
 ---
 ## What it is
 Runs MCP servers whose tools are ordinary Nushell closures, supporting stdio and Streamable HTTP.

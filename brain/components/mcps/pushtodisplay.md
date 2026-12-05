@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-08T07:53:00Z"
+pushed_at: "2026-12-03T09:11:25Z"
 ---
 ## What it is
 Send structured content to selected boards on iOS and android devices via MCP server, route updates to specific panels, and render in real time with display-focused multi-panel layouts.

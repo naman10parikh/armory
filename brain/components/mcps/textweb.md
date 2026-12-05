@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 13
-pushed_at: "2026-11-18T13:09:46Z"
+pushed_at: "2026-12-03T23:34:33Z"
 ---
 ## What it is
 Renders web pages as structured text grids for AI agents to browse and interact with, preserving spatial layout without screenshots.

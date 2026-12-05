@@ -8,13 +8,13 @@ source_url: https://github.com/doitintl/doit-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-11-27T11:26:39Z"
+forks: 6
+pushed_at: "2026-12-04T15:56:17Z"
 ---
 ## What it is
 Provides LLMs with access to the DoiT API for managing cloud resources, analyzing costs, and handling support tickets via natural language.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-23T00:09:45Z"
+pushed_at: "2026-11-30T00:09:13Z"
 ---
 ## What it is
 Enables AI agents to query yamory vulnerability management for vulnerability detection, risk assessment, and remediation guidance.

@@ -8,12 +8,12 @@ source_url: https://github.com/a4webdev/tiacommander-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 70
+stars: 73
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
+forks: 11
 pushed_at: "2026-11-20T11:46:13Z"
 ---
 ## What it is

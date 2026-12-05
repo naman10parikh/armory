@@ -13,7 +13,7 @@ related: []
 tags: [mcp, search-data-extraction]
 stars: 5
 forks: 0
-pushed_at: "2026-07-17T14:31:47Z"
+pushed_at: "2026-12-04T09:00:08Z"
 ---
 ## What it is
 MCP server for ScraperAPI web scraping with JavaScript rendering, geotargeting, premium proxies, and auto-parsing support.

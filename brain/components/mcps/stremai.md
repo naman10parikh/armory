@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T01:36:20Z"
+pushed_at: "2026-11-30T14:21:50Z"
 ---
 ## What it is
 Shared memory layer for AI coding agents to store and recall learned information across sessions and tools.

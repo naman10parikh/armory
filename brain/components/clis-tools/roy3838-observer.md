@@ -8,14 +8,14 @@ source_url: https://github.com/Roy3838/Observer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1818
+stars: 1823
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 160
-pushed_at: "2026-11-27T17:57:17Z"
+pushed_at: "2026-12-03T22:23:11Z"
 ---
 ## What it is
 Why observe computer if computer can observe for you

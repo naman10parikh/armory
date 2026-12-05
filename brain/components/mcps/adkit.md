@@ -8,12 +8,12 @@ source_url: https://github.com/adkit/adkit-plugin
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-11-16T03:20:53Z"
+pushed_at: "2026-12-04T21:28:02Z"
 ---
 ## What it is
 MCP server `Adkit Ads`, catalogued on PulseMCP. Run ad campaigns and browse ad libraries on Meta, Google, and TikTok via AI agents with a draft-first safety layer.

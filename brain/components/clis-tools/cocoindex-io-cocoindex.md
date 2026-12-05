@@ -8,14 +8,14 @@ source_url: https://github.com/cocoindex-io/cocoindex
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11943
+stars: 11993
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 935
-pushed_at: "2026-11-27T21:57:13Z"
+forks: 939
+pushed_at: "2026-12-05T09:00:50Z"
 ---
 ## What it is
 Incremental engine for long horizon agents 🌟 Star if you like it!

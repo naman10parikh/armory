@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-28T15:35:39Z"
+pushed_at: "2026-12-05T15:12:49Z"
 ---
 ## What it is
 MCP server `Anneal Memory`, catalogued on PulseMCP. Two-layer memory for AI agents with immune-system-inspired expiry. Zero dependencies.

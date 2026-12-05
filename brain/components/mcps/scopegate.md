@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-23T11:03:06Z"
+pushed_at: "2026-12-02T13:42:27Z"
 ---
 ## What it is
 MCP server `ScopeGate`, catalogued on PulseMCP. Granular permission gateway for MCP agents with per-agent scopes for Google Drive, Gmail, and Calendar.

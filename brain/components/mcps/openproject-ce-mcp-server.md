@@ -8,13 +8,13 @@ source_url: https://github.com/kar-thik/openproject-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-25T00:02:13Z"
+pushed_at: "2026-12-01T14:26:59Z"
 ---
 ## What it is
 Open source MCP server for open project aimed at community edition users

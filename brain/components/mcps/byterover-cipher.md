@@ -8,11 +8,11 @@ source_url: https://github.com/campfirein/byterover-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4944
+stars: 4942
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 455
+forks: 452
 pushed_at: "2026-06-25T17:00:57Z"
 ---
 ## What it is

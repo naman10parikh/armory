@@ -8,11 +8,11 @@ source_url: https://github.com/mcp-servers-for-revit/mcp-servers-for-revit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 470
+stars: 484
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 185
+forks: 186
 pushed_at: "2026-04-05T06:47:22Z"
 ---
 ## What it is

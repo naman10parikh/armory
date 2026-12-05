@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, frameworks]
-stars: 19966
-forks: 8641
-pushed_at: "2026-11-27T19:57:47Z"
+stars: 19921
+forks: 8610
+pushed_at: "2026-12-05T16:11:24Z"
 ---
 ## What it is
 MCP server that exposes RocketRide AI pipelines as tools for Claude, Cursor, and Windsurf. Self-hosted, open-source pipeline tool with multi-LLM support.

@@ -8,13 +8,13 @@ source_url: https://github.com/nickschuetz/o3de-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-10-09T14:51:19Z"
+forks: 6
+pushed_at: "2026-12-02T18:14:41Z"
 ---
 ## What it is
 Automate Open 3D Engine (O3DE) with AI — an MCP server for editor control, project & build management.

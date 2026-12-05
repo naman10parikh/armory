@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, workplace-productivity]
-stars: 13
+stars: 14
 forks: 11
-pushed_at: "2026-11-17T23:54:34Z"
+pushed_at: "2026-12-01T08:58:49Z"
 ---
 ## What it is
 Google Workspace MCP server exposing 23 curated tools for Drive, Sheets, Calendar, Docs, and Gmail via the gws CLI.

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 3
 forks: 2
-pushed_at: "2026-09-01T18:29:42Z"
+pushed_at: "2026-12-01T22:25:02Z"
 ---
 ## What it is
 Russian state registries EGRUL (legal entities) and EGRIP (individual entrepreneurs), built on official Federal Tax Service open-data dumps. Self-hosted via local SQLite, no API key required.

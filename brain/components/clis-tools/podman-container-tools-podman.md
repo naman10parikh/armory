@@ -8,14 +8,14 @@ source_url: https://github.com/podman-container-tools/podman
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 33416
+stars: 33465
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3490
-pushed_at: "2026-11-28T03:47:59Z"
+forks: 3500
+pushed_at: "2026-12-05T03:51:09Z"
 ---
 ## What it is
 Podman: A tool for managing OCI containers and pods.

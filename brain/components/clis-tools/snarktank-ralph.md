@@ -8,13 +8,13 @@ source_url: https://github.com/snarktank/ralph
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 22357
+stars: 22405
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2121
+forks: 2123
 pushed_at: "2026-02-02T01:46:21Z"
 ---
 ## What it is

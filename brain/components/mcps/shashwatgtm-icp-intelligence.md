@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-26T18:46:18Z"
+pushed_at: "2026-12-04T16:37:57Z"
 ---
 ## What it is
 MCP server `ICP Intelligence`, catalogued on PulseMCP. Provides deep Ideal Customer Profile analysis with pattern detection, scoring models, gap analysis, and market sizing for B2B targeting.

@@ -1,0 +1,7 @@
+{
+  "name": "tapwatermap",
+  "description": "Query US tap-water quality from the EPA's own SDWIS records: the water systems serving a city, contaminants and violations on record (with dates and whether the EPA classifies them as health-based), compare cities, and explain contaminants. Public, no-auth, read-only — ~19,000 cities across all 50 s",
+  "source_repo": "",
+  "source_url": "https://tapwatermap.com",
+  "install": "# git clone --depth 1 https://tapwatermap.com\n# See source for mcpServers config block"
+}

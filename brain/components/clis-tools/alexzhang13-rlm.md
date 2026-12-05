@@ -8,13 +8,13 @@ source_url: https://github.com/alexzhang13/rlm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5783
+stars: 5799
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 920
+forks: 919
 pushed_at: "2026-11-26T00:17:48Z"
 ---
 ## What it is

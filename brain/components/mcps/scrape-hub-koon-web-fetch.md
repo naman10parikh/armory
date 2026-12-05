@@ -8,12 +8,12 @@ source_url: https://github.com/scrape-hub/koon-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-11-11T19:15:34Z"
+forks: 5
+pushed_at: "2026-12-01T12:40:02Z"
 ---
 ## What it is
 MCP server `Koon Web Fetch`, catalogued on PulseMCP. Browser-impersonating web fetch that bypasses bot detection using Rust and BoringSSL.
