@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-11-30T12:27:20Z"
+pushed_at: "2026-12-07T12:26:46Z"
 ---
 ## What it is
 MCP server `Outlook Assistant`, catalogued on PulseMCP. Microsoft Outlook integration with 20+ tools for email, calendar, contacts, and mailbox management via Graph API.

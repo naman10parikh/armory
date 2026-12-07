@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:22:33Z"
+pushed_at: "2026-12-07T02:18:23Z"
 ---
 ## What it is
 MCP server `Fishkeeper AI`, catalogued on PulseMCP. Tools for managing aquarium fish care, water parameters, and feeding schedules.

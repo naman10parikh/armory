@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T21:04:35Z"
+pushed_at: "2026-12-05T21:02:44Z"
 ---
 ## What it is
 Enables deployment of a remote MCP server on Cloudflare Workers without authentication, allowing connection to AI Playground or Claude Desktop.

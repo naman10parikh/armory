@@ -8,11 +8,11 @@ source_url: https://github.com/neka-nat/freecad-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3543
+stars: 3635
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 406
+forks: 425
 pushed_at: "2026-11-29T15:53:59Z"
 ---
 ## What it is

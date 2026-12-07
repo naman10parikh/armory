@@ -8,13 +8,13 @@ source_url: https://github.com/google-deepmind/alphafold
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14961
+stars: 14974
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2962
+forks: 2966
 pushed_at: "2026-04-22T17:58:21Z"
 ---
 ## What it is

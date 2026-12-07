@@ -8,12 +8,12 @@ source_url: https://github.com/digital-go-jp/jgrants-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 51
+stars: 53
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 26
+forks: 27
 pushed_at: "2026-04-06T07:42:12Z"
 ---
 ## What it is

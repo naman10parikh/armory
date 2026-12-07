@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
 forks: 2
-pushed_at: "2026-11-30T15:01:52Z"
+pushed_at: "2026-12-07T15:02:11Z"
 ---
 ## What it is
 Personal blog built with A2A capabilities

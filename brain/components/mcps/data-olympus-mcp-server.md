@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-11-30T16:37:05Z"
+pushed_at: "2026-12-07T20:11:51Z"
 ---
 ## What it is
 Provides a single-writer MCP server for a governance-grade knowledge base of markdown documents with version control and query capabilities.

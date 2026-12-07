@@ -8,13 +8,13 @@ source_url: https://github.com/AndekQR/fitatu-mcp-unofficial
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
-pushed_at: "2026-11-11T18:11:25Z"
+forks: 11
+pushed_at: "2026-12-06T08:22:26Z"
 ---
 ## What it is
 Unofficial MCP server that exposes Fitatu account operations as tools for inspecting and updating your meal plan.

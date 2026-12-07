@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-11-29T12:36:51Z"
+pushed_at: "2026-12-04T22:04:28Z"
 ---
 ## What it is
 MCP server `Norman Finance`, catalogued on PulseMCP. Enables interaction with the Norman Finance API, offering access to accounting, invoices, companies, clients, taxes, and more.

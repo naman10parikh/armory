@@ -8,11 +8,11 @@ source_url: https://github.com/f2c-ai/f2c-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 413
+stars: 414
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 45
+forks: 46
 pushed_at: "2025-11-27T03:13:33Z"
 ---
 ## What it is

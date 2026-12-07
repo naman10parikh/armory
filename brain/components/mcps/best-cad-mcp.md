@@ -8,12 +8,12 @@ source_url: https://github.com/LokmenoWer/best-cad-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 56
+stars: 75
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
+forks: 14
 pushed_at: "2026-11-18T10:42:48Z"
 ---
 ## What it is

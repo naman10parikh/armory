@@ -8,12 +8,12 @@ source_url: https://github.com/resend/resend-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 588
+stars: 589
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 95
-pushed_at: "2026-11-30T13:56:03Z"
+pushed_at: "2026-12-07T17:03:46Z"
 ---
 ## What it is
 MCP server `Resend Email`, catalogued on PulseMCP. Integrates with the Resend API to enable sending plain text emails with scheduling options and configurable reply-to addresses through command-line or environment variable configuration.

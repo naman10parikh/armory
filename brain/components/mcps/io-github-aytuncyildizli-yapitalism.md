@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-15T17:13:28Z"
+pushed_at: "2026-12-02T09:23:45Z"
 ---
 ## What it is
 Local MCP server enabling voice-controlled terminal coding agents with verified action receipts, distinguishing proven acceptance from unconfirmed writes.

@@ -8,12 +8,12 @@ source_url: https://github.com/burtthecoder/mcp-maigret
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 276
+stars: 280
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 41
-pushed_at: "2026-11-23T17:45:23Z"
+pushed_at: "2026-12-06T16:09:38Z"
 ---
 ## What it is
 MCP server `Maigret OSINT`, catalogued on PulseMCP. OSINT Maigret integration to gather user info across social networks.

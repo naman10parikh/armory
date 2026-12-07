@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [ccometixline-claude-code-statusline, claudia-statusline]
 tags: [claude-code, status-lines]
-stars: 1184
-forks: 85
-pushed_at: "2026-11-29T09:51:38Z"
+stars: 1185
+forks: 83
+pushed_at: "2026-12-06T09:54:32Z"
 ---
 ## What it is
 A vim-style powerline statusline for Claude Code with real-time usage tracking, git integration, custom themes, and more

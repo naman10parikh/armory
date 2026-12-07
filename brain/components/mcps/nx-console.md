@@ -12,8 +12,8 @@ stars: 1416
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 246
-pushed_at: "2026-11-30T12:13:16Z"
+forks: 245
+pushed_at: "2026-12-07T19:05:46Z"
 ---
 ## What it is
 MCP server `Nx Console`, catalogued on PulseMCP. Exposes monorepo workspace architecture, generators, tasks, and documentation to language models

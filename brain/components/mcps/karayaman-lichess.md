@@ -8,12 +8,12 @@ source_url: https://github.com/karayaman/lichess-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-11-01T01:56:19Z"
+pushed_at: "2026-12-06T05:41:46Z"
 ---
 ## What it is
 MCP server `Lichess`, catalogued on PulseMCP. Integrates with the Lichess chess platform to enable natural language-driven gameplay, analysis, and tournament participation through its API.

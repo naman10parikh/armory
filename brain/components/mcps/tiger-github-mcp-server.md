@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-24T15:07:10Z"
+pushed_at: "2026-12-04T14:19:39Z"
 ---
 ## What it is
 Enables LLMs to interact with GitHub via the Model Context Protocol, providing tools for repository management and other GitHub operations.

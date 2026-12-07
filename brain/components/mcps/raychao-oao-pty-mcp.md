@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, command-line]
-stars: 20
+stars: 21
 forks: 2
 pushed_at: "2026-10-22T03:34:24Z"
 ---

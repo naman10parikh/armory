@@ -13,7 +13,7 @@ related: []
 tags: [mcp, search-data-extraction]
 stars: 8
 forks: 0
-pushed_at: "2026-11-02T08:34:58Z"
+pushed_at: "2026-12-02T09:17:56Z"
 ---
 ## What it is
 What LLMs cite, for agents. Check which URLs Perplexity, Claude, ChatGPT, Gemini, Bing, and Google AI Overviews cite for any query. Self-hosted, BYO API key. Install via `npx @automatelab/citation-intelligence`.

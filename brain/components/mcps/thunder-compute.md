@@ -8,12 +8,12 @@ source_url: https://github.com/thunder-compute/thunder-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-11-05T06:01:48Z"
+pushed_at: "2026-12-03T04:40:41Z"
 ---
 ## What it is
 MCP server `Thunder Compute`, catalogued on PulseMCP. GPU cloud platform — create, manage, and monitor instances, snapshots, SSH keys, and billing.

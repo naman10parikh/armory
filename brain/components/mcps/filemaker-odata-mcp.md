@@ -8,13 +8,13 @@ source_url: https://github.com/fsans/FMS-ODATA-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-11-24T16:26:19Z"
+pushed_at: "2026-12-06T12:10:56Z"
 ---
 ## What it is
 MCP server for FileMaker Server OData 4.01 API integration, enabling AI assistants to discover databases, perform CRUD operations, and manage connections.

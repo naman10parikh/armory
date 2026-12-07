@@ -12,8 +12,8 @@ stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-11-25T18:06:15Z"
+forks: 12
+pushed_at: "2026-12-03T18:31:39Z"
 ---
 ## What it is
 MCP server `Cisco Support APIs`, catalogued on PulseMCP. Integrates with Cisco's Support APIs to search bug databases, retrieve case information, and access product lifecycle data with OAuth2 authentication and rate limiting for technical support workflows and incident investigation.

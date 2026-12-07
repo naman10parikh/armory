@@ -8,13 +8,13 @@ source_url: https://github.com/perfectra1n/triliumnext-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 71
+stars: 72
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 10
-pushed_at: "2026-11-29T16:29:26Z"
+pushed_at: "2026-12-07T15:46:20Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server for interacting with TriliumNext via its ETAPI. Enables LLMs to create, read, update, and organize notes, including embedding images and files directly into note content.

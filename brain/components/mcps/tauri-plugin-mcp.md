@@ -8,13 +8,13 @@ source_url: https://github.com/P3GLEG/tauri-plugin-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 116
+stars: 117
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 35
-pushed_at: "2026-10-14T01:03:43Z"
+pushed_at: "2026-12-01T21:50:05Z"
 ---
 ## What it is
 An MCP server that allows AI agents to interact with and debug Tauri applications through screenshots, DOM access, input simulation, and more.

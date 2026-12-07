@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, workflows-knowledge-guides]
-stars: 81113
-forks: 12929
+stars: 81401
+forks: 12965
 pushed_at: "2026-11-15T13:41:46Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/mharnett/mcp-reddit-ads
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-26T07:42:00Z"
+pushed_at: "2026-12-06T19:06:33Z"
 ---
 ## What it is
 MCP server for Reddit Ads API v3 enabling campaign management, ad creation, performance reporting, and audience targeting through Claude.

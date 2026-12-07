@@ -8,13 +8,13 @@ source_url: https://github.com/tikoci/rosetta
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 58
+stars: 59
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-29T00:54:11Z"
+pushed_at: "2026-12-02T19:58:02Z"
 ---
 ## What it is
 MCP server that provides AI assistants with searchable access to MikroTik RouterOS documentation, including command reference, hardware specs, and video transcripts via SQLite FTS5 retrieval.

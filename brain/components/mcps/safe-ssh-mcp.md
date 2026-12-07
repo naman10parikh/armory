@@ -8,13 +8,13 @@ source_url: https://github.com/Areso/safe-ssh-mcp
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-28T21:54:13Z"
+pushed_at: "2026-12-02T23:38:38Z"
 ---
 ## What it is
 A secure SSH MCP server that enables execution of read-only diagnostic commands over SSH, preventing modifications to remote systems.

@@ -8,11 +8,11 @@ source_url: https://github.com/microsoftdocs/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2023
+stars: 2034
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 295
+forks: 297
 pushed_at: "2026-11-13T13:11:55Z"
 ---
 ## What it is

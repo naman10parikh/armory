@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-06-12T01:49:10Z"
+pushed_at: "2026-12-06T13:32:41Z"
 ---
 ## What it is
 MCP server `MultiMail`, catalogued on PulseMCP. Email capabilities for AI agents with markdown-native messaging, threaded conversations, attachments, and human oversight controls.

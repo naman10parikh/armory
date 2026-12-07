@@ -8,12 +8,12 @@ source_url: https://github.com/kitao/pyxel-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 32
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-11-20T03:06:06Z"
+forks: 4
+pushed_at: "2026-12-06T08:59:37Z"
 ---
 ## What it is
 MCP server `Pyxel`, catalogued on PulseMCP. Enables AI-assisted retro game development with Pyxel engine through script execution, screenshot capture, sprite inspection, and audio analysis.

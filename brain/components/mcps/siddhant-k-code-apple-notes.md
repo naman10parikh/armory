@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-09-10T01:01:32Z"
+pushed_at: "2026-12-03T16:41:07Z"
 ---
 ## What it is
 MCP server `Apple Notes`, catalogued on PulseMCP. Bridges AI systems with macOS Notes application through AppleScript automation, enabling note creation, search, and content retrieval without switching context.

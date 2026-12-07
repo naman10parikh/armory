@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T06:49:50Z"
+pushed_at: "2026-12-03T14:06:54Z"
 ---
 ## What it is
 Generates structured project memory and exposes MCP tools for AI coding agents to query topology, read relevant files, and log changes in a repository.

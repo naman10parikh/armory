@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-13T04:31:12Z"
+pushed_at: "2026-12-07T04:07:06Z"
 ---
 ## What it is
 MCP server `Feishu`, catalogued on PulseMCP. Reads Feishu (Lark) documents, spreadsheets, and bitables with OAuth2 user token authentication and automatic refresh.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:11:35Z"
+pushed_at: "2026-12-07T02:18:32Z"
 ---
 ## What it is
 MCP server `Citation Finder AI`, catalogued on PulseMCP. Tools for finding and formatting academic citations and bibliographic references.

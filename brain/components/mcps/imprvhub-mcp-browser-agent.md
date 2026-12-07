@@ -13,7 +13,7 @@ related: []
 tags: [mcp, browser-automation]
 stars: 43
 forks: 15
-pushed_at: "2026-10-21T13:06:10Z"
+pushed_at: "2026-12-04T01:55:32Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) integration that provides Claude Desktop with autonomous browser automation capabilities.

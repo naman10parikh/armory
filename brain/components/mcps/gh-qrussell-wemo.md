@@ -8,12 +8,12 @@ source_url: https://github.com/qrussell/wemo-ops-center
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 58
+stars: 59
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-11-27T05:31:13Z"
+forks: 7
+pushed_at: "2026-12-07T05:44:48Z"
 ---
 ## What it is
 MCP server `WeMo Smart Home`, catalogued on PulseMCP. Control WeMo smart home devices — discover, toggle, adjust brightness, and manage HomeKit codes.

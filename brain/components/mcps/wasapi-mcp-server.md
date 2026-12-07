@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-08T20:22:40Z"
+pushed_at: "2026-12-02T03:44:03Z"
 ---
 ## What it is
 Enables managing WhatsApp Business accounts through natural language, including sending messages, managing contacts, and querying conversations.

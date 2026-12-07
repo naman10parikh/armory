@@ -8,13 +8,13 @@ source_url: https://github.com/IvanBBaev/servicenow-mcp-ai
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-27T22:24:49Z"
+pushed_at: "2026-12-04T22:24:51Z"
 ---
 ## What it is
 An MCP server that enables running commands against a ServiceNow instance via its REST APIs, including Table, Aggregate, Attachment, Import Set, Batch, CMDB, Service Catalog, Change Management, and Knowledge APIs.

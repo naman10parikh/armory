@@ -8,11 +8,11 @@ source_url: https://github.com/hileamlakb/python-runtime-interpreter-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
+forks: 20
 pushed_at: "2025-10-15T20:03:09Z"
 ---
 ## What it is

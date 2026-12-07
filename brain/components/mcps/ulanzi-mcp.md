@@ -8,13 +8,13 @@ source_url: https://github.com/Jelloeater/ulanzi-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-13T05:51:19Z"
+pushed_at: "2026-12-01T17:44:51Z"
 ---
 ## What it is
 MCP server and CLI for controlling Ulanzi TC001 Smart Pixel Clock via AWTRIX3 HTTP API. Enables power, brightness, notifications, and more from AI assistants.

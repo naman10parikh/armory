@@ -8,11 +8,11 @@ source_url: https://github.com/sh6drack/zen-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 7
 pushed_at: "2026-05-16T09:45:26Z"
 ---
 ## What it is

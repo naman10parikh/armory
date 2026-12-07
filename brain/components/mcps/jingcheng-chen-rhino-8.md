@@ -8,12 +8,12 @@ source_url: https://github.com/jingcheng-chen/rhinomcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1259
+stars: 1272
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 112
-pushed_at: "2026-11-19T20:15:26Z"
+forks: 114
+pushed_at: "2026-12-07T12:23:38Z"
 ---
 ## What it is
 MCP server `Rhino 8`, catalogued on PulseMCP. Enables direct control of Rhino 8's 3D modeling environment through a C# SDK-based server that exposes modeling operations for design workflow automation and conversational interfaces.

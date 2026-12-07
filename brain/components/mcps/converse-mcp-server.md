@@ -8,13 +8,13 @@ source_url: https://github.com/FallDownTheSystem/converse
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-30T02:04:40Z"
+forks: 2
+pushed_at: "2026-12-07T02:06:24Z"
 ---
 ## What it is
 Enables Claude to chat with various AI models and obtain multi-model consensus for complex decisions.

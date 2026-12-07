@@ -8,12 +8,12 @@ source_url: https://github.com/makeplane/plane-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 376
+stars: 381
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 218
-pushed_at: "2026-11-30T08:54:33Z"
+forks: 225
+pushed_at: "2026-12-03T15:51:26Z"
 ---
 ## What it is
 MCP server `Plane Project Management`, catalogued on PulseMCP. Integrates with Plane's project management APIs to enable creation and management of projects, issues, cycles, modules, and work logs through over 30 specialized tools for automating workflow tasks.

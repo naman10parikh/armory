@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 80
-pushed_at: "2026-11-24T21:30:57Z"
+pushed_at: "2026-12-03T19:16:14Z"
 ---
 ## What it is
 MCP server `Azure API Management Gateway with Entra ID Authentication`, catalogued on PulseMCP. Secures remote AI servers using Azure API Management as a gateway with Microsoft Entra ID authentication, enabling enterprise-grade access control for organizations leveraging existing Azure identity services.

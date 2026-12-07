@@ -8,7 +8,7 @@ source_url: https://github.com/mrpulor-gh/nuphus-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 337
+stars: 339
 eval_score: null
 verified_at: 2026-05-27
 related: []

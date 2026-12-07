@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, product-management]
-stars: 23
+stars: 25
 forks: 12
 pushed_at: "2026-11-26T04:32:51Z"
 ---

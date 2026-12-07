@@ -8,12 +8,12 @@ source_url: https://github.com/1mcp-app/agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 541
+stars: 544
 verified_at: 2026-05-26
 related: []
 tags: [mcp]
-forks: 74
-pushed_at: "2026-11-30T16:30:16Z"
+forks: 75
+pushed_at: "2026-12-07T16:01:26Z"
 ---
 
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T13:58:09Z"
+pushed_at: "2026-12-04T10:50:17Z"
 ---
 ## What it is
 A Model Context Protocol server that exposes the NiftyPM project management API as a set of 117 tools for AI assistants, covering projects, tasks, documents, webhooks, and more.

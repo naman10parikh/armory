@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-29T21:11:28Z"
+pushed_at: "2026-12-07T04:48:45Z"
 ---
 ## What it is
 MCP server `Web Search (Brave)`, catalogued on PulseMCP. Integrates Brave Search API for real-time web information retrieval, dynamically categorizing queries to proactively fetch current events, weather, sports scores, and time-sensitive data with robust error handling.

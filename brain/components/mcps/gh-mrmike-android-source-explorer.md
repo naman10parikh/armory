@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-07-13T17:53:48Z"
+pushed_at: "2026-12-03T20:16:13Z"
 ---
 ## What it is
 MCP server `Android Source Explorer`, catalogued on PulseMCP. Explore AOSP framework internals and Jetpack library source code with on-demand access to actual Android source files.

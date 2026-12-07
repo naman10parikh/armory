@@ -8,13 +8,13 @@ source_url: https://github.com/tidewave-ai/tidewave_phoenix
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 866
+stars: 870
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 74
-pushed_at: "2026-11-16T09:55:54Z"
+forks: 76
+pushed_at: "2026-11-30T21:03:19Z"
 ---
 ## What it is
 Better agentic Elixir Phoenix development, runtime-level tools for your agent to talk to your running app.

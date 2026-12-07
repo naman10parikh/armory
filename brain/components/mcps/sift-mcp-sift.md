@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-07-03T05:41:02Z"
+pushed_at: "2026-12-04T19:42:45Z"
 ---
 ## What it is
 MCP server `Sift`, catalogued on PulseMCP. Parses JUnit XML test reports to extract root causes, detect cascade failures, deduplicate errors via fingerprinting, and track failure history for test intelligence.

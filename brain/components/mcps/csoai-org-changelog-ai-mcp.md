@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:10:45Z"
+pushed_at: "2026-12-07T02:18:33Z"
 ---
 ## What it is
 MCP server `Changelog AI`, catalogued on PulseMCP. AI-powered changelog generation and release notes management tools.

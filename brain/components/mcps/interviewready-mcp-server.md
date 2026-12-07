@@ -8,13 +8,13 @@ source_url: https://github.com/InterviewReady/mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 127
+stars: 128
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 43
-pushed_at: "2025-06-23T06:03:41Z"
+pushed_at: "2026-12-04T07:53:36Z"
 ---
 ## What it is
 Enables fetching content from InterviewReady (blogs, resources, course materials) and managing notes and Google reminders for classes.

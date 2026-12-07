@@ -8,13 +8,13 @@ source_url: https://github.com/JUNKDOGE-JOE/after-effects-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 107
+stars: 112
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-10-22T10:42:17Z"
+forks: 9
+pushed_at: "2026-12-04T09:13:49Z"
 ---
 ## What it is
 Enables MCP clients to drive Adobe After Effects via a Python server and CEP panel, supporting inspection, mutation, preview, checkpoint/revert, skills, and basic rigging.

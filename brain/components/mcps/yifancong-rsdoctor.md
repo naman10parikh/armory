@@ -8,12 +8,12 @@ source_url: https://github.com/web-infra-dev/rsdoctor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1153
+stars: 1154
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 111
-pushed_at: "2026-11-30T07:03:35Z"
+pushed_at: "2026-12-07T05:01:06Z"
 ---
 ## What it is
 MCP server `Rsdoctor`, catalogued on PulseMCP. Build analysis and optimization recommendations for Rspack projects

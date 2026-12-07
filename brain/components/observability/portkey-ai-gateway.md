@@ -8,12 +8,12 @@ source_url: https://github.com/Portkey-AI/gateway
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 13466
+stars: 13488
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, gateway, proxy]
-forks: 1412
+forks: 1427
 pushed_at: "2026-11-20T03:19:48Z"
 ---
 ## What it is

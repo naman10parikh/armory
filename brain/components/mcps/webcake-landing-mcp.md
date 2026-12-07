@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-28T09:30:45Z"
+pushed_at: "2026-12-05T15:51:58Z"
 ---
 ## What it is
 Bridges AI assistants to WebCake, enabling users to build, validate, and save editable landing pages from natural language descriptions.

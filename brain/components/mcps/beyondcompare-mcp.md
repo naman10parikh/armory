@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-13T15:35:49Z"
+pushed_at: "2026-12-07T14:09:32Z"
 ---
 ## What it is
 Enables file comparison, folder diffing, 3-way merging, folder sync, and scripted automation through MCP.

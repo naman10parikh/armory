@@ -8,12 +8,12 @@ source_url: https://github.com/vanooo/upwork-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 71
+stars: 72
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
+forks: 26
 pushed_at: "2026-03-06T10:47:47Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T06:26:06Z"
+pushed_at: "2026-12-07T07:25:23Z"
 ---
 ## What it is
 Provides structured JSON access to the ECMAScript specification (ECMA-262 and ECMA-402) for AI agents, allowing clause retrieval, cross-references, edition diffs, and test262 search via the Model Context Protocol.

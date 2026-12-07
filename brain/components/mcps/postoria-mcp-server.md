@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T10:09:28Z"
+pushed_at: "2026-12-06T13:39:36Z"
 ---
 ## What it is
 Enables MCP-compatible clients to create, schedule, queue, inspect, and delete Postoria posts through the Postoria Public API.

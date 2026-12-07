@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-28T13:07:26Z"
+pushed_at: "2026-12-07T18:12:32Z"
 ---
 ## What it is
 MCP server `Tenzro LiFi`, catalogued on PulseMCP. MCP server for Li.Fi cross-chain bridging via Tenzro Network: quotes, routes, status, and token enumeration.

@@ -8,13 +8,13 @@ source_url: https://github.com/handaas/news-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-30T02:51:45Z"
+pushed_at: "2026-12-07T13:35:49Z"
 ---
 ## What it is
 Enables real-time monitoring and analysis of enterprise public opinion with sentiment statistics and news list retrieval for reputation management and decision support.

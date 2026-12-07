@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 50
-pushed_at: "2026-11-14T12:47:22Z"
+pushed_at: "2026-12-06T16:13:59Z"
 ---
 ## What it is
 MCP server `MemoryMesh`, catalogued on PulseMCP. Store and query structured data in local knowledge graphs.

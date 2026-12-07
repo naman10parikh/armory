@@ -8,12 +8,12 @@ source_url: https://github.com/devinosolutions/stealth-chrome-devtools-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-11-30T12:26:41Z"
+pushed_at: "2026-12-07T12:26:15Z"
 ---
 ## What it is
 MCP server `Stealth Chrome DevTools`, catalogued on PulseMCP. Controls Chrome via DevTools with a master/copy profile strategy for session isolation and deterministic browser automation.

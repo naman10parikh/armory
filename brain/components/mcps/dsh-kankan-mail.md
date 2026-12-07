@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-24T12:09:38Z"
+pushed_at: "2026-12-05T20:04:04Z"
 ---
 ## What it is
 Enables AI agents to create and manage kankan.email mailboxes, send and receive emails, renew mailboxes, and handle order payments and status queries through MCP tools.

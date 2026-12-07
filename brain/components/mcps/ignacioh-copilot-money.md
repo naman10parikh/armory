@@ -8,12 +8,12 @@ source_url: https://github.com/ignaciohermosillacornejo/copilot-money-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 91
+stars: 92
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 31
-pushed_at: "2026-11-30T07:53:38Z"
+pushed_at: "2026-12-07T07:54:49Z"
 ---
 ## What it is
 MCP server `Copilot Money`, catalogued on PulseMCP. Query and manage Copilot Money personal finance data including accounts, transactions, and budgets.

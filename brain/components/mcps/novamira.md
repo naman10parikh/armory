@@ -8,12 +8,12 @@ source_url: https://github.com/use-novamira/novamira
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 786
+stars: 793
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 123
-pushed_at: "2026-11-30T15:24:39Z"
+forks: 124
+pushed_at: "2026-12-07T15:54:40Z"
 ---
 ## What it is
 MCP server `Novamira`, catalogued on PulseMCP. WordPress plugin that gives AI agents full access to WordPress through PHP execution, filesystem operations, and crash-recoverable sandboxing.

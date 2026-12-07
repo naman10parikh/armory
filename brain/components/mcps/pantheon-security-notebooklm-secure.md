@@ -8,11 +8,11 @@ source_url: https://github.com/pantheon-security/notebooklm-mcp-secure
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 88
+stars: 87
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 20
 pushed_at: "2026-09-03T06:15:38Z"
 ---
 ## What it is

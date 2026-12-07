@@ -8,12 +8,12 @@ source_url: https://github.com/deliciousbuding/codex-browser-bridge
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-11-29T06:22:04Z"
+pushed_at: "2026-12-07T17:15:29Z"
 ---
 ## What it is
 MCP server `Codex Browser Bridge`, catalogued on PulseMCP. Bridges Claude Code and other MCP agents to Codex Desktop's Chrome extension for tab management, navigation, DOM inspection, and browser interaction on Windows.

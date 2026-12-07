@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-30T17:43:12Z"
+pushed_at: "2026-12-06T01:04:25Z"
 ---
 ## What it is
 MCP server `Grafana Loki`, catalogued on PulseMCP. Integrates with Grafana Loki log aggregation.

@@ -8,13 +8,13 @@ source_url: https://github.com/PrefectHQ/prefect-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 56
+stars: 57
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 40
-pushed_at: "2026-11-24T18:56:05Z"
+forks: 39
+pushed_at: "2026-12-01T22:09:08Z"
 ---
 ## What it is
 An MCP server for interacting with Prefect resources, enabling AI assistants to monitor, manage, and debug workflows.

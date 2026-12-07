@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-13T10:11:16Z"
+pushed_at: "2026-12-04T11:27:11Z"
 ---
 ## What it is
 Enables MCP clients to read, search, and send WhatsApp messages with a server-enforced send gate for safety.

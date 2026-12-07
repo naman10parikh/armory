@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-11-23T19:45:43Z"
+forks: 6
+pushed_at: "2026-12-04T22:01:33Z"
 ---
 ## What it is
 MCP server `Hudu`, catalogued on PulseMCP. Provides AI access to the Hudu IT documentation platform for managing companies, assets, passwords, and knowledge base articles.

@@ -8,12 +8,12 @@ source_url: https://github.com/ihor-sokoliuk/mcp-searxng
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1394
+stars: 1408
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 173
-pushed_at: "2026-11-30T05:54:20Z"
+forks: 175
+pushed_at: "2026-12-07T05:54:58Z"
 ---
 ## What it is
 MCP server `SearXNG`, catalogued on PulseMCP. Integrates SearXNG API to enable web searches with pagination control for up-to-date information retrieval and content analysis.

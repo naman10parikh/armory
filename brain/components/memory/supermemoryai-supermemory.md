@@ -8,14 +8,14 @@ source_url: https://github.com/supermemoryai/supermemory
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31911
+stars: 32127
 eval_score: null
 mentions: 12
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 2791
-pushed_at: "2026-11-30T09:39:38Z"
+forks: 2813
+pushed_at: "2026-12-07T20:20:24Z"
 ---
 ## What it is
 Use when memory has to be fast, run locally, and be reachable from an app as well as an agent.

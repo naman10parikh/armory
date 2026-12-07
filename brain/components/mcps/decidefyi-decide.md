@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 1
 forks: 3
-pushed_at: "2026-11-30T06:42:32Z"
+pushed_at: "2026-12-07T06:43:15Z"
 ---
 ## What it is
 Deterministic refund eligibility notary MCP server. Returns ALLOWED / DENIED / UNKNOWN for subscription refunds (Adobe, Spotify, etc.) via a stateless rules engine.

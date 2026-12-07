@@ -8,13 +8,13 @@ source_url: https://github.com/joaoh82/rustunnel
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 667
+stars: 673
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 50
-pushed_at: "2026-11-29T14:47:07Z"
+pushed_at: "2026-12-03T01:49:46Z"
 ---
 ## What it is
 MCP (Model Context Protocol) server for rustunnel. Lets AI agents (Claude Code, Cursor, Windsurf) create and manage public tunnels to local services from inside an agent session.

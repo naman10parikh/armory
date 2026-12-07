@@ -8,12 +8,12 @@ source_url: https://github.com/OSU-NLP-Group/ChemMCP
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 74
+stars: 75
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
+forks: 15
 pushed_at: "2025-06-09T04:51:52Z"
 ---
 ## What it is

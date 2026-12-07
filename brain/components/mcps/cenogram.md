@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-25T22:33:15Z"
+pushed_at: "2026-12-06T14:03:14Z"
 ---
 ## What it is
 MCP server `Cenogram`, catalogued on PulseMCP. Search and analyze 7M+ verified real estate transactions from Poland's official RCN registry.

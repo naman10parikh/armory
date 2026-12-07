@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, gaming]
-stars: 104
+stars: 108
 forks: 22
 pushed_at: "2026-11-13T08:30:17Z"
 ---

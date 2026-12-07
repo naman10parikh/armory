@@ -8,13 +8,13 @@ source_url: https://github.com/batosai/adonis-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-11T19:59:49Z"
+pushed_at: "2026-12-02T23:49:57Z"
 ---
 ## What it is
 Enables AI clients to interact with AdonisJS applications through tools, resources, and prompts. Integrates authentication and authorization seamlessly.

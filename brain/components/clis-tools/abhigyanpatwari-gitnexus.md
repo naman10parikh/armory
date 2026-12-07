@@ -8,14 +8,14 @@ source_url: https://github.com/abhigyanpatwari/GitNexus
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 49006
+stars: 49093
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5451
-pushed_at: "2026-11-30T20:01:42Z"
+forks: 5487
+pushed_at: "2026-12-07T20:20:34Z"
 ---
 ## What it is
 GitNexus: The Zero-Server Code Intelligence Engine

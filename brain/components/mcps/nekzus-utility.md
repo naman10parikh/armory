@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-26T23:18:22Z"
+pushed_at: "2026-12-01T22:20:46Z"
 ---
 ## What it is
 MCP server `Nekzus Utility Server`, catalogued on PulseMCP. Advanced NPM analysis: Recursive security scanning, ecosystem awareness, and deep insights

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-29T11:45:21Z"
+pushed_at: "2026-12-06T18:37:06Z"
 ---
 ## What it is
 MCP server `Outlook Email Processor`, catalogued on PulseMCP. Integrates with Outlook to provide email processing, semantic search, and metadata storage capabilities using MongoDB and SQLite, enabling advanced analysis and retrieval of email data in Windows environments.

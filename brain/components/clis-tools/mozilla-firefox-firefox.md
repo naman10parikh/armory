@@ -8,14 +8,14 @@ source_url: https://github.com/mozilla-firefox/firefox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13995
+stars: 14058
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1875
-pushed_at: "2026-11-30T20:01:54Z"
+forks: 1903
+pushed_at: "2026-12-07T20:30:05Z"
 ---
 ## What it is
 The official repository of Mozilla's Firefox web browser.

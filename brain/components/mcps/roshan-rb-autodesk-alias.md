@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-04-15T11:43:32Z"
+pushed_at: "2026-12-02T21:26:53Z"
 ---
 ## What it is
 MCP server `Autodesk Alias Python API`, catalogued on PulseMCP. Provides access to Autodesk Alias Python API documentation through web scraping with keyword-based search, page listing, and full content retrieval.

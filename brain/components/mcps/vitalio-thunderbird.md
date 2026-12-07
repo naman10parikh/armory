@@ -8,12 +8,12 @@ source_url: https://github.com/vitalio-sh/thunderbird-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 77
+stars: 78
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
-pushed_at: "2026-11-12T18:03:11Z"
+forks: 18
+pushed_at: "2026-12-03T14:52:07Z"
 ---
 ## What it is
 MCP server `Thunderbird Email`, catalogued on PulseMCP. Full read/write email access for AI agents via Mozilla Thunderbird, with zero credential exposure.

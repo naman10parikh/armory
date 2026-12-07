@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-26T22:29:16Z"
+pushed_at: "2026-12-03T14:25:35Z"
 ---
 ## What it is
 MCP server `US Census Bureau`, catalogued on PulseMCP. Query U.S. Census Bureau demographic and geographic data, variables, and geographies.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-30T11:24:32Z"
+pushed_at: "2026-12-07T01:06:03Z"
 ---
 ## What it is
 MCP server `AiPayGen`, catalogued on PulseMCP. Pay-per-use AI API platform with 155 tools, agent builder, and USDC micropayments.

@@ -8,11 +8,11 @@ source_url: https://github.com/mcpjungle/mcpjungle
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1643
+stars: 1649
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 209
+forks: 213
 pushed_at: "2026-11-29T16:11:13Z"
 ---
 ## What it is

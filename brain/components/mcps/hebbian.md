@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-27T02:29:19Z"
+pushed_at: "2026-12-05T02:20:09Z"
 ---
 ## What it is
 MCP server `Hebbian`, catalogued on PulseMCP. Connects AI agents to Hebbian knowledge workspaces with 8 tools for semantic search, synthesis Q&A, graph traversal, and vault capture.

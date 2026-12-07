@@ -8,14 +8,14 @@ source_url: https://github.com/humanlayer/humanlayer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12980
+stars: 13011
 eval_score: null
 mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 1098
-pushed_at: "2026-11-23T04:42:16Z"
+forks: 1106
+pushed_at: "2026-12-06T20:36:41Z"
 ---
 ## What it is
 The best way to get AI coding agents to solve hard problems in complex codebases.

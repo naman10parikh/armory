@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2025-09-18T02:45:32Z"
+pushed_at: "2026-12-04T11:03:55Z"
 ---
 ## What it is
 Bridges AI agents with watsonx.data document libraries, enabling natural language queries and intelligent retrieval from document libraries.

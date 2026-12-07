@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-17T12:30:07Z"
+pushed_at: "2026-12-05T10:56:21Z"
 ---
 ## What it is
 AI-powered phone answering service for businesses — exposed as a remote Model Context Protocol server.

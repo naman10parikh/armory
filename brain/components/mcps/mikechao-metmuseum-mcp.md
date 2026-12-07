@@ -13,7 +13,7 @@ related: []
 tags: [mcp, art-culture]
 stars: 36
 forks: 15
-pushed_at: "2026-04-27T22:07:59Z"
+pushed_at: "2026-12-07T20:29:07Z"
 ---
 ## What it is
 Metropolitan Museum of Art Collection API integration to search and display artworks in the collection.

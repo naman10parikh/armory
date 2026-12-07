@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T23:46:47Z"
+pushed_at: "2026-12-05T08:15:34Z"
 ---
 ## What it is
 Exposes Medusa anime automation tools for adding anime and querying seasonal anime via MCP.

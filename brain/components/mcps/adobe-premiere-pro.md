@@ -8,11 +8,11 @@ source_url: https://github.com/hetpatel-11/adobe_premiere_pro_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 969
+stars: 1014
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 172
+forks: 178
 pushed_at: "2026-11-28T00:13:59Z"
 ---
 ## What it is

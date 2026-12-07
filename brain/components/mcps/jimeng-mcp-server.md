@@ -8,13 +8,13 @@ source_url: https://github.com/wwwzhouhui/jimeng-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 88
+stars: 89
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
-pushed_at: "2026-11-28T12:21:02Z"
+forks: 21
+pushed_at: "2026-12-02T02:58:01Z"
 ---
 ## What it is
 A Model Context Protocol server for AI image and video generation using Jimeng AI, enabling text-to-image, image composition, text-to-video, and image-to-video through Claude Desktop and other MCP clients.

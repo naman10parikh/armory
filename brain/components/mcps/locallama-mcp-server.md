@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-11-07T18:08:08Z"
+pushed_at: "2026-12-05T14:12:13Z"
 ---
 ## What it is
 Routes coding tasks to local and remote LLMs with intelligent cost-quality optimization, supports benchmarking and code search.

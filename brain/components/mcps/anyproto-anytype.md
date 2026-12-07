@@ -8,12 +8,12 @@ source_url: https://github.com/anyproto/anytype-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 551
+stars: 555
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 66
-pushed_at: "2026-11-30T16:55:58Z"
+forks: 68
+pushed_at: "2026-12-07T16:55:06Z"
 ---
 ## What it is
 MCP server `Anytype`, catalogued on PulseMCP. Converts any OpenAPI 3.0/3.1 specification into callable tools by automatically generating schemas from REST API endpoints, handling authentication via environment variables, and supporting file uploads through multipart form-data while filtering out destructive operations.

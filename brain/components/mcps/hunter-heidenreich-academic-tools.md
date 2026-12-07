@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-21T20:34:41Z"
+pushed_at: "2026-12-07T05:36:51Z"
 ---
 ## What it is
 MCP server `Academic Tools`, catalogued on PulseMCP. Search papers, retrieve metadata, download PDFs, and read full-text sections from OpenAlex, arXiv, bioRxiv, Crossref, and Wikipedia.

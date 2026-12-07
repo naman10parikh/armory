@@ -8,11 +8,11 @@ source_url: https://github.com/zomato/mcp-server-manifest
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 191
+stars: 193
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
+forks: 30
 pushed_at: "2026-05-01T11:40:53Z"
 ---
 ## What it is

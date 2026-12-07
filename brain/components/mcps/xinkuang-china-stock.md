@@ -8,11 +8,11 @@ source_url: https://github.com/xinkuang/china-stock-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 47
+stars: 48
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-03-09T00:32:31Z"
 ---
 ## What it is

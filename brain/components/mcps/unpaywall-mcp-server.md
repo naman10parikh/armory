@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-04T20:09:14Z"
+pushed_at: "2026-12-04T20:02:31Z"
 ---
 ## What it is
 Enables querying open-access availability of scholarly articles via Unpaywall API, including DOI lookup, title search, and citation export.

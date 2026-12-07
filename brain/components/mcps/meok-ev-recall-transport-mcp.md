@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T02:32:21Z"
+pushed_at: "2026-12-07T02:18:13Z"
 ---
 ## What it is
 ADR Class 9 compliance toolkit for UK car transporters moving damaged or recalled EVs, enabling automated risk classification, documentation, and safety checks.

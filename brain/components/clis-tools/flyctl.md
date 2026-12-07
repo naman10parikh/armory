@@ -8,14 +8,14 @@ source_url: https://github.com/superfly/flyctl
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 1726
+stars: 1727
 eval_score: 1
 mentions: null
 verified_at: 
 related: []
 tags: [deploy-infra]
-forks: 336
-pushed_at: "2026-11-30T19:25:15Z"
+forks: 347
+pushed_at: "2026-12-07T19:04:43Z"
 ---
 
 # flyctl

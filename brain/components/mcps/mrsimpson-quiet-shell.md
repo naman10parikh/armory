@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-30T12:42:13Z"
+pushed_at: "2026-12-06T09:08:08Z"
 ---
 ## What it is
 MCP server `Quiet Shell`, catalogued on PulseMCP. Executes shell commands with intelligent output filtering that reduces context consumption by extracting only errors and important information using configurable regex templates for common development tools.

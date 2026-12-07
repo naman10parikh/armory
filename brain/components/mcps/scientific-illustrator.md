@@ -8,12 +8,12 @@ source_url: https://github.com/icebird1998/scientific-illustrator
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1029
+stars: 1047
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 71
+forks: 73
 pushed_at: "2026-09-08T06:46:04Z"
 ---
 ## What it is

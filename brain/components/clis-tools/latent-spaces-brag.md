@@ -8,13 +8,13 @@ source_url: https://github.com/latent-spaces/brag
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23007
+stars: 23676
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1785
+forks: 1831
 pushed_at: "2026-11-15T17:07:46Z"
 ---
 ## What it is

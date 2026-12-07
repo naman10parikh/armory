@@ -8,12 +8,12 @@ source_url: https://github.com/jsdelivr/globalping-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 67
+stars: 68
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-11-27T17:24:50Z"
+forks: 12
+pushed_at: "2026-12-04T18:11:34Z"
 ---
 ## What it is
 MCP server `Globalping`, catalogued on PulseMCP. Provides global network diagnostics through Cloudflare Workers, enabling engineers to run tests like ping, traceroute, and HTTP requests from worldwide locations for troubleshooting connectivity issues and analyzing network performance.

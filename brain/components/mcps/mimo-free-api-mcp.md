@@ -8,12 +8,12 @@ source_url: https://github.com/Fu-Jie/mimo-free-api-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 8
 pushed_at: "2026-04-26T05:27:02Z"
 ---
 ## What it is

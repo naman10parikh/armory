@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/SkillLens
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 190
+stars: 214
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, skills]
-forks: 23
-pushed_at: "2026-10-29T08:40:27Z"
+forks: 26
+pushed_at: "2026-12-02T18:59:13Z"
 ---
 ## What it is
 SkillLens: a framework for studying model-generated agent skills across the full raw experience generation → skill extraction → skill consumption lifecycle.

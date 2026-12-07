@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-08-03T19:44:57Z"
+pushed_at: "2026-12-07T15:28:14Z"
 ---
 ## What it is
 Minimal MCP server for testing GitHub PR checks pipeline, with deterministic tools echo, add, and server_info.

@@ -8,11 +8,11 @@ source_url: https://github.com/lapfelix/xcodemcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 59
+stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 5
 pushed_at: "2026-02-05T01:09:05Z"
 ---
 ## What it is

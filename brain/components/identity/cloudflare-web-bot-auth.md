@@ -8,14 +8,14 @@ source_url: https://github.com/cloudflare/web-bot-auth
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 194
+stars: 196
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
-forks: 52
-pushed_at: "2026-11-28T19:46:58Z"
+forks: 51
+pushed_at: "2026-12-07T14:46:55Z"
 ---
 ## What it is
 Use when a website has to be able to tell that a request really came from your agent and not from someone impersonating it.

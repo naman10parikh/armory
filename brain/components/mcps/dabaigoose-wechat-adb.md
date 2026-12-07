@@ -8,11 +8,11 @@ source_url: https://github.com/dabaigoose/mcp-wechat-adb-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 22
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2025-08-13T17:50:41Z"
 ---
 ## What it is

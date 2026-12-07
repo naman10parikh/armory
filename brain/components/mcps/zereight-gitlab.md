@@ -8,12 +8,12 @@ source_url: https://github.com/zereight/gitlab-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2132
+stars: 2140
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 379
-pushed_at: "2026-11-30T15:23:24Z"
+forks: 378
+pushed_at: "2026-12-07T15:08:26Z"
 ---
 ## What it is
 MCP server `GitLab`, catalogued on PulseMCP. Integrates with GitLab's API to enable repository management, issue tracking, merge request handling, and file operations for automated development workflows.

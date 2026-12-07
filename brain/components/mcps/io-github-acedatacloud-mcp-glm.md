@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T13:41:32Z"
+pushed_at: "2026-12-06T17:13:32Z"
 ---
 ## What it is
 MCP server for Zhipu GLM chat completions via AceDataCloud. Provides tools for chat completions, model listing, and usage guide.

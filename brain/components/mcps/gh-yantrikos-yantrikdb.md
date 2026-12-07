@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-11-29T19:55:08Z"
+pushed_at: "2026-12-03T06:17:47Z"
 ---
 ## What it is
 MCP server `YantrikDB`, catalogued on PulseMCP. Cognitive memory system providing semantic recall, knowledge graphs, and contradiction detection for agent context management.

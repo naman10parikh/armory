@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2025-03-02T23:19:51Z"
+pushed_at: "2026-12-04T15:21:41Z"
 ---
 ## What it is
 MCP server `Ollama`, catalogued on PulseMCP. Bridges AI assistants with locally-hosted Ollama models for complex reasoning tasks, providing tools for task decomposition and result evaluation without relying on cloud services.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-30T10:30:55Z"
+pushed_at: "2026-12-01T13:08:14Z"
 ---
 ## What it is
 MCP server `SuprSend`, catalogued on PulseMCP. Manages SuprSend notification workspace resources including templates, workflows, schemas, and events via AI clients.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, data-science-tools]
-stars: 770
-forks: 82
-pushed_at: "2026-11-25T12:02:04Z"
+stars: 771
+forks: 83
+pushed_at: "2026-12-07T06:37:52Z"
 ---
 ## What it is
 MCP server for the Dingo: a comprehensive data quality evaluation tool. Server Enables interaction with Dingo's rule-based and LLM-based evaluation capabilities and rules&prompts listing.

@@ -8,12 +8,12 @@ source_url: https://github.com/costajohnt/oss-autopilot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-11-29T21:36:31Z"
+pushed_at: "2026-12-06T17:38:09Z"
 ---
 ## What it is
 MCP server `OSS Autopilot`, catalogued on PulseMCP. Tracks open source pull requests across GitHub, alerts on items needing attention, and helps respond to maintainer feedback.

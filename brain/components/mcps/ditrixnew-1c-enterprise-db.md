@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-06-23T02:20:43Z"
+pushed_at: "2026-12-07T09:30:02Z"
 ---
 ## What it is
 MCP server `1C:Enterprise DB Client`, catalogued on PulseMCP. Connect to 1C:Enterprise databases through a native DLL transport layer.

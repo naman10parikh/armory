@@ -8,13 +8,13 @@ source_url: https://github.com/ezhuk/bacnet-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-11-29T23:26:45Z"
+forks: 3
+pushed_at: "2026-12-06T20:09:03Z"
 ---
 ## What it is
 A lightweight MCP server that connects LLM agents to BACnet devices for building automation, enabling real-time monitoring, actuation, and task orchestration.

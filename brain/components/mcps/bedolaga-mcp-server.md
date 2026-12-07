@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-28T11:36:34Z"
+pushed_at: "2026-12-04T13:24:16Z"
 ---
 ## What it is
 Enables retrieving user balance in rubles from the Bedolaga Bot using Telegram ID.

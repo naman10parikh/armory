@@ -8,14 +8,14 @@ source_url: https://github.com/NVIDIA/SkillSpector
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28311
+stars: 29106
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, skills]
-forks: 2546
-pushed_at: "2026-11-29T12:22:43Z"
+forks: 2646
+pushed_at: "2026-12-04T10:21:36Z"
 ---
 ## What it is
 Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.

@@ -8,11 +8,11 @@ source_url: https://github.com/drfccv/mcp-server-12306
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 426
+stars: 430
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 59
+forks: 60
 pushed_at: "2026-11-23T03:51:14Z"
 ---
 ## What it is

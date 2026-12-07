@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-06-30T06:37:50Z"
+pushed_at: "2026-12-05T06:39:16Z"
 ---
 ## What it is
 MCP server to search and retrieve mathematical publications, author profiles, and software entries from zbMath Open.

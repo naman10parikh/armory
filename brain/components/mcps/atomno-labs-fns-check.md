@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-04T16:21:15Z"
+pushed_at: "2026-12-01T22:22:50Z"
 ---
 ## What it is
 MCP server `FNS Counterparty Check`, catalogued on PulseMCP. MCP server for verifying Russian business entities against Federal Tax Service registries, providing risk assessments for counterparty due diligence.

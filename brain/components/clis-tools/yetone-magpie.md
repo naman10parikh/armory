@@ -8,14 +8,14 @@ source_url: https://github.com/yetone/magpie
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 43687
+stars: 46565
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4012
-pushed_at: "2026-11-30T19:44:27Z"
+forks: 4322
+pushed_at: "2026-12-07T17:45:41Z"
 ---
 ## What it is
 Every agent's model. One place. Codex on DeepSeek, Claude Code on Kimi, from the menu bar.

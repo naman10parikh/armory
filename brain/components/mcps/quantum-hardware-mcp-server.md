@@ -8,13 +8,13 @@ source_url: https://github.com/Lokesh-2025/quantum-hardware-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-30T17:57:38Z"
+pushed_at: "2026-12-07T10:50:15Z"
 ---
 ## What it is
 An MCP server that provides real-time IBM Quantum device data including queue depths, error rates, and coherence times, enabling AI assistants to query and compare quantum hardware.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-24T11:31:17Z"
+pushed_at: "2026-12-07T20:31:21Z"
 ---
 ## What it is
 MCP server `STACK`, catalogued on PulseMCP. Runtime control plane for AI agents with scoped credentials, audit logging, and real-time revocation.

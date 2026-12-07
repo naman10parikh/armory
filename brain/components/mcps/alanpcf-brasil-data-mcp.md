@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, data-platforms]
-stars: 10
+stars: 11
 forks: 2
 pushed_at: "2026-09-15T06:02:11Z"
 ---

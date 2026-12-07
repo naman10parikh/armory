@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
 stars: 78
-forks: 16
-pushed_at: "2026-11-13T06:56:51Z"
+forks: 17
+pushed_at: "2026-12-05T03:18:55Z"
 ---
 ## What it is
 A MCP server to interact with Neovim

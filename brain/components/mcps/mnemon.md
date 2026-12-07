@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T21:28:54Z"
+pushed_at: "2026-12-04T16:16:32Z"
 ---
 ## What it is
 A self-hosted MCP server that provides a unified memory vault across MCP clients with hybrid BM25+vector search.

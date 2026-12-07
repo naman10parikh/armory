@@ -8,12 +8,12 @@ source_url: https://github.com/krekun/vrchat-mcp-osc
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 33
+stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-11-30T08:54:33Z"
+pushed_at: "2026-12-07T11:20:28Z"
 ---
 ## What it is
 MCP server `VRChat OSC`, catalogued on PulseMCP. Provides a bridge between AI assistants and VRChat, enabling direct avatar parameter manipulation, movement control, and interaction through WebSocket and OSC protocols.

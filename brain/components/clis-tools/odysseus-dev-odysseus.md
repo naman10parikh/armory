@@ -8,14 +8,14 @@ source_url: https://github.com/odysseus-dev/odysseus
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 96106
+stars: 96184
 eval_score: null
 mentions: 9
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2062
-pushed_at: "2026-11-29T10:37:30Z"
+forks: 2089
+pushed_at: "2026-12-02T13:57:59Z"
 ---
 ## What it is
 Self-hosted AI workspace.

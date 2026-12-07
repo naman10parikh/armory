@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-13T08:42:40Z"
+pushed_at: "2026-12-07T12:11:23Z"
 ---
 ## What it is
 MCP server `OmniFocus`, catalogued on PulseMCP. OmniFocus task management integration through JXA and AppleScript on macOS.

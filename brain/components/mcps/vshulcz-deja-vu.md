@@ -8,13 +8,13 @@ source_url: https://github.com/vshulcz/deja-vu
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1707
+stars: 1762
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 192
-pushed_at: "2026-11-30T19:56:40Z"
+forks: 211
+pushed_at: "2026-12-07T20:06:55Z"
 ---
 ## What it is
 Indexes the session histories Claude Code, Codex CLI and opencode already write into a local searchable memory. MCP recall tools, session-start auto-recall, secret redaction at index time, cross-machine sync over SSH.

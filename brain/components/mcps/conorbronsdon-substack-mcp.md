@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, social-media]
-stars: 51
+stars: 52
 forks: 9
-pushed_at: "2026-11-29T16:38:18Z"
+pushed_at: "2026-12-05T15:11:56Z"
 ---
 ## What it is
 MCP server for Substack — read posts, manage drafts, publish Notes, get comments, and upload images. Safe by design: cannot publish or delete posts.
