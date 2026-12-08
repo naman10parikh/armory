@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-15T04:35:20Z"
+pushed_at: "2026-12-03T15:48:11Z"
 ---
 ## What it is
 MCP server `FFVoice`, catalogued on PulseMCP. Offline speech-to-text and speaker diarization using on-device Whisper processing.

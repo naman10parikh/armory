@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-03-03T12:43:35Z"
+pushed_at: "2026-12-05T05:12:06Z"
 ---
 ## What it is
 MCP server `Lassare`, catalogued on PulseMCP. Human-in-the-loop for AI coding agents via Slack approvals.

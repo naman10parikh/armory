@@ -8,13 +8,13 @@ source_url: https://github.com/mathematic-inc/earl
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 114
+stars: 115
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-11-04T17:37:21Z"
+pushed_at: "2026-12-01T23:20:13Z"
 ---
 ## What it is
 Enables AI agents to safely interact with external services (HTTP, GraphQL, gRPC, Bash, SQL) using HCL templates and OS keychain secrets, preventing prompt injection by keeping request details from the LLM.

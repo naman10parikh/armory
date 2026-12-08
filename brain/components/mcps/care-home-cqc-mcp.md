@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T02:10:24Z"
+pushed_at: "2026-12-07T02:18:33Z"
 ---
 ## What it is
 Enables compliance with the UK CQC Single Assessment Framework, including KLOEs, NICE NG5, and DSPT standards.

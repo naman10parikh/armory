@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-06T20:25:34Z"
+pushed_at: "2026-11-25T19:02:22Z"
 ---
 ## What it is
 Enables AI agents to manage rental properties on TenantCloud via natural language, including contacts, messaging, maintenance, and financials.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-11-20T18:40:17Z"
+pushed_at: "2026-12-08T00:12:43Z"
 ---
 ## What it is
 MCP server `Svelte Docs`, catalogued on PulseMCP. Integrates with Svelte documentation to enable efficient querying and retrieval of framework-specific content for development assistance.

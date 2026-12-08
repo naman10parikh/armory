@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-20T09:30:57Z"
+pushed_at: "2026-12-01T17:39:06Z"
 ---
 ## What it is
 MCP server for managing Bugzilla tickets and projects, with a built-in cron job for scheduled polling.

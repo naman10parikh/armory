@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-06-12T15:28:24Z"
+pushed_at: "2026-12-02T05:27:30Z"
 ---
 ## What it is
 MCP server `JSON Resume Enhancer`, catalogued on PulseMCP. Enhances JSON Resumes with GitHub project information by analyzing codebases, fetching existing resumes, and intelligently updating profiles with relevant project details using OpenAI's API.

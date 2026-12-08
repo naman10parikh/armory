@@ -8,13 +8,13 @@ source_url: https://github.com/auckland-ai-collective/trundler
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-28T19:18:21Z"
+pushed_at: "2026-12-01T08:56:00Z"
 ---
 ## What it is
 A local MCP server for grocery shopping, enabling product search, specials, and browsing across NZ supermarkets, with cart and order history for Countdown/Woolworths via browser-assisted login.

@@ -8,13 +8,13 @@ source_url: https://github.com/Cappybara12/mcp-use
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1030
+stars: 1021
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 173
-pushed_at: "2026-11-19T09:05:39Z"
+forks: 167
+pushed_at: "2026-12-01T19:04:09Z"
 ---
 ## What it is
 Enables automated content creation pipeline: topic research, article writing, image sourcing, and GitHub PR submission for blogs.

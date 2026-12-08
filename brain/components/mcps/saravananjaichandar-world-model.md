@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-22T04:16:31Z"
+pushed_at: "2026-12-04T09:43:07Z"
 ---
 ## What it is
 MCP server `World Model`, catalogued on PulseMCP. Temporal knowledge graph for codebases with constraint enforcement at edit boundaries.

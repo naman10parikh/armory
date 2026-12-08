@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 22
-pushed_at: "2026-02-28T22:01:24Z"
+pushed_at: "2026-12-06T07:39:30Z"
 ---
 ## What it is
 MCP server `Alphavantage`, catalogued on PulseMCP. Integrates with the Alphavantage API to provide access to real-time stock market data and financial information.

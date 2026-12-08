@@ -8,12 +8,12 @@ source_url: https://github.com/kentaroajisaka/tax-law-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 98
+stars: 99
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-11-23T03:05:48Z"
+forks: 23
+pushed_at: "2026-11-25T05:17:01Z"
 ---
 ## What it is
 MCP server `Japanese Tax Law`, catalogued on PulseMCP. Retrieves Japanese tax laws, administrative circulars, and tribunal rulings from e-Gov and National Tax Agency sources to prevent hallucination.

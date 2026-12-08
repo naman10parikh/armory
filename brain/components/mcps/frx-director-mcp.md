@@ -8,12 +8,12 @@ source_url: https://github.com/WhiteNightShadow/frx-director-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 98
+stars: 105
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
+forks: 19
 pushed_at: "2026-11-12T08:01:06Z"
 ---
 ## What it is

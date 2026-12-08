@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-11-20T13:04:17Z"
+pushed_at: "2026-12-08T19:16:13Z"
 ---
 ## What it is
 MCP server `Shipyard`, catalogued on PulseMCP. Ephemeral environment management with lifecycle control, service logs, volume operations, and port forwarding

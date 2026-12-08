@@ -8,11 +8,11 @@ source_url: https://github.com/zaphod-black/espomcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 53
+stars: 54
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 30
+forks: 29
 pushed_at: "2026-06-24T17:09:02Z"
 ---
 ## What it is

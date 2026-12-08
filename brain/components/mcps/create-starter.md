@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-04T02:05:32Z"
+pushed_at: "2026-12-02T02:05:30Z"
 ---
 ## What it is
 Scaffold and audit Starter Series projects — MCP server, Claude Code skill, and CLI in one package.

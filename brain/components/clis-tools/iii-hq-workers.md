@@ -8,14 +8,14 @@ source_url: https://github.com/iii-hq/workers
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 114
+stars: 119
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 31
-pushed_at: "2026-11-24T18:37:59Z"
+forks: 36
+pushed_at: "2026-12-08T19:10:59Z"
 ---
 ## What it is
 iii workers: cited by 1 practitioner note in the Sentinel brain.

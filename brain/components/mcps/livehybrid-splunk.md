@@ -8,12 +8,12 @@ source_url: https://github.com/livehybrid/splunk-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 106
+stars: 105
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 48
-pushed_at: "2026-09-12T14:12:55Z"
+pushed_at: "2026-11-25T18:29:03Z"
 ---
 ## What it is
 MCP server `Splunk`, catalogued on PulseMCP. Integrates with Splunk Enterprise/Cloud to enable natural language-driven searches, index management, user handling, and KV store operations through a Python-based interface supporting both command-line and web server integration.

@@ -8,12 +8,12 @@ source_url: https://github.com/wisflux/docmost-local-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 7
 pushed_at: "2026-07-12T03:03:11Z"
 ---
 ## What it is

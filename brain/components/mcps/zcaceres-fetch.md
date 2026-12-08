@@ -12,8 +12,8 @@ stars: 836
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 128
-pushed_at: "2026-03-12T17:17:24Z"
+forks: 129
+pushed_at: "2026-12-01T21:49:15Z"
 ---
 ## What it is
 MCP server `Fetch`, catalogued on PulseMCP. Fetches and transforms web content into various formats.

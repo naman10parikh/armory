@@ -8,13 +8,13 @@ source_url: https://github.com/mohitagw15856/pm-claude-skills
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1601
+stars: 1654
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 288
-pushed_at: "2026-11-24T15:52:16Z"
+forks: 304
+pushed_at: "2026-12-08T16:42:02Z"
 ---
 ## What it is
 In Anthropic's official Claude plugin directory · 400 professional Agent Skills (PRDs, launches, compliance, CVs & more) for Claude, ChatGPT, Gemini, Cursor & Codex. Try free in-browser, or 'npx pm-claude-skills add'

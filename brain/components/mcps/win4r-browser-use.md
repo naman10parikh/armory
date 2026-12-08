@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T15:23:23Z"
+pushed_at: "2026-11-26T06:53:40Z"
 ---
 ## What it is
 MCP server `Browser Use`, catalogued on PulseMCP. Lightweight TypeScript-based server implementation for Node.js that provides a standards-compliant, type-safe solution for enabling tool interactions and external service integrations with robust configuration and deployment options.

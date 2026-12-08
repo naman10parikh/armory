@@ -8,11 +8,11 @@ source_url: https://github.com/pab1it0/chess-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 94
+stars: 96
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
+forks: 22
 pushed_at: "2026-06-26T13:13:43Z"
 ---
 ## What it is

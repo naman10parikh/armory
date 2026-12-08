@@ -8,14 +8,14 @@ source_url: https://github.com/Lightning-AI/litgpt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13765
+stars: 13777
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1554
-pushed_at: "2026-11-10T20:07:37Z"
+forks: 1565
+pushed_at: "2026-12-03T10:16:21Z"
 ---
 ## What it is
 20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.

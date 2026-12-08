@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
-forks: 48
-pushed_at: "2026-11-18T08:44:50Z"
+forks: 49
+pushed_at: "2026-11-25T02:50:53Z"
 ---
 ## What it is
 Personal blog using jekyll-bootstrap

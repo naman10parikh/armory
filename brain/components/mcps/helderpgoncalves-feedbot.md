@@ -8,12 +8,12 @@ source_url: https://github.com/helderpgoncalves/feedbot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-23T07:41:22Z"
+pushed_at: "2026-12-07T07:45:10Z"
 ---
 ## What it is
 MCP server `Feedbot`, catalogued on PulseMCP. MCP server for Feedbot, a Telegram-based community feedback tool that organizes bug reports and feature requests into a product backlog.

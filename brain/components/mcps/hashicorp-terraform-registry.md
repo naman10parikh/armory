@@ -8,12 +8,12 @@ source_url: https://github.com/hashicorp/terraform-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1562
+stars: 1564
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 202
-pushed_at: "2026-11-24T18:12:21Z"
+forks: 204
+pushed_at: "2026-12-08T17:46:45Z"
 ---
 ## What it is
 MCP server `Terraform Registry`, catalogued on PulseMCP. Integrates with HashiCorp's Terraform Registry APIs to enable provider documentation retrieval, module search, and infrastructure configuration discovery for Terraform workflows.

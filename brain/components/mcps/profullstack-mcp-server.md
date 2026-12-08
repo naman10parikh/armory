@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 45
 forks: 5
-pushed_at: "2026-11-22T20:47:28Z"
+pushed_at: "2026-12-02T14:35:58Z"
 ---
 ## What it is
 A comprehensive MCP server aggregating 20+ tools including SEO optimization, document conversion, domain lookup, email validation, QR generation, weather data, social media posting, security scanning, and more developer utilities.

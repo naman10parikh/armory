@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-22T17:23:28Z"
+pushed_at: "2026-12-04T15:58:25Z"
 ---
 ## What it is
 An undetected browser automation MCP server powered by nodriver, enabling AI agents to browse, scrape, and automate Chrome while evading anti-bot detection like Cloudflare. It offers 57 tools for navigation, snapshots, screenshots, session management, and more, with one-command setup for major MCP c

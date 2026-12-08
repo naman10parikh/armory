@@ -8,12 +8,12 @@ source_url: https://github.com/call518/mcp-airflow-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 54
+stars: 53
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
-pushed_at: "2026-11-23T07:52:30Z"
+forks: 15
+pushed_at: "2026-12-07T15:43:43Z"
 ---
 ## What it is
 MCP server `Apache Airflow`, catalogued on PulseMCP. Integrates with Apache Airflow clusters through REST API to provide complete workflow management including DAG operations, task monitoring, pool and variable management, XCom data access, and performance analytics with event logging and import error tracking.

@@ -8,12 +8,12 @@ source_url: https://github.com/bazylhorsey/obsidian-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 22
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-06T06:09:44Z"
+pushed_at: "2026-12-06T00:18:16Z"
 ---
 ## What it is
 MCP server `Obsidian`, catalogued on PulseMCP. Integrates with Obsidian vaults to provide knowledge graph analysis, note creation and editing, template management, tag-based searching, and Canvas file manipulation with support for multiple vault configurations and real-time file watching.

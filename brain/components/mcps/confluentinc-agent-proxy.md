@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, integration-services]
 forks: 2
-pushed_at: "2026-11-22T13:59:45Z"
+pushed_at: "2026-12-06T12:31:00Z"
 ---
 ## What it is
 Agent proxy for Confluent

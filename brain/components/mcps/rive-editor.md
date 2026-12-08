@@ -8,12 +8,12 @@ source_url: https://github.com/rive-app/rive-docs
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 63
-pushed_at: "2026-11-24T18:45:47Z"
+forks: 64
+pushed_at: "2026-12-08T19:25:06Z"
 ---
 ## What it is
 MCP server `Rive Editor`, catalogued on PulseMCP. Connects the Rive Editor to enable automated creation of complex View Models, State Machines, Layouts, and Shapes through natural language prompts, requiring the Early Access app to be running and 'End Prompt' commands to execute changes.

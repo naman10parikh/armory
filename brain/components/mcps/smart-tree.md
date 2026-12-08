@@ -8,12 +8,12 @@ source_url: https://github.com/8b-is/smart-tree
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 274
+stars: 275
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 31
-pushed_at: "2026-11-24T01:46:43Z"
+forks: 30
+pushed_at: "2026-12-05T16:10:30Z"
 ---
 ## What it is
 MCP server `Smart Tree`, catalogued on PulseMCP. Rust-based directory visualization and analysis tool that provides quantum compression, semantic analysis, and streaming modes with over 20 specialized tools for file system exploration, content discovery, and project understanding optimized for large codebase analysis.

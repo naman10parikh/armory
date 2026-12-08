@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-06T22:32:12Z"
+pushed_at: "2026-12-08T02:54:46Z"
 ---
 ## What it is
 MCP server `Memory`, catalogued on PulseMCP. Persistent, searchable, versioned memory for AI agents backed by Valkey or Redis with tag-based search and version history.

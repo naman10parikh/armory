@@ -8,11 +8,11 @@ source_url: https://github.com/seldonframe/seldonframe
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 70
+stars: 79
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 26
 pushed_at: "2026-10-09T09:25:50Z"
 ---
 ## What it is

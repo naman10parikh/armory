@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, databases]
-stars: 6386
-forks: 795
-pushed_at: "2026-11-24T18:44:29Z"
+stars: 6457
+forks: 804
+pushed_at: "2026-12-08T18:22:37Z"
 ---
 ## What it is
 Baserow database integration with table search, list, and row create, read, update, and delete capabilities.

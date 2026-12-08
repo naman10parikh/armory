@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-29T04:53:12Z"
+pushed_at: "2026-11-28T21:25:24Z"
 ---
 ## What it is
 MCP server `Aloha FYI Hawaii`, catalogued on PulseMCP. Hawaii tours, events, and deals from booking platforms for AI assistants.

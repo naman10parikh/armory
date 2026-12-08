@@ -8,13 +8,13 @@ source_url: https://github.com/shenyuexin/mobile-e2e-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-06-06T05:20:05Z"
+pushed_at: "2026-11-27T00:17:47Z"
 ---
 ## What it is
 AI-safe mobile device control via MCP: a policy-guarded, session-oriented mobile automation harness for AI agents with 66 MCP tools and an Explorer for automatic page traversal.

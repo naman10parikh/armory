@@ -8,12 +8,12 @@ source_url: https://github.com/putervision/vision-memory-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 39
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 0
 pushed_at: "2026-10-08T17:13:28Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/sandraschi/dreame-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-29T19:36:48Z"
+forks: 2
+pushed_at: "2026-12-08T09:12:40Z"
 ---
 ## What it is
 Enables control and monitoring of a Dreame robot vacuum via MCP tools, including cleaning, status, and map viewing through the cloud API.

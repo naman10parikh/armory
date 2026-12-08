@@ -8,14 +8,14 @@ source_url: https://github.com/derv82/wifit3
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3764
+stars: 3990
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 406
-pushed_at: "2026-11-23T01:08:22Z"
+forks: 442
+pushed_at: "2026-12-08T11:18:08Z"
 ---
 ## What it is
 Wifite but USB-only & cross-platform.

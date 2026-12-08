@@ -8,12 +8,12 @@ source_url: https://github.com/chrisdoc/hevy-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 551
+stars: 557
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 97
-pushed_at: "2026-11-23T09:10:57Z"
+forks: 96
+pushed_at: "2026-12-08T09:51:00Z"
 ---
 ## What it is
 MCP server `Hevy Fitness`, catalogued on PulseMCP. Integrates with the Hevy Fitness API to enable workout tracking, routine management, exercise template searching, and webhook notifications for comprehensive fitness data access and modification.

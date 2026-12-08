@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 33
-forks: 6
-pushed_at: "2026-11-24T18:48:07Z"
+stars: 34
+forks: 9
+pushed_at: "2026-12-08T19:27:25Z"
 ---
 ## What it is
 MCP server that blocks AI coding agents from repeating mistakes — turns thumbs-up/down feedback into enforced pre-action gates via PreToolUse hooks. Install: `npx thumbgate`.

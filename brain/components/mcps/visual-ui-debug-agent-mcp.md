@@ -8,13 +8,13 @@ source_url: https://github.com/samihalawa/visual-ui-debug-agent-mcp
 license: ISC License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 84
+stars: 86
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
-pushed_at: "2026-11-01T16:27:09Z"
+forks: 11
+pushed_at: "2026-12-01T16:53:27Z"
 ---
 ## What it is
 An MCP server that enables AI agents to autonomously test, debug, and analyze web interfaces visually using Playwright, with 30 tools for screenshots, workflows, performance, and visual comparison.

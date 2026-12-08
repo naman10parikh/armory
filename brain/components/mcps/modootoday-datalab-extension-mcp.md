@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T23:08:38Z"
+pushed_at: "2026-11-29T12:18:47Z"
 ---
 ## What it is
 A local MCP server that lets an AI app read your Naver data through your own browser, using the session you are already logged into.

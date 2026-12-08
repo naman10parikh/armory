@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-23T17:38:56Z"
+pushed_at: "2026-12-08T06:05:38Z"
 ---
 ## What it is
 MCP server `Mia-Platform Console`, catalogued on PulseMCP. Integrate with Mia-Platform Console APIs for platform engineering and cloud operations

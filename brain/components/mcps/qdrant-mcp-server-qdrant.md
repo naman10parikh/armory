@@ -8,12 +8,12 @@ source_url: https://github.com/qdrant/mcp-server-qdrant
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1577
+stars: 1586
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 310
-pushed_at: "2026-11-24T18:31:39Z"
+forks: 315
+pushed_at: "2026-12-04T00:13:00Z"
 ---
 ## What it is
 MCP server `Qdrant`, catalogued on PulseMCP. Store and retrieve vector-based memories for AI systems.

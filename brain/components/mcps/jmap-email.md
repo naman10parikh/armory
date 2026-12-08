@@ -8,12 +8,12 @@ source_url: https://github.com/wyattjoh/jmap-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 180
+stars: 181
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 31
-pushed_at: "2026-11-04T20:46:04Z"
+pushed_at: "2026-12-08T04:51:11Z"
 ---
 ## What it is
 MCP server `JMAP Email`, catalogued on PulseMCP. Integrates with JMAP-compliant email servers to provide comprehensive email management including search, retrieval, mailbox operations, message actions, and composition with reply functionality.

@@ -8,13 +8,13 @@ source_url: https://github.com/realloon/RimSage
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 102
+stars: 106
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-11-23T09:40:22Z"
+pushed_at: "2026-12-05T13:18:51Z"
 ---
 ## What it is
 Search and browse RimWorld source code, definitions, and C# symbols via MCP tools.

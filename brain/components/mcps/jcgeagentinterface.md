@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-22T19:02:15Z"
+pushed_at: "2026-12-03T10:19:06Z"
 ---
 ## What it is
 MCP-compatible interface for discovering, loading, solving, validating, and inspecting JCGE computable general equilibrium models.

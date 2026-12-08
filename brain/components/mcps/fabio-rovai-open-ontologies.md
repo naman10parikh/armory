@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 2956
-forks: 331
-pushed_at: "2026-11-24T03:21:40Z"
+stars: 3200
+forks: 361
+pushed_at: "2026-12-07T08:52:41Z"
 ---
 ## What it is
 AI-native ontology engineering with 39 tools and 5 prompts for OWL/RDF/SPARQL. Validate, query, diff, lint, version, and govern knowledge graphs via Oxigraph triple store.

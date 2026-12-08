@@ -8,11 +8,11 @@ source_url: https://github.com/zh19980811/easy-mcp-autocad
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 287
+stars: 294
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
+forks: 51
 pushed_at: "2026-10-15T03:25:53Z"
 ---
 ## What it is

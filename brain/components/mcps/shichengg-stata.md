@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-08-29T14:09:34Z"
+pushed_at: "2026-12-05T12:52:32Z"
 ---
 ## What it is
 MCP server `Stata`, catalogued on PulseMCP. MCP server for controlling the Stata GUI on Windows via COM automation for AI-assisted statistical analysis.

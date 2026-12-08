@@ -8,14 +8,14 @@ source_url: https://github.com/itai-gendler/pdd-kit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 108
+stars: 110
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11
-pushed_at: "2026-11-24T14:38:24Z"
+forks: 12
+pushed_at: "2026-12-08T12:11:19Z"
 ---
 ## What it is
 Product-Driven Development for coding agents

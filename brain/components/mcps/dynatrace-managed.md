@@ -8,11 +8,11 @@ source_url: https://github.com/dynatrace-oss/dynatrace-managed-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 14
 pushed_at: "2026-11-13T12:58:30Z"
 ---
 ## What it is

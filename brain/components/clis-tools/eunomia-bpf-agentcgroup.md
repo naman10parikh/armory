@@ -8,13 +8,13 @@ source_url: https://github.com/eunomia-bpf/agentcgroup
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 85
+stars: 89
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6
+forks: 8
 pushed_at: "2026-11-14T02:06:04Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/dgunning/edgartools
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2876
+stars: 2935
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 534
-pushed_at: "2026-11-24T17:04:36Z"
+forks: 547
+pushed_at: "2026-12-03T02:14:59Z"
 ---
 ## What it is
 MCP server `Edgar Tools`, catalogued on PulseMCP. Open-source SEC EDGAR toolkit with tools for every filing type and no API key required.

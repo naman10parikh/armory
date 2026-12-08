@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-05T20:51:02Z"
+pushed_at: "2026-12-08T16:22:12Z"
 ---
 ## What it is
 MCP server `Transcript Magic`, catalogued on PulseMCP. Generates transcripts from YouTube, TikTok, Instagram, and Facebook videos via hosted MCP endpoints.

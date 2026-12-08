@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-11-23T14:06:02Z"
+pushed_at: "2026-12-07T14:15:42Z"
 ---
 ## What it is
 MCP server `SSH Orchestrator`, catalogued on PulseMCP. Provides secure SSH fleet orchestration with policy-enforced command execution across multiple servers, featuring deny-by-default security, host discovery, batch operations, and audit logging for infrastructure automation and compliance-aware server management.

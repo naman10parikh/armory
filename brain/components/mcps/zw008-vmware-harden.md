@@ -8,11 +8,11 @@ source_url: https://github.com/zw008/vmware-harden
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-11-19T03:20:09Z"
 ---
 ## What it is

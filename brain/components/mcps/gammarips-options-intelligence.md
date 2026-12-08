@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-16T15:24:56Z"
+pushed_at: "2026-11-24T22:19:27Z"
 ---
 ## What it is
 Anti-firehose options-flow data for AI agents: curated daily pool, features, realized outcomes.

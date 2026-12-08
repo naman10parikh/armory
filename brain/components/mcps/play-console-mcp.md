@@ -8,13 +8,13 @@ source_url: https://github.com/OrellBuehler/play-console-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-22T01:27:59Z"
+forks: 2
+pushed_at: "2026-12-05T20:58:43Z"
 ---
 ## What it is
 Enables AI agents to manage Google Play Console reviews and Android app releases, including replying to reviews, promoting releases, managing staged rollouts, and checking crash/ANR vitals.

@@ -8,12 +8,12 @@ source_url: https://github.com/huggingface/lighteval
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 2591
+stars: 2600
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, huggingface, benchmark, lightweight]
-forks: 624
+forks: 647
 pushed_at: "2026-11-18T00:35:15Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-17T02:29:13Z"
+pushed_at: "2026-12-08T06:10:53Z"
 ---
 ## What it is
 Enables AI agents to manage Autotest AI projects, screens, test cases, and test runs through natural language commands.

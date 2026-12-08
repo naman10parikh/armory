@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-04-22T09:48:31Z"
+pushed_at: "2026-12-01T09:43:35Z"
 ---
 ## What it is
 MCP server `Statistics Sweden`, catalogued on PulseMCP. Access 1,200+ official Swedish statistics tables covering population, economy, environment, and labor market data

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T21:43:12Z"
+pushed_at: "2026-12-06T23:07:26Z"
 ---
 ## What it is
 MCP server for semantic search over a solved-issues engineering knowledge base. Built on FastMCP with sqlite-vec and sentence-transformers; exposes recall, remember, list_recent, verify, and get tools so agents can retrieve and log fixes.

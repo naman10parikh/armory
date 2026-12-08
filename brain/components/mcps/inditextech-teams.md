@@ -8,12 +8,12 @@ source_url: https://github.com/inditextech/mcp-teams-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 469
+stars: 470
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 41
-pushed_at: "2026-11-23T16:21:51Z"
+forks: 42
+pushed_at: "2026-12-03T12:50:42Z"
 ---
 ## What it is
 MCP server `Microsoft Teams`, catalogued on PulseMCP. Integrates with Microsoft Teams to enable reading messages, creating threads, replying to messages, and mentioning team members through Azure bot credentials.

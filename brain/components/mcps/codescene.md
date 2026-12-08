@@ -8,12 +8,12 @@ source_url: https://github.com/codescene-oss/codescene-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 86
+stars: 93
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-11-23T13:35:45Z"
+pushed_at: "2026-12-06T19:25:19Z"
 ---
 ## What it is
 MCP server `CodeScene`, catalogued on PulseMCP. Code Health analysis and technical debt management

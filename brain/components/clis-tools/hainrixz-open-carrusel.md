@@ -8,13 +8,13 @@ source_url: https://github.com/Hainrixz/open-carrusel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 533
+stars: 542
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 94
+forks: 97
 pushed_at: "2026-10-25T06:03:00Z"
 ---
 ## What it is

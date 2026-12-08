@@ -8,12 +8,12 @@ source_url: https://github.com/smilemin07/korean-rnd-regs-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 7
 pushed_at: "2026-11-12T10:13:41Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/dcatfly/weixin_claude_code
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 56
+stars: 55
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 11
 pushed_at: "2026-03-26T11:09:28Z"
 ---
 ## What it is

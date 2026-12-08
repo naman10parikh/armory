@@ -8,14 +8,14 @@ source_url: https://github.com/fal-ai/fal
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 983
+stars: 993
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 107
-pushed_at: "2026-11-24T16:50:35Z"
+forks: 110
+pushed_at: "2026-12-08T18:29:03Z"
 ---
 ## What it is
 ⚡ Fastest way to serve open source ML models to millions

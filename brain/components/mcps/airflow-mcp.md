@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T11:47:18Z"
+pushed_at: "2026-12-05T13:06:24Z"
 ---
 ## What it is
 Enables natural language interaction with Apache Airflow for querying DAGs, monitoring execution, and troubleshooting failures.

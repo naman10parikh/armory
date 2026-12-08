@@ -8,7 +8,7 @@ source_url: https://github.com/china-qijizhifeng/Work2Skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 41
+stars: 42
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13

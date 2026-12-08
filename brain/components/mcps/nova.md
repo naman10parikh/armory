@@ -8,13 +8,13 @@ source_url: https://github.com/bigduu/Nova
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T17:52:02Z"
+pushed_at: "2026-12-06T10:50:57Z"
 ---
 ## What it is
 Gives an LLM agent control of the macOS desktop from a single self-contained Rust binary: Set-of-Mark numbered screenshots, Accessibility-tree clicks with browser-JS fallback for web content, Apple Vision OCR, mouse, keyboard, and clipboard.

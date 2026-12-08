@@ -8,13 +8,13 @@ source_url: https://github.com/fireostendere/mcp_diptrace
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-11-22T15:05:54Z"
+forks: 3
+pushed_at: "2026-12-02T17:09:20Z"
 ---
 ## What it is
 Enables reading, analysis, and safe modification of DipTrace PCB designs via natural language, with live integration and offline XML support.

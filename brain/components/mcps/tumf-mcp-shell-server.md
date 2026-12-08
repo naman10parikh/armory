@@ -8,12 +8,12 @@ source_url: https://github.com/tumf/mcp-shell-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 202
+stars: 201
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 50
-pushed_at: "2026-11-18T01:14:07Z"
+forks: 51
+pushed_at: "2026-12-06T19:31:43Z"
 ---
 ## What it is
 MCP server `Shell Command`, catalogued on PulseMCP. Execute whitelisted shell commands on the host system via asyncio.

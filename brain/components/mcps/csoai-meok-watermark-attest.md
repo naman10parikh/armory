@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T01:05:57Z"
+pushed_at: "2026-12-08T04:11:02Z"
 ---
 ## What it is
 MCP server `MEOK Watermark Attest`, catalogued on PulseMCP. Generate C2PA manifests, invisible watermarks, and HMAC-signed attestations for EU AI Act Article 50 transparency compliance.

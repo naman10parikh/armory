@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T23:31:53Z"
+pushed_at: "2026-12-01T01:20:01Z"
 ---
 ## What it is
 Enables AI assistants to manage Flow Relay projects, generate handoffs and insights, and interact with integrations like Discord through natural language.

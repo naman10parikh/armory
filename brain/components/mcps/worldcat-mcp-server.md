@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-04T05:59:36Z"
+pushed_at: "2026-12-04T19:47:15Z"
 ---
 ## What it is
 Enables searching WorldCat's library catalog for bibliographic records, editions, citations, and exports in various formats via natural language.

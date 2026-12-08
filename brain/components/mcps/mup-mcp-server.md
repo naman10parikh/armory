@@ -8,13 +8,13 @@ source_url: https://github.com/Ricky610329/mup
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-05T09:56:42Z"
+pushed_at: "2026-11-29T04:05:23Z"
 ---
 ## What it is
 Enables LLM chat interfaces to load and interact with interactive UI components (MUPs) such as slides, PDF readers, and sound pads, allowing both users and the LLM to operate them through function calls.

@@ -8,12 +8,12 @@ source_url: https://github.com/assistant-ui/assistant-ui
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13400
+stars: 13581
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1367
-pushed_at: "2026-11-24T18:17:49Z"
+forks: 1396
+pushed_at: "2026-12-08T19:16:34Z"
 ---
 ## What it is
 MCP server `Assistant UI`, catalogued on PulseMCP. The MCP server tools have been designed to allow an agent to query the specific information it needs to complete an assistant-ui related task - for example: implementing chat components, integrating with different runtimes, understanding component architecture, and troubleshooting issues.

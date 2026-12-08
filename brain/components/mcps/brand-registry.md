@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-20T19:56:22Z"
+pushed_at: "2026-12-04T12:51:38Z"
 ---
 ## What it is
 MCP server that exposes brand identity guidelines (visual look and voice) as markdown, enabling LLMs to produce on-brand content.

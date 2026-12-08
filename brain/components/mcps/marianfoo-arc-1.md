@@ -8,12 +8,12 @@ source_url: https://github.com/marianfoo/arc-1
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 267
+stars: 287
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 76
-pushed_at: "2026-11-24T14:39:29Z"
+forks: 83
+pushed_at: "2026-12-08T07:31:25Z"
 ---
 ## What it is
 MCP server `ARC-1`, catalogued on PulseMCP. Connect AI agents to SAP ABAP systems for reading, writing, and managing SAP data.

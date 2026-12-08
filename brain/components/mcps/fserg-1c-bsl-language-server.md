@@ -8,7 +8,7 @@ source_url: https://github.com/fserg/1c-lsp-mcp-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 26
+stars: 25
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

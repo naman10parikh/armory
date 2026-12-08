@@ -8,12 +8,12 @@ source_url: https://github.com/philflowio/dav-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 47
+stars: 50
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-11-18T19:53:54Z"
+forks: 19
+pushed_at: "2026-11-27T12:06:36Z"
 ---
 ## What it is
 MCP server `DAV`, catalogued on PulseMCP. AI-orchestrated calendars, contacts, and tasks across any CalDAV/CardDAV platform — 26 field-agnostic tools.

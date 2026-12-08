@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-23T13:00:35Z"
+pushed_at: "2026-12-07T13:13:27Z"
 ---
 ## What it is
 MCP server `PDF`, catalogued on PulseMCP. Creative PDF generation with full emoji, Unicode, and offline support

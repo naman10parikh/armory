@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-22T06:06:27Z"
+pushed_at: "2026-11-29T06:06:00Z"
 ---
 ## What it is
 Extracts Glassdoor employer reviews and returns them as structured JSON, usable as an MCP tool in AI agents.

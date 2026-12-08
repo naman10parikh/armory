@@ -8,11 +8,11 @@ source_url: https://github.com/davehenke/rekordbox-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 138
+stars: 141
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
+forks: 21
 pushed_at: "2026-04-15T10:56:13Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/bulatko/vk-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-10-10T10:55:35Z"
+pushed_at: "2026-11-30T14:32:28Z"
 ---
 ## What it is
 MCP server `VK`, catalogued on PulseMCP. Integrates with VK (VKontakte) social network API for reading user profiles, wall posts, groups, friends, newsfeeds, and photos, plus creating posts and comments.

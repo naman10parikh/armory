@@ -8,11 +8,11 @@ source_url: https://github.com/twelvedata/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 87
+stars: 92
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
+forks: 28
 pushed_at: "2026-11-16T12:00:07Z"
 ---
 ## What it is

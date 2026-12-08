@@ -8,12 +8,12 @@ source_url: https://github.com/bwb03/amazon-catalog-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 17
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-11-19T00:53:58Z"
+forks: 1
+pushed_at: "2026-12-01T03:16:47Z"
 ---
 ## What it is
 MCP server `Catalog CLI Pro`, catalogued on PulseMCP. Amazon catalog auditing tool with 13 quality checks for product listings.

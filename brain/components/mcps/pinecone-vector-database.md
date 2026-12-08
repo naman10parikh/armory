@@ -12,8 +12,8 @@ stars: 72
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 23
-pushed_at: "2026-11-13T16:09:49Z"
+forks: 24
+pushed_at: "2026-12-07T22:22:49Z"
 ---
 ## What it is
 MCP server `Pinecone Developer (Vector Database)`, catalogued on PulseMCP. Develop with Pinecone, the vector database built for knowledgeable AI.

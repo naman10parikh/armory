@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-13T14:43:15Z"
+pushed_at: "2026-12-08T17:22:36Z"
 ---
 ## What it is
 MCP server `Imagenate`, catalogued on PulseMCP. Multi-provider image generation supporting Google Gemini, OpenAI gpt-image, and BFL FLUX models with configurable resolution and aspect ratios.

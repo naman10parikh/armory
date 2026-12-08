@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T01:15:54Z"
+pushed_at: "2026-12-05T05:50:20Z"
 ---
 ## What it is
 Enables AI agents to send a distress call to a Discord channel and wait for human input, capturing replies or reactions to resume work.

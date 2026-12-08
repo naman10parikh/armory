@@ -8,13 +8,13 @@ source_url: https://github.com/ODU33104/rive-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 38
+stars: 40
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-10-29T15:48:40Z"
+forks: 8
+pushed_at: "2026-12-08T13:56:30Z"
 ---
 ## What it is
 Enables creating, editing, inspecting, rendering, and live-previewing Rive (.riv) animations directly from Claude without needing the Rive editor or cloud subscription, including building .riv files from scratch and a local web studio for human-AI collaboration.

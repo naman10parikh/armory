@@ -13,7 +13,7 @@ related: []
 tags: [mcp, search-data-extraction]
 stars: 9
 forks: 8
-pushed_at: "2026-11-18T14:27:18Z"
+pushed_at: "2026-12-06T14:20:13Z"
 ---
 ## What it is
 Best people search engine that reduces the time spent on talent discovery

@@ -8,11 +8,11 @@ source_url: https://github.com/gitmotion/ntfy-me-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 77
+stars: 79
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
+forks: 17
 pushed_at: "2026-10-08T00:57:03Z"
 ---
 ## What it is

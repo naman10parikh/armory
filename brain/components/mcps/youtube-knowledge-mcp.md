@@ -8,13 +8,13 @@ source_url: https://github.com/teobouancheau/youtube-knowledge-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-02T15:02:11Z"
+pushed_at: "2026-12-07T18:44:56Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server that gives AI assistants the ability to search, analyze, and extract knowledge from YouTube videos.

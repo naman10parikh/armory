@@ -8,12 +8,12 @@ source_url: https://github.com/getdynamoi/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-24T18:01:55Z"
+pushed_at: "2026-12-08T00:57:46Z"
 ---
 ## What it is
 MCP server `Dynamoi`, catalogued on PulseMCP. Manage music promotion and YouTube growth campaigns through automated Meta and Google ad campaigns.

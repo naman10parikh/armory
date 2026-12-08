@@ -8,13 +8,13 @@ source_url: https://github.com/elViRafa/agentic-memory
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T22:54:23Z"
+pushed_at: "2026-12-06T00:27:07Z"
 ---
 ## What it is
 Enables AI coding assistants to store and retrieve project-aware context as plain Markdown files locally, with no cloud or vector database required.

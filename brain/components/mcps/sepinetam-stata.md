@@ -12,8 +12,8 @@ stars: 285
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 36
-pushed_at: "2026-11-06T10:48:44Z"
+forks: 38
+pushed_at: "2026-11-30T14:41:43Z"
 ---
 ## What it is
 MCP server `Stata`, catalogued on PulseMCP. Perform regression anlayses with Stata.

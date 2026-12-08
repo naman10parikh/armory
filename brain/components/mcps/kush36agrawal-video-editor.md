@@ -8,11 +8,11 @@ source_url: https://github.com/kush36agrawal/video_editor_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 52
+stars: 54
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 12
 pushed_at: "2025-01-04T17:43:36Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/fernandoabolafio/repobase
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 4
 pushed_at: "2026-01-31T11:37:57Z"
 ---
 ## What it is

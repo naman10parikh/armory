@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 16
 forks: 2
-pushed_at: "2026-11-07T02:24:23Z"
+pushed_at: "2026-12-03T18:02:48Z"
 ---
 ## What it is
 A universal MCP aggregator toolkit that connects AI agents to multiple MCP servers through a single unified configuration. Features ready-made templates, cross-repo prompt workflows, and an npm package for zero-config installation.universal MCP aggregator toolkit that connects AI agents to multiple MCP servers through a single unified configuration. Features ready-made templates, cross-repo prompt workflows, and an npm package for zero-config installation.

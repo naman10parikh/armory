@@ -8,12 +8,12 @@ source_url: https://github.com/jack1590/rokumcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-15T18:09:33Z"
+pushed_at: "2026-12-07T13:22:06Z"
 ---
 ## What it is
 MCP server `Roku`, catalogued on PulseMCP. Automates Roku devices through app deployment, remote control commands, screenshot capture, SceneGraph inspection, and debug console access.

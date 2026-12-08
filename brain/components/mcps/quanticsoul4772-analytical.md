@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T09:08:49Z"
+pushed_at: "2026-11-30T09:08:28Z"
 ---
 ## What it is
 MCP server `Analytical`, catalogued on PulseMCP. Enhances structured problem-solving and analytical reasoning with tools for research verification, statistical analysis, logical reasoning, and multi-perspective generation for data analysts, researchers, and decision-makers.

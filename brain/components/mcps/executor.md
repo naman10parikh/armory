@@ -8,13 +8,13 @@ source_url: https://github.com/RhysSullivan/executor
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4583
+stars: 4822
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 430
-pushed_at: "2026-11-24T00:39:44Z"
+forks: 451
+pushed_at: "2026-12-08T11:35:56Z"
 ---
 ## What it is
 An integration layer for AI agents that provides a catalog of tools from various sources (OpenAPI, GraphQL, MCP, etc.) and can be used as an MCP server for compatible agents.

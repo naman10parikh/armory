@@ -8,13 +8,13 @@ source_url: https://github.com/Neboy72/nexus-memory
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-24T06:46:07Z"
+pushed_at: "2026-12-06T10:38:27Z"
 ---
 ## What it is
 Nexus Memory gives every MCP-compatible agent one persistent, self-hosted shared memory with hybrid retrieval, drift detection, and anti-poisoning features.

@@ -8,13 +8,13 @@ source_url: https://github.com/bit2me-devs/bit2me-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-23T08:10:12Z"
+forks: 2
+pushed_at: "2026-12-07T08:07:50Z"
 ---
 ## What it is
 Enables AI assistants to interact with the Bit2Me cryptocurrency ecosystem, including real-time market data, wallet management, trading, and products like Earn and Loans.

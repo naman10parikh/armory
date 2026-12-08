@@ -8,14 +8,14 @@ source_url: https://github.com/getzep/graphiti
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 33064
+stars: 33398
 eval_score: null
 mentions: 1
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, memory]
-forks: 3405
-pushed_at: "2026-11-24T17:09:14Z"
+forks: 3454
+pushed_at: "2026-12-08T17:16:34Z"
 ---
 ## What it is
 Build Real-Time Knowledge Graphs for AI Agents

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-09-11T20:03:13Z"
+pushed_at: "2026-12-02T20:16:25Z"
 ---
 ## What it is
 MCP server `Easy Notion`, catalogued on PulseMCP. Markdown-first Notion integration with 92% fewer tokens than the official Notion MCP server.

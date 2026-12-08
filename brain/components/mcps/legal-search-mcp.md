@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-09T14:02:19Z"
+pushed_at: "2026-12-01T01:46:57Z"
 ---
 ## What it is
 This MCP server provides Korean legal search tools for finding judgments, statutes, and sentencing statistics, and computing sentencing ranges.

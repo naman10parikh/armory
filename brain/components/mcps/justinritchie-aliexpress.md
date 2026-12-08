@@ -8,11 +8,11 @@ source_url: https://github.com/justinritchie/aliexpress-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-07-22T00:06:36Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/mdadul/db-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T20:32:36Z"
+pushed_at: "2026-12-06T13:02:35Z"
 ---
 ## What it is
 Provides read-only access to databases for MCP-compatible AI tools, allowing schema exploration and SELECT queries without exposing credentials or risking data changes.

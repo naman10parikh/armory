@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-11-23T18:09:17Z"
+pushed_at: "2026-12-07T21:40:51Z"
 ---
 ## What it is
 MCP server that exposes job search data from multiple boards, enabling clients to query and manage job listings via natural language.

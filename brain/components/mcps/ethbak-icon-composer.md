@@ -8,12 +8,12 @@ source_url: https://github.com/ethbak/icon-composer-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 74
+stars: 77
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-03T15:22:42Z"
+pushed_at: "2026-12-08T03:08:01Z"
 ---
 ## What it is
 MCP server `Icon Composer`, catalogued on PulseMCP. Creates Apple .icon bundles with Liquid Glass effects for iOS 26+.

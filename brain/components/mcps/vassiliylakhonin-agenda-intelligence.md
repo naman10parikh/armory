@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-24T12:20:16Z"
+pushed_at: "2026-12-08T17:04:26Z"
 ---
 ## What it is
 MCP server `Agenda Intelligence`, catalogued on PulseMCP. Generate auditable strategic-risk memos covering sanctions, regulatory, geopolitical, and trade intelligence.

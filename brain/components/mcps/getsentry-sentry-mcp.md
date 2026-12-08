@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, monitoring]
-stars: 975
-forks: 190
-pushed_at: "2026-11-24T18:40:05Z"
+stars: 989
+forks: 197
+pushed_at: "2026-12-08T19:08:30Z"
 ---
 ## What it is
 Sentry.io integration for error tracking and performance monitoring

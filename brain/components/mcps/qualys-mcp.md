@@ -8,12 +8,12 @@ source_url: https://github.com/nelssec/qualys-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
+forks: 9
 pushed_at: "2026-07-08T03:40:49Z"
 ---
 ## What it is

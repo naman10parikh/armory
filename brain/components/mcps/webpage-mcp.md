@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-11-24T13:01:10Z"
+forks: 7
+pushed_at: "2026-11-26T03:34:10Z"
 ---
 ## What it is
 Enables AI assistants to control your webpage via MCP, allowing navigation, screenshots, clicks, content reading, and more through a Chrome extension.

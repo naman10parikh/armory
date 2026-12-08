@@ -8,14 +8,14 @@ source_url: https://github.com/langchain-ai/langsmith-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 81
+stars: 82
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 22
-pushed_at: "2026-11-24T17:36:01Z"
+forks: 23
+pushed_at: "2026-12-08T19:11:27Z"
 ---
 ## What it is
 A coding agent-first CLI for interacting with LangSmith.

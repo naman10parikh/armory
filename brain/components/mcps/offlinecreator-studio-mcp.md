@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T08:49:04Z"
+pushed_at: "2026-11-25T00:38:06Z"
 ---
 ## What it is
 MCP server for OfflineCreator Studio that enables image and video generation, including model listing, credit management, generation tasks, and output downloads.

@@ -8,14 +8,14 @@ source_url: https://github.com/alibaba/aacr-bench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 268
+stars: 278
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 35
-pushed_at: "2026-11-24T06:30:42Z"
+forks: 37
+pushed_at: "2026-12-03T03:41:01Z"
 ---
 ## What it is
 An Alibaba open-source multi-language benchmark for evaluating LLMs in repository-level automatic code review, featuring an AI-assisted and expert-verified dataset.

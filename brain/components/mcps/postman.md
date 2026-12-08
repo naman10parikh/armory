@@ -8,12 +8,12 @@ source_url: https://github.com/postmanlabs/postman-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 333
+stars: 337
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 86
-pushed_at: "2026-11-20T12:55:25Z"
+pushed_at: "2026-12-03T15:50:33Z"
 ---
 ## What it is
 MCP server `Postman`, catalogued on PulseMCP. Connect AI agents, assistants, and chatbots directly to your APIs on Postman.

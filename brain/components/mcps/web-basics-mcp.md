@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-02T11:11:55Z"
+forks: 1
+pushed_at: "2026-11-28T09:36:50Z"
 ---
 ## What it is
 A self-hosted MCP server providing web search and URL fetching tools, running locally without external API keys or accounts.

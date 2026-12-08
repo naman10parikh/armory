@@ -8,14 +8,14 @@ source_url: https://github.com/fathah/hermes-desktop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14626
+stars: 14686
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 1639
-pushed_at: "2026-11-18T06:21:02Z"
+forks: 1641
+pushed_at: "2026-12-03T06:46:13Z"
 ---
 ## What it is
 Desktop Companion for Hermes Agent

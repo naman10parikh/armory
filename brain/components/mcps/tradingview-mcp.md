@@ -8,13 +8,13 @@ source_url: https://github.com/atilaahmettaner/tradingview-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5334
+stars: 5387
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1041
-pushed_at: "2026-11-20T19:05:01Z"
+forks: 1043
+pushed_at: "2026-12-06T13:45:37Z"
 ---
 ## What it is
 AI-powered trading toolkit with backtesting, live sentiment, Yahoo Finance data, and 30+ technical analysis tools, integrated as an MCP server for Claude and other AI clients.

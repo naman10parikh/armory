@@ -8,13 +8,13 @@ source_url: https://github.com/agentgateway/agentgateway
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6402
+stars: 6728
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, integration-services]
-forks: 1130
-pushed_at: "2026-11-24T18:35:31Z"
+forks: 1182
+pushed_at: "2026-12-08T19:13:29Z"
 mentions: 2
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/manykarim/rf-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 118
+stars: 120
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
-pushed_at: "2026-11-19T12:25:21Z"
+forks: 21
+pushed_at: "2026-12-06T07:38:56Z"
 ---
 ## What it is
 RobotMCP is a comprehensive Model Context Protocol (MCP) server that bridges the gap between human language and Robot Framework automation. It enables AI agents to understand test intentions, execute steps interactively, and generate complete test suites from successful executions.

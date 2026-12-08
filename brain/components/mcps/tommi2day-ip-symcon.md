@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-23T19:47:01Z"
+pushed_at: "2026-12-01T07:10:49Z"
 ---
 ## What it is
 MCP server `IP-Symcon`, catalogued on PulseMCP. Controls and monitors smart home devices and automations through the IP-Symcon platform.

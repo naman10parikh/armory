@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-17T18:43:31Z"
+pushed_at: "2026-12-01T17:33:30Z"
 ---
 ## What it is
 Enables extracting action items from meeting transcripts and managing them in Notion, with duplicate detection and human review.

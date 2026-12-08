@@ -8,13 +8,13 @@ source_url: https://github.com/nextbillion-ai/nextbillion-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-17T10:40:58Z"
+pushed_at: "2026-12-03T22:00:28Z"
 ---
 ## What it is
 Exposes NextBillion.ai location APIs as MCP tools for AI agents, including geocoding, place search, routing, distance matrices, isochrones, and static maps.

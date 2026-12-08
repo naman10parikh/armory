@@ -8,13 +8,13 @@ source_url: https://github.com/truera/trulens
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 3669
+stars: 3718
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, rag, tracking, dashboard]
-forks: 408
-pushed_at: "2026-11-23T15:36:38Z"
+forks: 428
+pushed_at: "2026-12-04T15:44:35Z"
 mentions: 1
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/samihalawa/mcp-server-smtp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 26
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-11-02T21:26:25Z"
+pushed_at: "2026-11-29T20:36:58Z"
 ---
 ## What it is
 MCP server `SMTP Email Manager`, catalogued on PulseMCP. Provides SMTP email functionality with tools for sending individual and bulk emails, managing configurations, and creating customizable templates with variable substitution for automated, personalized email campaigns.

@@ -8,14 +8,14 @@ source_url: https://github.com/SWE-agent/SWE-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20867
+stars: 20946
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2285
-pushed_at: "2026-11-23T23:02:05Z"
+forks: 2295
+pushed_at: "2026-12-08T00:01:24Z"
 ---
 ## What it is
 SWE-agent takes a GitHub issue and tries to automatically fix it, using your LM of choice. It can also be employed for offensive cybersecurity or competitive coding challenges. [NeurIPS 2024]

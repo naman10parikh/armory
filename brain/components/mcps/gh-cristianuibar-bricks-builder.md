@@ -8,12 +8,12 @@ source_url: https://github.com/cristianuibar/bricks-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 125
+stars: 123
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-11-24T18:34:58Z"
+pushed_at: "2026-12-07T23:01:26Z"
 ---
 ## What it is
 MCP server `Bricks Builder`, catalogued on PulseMCP. WordPress plugin providing MCP server for Bricks Builder site management with natural language control.

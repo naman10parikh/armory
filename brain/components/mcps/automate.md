@@ -8,13 +8,13 @@ source_url: https://github.com/yuruotong1/autoMate
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4008
+stars: 4013
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 491
-pushed_at: "2026-09-18T00:02:05Z"
+forks: 494
+pushed_at: "2026-12-07T09:38:42Z"
 ---
 ## What it is
 A personal AI assistant server that provides MCP tools for notes, files, reminders, memory, shell, browser, and 30+ SaaS integrations, enabling AI clients to access and manage your data across sessions.

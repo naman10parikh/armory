@@ -12,8 +12,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claudable, claude-esp]
 tags: [client, cli]
-stars: 3128
-forks: 195
+stars: 3131
+forks: 194
 pushed_at: "2026-02-26T21:48:10Z"
 ---
 ## What it is

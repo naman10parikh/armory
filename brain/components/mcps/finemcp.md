@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-05-20T13:21:36Z"
+pushed_at: "2026-12-08T16:45:28Z"
 ---
 ## What it is
 MCP server `FineMCP`, catalogued on PulseMCP. A production-grade Go framework for building MCP servers and clients with 16 middleware, 5 transports, and OpenTelemetry support.

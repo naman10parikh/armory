@@ -8,14 +8,14 @@ source_url: https://github.com/AnswerDotAI/llms-txt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2701
+stars: 2725
 eval_score: 1
 mentions: 3
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 189
-pushed_at: "2026-09-24T18:21:11Z"
+forks: 192
+pushed_at: "2026-12-03T19:59:07Z"
 ---
 ## What it is
 The /llms.txt file, helping language models use your website

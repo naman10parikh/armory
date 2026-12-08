@@ -8,13 +8,13 @@ source_url: https://github.com/handaas/research-report-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-28T03:47:20Z"
+pushed_at: "2026-12-07T13:36:54Z"
 ---
 ## What it is
 Enables search and retrieval of industry research reports, including company research, macro strategy, and thematic reports, with filtering and detail lookup via natural language.

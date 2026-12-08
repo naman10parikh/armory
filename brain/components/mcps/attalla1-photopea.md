@@ -8,11 +8,11 @@ source_url: https://github.com/attalla1/photopea-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 56
+stars: 58
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 13
 pushed_at: "2026-11-03T08:23:05Z"
 ---
 ## What it is

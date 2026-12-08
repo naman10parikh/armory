@@ -8,11 +8,11 @@ source_url: https://github.com/jamubc/gemini-mcp-tool
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2309
+stars: 2324
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 204
+forks: 205
 pushed_at: "2026-11-15T03:06:12Z"
 ---
 ## What it is

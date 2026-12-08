@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-15T16:29:40Z"
+pushed_at: "2026-11-27T04:32:45Z"
 ---
 ## What it is
 Enables querying maritime vessel data via MCP tools and resources, including vessel search, port proximity, and vessel details lookups.

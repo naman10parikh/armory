@@ -8,13 +8,13 @@ source_url: https://github.com/0h-MARVVV/giants-editor-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-06T16:59:05Z"
+pushed_at: "2026-11-30T16:51:50Z"
 ---
 ## What it is
 Enables Claude to drive a live GIANTS Editor 10.x (FS25) session with 59 tools for terrain editing, field creation, asset placement, map audits, and more through natural language.

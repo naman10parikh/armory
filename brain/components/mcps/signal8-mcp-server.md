@@ -8,13 +8,13 @@ source_url: https://github.com/signal8ai/signal8-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 52
+stars: 44
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-21T04:54:38Z"
+pushed_at: "2026-12-08T04:07:06Z"
 ---
 ## What it is
 Provides AI agents with direct access to SEC filing intelligence, company fundamentals, dilution risk scoring, and cross-company analytics for financial research.

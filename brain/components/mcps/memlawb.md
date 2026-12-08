@@ -8,13 +8,13 @@ source_url: https://github.com/Gitlawb/memlawb
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 69
+stars: 75
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 15
-pushed_at: "2026-11-06T10:31:29Z"
+pushed_at: "2026-12-08T04:09:54Z"
 ---
 ## What it is
 Zero-knowledge, self-hostable MCP server providing encrypted durable memory for AI agents, with tools to save, recall, search, list, and delete memories.

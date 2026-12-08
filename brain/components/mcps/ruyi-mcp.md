@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-11-24T06:54:48Z"
+forks: 9
+pushed_at: "2026-12-01T13:32:55Z"
 ---
 ## What it is
 Community MCP server for RuyiPage enabling browser automation, fingerprint analysis, network interception, and human behavior simulation via 56 MCP tools.

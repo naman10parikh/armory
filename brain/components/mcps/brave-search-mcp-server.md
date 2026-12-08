@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T00:58:57Z"
+pushed_at: "2026-12-07T02:18:55Z"
 ---
 ## What it is
 Enables AI assistants to perform web searches using Brave Search with EU AI Act compliance and enterprise features.

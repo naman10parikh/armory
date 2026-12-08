@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2025-07-29T11:30:51Z"
+pushed_at: "2026-11-29T11:14:44Z"
 ---
 ## What it is
 Enables integration with Google Cloud Vertex AI Search for enterprise search capabilities through a stdio-based MCP server.

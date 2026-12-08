@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
-stars: 21
+stars: 22
 forks: 7
-pushed_at: "2026-11-11T15:20:11Z"
+pushed_at: "2026-12-03T15:33:14Z"
 ---
 ## What it is
 Hive Intelligence: Ultimate cryptocurrency MCP for AI assistants with unified access to crypto, DeFi, and Web3 analytics

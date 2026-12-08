@@ -8,13 +8,13 @@ source_url: https://github.com/CharTyr/STS2-Agent
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 367
+stars: 379
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 56
-pushed_at: "2026-11-21T16:25:08Z"
+forks: 58
+pushed_at: "2026-11-26T12:16:59Z"
 ---
 ## What it is
 Enables AI agents to play Slay the Spire 2 by exposing game state and actions through an MCP server, supporting combat, rewards, and run management.

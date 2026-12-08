@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:25:51Z"
+pushed_at: "2026-12-07T02:18:20Z"
 ---
 ## What it is
 MCP server `Hydration Reminder AI`, catalogued on PulseMCP. Python MCP server providing hydration tracking and reminder tools.

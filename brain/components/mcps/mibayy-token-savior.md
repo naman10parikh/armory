@@ -8,12 +8,12 @@ source_url: https://github.com/mibayy/token-savior
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1229
+stars: 1237
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 111
-pushed_at: "2026-10-15T11:03:48Z"
+forks: 112
+pushed_at: "2026-12-02T00:07:30Z"
 ---
 ## What it is
 MCP server `Token Savior`, catalogued on PulseMCP. Structural codebase indexing with surgical query tools that reduce token consumption by answering code navigation, dependency, and impact analysis queries with minimal response sizes.

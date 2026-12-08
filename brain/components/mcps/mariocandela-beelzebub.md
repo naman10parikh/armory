@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
-stars: 2256
-forks: 223
-pushed_at: "2026-11-23T02:42:57Z"
+stars: 2289
+forks: 228
+pushed_at: "2026-12-08T17:43:20Z"
 ---
 ## What it is
 Beelzebub is a honeypot framework that lets you build honeypot tools using MCP. Its purpose is to detect prompt injection or malicious agent behavior. The underlying idea is to provide the agent with tools it would never use in its normal work.

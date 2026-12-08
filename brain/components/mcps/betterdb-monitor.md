@@ -8,12 +8,12 @@ source_url: https://github.com/betterdb-inc/monitor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1307
+stars: 2012
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 86
-pushed_at: "2026-11-24T17:20:14Z"
+forks: 88
+pushed_at: "2026-12-08T18:01:13Z"
 ---
 ## What it is
 MCP server `BetterDB Monitor`, catalogued on PulseMCP. Real-time monitoring, slowlog analysis, and audit trails for Valkey and Redis databases.

@@ -8,13 +8,13 @@ source_url: https://github.com/EleutherAI/lm-evaluation-harness
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 14529
+stars: 14623
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, academic, benchmark, harness]
-forks: 3831
-pushed_at: "2026-11-04T14:34:40Z"
+forks: 3894
+pushed_at: "2026-12-07T18:35:22Z"
 ---
 ## What it is
 EleutherAI's unified framework for evaluating language models on hundreds of academic benchmarks.

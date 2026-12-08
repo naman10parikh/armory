@@ -8,12 +8,12 @@ source_url: https://github.com/oktopeak/clio-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 29
+stars: 30
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 15
+forks: 14
 pushed_at: "2026-11-03T12:30:49Z"
 ---
 ## What it is

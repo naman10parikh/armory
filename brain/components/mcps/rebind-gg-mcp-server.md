@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T09:02:52Z"
+pushed_at: "2026-12-03T06:47:55Z"
 ---
 ## What it is
 Exposes Rebind as computer-use tools for remote control and automation, including screenshot, click, type, and window control.

@@ -8,12 +8,12 @@ source_url: https://github.com/swe-sanad/jdownloader-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 2
 pushed_at: "2026-08-04T23:47:09Z"
 ---
 ## What it is

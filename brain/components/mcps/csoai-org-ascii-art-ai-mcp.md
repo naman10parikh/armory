@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:08:49Z"
+pushed_at: "2026-12-07T02:18:34Z"
 ---
 ## What it is
 MCP server `ASCII Art AI`, catalogued on PulseMCP. ASCII art generation tools using AI for text-based visual output.

@@ -8,13 +8,13 @@ source_url: https://github.com/vcon-dev/vcon-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-11-24T17:33:54Z"
+forks: 3
+pushed_at: "2026-12-08T16:54:14Z"
 ---
 ## What it is
 MCP server for storing, managing, and analyzing IETF vCon (Virtual Conversation) data with AI assistants.

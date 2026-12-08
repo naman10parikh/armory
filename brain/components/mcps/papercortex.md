@@ -8,13 +8,13 @@ source_url: https://github.com/renefichtmueller/PaperCortex
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 35
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-09-24T05:25:57Z"
+pushed_at: "2026-11-29T19:47:28Z"
 ---
 ## What it is
 An MCP server that adds AI-powered document intelligence to Paperless-ngx, enabling semantic search, automatic classification, receipt data extraction, bank statement matching, and accounting export — all running locally via Ollama.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-24T05:09:09Z"
+pushed_at: "2026-12-08T19:26:57Z"
 ---
 ## What it is
 MCP server `GitHub Pages Documentation`, catalogued on PulseMCP. Automates GitHub Pages documentation deployment by analyzing repositories, recommending static site generators like Jekyll, Hugo, or MkDocs, generating structured documentation following Diataxis patterns, and creating complete deployment workflows from repository analysis to live site publication.

@@ -8,13 +8,13 @@ source_url: https://github.com/SavageCore/qbittorrent-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-20T16:08:24Z"
+pushed_at: "2026-11-30T15:56:32Z"
 ---
 ## What it is
 MCP server exposing qBittorrent's WebUI API v2 as tools, enabling LLMs to manage torrents, categories, tags, RSS feeds, search plugins, and application settings.

@@ -8,13 +8,13 @@ source_url: https://github.com/aicayzer/companies-house-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 35
+stars: 36
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 12
-pushed_at: "2026-11-21T07:36:34Z"
+pushed_at: "2026-12-02T12:56:45Z"
 ---
 ## What it is
 Enables looking up UK companies, officers, ownership, filings, and running due diligence checks via the Companies House API, usable from AI tools like Claude or Cursor.

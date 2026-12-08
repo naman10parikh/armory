@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-05-18T17:58:27Z"
+pushed_at: "2026-12-06T20:36:50Z"
 ---
 ## What it is
 MCP server `Logly`, catalogued on PulseMCP. Query Logly web analytics for traffic data, funnels, and real-time visitor counts from any MCP client.

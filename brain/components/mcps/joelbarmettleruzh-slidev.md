@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-20T07:07:39Z"
+pushed_at: "2026-11-27T07:06:52Z"
 ---
 ## What it is
 MCP server `Slidev`, catalogued on PulseMCP. Generate, render, and host Slidev presentations from markdown.

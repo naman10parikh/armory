@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-29T12:55:59Z"
+pushed_at: "2026-12-08T11:21:46Z"
 ---
 ## What it is
 MCP server `Philippines Civic Data`, catalogued on PulseMCP. Real-time Philippine government data from PHIVOLCS, PAGASA, PhilGEPS, PSA, and AQICN as 12 MCP tools.

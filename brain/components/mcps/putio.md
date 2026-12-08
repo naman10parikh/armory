@@ -8,12 +8,12 @@ source_url: https://github.com/putdotio/putio-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-04-18T21:22:43Z"
+pushed_at: "2026-12-04T07:16:16Z"
 ---
 ## What it is
 MCP server `Put.io`, catalogued on PulseMCP. Enables AI to manage put.io file transfers by listing, adding, canceling, and retrieving browser links for downloads through a simple authentication-based interface.

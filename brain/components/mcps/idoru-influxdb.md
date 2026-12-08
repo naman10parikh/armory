@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-11-22T06:02:08Z"
+pushed_at: "2026-12-04T01:50:45Z"
 ---
 ## What it is
 MCP server `InfluxDB`, catalogued on PulseMCP. Connects to InfluxDB time-series databases for querying measurements, writing data, and managing buckets through a bridge that exposes database functionality via tools and resources.

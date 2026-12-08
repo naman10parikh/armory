@@ -8,13 +8,13 @@ source_url: https://github.com/wavyrai/rm-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-11-10T19:43:08Z"
+forks: 10
+pushed_at: "2026-12-01T10:11:49Z"
 ---
 ## What it is
 Enables AI assistants to read, search, and traverse your reMarkable tablet library, including handwritten notes via OCR, turning it into a second brain.

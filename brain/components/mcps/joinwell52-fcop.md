@@ -8,12 +8,12 @@ source_url: https://github.com/joinwell52-ai/fcop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-13T15:16:01Z"
+pushed_at: "2026-11-25T00:27:43Z"
 ---
 ## What it is
 MCP server `FCoP`, catalogued on PulseMCP. File-based multi-agent coordination system with 35 tools for managing agent state, task queues, and inter-agent communication.

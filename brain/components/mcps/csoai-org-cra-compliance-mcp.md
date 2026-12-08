@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-20T04:34:14Z"
+pushed_at: "2026-12-07T02:17:55Z"
 ---
 ## What it is
 MCP server `CRA Compliance`, catalogued on PulseMCP. EU Cyber Resilience Act (Regulation 2024/2847) compliance tools for AI agents

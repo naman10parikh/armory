@@ -8,13 +8,13 @@ source_url: https://github.com/QwenLM/RecreationWorld
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 123
+stars: 125
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 13
+forks: 14
 pushed_at: "2026-10-26T08:18:41Z"
 ---
 ## What it is

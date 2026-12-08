@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 48
-pushed_at: "2026-11-21T05:37:27Z"
+pushed_at: "2026-12-07T18:50:41Z"
 ---
 ## What it is
 assafbar2/agentswitchboard.dev
