@@ -8,11 +8,11 @@ source_url: https://github.com/chronulusai/chronulus-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 112
+stars: 113
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
+forks: 20
 pushed_at: "2025-07-19T14:35:19Z"
 ---
 ## What it is

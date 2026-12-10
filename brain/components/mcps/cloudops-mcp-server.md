@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-03T04:51:13Z"
+pushed_at: "2026-12-03T10:13:03Z"
 ---
 ## What it is
 Enables AI agents to perform full-stack cloud operations across Alibaba Cloud and Tencent Cloud, including server management, project deployment, database queries, file operations, instance lookups, and DNS/CDN management through 26 tools.

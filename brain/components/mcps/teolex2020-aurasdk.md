@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 85
+stars: 86
 forks: 8
-pushed_at: "2026-10-25T19:09:33Z"
+pushed_at: "2026-12-10T17:21:26Z"
 ---
 ## What it is
 Persistent cognitive memory for Claude Desktop. Sub-ms recall, offline, encrypted.

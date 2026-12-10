@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 14
-pushed_at: "2026-12-01T09:40:04Z"
+pushed_at: "2026-12-10T13:06:39Z"
 ---
 ## What it is
 Lego-RL: Harness-Native Reinforcement Learning for Coding Agents

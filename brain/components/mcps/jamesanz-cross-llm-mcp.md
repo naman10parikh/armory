@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
 stars: 18
-forks: 6
+forks: 7
 pushed_at: "2026-11-11T02:07:40Z"
 ---
 ## What it is

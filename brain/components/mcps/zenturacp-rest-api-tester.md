@@ -8,11 +8,11 @@ source_url: https://github.com/dkmaker/mcp-rest-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 105
+stars: 104
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
+forks: 19
 pushed_at: "2026-04-06T22:25:43Z"
 ---
 ## What it is

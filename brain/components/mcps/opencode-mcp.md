@@ -8,13 +8,13 @@ source_url: https://github.com/AlaeddineMessadi/opencode-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 168
+stars: 171
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 29
-pushed_at: "2026-10-29T01:29:14Z"
+pushed_at: "2026-12-08T17:21:46Z"
 ---
 ## What it is
 Bridges MCP clients to OpenCode's headless API, enabling AI to delegate autonomous coding tasks like building features, debugging, and refactoring across multiple projects.

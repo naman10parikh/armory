@@ -14,7 +14,7 @@ mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5967
+forks: 5972
 pushed_at: "2024-08-14T10:50:53Z"
 ---
 ## What it is

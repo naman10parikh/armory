@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-03T02:34:40Z"
+pushed_at: "2026-12-03T16:35:52Z"
 ---
 ## What it is
 MCP server `WorkBoard by crunchtools`, catalogued on PulseMCP. Manages WorkBoard OKR objectives, key results, users, and workstreams.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-11-30T13:54:26Z"
+pushed_at: "2026-12-07T13:53:47Z"
 ---
 ## What it is
 MCP server `Overseerr`, catalogued on PulseMCP. Integrates with Overseerr media management instances to enable automated media search, request submission with quality profiles, and request approval workflows for Plex and Jellyfin environments.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T18:48:28Z"
+pushed_at: "2026-12-09T07:02:23Z"
 ---
 ## What it is
 Hosted MCP server for structured public web data — 319 tools across search, maps, commerce, social & finance, returning clean JSON.

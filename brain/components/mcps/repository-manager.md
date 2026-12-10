@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-28T09:22:58Z"
+pushed_at: "2026-12-10T15:39:46Z"
 ---
 ## What it is
 A production-grade MCP server for managing git projects, offering dynamic tool selection and enterprise-grade security.

@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, general-purpose-implementations]
-forks: 38
+forks: 39
 pushed_at: "2026-10-29T03:39:45Z"
 ---
 ## What it is

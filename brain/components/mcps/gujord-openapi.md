@@ -8,11 +8,11 @@ source_url: https://github.com/gujord/openapi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 70
+stars: 71
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 13
 pushed_at: "2026-11-05T13:31:10Z"
 ---
 ## What it is

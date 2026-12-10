@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
 forks: 20
-pushed_at: "2026-11-13T11:28:42Z"
+pushed_at: "2026-12-08T12:29:52Z"
 ---
 ## What it is
 Search the web and extract clean, readable text from webpages. Process multiple URLs at once to speed up research with reliable throttling and error handling. Quickly compile sources and summaries for briefs, reports, or competitive analysis.

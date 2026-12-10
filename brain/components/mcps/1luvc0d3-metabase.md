@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-01T20:45:40Z"
+pushed_at: "2026-12-07T22:08:32Z"
 ---
 ## What it is
 MCP server `Metabase`, catalogued on PulseMCP. Write-enabled MCP server for Metabase with 28 tools covering read, write, and AI-driven insights operations.

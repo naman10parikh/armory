@@ -8,12 +8,12 @@ source_url: https://github.com/starrocks/mcp-server-starrocks
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 197
+stars: 198
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 69
-pushed_at: "2026-11-30T01:56:50Z"
+forks: 71
+pushed_at: "2026-12-10T09:33:54Z"
 ---
 ## What it is
 MCP server `StarRocks`, catalogued on PulseMCP. Integrates with StarRocks databases to enable efficient data querying and manipulation through customizable connection settings and support for both read and write operations.

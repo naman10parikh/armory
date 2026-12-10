@@ -8,12 +8,12 @@ source_url: https://github.com/developer2013/bricks-mcp-open
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 95
+stars: 96
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
+forks: 10
 pushed_at: "2026-09-09T12:39:54Z"
 ---
 ## What it is

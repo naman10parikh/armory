@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-02-04T01:55:12Z"
+forks: 6
+pushed_at: "2026-12-07T14:37:16Z"
 ---
 ## What it is
 Enables AI agents to control a running Kdenlive video editor instance via D-Bus for tasks like importing media, building timelines, adding transitions, markers, effects, and rendering.

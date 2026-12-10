@@ -8,14 +8,14 @@ source_url: https://github.com/bennyjo/phil
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 260
+stars: 258
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 182
-pushed_at: "2026-12-03T08:19:56Z"
+forks: 183
+pushed_at: "2026-12-10T23:40:31Z"
 ---
 ## What it is
 Phil is a self-improving trader: an AI agent that trades short-term prediction markets and rewrites his own strategy after every settled bet. Paper 24/7 in the cloud; small capped real stakes via Pearl Connect.

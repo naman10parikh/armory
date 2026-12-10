@@ -8,12 +8,12 @@ source_url: https://github.com/haroldleo/google-flights-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-19T09:47:01Z"
+pushed_at: "2026-12-10T09:38:50Z"
 ---
 ## What it is
 MCP server `Google Flights`, catalogued on PulseMCP. Integrates with Google Flights through SerpAPI and fast-flights Python library to provide flight search capabilities for one-way, round-trip, multi-city, and date-range queries with filtering options.

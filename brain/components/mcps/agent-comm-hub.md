@@ -8,12 +8,12 @@ source_url: https://github.com/JochenYang/agent-comm-hub
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-10-29T07:38:22Z"
 ---
 ## What it is

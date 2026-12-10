@@ -8,13 +8,13 @@ source_url: https://github.com/xxxyz/DeepSeekHarness-MCP-Manager
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-02T02:34:23Z"
+pushed_at: "2026-12-04T01:11:19Z"
 ---
 ## What it is
 A durable MCP server manager for DeepSeek Harness that provides a settings page and model tools to add, list, enable/disable, restart, import/export MCP servers while surviving DSH restarts and upgrades.

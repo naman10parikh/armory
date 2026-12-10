@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:43:55Z"
+pushed_at: "2026-12-07T02:18:02Z"
 ---
 ## What it is
 MCP server `Slack Enterprise`, catalogued on PulseMCP. Python MCP server for Slack enterprise messaging integration.

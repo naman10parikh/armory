@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, libraries]
-forks: 18
-pushed_at: "2026-12-02T06:51:56Z"
+forks: 17
+pushed_at: "2026-12-04T06:28:40Z"
 ---
 ## What it is
 A2A Protocol implementation for Rust

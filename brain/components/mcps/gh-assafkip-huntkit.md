@@ -8,11 +8,11 @@ source_url: https://github.com/assafkip/huntkit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 77
+stars: 80
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-11-02T20:11:48Z"
 ---
 ## What it is

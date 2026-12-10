@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 14
-pushed_at: "2026-08-17T08:17:23Z"
+pushed_at: "2026-12-07T07:38:06Z"
 ---
 ## What it is
 An MCP server for interacting with Twitter/X using browser cookies without an API key, enabling tweet management, user actions, and search via natural language.

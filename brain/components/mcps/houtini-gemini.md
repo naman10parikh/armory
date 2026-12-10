@@ -12,8 +12,8 @@ stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-11-14T04:43:34Z"
+forks: 9
+pushed_at: "2026-12-05T04:43:03Z"
 ---
 ## What it is
 MCP server `Gemini`, catalogued on PulseMCP. Professional integration with Google's Gemini AI models featuring Google Search grounding and deep research capabilities

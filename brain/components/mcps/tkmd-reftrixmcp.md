@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-08T11:36:57Z"
+pushed_at: "2026-12-04T03:44:19Z"
 ---
 ## What it is
 MCP server `ReftrixMCP by TKMD`, catalogued on PulseMCP. Web design analysis with 26 tools for layout, motion, quality assessment, and semantic search via pgvector.

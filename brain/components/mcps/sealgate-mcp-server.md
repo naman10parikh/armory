@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-05T13:37:25Z"
+pushed_at: "2026-12-04T11:41:27Z"
 ---
 ## What it is
 An MCP proxy that forwards tool calls to your organisation's Sealgate gateway, enabling AI agents to list governed MCP servers and review agent sessions/audit events for AI data-leak prevention.

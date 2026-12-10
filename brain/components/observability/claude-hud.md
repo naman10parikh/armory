@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [ccstatusline, claude-code-statusline]
 tags: [statusline, observability]
-stars: 29348
-forks: 1353
-pushed_at: "2026-12-01T15:32:05Z"
+stars: 29372
+forks: 1360
+pushed_at: "2026-12-08T23:16:42Z"
 ---
 ## What it is
 A community statusline, catalogued in awesome-claude-code. A status line for Claude Code that shows context usage, tools, agents, to-dos and more. Highly configurable, and maintained when it was listed.

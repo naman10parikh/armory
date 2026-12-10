@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/wacli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2965
+stars: 2980
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 404
-pushed_at: "2026-11-30T04:49:49Z"
+forks: 410
+pushed_at: "2026-12-09T04:31:51Z"
 ---
 ## What it is
 WhatsApp CLI: sync, search, send

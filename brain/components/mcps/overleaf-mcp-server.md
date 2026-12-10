@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-10-11T08:47:08Z"
+forks: 10
+pushed_at: "2026-12-08T19:55:54Z"
 ---
 ## What it is
 Enables MCP clients to manage Overleaf projects via Git sync, including listing, reading, writing, and syncing files.

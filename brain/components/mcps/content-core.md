@@ -8,11 +8,11 @@ source_url: https://github.com/lfnovo/content-core
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 189
+stars: 191
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 49
+forks: 51
 pushed_at: "2026-12-01T13:52:12Z"
 ---
 ## What it is

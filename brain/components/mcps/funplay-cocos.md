@@ -8,13 +8,13 @@ source_url: https://github.com/FunplayAI/funplay-cocos-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 440
+stars: 455
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 55
-pushed_at: "2026-12-01T12:40:08Z"
+forks: 57
+pushed_at: "2026-12-07T13:15:20Z"
 ---
 ## What it is
 An embedded MCP server for Cocos Creator editor that enables AI assistants to inspect and automate Cocos projects.

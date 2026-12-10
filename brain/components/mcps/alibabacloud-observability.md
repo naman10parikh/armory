@@ -8,11 +8,11 @@ source_url: https://github.com/aliyun/alibabacloud-observability-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 174
+stars: 175
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 42
+forks: 40
 pushed_at: "2026-12-02T01:59:04Z"
 ---
 ## What it is

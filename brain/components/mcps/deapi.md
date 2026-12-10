@@ -8,12 +8,12 @@ source_url: https://github.com/deapi-ai/mcp-server-deapi
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-02T08:02:31Z"
+pushed_at: "2026-12-09T17:19:38Z"
 ---
 ## What it is
 MCP server `DeAPI`, catalogued on PulseMCP. AI inference API for audio transcription, image generation, video creation, TTS, OCR, and embeddings.

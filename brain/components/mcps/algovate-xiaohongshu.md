@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-05-17T02:31:38Z"
+pushed_at: "2026-12-10T14:09:33Z"
 ---
 ## What it is
 MCP server `XiaoHongShu (Little Red Book)`, catalogued on PulseMCP. Integrates with XiaoHongShu (Little Red Book) through browser automation to enable authentication, content discovery, social interaction, and publishing with support for images and videos.

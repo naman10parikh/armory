@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T21:05:48Z"
+pushed_at: "2026-12-06T21:06:38Z"
 ---
 ## What it is
 Enables searching and extracting mountain bus tours, alpine trekking, and general tour information from Maitabi (毎日新聞旅行), providing tour search, details, and calendar tools via MCP.

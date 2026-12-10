@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-30T05:49:26Z"
+pushed_at: "2026-12-07T05:48:22Z"
 ---
 ## What it is
 MCP server `MySQL`, catalogued on PulseMCP. Enterprise-grade MySQL server with OAuth 2.0 and Docker deployment

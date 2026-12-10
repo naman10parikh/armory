@@ -8,12 +8,12 @@ source_url: https://github.com/acedatacloud/veomcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-30T17:02:39Z"
+pushed_at: "2026-12-08T16:49:50Z"
 ---
 ## What it is
 MCP server `AceDataCloud Veo`, catalogued on PulseMCP. Google Veo AI video generation through the AceDataCloud API platform.

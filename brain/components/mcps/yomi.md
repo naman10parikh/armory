@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-28T05:30:48Z"
+pushed_at: "2026-12-10T11:25:41Z"
 ---
 ## What it is
 Enables AI agents to read, reply, send images, and search LINE messages by logging in as a secondary device, without official API or browser.

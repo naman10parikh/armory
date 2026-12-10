@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T03:16:58Z"
+pushed_at: "2026-12-07T02:18:49Z"
 ---
 ## What it is
 MCP server for performing filesystem operations, enabling file management and manipulation through natural language.

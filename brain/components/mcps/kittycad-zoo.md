@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-02T00:33:15Z"
+pushed_at: "2026-12-09T15:27:39Z"
 ---
 ## What it is
 MCP server `Zoo`, catalogued on PulseMCP. Provides access to Zoo's API for AI-powered CAD operations and text-to-CAD generation

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-03T08:30:03Z"
+forks: 1
+pushed_at: "2026-12-10T23:26:21Z"
 ---
 ## What it is
 Exposes a tool surface for managing agent relationships and trust levels, enabling identity resolution, note saving, trust setting, and more, with data persisted to a specified directory.

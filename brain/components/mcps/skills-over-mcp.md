@@ -8,13 +8,13 @@ source_url: https://github.com/hemanth/skills-over-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-08-12T17:37:36Z"
+forks: 1
+pushed_at: "2026-12-08T04:22:41Z"
 ---
 ## What it is
 Enables multi-step, opinionated workflows (skills) as MCP resources with lazy loading, encoding team knowledge like branch naming and test procedures alongside tool execution.

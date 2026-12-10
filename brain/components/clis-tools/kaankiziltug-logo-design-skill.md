@@ -8,14 +8,14 @@ source_url: https://github.com/kaankiziltug/logo-design-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8407
+stars: 9071
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 654
-pushed_at: "2026-11-13T16:32:36Z"
+forks: 690
+pushed_at: "2026-12-07T13:44:54Z"
 ---
 ## What it is
 A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.

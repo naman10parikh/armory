@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-03T02:34:17Z"
+pushed_at: "2026-12-03T16:37:49Z"
 ---
 ## What it is
 MCP server `Slack by crunchtools`, catalogued on PulseMCP. Read-only Slack workspace integration for channels, messages, users, and files.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-02T08:42:26Z"
+pushed_at: "2026-12-09T14:30:13Z"
 ---
 ## What it is
 Around the World and Complex Must-Stop Airfare and routing MCP

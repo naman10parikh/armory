@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-30T07:52:27Z"
+forks: 0
+pushed_at: "2026-12-05T13:58:35Z"
 ---
 ## What it is
 Enables AI assistants to search X posts and read user timelines without API costs, using cookie authentication.

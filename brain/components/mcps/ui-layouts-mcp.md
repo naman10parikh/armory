@@ -8,12 +8,12 @@ source_url: https://github.com/ui-layouts/mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 35
+stars: 36
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-12-01T16:56:07Z"
 ---
 ## What it is

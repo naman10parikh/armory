@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-03T05:40:18Z"
+pushed_at: "2026-12-09T10:23:37Z"
 ---
 ## What it is
 MCP server for building safe AI agent email marketing workflows with Mailrith.

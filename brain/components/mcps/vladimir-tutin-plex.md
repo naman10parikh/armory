@@ -8,11 +8,11 @@ source_url: https://github.com/vladimir-tutin/plex-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 164
+stars: 167
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
+forks: 33
 pushed_at: "2026-10-13T05:21:59Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/caviraoss/openmemory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4608
+stars: 4625
 eval_score: null
 mentions: 0
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, memory]
-forks: 515
-pushed_at: "2026-12-01T06:27:41Z"
+forks: 518
+pushed_at: "2026-12-10T14:12:01Z"
 ---
 ## What it is
 Local persistent memory store for LLM applications including claude desktop, github copilot, codex, antigravity, etc.

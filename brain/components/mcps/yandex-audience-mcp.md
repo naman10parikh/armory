@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-28T21:10:52Z"
+pushed_at: "2026-12-10T21:00:47Z"
 ---
 ## What it is
 MCP server for managing Yandex Audiences (segments, pixels, lookalikes) from AI clients via natural language.

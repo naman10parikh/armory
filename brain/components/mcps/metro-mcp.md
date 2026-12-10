@@ -8,13 +8,13 @@ source_url: https://github.com/Aarekaz/metro-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-25T05:43:40Z"
+pushed_at: "2026-12-08T06:21:53Z"
 ---
 ## What it is
 A unified MCP server for US transit systems, supporting Washington DC Metro and NYC Subway with real-time predictions, station info, and service alerts.

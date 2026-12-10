@@ -8,12 +8,12 @@ source_url: https://github.com/homeassistant-ai/ha-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8245
+stars: 8386
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 487
-pushed_at: "2026-12-03T08:50:16Z"
+forks: 495
+pushed_at: "2026-12-10T23:12:51Z"
 ---
 ## What it is
 MCP server `Home Assistant`, catalogued on PulseMCP. Enables natural language control of Home Assistant smart home devices, automations, and system management

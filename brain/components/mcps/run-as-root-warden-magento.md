@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2025-07-04T07:15:08Z"
+pushed_at: "2026-12-03T11:51:25Z"
 ---
 ## What it is
 MCP server `Warden Magento`, catalogued on PulseMCP. Integrates with Warden and Magento 2 development environments to automate Docker-based workflows including project lifecycle management, database operations, PHP script execution, Magento CLI commands, PHPUnit testing, and Composer package management with customizable stack configurations.

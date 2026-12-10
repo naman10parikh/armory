@@ -8,12 +8,12 @@ source_url: https://github.com/IvanMurzak/GameDev-MCP-Server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 24
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
+forks: 12
 pushed_at: "2026-12-02T08:16:10Z"
 ---
 ## What it is

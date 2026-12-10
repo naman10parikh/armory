@@ -8,14 +8,14 @@ source_url: https://github.com/NationalSecurityAgency/ghidra
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 102015
+stars: 102693
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11623
-pushed_at: "2026-12-02T14:11:49Z"
+forks: 11736
+pushed_at: "2026-12-10T14:11:36Z"
 ---
 ## What it is
 Ghidra is a software reverse engineering (SRE) framework

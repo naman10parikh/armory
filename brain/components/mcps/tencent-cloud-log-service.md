@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-01T04:11:37Z"
+pushed_at: "2026-12-07T07:35:47Z"
 ---
 ## What it is
 MCP server `Tencent Cloud Log Service`, catalogued on PulseMCP. Search logs, query metrics with PromQL, and manage alarms in Tencent Cloud Log Service.

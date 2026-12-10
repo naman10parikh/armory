@@ -1,6 +1,6 @@
 # observability/: 36 components (catalog view)
 
-**Last updated:** 2026-12-08T19:30:08.471Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-10T23:50:14.967Z (UTC), when `catalog.json` was last generated.
 
 Each `<slug>.md` is a slim install card generated from `brain/components/observability/`.
 

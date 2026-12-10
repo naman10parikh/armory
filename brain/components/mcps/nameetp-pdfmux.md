@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
 stars: 89
-forks: 15
-pushed_at: "2026-12-02T01:54:02Z"
+forks: 16
+pushed_at: "2026-12-10T07:33:00Z"
 ---
 ## What it is
 PDF extraction router with built-in MCP server. Classifies each page (digital, scanned, tables) and routes to the best backend (PyMuPDF, Docling, OCR, or optional LLM fallback). Per-page confidence scoring flags low-quality pages and auto-reextracts them — prevents silent RAG failures. Zero config: `pip install pdfmux`. MIT licensed.

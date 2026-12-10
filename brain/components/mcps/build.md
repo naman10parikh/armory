@@ -8,11 +8,11 @@ source_url: https://github.com/869413421/build_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 12
 pushed_at: "2025-06-26T07:32:05Z"
 ---
 ## What it is

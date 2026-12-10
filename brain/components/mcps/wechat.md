@@ -8,11 +8,11 @@ source_url: https://github.com/1052666/wechat-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39
+stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, social]
-forks: 4
+forks: 3
 pushed_at: "2026-01-19T01:38:23Z"
 ---
 

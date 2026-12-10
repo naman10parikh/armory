@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 16
-pushed_at: "2026-11-27T15:09:09Z"
+pushed_at: "2026-12-07T21:46:42Z"
 ---
 ## What it is
 MCP server `Yahoo Finance`, catalogued on PulseMCP. Integrates with Yahoo Finance to provide real-time stock prices, company information, financial statements, and market news for investment research and financial analysis.

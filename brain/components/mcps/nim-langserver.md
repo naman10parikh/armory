@@ -8,11 +8,11 @@ source_url: https://github.com/nim-lang/langserver
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 321
+stars: 320
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 56
+forks: 55
 pushed_at: "2026-12-02T23:12:16Z"
 ---
 ## What it is

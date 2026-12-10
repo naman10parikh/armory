@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
-stars: 38
+stars: 39
 forks: 3
-pushed_at: "2026-11-17T06:35:05Z"
+pushed_at: "2026-12-09T23:00:25Z"
 ---
 ## What it is
 🔎 - Highest Accuracy Web Search for AI

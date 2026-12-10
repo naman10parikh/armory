@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:23:14Z"
+pushed_at: "2026-12-07T02:18:22Z"
 ---
 ## What it is
 MCP server `Focus Timer AI`, catalogued on PulseMCP. AI-assisted focus timer and productivity session management tools.

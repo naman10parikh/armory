@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:40:34Z"
+pushed_at: "2026-12-07T02:18:06Z"
 ---
 ## What it is
 MCP server `RAG Knowledge Graph`, catalogued on PulseMCP. Python MCP server for RAG-based knowledge graph construction and querying.

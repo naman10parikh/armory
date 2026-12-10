@@ -8,11 +8,11 @@ source_url: https://github.com/sniperrich/recafmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39
+stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-05-21T13:35:21Z"
 ---
 ## What it is

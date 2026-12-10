@@ -8,13 +8,13 @@ source_url: https://github.com/VitexSoftware/mcp-server-datovka
 license: LGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-14T21:59:35Z"
+pushed_at: "2026-12-06T01:37:32Z"
 ---
 ## What it is
 An MCP server exposing the Czech ISDS Data Box system (Datové schránky) as tools, built on fastmcp and python3-datovka.

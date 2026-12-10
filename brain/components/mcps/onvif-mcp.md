@@ -8,13 +8,13 @@ source_url: https://github.com/oneshot2001/onvif-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-02T20:51:22Z"
+pushed_at: "2026-12-10T20:43:07Z"
 ---
 ## What it is
 MCP server that lets AI agents interact with IP cameras via ONVIF/VAPIX, with fail-closed per-agent policy gates and hash-chained signed audit receipts.

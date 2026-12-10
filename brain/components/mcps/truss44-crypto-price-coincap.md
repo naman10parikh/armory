@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-01T01:39:20Z"
+pushed_at: "2026-12-08T02:02:08Z"
 ---
 ## What it is
 MCP server `Crypto Price (CoinCap)`, catalogued on PulseMCP. Integrates with CoinCap's API to provide real-time cryptocurrency data, enabling price tracking, market analysis, and historical trend examination for financial applications.

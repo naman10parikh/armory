@@ -8,13 +8,13 @@ source_url: https://github.com/ogasurfproject-jpg/horizon-shield
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-12-03T08:24:31Z"
+pushed_at: "2026-12-10T23:29:01Z"
 ---
 ## What it is
 Audits Japanese construction and renovation estimates for overcharge. Fair price ranges by work type, red flag checks for sales tactics, and signed recomputable verdicts. Backed by the open JCCDB dataset (65,729 items, CC BY 4.0).

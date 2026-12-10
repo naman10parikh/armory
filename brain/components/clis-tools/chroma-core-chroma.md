@@ -8,14 +8,14 @@ source_url: https://github.com/chroma-core/chroma
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 29824
+stars: 29856
 eval_score: 1
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2643
-pushed_at: "2026-11-28T02:53:25Z"
+forks: 2662
+pushed_at: "2026-12-04T21:09:34Z"
 ---
 ## What it is
 Search infrastructure for AI

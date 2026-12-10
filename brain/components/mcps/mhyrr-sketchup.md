@@ -8,11 +8,11 @@ source_url: https://github.com/mhyrr/sketchup-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 587
+stars: 610
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 101
+forks: 108
 pushed_at: "2026-04-25T13:23:11Z"
 ---
 ## What it is

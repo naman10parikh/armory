@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-peopledatalabs
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-17T01:14:15Z"
+pushed_at: "2026-12-03T20:17:54Z"
 ---
 ## What it is
 Enables enriching person and company data using the People Data Labs API through conversational queries.

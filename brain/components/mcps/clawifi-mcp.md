@@ -8,13 +8,13 @@ source_url: https://github.com/atakanelik34/clawifi-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T16:37:07Z"
+pushed_at: "2026-12-04T22:47:24Z"
 ---
 ## What it is
 MCP server for Clawifi, enabling AI agents to fetch and interact with web pages through the Clawifi internet gateway.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 114
-pushed_at: "2026-11-25T17:20:51Z"
+forks: 115
+pushed_at: "2026-12-06T17:39:29Z"
 ---
 ## What it is
 An MCP server that enables LLMs to discover, reason about, compose, and execute sktime estimator workflows via a registry-driven semantic engine.

@@ -13,8 +13,8 @@ verified_at: 2026-05-26
 related: []
 tags: [hook]
 stars: 2399
-forks: 196
-pushed_at: "2026-11-03T19:34:03Z"
+forks: 199
+pushed_at: "2026-12-06T17:14:39Z"
 ---
 ## What it is
 A community hook, catalogued in awesome-claude-code. A hooks-driven system that monitors file operations in real-time and blocks changes that violate TDD principles.

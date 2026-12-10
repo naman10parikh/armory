@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T04:49:43Z"
+pushed_at: "2026-12-10T10:30:03Z"
 ---
 ## What it is
 An MCP server that provides a readiness gateway for ISO 20022 payments, offering readiness checks, automated remediation, clearing-profile linting, and bank-response simulation through a single orchestration interface.

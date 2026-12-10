@@ -8,13 +8,13 @@ source_url: https://github.com/projectakshith/netsniff
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-01T17:55:12Z"
+pushed_at: "2026-12-08T14:08:32Z"
 ---
 ## What it is
 This template enables learning NitroStack fundamentals with a calculator-focused MCP server that supports tools, resources, and prompts. It includes TypeScript and Zod validation for building MCP servers.

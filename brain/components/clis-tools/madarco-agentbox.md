@@ -8,14 +8,14 @@ source_url: https://github.com/madarco/agentbox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 590
+stars: 596
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 57
-pushed_at: "2026-12-02T22:07:03Z"
+forks: 60
+pushed_at: "2026-12-10T23:43:51Z"
 ---
 ## What it is
 Run multiple agents in parallel sandboxed VMs, with a single command, on your PC or in the cloud

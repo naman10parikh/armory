@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-11T09:21:54Z"
+pushed_at: "2026-12-04T11:05:39Z"
 ---
 ## What it is
 MCP server `Sidekiq`, catalogued on PulseMCP. Integrates with Sidekiq background job queues to provide real-time monitoring, job management, and queue operations including retry/deletion/rescheduling capabilities, worker utilization tracking, and failure investigation through 20+ specialized tools.

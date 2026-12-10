@@ -8,12 +8,12 @@ source_url: https://github.com/atlassian/atlassian-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1203
+stars: 1212
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 163
+forks: 167
 pushed_at: "2026-12-01T23:49:43Z"
 ---
 ## What it is

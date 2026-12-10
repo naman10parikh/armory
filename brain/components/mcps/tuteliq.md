@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-02T16:35:07Z"
+pushed_at: "2026-12-10T15:54:43Z"
 ---
 ## What it is
 MCP server `Tuteliq`, catalogued on PulseMCP. Detect grooming, bullying, fraud, and 16+ online threats across text, voice, image, and video.

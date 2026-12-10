@@ -8,14 +8,14 @@ source_url: https://github.com/QwenLM/qwen-code
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31102
+stars: 31277
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3601
-pushed_at: "2026-12-03T08:48:44Z"
+forks: 3625
+pushed_at: "2026-12-10T23:34:52Z"
 ---
 ## What it is
 An open-source AI coding agent that lives in your terminal.

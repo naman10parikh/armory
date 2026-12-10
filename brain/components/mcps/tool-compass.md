@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T13:10:19Z"
+pushed_at: "2026-12-09T19:52:36Z"
 ---
 ## What it is
 Semantic navigator for MCP tools that finds relevant tools by natural language intent, reducing token usage by 95%.

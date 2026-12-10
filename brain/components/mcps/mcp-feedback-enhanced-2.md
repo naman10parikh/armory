@@ -8,13 +8,13 @@ source_url: https://github.com/Minidoracat/mcp-feedback-enhanced
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3745
+stars: 3744
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 351
-pushed_at: "2026-11-30T19:16:10Z"
+forks: 352
+pushed_at: "2026-12-10T17:53:19Z"
 ---
 ## What it is
 Establishes feedback-oriented development workflows with Web UI and desktop application dual interfaces, enabling AI to confirm with users and consolidate tool calls into feedback requests to reduce costs and improve development efficiency.

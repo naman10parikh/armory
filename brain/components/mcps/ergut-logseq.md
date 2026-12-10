@@ -8,11 +8,11 @@ source_url: https://github.com/ergut/mcp-logseq
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 353
+stars: 354
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
+forks: 53
 pushed_at: "2026-09-27T00:47:29Z"
 ---
 ## What it is

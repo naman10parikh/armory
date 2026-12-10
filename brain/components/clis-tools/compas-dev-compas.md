@@ -8,14 +8,14 @@ source_url: https://github.com/compas-dev/compas
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 393
+stars: 395
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 126
-pushed_at: "2026-12-02T07:04:03Z"
+forks: 127
+pushed_at: "2026-12-10T11:39:44Z"
 ---
 ## What it is
 Main library of the COMPAS framework and CAD integrations for Rhino/GH and Blender.

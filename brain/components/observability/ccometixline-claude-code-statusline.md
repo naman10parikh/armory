@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-powerline, claudia-statusline]
 tags: [claude-code, status-lines]
-stars: 3580
+stars: 3587
 forks: 229
 pushed_at: "2026-11-01T19:30:56Z"
 ---

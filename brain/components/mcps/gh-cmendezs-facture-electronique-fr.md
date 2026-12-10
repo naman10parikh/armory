@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-12T09:16:42Z"
+pushed_at: "2026-12-08T12:58:27Z"
 ---
 ## What it is
 MCP server `Facture Électronique France`, catalogued on PulseMCP. Implements AFNOR XP Z12-013 standard for French electronic invoicing with flow and directory service tools.

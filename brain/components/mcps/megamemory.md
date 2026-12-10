@@ -8,12 +8,12 @@ source_url: https://github.com/0xK3vin/MegaMemory
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 924
+stars: 949
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 103
+forks: 105
 pushed_at: "2026-05-03T00:22:07Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/gaspareduard/Omada-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 31
+stars: 32
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 13
-pushed_at: "2026-11-13T07:13:55Z"
+pushed_at: "2026-12-06T18:33:38Z"
 ---
 ## What it is
 Security-focused MCP server for TP-Link Omada Open API workflows, enabling network management via natural language.

@@ -13,8 +13,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 56
-pushed_at: "2026-12-02T20:25:37Z"
+forks: 57
+pushed_at: "2026-12-10T20:33:21Z"
 ---
 ## What it is
 MCP server `Todoist`, catalogued on PulseMCP. Official task management integration for organizing work and life

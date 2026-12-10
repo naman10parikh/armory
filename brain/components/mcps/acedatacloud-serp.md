@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-30T17:16:16Z"
+pushed_at: "2026-12-08T21:28:36Z"
 ---
 ## What it is
 MCP server `AceDataCloud SERP`, catalogued on PulseMCP. Google search results via SERP API through the AceDataCloud API platform.

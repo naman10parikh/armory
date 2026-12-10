@@ -8,12 +8,12 @@ source_url: https://github.com/veithly/vibeshell
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 95
+stars: 97
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 16
-pushed_at: "2026-12-03T03:52:24Z"
+pushed_at: "2026-12-10T12:36:55Z"
 ---
 ## What it is
 MCP server `VibeShell`, catalogued on PulseMCP. SSH client with built-in MCP server for remote server management, terminal sessions, and SFTP file operations.

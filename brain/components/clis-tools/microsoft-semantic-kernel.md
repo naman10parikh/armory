@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/semantic-kernel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28828
+stars: 28864
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4905
-pushed_at: "2026-12-02T08:54:36Z"
+forks: 4918
+pushed_at: "2026-12-10T23:21:25Z"
 ---
 ## What it is
 Integrate cutting-edge LLM technology quickly and easily into your apps

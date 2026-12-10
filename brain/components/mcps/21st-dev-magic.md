@@ -8,12 +8,12 @@ source_url: https://github.com/21st-dev/magic-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6760
+stars: 6941
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 566
-pushed_at: "2026-09-09T20:38:22Z"
+forks: 593
+pushed_at: "2026-12-09T21:09:03Z"
 ---
 ## What it is
 MCP server `Magic (21st.dev)`, catalogued on PulseMCP. Create beautiful, modern UI components instantly through natural language descriptions.

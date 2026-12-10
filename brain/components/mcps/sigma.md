@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-25T09:31:39Z"
+pushed_at: "2026-12-05T16:48:39Z"
 ---
 ## What it is
 MCP server `Sigma`, catalogued on PulseMCP. pySigma-powered Sigma security detection rule validation.

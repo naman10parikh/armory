@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-28T20:17:56Z"
+pushed_at: "2026-12-05T12:38:09Z"
 ---
 ## What it is
 MCP server `APIHub`, catalogued on PulseMCP. Discover and invoke APIs using USDC credits with AI agent support.

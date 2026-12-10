@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T07:09:26Z"
+pushed_at: "2026-12-05T21:12:40Z"
 ---
 ## What it is
 Lets ChatGPT search and reason over your local Obsidian Markdown vault through natural language, with tools for search, Q&A, note retrieval, backlinks, and note creation.

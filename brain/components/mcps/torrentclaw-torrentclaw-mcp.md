@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, multimedia-process]
-stars: 18
+stars: 19
 forks: 4
-pushed_at: "2026-11-28T19:35:12Z"
+pushed_at: "2026-12-09T10:57:24Z"
 ---
 ## What it is
 Search and discover movies and TV shows with torrent links, quality scoring, streaming availability, and cast/crew metadata.

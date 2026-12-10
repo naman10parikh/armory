@@ -8,13 +8,13 @@ source_url: https://github.com/sosadly/blockbench-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 103
+stars: 119
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-11-07T17:55:19Z"
+forks: 11
+pushed_at: "2026-12-09T14:43:41Z"
 ---
 ## What it is
 Enables AI assistants to build Minecraft models, textures, and animations directly inside Blockbench through the Model Context Protocol.

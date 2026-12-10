@@ -8,11 +8,11 @@ source_url: https://github.com/mcpware/logoloom
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 61
+stars: 63
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 15
 pushed_at: "2026-03-23T20:36:05Z"
 ---
 ## What it is

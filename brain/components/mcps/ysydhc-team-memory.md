@@ -8,12 +8,12 @@ source_url: https://github.com/ysydhc/team_memory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-30T12:04:37Z"
+pushed_at: "2026-12-10T15:19:46Z"
 ---
 ## What it is
 MCP server `Team Memory`, catalogued on PulseMCP. Team experience database for accumulating, retrieving, and applying shared knowledge across chats.

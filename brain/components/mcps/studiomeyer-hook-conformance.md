@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-30T05:14:58Z"
+pushed_at: "2026-12-10T12:46:54Z"
 ---
 ## What it is
 MCP server `Hook Conformance`, catalogued on PulseMCP. Audits MCP servers for Claude Code mcp_tool hook readiness: idempotency, latency, and side-effects.

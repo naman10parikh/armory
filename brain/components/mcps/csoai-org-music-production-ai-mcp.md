@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:35:06Z"
+pushed_at: "2026-12-07T02:18:10Z"
 ---
 ## What it is
 MCP server `Music Production AI`, catalogued on PulseMCP. Python MCP server for music production assistance and audio tools.

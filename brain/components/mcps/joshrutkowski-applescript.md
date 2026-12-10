@@ -8,12 +8,12 @@ source_url: https://github.com/joshrutkowski/applescript-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 396
+stars: 398
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 61
-pushed_at: "2026-11-24T12:15:46Z"
+forks: 60
+pushed_at: "2026-12-06T14:56:33Z"
 ---
 ## What it is
 MCP server `AppleScript`, catalogued on PulseMCP. Integrates AppleScript to enable natural language control of macOS applications and system functions.

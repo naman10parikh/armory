@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T02:33:51Z"
+pushed_at: "2026-12-07T02:18:12Z"
 ---
 ## What it is
 EU MiCA compliance MCP for crypto-asset issuers, exchanges, and CASPs.

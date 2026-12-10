@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-02T12:17:42Z"
+pushed_at: "2026-12-10T18:50:24Z"
 ---
 ## What it is
 MCP server `CarsXE`, catalogued on PulseMCP. Vehicle data including VIN decoding, specs, history, images, recalls, and OBD codes.

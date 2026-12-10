@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T03:54:58Z"
+pushed_at: "2026-12-04T03:53:50Z"
 ---
 ## What it is
 A Model Context Protocol server that lets AI assistants read trading data from the Senti Quant Public API, currently supporting listing MT5 accounts.

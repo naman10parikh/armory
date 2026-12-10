@@ -8,12 +8,12 @@ source_url: https://github.com/mksglu/context-mode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34708
+stars: 35839
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2401
-pushed_at: "2026-12-03T08:35:34Z"
+forks: 2451
+pushed_at: "2026-12-10T12:02:11Z"
 ---
 ## What it is
 MCP server `Context Mode`, catalogued on PulseMCP. Reduces context consumption by 98% through sandboxed code execution and SQLite-based session continuity with FTS5 search.

@@ -8,13 +8,13 @@ source_url: https://github.com/neondatabase/mcp-server-neon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 667
+stars: 672
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 133
-pushed_at: "2026-12-03T04:29:37Z"
+forks: 136
+pushed_at: "2026-12-09T21:56:22Z"
 ---
 ## What it is
 MCP server `Neon`, catalogued on PulseMCP. Manage Neon's serverless Postgres databases.

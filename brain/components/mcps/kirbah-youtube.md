@@ -8,11 +8,11 @@ source_url: https://github.com/kirbah/mcp-youtube
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 38
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 20
 pushed_at: "2026-12-01T08:27:12Z"
 ---
 ## What it is

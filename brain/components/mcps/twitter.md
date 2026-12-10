@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, social]
 mentions: null
-forks: 6
+forks: 5
 pushed_at: "2025-03-20T21:51:14Z"
 ---
 

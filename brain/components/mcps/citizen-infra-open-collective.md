@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-02T20:18:31Z"
+pushed_at: "2026-12-03T22:55:39Z"
 ---
 ## What it is
 MCP server `Open Collective`, catalogued on PulseMCP. Manages Open Collective pages with tools for profiles, posts, projects, tiers, and finances.

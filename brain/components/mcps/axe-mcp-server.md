@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-17T22:10:15Z"
+pushed_at: "2026-12-03T20:03:37Z"
 ---
 ## What it is
 MCP server `Axe DevTools`, catalogued on PulseMCP. Axe DevTools for Web accessibility testing.

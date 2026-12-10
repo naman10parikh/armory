@@ -8,14 +8,14 @@ source_url: https://github.com/twentyhq/twenty
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 61834
+stars: 62114
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 10282
-pushed_at: "2026-12-03T08:49:32Z"
+forks: 10385
+pushed_at: "2026-12-10T23:38:13Z"
 ---
 ## What it is
 The open alternative to Salesforce, designed for AI.

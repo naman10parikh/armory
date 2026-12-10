@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, other-tools-and-integrations]
-stars: 1368
-forks: 146
+stars: 1371
+forks: 148
 pushed_at: "2026-11-30T02:41:02Z"
 ---
 ## What it is

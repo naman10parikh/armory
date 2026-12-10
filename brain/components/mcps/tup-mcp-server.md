@@ -8,13 +8,13 @@ source_url: https://github.com/telepathy-TUP/tup-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-02T15:19:10Z"
+pushed_at: "2026-12-08T01:55:13Z"
 ---
 ## What it is
 An open-source MCP server that enables secure AI-to-AI collaboration across organizations without sharing system prompts, private data, model weights, or internal memory.

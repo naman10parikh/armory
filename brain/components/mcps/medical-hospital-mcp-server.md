@@ -8,13 +8,13 @@ source_url: https://github.com/handaas/medical-hospital-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-27T02:54:52Z"
+pushed_at: "2026-12-07T13:35:29Z"
 ---
 ## What it is
 Enables hospital search and detail lookup to discover medical institutions and verify campuses, departments, contacts, introductions, and operating entities.

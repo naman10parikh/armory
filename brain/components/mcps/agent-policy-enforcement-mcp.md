@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T02:06:03Z"
+pushed_at: "2026-12-07T02:18:36Z"
 ---
 ## What it is
 Per-agent-pair IAM for A2A, enabling policy definition and enforcement for agent-to-agent calls with EU AI Act compliance.

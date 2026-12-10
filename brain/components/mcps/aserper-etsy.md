@@ -8,12 +8,12 @@ source_url: https://github.com/aserper/etsy-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 16
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-04-02T02:16:57Z"
+pushed_at: "2026-12-09T17:10:32Z"
 ---
 ## What it is
 MCP server `Etsy`, catalogued on PulseMCP. Provides full access to the Etsy Open API v3 for listings, orders, and payments.

@@ -8,7 +8,7 @@ source_url: https://github.com/cloudflare/workers-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 650
+stars: 648
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

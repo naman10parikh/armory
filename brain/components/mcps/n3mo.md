@@ -8,13 +8,13 @@ source_url: https://github.com/RajX-dev/N3MO
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 27
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-03T08:51:40Z"
+pushed_at: "2026-12-06T08:56:42Z"
 ---
 ## What it is
 Deterministic code intelligence engine — indexes 27 languages into a queryable symbol graph for real-time blast-radius analysis, no embeddings or LLM calls.

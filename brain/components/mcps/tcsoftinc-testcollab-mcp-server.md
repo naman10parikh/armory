@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 5
 forks: 2
-pushed_at: "2026-12-03T04:53:21Z"
+pushed_at: "2026-12-07T23:30:29Z"
 ---
 ## What it is
 Manage test cases in TestCollab directly from your AI coding assistant. List, create, and update test cases with filtering, sorting, and pagination support.

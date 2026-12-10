@@ -8,12 +8,12 @@ source_url: https://github.com/vishalsachdev/canvas-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 345
+stars: 348
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 116
-pushed_at: "2026-12-02T16:42:00Z"
+forks: 117
+pushed_at: "2026-12-10T18:16:04Z"
 ---
 ## What it is
 MCP server `Canvas Learning Management System`, catalogued on PulseMCP. Integrates with the Canvas Learning Management System API to enable course management, assignment tracking, and student engagement analysis in educational settings.

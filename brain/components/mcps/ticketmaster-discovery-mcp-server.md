@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-07T21:34:00Z"
+pushed_at: "2026-12-06T21:07:59Z"
 ---
 ## What it is
 Enables discovery of events, venues, and attractions through the Ticketmaster Discovery API, with flexible search filters and multiple output formats.

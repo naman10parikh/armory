@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:39:54Z"
+pushed_at: "2026-12-07T02:18:06Z"
 ---
 ## What it is
 MCP server `Proofof AI`, catalogued on PulseMCP. Python MCP server for proof-of-work verification and validation tools.

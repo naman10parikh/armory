@@ -8,14 +8,14 @@ source_url: https://github.com/PrefectHQ/fastmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28863
+stars: 28938
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, mcp]
-forks: 2681
-pushed_at: "2026-12-03T08:51:49Z"
+forks: 2719
+pushed_at: "2026-12-10T23:42:58Z"
 ---
 ## What it is
 🚀 The fast, Pythonic way to build MCP servers and clients.

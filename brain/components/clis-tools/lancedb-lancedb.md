@@ -8,14 +8,14 @@ source_url: https://github.com/lancedb/lancedb
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12029
+stars: 12071
 eval_score: 1
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1213
-pushed_at: "2026-12-03T08:48:13Z"
+forks: 1236
+pushed_at: "2026-12-10T21:30:50Z"
 ---
 ## What it is
 Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.

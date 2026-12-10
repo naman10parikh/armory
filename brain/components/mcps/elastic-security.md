@@ -8,12 +8,12 @@ source_url: https://github.com/elastic/example-mcp-app-security
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 27
+stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-10-15T21:27:46Z"
+pushed_at: "2026-12-10T19:57:30Z"
 ---
 ## What it is
 MCP server `Elastic Security`, catalogued on PulseMCP. Interactive security operations dashboards for alert triage, threat hunting, and case management.

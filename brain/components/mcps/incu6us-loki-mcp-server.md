@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, monitoring]
-stars: 8
+stars: 9
 forks: 4
-pushed_at: "2026-11-13T00:54:11Z"
+pushed_at: "2026-12-08T15:46:11Z"
 ---
 ## What it is
 An MCP server for querying Grafana Loki directly with a discovery-first workflow — labels, values, series, and LogQL queries without requiring Grafana.

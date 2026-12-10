@@ -8,12 +8,12 @@ source_url: https://github.com/puran-water/autocad-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 722
+stars: 747
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 142
-pushed_at: "2026-11-17T19:05:54Z"
+forks: 149
+pushed_at: "2026-12-06T02:13:50Z"
 ---
 ## What it is
 MCP server `AutoCAD LT AutoLISP`, catalogued on PulseMCP. Enables natural language control of AutoCAD LT through AutoLISP code generation and execution for creating engineering drawings, process equipment symbols, and complete process diagrams via keyboard simulation.

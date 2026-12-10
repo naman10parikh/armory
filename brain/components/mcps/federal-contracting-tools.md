@@ -8,12 +8,12 @@ source_url: https://github.com/1102tools/federal-contracting-mcps
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 41
 verified_at: 2026-05-26
 related: []
 tags: [mcp]
-forks: 12
-pushed_at: "2026-12-03T01:30:30Z"
+forks: 13
+pushed_at: "2026-12-10T23:13:12Z"
 ---
 
 ## What it is

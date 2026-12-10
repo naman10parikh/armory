@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-14T06:18:58Z"
+pushed_at: "2026-12-07T13:10:18Z"
 ---
 ## What it is
 MCP server for translating JSON localization files via DeepL API or local LLMs, enabling agents to estimate, check, and run translations.

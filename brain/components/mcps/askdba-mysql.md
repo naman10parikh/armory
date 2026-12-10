@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-01T21:47:21Z"
+pushed_at: "2026-12-03T17:43:31Z"
 ---
 ## What it is
 MCP server `MySQL`, catalogued on PulseMCP. Read-only MySQL database server with vector search and multi-instance support

@@ -8,13 +8,13 @@ source_url: https://github.com/plantuml/plantuml
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13465
+stars: 13478
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1290
-pushed_at: "2026-12-03T01:34:02Z"
+forks: 1291
+pushed_at: "2026-12-10T21:54:40Z"
 ---
 ## What it is
 Pure Node.js MCP server that renders and validates PlantUML diagrams with zero Java and zero external server, powered by TeaVM. Exposes render_diagram, check_syntax and diagram_explain — just run npx @plantuml/mcp-js.

@@ -8,13 +8,13 @@ source_url: https://github.com/MarioDeFelipe/sap-datasphere-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 52
+stars: 54
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-11-30T04:33:41Z"
+pushed_at: "2026-12-07T04:29:47Z"
 ---
 ## What it is
 Production-ready MCP server that enables AI assistants to seamlessly interact with SAP Datasphere environments for real tenant data discovery, metadata exploration, analytics operations, ETL data extraction, database user management, data lineage analysis, and column-level data profiling.

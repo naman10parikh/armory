@@ -8,12 +8,12 @@ source_url: https://github.com/vincentwongso/mt5-trading-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 6
 pushed_at: "2026-11-28T20:28:53Z"
 ---
 ## What it is

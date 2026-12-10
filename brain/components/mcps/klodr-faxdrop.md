@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-02T10:05:41Z"
+pushed_at: "2026-12-10T02:22:55Z"
 ---
 ## What it is
 MCP server `FaxDrop`, catalogued on PulseMCP. MCP server for sending faxes via the FaxDrop API with support for PDF, DOCX, and image formats.

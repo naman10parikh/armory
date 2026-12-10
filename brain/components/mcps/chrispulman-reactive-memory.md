@@ -8,12 +8,12 @@ source_url: https://github.com/chrispulman/reactivememory.mcp.server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-01T19:48:12Z"
+pushed_at: "2026-12-10T22:47:38Z"
 ---
 ## What it is
 MCP server `Reactive Memory`, catalogued on PulseMCP. Persistent, queryable memory system for AI assistants backed by vector search, temporal knowledge graphs, and vault-structured storage.

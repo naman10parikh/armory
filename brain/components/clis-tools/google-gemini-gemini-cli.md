@@ -8,14 +8,14 @@ source_url: https://github.com/google-gemini/gemini-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 109548
+stars: 109880
 eval_score: null
 mentions: 18
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 15071
-pushed_at: "2026-12-03T05:53:55Z"
+forks: 15134
+pushed_at: "2026-12-10T23:33:23Z"
 ---
 ## What it is
 An open-source AI agent that brings the power of Gemini directly into your terminal.

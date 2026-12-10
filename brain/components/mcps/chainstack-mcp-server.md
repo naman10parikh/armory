@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-02T08:53:01Z"
+pushed_at: "2026-12-07T16:20:10Z"
 ---
 ## What it is
 Provides AI agents direct access to the Chainstack platform, enabling blockchain node deployment, documentation search, platform status checks, and more.

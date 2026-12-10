@@ -8,7 +8,7 @@ source_url: https://github.com/barryyip0625/mcp-discord
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 115
+stars: 117
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
