@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-03T17:46:27Z"
+pushed_at: "2026-12-10T17:44:07Z"
 ---
 ## What it is
 Unofficial MCP server for the Apps API that enables managing customers, payments, plans, coupons, and Discord integration through natural language.

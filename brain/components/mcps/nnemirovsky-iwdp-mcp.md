@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 22
+stars: 23
 forks: 6
 pushed_at: "2026-11-25T02:35:21Z"
 ---

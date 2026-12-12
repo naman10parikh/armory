@@ -8,13 +8,13 @@ source_url: https://github.com/huggingface/cadgenbench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 162
+stars: 163
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 14
+forks: 15
 pushed_at: "2026-10-22T13:59:49Z"
 ---
 ## What it is

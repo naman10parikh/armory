@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-14T06:03:46Z"
+pushed_at: "2026-12-07T06:57:28Z"
 ---
 ## What it is
 MCP server `Florence-2`, catalogued on PulseMCP. Integrates with Florence-2 to enable advanced image analysis and manipulation tasks like visual question answering, image captioning, and content-based image retrieval.

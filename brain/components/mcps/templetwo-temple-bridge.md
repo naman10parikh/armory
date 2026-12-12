@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-04-23T04:15:29Z"
+pushed_at: "2026-12-11T13:38:30Z"
 ---
 ## What it is
 MCP server `Temple Bridge`, catalogued on PulseMCP. Bridges local AI capabilities with governance protocols through secure command execution, file operations, and meta-cognitive reflection tools.

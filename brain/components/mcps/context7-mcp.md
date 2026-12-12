@@ -9,14 +9,14 @@ source_url: https://github.com/upstash/context7
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: stable
-stars: 65929
+stars: 66260
 eval_score: null
 mentions: 6
 verified_at: 2026-05-26
 related: [troubleshoot, github-mcp, firecrawl-mcp]
 tags: [documentation, docs, api-reference, research]
-forks: 3310
-pushed_at: "2026-12-04T17:28:20Z"
+forks: 3344
+pushed_at: "2026-12-11T23:32:45Z"
 ---
 
 ## What it is

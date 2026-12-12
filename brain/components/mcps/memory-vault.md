@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-11-30T04:10:59Z"
+pushed_at: "2026-12-08T00:29:56Z"
 ---
 ## What it is
 MCP server `Memory Vault`, catalogued on PulseMCP. Self-hosted AI memory layer with hybrid semantic and keyword search, backed by Postgres and pgvector.

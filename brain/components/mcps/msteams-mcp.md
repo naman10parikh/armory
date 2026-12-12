@@ -8,12 +8,12 @@ source_url: https://github.com/hickeroar/msteams-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 4
 pushed_at: "2026-08-14T20:19:55Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:19:42Z"
+pushed_at: "2026-12-07T02:18:25Z"
 ---
 ## What it is
 MCP server `Ecommerce AI`, catalogued on PulseMCP. AI tools for ecommerce product management, pricing, and catalog operations.

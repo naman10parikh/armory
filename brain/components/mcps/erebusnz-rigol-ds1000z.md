@@ -8,12 +8,12 @@ source_url: https://github.com/erebusnz/rigol-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 46
+stars: 47
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-12-05T10:44:01Z"
+pushed_at: "2026-12-06T07:27:25Z"
 ---
 ## What it is
 MCP server `Rigol DS1000Z Oscilloscope`, catalogued on PulseMCP. Controls Rigol DS1000Z series oscilloscopes over LAN for measurements, waveform capture, and instrument configuration.

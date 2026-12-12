@@ -8,12 +8,12 @@ source_url: https://github.com/dhananjay1405/tally-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 131
+stars: 137
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 45
+forks: 47
 pushed_at: "2026-11-29T15:27:22Z"
 ---
 ## What it is

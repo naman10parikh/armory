@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-29T07:51:25Z"
+pushed_at: "2026-12-10T17:57:28Z"
 ---
 ## What it is
 Enables AI coding agents to pull, triage, and resolve user feedback pinned directly on live web prototypes via MCP tools.

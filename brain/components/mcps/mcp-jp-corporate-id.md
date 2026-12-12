@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-31T13:03:59Z"
+pushed_at: "2026-12-11T01:07:26Z"
 ---
 ## What it is
 An MCP server that validates Japanese corporate numbers and invoice registration numbers, and normalizes/matches company names across notation variants.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-05T07:41:41Z"
+pushed_at: "2026-12-07T01:48:19Z"
 ---
 ## What it is
 Enables AI clients to manage resumes, match job descriptions, and generate tailored PDF resumes.

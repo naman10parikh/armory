@@ -8,14 +8,14 @@ source_url: https://github.com/virattt/ai-hedge-fund
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 65001
+stars: 65079
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11406
-pushed_at: "2026-11-09T19:10:00Z"
+forks: 11418
+pushed_at: "2026-12-08T18:12:37Z"
 ---
 ## What it is
 An AI Hedge Fund Team

@@ -12,8 +12,8 @@ stars: 70
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-11-28T14:27:46Z"
+forks: 28
+pushed_at: "2026-12-09T16:22:12Z"
 ---
 ## What it is
 MCP server `WeChat Official Account`, catalogued on PulseMCP. Integrates with WeChat Official Account API to enable OAuth authentication, draft article creation, media upload and management, and direct publishing to WeChat official accounts for automated content management workflows.

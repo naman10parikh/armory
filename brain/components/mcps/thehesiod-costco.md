@@ -12,8 +12,8 @@ stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-09-25T06:38:23Z"
+forks: 7
+pushed_at: "2026-12-10T04:23:59Z"
 ---
 ## What it is
 MCP server `Costco`, catalogued on PulseMCP. Accesses Costco warehouse receipts and online orders via Costco's GraphQL API for purchase history analysis and expense tracking.

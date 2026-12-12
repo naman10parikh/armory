@@ -12,8 +12,8 @@ stars: 209
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
-pushed_at: "2026-12-05T04:06:57Z"
+forks: 50
+pushed_at: "2026-12-10T18:42:30Z"
 ---
 ## What it is
 MCP server `jDocMunch by jgravelle`, catalogued on PulseMCP. Section-level documentation search supporting Markdown, RST, AsciiDoc, Jupyter, HTML, YAML, JSON, and OpenAPI specs.

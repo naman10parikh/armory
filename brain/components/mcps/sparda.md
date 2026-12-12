@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-02T11:44:24Z"
+pushed_at: "2026-12-09T11:43:37Z"
 ---
 ## What it is
 SPARDA is a zero-configuration MCP builder that converts existing Express and FastAPI applications into fully functional Model Context Protocol servers. It automatically generates tools from routes, preserves API schemas, and accelerates MCP development from hours to minutes.

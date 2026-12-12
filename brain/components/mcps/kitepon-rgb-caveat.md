@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-02T01:15:22Z"
+pushed_at: "2026-12-09T03:21:22Z"
 ---
 ## What it is
 MCP server `Caveat`, catalogued on PulseMCP. Long-term memory knowledge base for AI coding agents using SQLite FTS5 full-text search and git-backed markdown files.

@@ -8,12 +8,12 @@ source_url: https://github.com/acedatacloud/seedancemcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-30T21:16:38Z"
+pushed_at: "2026-12-08T16:49:55Z"
 ---
 ## What it is
 MCP server `AceDataCloud Seedance`, catalogued on PulseMCP. ByteDance Seedance AI video generation through the AceDataCloud API platform.

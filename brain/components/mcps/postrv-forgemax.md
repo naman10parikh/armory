@@ -8,12 +8,12 @@ source_url: https://github.com/postrv/forgemax
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 159
+stars: 161
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-27T22:56:58Z"
+pushed_at: "2026-12-10T05:16:55Z"
 ---
 ## What it is
 MCP server `Forgemax`, catalogued on PulseMCP. Code Mode MCP Gateway that collapses N servers x M tools into 2 tools through sandboxed V8 JavaScript execution for cross-server orchestration.

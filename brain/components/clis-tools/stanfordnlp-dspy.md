@@ -8,14 +8,14 @@ source_url: https://github.com/stanfordnlp/dspy
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 39381
+stars: 39491
 eval_score: null
 mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 3584
-pushed_at: "2026-12-03T14:10:41Z"
+forks: 3612
+pushed_at: "2026-12-12T00:12:34Z"
 ---
 ## What it is
 DSPy: The framework for programming—not prompting—language models

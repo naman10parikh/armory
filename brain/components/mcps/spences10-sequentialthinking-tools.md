@@ -12,8 +12,8 @@ stars: 587
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 81
-pushed_at: "2026-12-05T06:27:11Z"
+forks: 82
+pushed_at: "2026-12-11T15:55:19Z"
 ---
 ## What it is
 MCP server `Sequential Thinking Tools`, catalogued on PulseMCP. Provides structured problem-solving tools for step-by-step analysis, branching thoughts, and adaptive reasoning strategies in complex decision-making processes.

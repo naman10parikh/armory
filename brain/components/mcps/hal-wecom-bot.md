@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 20
-pushed_at: "2026-11-30T20:40:41Z"
+pushed_at: "2026-12-07T20:32:37Z"
 ---
 ## What it is
 MCP server `WeCom`, catalogued on PulseMCP. Integrates WeCom (WeChat Work) bot functionality for enterprise messaging, notifications, and interactive chatbots.

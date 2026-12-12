@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-02T15:43:31Z"
+pushed_at: "2026-12-11T16:13:16Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server for Relay Protocol — cross-chain bridge and swap tools for AI agents.

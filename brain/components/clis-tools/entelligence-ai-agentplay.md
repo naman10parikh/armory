@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 50
-pushed_at: "2026-11-11T21:06:04Z"
+forks: 51
+pushed_at: "2026-12-09T21:05:11Z"
 ---
 ## What it is
 Replay your coding agent sessions as a map and a timeline

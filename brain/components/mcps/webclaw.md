@@ -8,12 +8,12 @@ source_url: https://github.com/0xmassi/webclaw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2472
+stars: 2481
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 246
-pushed_at: "2026-12-03T00:57:20Z"
+forks: 248
+pushed_at: "2026-12-10T08:38:01Z"
 ---
 ## What it is
 MCP server `Webclaw`, catalogued on PulseMCP. Web extraction engine for LLMs with TLS fingerprinting to bypass bot detection, delivering clean markdown output.

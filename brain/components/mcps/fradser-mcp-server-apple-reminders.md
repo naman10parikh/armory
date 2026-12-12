@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 244
-forks: 59
-pushed_at: "2026-11-22T10:14:27Z"
+stars: 247
+forks: 60
+pushed_at: "2026-12-11T14:23:49Z"
 ---
 ## What it is
 An MCP server for interacting with Apple Reminders on macOS

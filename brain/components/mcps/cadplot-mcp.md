@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T11:47:52Z"
+pushed_at: "2026-12-07T20:14:45Z"
 ---
 ## What it is
 An MCP server for repeatable AutoCAD plotting workflows, enabling safe inspection of DWG files, page-setup verification, and consistent PDF publishing.

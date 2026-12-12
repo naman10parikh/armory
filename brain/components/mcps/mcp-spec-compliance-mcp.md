@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T02:30:24Z"
+pushed_at: "2026-12-07T02:18:15Z"
 ---
 ## What it is
 Audits any MCP server against the official spec, providing HMAC-signed conformity reports.

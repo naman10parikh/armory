@@ -8,12 +8,12 @@ source_url: https://github.com/omniwaifu/arr-assistant-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-03T21:31:24Z"
+pushed_at: "2026-12-10T19:35:06Z"
 ---
 ## What it is
 MCP server `Arr Assistant (Radarr/Sonarr)`, catalogued on PulseMCP. Integrates with Radarr and Sonarr media management systems to search movies and TV shows, add content with automatic root folder detection, and monitor server connectivity for streamlined home media automation.

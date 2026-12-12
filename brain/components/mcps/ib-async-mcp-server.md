@@ -8,13 +8,13 @@ source_url: https://github.com/Hellek1/ib-mcp
 license: BSD 3-Clause
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-11-24T17:24:48Z"
+pushed_at: "2026-12-06T20:45:18Z"
 ---
 ## What it is
 Enables read-only access to Interactive Brokers data including contracts, market data, news, fundamentals, and portfolio/account information for LLM workflows and autonomous agents.

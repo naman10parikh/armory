@@ -8,13 +8,13 @@ source_url: https://github.com/colbymchenry/codegraph
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 79594
+stars: 80074
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5324
-pushed_at: "2026-12-05T11:45:26Z"
+forks: 5355
+pushed_at: "2026-12-11T20:40:29Z"
 ---
 ## What it is
 Supercharges AI coding agents with a pre-indexed semantic code graph, enabling instant symbol relationships, impact analysis, and context retrieval across 20+ languages.

@@ -8,11 +8,11 @@ source_url: https://github.com/crystaldba/postgres-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3521
+stars: 3532
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 405
+forks: 409
 pushed_at: "2026-11-30T06:07:31Z"
 ---
 ## What it is

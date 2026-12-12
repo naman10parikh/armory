@@ -12,10 +12,10 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-code-ide-el, claude-code-nvim]
 tags: [tooling, cli]
-stars: 4112
+stars: 4116
 eval_score: 1
-forks: 215
-pushed_at: "2026-12-03T23:40:31Z"
+forks: 216
+pushed_at: "2026-12-07T14:04:10Z"
 ---
 ## What it is
 A community CLI tool by dagger, catalogued in awesome-claude-code. Development environments for coding agents. Enable multiple agents to work safely and independently with your preferred stack.

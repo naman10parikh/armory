@@ -8,14 +8,14 @@ source_url: https://github.com/github/codeql
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10453
+stars: 10487
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2169
-pushed_at: "2026-12-04T19:22:51Z"
+forks: 2172
+pushed_at: "2026-12-11T22:47:02Z"
 ---
 ## What it is
 CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security

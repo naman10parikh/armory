@@ -8,8 +8,8 @@ source_url: https://github.com/anthropics/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 204654
-forks: 23992
+stars: 207105
+forks: 24259
 eval_score: null
 mentions: null
 pushed_at: "2026-12-04T17:29:03Z"

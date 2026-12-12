@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-11-23T17:45:31Z"
+pushed_at: "2026-12-10T08:22:34Z"
 ---
 ## What it is
 MCP server `DNSTwist`, catalogued on PulseMCP. Integrates with dnstwist to automate DNS fuzzing for detecting typosquatting, phishing, and corporate espionage threats.

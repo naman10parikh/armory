@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-04T10:48:39Z"
+pushed_at: "2026-12-09T09:35:22Z"
 ---
 ## What it is
 MCP server `OpenReview`, catalogued on PulseMCP. MCP server for interacting with the OpenReview academic conference management platform for Area Chairs, Reviewers, and Authors.

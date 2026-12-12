@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-04T07:35:56Z"
+pushed_at: "2026-12-06T13:12:16Z"
 ---
 ## What it is
 MCP server for batch EIS analysis, enabling ECM fitting and DRT computation from impedance data.

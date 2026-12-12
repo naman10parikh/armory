@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:27:11Z"
+pushed_at: "2026-12-07T02:18:19Z"
 ---
 ## What it is
 MCP server `ISO 42001 AI`, catalogued on PulseMCP. Python MCP server for ISO 42001 AI management system compliance.

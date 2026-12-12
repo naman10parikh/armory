@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-02T21:47:13Z"
+pushed_at: "2026-12-05T19:01:19Z"
 ---
 ## What it is
 MCP server `Entropy0`, catalogued on PulseMCP. Source trust and URL safety tools for AI agents: evaluate domains before your agent fetches them.

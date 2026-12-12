@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-03T19:45:55Z"
+pushed_at: "2026-12-10T11:48:01Z"
 ---
 ## What it is
 Claude, Codex, or ChatGPT builds it. Revdoku puts it online: turn an AI-generated report, dashboard, or prototype into a real website, public, password-protected, or on your own domain. Regenerate anytime; the URL never changes.

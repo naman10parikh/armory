@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-04T21:51:45Z"
+pushed_at: "2026-12-11T17:45:16Z"
 ---
 ## What it is
 Enables AI assistants to manage and monitor Automox environments via natural language, including devices, compliance, policies, patches, and more.

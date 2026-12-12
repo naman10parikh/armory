@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-07-01T04:45:17Z"
+pushed_at: "2026-12-09T02:23:10Z"
 ---
 ## What it is
 MCP server `Prime Intellect`, catalogued on PulseMCP. Unofficial MCP server for managing Prime Intellect GPU pods from Claude Code, with hard spending caps for safe autonomous operation.

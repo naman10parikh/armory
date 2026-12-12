@@ -8,12 +8,12 @@ source_url: https://github.com/t0knight/appsmith-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-11-22T13:44:10Z"
 ---
 ## What it is

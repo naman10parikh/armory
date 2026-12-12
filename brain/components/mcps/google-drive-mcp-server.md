@@ -8,13 +8,13 @@ source_url: https://github.com/piotr-agier/google-drive-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 248
+stars: 249
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 121
-pushed_at: "2026-12-02T14:56:04Z"
+forks: 122
+pushed_at: "2026-12-11T22:18:01Z"
 mentions: 1
 ---
 ## What it is

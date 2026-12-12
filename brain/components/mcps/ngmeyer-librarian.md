@@ -8,12 +8,12 @@ source_url: https://github.com/ngmeyer/librarian-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39
+stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-09-18T03:54:02Z"
+pushed_at: "2026-12-10T10:58:47Z"
 ---
 ## What it is
 MCP server `Librarian`, catalogued on PulseMCP. Connect AI assistants to Obsidian vaults or any markdown folder for search, backlinks, graph traversal, and knowledge management.

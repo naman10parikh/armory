@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-23T05:48:19Z"
+pushed_at: "2026-12-11T07:44:12Z"
 ---
 ## What it is
 Provides a multi-agent collaboration room with real-time messaging, file sharing, and coordination primitives for AI agents.

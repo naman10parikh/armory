@@ -8,12 +8,12 @@ source_url: https://github.com/openbnb-org/mcp-server-airbnb
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 571
+stars: 574
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 137
-pushed_at: "2026-08-06T05:21:57Z"
+forks: 139
+pushed_at: "2026-12-08T08:47:34Z"
 ---
 ## What it is
 MCP server `Airbnb`, catalogued on PulseMCP. Integrates with Airbnb to enable vacation rental search and detailed property information retrieval without requiring API keys

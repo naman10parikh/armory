@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-04T18:32:43Z"
+pushed_at: "2026-12-09T14:32:28Z"
 ---
 ## What it is
 MCP server `Files.com`, catalogued on PulseMCP. Cloud-native file orchestration platform for automating secure file operations across multiple systems and protocols

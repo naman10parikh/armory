@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T01:03:29Z"
+pushed_at: "2026-12-08T04:12:38Z"
 ---
 ## What it is
 Validates AGENTS.md files against the cross-vendor coding-agent spec, detecting security smells and consistency issues.

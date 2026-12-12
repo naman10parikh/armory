@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-26T18:33:01Z"
+pushed_at: "2026-12-11T08:14:03Z"
 ---
 ## What it is
 Read-only CRM audit for HubSpot that scores data integrity and finds duplicate clusters and stalled revenue using your own token.

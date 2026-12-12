@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-18T18:59:27Z"
+pushed_at: "2026-12-11T20:51:56Z"
 ---
 ## What it is
 MCP server `PTXPrint`, catalogued on PulseMCP. Drives SIL Global's PTXPrint typesetting engine headlessly to generate publication-quality Bible PDFs via Cloudflare Workers.

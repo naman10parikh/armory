@@ -8,11 +8,11 @@ source_url: https://github.com/getmockd/mockd
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 167
+stars: 172
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 10
 pushed_at: "2026-09-17T23:27:22Z"
 ---
 ## What it is

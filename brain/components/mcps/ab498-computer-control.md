@@ -8,12 +8,12 @@ source_url: https://github.com/ab498/computer-control-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 178
+stars: 180
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 40
-pushed_at: "2026-11-22T18:30:43Z"
+pushed_at: "2026-12-06T09:10:43Z"
 ---
 ## What it is
 MCP server `Computer Control`, catalogued on PulseMCP. Enables desktop automation through mouse control, keyboard input, screenshots, OCR, and window management for direct interaction with graphical user interfaces

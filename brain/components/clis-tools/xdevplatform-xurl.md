@@ -8,14 +8,14 @@ source_url: https://github.com/xdevplatform/xurl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1398
+stars: 1402
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 128
-pushed_at: "2026-12-02T01:52:26Z"
+pushed_at: "2026-12-11T03:36:31Z"
 ---
 ## What it is
 The official CLI for the X API

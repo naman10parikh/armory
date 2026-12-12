@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T07:17:32Z"
+pushed_at: "2026-12-11T03:33:24Z"
 ---
 ## What it is
 MCP server for managing personal notes with tools to save, list, get, search, and delete notes, persisting data in PostgreSQL.

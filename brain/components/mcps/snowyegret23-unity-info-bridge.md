@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-01T13:50:09Z"
+pushed_at: "2026-12-07T13:47:57Z"
 ---
 ## What it is
 MCP server `Unity Info Bridge`, catalogued on PulseMCP. Bridges running Unity games for runtime inspection with scene hierarchy, component analysis, text discovery, and snapshot tools for modding and localization.

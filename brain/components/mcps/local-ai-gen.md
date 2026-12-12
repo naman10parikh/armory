@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-03-28T18:01:58Z"
+pushed_at: "2026-12-06T19:08:33Z"
 ---
 ## What it is
 Local AI generation for images, audio, speech, and 3D models using open source models.

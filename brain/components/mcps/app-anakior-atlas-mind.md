@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-04T06:33:47Z"
+pushed_at: "2026-12-10T15:52:17Z"
 ---
 ## What it is
 Atlas Mind MCP server exposes 24 tools to read, write, triage, map, rewind, and audit a knowledge base stored as plain files in a git repository, enabling AI assistants to act as an external brain.

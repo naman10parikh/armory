@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-12-03T17:34:36Z"
+pushed_at: "2026-12-11T02:56:41Z"
 ---
 ## What it is
 MCP server `Gong.io`, catalogued on PulseMCP. Integrates with Gong conversation intelligence platform to query call recordings, retrieve transcripts with speaker attribution, access call summaries and action items, and list workspace users for sales analysis and revenue operations insights.

@@ -8,13 +8,13 @@ source_url: https://github.com/google/A2A
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26835
+stars: 26929
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, official-resources]
-forks: 2734
-pushed_at: "2026-12-04T06:50:43Z"
+forks: 2747
+pushed_at: "2026-12-11T10:41:54Z"
 ---
 ## What it is
 Google's official repository for A2A protocol

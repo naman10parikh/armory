@@ -8,12 +8,12 @@ source_url: https://github.com/haymon-ai/dbmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 33
+stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-05T15:55:34Z"
+pushed_at: "2026-12-11T22:07:46Z"
 ---
 ## What it is
 MCP server `Haymon Database`, catalogued on PulseMCP. Database MCP server supporting MySQL, MariaDB, PostgreSQL, and SQLite.

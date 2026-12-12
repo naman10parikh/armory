@@ -13,7 +13,7 @@ related: []
 tags: [mcp, art-culture]
 stars: 11
 forks: 1
-pushed_at: "2026-11-30T17:16:17Z"
+pushed_at: "2026-12-11T21:26:59Z"
 ---
 ## What it is
 NanoBanana AI image generation and editing with virtual try-on and product placement in realistic scenes.

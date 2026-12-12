@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-02T05:57:58Z"
+pushed_at: "2026-12-06T05:56:11Z"
 ---
 ## What it is
 MCP server `Atlas`, catalogued on PulseMCP. Hosted MCP server for investment analysis, stocks, options, and broker workflows.

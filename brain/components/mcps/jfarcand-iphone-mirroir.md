@@ -8,12 +8,12 @@ source_url: https://github.com/jfarcand/mirroir-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 469
+stars: 528
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 53
-pushed_at: "2026-12-05T15:59:28Z"
+forks: 62
+pushed_at: "2026-12-11T22:57:31Z"
 ---
 ## What it is
 MCP server `iPhone Mirroir`, catalogued on PulseMCP. Controls a real iPhone through macOS iPhone Mirroring with screenshot, tap, swipe, type, and OCR capabilities.

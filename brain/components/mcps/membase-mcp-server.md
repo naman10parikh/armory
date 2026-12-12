@@ -8,13 +8,13 @@ source_url: https://github.com/unibaseio/membase-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 153
+stars: 202
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 18
-pushed_at: "2026-12-03T02:35:48Z"
+pushed_at: "2026-12-09T09:39:21Z"
 ---
 ## What it is
 Enables AI agents to store and retrieve memory persistently on the Unibase DA network, ensuring continuity and personalization across sessions.

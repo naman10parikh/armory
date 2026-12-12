@@ -12,8 +12,8 @@ stars: 3131
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 204
-pushed_at: "2026-12-04T18:01:11Z"
+forks: 207
+pushed_at: "2026-12-11T13:50:10Z"
 ---
 ## What it is
 MCP server `Tianji`, catalogued on PulseMCP. Bridges AI assistants with the Tianji platform to enable survey management, including querying results, retrieving detailed information, and listing workspace surveys without navigating the Tianji interface.

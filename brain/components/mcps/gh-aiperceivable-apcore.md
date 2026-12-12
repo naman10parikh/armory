@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-20T09:32:22Z"
+pushed_at: "2026-12-08T02:23:40Z"
 ---
 ## What it is
 MCP server `Apcore`, catalogued on PulseMCP. Turns any apcore-based project into an MCP-compatible tool provider with zero code changes, supporting auto-discovery of modules and multiple transports.

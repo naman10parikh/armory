@@ -8,11 +8,11 @@ source_url: https://github.com/hustcc/mcp-mermaid
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 654
+stars: 656
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 60
+forks: 58
 pushed_at: "2026-05-15T12:16:57Z"
 ---
 ## What it is

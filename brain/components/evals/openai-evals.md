@@ -8,12 +8,12 @@ source_url: https://github.com/openai/evals
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 19838
+stars: 19874
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, registry, benchmark]
-forks: 3142
+forks: 3141
 pushed_at: "2026-04-14T15:29:57Z"
 ---
 ## What it is

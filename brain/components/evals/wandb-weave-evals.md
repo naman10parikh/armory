@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, wandb, experiment-tracking, scoring]
-forks: 197
-pushed_at: "2026-12-04T23:22:17Z"
+forks: 199
+pushed_at: "2026-12-11T18:18:53Z"
 mentions: 3
 ---
 ## What it is

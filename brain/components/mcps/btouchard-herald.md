@@ -8,11 +8,11 @@ source_url: https://github.com/kolapsis/herald
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 46
+stars: 47
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 5
 pushed_at: "2026-06-09T11:54:55Z"
 ---
 ## What it is

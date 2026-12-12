@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 61
 forks: 13
-pushed_at: "2026-11-10T19:02:43Z"
+pushed_at: "2026-12-10T10:45:55Z"
 ---
 ## What it is
 Deep code indexing MCP server with SQLite FTS5, tree-sitter, and embeddings. 29 tools for symbol search, call graphs, git intelligence, and hybrid semantic search.

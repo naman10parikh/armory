@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-18T20:57:58Z"
+pushed_at: "2026-12-08T09:42:06Z"
 ---
 ## What it is
 Periodically sends heartbeat events to wake Connectome agents for self-check-in, with configurable interval and management tools.

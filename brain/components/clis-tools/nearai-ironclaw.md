@@ -8,13 +8,13 @@ source_url: https://github.com/nearai/ironclaw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12719
+stars: 12721
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1490
+forks: 1485
 pushed_at: "2026-11-09T17:36:48Z"
 ---
 ## What it is

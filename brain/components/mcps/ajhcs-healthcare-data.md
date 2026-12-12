@@ -8,12 +8,12 @@ source_url: https://github.com/ajhcs/healthcare-data-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-09-29T22:37:35Z"
+forks: 3
+pushed_at: "2026-12-12T00:09:32Z"
 ---
 ## What it is
 MCP server `US Healthcare Analytics`, catalogued on PulseMCP. 13 MCP servers with 69 tools for US public healthcare analytics covering CMS, Census, BLS, and HRSA data.

@@ -8,12 +8,12 @@ source_url: https://github.com/matlab/matlab-mcp-core-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1921
+stars: 1952
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 156
-pushed_at: "2026-11-26T17:11:31Z"
+forks: 160
+pushed_at: "2026-12-10T09:44:29Z"
 ---
 ## What it is
 MCP server `MATLAB`, catalogued on PulseMCP. Run MATLAB using AI applications with the official MCP server from MathWorks, enabling code execution, evaluation, and static analysis

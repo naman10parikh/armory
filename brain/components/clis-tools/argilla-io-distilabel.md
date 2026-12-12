@@ -8,13 +8,13 @@ source_url: https://github.com/argilla-io/distilabel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3478
+stars: 3483
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 270
+forks: 274
 pushed_at: "2026-11-23T23:17:50Z"
 ---
 ## What it is

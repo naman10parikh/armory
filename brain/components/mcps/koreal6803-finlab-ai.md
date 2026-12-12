@@ -12,8 +12,8 @@ stars: 428
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 71
-pushed_at: "2026-12-02T09:30:31Z"
+forks: 72
+pushed_at: "2026-12-11T03:44:58Z"
 ---
 ## What it is
 MCP server `FinLab AI`, catalogued on PulseMCP. Quantitative trading toolkit with extensive data access, backtesting, and strategy development tools.

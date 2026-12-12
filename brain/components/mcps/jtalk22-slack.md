@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-12-04T11:49:13Z"
+pushed_at: "2026-12-11T11:47:44Z"
 ---
 ## What it is
 MCP server `Slack`, catalogued on PulseMCP. Extracts browser session tokens from Chrome to enable full Slack workspace access including DMs, channels, message history, and search without requiring OAuth API keys.

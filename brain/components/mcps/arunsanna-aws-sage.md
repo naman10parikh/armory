@@ -8,11 +8,11 @@ source_url: https://github.com/arunsanna/aws-sage-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 0
 pushed_at: "2025-12-29T19:59:22Z"
 ---
 ## What it is

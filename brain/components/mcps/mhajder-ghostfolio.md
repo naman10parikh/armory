@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-04T19:04:42Z"
+pushed_at: "2026-12-11T19:03:47Z"
 ---
 ## What it is
 MCP server `Ghostfolio`, catalogued on PulseMCP. Python integration for Ghostfolio portfolio management, supporting account queries, transaction imports, and market data access.

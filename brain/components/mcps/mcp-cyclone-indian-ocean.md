@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T00:43:13Z"
+pushed_at: "2026-12-06T00:42:09Z"
 ---
 ## What it is
 MCP server for South-West Indian Ocean cyclone monitoring, providing official links, vigilance alerts, and commune exposure estimates.

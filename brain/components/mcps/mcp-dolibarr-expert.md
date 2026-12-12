@@ -8,13 +8,13 @@ source_url: https://github.com/digitalfactorysn/mcp-dolibarr
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 17
-pushed_at: "2026-11-26T11:53:09Z"
+pushed_at: "2026-12-10T12:54:42Z"
 ---
 ## What it is
 A complete MCP server for Dolibarr ERP/CRM, enabling AI assistants to perform billing, accounting, CRM, project, stock, and contract management.

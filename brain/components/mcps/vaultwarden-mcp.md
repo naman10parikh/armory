@@ -8,13 +8,13 @@ source_url: https://github.com/jr2804/vaultwarden-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T00:03:36Z"
+pushed_at: "2026-12-10T21:45:12Z"
 ---
 ## What it is
 MCP server for accessing Vaultwarden servers with multi-account support.

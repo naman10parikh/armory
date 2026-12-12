@@ -8,12 +8,12 @@ source_url: https://github.com/fr0ster/mcp-abap-adt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 114
+stars: 117
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 31
-pushed_at: "2026-12-05T16:01:34Z"
+pushed_at: "2026-12-11T23:39:30Z"
 ---
 ## What it is
 MCP server `SAP ABAP ADT`, catalogued on PulseMCP. Full CRUD access to SAP ABAP repositories via ADT for on-premise ECC/S4HANA and BTP ABAP Cloud systems with JWT/XSUAA and service-key authentication.

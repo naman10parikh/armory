@@ -8,13 +8,13 @@ source_url: https://github.com/timescale/tiger-cli
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 128
+stars: 127
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 17
-pushed_at: "2026-12-02T22:15:28Z"
+pushed_at: "2026-12-11T15:34:47Z"
 ---
 ## What it is
 Enables AI assistants to manage and query Tiger Cloud database services, including service lifecycle operations, database connections, and SQL execution.

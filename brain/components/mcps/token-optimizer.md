@@ -8,12 +8,12 @@ source_url: https://github.com/ooples/token-optimizer-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 601
+stars: 607
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 76
-pushed_at: "2026-12-04T16:40:36Z"
+pushed_at: "2026-12-10T20:47:57Z"
 ---
 ## What it is
 MCP server `Token Optimizer`, catalogued on PulseMCP. Intelligent token optimization achieving 95%+ reduction through caching and compression

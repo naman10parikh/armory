@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-14T05:30:54Z"
+pushed_at: "2026-12-09T23:28:58Z"
 ---
 ## What it is
 Gloves-off GitHub MCP server providing full REST and GraphQL passthrough, enabling branch deletion, release creation, and asset uploads beyond the stock GitHub MCP server.

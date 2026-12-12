@@ -12,8 +12,8 @@ stars: 58
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-12-04T09:41:38Z"
+forks: 10
+pushed_at: "2026-12-10T11:36:50Z"
 ---
 ## What it is
 MCP server `GitLab`, catalogued on PulseMCP. Exposes the entire GitLab REST API as 1006 MCP tools across 162 domain sub-packages for AI-driven GitLab management.

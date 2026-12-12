@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-02T20:44:57Z"
+pushed_at: "2026-12-05T23:45:36Z"
 ---
 ## What it is
 MCP server for rendering Mermaid diagrams to SVG and converting Markdown with callout blocks into styled PDF reports.

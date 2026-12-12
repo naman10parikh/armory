@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-21T23:07:47Z"
+forks: 2
+pushed_at: "2026-12-07T09:32:42Z"
 ---
 ## What it is
 Measures AI-detection risk in text and provides a line-by-line rewrite plan to lower the score.

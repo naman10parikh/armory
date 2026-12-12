@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-16T20:19:58Z"
+pushed_at: "2026-12-09T18:55:06Z"
 ---
 ## What it is
 An MCP server that provides access to HackerNews data including stories, items, comments, and user profiles via tools, built with FastMCP.

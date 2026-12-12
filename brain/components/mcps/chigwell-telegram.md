@@ -8,12 +8,12 @@ source_url: https://github.com/chigwell/telegram-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2143
+stars: 2225
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 557
-pushed_at: "2026-12-03T15:17:49Z"
+forks: 571
+pushed_at: "2026-12-11T22:10:57Z"
 ---
 ## What it is
 MCP server `Telegram`, catalogued on PulseMCP. Bridges Claude with Telegram messaging, enabling direct interaction with Telegram chats through tools for retrieving chat lists, fetching messages, and sending messages to contacts.

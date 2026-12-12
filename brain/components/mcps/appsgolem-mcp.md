@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T01:04:02Z"
+pushed_at: "2026-12-08T23:21:58Z"
 ---
 ## What it is
 Enables AI agents to cut YouTube clips programmatically via the AppsGolem API, supporting multiple formats, batch cuts, and direct download URLs.

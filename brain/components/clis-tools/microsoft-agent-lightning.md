@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/agent-lightning
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19031
+stars: 19082
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1738
-pushed_at: "2026-11-26T06:47:45Z"
+forks: 1742
+pushed_at: "2026-12-09T03:24:02Z"
 ---
 ## What it is
 The absolute trainer to light up AI agents.

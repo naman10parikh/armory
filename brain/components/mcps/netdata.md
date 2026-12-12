@@ -8,12 +8,12 @@ source_url: https://github.com/netdata/netdata
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 81785
+stars: 81869
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6753
-pushed_at: "2026-12-05T16:08:47Z"
+forks: 6768
+pushed_at: "2026-12-11T23:53:40Z"
 ---
 ## What it is
 MCP server `Netdata`, catalogued on PulseMCP. Real-time infrastructure monitoring with metrics, logs, alerts, and ML anomaly detection

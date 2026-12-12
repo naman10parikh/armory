@@ -12,8 +12,8 @@ stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-01-08T15:47:43Z"
+forks: 7
+pushed_at: "2026-12-10T13:06:37Z"
 ---
 ## What it is
 MCP server `Ulysses`, catalogued on PulseMCP. Integrates with Ulysses writing application on macOS through x-callback-url API to create sheets, manage groups, insert text, attach notes and keywords, read content, and navigate library structure for automated writing workflows and content management.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-10T22:04:17Z"
+pushed_at: "2026-12-09T19:53:19Z"
 ---
 ## What it is
 Enables Kenya tax compliance through MCP tools for PAYE, VAT, PIN registration, and tax incentives.

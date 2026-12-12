@@ -8,12 +8,12 @@ source_url: https://github.com/guyiicn/pi-subagent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 3
 pushed_at: "2026-09-24T01:06:47Z"
 ---
 ## What it is

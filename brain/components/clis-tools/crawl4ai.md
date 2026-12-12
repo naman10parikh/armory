@@ -8,12 +8,12 @@ source_url: https://github.com/unclecode/crawl4ai
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 88531
+stars: 88871
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, crawl]
-forks: 9245
+forks: 9303
 pushed_at: "2026-11-30T11:27:36Z"
 ---
 ## What it is

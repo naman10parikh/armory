@@ -8,12 +8,12 @@ source_url: https://github.com/geezoria/flstudiomcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-12-05T12:28:18Z"
+forks: 11
+pushed_at: "2026-12-10T18:34:16Z"
 ---
 ## What it is
 MCP server `FL Studio`, catalogued on PulseMCP. Control FL Studio 2025 from AI assistants with 160+ tools covering transport, patterns, piano roll, mixer, and voice-to-MIDI.

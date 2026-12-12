@@ -13,7 +13,7 @@ related: []
 tags: [mcp, product-management]
 stars: 30
 forks: 9
-pushed_at: "2026-11-30T17:06:54Z"
+pushed_at: "2026-12-10T03:42:50Z"
 ---
 ## What it is
 Triangulates HelpScout support tickets and ProductLift feature requests to generate prioritized product plans. Scores themes by convergence (same signal in both sources = 2x boost), scrubs PII, and accepts business metrics from other MCP servers via `kpi_context` for composable prioritization.

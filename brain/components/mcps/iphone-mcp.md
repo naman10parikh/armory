@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 15
-pushed_at: "2026-04-01T06:07:58Z"
+pushed_at: "2026-12-08T13:26:18Z"
 ---
 ## What it is
 Enables AI agents to control real iPhones and simulators on macOS, allowing for UI interaction, testing, and automation.

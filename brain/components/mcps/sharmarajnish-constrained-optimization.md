@@ -8,11 +8,11 @@ source_url: https://github.com/sharmarajnish/mcp-constrained-optimization
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 3
 pushed_at: "2025-09-13T13:43:33Z"
 ---
 ## What it is

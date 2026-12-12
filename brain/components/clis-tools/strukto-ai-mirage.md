@@ -8,14 +8,14 @@ source_url: https://github.com/strukto-ai/mirage
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3987
+stars: 4037
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 292
-pushed_at: "2026-12-05T13:05:30Z"
+forks: 296
+pushed_at: "2026-12-11T23:47:27Z"
 ---
 ## What it is
 The World's First Virtual Terminal for AI Agents

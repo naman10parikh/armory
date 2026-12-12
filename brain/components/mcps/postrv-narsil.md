@@ -8,12 +8,12 @@ source_url: https://github.com/postrv/narsil-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 190
+stars: 192
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 28
-pushed_at: "2026-10-07T16:09:39Z"
+pushed_at: "2026-12-10T20:24:23Z"
 ---
 ## What it is
 MCP server `Narsil`, catalogued on PulseMCP. Deep code intelligence with tree-sitter parsing, call graphs, and security vulnerability scanning

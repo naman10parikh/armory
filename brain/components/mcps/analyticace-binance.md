@@ -8,11 +8,11 @@ source_url: https://github.com/analyticace/binance-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 51
+stars: 52
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
+forks: 23
 pushed_at: "2026-12-04T10:18:32Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/supermemoryai/supermemory-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1735
+stars: 1736
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 168
-pushed_at: "2026-10-02T18:38:46Z"
+forks: 167
+pushed_at: "2026-12-09T00:57:50Z"
 ---
 ## What it is
 MCP server `Supermemory`, catalogued on PulseMCP. Personal knowledge platform that helps collect, organize, and recall information from various sources with end-to-end encryption and optional self-hosting.

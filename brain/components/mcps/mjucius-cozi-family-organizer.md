@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-01T16:17:18Z"
+pushed_at: "2026-12-09T17:17:33Z"
 ---
 ## What it is
 MCP server `Cozi Family Organizer`, catalogued on PulseMCP. Integrates with Cozi Family Organizer to manage shopping lists, todo items, calendar appointments, and family member coordination through natural conversation interfaces.

@@ -8,13 +8,13 @@ source_url: https://github.com/MarwanDevSpace/mcp-flutter-apk-injector
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-08-12T15:21:18Z"
+forks: 0
+pushed_at: "2026-09-09T07:42:47Z"
 ---
 ## What it is
 Enables Android APK reverse engineering and Flutter runtime injection through a six-step pipeline of decompile, analyze, synthesize, inject, patch, and repackage. Provides MCP tools for authorized security research and penetration testing.

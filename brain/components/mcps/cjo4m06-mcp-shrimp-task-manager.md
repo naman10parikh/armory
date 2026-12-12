@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 2154
-forks: 259
+stars: 2158
+forks: 260
 pushed_at: "2025-08-21T08:55:59Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 34
-pushed_at: "2026-10-28T10:58:04Z"
+pushed_at: "2026-12-09T03:26:58Z"
 ---
 ## What it is
 MCP server `CLI`, catalogued on PulseMCP. Execute system commands and scripts on the host machine.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-01T07:36:50Z"
+pushed_at: "2026-12-05T17:53:26Z"
 ---
 ## What it is
 Run YAML workflows as MCP tools so agents can automate real tasks with one server.

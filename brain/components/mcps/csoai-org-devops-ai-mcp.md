@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:18:12Z"
+pushed_at: "2026-12-07T02:18:27Z"
 ---
 ## What it is
 MCP server `DevOps AI`, catalogued on PulseMCP. AI-powered DevOps workflow automation and infrastructure management tools.

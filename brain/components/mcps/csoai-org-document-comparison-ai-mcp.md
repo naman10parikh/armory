@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-16T02:18:56Z"
+pushed_at: "2026-12-07T02:18:26Z"
 ---
 ## What it is
 MCP server `Document Comparison AI`, catalogued on PulseMCP. Tools for comparing documents and identifying changes between versions.

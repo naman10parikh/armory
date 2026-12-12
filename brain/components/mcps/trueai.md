@@ -8,12 +8,12 @@ source_url: https://github.com/chenyujing1234-netizen/trueAI
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-05-28T08:00:35Z"
 ---
 ## What it is

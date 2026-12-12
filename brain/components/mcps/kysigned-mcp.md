@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-01T03:56:08Z"
+pushed_at: "2026-12-10T19:52:19Z"
 ---
 ## What it is
 Enables management of e-signature envelopes — create, check status, list, send reminders, and void — through natural language.

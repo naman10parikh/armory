@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-02T15:01:27Z"
+pushed_at: "2026-12-10T08:16:39Z"
 ---
 ## What it is
 MCP server for generating images and videos using Google Gemini and VEO models, with support for multiple AI models and credential modes.
