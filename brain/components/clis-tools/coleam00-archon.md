@@ -8,7 +8,7 @@ source_url: https://github.com/coleam00/Archon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 24100
+stars: 24104
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10

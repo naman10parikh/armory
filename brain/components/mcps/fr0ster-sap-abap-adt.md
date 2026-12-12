@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 31
-pushed_at: "2026-12-11T23:39:30Z"
+pushed_at: "2026-12-12T16:56:02Z"
 ---
 ## What it is
 MCP server `SAP ABAP ADT`, catalogued on PulseMCP. Full CRUD access to SAP ABAP repositories via ADT for on-premise ECC/S4HANA and BTP ABAP Cloud systems with JWT/XSUAA and service-key authentication.

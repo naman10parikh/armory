@@ -8,14 +8,14 @@ source_url: https://github.com/zeroclaw-labs/zeroclaw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 33747
+stars: 33753
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5085
-pushed_at: "2026-12-11T22:59:15Z"
+forks: 5087
+pushed_at: "2026-12-12T20:36:45Z"
 ---
 ## What it is
 Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀

@@ -8,13 +8,13 @@ source_url: https://github.com/langchain-ai/langmem
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1822
+stars: 1823
 eval_score: null
 mentions: 0
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, memory]
-forks: 213
+forks: 215
 pushed_at: "2026-12-10T18:56:42Z"
 ---
 ## What it is

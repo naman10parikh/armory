@@ -8,11 +8,11 @@ source_url: https://github.com/mottibec/israeli-bank-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 38
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 10
 pushed_at: "2026-05-02T14:38:25Z"
 ---
 ## What it is

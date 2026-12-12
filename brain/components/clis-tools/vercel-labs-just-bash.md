@@ -8,14 +8,14 @@ source_url: https://github.com/vercel-labs/just-bash
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4537
+stars: 4539
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 320
-pushed_at: "2026-12-10T08:30:23Z"
+forks: 321
+pushed_at: "2026-12-12T18:39:59Z"
 ---
 ## What it is
 Bash for Agents

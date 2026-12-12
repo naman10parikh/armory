@@ -8,13 +8,13 @@ source_url: https://github.com/comet-ml/opik
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 23604
+stars: 23608
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, evals, tracing]
-forks: 2028
-pushed_at: "2026-12-11T21:42:25Z"
+forks: 2034
+pushed_at: "2026-12-12T13:16:36Z"
 mentions: 1
 ---
 ## What it is

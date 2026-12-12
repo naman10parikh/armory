@@ -8,13 +8,13 @@ source_url: https://github.com/puppeteer/puppeteer
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 95961
+stars: 95963
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, puppeteer]
 mentions: 2
-forks: 9610
+forks: 9583
 pushed_at: "2026-12-11T19:06:25Z"
 ---
 ## What it is

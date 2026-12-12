@@ -8,13 +8,13 @@ source_url: https://github.com/semantica-agi/semantica
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15024
+stars: 15030
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 1808
+forks: 1809
 pushed_at: "2026-12-10T14:54:07Z"
 ---
 ## What it is

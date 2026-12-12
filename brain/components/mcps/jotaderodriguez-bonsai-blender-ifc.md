@@ -8,11 +8,11 @@ source_url: https://github.com/jotaderodriguez/bonsai_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 76
+stars: 77
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
+forks: 29
 pushed_at: "2026-09-06T16:31:07Z"
 ---
 ## What it is

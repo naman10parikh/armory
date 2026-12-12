@@ -8,13 +8,13 @@ source_url: https://github.com/aaif-goose/goose
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 57551
+stars: 57573
 eval_score: null
 mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, cli]
-forks: 6797
+forks: 6777
 pushed_at: "2026-12-11T23:08:29Z"
 ---
 ## What it is

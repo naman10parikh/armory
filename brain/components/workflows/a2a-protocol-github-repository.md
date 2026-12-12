@@ -8,12 +8,12 @@ source_url: https://github.com/google/A2A
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26929
+stars: 26940
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, official-resources]
-forks: 2747
+forks: 2751
 pushed_at: "2026-12-11T10:41:54Z"
 ---
 ## What it is

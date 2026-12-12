@@ -8,11 +8,11 @@ source_url: https://github.com/wonderwhy-er/desktopcommandermcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10612
+stars: 10598
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1332
+forks: 1314
 pushed_at: "2026-12-11T10:22:53Z"
 ---
 ## What it is

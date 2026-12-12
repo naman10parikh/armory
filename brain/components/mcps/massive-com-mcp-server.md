@@ -8,12 +8,12 @@ source_url: https://github.com/massive-com/mcp_massive
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 405
+stars: 404
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 116
+forks: 117
 pushed_at: "2026-11-20T17:27:48Z"
 ---
 ## What it is

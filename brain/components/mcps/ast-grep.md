@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 29
+forks: 28
 pushed_at: "2026-12-10T22:40:55Z"
 ---
 ## What it is

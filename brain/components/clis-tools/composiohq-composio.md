@@ -8,13 +8,13 @@ source_url: https://github.com/ComposioHQ/composio
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31554
+stars: 31566
 eval_score: null
 mentions: 12
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5033
+forks: 5035
 pushed_at: "2026-12-12T00:06:50Z"
 ---
 ## What it is

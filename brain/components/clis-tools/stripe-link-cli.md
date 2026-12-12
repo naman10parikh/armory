@@ -7,7 +7,7 @@ source_url: https://github.com/stripe/link-cli
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 942
+stars: 945
 eval_score: 1
 mentions: null
 verified_at: 

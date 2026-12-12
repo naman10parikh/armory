@@ -8,12 +8,12 @@ source_url: https://github.com/Giskard-AI/giskard
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 6001
+stars: 6002
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, safety, vulnerability, scan]
-forks: 592
+forks: 594
 pushed_at: "2026-12-11T13:25:34Z"
 ---
 ## What it is

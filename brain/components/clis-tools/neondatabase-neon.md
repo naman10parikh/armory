@@ -8,7 +8,7 @@ source_url: https://github.com/neondatabase/neon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23489
+stars: 23492
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 215
-pushed_at: "2026-12-10T18:41:06Z"
+pushed_at: "2026-12-12T18:49:50Z"
 ---
 ## What it is
 MCP server `Documentation Scraper`, catalogued on PulseMCP. Provides specialized documentation scraping and retrieval from GitHub, NPM, PyPI, and web pages, enabling accurate reference to up-to-date library documentation without disrupting workflow.

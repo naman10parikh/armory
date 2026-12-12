@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 39
-pushed_at: "2026-11-29T19:56:33Z"
+pushed_at: "2026-12-12T18:26:58Z"
 ---
 ## What it is
 MCP server that integrates with AnyList for managing shopping lists, recipes, and meal planning via natural language.

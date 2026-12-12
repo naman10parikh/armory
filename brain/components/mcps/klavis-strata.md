@@ -8,7 +8,7 @@ source_url: https://github.com/klavis-ai/klavis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5826
+stars: 5825
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

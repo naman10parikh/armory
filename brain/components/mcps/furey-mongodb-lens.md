@@ -8,12 +8,12 @@ source_url: https://github.com/furey/mongodb-lens
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 207
+stars: 208
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 31
-pushed_at: "2026-11-21T03:13:11Z"
+pushed_at: "2026-12-12T03:12:14Z"
 ---
 ## What it is
 MCP server `MongoDB Lens`, catalogued on PulseMCP. Integrates with MongoDB databases to enable browsing collections, executing queries, running aggregation pipelines, analyzing schemas, and optimizing performance through specialized database exploration tools.

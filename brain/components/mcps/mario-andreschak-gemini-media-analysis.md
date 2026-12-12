@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-08-30T19:48:44Z"
+pushed_at: "2026-12-12T08:31:57Z"
 ---
 ## What it is
 MCP server `Gemini Media Analysis`, catalogued on PulseMCP. Provides image, audio, and video analysis tools using Google's Gemini AI for content description, transcription, and understanding with file caching for improved performance.

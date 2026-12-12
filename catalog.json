@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T00:16:28.314Z",
+  "generated_at": "2026-12-12T22:59:45.904Z",
   "counts": {
     "total": 62401,
     "by_type": {
@@ -18,7 +18,7 @@
     }
   },
   "github_read": {
-    "since": "2026-11-30",
+    "since": "2026-12-03",
     "latest": "2026-12-12"
   },
   "components": [
@@ -13495,10 +13495,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 57551,
+      "stars": 57573,
       "eval_score": null,
       "mentions": 5,
-      "forks": 6797,
+      "forks": 6777,
       "pushed_at": "2026-12-11T23:08:29Z",
       "verified_at": "2026-09-02",
       "related": [],
@@ -13963,7 +13963,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 2283,
+      "stars": 2282,
       "eval_score": null,
       "mentions": 2,
       "forks": 257,
@@ -14074,10 +14074,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 5824,
+      "stars": 5825,
       "eval_score": null,
       "mentions": 3,
-      "forks": 922,
+      "forks": 921,
       "pushed_at": "2026-12-06T22:40:01Z",
       "verified_at": "2026-09-02",
       "related": [],
@@ -14317,11 +14317,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 159010,
+      "stars": 159084,
       "eval_score": null,
       "mentions": 600,
-      "forks": 25295,
-      "pushed_at": "2026-12-11T19:54:56Z",
+      "forks": 25141,
+      "pushed_at": "2026-12-12T01:35:26Z",
       "verified_at": "2026-10-11",
       "related": [],
       "tags": [
@@ -14454,7 +14454,7 @@
       "eval_score": null,
       "mentions": 0,
       "forks": 1,
-      "pushed_at": "2026-12-10T23:50:45Z",
+      "pushed_at": "2026-12-12T00:16:51Z",
       "verified_at": "2026-09-02",
       "related": [],
       "tags": [
@@ -14623,7 +14623,7 @@
       "stars": 12784,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1445,
+      "forks": 1444,
       "pushed_at": "2024-08-20T18:34:57Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -14892,11 +14892,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 64986,
+      "stars": 65005,
       "eval_score": null,
       "mentions": 6,
-      "forks": 14002,
-      "pushed_at": "2026-12-12T00:11:55Z",
+      "forks": 14022,
+      "pushed_at": "2026-12-12T22:55:07Z",
       "verified_at": "2026-09-02",
       "related": [],
       "tags": [
@@ -15144,10 +15144,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 28976,
+      "stars": 28984,
       "eval_score": null,
       "mentions": 1,
-      "forks": 3091,
+      "forks": 3089,
       "pushed_at": "2026-12-05T10:39:54Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -15172,7 +15172,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 9764,
+      "stars": 9766,
       "eval_score": null,
       "mentions": 2,
       "forks": 947,
@@ -15367,11 +15367,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 7870,
+      "stars": 7874,
       "eval_score": null,
       "mentions": 1,
       "forks": 740,
-      "pushed_at": "2026-12-12T00:08:34Z",
+      "pushed_at": "2026-12-12T22:55:17Z",
       "verified_at": "2026-10-25",
       "related": [],
       "tags": [
@@ -15506,10 +15506,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 5522,
+      "stars": 5523,
       "eval_score": null,
       "mentions": 1,
-      "forks": 674,
+      "forks": 675,
       "pushed_at": "2026-12-07T12:46:21Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -16384,7 +16384,7 @@
         "claude"
       ],
       "maturity": "beta",
-      "stars": 8966,
+      "stars": 8967,
       "eval_score": null,
       "mentions": 1,
       "forks": 649,
@@ -16680,10 +16680,10 @@
       "license": "unknown",
       "cli_compat": [],
       "maturity": "stable",
-      "stars": 72753,
+      "stars": 72956,
       "eval_score": 1,
       "mentions": 2,
-      "forks": 6705,
+      "forks": 6736,
       "pushed_at": "2026-11-20T10:05:15Z",
       "verified_at": [],
       "related": [],
@@ -16783,11 +16783,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 12038,
+      "stars": 12039,
       "eval_score": null,
       "mentions": 1,
-      "forks": 945,
-      "pushed_at": "2026-12-11T19:12:18Z",
+      "forks": 946,
+      "pushed_at": "2026-12-12T03:34:24Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -16888,7 +16888,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 24100,
+      "stars": 24104,
       "eval_score": null,
       "mentions": 2,
       "forks": 3545,
@@ -16972,10 +16972,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 31554,
+      "stars": 31566,
       "eval_score": null,
       "mentions": 12,
-      "forks": 5033,
+      "forks": 5035,
       "pushed_at": "2026-12-12T00:06:50Z",
       "verified_at": "2026-10-11",
       "related": [],
@@ -17220,11 +17220,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 6682,
+      "stars": 6684,
       "eval_score": null,
       "mentions": 2,
-      "forks": 992,
-      "pushed_at": "2026-12-11T21:02:16Z",
+      "forks": 991,
+      "pushed_at": "2026-12-12T13:59:12Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -17304,10 +17304,10 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 88871,
+      "stars": 88917,
       "eval_score": null,
       "mentions": null,
-      "forks": 9303,
+      "forks": 9312,
       "pushed_at": "2026-11-30T11:27:36Z",
       "verified_at": "2026-05-28",
       "related": [],
@@ -17386,11 +17386,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 21374,
+      "stars": 21379,
       "eval_score": null,
       "mentions": 1,
       "forks": 2218,
-      "pushed_at": "2026-12-12T00:11:32Z",
+      "pushed_at": "2026-12-12T22:56:32Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -17834,10 +17834,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 3767,
+      "stars": 3788,
       "eval_score": null,
       "mentions": 3,
-      "forks": 1982,
+      "forks": 1992,
       "pushed_at": "2026-11-26T23:26:05Z",
       "verified_at": "2026-10-11",
       "related": [],
@@ -18106,10 +18106,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 849,
+      "stars": 857,
       "eval_score": null,
       "mentions": 1,
-      "forks": 252,
+      "forks": 253,
       "pushed_at": "2026-12-11T19:59:41Z",
       "verified_at": "2026-10-11",
       "related": [],
@@ -18330,11 +18330,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 137273,
+      "stars": 137323,
       "eval_score": null,
       "mentions": 2,
-      "forks": 16562,
-      "pushed_at": "2026-12-11T22:46:04Z",
+      "forks": 16572,
+      "pushed_at": "2026-12-12T19:31:04Z",
       "verified_at": "2026-10-11",
       "related": [],
       "tags": [
@@ -18661,7 +18661,7 @@
       "stars": 336,
       "eval_score": null,
       "mentions": 1,
-      "forks": 21,
+      "forks": 22,
       "pushed_at": "2026-07-06T04:50:58Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -18905,7 +18905,7 @@
       "eval_score": null,
       "mentions": 1,
       "forks": 2172,
-      "pushed_at": "2026-12-11T22:47:02Z",
+      "pushed_at": "2026-12-12T09:42:35Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -19236,11 +19236,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 159911,
+      "stars": 160263,
       "eval_score": null,
       "mentions": 8,
-      "forks": 15412,
-      "pushed_at": "2026-12-09T01:27:19Z",
+      "forks": 15454,
+      "pushed_at": "2026-12-12T06:51:48Z",
       "verified_at": "2026-09-02",
       "related": [],
       "tags": [
@@ -19347,10 +19347,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 7679,
+      "stars": 7683,
       "eval_score": 0,
       "mentions": 1,
-      "forks": 757,
+      "forks": 760,
       "pushed_at": "2026-12-08T17:23:10Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -19513,11 +19513,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 148828,
+      "stars": 148946,
       "eval_score": null,
       "mentions": 1,
-      "forks": 24066,
-      "pushed_at": "2026-12-11T23:18:05Z",
+      "forks": 24065,
+      "pushed_at": "2026-12-12T09:24:01Z",
       "verified_at": "2026-10-11",
       "related": [],
       "tags": [
@@ -19597,10 +19597,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 55224,
+      "stars": 55287,
       "eval_score": null,
       "mentions": 6,
-      "forks": 4459,
+      "forks": 4454,
       "pushed_at": "2026-12-05T21:06:12Z",
       "verified_at": "2026-09-02",
       "related": [],
@@ -19737,10 +19737,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 76500,
+      "stars": 76529,
       "eval_score": 1,
       "mentions": 1,
-      "forks": 9439,
+      "forks": 9648,
       "pushed_at": "2026-12-11T10:27:04Z",
       "verified_at": "2026-10-11",
       "related": [],
@@ -20045,11 +20045,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 169729,
+      "stars": 169760,
       "eval_score": 1,
       "mentions": 3,
-      "forks": 35466,
-      "pushed_at": "2026-12-11T23:52:19Z",
+      "forks": 35475,
+      "pushed_at": "2026-12-12T22:51:27Z",
       "verified_at": "2026-10-11",
       "related": [],
       "tags": [
@@ -20101,11 +20101,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 7567,
+      "stars": 7568,
       "eval_score": null,
       "mentions": 1,
-      "forks": 738,
-      "pushed_at": "2026-12-11T19:17:24Z",
+      "forks": 739,
+      "pushed_at": "2026-12-12T20:52:55Z",
       "verified_at": "2026-10-11",
       "related": [],
       "tags": [
@@ -20632,11 +20632,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 26869,
+      "stars": 26845,
       "eval_score": null,
       "mentions": 1,
-      "forks": 9911,
-      "pushed_at": "2026-12-11T22:18:53Z",
+      "forks": 9890,
+      "pushed_at": "2026-12-12T19:15:56Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -20997,10 +20997,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 5403,
+      "stars": 5413,
       "eval_score": null,
       "mentions": 1,
-      "forks": 255,
+      "forks": 256,
       "pushed_at": "2026-12-11T20:50:33Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -22218,10 +22218,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 19082,
+      "stars": 19095,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1742,
+      "forks": 1743,
       "pushed_at": "2026-12-09T03:24:02Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -22441,11 +22441,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 195539,
+      "stars": 195536,
       "eval_score": null,
       "mentions": 1,
-      "forks": 45018,
-      "pushed_at": "2026-12-12T00:07:35Z",
+      "forks": 44964,
+      "pushed_at": "2026-12-12T22:41:33Z",
       "verified_at": "2026-10-13",
       "related": [],
       "tags": [
@@ -22834,11 +22834,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 60171,
+      "stars": 60246,
       "eval_score": null,
       "mentions": 1,
-      "forks": 7904,
-      "pushed_at": "2026-12-11T20:16:38Z",
+      "forks": 7905,
+      "pushed_at": "2026-12-12T22:02:11Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -22862,11 +22862,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 9082,
+      "stars": 9088,
       "eval_score": null,
       "mentions": 1,
       "forks": 801,
-      "pushed_at": "2026-12-11T23:52:16Z",
+      "pushed_at": "2026-12-12T22:53:27Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -22977,7 +22977,7 @@
       "stars": 12721,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1485,
+      "forks": 1483,
       "pushed_at": "2026-11-09T17:36:48Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -23002,7 +23002,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 23489,
+      "stars": 23492,
       "eval_score": null,
       "mentions": 3,
       "forks": 1163,
@@ -23058,11 +23058,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 111969,
+      "stars": 112065,
       "eval_score": null,
       "mentions": 3,
-      "forks": 12583,
-      "pushed_at": "2026-12-11T18:15:26Z",
+      "forks": 12591,
+      "pushed_at": "2026-12-12T18:04:35Z",
       "verified_at": "2026-09-02",
       "related": [],
       "tags": [
@@ -23169,11 +23169,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 2172,
+      "stars": 2179,
       "eval_score": null,
       "mentions": 1,
-      "forks": 362,
-      "pushed_at": "2026-12-11T23:13:01Z",
+      "forks": 363,
+      "pushed_at": "2026-12-12T21:01:14Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -23225,10 +23225,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 2615,
+      "stars": 2617,
       "eval_score": null,
       "mentions": 1,
-      "forks": 529,
+      "forks": 531,
       "pushed_at": "2026-12-11T05:46:09Z",
       "verified_at": "2026-10-11",
       "related": [],
@@ -23309,11 +23309,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 23191,
+      "stars": 23198,
       "eval_score": null,
       "mentions": 1,
-      "forks": 3252,
-      "pushed_at": "2026-12-12T00:01:30Z",
+      "forks": 3254,
+      "pushed_at": "2026-12-12T21:18:04Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -23365,11 +23365,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 3731,
+      "stars": 3734,
       "eval_score": null,
       "mentions": 1,
       "forks": 307,
-      "pushed_at": "2026-12-11T23:23:02Z",
+      "pushed_at": "2026-12-12T22:22:14Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -24559,11 +24559,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 33493,
+      "stars": 33504,
       "eval_score": null,
       "mentions": 1,
-      "forks": 3505,
-      "pushed_at": "2026-12-11T18:48:34Z",
+      "forks": 3506,
+      "pushed_at": "2026-12-12T07:59:53Z",
       "verified_at": "2026-10-29",
       "related": [],
       "tags": [
@@ -24615,10 +24615,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 9283,
+      "stars": 9286,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1109,
+      "forks": 1110,
       "pushed_at": "2026-06-06T12:08:04Z",
       "verified_at": "2026-10-13",
       "related": [],
@@ -24887,10 +24887,10 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 95961,
+      "stars": 95963,
       "eval_score": null,
       "mentions": 2,
-      "forks": 9610,
+      "forks": 9583,
       "pushed_at": "2026-12-11T19:06:25Z",
       "verified_at": "2026-05-28",
       "related": [],
@@ -24943,11 +24943,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 14963,
+      "stars": 14952,
       "eval_score": null,
       "mentions": 2,
-      "forks": 3862,
-      "pushed_at": "2026-12-09T20:13:22Z",
+      "forks": 3871,
+      "pushed_at": "2026-12-12T16:32:54Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -25000,11 +25000,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 35999,
+      "stars": 36012,
       "eval_score": 1,
       "mentions": 3,
-      "forks": 2907,
-      "pushed_at": "2026-12-12T00:11:23Z",
+      "forks": 2910,
+      "pushed_at": "2026-12-12T17:12:53Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -25140,7 +25140,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 16879,
+      "stars": 16880,
       "eval_score": null,
       "mentions": 1,
       "forks": 1277,
@@ -25168,10 +25168,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 20321,
+      "stars": 20327,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1917,
+      "forks": 1920,
       "pushed_at": "2026-01-30T04:47:30Z",
       "verified_at": "2026-10-29",
       "related": [],
@@ -25552,7 +25552,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 1826,
+      "stars": 1827,
       "eval_score": null,
       "mentions": 1,
       "forks": 160,
@@ -25661,7 +25661,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 844,
+      "stars": 846,
       "eval_score": null,
       "mentions": 1,
       "forks": 172,
@@ -26195,10 +26195,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 22454,
+      "stars": 22462,
       "eval_score": null,
       "mentions": 1,
-      "forks": 2126,
+      "forks": 2125,
       "pushed_at": "2026-02-02T01:46:21Z",
       "verified_at": "2026-10-11",
       "related": [],
@@ -26223,11 +26223,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 175756,
+      "stars": 177674,
       "eval_score": null,
       "mentions": 4,
-      "forks": 11324,
-      "pushed_at": "2026-12-12T00:11:52Z",
+      "forks": 11463,
+      "pushed_at": "2026-12-12T22:56:14Z",
       "verified_at": "2026-09-02",
       "related": [],
       "tags": [
@@ -26250,10 +26250,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 16633,
+      "stars": 16632,
       "eval_score": null,
       "mentions": 1,
-      "forks": 14855,
+      "forks": 14857,
       "pushed_at": "2024-12-17T06:29:27Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -26306,11 +26306,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 39491,
+      "stars": 39499,
       "eval_score": null,
       "mentions": 5,
-      "forks": 3612,
-      "pushed_at": "2026-12-12T00:12:34Z",
+      "forks": 3613,
+      "pushed_at": "2026-12-12T14:07:38Z",
       "verified_at": "2026-09-02",
       "related": [],
       "tags": [
@@ -26355,7 +26355,7 @@
       "license": "unknown",
       "cli_compat": [],
       "maturity": "stable",
-      "stars": 942,
+      "stars": 945,
       "eval_score": 1,
       "mentions": null,
       "forks": 195,
@@ -26382,11 +26382,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 4037,
+      "stars": 4038,
       "eval_score": null,
       "mentions": 1,
       "forks": 296,
-      "pushed_at": "2026-12-11T23:47:27Z",
+      "pushed_at": "2026-12-12T20:36:41Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -26715,11 +26715,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 201314,
+      "stars": 201297,
       "eval_score": 1,
       "mentions": 3,
-      "forks": 77304,
-      "pushed_at": "2026-12-12T00:05:10Z",
+      "forks": 77196,
+      "pushed_at": "2026-12-12T17:27:02Z",
       "verified_at": "2026-10-11",
       "related": [],
       "tags": [
@@ -26739,7 +26739,7 @@
         "claude"
       ],
       "maturity": "beta",
-      "stars": 590,
+      "stars": 589,
       "eval_score": null,
       "mentions": null,
       "forks": 71,
@@ -26910,10 +26910,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 8934,
+      "stars": 8936,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1401,
+      "forks": 1402,
       "pushed_at": "2026-12-04T06:21:25Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -27015,10 +27015,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 32000,
+      "stars": 32014,
       "eval_score": null,
       "mentions": 10,
-      "forks": 2024,
+      "forks": 2026,
       "pushed_at": "2026-12-05T15:37:12Z",
       "verified_at": "2026-09-02",
       "related": [],
@@ -27154,11 +27154,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 16946,
+      "stars": 16950,
       "eval_score": null,
       "mentions": 1,
       "forks": 1575,
-      "pushed_at": "2026-12-11T22:04:21Z",
+      "pushed_at": "2026-12-12T21:10:48Z",
       "verified_at": "2026-10-29",
       "related": [],
       "tags": [
@@ -27535,11 +27535,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 4537,
+      "stars": 4539,
       "eval_score": null,
       "mentions": 1,
-      "forks": 320,
-      "pushed_at": "2026-12-10T08:30:23Z",
+      "forks": 321,
+      "pushed_at": "2026-12-12T18:39:59Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -27729,10 +27729,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 65079,
+      "stars": 65089,
       "eval_score": null,
       "mentions": 2,
-      "forks": 11418,
+      "forks": 11419,
       "pushed_at": "2026-12-08T18:12:37Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -28171,7 +28171,7 @@
       "stars": 1402,
       "eval_score": null,
       "mentions": 3,
-      "forks": 128,
+      "forks": 129,
       "pushed_at": "2026-12-11T03:36:31Z",
       "verified_at": "2026-10-10",
       "related": [],
@@ -28496,11 +28496,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 33747,
+      "stars": 33753,
       "eval_score": null,
       "mentions": 1,
-      "forks": 5085,
-      "pushed_at": "2026-12-11T22:59:15Z",
+      "forks": 5087,
+      "pushed_at": "2026-12-12T20:36:45Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -29017,7 +29017,7 @@
       "stars": 1851,
       "eval_score": null,
       "mentions": null,
-      "forks": 215,
+      "forks": 216,
       "pushed_at": "2025-10-02T22:56:38Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -29134,10 +29134,10 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 6001,
+      "stars": 6002,
       "eval_score": null,
       "mentions": null,
-      "forks": 592,
+      "forks": 594,
       "pushed_at": "2026-12-11T13:25:34Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -29192,10 +29192,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 6598,
+      "stars": 6600,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1504,
+      "forks": 1503,
       "pushed_at": "2026-11-15T15:12:27Z",
       "verified_at": "2026-10-11",
       "related": [],
@@ -29363,7 +29363,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 163,
+      "stars": 164,
       "eval_score": 0,
       "mentions": 1,
       "forks": 15,
@@ -29795,10 +29795,10 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 19874,
+      "stars": 19880,
       "eval_score": null,
       "mentions": null,
-      "forks": 3141,
+      "forks": 3144,
       "pushed_at": "2026-04-14T15:29:57Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -30515,7 +30515,7 @@
       "eval_score": null,
       "mentions": 3,
       "forks": 199,
-      "pushed_at": "2026-12-11T18:18:53Z",
+      "pushed_at": "2026-12-12T03:06:22Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -36092,11 +36092,11 @@
         "codex"
       ],
       "maturity": "beta",
-      "stars": 9415,
+      "stars": 9424,
       "eval_score": null,
       "mentions": null,
-      "forks": 566,
-      "pushed_at": "2026-12-11T22:43:39Z",
+      "forks": 568,
+      "pushed_at": "2026-12-12T21:21:44Z",
       "verified_at": "2026-05-26",
       "related": [
         "e2b-sandbox",
@@ -36126,10 +36126,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 544,
+      "stars": 545,
       "eval_score": 1,
       "mentions": 12,
-      "forks": 154,
+      "forks": 155,
       "pushed_at": "2026-12-11T21:42:23Z",
       "verified_at": "2026-09-02",
       "related": [],
@@ -36266,11 +36266,11 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 2115,
+      "stars": 2116,
       "eval_score": null,
       "mentions": null,
       "forks": 192,
-      "pushed_at": "2026-12-11T23:55:12Z",
+      "pushed_at": "2026-12-12T14:06:55Z",
       "verified_at": "2026-05-28",
       "related": [],
       "tags": [
@@ -36545,11 +36545,11 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 8091,
+      "stars": 8097,
       "eval_score": null,
       "mentions": null,
       "forks": 1030,
-      "pushed_at": "2026-12-11T19:23:21Z",
+      "pushed_at": "2026-12-12T20:48:48Z",
       "verified_at": "2026-05-28",
       "related": [],
       "tags": [
@@ -36772,7 +36772,7 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 1129,
+      "stars": 1128,
       "eval_score": null,
       "mentions": 1,
       "forks": 125,
@@ -38452,7 +38452,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 404,
+      "stars": 406,
       "eval_score": null,
       "mentions": null,
       "forks": 96,
@@ -39796,7 +39796,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 15,
+      "stars": 16,
       "eval_score": null,
       "mentions": null,
       "forks": 4,
@@ -45690,7 +45690,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 5,
-      "pushed_at": "2026-12-04T06:40:15Z",
+      "pushed_at": "2026-12-12T17:56:12Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -47202,7 +47202,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-03T14:43:08Z",
+      "pushed_at": "2026-12-12T22:21:27Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -51958,7 +51958,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 24,
+      "stars": 25,
       "eval_score": null,
       "mentions": null,
       "forks": 2,
@@ -57059,7 +57059,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-10-15T17:47:54Z",
+      "pushed_at": "2026-12-12T22:04:40Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -59579,7 +59579,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T04:31:37Z",
+      "pushed_at": "2026-12-12T04:31:05Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -68709,7 +68709,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T23:44:52Z",
+      "pushed_at": "2026-12-12T20:51:24Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -74281,8 +74281,8 @@
       "stars": 19,
       "eval_score": null,
       "mentions": null,
-      "forks": 9,
-      "pushed_at": "2026-12-10T09:15:50Z",
+      "forks": 10,
+      "pushed_at": "2026-12-12T16:11:03Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -78287,7 +78287,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 4,
-      "pushed_at": "2026-12-11T23:35:59Z",
+      "pushed_at": "2026-12-12T22:33:22Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -79436,7 +79436,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T20:00:34Z",
+      "pushed_at": "2026-12-12T13:43:10Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -86856,7 +86856,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T17:17:21Z",
+      "pushed_at": "2026-12-12T14:05:39Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -89097,7 +89097,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T22:07:57Z",
+      "pushed_at": "2026-12-12T22:34:12Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -95035,7 +95035,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 7,
-      "pushed_at": "2026-12-11T17:37:54Z",
+      "pushed_at": "2026-12-12T19:27:05Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -103435,7 +103435,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 49,
-      "pushed_at": "2026-12-11T15:47:15Z",
+      "pushed_at": "2026-12-12T04:58:37Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -113427,7 +113427,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-04T23:21:46Z",
+      "pushed_at": "2026-12-12T21:28:44Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -115608,7 +115608,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T23:52:19Z",
+      "pushed_at": "2026-12-12T02:27:00Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -129405,7 +129405,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 56,
+      "stars": 57,
       "eval_score": null,
       "mentions": null,
       "forks": 19,
@@ -132569,7 +132569,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 1328,
+      "stars": 1329,
       "eval_score": null,
       "mentions": null,
       "forks": 149,
@@ -140413,7 +140413,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-09T07:16:57Z",
+      "pushed_at": "2026-12-12T05:35:58Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -143381,7 +143381,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 215,
-      "pushed_at": "2026-12-10T18:41:06Z",
+      "pushed_at": "2026-12-12T18:49:50Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -143685,7 +143685,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 121,
+      "stars": 122,
       "eval_score": null,
       "mentions": null,
       "forks": 23,
@@ -146125,7 +146125,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T13:20:43Z",
+      "pushed_at": "2026-12-12T16:31:39Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -150605,7 +150605,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 23,
-      "pushed_at": "2026-12-11T23:23:47Z",
+      "pushed_at": "2026-12-12T00:37:41Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -157658,7 +157658,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 8,
+      "stars": 9,
       "eval_score": null,
       "mentions": null,
       "forks": 5,
@@ -158865,7 +158865,7 @@
       "stars": 506,
       "eval_score": null,
       "mentions": null,
-      "forks": 29,
+      "forks": 28,
       "pushed_at": "2026-12-10T22:40:55Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -162870,8 +162870,8 @@
       "stars": 112,
       "eval_score": null,
       "mentions": null,
-      "forks": 50,
-      "pushed_at": "2026-11-15T10:42:35Z",
+      "forks": 49,
+      "pushed_at": "2026-12-12T12:33:01Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -163403,7 +163403,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-10T19:12:22Z",
+      "pushed_at": "2026-12-12T03:42:21Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -171687,7 +171687,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T06:38:38Z",
+      "pushed_at": "2026-12-12T06:35:14Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -187365,11 +187365,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 4912,
+      "stars": 4921,
       "eval_score": null,
       "mentions": null,
       "forks": 404,
-      "pushed_at": "2026-12-11T21:33:52Z",
+      "pushed_at": "2026-12-12T19:49:16Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -188265,7 +188265,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 7,
-      "pushed_at": "2026-12-12T00:00:19Z",
+      "pushed_at": "2026-12-12T16:17:32Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -201565,7 +201565,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T23:01:40Z",
+      "pushed_at": "2026-12-12T21:47:30Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -204673,7 +204673,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-10T21:53:37Z",
+      "pushed_at": "2026-12-12T22:40:34Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -222145,7 +222145,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 11,
-      "pushed_at": "2026-12-11T15:08:39Z",
+      "pushed_at": "2026-12-12T14:52:47Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -223428,7 +223428,7 @@
       "stars": 2805,
       "eval_score": null,
       "mentions": null,
-      "forks": 346,
+      "forks": 347,
       "pushed_at": "2026-12-08T06:59:07Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -234498,11 +234498,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 443,
+      "stars": 444,
       "eval_score": null,
       "mentions": null,
       "forks": 52,
-      "pushed_at": "2026-12-02T04:41:18Z",
+      "pushed_at": "2026-12-12T06:59:22Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -235282,7 +235282,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 4942,
+      "stars": 4951,
       "eval_score": null,
       "mentions": null,
       "forks": 452,
@@ -235566,7 +235566,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-07-11T03:40:18Z",
+      "pushed_at": "2026-12-12T00:37:48Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -236490,7 +236490,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T22:59:40Z",
+      "pushed_at": "2026-12-12T22:31:34Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -241278,7 +241278,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T21:12:38Z",
+      "pushed_at": "2026-12-12T19:42:26Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -248391,7 +248391,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 14,
-      "pushed_at": "2026-12-11T19:15:05Z",
+      "pushed_at": "2026-12-12T22:54:59Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -250795,7 +250795,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 583,
+      "stars": 582,
       "eval_score": null,
       "mentions": null,
       "forks": 76,
@@ -251975,7 +251975,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T14:51:12Z",
+      "pushed_at": "2026-12-12T14:35:53Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -258863,7 +258863,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-11-11T13:34:43Z",
+      "pushed_at": "2026-12-12T20:01:51Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -261491,11 +261491,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 5941,
+      "stars": 5948,
       "eval_score": null,
       "mentions": null,
       "forks": 770,
-      "pushed_at": "2026-12-12T00:00:41Z",
+      "pushed_at": "2026-12-12T21:57:15Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -266223,11 +266223,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 2225,
+      "stars": 2233,
       "eval_score": null,
       "mentions": null,
-      "forks": 571,
-      "pushed_at": "2026-12-11T22:10:57Z",
+      "forks": 575,
+      "pushed_at": "2026-12-12T22:03:41Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -269529,10 +269529,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 63403,
+      "stars": 63493,
       "eval_score": 1,
       "mentions": 4,
-      "forks": 5325,
+      "forks": 5133,
       "pushed_at": "2026-12-11T17:44:21Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -271017,7 +271017,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T07:56:25Z",
+      "pushed_at": "2026-12-12T07:55:36Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -287644,7 +287644,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T07:48:33Z",
+      "pushed_at": "2026-12-12T07:48:58Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -291396,7 +291396,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T21:20:21Z",
+      "pushed_at": "2026-12-12T04:27:16Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -292768,7 +292768,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-08T02:11:25Z",
+      "pushed_at": "2026-12-12T07:29:18Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -294561,7 +294561,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-10T12:07:38Z",
+      "pushed_at": "2026-12-12T13:14:12Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -295009,7 +295009,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-07-28T20:16:49Z",
+      "pushed_at": "2026-12-12T13:23:23Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -296409,7 +296409,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 45,
-      "pushed_at": "2026-12-10T17:01:50Z",
+      "pushed_at": "2026-12-12T21:14:08Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -297833,7 +297833,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 1,
+      "stars": 2,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
@@ -304246,10 +304246,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 180,
+      "stars": 181,
       "eval_score": null,
       "mentions": null,
-      "forks": 76,
+      "forks": 77,
       "pushed_at": "2026-11-16T15:07:04Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -304358,11 +304358,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 80074,
+      "stars": 80116,
       "eval_score": null,
       "mentions": null,
-      "forks": 5355,
-      "pushed_at": "2026-12-11T20:40:29Z",
+      "forks": 5356,
+      "pushed_at": "2026-12-12T20:44:14Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -305454,7 +305454,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 13,
-      "pushed_at": "2026-12-12T00:11:27Z",
+      "pushed_at": "2026-12-12T22:46:34Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -307018,7 +307018,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 1436,
+      "stars": 1437,
       "eval_score": null,
       "mentions": null,
       "forks": 129,
@@ -310914,7 +310914,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 8,
-      "pushed_at": "2026-11-14T20:28:04Z",
+      "pushed_at": "2026-12-12T22:06:57Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -314327,7 +314327,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 2,
+      "stars": 3,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
@@ -317967,10 +317967,10 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 413,
+      "stars": 414,
       "eval_score": null,
       "mentions": null,
-      "forks": 89,
+      "forks": 90,
       "pushed_at": "2026-02-17T15:42:46Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -322979,7 +322979,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 1023,
+      "stars": 1025,
       "eval_score": null,
       "mentions": null,
       "forks": 122,
@@ -328779,8 +328779,8 @@
       "stars": 325,
       "eval_score": null,
       "mentions": null,
-      "forks": 63,
-      "pushed_at": "2026-12-11T17:36:35Z",
+      "forks": 64,
+      "pushed_at": "2026-12-12T18:14:32Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -331856,11 +331856,11 @@
         "opencode"
       ],
       "maturity": "stable",
-      "stars": 66260,
+      "stars": 66307,
       "eval_score": null,
       "mentions": 6,
-      "forks": 3344,
-      "pushed_at": "2026-12-11T23:32:45Z",
+      "forks": 3350,
+      "pushed_at": "2026-12-12T21:45:52Z",
       "verified_at": "2026-05-26",
       "related": [
         "troubleshoot",
@@ -335058,7 +335058,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-07T14:32:56Z",
+      "pushed_at": "2026-12-12T19:14:21Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -340602,7 +340602,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-10T01:36:34Z",
+      "pushed_at": "2026-12-12T10:19:29Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -352974,10 +352974,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 3532,
+      "stars": 3533,
       "eval_score": null,
       "mentions": null,
-      "forks": 409,
+      "forks": 410,
       "pushed_at": "2026-11-30T06:07:31Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -370702,7 +370702,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T12:23:22Z",
+      "pushed_at": "2026-12-12T05:44:51Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -383331,7 +383331,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T20:26:26Z",
+      "pushed_at": "2026-12-12T15:51:57Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -388255,7 +388255,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-06T11:09:20Z",
+      "pushed_at": "2026-12-12T12:04:54Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -388394,8 +388394,8 @@
       "stars": 15,
       "eval_score": null,
       "mentions": null,
-      "forks": 3,
-      "pushed_at": "2026-12-11T08:46:46Z",
+      "forks": 4,
+      "pushed_at": "2026-12-12T12:06:34Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -388451,7 +388451,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-06T11:49:09Z",
+      "pushed_at": "2026-12-12T11:27:40Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -388479,7 +388479,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 7,
-      "pushed_at": "2026-12-11T11:01:12Z",
+      "pushed_at": "2026-12-12T11:09:09Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -396834,8 +396834,8 @@
       "stars": 49,
       "eval_score": null,
       "mentions": null,
-      "forks": 14,
-      "pushed_at": "2026-12-09T07:16:58Z",
+      "forks": 15,
+      "pushed_at": "2026-12-12T08:24:15Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -399411,7 +399411,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T20:51:14Z",
+      "pushed_at": "2026-12-12T19:38:29Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -402319,10 +402319,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 10612,
+      "stars": 10598,
       "eval_score": null,
       "mentions": null,
-      "forks": 1332,
+      "forks": 1314,
       "pushed_at": "2026-12-11T10:22:53Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -423395,7 +423395,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 813,
+      "stars": 814,
       "eval_score": null,
       "mentions": null,
       "forks": 154,
@@ -428103,7 +428103,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-08T08:37:36Z",
+      "pushed_at": "2026-12-12T12:53:39Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -443274,7 +443274,7 @@
       "stars": 138,
       "eval_score": null,
       "mentions": null,
-      "forks": 27,
+      "forks": 28,
       "pushed_at": "2026-08-26T09:14:55Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -447532,7 +447532,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T22:33:43Z",
+      "pushed_at": "2026-12-12T20:53:00Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -466315,7 +466315,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 5,
+      "stars": 4,
       "eval_score": null,
       "mentions": null,
       "forks": 1,
@@ -468555,7 +468555,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 80,
+      "stars": 81,
       "eval_score": null,
       "mentions": null,
       "forks": 10,
@@ -480710,10 +480710,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 5754,
+      "stars": 5752,
       "eval_score": null,
       "mentions": 2,
-      "forks": 555,
+      "forks": 554,
       "pushed_at": "2026-03-24T12:27:09Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -494786,7 +494786,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 50,
+      "stars": 51,
       "eval_score": null,
       "mentions": null,
       "forks": 16,
@@ -495826,7 +495826,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 362,
-      "pushed_at": "2026-12-11T21:00:22Z",
+      "pushed_at": "2026-12-12T22:39:12Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -500885,7 +500885,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 104,
+      "stars": 105,
       "eval_score": null,
       "mentions": null,
       "forks": 38,
@@ -506598,7 +506598,7 @@
       "stars": 2,
       "eval_score": null,
       "mentions": null,
-      "forks": 1,
+      "forks": 0,
       "pushed_at": "2026-08-03T04:21:57Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -513819,11 +513819,11 @@
         "cursor"
       ],
       "maturity": "stable",
-      "stars": 8044,
+      "stars": 8052,
       "eval_score": 1,
       "mentions": null,
-      "forks": 967,
-      "pushed_at": "2026-12-12T00:07:27Z",
+      "forks": 968,
+      "pushed_at": "2026-12-12T21:25:46Z",
       "verified_at": "2026-05-31",
       "related": [
         "context7-mcp",
@@ -514918,7 +514918,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T17:51:53Z",
+      "pushed_at": "2026-12-12T21:58:34Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -519706,7 +519706,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-11-14T23:39:15Z",
+      "pushed_at": "2026-12-12T07:37:43Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -523006,7 +523006,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 1620,
+      "stars": 1621,
       "eval_score": null,
       "mentions": null,
       "forks": 293,
@@ -525974,7 +525974,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 246,
+      "stars": 247,
       "eval_score": null,
       "mentions": null,
       "forks": 35,
@@ -530986,7 +530986,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 31,
-      "pushed_at": "2026-12-11T23:39:30Z",
+      "pushed_at": "2026-12-12T16:56:02Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -531150,11 +531150,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 247,
+      "stars": 248,
       "eval_score": null,
       "mentions": null,
       "forks": 60,
-      "pushed_at": "2026-12-11T14:23:49Z",
+      "pushed_at": "2026-12-12T09:34:56Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -539020,11 +539020,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 207,
+      "stars": 208,
       "eval_score": null,
       "mentions": null,
       "forks": 31,
-      "pushed_at": "2026-11-21T03:13:11Z",
+      "pushed_at": "2026-12-12T03:12:14Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -540788,7 +540788,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-11T11:06:50Z",
+      "pushed_at": "2026-12-12T14:10:09Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -549940,11 +549940,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 18,
+      "stars": 20,
       "eval_score": null,
       "mentions": null,
       "forks": 11,
-      "pushed_at": "2026-12-10T18:34:16Z",
+      "pushed_at": "2026-12-12T22:52:24Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -553417,7 +553417,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T20:08:28Z",
+      "pushed_at": "2026-12-12T20:17:22Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -553921,7 +553921,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 28,
-      "pushed_at": "2026-12-11T22:37:22Z",
+      "pushed_at": "2026-12-12T00:28:48Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -558487,7 +558487,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-10T11:16:42Z",
+      "pushed_at": "2026-12-12T10:33:01Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -560723,11 +560723,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 304,
+      "stars": 305,
       "eval_score": null,
       "mentions": null,
       "forks": 33,
-      "pushed_at": "2026-12-11T23:58:05Z",
+      "pushed_at": "2026-12-12T20:14:37Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -561703,11 +561703,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 435,
+      "stars": 438,
       "eval_score": null,
       "mentions": null,
-      "forks": 82,
-      "pushed_at": "2026-12-11T23:25:58Z",
+      "forks": 83,
+      "pushed_at": "2026-12-12T14:26:31Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -568315,7 +568315,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T07:29:19Z",
+      "pushed_at": "2026-12-12T00:52:25Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -568591,7 +568591,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 2,
+      "stars": 3,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
@@ -569127,7 +569127,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-11-16T01:09:18Z",
+      "pushed_at": "2026-12-12T14:25:54Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -576022,7 +576022,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-09T04:23:11Z",
+      "pushed_at": "2026-12-12T16:02:26Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -582178,7 +582178,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-09T01:45:56Z",
+      "pushed_at": "2026-12-12T22:22:46Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -589516,7 +589516,7 @@
       "stars": 23,
       "eval_score": null,
       "mentions": null,
-      "forks": 21,
+      "forks": 20,
       "pushed_at": "2026-07-20T05:54:46Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -604441,7 +604441,7 @@
       "stars": 11,
       "eval_score": null,
       "mentions": null,
-      "forks": 7,
+      "forks": 6,
       "pushed_at": "2025-11-28T16:54:49Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -607938,7 +607938,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 2,
+      "stars": 3,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
@@ -609370,7 +609370,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-05T17:41:50Z",
+      "pushed_at": "2026-12-12T14:05:47Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -612170,7 +612170,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T06:16:54Z",
+      "pushed_at": "2026-12-12T06:20:10Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -612421,7 +612421,7 @@
       "stars": 0,
       "eval_score": null,
       "mentions": null,
-      "forks": 0,
+      "forks": 1,
       "pushed_at": "2026-12-01T06:20:24Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -617990,7 +617990,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 662,
+      "stars": 664,
       "eval_score": null,
       "mentions": null,
       "forks": 77,
@@ -624211,7 +624211,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 9,
-      "pushed_at": "2026-12-11T22:07:46Z",
+      "pushed_at": "2026-12-12T19:50:25Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -626588,7 +626588,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 148,
+      "stars": 149,
       "eval_score": null,
       "mentions": null,
       "forks": 14,
@@ -632276,7 +632276,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 24,
-      "pushed_at": "2026-12-10T17:50:09Z",
+      "pushed_at": "2026-12-12T14:27:35Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -632412,7 +632412,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 348,
+      "stars": 349,
       "eval_score": null,
       "mentions": null,
       "forks": 72,
@@ -632552,11 +632552,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 2056,
+      "stars": 1807,
       "eval_score": null,
       "mentions": null,
-      "forks": 143,
-      "pushed_at": "2026-12-11T13:03:11Z",
+      "forks": 136,
+      "pushed_at": "2026-12-12T21:18:26Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -634992,7 +634992,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-09T18:52:16Z",
+      "pushed_at": "2026-12-12T19:13:11Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -635272,7 +635272,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T15:18:11Z",
+      "pushed_at": "2026-12-12T09:43:39Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -640393,7 +640393,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 1,
+      "stars": 2,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
@@ -650589,7 +650589,7 @@
       "stars": 330,
       "eval_score": null,
       "mentions": null,
-      "forks": 112,
+      "forks": 113,
       "pushed_at": "2026-12-10T13:43:15Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -653950,7 +653950,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-01T05:39:45Z",
+      "pushed_at": "2026-12-12T07:00:45Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -657394,7 +657394,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-07T09:19:29Z",
+      "pushed_at": "2026-12-12T22:42:31Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -663410,10 +663410,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 8551,
+      "stars": 8553,
       "eval_score": 1,
       "mentions": null,
-      "forks": 768,
+      "forks": 769,
       "pushed_at": "2026-05-08T14:21:24Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -666238,7 +666238,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 53,
+      "stars": 54,
       "eval_score": null,
       "mentions": null,
       "forks": 8,
@@ -667974,10 +667974,10 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 1,
+      "stars": 2,
       "eval_score": null,
       "mentions": null,
-      "forks": 2,
+      "forks": 3,
       "pushed_at": "2026-10-21T21:54:07Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -669346,7 +669346,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 7,
-      "pushed_at": "2026-12-06T08:54:04Z",
+      "pushed_at": "2026-12-12T08:02:52Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -673686,7 +673686,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 12,
-      "pushed_at": "2026-12-11T10:45:23Z",
+      "pushed_at": "2026-12-12T16:17:33Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -676962,7 +676962,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-11-29T10:33:39Z",
+      "pushed_at": "2026-12-12T21:17:22Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -689082,7 +689082,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-10T05:30:19Z",
+      "pushed_at": "2026-12-12T05:29:17Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -692634,10 +692634,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 38,
+      "stars": 39,
       "eval_score": null,
       "mentions": null,
-      "forks": 9,
+      "forks": 10,
       "pushed_at": "2026-05-02T14:38:25Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -692890,7 +692890,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 13,
-      "pushed_at": "2026-12-11T04:23:02Z",
+      "pushed_at": "2026-12-12T12:02:45Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -695297,7 +695297,7 @@
       "stars": 302,
       "eval_score": null,
       "mentions": null,
-      "forks": 65,
+      "forks": 66,
       "pushed_at": "2026-11-11T20:58:57Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -695605,7 +695605,7 @@
       "stars": 50,
       "eval_score": null,
       "mentions": null,
-      "forks": 10,
+      "forks": 11,
       "pushed_at": "2026-11-18T18:39:12Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -706439,11 +706439,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 528,
+      "stars": 532,
       "eval_score": null,
       "mentions": null,
       "forks": 62,
-      "pushed_at": "2026-12-11T22:57:31Z",
+      "pushed_at": "2026-12-12T22:34:34Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -711843,7 +711843,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 295,
+      "stars": 296,
       "eval_score": null,
       "mentions": null,
       "forks": 36,
@@ -712855,7 +712855,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 10,
-      "pushed_at": "2026-12-10T11:36:50Z",
+      "pushed_at": "2026-12-12T19:29:13Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -713891,7 +713891,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T23:48:47Z",
+      "pushed_at": "2026-12-12T22:53:11Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -715655,7 +715655,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 13,
-      "pushed_at": "2026-12-06T02:22:58Z",
+      "pushed_at": "2026-12-12T01:37:14Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -719151,10 +719151,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 76,
+      "stars": 77,
       "eval_score": null,
       "mentions": null,
-      "forks": 27,
+      "forks": 29,
       "pushed_at": "2026-09-06T16:31:07Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -719715,7 +719715,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 16,
-      "pushed_at": "2026-12-11T22:20:59Z",
+      "pushed_at": "2026-12-12T21:26:42Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -722375,7 +722375,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 24,
-      "pushed_at": "2026-12-11T11:47:44Z",
+      "pushed_at": "2026-12-12T21:59:11Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -723267,7 +723267,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 397,
+      "stars": 396,
       "eval_score": null,
       "mentions": null,
       "forks": 86,
@@ -724755,7 +724755,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-05T23:36:50Z",
+      "pushed_at": "2026-12-12T20:08:27Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -726567,7 +726567,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 15,
-      "pushed_at": "2026-12-11T21:39:15Z",
+      "pushed_at": "2026-12-12T21:55:28Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -749274,7 +749274,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 5826,
+      "stars": 5825,
       "eval_score": null,
       "mentions": null,
       "forks": 572,
@@ -752634,11 +752634,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 1072,
+      "stars": 1073,
       "eval_score": null,
       "mentions": null,
-      "forks": 106,
-      "pushed_at": "2026-12-12T00:04:48Z",
+      "forks": 107,
+      "pushed_at": "2026-12-12T22:57:12Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -765910,7 +765910,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 30,
-      "pushed_at": "2026-12-11T18:26:55Z",
+      "pushed_at": "2026-12-12T07:16:49Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -766582,7 +766582,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-11T22:27:22Z",
+      "pushed_at": "2026-12-12T22:53:07Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -775205,7 +775205,7 @@
       "stars": 6,
       "eval_score": null,
       "mentions": null,
-      "forks": 4,
+      "forks": 2,
       "pushed_at": "2025-09-14T06:24:00Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -779454,7 +779454,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 9,
+      "stars": 10,
       "eval_score": null,
       "mentions": null,
       "forks": 8,
@@ -783210,7 +783210,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T17:57:16Z",
+      "pushed_at": "2026-12-12T11:20:49Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -784550,10 +784550,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 45,
+      "stars": 46,
       "eval_score": null,
       "mentions": null,
-      "forks": 7,
+      "forks": 8,
       "pushed_at": "2026-09-30T13:27:27Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -789090,7 +789090,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-09T21:04:49Z",
+      "pushed_at": "2026-12-12T09:50:56Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -792816,7 +792816,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T14:16:27Z",
+      "pushed_at": "2026-12-12T14:09:17Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -795840,7 +795840,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 5,
-      "pushed_at": "2026-12-11T21:08:47Z",
+      "pushed_at": "2026-12-12T22:56:16Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -819525,7 +819525,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T03:10:15Z",
+      "pushed_at": "2026-12-12T22:01:21Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -820561,7 +820561,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 4,
-      "pushed_at": "2026-12-11T11:14:10Z",
+      "pushed_at": "2026-12-12T22:04:18Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -829409,7 +829409,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T18:56:17Z",
+      "pushed_at": "2026-12-12T09:33:43Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -835737,7 +835737,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 9,
-      "pushed_at": "2026-08-30T19:48:44Z",
+      "pushed_at": "2026-12-12T08:31:57Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -837389,7 +837389,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T00:47:58Z",
+      "pushed_at": "2026-12-12T00:55:06Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -838029,7 +838029,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 73,
+      "stars": 74,
       "eval_score": null,
       "mentions": null,
       "forks": 18,
@@ -840944,7 +840944,7 @@
       "stars": 28,
       "eval_score": null,
       "mentions": null,
-      "forks": 1,
+      "forks": 2,
       "pushed_at": "2026-12-09T23:12:23Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -841081,10 +841081,10 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 405,
+      "stars": 404,
       "eval_score": null,
       "mentions": null,
-      "forks": 116,
+      "forks": 117,
       "pushed_at": "2026-11-20T17:27:48Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -842845,7 +842845,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 1952,
+      "stars": 1955,
       "eval_score": null,
       "mentions": null,
       "forks": 160,
@@ -851474,7 +851474,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T03:50:32Z",
+      "pushed_at": "2026-12-12T03:50:12Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -893726,7 +893726,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 21,
-      "pushed_at": "2026-12-11T06:24:01Z",
+      "pushed_at": "2026-12-12T12:23:52Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -903612,7 +903612,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T20:38:26Z",
+      "pushed_at": "2026-12-12T21:26:05Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -904284,7 +904284,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-10-31T20:30:58Z",
+      "pushed_at": "2026-12-12T22:17:36Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -906384,7 +906384,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T17:31:50Z",
+      "pushed_at": "2026-12-12T14:33:54Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -911284,7 +911284,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-01T20:52:12Z",
+      "pushed_at": "2026-12-12T20:32:42Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -928367,7 +928367,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-09-28T19:00:40Z",
+      "pushed_at": "2026-12-12T21:44:22Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -956807,7 +956807,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-08T04:27:35Z",
+      "pushed_at": "2026-12-12T06:49:51Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -978511,7 +978511,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-10-20T06:13:48Z",
+      "pushed_at": "2026-12-12T08:33:30Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -982151,7 +982151,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 16,
-      "pushed_at": "2026-12-11T13:22:07Z",
+      "pushed_at": "2026-12-12T22:30:42Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -990127,7 +990127,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 48,
+      "stars": 51,
       "eval_score": null,
       "mentions": null,
       "forks": 6,
@@ -996817,10 +996817,10 @@
         "cursor"
       ],
       "maturity": "stable",
-      "stars": 70367,
+      "stars": 70408,
       "eval_score": null,
       "mentions": 21,
-      "forks": 8408,
+      "forks": 8415,
       "pushed_at": "2026-12-11T12:50:25Z",
       "verified_at": "2026-05-26",
       "related": [
@@ -997216,7 +997216,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 202,
+      "stars": 208,
       "eval_score": null,
       "mentions": null,
       "forks": 18,
@@ -1002346,7 +1002346,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T21:59:07Z",
+      "pushed_at": "2026-12-12T22:57:15Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1005393,7 +1005393,7 @@
       "stars": 3,
       "eval_score": null,
       "mentions": null,
-      "forks": 1,
+      "forks": 2,
       "pushed_at": "2026-09-02T21:18:59Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1010794,7 +1010794,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 624,
+      "stars": 625,
       "eval_score": null,
       "mentions": null,
       "forks": 76,
@@ -1015639,7 +1015639,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 19,
-      "pushed_at": "2026-12-11T23:42:25Z",
+      "pushed_at": "2026-12-12T22:49:08Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1031794,7 +1031794,7 @@
       "stars": 1221,
       "eval_score": null,
       "mentions": null,
-      "forks": 281,
+      "forks": 282,
       "pushed_at": "2026-03-10T07:00:39Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1040077,7 +1040077,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-08T21:32:54Z",
+      "pushed_at": "2026-12-12T07:12:17Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1043965,10 +1043965,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 3131,
+      "stars": 3132,
       "eval_score": null,
       "mentions": null,
-      "forks": 207,
+      "forks": 206,
       "pushed_at": "2026-12-11T13:50:10Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -1044445,7 +1044445,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T21:06:54Z",
+      "pushed_at": "2026-12-12T19:00:33Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1049849,7 +1049849,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T17:09:20Z",
+      "pushed_at": "2026-12-12T10:27:06Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1052789,7 +1052789,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-10-15T23:26:01Z",
+      "pushed_at": "2026-12-12T00:41:08Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1065074,7 +1065074,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T23:53:12Z",
+      "pushed_at": "2026-12-12T19:07:17Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1065938,7 +1065938,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 580,
+      "stars": 581,
       "eval_score": null,
       "mentions": null,
       "forks": 26,
@@ -1068735,11 +1068735,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 81869,
+      "stars": 81881,
       "eval_score": null,
       "mentions": null,
-      "forks": 6768,
-      "pushed_at": "2026-12-11T23:53:40Z",
+      "forks": 6769,
+      "pushed_at": "2026-12-12T21:41:42Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1080779,7 +1080779,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 12,
-      "pushed_at": "2026-12-10T23:28:16Z",
+      "pushed_at": "2026-12-12T21:47:55Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1082179,7 +1082179,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T19:46:35Z",
+      "pushed_at": "2026-12-12T18:29:13Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1093148,11 +1093148,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 0,
+      "stars": 1,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-09T21:16:07Z",
+      "pushed_at": "2026-12-12T16:59:25Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1094132,7 +1094132,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-08-31T04:49:45Z",
+      "pushed_at": "2026-12-12T16:18:16Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1101965,7 +1101965,7 @@
         "claude"
       ],
       "maturity": "beta",
-      "stars": 1752,
+      "stars": 1753,
       "eval_score": null,
       "mentions": null,
       "forks": 135,
@@ -1114208,7 +1114208,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 208,
+      "stars": 212,
       "eval_score": null,
       "mentions": null,
       "forks": 68,
@@ -1115808,7 +1115808,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-10T19:35:06Z",
+      "pushed_at": "2026-12-12T04:12:53Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1118720,7 +1118720,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-10T18:21:25Z",
+      "pushed_at": "2026-12-12T21:57:04Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1124764,7 +1124764,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 574,
+      "stars": 575,
       "eval_score": null,
       "mentions": null,
       "forks": 139,
@@ -1126224,7 +1126224,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T23:03:28Z",
+      "pushed_at": "2026-12-12T18:57:24Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1130284,7 +1130284,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-04T15:15:53Z",
+      "pushed_at": "2026-12-12T16:34:56Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1130480,7 +1130480,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-10T18:35:44Z",
+      "pushed_at": "2026-12-12T22:09:12Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1130732,7 +1130732,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 45,
-      "pushed_at": "2026-12-11T11:06:04Z",
+      "pushed_at": "2026-12-12T21:42:19Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1138484,10 +1138484,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 32136,
+      "stars": 32160,
       "eval_score": null,
       "mentions": null,
-      "forks": 2216,
+      "forks": 2221,
       "pushed_at": "2026-12-11T16:22:47Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -1141708,7 +1141708,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-12T00:08:14Z",
+      "pushed_at": "2026-12-12T20:40:09Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1145373,7 +1145373,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 46,
+      "stars": 47,
       "eval_score": null,
       "mentions": null,
       "forks": 27,
@@ -1153525,7 +1153525,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 13,
-      "pushed_at": "2026-12-10T10:58:04Z",
+      "pushed_at": "2026-12-12T13:58:13Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1157193,7 +1157193,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-11T23:26:25Z",
+      "pushed_at": "2026-12-12T12:44:30Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1161505,7 +1161505,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 4,
-      "pushed_at": "2026-12-10T12:13:55Z",
+      "pushed_at": "2026-12-12T19:26:06Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1172283,7 +1172283,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 1336,
+      "stars": 1337,
       "eval_score": null,
       "mentions": null,
       "forks": 89,
@@ -1177019,7 +1177019,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 5,
-      "pushed_at": "2026-12-11T06:39:54Z",
+      "pushed_at": "2026-12-12T06:36:43Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1178167,7 +1178167,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T19:21:43Z",
+      "pushed_at": "2026-12-12T19:47:32Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1180043,7 +1180043,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T23:42:46Z",
+      "pushed_at": "2026-12-12T22:51:14Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1182647,7 +1182647,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T14:13:38Z",
+      "pushed_at": "2026-12-12T09:32:44Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1205373,7 +1205373,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T15:19:58Z",
+      "pushed_at": "2026-12-12T21:51:54Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1222641,7 +1222641,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T22:00:03Z",
+      "pushed_at": "2026-12-12T06:29:08Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1234233,7 +1234233,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T23:54:40Z",
+      "pushed_at": "2026-12-12T17:58:17Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1234625,7 +1234625,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-10T09:08:46Z",
+      "pushed_at": "2026-12-12T21:32:52Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1242018,7 +1242018,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T21:55:17Z",
+      "pushed_at": "2026-12-12T07:08:19Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1244983,7 +1244983,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 8,
+      "stars": 9,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
@@ -1245907,11 +1245907,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 404,
+      "stars": 406,
       "eval_score": null,
       "mentions": null,
       "forks": 131,
-      "pushed_at": "2026-12-11T20:21:51Z",
+      "pushed_at": "2026-12-12T22:48:22Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1267859,11 +1267859,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 151,
+      "stars": 152,
       "eval_score": null,
       "mentions": null,
-      "forks": 24,
-      "pushed_at": "2026-11-18T01:41:40Z",
+      "forks": 25,
+      "pushed_at": "2026-12-12T22:33:35Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1274191,7 +1274191,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T22:26:33Z",
+      "pushed_at": "2026-12-12T11:05:51Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1279199,7 +1279199,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 289,
+      "stars": 291,
       "eval_score": null,
       "mentions": null,
       "forks": 45,
@@ -1285863,11 +1285863,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 8590,
+      "stars": 8595,
       "eval_score": null,
       "mentions": null,
-      "forks": 1181,
-      "pushed_at": "2026-12-11T14:40:58Z",
+      "forks": 1183,
+      "pushed_at": "2026-12-12T11:18:25Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1291099,11 +1291099,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 3477,
+      "stars": 3476,
       "eval_score": null,
       "mentions": null,
       "forks": 213,
-      "pushed_at": "2026-12-11T15:22:51Z",
+      "pushed_at": "2026-12-12T18:30:37Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1293679,7 +1293679,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-04T06:29:07Z",
+      "pushed_at": "2026-12-12T20:43:20Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1295415,7 +1295415,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T21:03:07Z",
+      "pushed_at": "2026-12-12T21:19:18Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1297235,7 +1297235,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 4,
-      "pushed_at": "2026-12-04T09:09:18Z",
+      "pushed_at": "2026-12-12T14:58:26Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1298580,7 +1298580,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 31,
-      "pushed_at": "2026-12-12T00:02:49Z",
+      "pushed_at": "2026-12-12T22:17:38Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1300788,11 +1300788,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 19886,
+      "stars": 19880,
       "eval_score": null,
       "mentions": null,
-      "forks": 8579,
-      "pushed_at": "2026-12-11T23:23:52Z",
+      "forks": 8573,
+      "pushed_at": "2026-12-12T20:58:24Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1301491,7 +1301491,7 @@
       "stars": 976,
       "eval_score": null,
       "mentions": null,
-      "forks": 187,
+      "forks": 188,
       "pushed_at": "2026-10-22T16:13:23Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -1302248,7 +1302248,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-08T10:16:25Z",
+      "pushed_at": "2026-12-12T17:46:25Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1314570,7 +1314570,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 10,
-      "pushed_at": "2026-12-11T23:50:52Z",
+      "pushed_at": "2026-12-12T05:41:54Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1316498,11 +1316498,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 1126,
+      "stars": 1129,
       "eval_score": null,
       "mentions": null,
       "forks": 116,
-      "pushed_at": "2026-12-11T14:05:38Z",
+      "pushed_at": "2026-12-12T04:05:11Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1321706,7 +1321706,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 29,
+      "stars": 30,
       "eval_score": null,
       "mentions": null,
       "forks": 4,
@@ -1336158,7 +1336158,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-11-12T15:24:29Z",
+      "pushed_at": "2026-12-12T19:33:29Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1336238,11 +1336238,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 22740,
+      "stars": 22754,
       "eval_score": null,
       "mentions": 2,
-      "forks": 2346,
-      "pushed_at": "2026-12-11T22:57:14Z",
+      "forks": 2345,
+      "pushed_at": "2026-12-12T07:37:42Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1379519,7 +1379519,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 3299,
+      "stars": 3300,
       "eval_score": null,
       "mentions": null,
       "forks": 189,
@@ -1386943,7 +1386943,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T13:41:48Z",
+      "pushed_at": "2026-12-12T08:32:04Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1387671,7 +1387671,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-06-16T20:18:04Z",
+      "pushed_at": "2026-12-12T20:09:58Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1392038,7 +1392038,7 @@
       "stars": 1,
       "eval_score": null,
       "mentions": null,
-      "forks": 0,
+      "forks": 1,
       "pushed_at": "2026-08-31T19:01:06Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1396046,7 +1396046,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 4,
-      "pushed_at": "2026-12-11T23:39:44Z",
+      "pushed_at": "2026-12-12T02:27:40Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1397135,7 +1397135,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 13,
+      "stars": 14,
       "eval_score": null,
       "mentions": null,
       "forks": 1,
@@ -1402344,7 +1402344,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 25,
+      "stars": 26,
       "eval_score": null,
       "mentions": null,
       "forks": 7,
@@ -1403300,7 +1403300,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-10T13:16:07Z",
+      "pushed_at": "2026-12-12T14:13:15Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1408593,7 +1408593,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-09T15:15:08Z",
+      "pushed_at": "2026-12-12T18:00:48Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1410021,7 +1410021,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T14:13:31Z",
+      "pushed_at": "2026-12-12T04:03:02Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1411673,7 +1411673,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-09T11:43:37Z",
+      "pushed_at": "2026-12-12T22:44:25Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1412481,10 +1412481,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 499,
+      "stars": 502,
       "eval_score": null,
       "mentions": null,
-      "forks": 189,
+      "forks": 190,
       "pushed_at": "2026-04-05T06:47:22Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -1414697,7 +1414697,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 82,
-      "pushed_at": "2026-12-11T15:55:19Z",
+      "pushed_at": "2026-12-12T12:46:57Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1415197,7 +1415197,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 52,
+      "stars": 53,
       "eval_score": null,
       "mentions": null,
       "forks": 11,
@@ -1422284,7 +1422284,7 @@
       "stars": 38,
       "eval_score": null,
       "mentions": null,
-      "forks": 35,
+      "forks": 36,
       "pushed_at": "2026-08-10T09:16:18Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1423037,11 +1423037,11 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 572,
+      "stars": 573,
       "eval_score": null,
       "mentions": null,
       "forks": 81,
-      "pushed_at": "2026-12-11T14:06:12Z",
+      "pushed_at": "2026-12-12T05:32:07Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1429397,7 +1429397,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-05T13:59:56Z",
+      "pushed_at": "2026-12-12T10:03:05Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1429645,10 +1429645,10 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 100,
+      "stars": 102,
       "eval_score": null,
       "mentions": null,
-      "forks": 17,
+      "forks": 18,
       "pushed_at": "2026-12-08T02:48:38Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1439893,7 +1439893,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T19:12:28Z",
+      "pushed_at": "2026-12-12T17:55:07Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1447477,7 +1447477,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 1736,
+      "stars": 1737,
       "eval_score": null,
       "mentions": null,
       "forks": 167,
@@ -1453725,7 +1453725,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 19,
-      "pushed_at": "2026-12-11T22:41:08Z",
+      "pushed_at": "2026-12-12T20:26:59Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1453949,7 +1453949,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-02T00:07:10Z",
+      "pushed_at": "2026-12-12T18:53:47Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1461675,10 +1461675,10 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 853,
+      "stars": 856,
       "eval_score": null,
       "mentions": null,
-      "forks": 187,
+      "forks": 188,
       "pushed_at": "2026-11-11T08:30:09Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1463971,7 +1463971,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 137,
+      "stars": 138,
       "eval_score": null,
       "mentions": null,
       "forks": 47,
@@ -1467140,7 +1467140,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 60,
-      "pushed_at": "2026-12-11T22:15:08Z",
+      "pushed_at": "2026-12-12T15:55:27Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1469152,7 +1469152,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 40,
+      "stars": 41,
       "eval_score": null,
       "mentions": null,
       "forks": 5,
@@ -1470188,7 +1470188,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 67,
+      "stars": 66,
       "eval_score": null,
       "mentions": null,
       "forks": 12,
@@ -1475116,11 +1475116,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 109,
+      "stars": 110,
       "eval_score": null,
       "mentions": null,
-      "forks": 16,
-      "pushed_at": "2026-12-01T14:27:17Z",
+      "forks": 17,
+      "pushed_at": "2026-12-12T13:30:28Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1475512,7 +1475512,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 14,
-      "pushed_at": "2026-12-11T19:33:16Z",
+      "pushed_at": "2026-12-12T18:12:22Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1476688,7 +1476688,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-07T14:18:44Z",
+      "pushed_at": "2026-12-12T10:47:06Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1483488,7 +1483488,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T17:12:26Z",
+      "pushed_at": "2026-12-12T09:21:46Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1495581,7 +1495581,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-10T05:36:52Z",
+      "pushed_at": "2026-12-12T20:09:27Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1496364,7 +1496364,7 @@
       "stars": 11,
       "eval_score": null,
       "mentions": null,
-      "forks": 8,
+      "forks": 9,
       "pushed_at": "2026-12-09T03:29:44Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1496417,7 +1496417,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 78,
+      "stars": 80,
       "eval_score": null,
       "mentions": null,
       "forks": 11,
@@ -1503227,7 +1503227,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-11T02:37:59Z",
+      "pushed_at": "2026-12-12T22:54:33Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1507812,7 +1507812,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 607,
+      "stars": 609,
       "eval_score": null,
       "mentions": null,
       "forks": 76,
@@ -1529290,7 +1529290,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T23:29:20Z",
+      "pushed_at": "2026-12-12T22:50:46Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1536432,7 +1536432,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 4,
-      "pushed_at": "2026-12-10T01:13:38Z",
+      "pushed_at": "2026-12-12T11:27:38Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1537581,7 +1537581,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 237,
-      "pushed_at": "2026-12-01T22:52:32Z",
+      "pushed_at": "2026-12-12T22:14:46Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1540606,7 +1540606,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T11:14:38Z",
+      "pushed_at": "2026-12-12T15:14:34Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1546822,7 +1546822,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-10T14:53:40Z",
+      "pushed_at": "2026-12-12T13:23:57Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1550374,10 +1550374,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 295,
+      "stars": 296,
       "eval_score": null,
       "mentions": null,
-      "forks": 75,
+      "forks": 76,
       "pushed_at": "2026-12-11T15:23:45Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -1550462,7 +1550462,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 39,
-      "pushed_at": "2026-11-29T19:56:33Z",
+      "pushed_at": "2026-12-12T18:26:58Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1558186,7 +1558186,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 905,
+      "stars": 904,
       "eval_score": null,
       "mentions": null,
       "forks": 52,
@@ -1563482,7 +1563482,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T03:22:32Z",
+      "pushed_at": "2026-12-12T03:27:46Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1566670,10 +1566670,10 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 86,
+      "stars": 87,
       "eval_score": null,
       "mentions": null,
-      "forks": 11,
+      "forks": 12,
       "pushed_at": "2026-12-10T11:03:41Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1568858,7 +1568858,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T11:53:11Z",
+      "pushed_at": "2026-12-12T13:04:37Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1572638,7 +1572638,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T18:12:56Z",
+      "pushed_at": "2026-12-12T15:33:00Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1576553,7 +1576553,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 7,
+      "stars": 8,
       "eval_score": null,
       "mentions": null,
       "forks": 1,
@@ -1578041,7 +1578041,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 4,
-      "pushed_at": "2026-12-10T18:33:24Z",
+      "pushed_at": "2026-12-12T22:09:29Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1598398,7 +1598398,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-10T18:59:57Z",
+      "pushed_at": "2026-12-12T06:14:22Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1603737,7 +1603737,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 2481,
+      "stars": 2483,
       "eval_score": null,
       "mentions": null,
       "forks": 248,
@@ -1614859,7 +1614859,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 2,
-      "pushed_at": "2026-12-11T22:46:05Z",
+      "pushed_at": "2026-12-12T21:47:35Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1625752,7 +1625752,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-05T17:53:26Z",
+      "pushed_at": "2026-12-12T20:15:22Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1627233,11 +1627233,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 92920,
+      "stars": 93486,
       "eval_score": null,
       "mentions": null,
-      "forks": 14596,
-      "pushed_at": "2026-12-11T20:41:57Z",
+      "forks": 14887,
+      "pushed_at": "2026-12-12T21:51:40Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1627849,7 +1627849,7 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 2,
+      "stars": 3,
       "eval_score": null,
       "mentions": null,
       "forks": 0,
@@ -1634796,7 +1634796,7 @@
       "stars": 684,
       "eval_score": null,
       "mentions": null,
-      "forks": 118,
+      "forks": 119,
       "pushed_at": "2026-12-10T23:49:30Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1635381,11 +1635381,11 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 3,
+      "stars": 4,
       "eval_score": null,
       "mentions": null,
       "forks": 3,
-      "pushed_at": "2026-12-10T18:50:22Z",
+      "pushed_at": "2026-12-12T08:05:30Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1637344,7 +1637344,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 0,
-      "pushed_at": "2026-12-11T07:48:21Z",
+      "pushed_at": "2026-12-12T20:53:27Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1638184,7 +1638184,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 6,
-      "pushed_at": "2026-12-10T18:01:42Z",
+      "pushed_at": "2026-12-12T06:03:22Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1639612,7 +1639612,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T03:23:28Z",
+      "pushed_at": "2026-12-12T03:28:57Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1648065,10 +1648065,10 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 2745,
+      "stars": 2748,
       "eval_score": null,
       "mentions": null,
-      "forks": 313,
+      "forks": 314,
       "pushed_at": "2026-11-28T16:29:01Z",
       "verified_at": "2026-05-26",
       "related": [],
@@ -1658677,7 +1658677,7 @@
         "opencode"
       ],
       "maturity": "beta",
-      "stars": 86,
+      "stars": 87,
       "eval_score": null,
       "mentions": null,
       "forks": 17,
@@ -1660434,7 +1660434,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 1,
-      "pushed_at": "2026-12-11T22:16:15Z",
+      "pushed_at": "2026-12-12T22:52:52Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1672941,10 +1672941,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 1822,
+      "stars": 1823,
       "eval_score": null,
       "mentions": 0,
-      "forks": 213,
+      "forks": 215,
       "pushed_at": "2026-12-10T18:56:42Z",
       "verified_at": "2026-09-02",
       "related": [],
@@ -1673053,7 +1673053,7 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 12622,
+      "stars": 12625,
       "eval_score": null,
       "mentions": null,
       "forks": 1147,
@@ -1673388,10 +1673388,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 15024,
+      "stars": 15030,
       "eval_score": null,
       "mentions": null,
-      "forks": 1808,
+      "forks": 1809,
       "pushed_at": "2026-12-10T14:54:07Z",
       "verified_at": "2026-09-07",
       "related": [],
@@ -1673471,11 +1673471,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 122605,
+      "stars": 122709,
       "eval_score": null,
       "mentions": 7,
-      "forks": 10716,
-      "pushed_at": "2026-12-12T00:06:56Z",
+      "forks": 10735,
+      "pushed_at": "2026-12-12T22:54:38Z",
       "verified_at": "2026-09-02",
       "related": [],
       "tags": [
@@ -1673696,10 +1673696,10 @@
         "claude"
       ],
       "maturity": "beta",
-      "stars": 13773,
+      "stars": 13782,
       "eval_score": null,
       "mentions": null,
-      "forks": 625,
+      "forks": 628,
       "pushed_at": "2026-12-07T08:44:51Z",
       "verified_at": "2026-05-26",
       "related": [
@@ -1673862,11 +1673862,11 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 23604,
+      "stars": 23608,
       "eval_score": null,
       "mentions": 1,
-      "forks": 2028,
-      "pushed_at": "2026-12-11T21:42:25Z",
+      "forks": 2034,
+      "pushed_at": "2026-12-12T13:16:36Z",
       "verified_at": "2026-05-27",
       "related": [],
       "tags": [
@@ -1674441,10 +1674441,10 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": 7572,
+      "stars": 7573,
       "eval_score": null,
       "mentions": 1,
-      "forks": 1232,
+      "forks": 1233,
       "pushed_at": "2026-12-10T11:46:51Z",
       "verified_at": "2026-05-27",
       "related": [],
@@ -1675947,10 +1675947,10 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 207105,
+      "stars": 207410,
       "eval_score": null,
       "mentions": null,
-      "forks": 24259,
+      "forks": 24294,
       "pushed_at": "2026-12-04T17:29:03Z",
       "verified_at": "2026-09-07",
       "related": [],
@@ -1714022,11 +1714022,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 4343,
+      "stars": 4346,
       "eval_score": null,
       "mentions": 1,
-      "forks": 878,
-      "pushed_at": "2026-12-11T22:14:02Z",
+      "forks": 883,
+      "pushed_at": "2026-12-12T04:49:10Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [
@@ -1721813,10 +1721813,10 @@
         "gemini"
       ],
       "maturity": "experimental",
-      "stars": 26929,
+      "stars": 26940,
       "eval_score": null,
       "mentions": null,
-      "forks": 2747,
+      "forks": 2751,
       "pushed_at": "2026-12-11T10:41:54Z",
       "verified_at": "2026-05-28",
       "related": [],
@@ -1723800,7 +1723800,7 @@
       "eval_score": null,
       "mentions": null,
       "forks": 5,
-      "pushed_at": "2026-12-11T21:16:10Z",
+      "pushed_at": "2026-12-12T18:16:24Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1723820,11 +1723820,11 @@
         "claude"
       ],
       "maturity": "beta",
-      "stars": 1005,
+      "stars": 1006,
       "eval_score": null,
       "mentions": null,
       "forks": 137,
-      "pushed_at": "2026-12-11T18:50:11Z",
+      "pushed_at": "2026-12-12T10:50:53Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1724116,8 +1724116,8 @@
       "stars": 309,
       "eval_score": null,
       "mentions": null,
-      "forks": 262,
-      "pushed_at": "2026-12-10T22:10:39Z",
+      "forks": 270,
+      "pushed_at": "2026-12-12T22:37:25Z",
       "verified_at": "2026-05-26",
       "related": [],
       "tags": [
@@ -1731502,11 +1731502,11 @@
         "opencode"
       ],
       "maturity": "experimental",
-      "stars": 213878,
+      "stars": 213960,
       "eval_score": 1,
       "mentions": 28,
-      "forks": 61821,
-      "pushed_at": "2026-12-12T00:15:40Z",
+      "forks": 61830,
+      "pushed_at": "2026-12-12T21:55:29Z",
       "verified_at": "2026-10-10",
       "related": [],
       "tags": [

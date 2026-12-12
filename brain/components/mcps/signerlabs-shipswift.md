@@ -8,7 +8,7 @@ source_url: https://github.com/signerlabs/shipswift
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3299
+stars: 3300
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

@@ -8,13 +8,13 @@ source_url: https://github.com/nottelabs/notte
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 2115
+stars: 2116
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, rl]
 forks: 192
-pushed_at: "2026-12-11T23:55:12Z"
+pushed_at: "2026-12-12T14:06:55Z"
 ---
 ## What it is
 Notte open-source web agent environment. It converts browser sessions into a Markov Decision Process with structured observation/action spaces, making browsers first-class RL and LLM agent environments.

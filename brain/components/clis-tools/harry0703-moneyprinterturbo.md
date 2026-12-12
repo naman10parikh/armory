@@ -8,14 +8,14 @@ source_url: https://github.com/harry0703/MoneyPrinterTurbo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 148828
+stars: 148946
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 24066
-pushed_at: "2026-12-11T23:18:05Z"
+forks: 24065
+pushed_at: "2026-12-12T09:24:01Z"
 ---
 ## What it is
 利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.

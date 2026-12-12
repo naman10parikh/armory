@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [evals, wandb, experiment-tracking, scoring]
 forks: 199
-pushed_at: "2026-12-11T18:18:53Z"
+pushed_at: "2026-12-12T03:06:22Z"
 mentions: 3
 ---
 ## What it is

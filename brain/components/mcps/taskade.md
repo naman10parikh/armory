@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 60
-pushed_at: "2026-12-11T22:15:08Z"
+pushed_at: "2026-12-12T15:55:27Z"
 ---
 ## What it is
 MCP server `Taskade`, catalogued on PulseMCP. Integrates with Taskade's API to manage projects, tasks, and workspaces with support for task assignment, date management, and folder organization, featuring an innovative OpenAPI-to-MCP code generation system for automated tool creation.

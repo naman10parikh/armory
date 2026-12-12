@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-12T00:00:19Z"
+pushed_at: "2026-12-12T16:17:32Z"
 ---
 ## What it is
 MCP server `Bawbel Scanner`, catalogued on PulseMCP. Security scanner for MCP servers and skill files that detects AVE vulnerabilities before production.

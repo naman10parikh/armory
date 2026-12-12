@@ -8,13 +8,13 @@ source_url: https://github.com/elmohq/elmo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 849
+stars: 857
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 252
+forks: 253
 pushed_at: "2026-12-11T19:59:41Z"
 ---
 ## What it is

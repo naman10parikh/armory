@@ -8,13 +8,13 @@ source_url: https://github.com/NovaSky-AI/SkyRL
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2615
+stars: 2617
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 529
+forks: 531
 pushed_at: "2026-12-11T05:46:09Z"
 ---
 ## What it is

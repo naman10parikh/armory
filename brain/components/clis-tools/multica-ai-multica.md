@@ -8,14 +8,14 @@ source_url: https://github.com/multica-ai/multica
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 60171
+stars: 60246
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7904
-pushed_at: "2026-12-11T20:16:38Z"
+forks: 7905
+pushed_at: "2026-12-12T22:02:11Z"
 ---
 ## What it is
 Make humans and AI agents work as one team — open-source and self-hostable.

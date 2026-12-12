@@ -8,7 +8,7 @@ source_url: https://github.com/bluesky-social/atproto
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9764
+stars: 9766
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11

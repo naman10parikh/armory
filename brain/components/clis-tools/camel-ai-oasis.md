@@ -8,13 +8,13 @@ source_url: https://github.com/camel-ai/oasis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5522
+stars: 5523
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 674
+forks: 675
 pushed_at: "2026-12-07T12:46:21Z"
 ---
 ## What it is

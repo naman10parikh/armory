@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 24
 forks: 4
-pushed_at: "2026-12-10T18:33:24Z"
+pushed_at: "2026-12-12T22:09:29Z"
 ---
 ## What it is
 A meta-server for minimal Claude Code tool bloat with progressive disclosure and dynamic server provisioning. Exposes 9 stable meta-tools, auto-starts Playwright and Context7, and can dynamically provision 25+ MCP servers on-demand from a curated manifest.

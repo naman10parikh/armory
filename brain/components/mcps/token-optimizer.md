@@ -8,7 +8,7 @@ source_url: https://github.com/ooples/token-optimizer-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 607
+stars: 609
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

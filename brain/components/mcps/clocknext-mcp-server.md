@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T21:20:21Z"
+pushed_at: "2026-12-12T04:27:16Z"
 ---
 ## What it is
 Integrates usage-based billing into AI coding tools, enabling meter usage, signal verification, and billing management via the ClockNext API.

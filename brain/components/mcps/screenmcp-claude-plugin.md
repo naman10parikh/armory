@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-12T15:24:29Z"
+pushed_at: "2026-12-12T19:33:29Z"
 ---
 ## What it is
 Enables Claude to control the local desktop via screenshot, mouse, keyboard, and clipboard operations.

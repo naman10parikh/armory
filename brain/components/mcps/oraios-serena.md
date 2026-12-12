@@ -8,11 +8,11 @@ source_url: https://github.com/oraios/serena
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 32136
+stars: 32160
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2216
+forks: 2221
 pushed_at: "2026-12-11T16:22:47Z"
 ---
 ## What it is

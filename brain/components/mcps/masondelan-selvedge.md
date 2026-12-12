@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
 stars: 28
-forks: 1
+forks: 2
 pushed_at: "2026-12-09T23:12:23Z"
 ---
 ## What it is

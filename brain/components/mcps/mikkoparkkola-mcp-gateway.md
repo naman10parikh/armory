@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 95
 forks: 19
-pushed_at: "2026-12-11T23:42:25Z"
+pushed_at: "2026-12-12T22:49:08Z"
 ---
 ## What it is
 Universal MCP gateway with single-port multiplexing and Meta-MCP. 4 meta-tools replace 100+ registrations, saving 95% context window. Hot-reloadable capabilities, OpenAPI auto-import, 42 starter capabilities (25 zero-config).

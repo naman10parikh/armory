@@ -8,11 +8,11 @@ source_url: https://github.com/msgbyte/tianji
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3131
+stars: 3132
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 207
+forks: 206
 pushed_at: "2026-12-11T13:50:10Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/modal-labs/modal-client
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 544
+stars: 545
 eval_score: 1
 mentions: 12
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, infrastructure]
-forks: 154
+forks: 155
 pushed_at: "2026-12-11T21:42:23Z"
 eval_score_from: infrastructure/modal
 ---

@@ -9,14 +9,14 @@ source_url: https://github.com/microsoft/vscode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 195539
+stars: 195536
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 45018
-pushed_at: "2026-12-12T00:07:35Z"
+forks: 44964
+pushed_at: "2026-12-12T22:41:33Z"
 ---
 ## What it is
 Visual Studio Code

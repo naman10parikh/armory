@@ -8,12 +8,12 @@ source_url: https://github.com/psyb0t/docker-stealthy-auto-browse
 license: Do What The F*ck You Want To Public License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 100
+stars: 102
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 17
+forks: 18
 pushed_at: "2026-12-08T02:48:38Z"
 ---
 ## What it is
