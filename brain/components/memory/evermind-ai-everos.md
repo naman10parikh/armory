@@ -8,14 +8,14 @@ source_url: https://github.com/EverMind-AI/EverOS
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14076
+stars: 14110
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 996
-pushed_at: "2026-12-07T06:50:04Z"
+forks: 1001
+pushed_at: "2026-12-12T13:12:01Z"
 ---
 ## What it is
 Use when you want the agent's memory to be plain Markdown on your own disk rather than a hosted database.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T10:26:40Z"
+pushed_at: "2026-12-10T06:47:05Z"
 ---
 ## What it is
 Enables MCP clients to manage ElevenLabs Conversational AI voice agents, knowledge bases, conversations, and voices, including advanced configuration and analysis tools not available in the official connector.

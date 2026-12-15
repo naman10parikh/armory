@@ -12,8 +12,8 @@ stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-12-07T13:22:06Z"
+forks: 4
+pushed_at: "2026-12-14T20:05:26Z"
 ---
 ## What it is
 MCP server `Roku`, catalogued on PulseMCP. Automates Roku devices through app deployment, remote control commands, screenshot capture, SceneGraph inspection, and debug console access.

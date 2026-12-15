@@ -8,12 +8,12 @@ source_url: https://github.com/glips/figma-context-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 16411
+stars: 16441
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 1304
+forks: 1312
 pushed_at: "2026-12-08T06:30:42Z"
 ---
 ## What it is

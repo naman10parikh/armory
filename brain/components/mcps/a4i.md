@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-28T00:28:43Z"
+pushed_at: "2026-12-10T23:13:09Z"
 ---
 ## What it is
 MCP server for the Cisco ACI REST API, enabling LLM clients to query and modify fabric configurations via tools like get, post, diff, and merge using an existing logged-in session.

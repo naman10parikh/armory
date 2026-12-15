@@ -8,13 +8,13 @@ source_url: https://github.com/RedPlanetHQ/core
 license: NOASSERTION
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2036
+stars: 2040
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 205
+forks: 206
 pushed_at: "2026-12-06T05:36:09Z"
 ---
 ## What it is

@@ -12,8 +12,8 @@ stars: 26
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-12-02T04:19:49Z"
+forks: 23
+pushed_at: "2026-12-14T13:37:29Z"
 ---
 ## What it is
 MCP server `GrowthBook`, catalogued on PulseMCP. Enables AI to manage feature flags, experiments, environments, and SDK connections in GrowthBook, providing tools for searching documentation, creating targeting rules, and generating implementation code for various programming languages.

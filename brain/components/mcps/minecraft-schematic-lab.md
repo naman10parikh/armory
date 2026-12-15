@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-19T15:02:41Z"
+pushed_at: "2026-12-11T13:53:42Z"
 ---
 ## What it is
 Enables building and previewing Minecraft schematics from natural language descriptions, with live 3D preview and export.

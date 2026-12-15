@@ -8,13 +8,13 @@ source_url: https://github.com/Casperjuel/aula-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 81
+stars: 90
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 39
-pushed_at: "2026-12-08T09:37:03Z"
+forks: 40
+pushed_at: "2026-12-14T21:34:56Z"
 ---
 ## What it is
 This server enables MCP clients (LLMs) to access data from the Danish school platform Aula, such as messages, schedules, and child profiles, by authenticating via MitID and running locally.

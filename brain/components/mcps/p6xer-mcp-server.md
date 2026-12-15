@@ -8,13 +8,13 @@ source_url: https://github.com/osama-ata/p6xer-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-12-07T15:45:20Z"
+forks: 7
+pushed_at: "2026-12-09T21:10:17Z"
 ---
 ## What it is
 MCP server for parsing, querying, and analyzing Primavera P6 XER files with 13 tools, 3 resources, and 2 prompts.

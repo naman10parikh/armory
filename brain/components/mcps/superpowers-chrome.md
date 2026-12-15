@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 58
-pushed_at: "2026-10-10T16:56:07Z"
+pushed_at: "2026-12-11T02:47:44Z"
 ---
 ## What it is
 Enables direct browser control via Chrome DevTools Protocol, supporting navigation, interaction, content extraction, and screenshots through a single MCP tool.

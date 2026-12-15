@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-03-30T20:37:35Z"
+pushed_at: "2026-12-13T10:05:35Z"
 ---
 ## What it is
 MCP server `Advanced Unity MCP`, catalogued on PulseMCP. Unity Editor package that enables direct integration between Unity development environments and external tools for game development workflows including scripting, scene management, and asset organization.

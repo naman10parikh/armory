@@ -8,12 +8,12 @@ source_url: https://github.com/openaccountants/openaccountants
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 542
+stars: 560
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 82
-pushed_at: "2026-12-08T19:14:00Z"
+forks: 86
+pushed_at: "2026-12-14T22:27:09Z"
 ---
 ## What it is
 MCP server `Open Accountants`, catalogued on PulseMCP. AI tax computation skills for financial transaction classification and tax documentation across 134 countries.

@@ -8,14 +8,14 @@ source_url: https://github.com/rehan-remade/universal-modder
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10106
+stars: 10191
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1147
-pushed_at: "2026-12-08T18:23:32Z"
+forks: 1162
+pushed_at: "2026-12-15T00:44:49Z"
 ---
 ## What it is
 Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T10:57:10Z"
+pushed_at: "2026-12-15T00:37:29Z"
 ---
 ## What it is
 MCP server `OpenCollective Hetzner`, catalogued on PulseMCP. Combines OpenCollective financial data with Hetzner and Cloudflare invoice management for automated open-source expense tracking.

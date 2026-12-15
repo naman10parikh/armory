@@ -8,12 +8,12 @@ source_url: https://github.com/sysprog21/zhtw-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 519
+stars: 520
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 52
-pushed_at: "2026-12-07T22:46:34Z"
+pushed_at: "2026-12-14T23:33:34Z"
 ---
 ## What it is
 MCP server `Traditional Chinese Text Linting`, catalogued on PulseMCP. Enforces Taiwan Ministry of Education standards for Traditional Chinese text, catching Mainland Chinese regional drift in vocabulary, punctuation, and character shapes.

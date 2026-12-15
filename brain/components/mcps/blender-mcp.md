@@ -8,13 +8,13 @@ source_url: https://github.com/sandraschi/blender-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 72
+stars: 75
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-12-08T09:43:28Z"
+pushed_at: "2026-12-14T12:25:32Z"
 ---
 ## What it is
 Enables AI-powered control of Blender through natural language, allowing users to create, manipulate, and automate 3D scenes, objects, materials, animations, and more via Claude or other MCP clients.

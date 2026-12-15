@@ -10,13 +10,13 @@ source_url: https://github.com/getzep/zep
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5043
+stars: 5046
 eval_score: null
 mentions: 7
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, memory]
-forks: 658
+forks: 657
 pushed_at: "2026-12-04T10:17:19Z"
 ---
 ## What it is

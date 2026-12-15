@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 12
-pushed_at: "2026-11-12T20:03:28Z"
+pushed_at: "2026-12-10T18:55:48Z"
 ---
 ## What it is
 An HTTP stream server for interacting with the Intuition knowledge graph, enabling users to query and manage data through tools like extracting triples, searching entities, retrieving account info, and exploring relationships.

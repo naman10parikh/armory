@@ -12,8 +12,8 @@ stars: 106
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
-pushed_at: "2026-12-07T11:47:52Z"
+forks: 29
+pushed_at: "2026-12-10T09:18:07Z"
 ---
 ## What it is
 MCP server `Oxylabs Web Scraping`, catalogued on PulseMCP. Integrates with Oxylabs web scraping services to extract, clean, and structure web content for real-time data analysis and monitoring workflows.

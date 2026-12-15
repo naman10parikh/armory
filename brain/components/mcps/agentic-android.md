@@ -8,12 +8,12 @@ source_url: https://github.com/xDope7137/agentic-android
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-12-07T19:23:32Z"
 ---
 ## What it is

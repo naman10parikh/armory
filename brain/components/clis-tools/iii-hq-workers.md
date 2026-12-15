@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 36
-pushed_at: "2026-12-08T19:10:59Z"
+forks: 37
+pushed_at: "2026-12-15T03:14:47Z"
 ---
 ## What it is
 iii workers: cited by 1 practitioner note in the Sentinel brain.

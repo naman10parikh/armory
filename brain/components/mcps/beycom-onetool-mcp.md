@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-07T20:09:10Z"
+pushed_at: "2026-12-12T22:11:05Z"
 ---
 ## What it is
 MCP server `OneTool`, catalogued on PulseMCP. One MCP server with 100+ developer tools including Brave, Gemini, Excel, files, database, and DevTools.

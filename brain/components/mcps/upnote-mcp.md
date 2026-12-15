@@ -8,12 +8,12 @@ source_url: https://github.com/chadthornton/upnote-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 28
+stars: 29
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
+forks: 10
 pushed_at: "2025-12-21T23:31:07Z"
 ---
 ## What it is

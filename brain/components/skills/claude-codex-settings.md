@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [skill]
-stars: 1226
-forks: 116
-pushed_at: "2026-12-08T17:32:25Z"
+stars: 1228
+forks: 118
+pushed_at: "2026-12-15T01:35:02Z"
 ---
 ## What it is
 A community agent skill by fatih akyon, catalogued in awesome-claude-code. A set of plugins for core developer tasks, covering GitHub, Azure, MongoDB, Tavily, Playwright and more. Also works with a few other providers.

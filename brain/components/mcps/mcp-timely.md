@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T05:16:43Z"
+pushed_at: "2026-12-14T05:16:01Z"
 ---
 ## What it is
 A read-only MCP server for querying Timely time tracking data, providing tools for project overviews, time spent summaries, and work log entries.

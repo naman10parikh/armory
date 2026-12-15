@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-06T08:36:47Z"
+pushed_at: "2026-12-14T17:06:33Z"
 ---
 ## What it is
 MCP server `TradingCalc`, catalogued on PulseMCP. Crypto perpetual futures calculator with 19 deterministic tools for liquidation, PnL, and position sizing across 7 exchanges.

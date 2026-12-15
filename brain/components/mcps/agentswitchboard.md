@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 48
-pushed_at: "2026-12-07T18:50:41Z"
+forks: 52
+pushed_at: "2026-12-15T01:00:34Z"
 ---
 ## What it is
 assafbar2/agentswitchboard.dev

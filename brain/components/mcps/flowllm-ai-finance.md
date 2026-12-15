@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-02-11T10:14:50Z"
+pushed_at: "2026-12-14T11:56:39Z"
 ---
 ## What it is
 MCP server `Finance`, catalogued on PulseMCP. Orchestrates multi-step financial research workflows by combining web search, data scraping, and market APIs to automatically extract security codes from natural language queries and generate comprehensive investment analysis reports.

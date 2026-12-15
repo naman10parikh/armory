@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-12-03T09:07:33Z"
+pushed_at: "2026-12-10T07:09:35Z"
 ---
 ## What it is
 MCP server `AdsPower Browser Manager`, catalogued on PulseMCP. Enables AI-driven browser profile management through AdsPower's local API, providing tools for creating, updating, opening, and deleting browsers with customizable fingerprints and proxy configurations.

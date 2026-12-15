@@ -8,12 +8,12 @@ source_url: https://github.com/chengzuopeng/stock-sdk-mcp
 license: ISC License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 105
+stars: 106
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
+forks: 26
 pushed_at: "2026-05-24T05:52:57Z"
 ---
 ## What it is

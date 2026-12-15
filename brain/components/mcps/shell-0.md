@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-26T15:51:39Z"
+pushed_at: "2026-12-12T13:47:09Z"
 ---
 ## What it is
 Provides direct, unsandboxed local machine access via filesystem, Python, Node.js, and shell commands for MCP agents.

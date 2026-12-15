@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-27T05:52:23Z"
+pushed_at: "2026-12-12T14:12:57Z"
 ---
 ## What it is
 Enables querying and updating a Lexicon DJ library via its Local API, supporting read tools always on and write tools when enabled.

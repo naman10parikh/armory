@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-07T18:54:18Z"
+pushed_at: "2026-12-10T17:21:21Z"
 ---
 ## What it is
 MCP server `ZetaChain`, catalogued on PulseMCP. Integrates with ZetaChain's universal blockchain development tools to enable cross-chain account management, contract deployment, token operations, and transaction execution across multiple blockchain networks including EVM, Solana, Bitcoin, TON, and Sui.

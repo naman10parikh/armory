@@ -12,8 +12,8 @@ stars: 46
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 48
-pushed_at: "2026-12-04T22:15:05Z"
+forks: 47
+pushed_at: "2026-12-14T20:05:57Z"
 ---
 ## What it is
 MCP server `Palinode`, catalogued on PulseMCP. Git-versioned markdown memory for AI agents with search, save, compact, lint, and audit tools.

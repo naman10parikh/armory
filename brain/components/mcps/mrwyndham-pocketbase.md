@@ -8,11 +8,11 @@ source_url: https://github.com/mrwyndham/pocketbase-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 157
+stars: 158
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 36
+forks: 37
 pushed_at: "2026-10-20T03:54:56Z"
 ---
 ## What it is

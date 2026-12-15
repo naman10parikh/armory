@@ -9,13 +9,13 @@ source_url: https://github.com/stripe/ai
 license: MIT
 cli_compat: [claude, codex]
 maturity: stable
-stars: 2121
+stars: 2134
 eval_score: 1
 verified_at: 2026-05-26
 related: [stripe-mcp, agentmoney, agentmoney-cost]
 tags: [payments, stripe, billing, financial-rails, monetization]
-forks: 402
-pushed_at: "2026-12-07T20:12:03Z"
+forks: 407
+pushed_at: "2026-12-14T23:06:55Z"
 ---
 
 ## What it is

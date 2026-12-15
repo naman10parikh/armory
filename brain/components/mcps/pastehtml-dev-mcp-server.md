@@ -8,12 +8,12 @@ source_url: https://github.com/AliOsm/pastehtml.dev
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 6
 pushed_at: "2026-11-11T19:46:46Z"
 ---
 ## What it is

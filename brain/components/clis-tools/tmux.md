@@ -7,14 +7,14 @@ source_url: https://github.com/tmux/tmux
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 50929
+stars: 50913
 eval_score: 1
 mentions: 6
 verified_at: 
 related: []
 tags: [terminal]
-forks: 3081
-pushed_at: "2026-12-08T18:20:57Z"
+forks: 3094
+pushed_at: "2026-12-14T21:51:25Z"
 ---
 
 # tmux

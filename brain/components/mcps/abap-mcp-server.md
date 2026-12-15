@@ -8,12 +8,12 @@ source_url: https://github.com/marianfoo/abap-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 101
+stars: 102
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
+forks: 17
 pushed_at: "2026-11-20T14:21:14Z"
 ---
 ## What it is

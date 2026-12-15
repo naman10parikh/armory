@@ -12,8 +12,8 @@ stars: 666
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 73
-pushed_at: "2026-12-08T17:41:14Z"
+forks: 74
+pushed_at: "2026-12-14T01:46:36Z"
 ---
 ## What it is
 MCP server `Vestige`, catalogued on PulseMCP. Biologically-inspired memory system that implements spaced repetition, dual-strength modeling, and forgetting curves to provide local-first memory storage with semantic search, automatic connection discovery, and git-aware context capture for persistent memory that naturally decays and strengthens like human cognition.

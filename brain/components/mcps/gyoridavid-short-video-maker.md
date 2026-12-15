@@ -8,11 +8,11 @@ source_url: https://github.com/gyoridavid/short-video-maker
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1538
+stars: 1540
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 476
+forks: 475
 pushed_at: "2026-12-01T07:50:19Z"
 ---
 ## What it is

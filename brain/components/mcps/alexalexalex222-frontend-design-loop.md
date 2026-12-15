@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-06T06:27:58Z"
+pushed_at: "2026-12-13T02:58:33Z"
 ---
 ## What it is
 MCP server `Frontend Design Loop`, catalogued on PulseMCP. Screenshot-grounded design iteration for frontend development.

@@ -8,14 +8,14 @@ source_url: https://github.com/prettier/prettier
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 52615
+stars: 52811
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5118
-pushed_at: "2026-12-08T12:25:12Z"
+forks: 5077
+pushed_at: "2026-12-14T12:33:06Z"
 ---
 ## What it is
 Prettier is an opinionated code formatter.

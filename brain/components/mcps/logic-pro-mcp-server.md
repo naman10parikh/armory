@@ -8,13 +8,13 @@ source_url: https://github.com/MongLong0214/logic-pro-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 243
+stars: 262
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 54
-pushed_at: "2026-12-08T17:22:11Z"
+forks: 58
+pushed_at: "2026-12-15T02:46:43Z"
 ---
 ## What it is
 Enables AI agents like Claude and Cursor to control Logic Pro for music production, including creating tracks, writing MIDI, operating transport and mixer, and inspecting live project data.

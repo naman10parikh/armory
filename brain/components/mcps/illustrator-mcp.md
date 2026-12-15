@@ -8,12 +8,12 @@ source_url: https://github.com/krVatsal/illustrator-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 181
+stars: 185
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 19
+forks: 20
 pushed_at: "2026-11-28T13:48:06Z"
 ---
 ## What it is

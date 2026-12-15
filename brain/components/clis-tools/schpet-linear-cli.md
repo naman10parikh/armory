@@ -8,14 +8,14 @@ source_url: https://github.com/schpet/linear-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1074
+stars: 1085
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 95
-pushed_at: "2026-12-08T19:00:25Z"
+pushed_at: "2026-12-15T01:43:32Z"
 ---
 ## What it is
 linear without leaving the command line: list, start, and create PRs for linear issues. agent friendly.

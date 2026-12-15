@@ -8,13 +8,13 @@ source_url: https://github.com/zjuicsr/ActBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, evals]
-forks: 1
+forks: 2
 pushed_at: "2026-10-16T13:59:23Z"
 ---
 ## What it is

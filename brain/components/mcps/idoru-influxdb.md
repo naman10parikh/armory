@@ -8,11 +8,11 @@ source_url: https://github.com/idoru/influxdb-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 50
+stars: 52
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 20
 pushed_at: "2026-12-04T01:50:45Z"
 ---
 ## What it is

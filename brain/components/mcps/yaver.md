@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-19T07:25:21Z"
+pushed_at: "2026-12-13T20:32:02Z"
 ---
 ## What it is
 MCP server `Yaver`, catalogued on PulseMCP. P2P dev-machine MCP connecting phone-driven coding agents to local builds, hot reload, and deployments.

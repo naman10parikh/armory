@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-18T15:32:59Z"
+pushed_at: "2026-12-12T00:29:23Z"
 ---
 ## What it is
 MCP server `Shell Access`, catalogued on PulseMCP. Scoped shell access MCP server with allowlist-based command control and TOML-configured safety rules.

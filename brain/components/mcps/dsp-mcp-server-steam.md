@@ -8,11 +8,11 @@ source_url: https://github.com/dsp/mcp-server-steam
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 28
+stars: 29
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 13
 pushed_at: "2026-11-30T14:31:03Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/buildswithpaul/Frappe_Assistant_Core
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 342
+stars: 343
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 210
-pushed_at: "2026-12-08T07:31:16Z"
+forks: 211
+pushed_at: "2026-12-13T18:03:32Z"
 ---
 ## What it is
 MCP server that enables LLMs to interact with ERPNext/Frappe sites for document CRUD, search, reports, workflows, and analytics, respecting user permissions and logging all actions.

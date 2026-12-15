@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, cloud-platforms]
-stars: 1176
-forks: 152
-pushed_at: "2026-12-08T13:34:53Z"
+stars: 1178
+forks: 153
+pushed_at: "2026-12-14T20:01:50Z"
 ---
 ## What it is
 One-stop backend services for WeChat Mini-Programs and full-stack apps. Provides specialized MCP tools for serverless cloud functions, databases, and one-click deployment to production with China market access through WeChat ecosystem.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-04T21:24:22Z"
+pushed_at: "2026-12-11T22:31:31Z"
 ---
 ## What it is
 Lets LLMs manage social media presence via olli.social API, with tools for campaigns, drafts, analytics, and more.

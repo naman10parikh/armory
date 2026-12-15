@@ -8,11 +8,11 @@ source_url: https://github.com/cisco-open/network-sketcher
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 431
+stars: 434
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
+forks: 23
 pushed_at: "2026-11-30T02:23:20Z"
 ---
 ## What it is

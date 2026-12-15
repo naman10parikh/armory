@@ -8,12 +8,12 @@ source_url: https://github.com/feuerdev/keep-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 120
+stars: 122
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 37
-pushed_at: "2026-11-16T16:26:57Z"
+pushed_at: "2026-12-14T18:24:54Z"
 ---
 ## What it is
 MCP server `Google Keep`, catalogued on PulseMCP. Provides a bridge to Google Keep for searching, creating, updating, and deleting notes with safety features that restrict modifications to specifically labeled content.

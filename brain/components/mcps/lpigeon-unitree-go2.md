@@ -8,11 +8,11 @@ source_url: https://github.com/lpigeon/unitree-go2-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 90
+stars: 91
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 14
 pushed_at: "2026-06-10T07:34:11Z"
 ---
 ## What it is

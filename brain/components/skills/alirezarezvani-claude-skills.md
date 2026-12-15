@@ -8,13 +8,13 @@ source_url: https://github.com/alirezarezvani/claude-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31066
+stars: 31290
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 4280
+forks: 4287
 pushed_at: "2026-12-05T05:05:04Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-30T17:06:48Z"
+pushed_at: "2026-12-09T21:38:12Z"
 ---
 ## What it is
 MCP server `Substack Publisher`, catalogued on PulseMCP. Queries Substack post analytics, subscriber counts, and publication data through the official Publisher API.

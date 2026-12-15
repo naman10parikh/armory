@@ -8,13 +8,13 @@ source_url: https://github.com/penecho/penecho
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2533
+stars: 2535
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 322
+forks: 323
 pushed_at: "2026-12-03T17:32:02Z"
 ---
 ## What it is

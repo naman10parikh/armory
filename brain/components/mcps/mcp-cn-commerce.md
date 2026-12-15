@@ -8,13 +8,13 @@ source_url: https://github.com/TonyWang-hub/mcp-cn-commerce
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 109
+stars: 115
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
-pushed_at: "2026-12-07T08:46:54Z"
+forks: 22
+pushed_at: "2026-12-14T08:46:39Z"
 ---
 ## What it is
 A suite of MCP servers that give AI agents read-only access to Chinese e-commerce platform business data, including advertising, orders, products, and more from platforms like Douyin, JD.com, Taobao, etc.

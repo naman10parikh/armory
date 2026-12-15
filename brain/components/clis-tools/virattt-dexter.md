@@ -8,13 +8,13 @@ source_url: https://github.com/virattt/dexter
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28067
+stars: 28081
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3466
+forks: 3471
 pushed_at: "2026-09-23T19:56:36Z"
 ---
 ## What it is

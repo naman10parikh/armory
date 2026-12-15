@@ -8,7 +8,7 @@ source_url: https://github.com/noahshinn/reflexion
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3466
+stars: 3471
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02

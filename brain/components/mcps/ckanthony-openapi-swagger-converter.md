@@ -8,11 +8,11 @@ source_url: https://github.com/ckanthony/openapi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 199
+stars: 200
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 42
+forks: 43
 pushed_at: "2026-03-21T07:49:31Z"
 ---
 ## What it is

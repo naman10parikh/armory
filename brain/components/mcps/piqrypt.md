@@ -8,12 +8,12 @@ source_url: https://github.com/piqrypt/piqrypt-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T12:58:58Z"
+pushed_at: "2026-12-14T20:36:19Z"
 ---
 ## What it is
 MCP server `PiQrypt`, catalogued on PulseMCP. Cryptographic audit trail for AI agents using Ed25519-signed, hash-chained event records.

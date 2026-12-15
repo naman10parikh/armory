@@ -8,14 +8,14 @@ source_url: https://github.com/context-labs/halo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1237
+stars: 1238
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 100
-pushed_at: "2026-12-05T22:29:10Z"
+pushed_at: "2026-12-10T01:32:08Z"
 ---
 ## What it is
 Hierarchal Agent Loop Optimizer

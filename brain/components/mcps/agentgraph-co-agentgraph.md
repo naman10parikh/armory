@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 7
 forks: 10
-pushed_at: "2026-12-08T04:32:10Z"
+pushed_at: "2026-12-15T03:10:39Z"
 ---
 ## What it is
 Trust verification and security scanning for AI agents. Checks security posture of third-party MCP servers and tools with signed attestations (Ed25519/JWS) before interaction.

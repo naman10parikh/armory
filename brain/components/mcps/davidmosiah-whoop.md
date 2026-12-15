@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-11-05T16:32:24Z"
+pushed_at: "2026-12-13T14:48:49Z"
 ---
 ## What it is
 MCP server `WHOOP (Unofficial)`, catalogued on PulseMCP. Unofficial WHOOP integration for AI health, sleep, recovery, and performance data access.

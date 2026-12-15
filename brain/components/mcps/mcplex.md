@@ -8,13 +8,13 @@ source_url: https://github.com/ModernOps888/mcplex
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-19T23:31:48Z"
+pushed_at: "2026-12-14T23:56:41Z"
 ---
 ## What it is
 Semantic tool-routing gateway for MCP servers that cuts 70-90% of context tokens, with RBAC, API-key auth, response caching, hot-reload config, and a real-time observability dashboard.

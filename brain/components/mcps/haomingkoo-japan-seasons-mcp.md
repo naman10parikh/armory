@@ -13,7 +13,7 @@ related: []
 tags: [mcp, travel-transportation]
 stars: 2
 forks: 1
-pushed_at: "2026-12-06T23:02:26Z"
+pushed_at: "2026-12-14T07:09:20Z"
 ---
 ## What it is
 Live Japan seasonal travel — cherry blossom forecasts, autumn leaves, flower spots, fruit picking & festivals. 1,700+ GPS-tagged spots from Japan Meteorological Corporation. Updated daily.

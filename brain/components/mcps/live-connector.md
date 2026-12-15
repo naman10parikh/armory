@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-17T00:07:20Z"
+pushed_at: "2026-12-14T19:13:49Z"
 ---
 ## What it is
 A Cypher-style MCP server that enables AI agents to query and edit an Ableton Live Set via a property graph query language.

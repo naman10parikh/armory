@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 23
-pushed_at: "2026-12-08T19:11:27Z"
+pushed_at: "2026-12-14T21:35:58Z"
 ---
 ## What it is
 A coding agent-first CLI for interacting with LangSmith.

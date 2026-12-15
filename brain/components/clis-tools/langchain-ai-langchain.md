@@ -8,14 +8,14 @@ source_url: https://github.com/langchain-ai/langchain
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 150533
+stars: 150810
 eval_score: 1
 mentions: 40
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 25254
-pushed_at: "2026-12-08T19:24:14Z"
+forks: 25298
+pushed_at: "2026-12-15T00:01:25Z"
 ---
 ## What it is
 The agent engineering platform.

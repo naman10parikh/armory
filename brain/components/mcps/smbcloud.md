@@ -8,13 +8,13 @@ source_url: https://github.com/smbcloudXYZ/smbcloud-cli
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-12-08T15:28:34Z"
+pushed_at: "2026-12-14T21:33:35Z"
 ---
 ## What it is
 MCP interface for smbCloud

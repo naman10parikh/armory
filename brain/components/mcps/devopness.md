@@ -8,12 +8,12 @@ source_url: https://github.com/devopness/devopness
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 586
+stars: 588
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 183
-pushed_at: "2026-12-08T17:22:48Z"
+forks: 195
+pushed_at: "2026-12-14T18:23:36Z"
 ---
 ## What it is
 MCP server `Devopness`, catalogued on PulseMCP. Deploy applications and infrastructure to any cloud provider in minutes

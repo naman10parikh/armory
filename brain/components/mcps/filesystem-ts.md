@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-03T09:49:32Z"
+pushed_at: "2026-12-15T01:12:36Z"
 ---
 ## What it is
 Standalone TypeScript MCP server for filesystem operations with robust security, encoding support, and cross-platform path handling.

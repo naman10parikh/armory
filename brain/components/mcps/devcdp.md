@@ -8,13 +8,13 @@ source_url: https://github.com/Dayananda-D/Devcdp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T12:01:46Z"
+pushed_at: "2026-12-09T10:15:23Z"
 ---
 ## What it is
 Provides AI assistants with full browser DevTools access for debugging, including console, network, DOM, breakpoints, and step-through debugging, with a collaborative manual fallback when automation fails.

@@ -8,14 +8,14 @@ source_url: https://github.com/benchflow-ai/skillsbench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1959
+stars: 1967
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 388
-pushed_at: "2026-12-07T06:09:47Z"
+forks: 390
+pushed_at: "2026-12-09T10:31:05Z"
 ---
 ## What it is
 SkillsBench evaluates how well skills work and how effective agents are at using them.

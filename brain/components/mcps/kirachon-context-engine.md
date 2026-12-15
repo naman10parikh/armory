@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-07T15:08:02Z"
+pushed_at: "2026-12-14T05:25:47Z"
 ---
 ## What it is
 MCP server `Context Engine`, catalogued on PulseMCP. Provides semantic code search and context enhancement for local codebases using real-time file watching and background indexing to enable natural language queries for bug investigation, feature development, and code understanding.

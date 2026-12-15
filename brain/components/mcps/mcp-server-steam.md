@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-02-23T23:48:17Z"
+pushed_at: "2026-12-13T12:58:46Z"
 ---
 ## What it is
 Integrates with Steam Web API to enable querying user profiles, game libraries, store data, and community features like reviews and workshop items.

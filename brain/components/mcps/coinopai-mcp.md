@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-17T17:42:35Z"
+pushed_at: "2026-12-11T08:25:23Z"
 ---
 ## What it is
 Kronos crypto signals + trade decisions + 819 automation prompts. x402 micropayments, USDC/Base.

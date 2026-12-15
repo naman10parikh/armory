@@ -8,7 +8,7 @@ source_url: https://github.com/tarunlnmiit/autopilot-jobhunt
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 219
+stars: 221
 eval_score: null
 verified_at: 2026-05-27
 related: []

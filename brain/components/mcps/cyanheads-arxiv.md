@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/arxiv-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-03T16:53:46Z"
+pushed_at: "2026-12-12T18:29:40Z"
 ---
 ## What it is
 MCP server `arXiv by cyanheads`, catalogued on PulseMCP. Search arXiv papers, fetch metadata in batch, read full HTML content, and browse the category taxonomy.

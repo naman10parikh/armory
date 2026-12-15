@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T01:57:43Z"
+pushed_at: "2026-12-14T17:42:54Z"
 ---
 ## What it is
 Enables querying open data platforms like CKAN via natural language. Provides a configurable MCP server with plugins for different data sources.

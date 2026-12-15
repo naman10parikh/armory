@@ -8,11 +8,11 @@ source_url: https://github.com/lharries/whatsapp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7034
+stars: 7059
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1565
+forks: 1578
 pushed_at: "2025-07-13T17:22:00Z"
 ---
 ## What it is

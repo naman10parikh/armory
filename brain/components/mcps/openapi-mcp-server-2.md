@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-08-15T13:46:53Z"
+pushed_at: "2026-12-10T09:28:38Z"
 ---
 ## What it is
 远程MCP服务，通过Model Context Protocol为AI应用提供阿里云数万个OpenAPI的无缝集成，支持Terraform、多账号、自定义OAuth等能力。

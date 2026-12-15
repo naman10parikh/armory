@@ -8,12 +8,12 @@ source_url: https://github.com/Aevella/sky-pc-mcp-companion
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 191
+stars: 194
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 27
+forks: 28
 pushed_at: "2026-06-14T10:37:30Z"
 ---
 ## What it is

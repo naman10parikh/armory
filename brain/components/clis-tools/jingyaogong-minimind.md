@@ -8,14 +8,14 @@ source_url: https://github.com/jingyaogong/minimind
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 76087
+stars: 76979
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9954
-pushed_at: "2026-11-26T08:55:11Z"
+forks: 10038
+pushed_at: "2026-12-14T11:52:10Z"
 ---
 ## What it is
 🧠 Train a 64M-parameter LLM from scratch in just 2h!

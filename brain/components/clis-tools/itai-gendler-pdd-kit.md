@@ -15,7 +15,7 @@ verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 12
-pushed_at: "2026-12-08T12:11:19Z"
+pushed_at: "2026-12-15T01:45:37Z"
 ---
 ## What it is
 Product-Driven Development for coding agents

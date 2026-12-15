@@ -8,7 +8,7 @@ source_url: https://github.com/cyberagiinc/devdocs
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2110
+stars: 2111
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

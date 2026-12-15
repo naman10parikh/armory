@@ -8,11 +8,11 @@ source_url: https://github.com/icloudza/algokiller-plugin
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 81
+stars: 80
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
+forks: 25
 pushed_at: "2026-05-14T06:56:12Z"
 ---
 ## What it is

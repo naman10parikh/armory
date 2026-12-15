@@ -8,14 +8,14 @@ source_url: https://github.com/nidhinjs/prompt-master
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16731
+stars: 16912
 eval_score: null
 mentions: 5
 verified_at: 2026-09-07
 related: []
 tags: [sentinel-feed, skills]
-forks: 1917
-pushed_at: "2026-10-22T13:26:18Z"
+forks: 1932
+pushed_at: "2026-12-11T06:36:37Z"
 ---
 ## What it is
 A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention

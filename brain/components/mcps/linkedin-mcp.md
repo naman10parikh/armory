@@ -8,14 +8,14 @@ source_url: https://github.com/devag7/linkedin-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 mentions: null
 forks: 5
-pushed_at: "2026-12-07T05:29:20Z"
+pushed_at: "2026-12-14T15:41:58Z"
 ---
 ## What it is
 Enables AI assistants to access and interact with LinkedIn data—profiles, messaging, jobs, companies, and more—via MCP, with remote or local deployment.

@@ -8,12 +8,12 @@ source_url: https://github.com/hyperbrowserai/mcp
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 793
+stars: 792
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, hyperbrowser]
-forks: 76
+forks: 77
 pushed_at: "2025-11-20T01:32:08Z"
 ---
 ## What it is

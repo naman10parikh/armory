@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 34
 forks: 9
-pushed_at: "2026-12-08T19:27:25Z"
+pushed_at: "2026-12-15T02:42:12Z"
 ---
 ## What it is
 MCP server that blocks AI coding agents from repeating mistakes — turns thumbs-up/down feedback into enforced pre-action gates via PreToolUse hooks. Install: `npx thumbgate`.

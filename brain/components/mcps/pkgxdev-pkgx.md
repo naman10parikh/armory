@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-02-25T18:55:28Z"
+pushed_at: "2026-12-14T21:13:21Z"
 ---
 ## What it is
 MCP server `pkgx`, catalogued on PulseMCP. Provides secure access to thousands of open-source command-line tools through pkgx, executing commands in a sandboxed environment that prevents unauthorized filesystem modifications.

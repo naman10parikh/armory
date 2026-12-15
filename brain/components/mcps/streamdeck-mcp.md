@@ -8,13 +8,13 @@ source_url: https://github.com/verygoodplugins/streamdeck-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 55
+stars: 57
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-12-08T00:23:24Z"
+pushed_at: "2026-12-14T10:05:10Z"
 ---
 ## What it is
 Enables AI to generate fully authored Elgato Stream Deck profiles with buttons, icons, colors, dials, and shell scripts from natural language prompts.

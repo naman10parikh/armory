@@ -8,13 +8,13 @@ source_url: https://github.com/Tampermonkey/tampermonkey-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 72
+stars: 77
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-10-08T19:17:32Z"
+pushed_at: "2026-12-12T12:17:52Z"
 ---
 ## What it is
 MCP server that enables AI assistants to manage Tampermonkey userscripts via the Tampermonkey Editors browser extension, including listing, reading, creating, updating, and deleting scripts.

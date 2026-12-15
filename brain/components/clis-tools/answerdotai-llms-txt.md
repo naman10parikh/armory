@@ -8,13 +8,13 @@ source_url: https://github.com/AnswerDotAI/llms-txt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2725
+stars: 2736
 eval_score: 1
 mentions: 3
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 192
+forks: 198
 pushed_at: "2026-12-03T19:59:07Z"
 ---
 ## What it is

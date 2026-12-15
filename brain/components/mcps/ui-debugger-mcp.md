@@ -8,13 +8,13 @@ source_url: https://github.com/developerz-ai/ui-debugger-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T18:13:44Z"
+pushed_at: "2026-12-14T23:40:34Z"
 ---
 ## What it is
 Enables AI agents to autonomously debug UIs by delegating high-level stories to a small agent that drives browsers or desktop apps and reports structured pass/fail findings with evidence.

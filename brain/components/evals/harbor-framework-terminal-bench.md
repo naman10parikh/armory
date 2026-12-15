@@ -8,14 +8,14 @@ source_url: https://github.com/harbor-framework/terminal-bench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1211
+stars: 1256
 eval_score: null
 mentions: 13
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 689
-pushed_at: "2026-12-08T01:28:04Z"
+forks: 709
+pushed_at: "2026-12-15T02:19:38Z"
 ---
 ## What it is
 Measuring and evolving with the frontier of agent work

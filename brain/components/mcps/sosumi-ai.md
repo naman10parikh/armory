@@ -8,13 +8,13 @@ source_url: https://github.com/NSHipster/sosumi.ai
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 503
+stars: 506
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 25
-pushed_at: "2026-12-05T13:35:24Z"
+pushed_at: "2026-12-14T19:08:12Z"
 ---
 ## What it is
 Converts Apple Developer documentation, HIG, WWDC transcripts, and external Swift-DocC pages into Markdown for AI consumption via MCP tools and HTTP API.

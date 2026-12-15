@@ -8,12 +8,12 @@ source_url: https://github.com/pinecone-io/pinecone-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 72
+stars: 73
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-12-07T22:22:49Z"
+pushed_at: "2026-12-11T14:02:40Z"
 ---
 ## What it is
 MCP server `Pinecone Developer (Vector Database)`, catalogued on PulseMCP. Develop with Pinecone, the vector database built for knowledgeable AI.

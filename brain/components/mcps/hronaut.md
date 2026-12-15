@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-30T04:22:49Z"
+pushed_at: "2026-12-14T19:44:03Z"
 ---
 ## What it is
 Enables AI agents to control a persistent local browser with live tabs, navigation, interaction, inspection, and state management through MCP.

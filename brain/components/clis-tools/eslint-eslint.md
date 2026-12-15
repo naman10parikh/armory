@@ -8,14 +8,14 @@ source_url: https://github.com/eslint/eslint
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27709
+stars: 27715
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5229
-pushed_at: "2026-12-08T15:28:39Z"
+forks: 5217
+pushed_at: "2026-12-14T22:07:16Z"
 ---
 ## What it is
 Find and fix problems in your JavaScript code.

@@ -8,13 +8,13 @@ source_url: https://github.com/Zackriya-Solutions/meetily
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 33362
+stars: 33501
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3736
+forks: 3741
 pushed_at: "2026-12-08T09:38:20Z"
 ---
 ## What it is

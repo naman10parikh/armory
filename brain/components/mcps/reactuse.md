@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 144
-pushed_at: "2026-12-04T02:31:38Z"
+forks: 145
+pushed_at: "2026-12-14T01:12:52Z"
 ---
 ## What it is
 MCP server for the ReactUse library. Exposes 110+ React Hook signatures, examples, and API metadata so AI coding assistants can discover and use any hook from @reactuses/core directly.

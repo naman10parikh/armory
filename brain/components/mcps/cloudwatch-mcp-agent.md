@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-13T08:32:28Z"
+pushed_at: "2026-12-10T14:19:08Z"
 ---
 ## What it is
 Enables natural language queries for AWS CloudWatch logs, metrics, and alarms via an LLM agent with MCP tools.

@@ -8,13 +8,13 @@ source_url: https://github.com/OSU-NLP-Group/Online-Mind2Web
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 220
+stars: 222
 eval_score: null
 mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 16
+forks: 17
 pushed_at: "2026-11-04T19:53:43Z"
 ---
 ## What it is

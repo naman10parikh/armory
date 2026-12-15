@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T08:33:16Z"
+pushed_at: "2026-12-15T02:49:57Z"
 ---
 ## What it is
 MCP server `MDShare`, catalogued on PulseMCP. Free markdown sharing service for uploading content, generating shareable links, and collaborating without login.

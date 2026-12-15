@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-30T03:34:55Z"
+pushed_at: "2026-12-13T00:59:47Z"
 ---
 ## What it is
 MCP server `Da24 Moving Service`, catalogued on PulseMCP. Calculates Korean moving estimates and submits inquiries through the Da24/WeMatch relocation platform.

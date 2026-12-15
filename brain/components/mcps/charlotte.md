@@ -8,13 +8,13 @@ source_url: https://github.com/TickTockBent/charlotte
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 184
+stars: 185
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 24
-pushed_at: "2026-12-03T02:18:53Z"
+pushed_at: "2026-12-14T23:18:46Z"
 ---
 ## What it is
 A token-efficient MCP server that gives AI agents structured access to the web, returning compact page summaries and targeted queries instead of full accessibility dumps.

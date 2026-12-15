@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 18
-pushed_at: "2026-06-12T17:52:08Z"
+pushed_at: "2026-12-08T21:11:17Z"
 ---
 ## What it is
 Semantic search with 98% token reduction for AI assistants.

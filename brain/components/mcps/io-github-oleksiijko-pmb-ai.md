@@ -8,12 +8,12 @@ source_url: https://github.com/oleksiijko/pmb
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 298
+stars: 299
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 34
+forks: 35
 pushed_at: "2026-11-11T22:28:58Z"
 ---
 ## What it is

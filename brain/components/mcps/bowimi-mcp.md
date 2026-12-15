@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-05T08:09:27Z"
+pushed_at: "2026-12-14T22:06:12Z"
 ---
 ## What it is
 MCP server for Bowimi field sales CRM, enabling Claude to query routes, locations, contacts, orders, and products.

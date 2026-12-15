@@ -12,8 +12,8 @@ stars: 425
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 193
-pushed_at: "2026-12-06T08:22:02Z"
+forks: 192
+pushed_at: "2026-12-13T08:22:14Z"
 ---
 ## What it is
 MCP server `Odoo ERP`, catalogued on PulseMCP. Connects to Odoo ERP systems via XML-RPC to enable searching, reading, creating, updating, and deleting business records with smart field optimization and comprehensive access controls for business process automation and data analysis workflows.

@@ -8,14 +8,14 @@ source_url: https://github.com/zilliztech/memsearch
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3018
+stars: 3054
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 302
-pushed_at: "2026-12-07T12:17:17Z"
+forks: 311
+pushed_at: "2026-12-11T11:07:54Z"
 ---
 ## What it is
 Use when several coding agents should share one memory store instead of each keeping its own notes.

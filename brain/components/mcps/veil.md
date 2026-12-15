@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T18:31:11Z"
+pushed_at: "2026-12-13T03:21:50Z"
 ---
 ## What it is
 An MCP server that lets an AI agent orchestrate credential placement without ever seeing the secret value, while a human-controlled interface independently authorizes the destination.

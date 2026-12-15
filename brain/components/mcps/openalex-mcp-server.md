@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
 forks: 8
-pushed_at: "2026-12-06T06:20:00Z"
+pushed_at: "2026-12-13T18:41:45Z"
 ---
 ## What it is
 Access the OpenAlex academic research catalog - 270M+ publications through MCP.

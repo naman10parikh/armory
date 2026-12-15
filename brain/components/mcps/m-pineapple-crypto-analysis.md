@@ -8,12 +8,12 @@ source_url: https://github.com/m-pineapple/cryptoanalysismcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 27
+stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-06T08:30:15Z"
+pushed_at: "2026-12-12T10:09:03Z"
 ---
 ## What it is
 MCP server `CryptoAnalysis (CoinPaprika)`, catalogued on PulseMCP. Integrates with CoinPaprika API to provide real-time cryptocurrency price data, historical OHLCV analysis, technical indicators (RSI, MACD, Bollinger Bands), chart pattern recognition, and trading signal generation with risk assessment for automated trading workflows and portfolio management.

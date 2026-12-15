@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-11-28T18:25:12Z"
+pushed_at: "2026-12-15T01:25:00Z"
 ---
 ## What it is
 MCP server `Agent Passport`, catalogued on PulseMCP. Ed25519 identity, delegation, governance, and commerce infrastructure for autonomous agents.
