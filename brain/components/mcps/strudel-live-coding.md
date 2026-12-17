@@ -8,7 +8,7 @@ source_url: https://github.com/williamzujkowski/live-coding-music-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 254
+stars: 256
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

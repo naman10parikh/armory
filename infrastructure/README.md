@@ -1,6 +1,6 @@
 # infrastructure/: 53 components (catalog view)
 
-**Last updated:** 2026-12-15T03:18:31.805Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-17T14:04:05.303Z (UTC), when `catalog.json` was last generated.
 
 Each `<slug>.md` is a slim install card generated from `brain/components/infrastructure/`.
 

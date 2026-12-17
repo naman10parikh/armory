@@ -8,11 +8,11 @@ source_url: https://github.com/21st-dev/magic-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6941
+stars: 7092
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 593
+forks: 612
 pushed_at: "2026-12-09T21:09:03Z"
 ---
 ## What it is

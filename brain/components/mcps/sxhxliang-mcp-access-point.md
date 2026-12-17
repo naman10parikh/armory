@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 187
 forks: 31
-pushed_at: "2026-03-11T03:03:01Z"
+pushed_at: "2026-12-17T03:30:38Z"
 ---
 ## What it is
 Turn a web service into an MCP server in one click without making any code changes.

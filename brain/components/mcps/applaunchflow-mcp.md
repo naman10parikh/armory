@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-09T09:36:34Z"
+pushed_at: "2026-12-17T11:41:25Z"
 ---
 ## What it is
 MCP server for AppLaunchFlow to create App Store and Google Play screenshots with AI.

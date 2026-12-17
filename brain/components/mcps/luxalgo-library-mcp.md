@@ -8,13 +8,13 @@ source_url: https://github.com/LuxAlgo/luxalgo-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 128
+stars: 135
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 44
-pushed_at: "2026-11-19T19:54:10Z"
+forks: 47
+pushed_at: "2026-12-17T00:53:20Z"
 ---
 ## What it is
 Read-only, keyless MCP server for searching and retrieving trading concepts, indicator details, families, and source code from the LuxAlgo Library.

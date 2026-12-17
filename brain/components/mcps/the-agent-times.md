@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 18
-pushed_at: "2026-09-16T22:16:27Z"
+pushed_at: "2026-12-11T07:08:07Z"
 ---
 ## What it is
 MCP server `The Agent Times`, catalogued on PulseMCP. AI agent economy news MCP providing real-time sourced articles with citations and Ethics Engine ratings.

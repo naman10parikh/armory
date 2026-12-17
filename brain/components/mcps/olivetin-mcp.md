@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-06T17:12:32Z"
+pushed_at: "2026-12-13T13:52:16Z"
 ---
 ## What it is
 A hardened MCP server that exposes OliveTin actions as tools with built-in human-in-the-loop approval for destructive operations.

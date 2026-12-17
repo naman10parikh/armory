@@ -8,12 +8,12 @@ source_url: https://github.com/vmoranv/jshookmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2154
+stars: 2172
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 468
-pushed_at: "2026-12-10T02:53:10Z"
+forks: 472
+pushed_at: "2026-12-17T13:57:10Z"
 ---
 ## What it is
 MCP server `JSHook`, catalogued on PulseMCP. JavaScript analysis, security auditing, browser automation, and hook injection via MCP.

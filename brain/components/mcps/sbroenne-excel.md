@@ -8,12 +8,12 @@ source_url: https://github.com/sbroenne/mcp-server-excel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 989
+stars: 995
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 125
-pushed_at: "2026-12-10T16:48:53Z"
+forks: 127
+pushed_at: "2026-12-17T08:23:46Z"
 ---
 ## What it is
 MCP server `Excel`, catalogued on PulseMCP. Automates Microsoft Excel through Windows COM with comprehensive operations for Power Query, DAX, PivotTables, and VBA

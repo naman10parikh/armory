@@ -13,7 +13,7 @@ related: [agnix, auto-claude]
 tags: [claude-code, tooling]
 stars: 144
 forks: 12
-pushed_at: "2026-11-23T18:54:34Z"
+pushed_at: "2026-12-14T18:53:52Z"
 ---
 ## What it is
 claudectx lets you switch your entire Claude Code configuration with a single command.

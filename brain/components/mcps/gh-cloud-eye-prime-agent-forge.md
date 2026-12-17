@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-04T06:57:14Z"
+pushed_at: "2026-12-16T05:26:06Z"
 ---
 ## What it is
 MCP server `Agent Forge`, catalogued on PulseMCP. Dispatch AI coding agents including Claude Code, GitHub Copilot, and OpenCode as tools within any MCP-compatible client.

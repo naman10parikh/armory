@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T23:07:24Z"
+pushed_at: "2026-12-16T07:56:22Z"
 ---
 ## What it is
 Exposes GoProfiles as tools for AI assistants, allowing users to interact with GoProfiles via natural language.

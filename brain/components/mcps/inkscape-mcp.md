@@ -8,13 +8,13 @@ source_url: https://github.com/sandraschi/inkscape-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 114
+stars: 117
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
-pushed_at: "2026-12-08T09:14:01Z"
+forks: 24
+pushed_at: "2026-12-17T03:27:07Z"
 ---
 ## What it is
 Enables AI agents to control Inkscape for vector graphics editing via MCP tools.

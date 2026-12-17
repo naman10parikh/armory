@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-24T13:41:00Z"
+pushed_at: "2026-12-11T10:13:01Z"
 ---
 ## What it is
 MCP server for Word document (.docx) creation and manipulation — the production-grade document automation tool for AI agents.

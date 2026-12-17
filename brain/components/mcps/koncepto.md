@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-10T03:48:10Z"
+pushed_at: "2026-12-13T02:47:32Z"
 ---
 ## What it is
 Semantic concept graph MCP server for codebases — what your code means, not just what it does.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-28T18:47:59Z"
+pushed_at: "2026-12-13T13:44:02Z"
 ---
 ## What it is
 MCP server `CheerLights`, catalogued on PulseMCP. Connects Claude to the CheerLights IoT ecosystem, enabling retrieval of current colors and history from the global light synchronization project through the ThingSpeak API.

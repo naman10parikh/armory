@@ -8,11 +8,11 @@ source_url: https://github.com/greatscottymac/context-portal
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 767
+stars: 766
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 77
+forks: 76
 pushed_at: "2026-01-27T00:06:16Z"
 ---
 ## What it is

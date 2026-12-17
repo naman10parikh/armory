@@ -8,11 +8,11 @@ source_url: https://github.com/ankimcp/anki-mcp-server-addon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 118
+stars: 119
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
+forks: 15
 pushed_at: "2026-12-10T09:36:58Z"
 ---
 ## What it is

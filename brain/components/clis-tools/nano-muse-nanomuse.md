@@ -8,14 +8,14 @@ source_url: https://github.com/nano-muse/nanoMuse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4393
+stars: 4624
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 552
-pushed_at: "2026-12-10T16:53:00Z"
+forks: 585
+pushed_at: "2026-12-15T08:34:04Z"
 ---
 ## What it is
 nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.

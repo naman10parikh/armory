@@ -8,14 +8,14 @@ source_url: https://github.com/jamiepine/voicebox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 62528
+stars: 63068
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7958
-pushed_at: "2026-12-10T22:59:21Z"
+forks: 8022
+pushed_at: "2026-12-16T05:30:15Z"
 ---
 ## What it is
 The open-source AI voice studio. Clone, dictate, create.

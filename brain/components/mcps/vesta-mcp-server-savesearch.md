@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-09T18:09:36Z"
+pushed_at: "2026-12-11T11:52:07Z"
 ---
 ## What it is
 MCP tool server for MLS saved searches that enables listing, proposing, saving, updating, and deleting a user's saved property searches.

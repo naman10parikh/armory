@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-05T18:07:51Z"
+pushed_at: "2026-12-16T05:42:10Z"
 ---
 ## What it is
 Manage Resy reservations via natural language: search restaurants, book tables, and manage reservations, favorites, and Priority Notify.

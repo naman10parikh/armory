@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-25T10:15:13Z"
+pushed_at: "2026-12-15T10:44:43Z"
 ---
 ## What it is
 Lets any MCP-capable coding agent drive your real, logged-in Chrome through a local MCP server and MV3 extension.

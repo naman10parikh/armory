@@ -8,13 +8,13 @@ source_url: https://github.com/tigergraph/tigergraph-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-12-07T22:48:04Z"
+forks: 10
+pushed_at: "2026-12-11T18:43:53Z"
 ---
 ## What it is
 Model Context Protocol (MCP) server for TigerGraph that lets AI agents interact with TigerGraph through the MCP standard using pyTigerGraph's async APIs.

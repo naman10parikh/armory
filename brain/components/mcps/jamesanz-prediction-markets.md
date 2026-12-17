@@ -8,11 +8,11 @@ source_url: https://github.com/jamesanz/prediction-market-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39
+stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 14
 pushed_at: "2026-10-15T22:49:44Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/heygen-com/hyperframes
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 98382
+stars: 109425
 eval_score: 1
 mentions: 3
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9422
-pushed_at: "2026-12-10T23:43:10Z"
+forks: 10191
+pushed_at: "2026-12-17T13:57:13Z"
 ---
 ## What it is
 Write HTML. Render video. Built for agents.

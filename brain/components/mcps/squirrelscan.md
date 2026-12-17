@@ -8,13 +8,13 @@ source_url: https://github.com/squirrelscan/squirrelscan
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 345
+stars: 350
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 42
-pushed_at: "2026-12-10T23:45:32Z"
+forks: 44
+pushed_at: "2026-12-16T21:00:18Z"
 ---
 ## What it is
 MCP server for website QA auditing, covering SEO, performance, security, accessibility, and agent experience with 260+ rules and AI-optimized output for coding agents.

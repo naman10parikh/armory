@@ -8,13 +8,13 @@ source_url: https://github.com/catancs/dothub
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-08T07:35:43Z"
+pushed_at: "2026-12-13T21:45:51Z"
 ---
 ## What it is
 Publish your Claude Code setup, browse a public feed, and pull setups in. Remote MCP server + web feed in one FastAPI app.

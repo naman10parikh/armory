@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-12-09T19:17:10Z"
+forks: 8
+pushed_at: "2026-12-17T12:54:34Z"
 ---
 ## What it is
 Provides AI assistants with up-to-date legal documents from official sources, enabling accurate legal information retrieval and analysis.

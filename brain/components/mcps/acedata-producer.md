@@ -8,12 +8,12 @@ source_url: https://github.com/acedatacloud/producermcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-12-06T17:14:03Z"
+forks: 1
+pushed_at: "2026-12-15T04:21:16Z"
 ---
 ## What it is
 MCP server `AceDataCloud Producer`, catalogued on PulseMCP. AI music generation through the Producer/Riffusion model on the AceDataCloud platform.

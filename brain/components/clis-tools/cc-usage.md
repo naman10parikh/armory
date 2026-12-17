@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 19823
-forks: 971
-pushed_at: "2026-12-10T23:01:48Z"
+stars: 19932
+forks: 977
+pushed_at: "2026-12-17T12:26:47Z"
 ---
 ## What it is
 A CLI tool that reads local Claude Code logs and reports usage: cost, token consumption and more, in a dashboard.

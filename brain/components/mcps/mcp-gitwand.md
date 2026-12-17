@@ -8,13 +8,13 @@ source_url: https://github.com/devlint/GitWand
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 201
+stars: 206
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 13
-pushed_at: "2026-12-10T17:39:55Z"
+pushed_at: "2026-12-16T15:59:36Z"
 ---
 ## What it is
 an MCP server that auto-resolves Git merge conflicts so agents only touch the complex hunks — deterministic pattern engine with confidence scores and a full decision trace, plus merge/rebase preview and hunk-level resolution tools

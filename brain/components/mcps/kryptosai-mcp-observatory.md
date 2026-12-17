@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 114
-forks: 16
-pushed_at: "2026-12-08T10:05:20Z"
+stars: 113
+forks: 15
+pushed_at: "2026-12-17T00:05:38Z"
 ---
 ## What it is
 Regression testing for MCP servers. Auto-discovers servers from Claude configs, checks capabilities, invokes tools, detects schema drift between versions, and recommends new servers based on your environment. Works as both a CLI and an MCP server.

@@ -8,11 +8,11 @@ source_url: https://github.com/wjc9011/comsol_multiphysics_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1073
+stars: 1092
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 97
+forks: 98
 pushed_at: "2026-12-07T04:56:56Z"
 ---
 ## What it is

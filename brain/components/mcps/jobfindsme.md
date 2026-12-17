@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-10-15T03:08:44Z"
+pushed_at: "2026-12-13T15:15:36Z"
 ---
 ## What it is
 Enables AI agents to discover, filter, and track job openings based on the user's local resume, without uploading data to the cloud.

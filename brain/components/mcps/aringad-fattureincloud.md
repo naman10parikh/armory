@@ -8,11 +8,11 @@ source_url: https://github.com/aringad/fattureincloud-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 26
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 16
 pushed_at: "2026-11-19T09:56:42Z"
 ---
 ## What it is

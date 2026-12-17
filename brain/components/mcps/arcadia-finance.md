@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-10T14:52:24Z"
+pushed_at: "2026-12-14T16:34:21Z"
 ---
 ## What it is
 MCP server `Arcadia Finance`, catalogued on PulseMCP. Manage concentrated liquidity on Uniswap and Aerodrome with rebalancing, compounding, and leverage.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-10T20:58:45Z"
+forks: 2
+pushed_at: "2026-12-12T18:11:30Z"
 ---
 ## What it is
 Enables managing Google Business Profiles through natural language: list locations, reply to reviews, create local posts, and fetch performance metrics.

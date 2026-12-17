@@ -8,12 +8,12 @@ source_url: https://github.com/EaseHee/rhino-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 3
 pushed_at: "2026-11-12T08:03:03Z"
 ---
 ## What it is

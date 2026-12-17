@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-03-14T17:54:44Z"
+pushed_at: "2026-12-11T12:07:23Z"
 ---
 ## What it is
 MCP server `Nextcloud`, catalogued on PulseMCP. Integrates with Nextcloud instances to provide file management, calendar scheduling, contact management, and unified search across Notes, Tables, and WebDAV operations with intelligent content indexing and caching.

@@ -8,13 +8,13 @@ source_url: https://github.com/jnslmk/kleinanzeigen-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-08T02:11:01Z"
+forks: 2
+pushed_at: "2026-12-15T05:11:26Z"
 ---
 ## What it is
 Search Kleinanzeigen.de, Germany's largest classifieds site, via MCP tools without API keys.

@@ -8,11 +8,11 @@ source_url: https://github.com/cryppadotta/scryfall-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 16
 pushed_at: "2025-02-12T19:10:38Z"
 ---
 ## What it is

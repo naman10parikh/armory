@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-26T05:39:50Z"
+pushed_at: "2026-12-14T05:34:17Z"
 ---
 ## What it is
 mozg turns documentation into knowledge brains your agent queries over MCP instead of loading whole files into context. What makes it different: every brain sits an exam. Its goal becomes ~30 control questions, re-sat after every ingest — so 'trained 92%' is measured, not claimed, and the failing qu

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-26T15:09:10Z"
+pushed_at: "2026-12-15T10:20:58Z"
 ---
 ## What it is
 A Cursor plugin MCP server that enables read-only SQL queries to an FE4 Oracle database, enforcing SELECT-only access and credential pinning.

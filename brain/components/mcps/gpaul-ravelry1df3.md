@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-04T02:44:58Z"
+pushed_at: "2026-12-11T02:43:44Z"
 ---
 ## What it is
 MCP server `Ravelry`, catalogued on PulseMCP. Connects to the Ravelry API for knitting and crochet pattern discovery, enabling users to search patterns and retrieve detailed information without leaving their conversation interface.

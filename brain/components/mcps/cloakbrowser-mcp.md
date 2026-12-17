@@ -8,12 +8,12 @@ source_url: https://github.com/swimmwatch/cloakbrowser-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 189
+stars: 192
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
+forks: 21
 pushed_at: "2026-12-03T23:59:44Z"
 ---
 ## What it is

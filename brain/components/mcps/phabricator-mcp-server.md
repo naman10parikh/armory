@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-11T09:55:47Z"
+pushed_at: "2026-12-16T11:41:59Z"
 ---
 ## What it is
 Enables interaction with Phabricator via MCP tools for task/revision management and RAG-based semantic search over indexed tasks and revisions.

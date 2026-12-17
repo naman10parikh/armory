@@ -8,7 +8,7 @@ source_url: https://github.com/google-research/camel-prompt-injection
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 447
+stars: 451
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10

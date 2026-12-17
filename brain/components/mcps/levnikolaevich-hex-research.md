@@ -8,12 +8,12 @@ source_url: https://github.com/levnikolaevich/claude-code-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 600
+stars: 601
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 90
-pushed_at: "2026-11-11T07:54:52Z"
+forks: 91
+pushed_at: "2026-12-12T12:50:18Z"
 ---
 ## What it is
 MCP server `Hex Research`, catalogued on PulseMCP. Research graph tools for hypotheses, goals, experiment runs, source quality audits, and generated maps.

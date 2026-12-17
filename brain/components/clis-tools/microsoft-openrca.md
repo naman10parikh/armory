@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/OpenRCA
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 463
+stars: 466
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 59
-pushed_at: "2026-12-06T13:59:53Z"
+forks: 61
+pushed_at: "2026-12-11T12:42:53Z"
 ---
 ## What it is
 [ICLR'25] OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?

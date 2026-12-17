@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-10T19:35:31Z"
+pushed_at: "2026-12-16T22:10:53Z"
 ---
 ## What it is
 MCP server `Cypress Cloud`, catalogued on PulseMCP. Access Cypress test results and accessibility reports directly in your AI workflow.

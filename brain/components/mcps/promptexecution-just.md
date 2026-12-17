@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-07-15T23:27:04Z"
+pushed_at: "2026-12-16T22:29:09Z"
 ---
 ## What it is
 MCP server `Just`, catalogued on PulseMCP. Execute Justfile recipes safely through curated command automation

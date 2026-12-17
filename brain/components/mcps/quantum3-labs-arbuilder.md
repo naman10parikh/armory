@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 24
 forks: 5
-pushed_at: "2026-05-08T16:58:03Z"
+pushed_at: "2026-12-14T05:09:06Z"
 ---
 ## What it is
 AI-powered code generator for the Arbitrum ecosystem. 19 MCP tools for Stylus smart contracts, SDK bridging, full-stack dApps, and Orbit chain deployment, backed by RAG-based retrieval over Arbitrum documentation.

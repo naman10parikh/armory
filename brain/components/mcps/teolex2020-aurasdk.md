@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 86
 forks: 8
-pushed_at: "2026-12-10T17:21:26Z"
+pushed_at: "2026-12-11T08:58:26Z"
 ---
 ## What it is
 Persistent cognitive memory for Claude Desktop. Sub-ms recall, offline, encrypted.

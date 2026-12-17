@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-02T18:11:33Z"
+pushed_at: "2026-12-16T15:07:24Z"
 ---
 ## What it is
 Remote MCP server providing read-only access to the Transparency Certificate directory, enabling search and retrieval of certified business records via natural language.

@@ -8,13 +8,13 @@ source_url: https://github.com/rollecode/cronometer-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-22T16:32:13Z"
+forks: 1
+pushed_at: "2026-12-15T08:09:32Z"
 ---
 ## What it is
 Enables reading and writing your Cronometer food diary from Claude.ai and Claude Code, including food entries, notes, biometrics, exercises, and fasts.

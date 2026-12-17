@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 25
-pushed_at: "2026-09-04T22:00:07Z"
+pushed_at: "2026-12-12T00:11:35Z"
 ---
 ## What it is
 MCP server `Cameo Systems Modeler`, catalogued on PulseMCP. Bridges AI assistants to CATIA Magic / Cameo Systems Modeler through an embedded JVM plugin, enabling full SysML v1 model creation, querying, and manipulation via 26 tools.

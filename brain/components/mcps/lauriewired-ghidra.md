@@ -8,11 +8,11 @@ source_url: https://github.com/lauriewired/ghidramcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12220
+stars: 12301
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1361
+forks: 1358
 pushed_at: "2026-10-10T20:08:37Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/hjsh200219/korea-public-data-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-02T09:16:06Z"
+pushed_at: "2026-12-16T02:19:10Z"
 ---
 ## What it is
 Integrates Korean public data sources including law, court cases, corporate disclosures, and public data portal, with comparative US and German case law support.

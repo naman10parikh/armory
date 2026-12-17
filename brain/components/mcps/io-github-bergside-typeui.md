@@ -8,12 +8,12 @@ source_url: https://github.com/bergside/typeui
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2302
+stars: 2321
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 160
+forks: 163
 pushed_at: "2026-10-22T22:20:37Z"
 ---
 ## What it is

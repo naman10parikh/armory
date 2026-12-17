@@ -8,13 +8,13 @@ source_url: https://github.com/ArtyMcLabin/Gmail-MCP-Server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 258
+stars: 261
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 66
-pushed_at: "2026-11-01T18:10:02Z"
+forks: 67
+pushed_at: "2026-12-11T09:41:39Z"
 ---
 ## What it is
 Lean Gmail MCP server with auto authentication, attachments, thread operations, filter management, and configurable OAuth scopes. Actively maintained fork of GongRzhe/Gmail-MCP-Server.

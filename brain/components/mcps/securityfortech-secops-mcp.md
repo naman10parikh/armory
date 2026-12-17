@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
 stars: 220
-forks: 38
+forks: 39
 pushed_at: "2025-09-17T14:57:39Z"
 ---
 ## What it is

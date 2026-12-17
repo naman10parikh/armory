@@ -8,13 +8,13 @@ source_url: https://github.com/ckgerteis/ndl-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T04:42:09Z"
+pushed_at: "2026-12-17T10:35:28Z"
 ---
 ## What it is
 MCP server for searching the National Diet Library of Japan (NDL Search), enabling Japanese-script bibliographic and article searches with rate limiting and attribution.

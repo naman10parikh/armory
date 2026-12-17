@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-24T16:38:32Z"
+pushed_at: "2026-12-15T20:32:37Z"
 ---
 ## What it is
 Connects AI coding agents to Janus analytics, enabling querying of dashboards, events, funnels, and usage via natural language.

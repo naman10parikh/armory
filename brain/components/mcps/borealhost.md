@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-06T20:33:30Z"
+pushed_at: "2026-12-14T13:09:03Z"
 ---
 ## What it is
 MCP server `BorealHost`, catalogued on PulseMCP. Quebec-based agent-native web hosting for deploying sites, managing DNS, registering domains, and scaling infrastructure.

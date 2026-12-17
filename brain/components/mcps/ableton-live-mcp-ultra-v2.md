@@ -8,12 +8,12 @@ source_url: https://github.com/mlmil/Ableton-Live-MCP-ULTRA-v2
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 2
 pushed_at: "2026-07-07T07:37:02Z"
 ---
 ## What it is

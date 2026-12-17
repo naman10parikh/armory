@@ -8,14 +8,14 @@ source_url: https://github.com/blader/humanizer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 79217
+stars: 81717
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, skills]
-forks: 6266
-pushed_at: "2026-11-19T18:53:14Z"
+forks: 6495
+pushed_at: "2026-12-13T07:49:04Z"
 ---
 ## What it is
 Agent skill that removes signs of AI-generated writing from text

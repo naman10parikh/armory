@@ -8,12 +8,12 @@ source_url: https://github.com/abe238/hotinai
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-11-24T21:47:20Z"
 ---
 ## What it is

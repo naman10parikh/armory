@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-10T07:50:00Z"
+pushed_at: "2026-12-12T15:39:48Z"
 ---
 ## What it is
 MCP server `AutoResearch`, catalogued on PulseMCP. Structured experiment management implementing the autoresearch pattern with a composable technique catalog, experiment tracking, and SQLite-backed result persistence.

@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/clinicaltrialsgov-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 103
+stars: 104
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
 forks: 25
-pushed_at: "2026-12-03T13:59:56Z"
+pushed_at: "2026-12-16T12:06:51Z"
 ---
 ## What it is
 MCP server for the ClinicalTrials.gov v2 API. Search trials, retrieve study details and results, and match patients to eligible trials.

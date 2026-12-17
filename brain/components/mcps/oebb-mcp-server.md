@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-10T15:04:32Z"
+pushed_at: "2026-12-14T15:07:14Z"
 ---
 ## What it is
 MCP server for querying Austrian train data including stations, departures, connections, and service alerts via the OEBB API.

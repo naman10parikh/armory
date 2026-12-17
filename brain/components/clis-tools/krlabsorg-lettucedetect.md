@@ -15,7 +15,7 @@ verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 66
-pushed_at: "2026-12-09T09:36:31Z"
+pushed_at: "2026-12-17T13:57:17Z"
 ---
 ## What it is
 Span-level grounding verification for RAG, code, and tool-grounded AI outputs.

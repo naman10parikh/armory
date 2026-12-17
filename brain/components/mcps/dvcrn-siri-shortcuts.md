@@ -8,11 +8,11 @@ source_url: https://github.com/dvcrn/mcp-server-siri-shortcuts
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 197
+stars: 198
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
+forks: 19
 pushed_at: "2026-11-01T17:49:13Z"
 ---
 ## What it is

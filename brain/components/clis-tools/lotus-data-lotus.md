@@ -8,13 +8,13 @@ source_url: https://github.com/lotus-data/lotus
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1748
+stars: 1755
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 160
+forks: 161
 pushed_at: "2026-11-10T19:47:14Z"
 ---
 ## What it is

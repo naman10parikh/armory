@@ -8,13 +8,13 @@ source_url: https://github.com/leogallego/ansible-know-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-03T15:00:50Z"
+pushed_at: "2026-12-11T02:42:58Z"
 ---
 ## What it is
 Module discovery, documentation search, and skill generation for AI agents via the Model Context Protocol.

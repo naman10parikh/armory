@@ -8,7 +8,7 @@ source_url: https://github.com/apache/doris-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 361
+stars: 363
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

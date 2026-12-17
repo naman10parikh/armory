@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-10T03:39:11Z"
+pushed_at: "2026-12-16T10:09:17Z"
 ---
 ## What it is
 MCP server `DealFlowPro`, catalogued on PulseMCP. Multifamily real estate deal analysis: cap rate, DSCR, IRR, and max offer price calculations.

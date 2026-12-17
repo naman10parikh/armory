@@ -8,13 +8,13 @@ source_url: https://github.com/KeygraphHQ/shannon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 52892
+stars: 54699
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6249
+forks: 6433
 pushed_at: "2026-12-02T09:11:25Z"
 ---
 ## What it is

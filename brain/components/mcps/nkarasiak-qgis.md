@@ -8,12 +8,12 @@ source_url: https://github.com/nkarasiak/qgis-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 491
+stars: 507
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 97
-pushed_at: "2026-12-10T16:55:58Z"
+forks: 98
+pushed_at: "2026-12-16T07:17:09Z"
 ---
 ## What it is
 MCP server `QGIS`, catalogued on PulseMCP. Connects to QGIS for managing layers, editing features, running processing algorithms, rendering maps, and controlling projects through 50 specialized geospatial tools.

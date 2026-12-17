@@ -8,12 +8,12 @@ source_url: https://github.com/The-Pocket/PocketFlow
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11385
+stars: 11428
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, frameworks]
-forks: 1232
+forks: 1241
 pushed_at: "2026-07-26T16:13:20Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/vybenetwork/solana-mcp-vybe
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3445
+stars: 3555
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 101
-pushed_at: "2026-11-26T17:42:04Z"
+forks: 104
+pushed_at: "2026-12-17T09:52:04Z"
 ---
 ## What it is
 Enables browsing Solana schemas and making live Solana API calls through a public MCP server.

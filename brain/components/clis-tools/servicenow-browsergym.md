@@ -8,13 +8,13 @@ source_url: https://github.com/ServiceNow/BrowserGym
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1462
+stars: 1464
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 221
+forks: 228
 pushed_at: "2026-11-18T05:00:33Z"
 ---
 ## What it is

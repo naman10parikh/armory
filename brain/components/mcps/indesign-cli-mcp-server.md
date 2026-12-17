@@ -8,12 +8,12 @@ source_url: https://github.com/zhanglongxiao111/indesign-cli
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 66
+stars: 68
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
+forks: 11
 pushed_at: "2026-11-30T07:25:52Z"
 ---
 ## What it is

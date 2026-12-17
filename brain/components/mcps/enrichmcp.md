@@ -8,12 +8,12 @@ source_url: https://github.com/featureform/enrichmcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 644
+stars: 643
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 31
+forks: 30
 pushed_at: "2026-03-01T13:37:36Z"
 ---
 ## What it is

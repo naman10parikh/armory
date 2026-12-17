@@ -8,14 +8,14 @@ source_url: https://github.com/HKUDS/Vibe-Trading
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 39932
+stars: 40180
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6499
-pushed_at: "2026-12-10T10:58:55Z"
+forks: 6515
+pushed_at: "2026-12-17T11:19:29Z"
 ---
 ## What it is
 "Vibe-Trading: Your Personal Trading Agent"

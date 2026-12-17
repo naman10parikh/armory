@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-08T07:36:50Z"
+pushed_at: "2026-12-17T11:27:27Z"
 ---
 ## What it is
 Tracks uncertain values stated by the user and blocks model writes that embed unverified values until confirmed.

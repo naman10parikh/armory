@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T19:13:26Z"
+pushed_at: "2026-12-11T02:54:53Z"
 ---
 ## What it is
 Crawls and grades MCP servers deterministically, providing a registry, leaderboard, and API to query server grades and submit feedback.

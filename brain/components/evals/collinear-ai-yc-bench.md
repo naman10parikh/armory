@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
 forks: 18
-pushed_at: "2026-12-04T11:02:28Z"
+pushed_at: "2026-12-14T22:26:17Z"
 ---
 ## What it is
 Your Company Bench: Long-horizon coherence benchmark in simulated time to test AI agent abilities to manage resources and maximize returns as a tech startup founder

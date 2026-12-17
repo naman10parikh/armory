@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-25T18:53:31Z"
+pushed_at: "2026-12-14T18:33:08Z"
 ---
 ## What it is
 MCP server `DICOM Viewer`, catalogued on PulseMCP. Converts DICOM medical imaging files into PNG format and serves them through an interactive web-based viewer with navigation controls, zoom/pan functionality, and metadata display.

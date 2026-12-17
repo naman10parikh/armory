@@ -8,12 +8,12 @@ source_url: https://github.com/kagan-sh/kagan
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-12-10T23:46:46Z"
+forks: 3
+pushed_at: "2026-12-17T13:59:00Z"
 ---
 ## What it is
 MCP server `Kagan`, catalogued on PulseMCP. Terminal Kanban board that orchestrates autonomous and pair-mode coding agents across 14 supported providers.

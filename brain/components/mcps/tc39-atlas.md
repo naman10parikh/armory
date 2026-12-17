@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-10T08:48:27Z"
+pushed_at: "2026-12-17T01:21:46Z"
 ---
 ## What it is
 Provides TC39 proposal indexing and querying capabilities via MCP, including proposal details, changes, and daily synchronized data from the official TC39 dataset.

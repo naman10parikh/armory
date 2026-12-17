@@ -8,11 +8,11 @@ source_url: https://github.com/quarkusio/quarkus-agent-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 61
+stars: 62
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
+forks: 27
 pushed_at: "2026-12-08T05:21:35Z"
 ---
 ## What it is

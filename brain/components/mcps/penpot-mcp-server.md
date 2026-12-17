@@ -8,12 +8,12 @@ source_url: https://github.com/zcube/penpot-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
+forks: 9
 pushed_at: "2026-06-24T04:40:49Z"
 ---
 ## What it is

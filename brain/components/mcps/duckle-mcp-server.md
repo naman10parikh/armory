@@ -8,13 +8,13 @@ source_url: https://github.com/SouravRoy-ETL/duckle
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1580
+stars: 1613
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 124
-pushed_at: "2026-12-10T13:25:47Z"
+forks: 127
+pushed_at: "2026-12-15T12:59:44Z"
 ---
 ## What it is
 Duckle ships its own Model Context Protocol server, so Claude can browse the full component catalog and per-component property schemas, generate a pipeline straight into a working directory you choose, validate it (compile without running), run it headlessly, read existing pipelines and their run lo

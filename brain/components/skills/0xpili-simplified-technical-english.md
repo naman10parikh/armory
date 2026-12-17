@@ -8,13 +8,13 @@ source_url: https://github.com/0xpili/simplified-technical-english
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1042
+stars: 1050
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, skills]
-forks: 52
+forks: 54
 pushed_at: "2026-08-16T02:16:57Z"
 ---
 ## What it is

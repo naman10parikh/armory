@@ -8,12 +8,12 @@ source_url: https://github.com/yafeiaa/piskel-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 37
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-07-29T03:25:39Z"
+pushed_at: "2026-12-16T14:16:13Z"
 ---
 ## What it is
 MCP server `Piskel`, catalogued on PulseMCP. Pixel art editor providing 20+ tools for drawing, layers, frames, and exporting pixel art as PNG, GIF, or sprite sheets.

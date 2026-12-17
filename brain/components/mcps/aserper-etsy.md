@@ -8,11 +8,11 @@ source_url: https://github.com/aserper/etsy-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 17
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-12-09T17:10:32Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/manovagyanik1/clipy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 29
+stars: 479
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 40
+forks: 415
 pushed_at: "2026-12-09T09:30:36Z"
 ---
 ## What it is
