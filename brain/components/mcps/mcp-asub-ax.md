@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T22:01:42Z"
+pushed_at: "2026-11-09T13:33:26Z"
 ---
 ## What it is
 Enables querying statistical data from ÅSUB PxWeb. Supports navigating subject trees, retrieving table metadata, and querying tables with natural language.

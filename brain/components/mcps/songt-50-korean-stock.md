@@ -8,12 +8,12 @@ source_url: https://github.com/songt-50/korean-stock-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-03-08T23:59:36Z"
+pushed_at: "2026-11-08T05:21:52Z"
 ---
 ## What it is
 MCP server `Korean Stock Market Data`, catalogued on PulseMCP. Korean stock market data including prices, dividends, short selling, and financial disclosures via data.go.kr APIs.

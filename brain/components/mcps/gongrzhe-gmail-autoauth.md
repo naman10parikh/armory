@@ -8,11 +8,11 @@ source_url: https://github.com/gongrzhe/gmail-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1167
+stars: 1170
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 418
+forks: 424
 pushed_at: "2025-08-06T03:06:45Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T21:31:28Z"
+pushed_at: "2026-11-09T13:29:09Z"
 ---
 ## What it is
 Enables searching and querying City of Harrisburg GIS open geospatial data (parcels, zoning, public works) via ArcGIS feature services using natural language.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-09-27T18:06:39Z"
+pushed_at: "2026-12-15T07:28:20Z"
 ---
 ## What it is
 MCP server `Caltrain`, catalogued on PulseMCP. Provides real-time Caltrain commuter rail information including schedules, station details, and trip planning for the San Francisco Bay Area

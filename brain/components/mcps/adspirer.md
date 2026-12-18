@@ -8,12 +8,12 @@ source_url: https://github.com/amekala/ads-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 98
+stars: 112
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
-pushed_at: "2026-10-08T16:34:40Z"
+forks: 25
+pushed_at: "2026-12-03T17:00:13Z"
 ---
 ## What it is
 MCP server `Adspirer`, catalogued on PulseMCP. Campaign planning, research, and cross-platform ad creation

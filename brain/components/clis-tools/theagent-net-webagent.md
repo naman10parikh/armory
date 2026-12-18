@@ -8,13 +8,13 @@ source_url: https://github.com/TheAgent-net/webagent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 491
+stars: 482
 eval_score: 1
 mentions: 1
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 16
+forks: 15
 pushed_at: "2026-10-08T00:18:51Z"
 ---
 ## What it is

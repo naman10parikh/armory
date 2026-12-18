@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-22T14:27:24Z"
+pushed_at: "2026-12-14T14:58:34Z"
 ---
 ## What it is
 MCP server for Open Bible Stories + Theological Formation (Five Movements) content, providing tools like fetch_obs_study_manual to retrieve study manuals, story details, and PDF resources for translation workflows.

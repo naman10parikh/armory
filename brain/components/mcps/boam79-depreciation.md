@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-04-19T01:55:11Z"
+pushed_at: "2026-12-02T23:41:13Z"
 ---
 ## What it is
 MCP server `Korean Tax Depreciation`, catalogued on PulseMCP. Fixed asset depreciation calculations based on South Korean corporate tax law standards.

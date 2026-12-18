@@ -8,13 +8,13 @@ source_url: https://github.com/cyberkaida/reverse-engineering-assistant
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 857
+stars: 1015
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 75
-pushed_at: "2026-10-07T10:36:08Z"
+forks: 105
+pushed_at: "2026-12-15T04:11:28Z"
 ---
 ## What it is
 A Ghidra MCP server that enables AI language models to interact with Ghidra for reverse engineering tasks, providing small, context-efficient tools to reduce hallucination and handle large binaries.

@@ -8,12 +8,12 @@ source_url: https://github.com/wimi321/windows-computer-use-skill
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-04-01T11:17:52Z"
 ---
 ## What it is

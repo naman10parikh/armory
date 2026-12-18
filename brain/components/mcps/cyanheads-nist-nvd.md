@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/nist-nvd-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-09T04:41:04Z"
+pushed_at: "2026-12-15T00:49:18Z"
 ---
 ## What it is
 MCP server `NIST NVD`, catalogued on PulseMCP. Search and audit NIST National Vulnerability Database CVEs by keyword, severity, CWE, CISA KEV status, and CPE.

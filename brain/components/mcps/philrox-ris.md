@@ -8,12 +8,12 @@ source_url: https://github.com/honeyfield-org/ris-mcp-ts
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 25
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-09-08T12:27:37Z"
+forks: 5
+pushed_at: "2026-12-17T14:23:21Z"
 ---
 ## What it is
 MCP server `Austrian Legal Information (RIS)`, catalogued on PulseMCP. Searches and retrieves Austrian federal laws, state laws, court decisions, law gazettes, and government bills from the official Rechtsinformationssystem (RIS) Open Government Data API.

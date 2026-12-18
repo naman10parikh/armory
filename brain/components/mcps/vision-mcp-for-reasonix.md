@@ -8,12 +8,12 @@ source_url: https://github.com/Dellety/vision-mcp-for-reasonix
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 1
 pushed_at: "2026-08-08T04:43:53Z"
 ---
 ## What it is

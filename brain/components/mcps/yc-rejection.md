@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T22:27:24Z"
+pushed_at: "2026-11-09T14:54:27Z"
 ---
 ## What it is
 Generates instant YC rejection for any startup idea with insincere encouragement.

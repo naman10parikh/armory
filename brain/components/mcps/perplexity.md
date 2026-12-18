@@ -8,13 +8,13 @@ source_url: https://github.com/perplexityai/modelcontextprotocol
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2554
+stars: 2700
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 381
-pushed_at: "2026-09-25T20:11:17Z"
+forks: 406
+pushed_at: "2026-12-12T23:15:55Z"
 ---
 ## What it is
 MCP server `Perplexity`, catalogued on PulseMCP. Connector for the Perplexity API, to enable web search without leaving the MCP ecosystem.

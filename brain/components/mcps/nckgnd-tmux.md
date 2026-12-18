@@ -8,11 +8,11 @@ source_url: https://github.com/nickgnd/tmux-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 303
+stars: 307
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 56
+forks: 59
 pushed_at: "2026-02-14T07:24:57Z"
 ---
 ## What it is

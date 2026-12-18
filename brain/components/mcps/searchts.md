@@ -8,13 +8,13 @@ source_url: https://github.com/capad-xyz/searchts
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-09T02:32:33Z"
+pushed_at: "2026-12-13T17:04:32Z"
 ---
 ## What it is
 Enables AI agents to read any URL by using an escalating open-source unlocker to bypass common bot walls, returning clean Markdown content.

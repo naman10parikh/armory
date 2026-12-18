@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-10-07T13:04:57Z"
+pushed_at: "2026-11-17T12:36:45Z"
 ---
 ## What it is
 MCP server `eSignatures`, catalogued on PulseMCP. Integrates with the eSignatures.com API to simplify contract and document management, enabling creation, querying, and handling of digital contracts and signatures.

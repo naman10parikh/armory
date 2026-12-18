@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T12:29:31Z"
+pushed_at: "2026-11-09T14:01:04Z"
 ---
 ## What it is
 Provides Finnish Meteorological Institute weather data including forecasts, observations, and warnings through the MCP protocol.

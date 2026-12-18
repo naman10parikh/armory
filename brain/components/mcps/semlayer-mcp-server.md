@@ -8,13 +8,13 @@ source_url: https://github.com/neocatalystlabs/semlayer
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T15:23:32Z"
+pushed_at: "2026-11-27T22:50:30Z"
 ---
 ## What it is
 Serves an automatically inferred semantic layer from your warehouse over MCP, enabling AI agents to query with correct business context, joins, and filters.

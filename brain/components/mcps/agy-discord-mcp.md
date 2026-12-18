@@ -8,13 +8,13 @@ source_url: https://github.com/Openclaw-Metis/agy-discord-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-11T04:17:35Z"
+pushed_at: "2026-11-14T06:45:47Z"
 ---
 ## What it is
 Bridges a Discord bot with the agy CLI, enabling inbound messages to be relayed to agy and allowing agy to interact with Discord through MCP tools, including sending messages and files.

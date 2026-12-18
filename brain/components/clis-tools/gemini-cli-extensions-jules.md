@@ -8,13 +8,13 @@ source_url: https://github.com/gemini-cli-extensions/jules
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 413
+stars: 422
 eval_score: null
 mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 50
+forks: 53
 pushed_at: "2026-06-17T08:45:02Z"
 ---
 ## What it is

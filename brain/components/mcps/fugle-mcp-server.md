@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-05-22T05:29:55Z"
+pushed_at: "2026-11-27T07:38:00Z"
 ---
 ## What it is
 A Fugle MCP server for stock market data and trading, supporting real-time quotes, historical data, and optional order execution.

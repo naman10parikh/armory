@@ -8,13 +8,13 @@ source_url: https://github.com/LeonardoRO/galaxus-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-28T12:15:32Z"
+pushed_at: "2026-10-30T20:15:57Z"
 ---
 ## What it is
 Enables AI assistants to search products and retrieve detailed information from Galaxus and Digitec, including prices, specifications, and price history.

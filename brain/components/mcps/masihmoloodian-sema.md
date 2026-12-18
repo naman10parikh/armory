@@ -8,12 +8,12 @@ source_url: https://github.com/masihmoloodian/sema
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-30T11:07:34Z"
+pushed_at: "2026-10-23T08:59:10Z"
 ---
 ## What it is
 MCP server `Sema`, catalogued on PulseMCP. Local semantic code indexer that enables Claude Code to search codebases instead of exploring them, reducing token consumption by up to 10x.

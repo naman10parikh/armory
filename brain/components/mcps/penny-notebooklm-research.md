@@ -8,12 +8,12 @@ source_url: https://github.com/pennydinh/penny-notebooklm-research
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 11
+forks: 12
 pushed_at: "2026-06-30T16:01:05Z"
 ---
 ## What it is

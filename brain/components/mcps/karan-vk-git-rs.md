@@ -8,11 +8,11 @@ source_url: https://github.com/karan-vk/mcp-server-git-rs
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-04-27T01:15:44Z"
 ---
 ## What it is

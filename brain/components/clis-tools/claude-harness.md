@@ -15,7 +15,7 @@ verified_at: 2026-05-26
 related: [karpathy-coding-discipline, skillsmith, harness-review, agent-file-format]
 tags: [harness, scaffold, bootstrap, claude-md, agent-native]
 forks: 0
-pushed_at: "2026-06-10T03:59:01Z"
+pushed_at: "2026-10-21T04:07:22Z"
 ---
 
 ## What it is

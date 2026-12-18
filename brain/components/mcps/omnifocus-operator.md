@@ -8,13 +8,13 @@ source_url: https://github.com/HelloThisIsFlo/omnifocus-operator
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-06-28T13:29:51Z"
+pushed_at: "2026-12-09T16:07:13Z"
 ---
 ## What it is
 A production-grade MCP server that exposes OmniFocus as structured task infrastructure for AI agents, enabling read, write, and filter operations on tasks and projects via natural language.

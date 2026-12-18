@@ -8,13 +8,13 @@ source_url: https://github.com/blackaxgit/agent-mcp-hub
 license: Mozilla Public License 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-02T18:14:40Z"
+pushed_at: "2026-12-16T02:41:46Z"
 ---
 ## What it is
 Bridges multiple CLI coding agents (Codex, Cursor, OpenCode, Claude, Antigravity) into any MCP client, enabling delegation of prompts, parallel execution, and code review workflows.

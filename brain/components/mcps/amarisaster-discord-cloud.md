@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-07-21T12:54:47Z"
+pushed_at: "2026-12-04T08:09:54Z"
 ---
 ## What it is
 MCP server `Discord Cloud`, catalogued on PulseMCP. Discord bot automation server deployed on Cloudflare Workers that provides complete Discord API access through 20+ tools for server management, messaging, reactions, channels, forums, threads, and webhooks with advanced features like custom avatar messaging and bulk operations.

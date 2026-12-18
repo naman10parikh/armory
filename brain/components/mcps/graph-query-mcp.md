@@ -8,13 +8,13 @@ source_url: https://github.com/adelaidasofia/graph-query-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-09T19:03:26Z"
+forks: 2
+pushed_at: "2026-11-17T21:54:52Z"
 ---
 ## What it is
 Enables fast, targeted queries against an Obsidian vault knowledge graph using tools like search, neighbor traversal, and pathfinding, without needing to load the full graph into LLM context.

@@ -8,11 +8,11 @@ source_url: https://github.com/leghis/smart-thinking
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 11
 pushed_at: "2026-09-20T19:13:56Z"
 ---
 ## What it is

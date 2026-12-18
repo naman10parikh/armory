@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 305
-forks: 43
-pushed_at: "2026-10-05T03:13:22Z"
+stars: 335
+forks: 50
+pushed_at: "2026-11-30T03:13:29Z"
 ---
 ## What it is
 Cognitive memory for AI agents with Hebbian learning, 3-tier architecture, and knowledge graphs. Single ~15MB binary, runs offline on edge devices.

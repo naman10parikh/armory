@@ -8,13 +8,13 @@ source_url: https://github.com/ashlesh-t/cognirepo
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-10-09T13:30:19Z"
+forks: 53
+pushed_at: "2026-12-18T06:27:04Z"
 ---
 ## What it is
 MCP server providing persistent memory and context for AI tools, including semantic memory, knowledge graph, and session history to avoid starting from scratch in every conversation.

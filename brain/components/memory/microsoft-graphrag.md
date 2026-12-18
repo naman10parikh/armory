@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/graphrag
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 36276
+stars: 37141
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 3840
-pushed_at: "2026-10-08T18:30:29Z"
+forks: 3949
+pushed_at: "2026-12-14T17:08:38Z"
 ---
 ## What it is
 A modular graph-based Retrieval-Augmented Generation (RAG) system

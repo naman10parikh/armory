@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T21:53:39Z"
+pushed_at: "2026-11-09T13:30:55Z"
 ---
 ## What it is
 Enables search and query of City of Peoria, Arizona open geospatial datasets (parcels, zoning, public works) via ArcGIS feature services, allowing AI agents to access GIS data through natural language.

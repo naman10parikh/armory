@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-06T04:05:36Z"
+pushed_at: "2026-10-29T15:30:37Z"
 ---
 ## What it is
 MCP server `Batch Review`, catalogued on PulseMCP. Enables collaborative code and markdown review between human reviewers and AI agents on shared codebases.

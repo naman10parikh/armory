@@ -8,14 +8,14 @@ source_url: https://github.com/plastic-labs/honcho
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7545
+stars: 8543
 eval_score: null
 mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, memory]
-forks: 930
-pushed_at: "2026-10-08T21:09:53Z"
+forks: 1026
+pushed_at: "2026-12-17T22:34:51Z"
 ---
 ## What it is
 Memory library for building stateful agents

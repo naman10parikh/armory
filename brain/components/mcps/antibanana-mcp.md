@@ -8,12 +8,12 @@ source_url: https://github.com/awei84/antibanana-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 41
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-06-09T02:28:00Z"
 ---
 ## What it is

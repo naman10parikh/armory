@@ -8,12 +8,12 @@ source_url: https://github.com/adancurusul/embedded-debugger-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 202
+stars: 231
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 30
-pushed_at: "2026-07-16T12:50:13Z"
+forks: 34
+pushed_at: "2026-12-08T06:11:58Z"
 ---
 ## What it is
 MCP server `Embedded Debugger (probe-rs)`, catalogued on PulseMCP. Provides hardware debugging capabilities for ARM Cortex-M and RISC-V microcontrollers through probe-rs integration, supporting popular debug probes like J-Link and ST-Link with session management, memory operations, breakpoint control, flash programming, and Real-Time Transfer communication for embedded firmware development.

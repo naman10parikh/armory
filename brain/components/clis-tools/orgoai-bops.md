@@ -8,14 +8,14 @@ source_url: https://github.com/OrgoAI/bops
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 246
+stars: 643
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 67
-pushed_at: "2026-10-10T19:34:15Z"
+forks: 285
+pushed_at: "2026-12-16T01:46:15Z"
 ---
 ## What it is
 Bops: a team of AI bots that run your business ops, each with its own computer, email and phone number. bops.bot

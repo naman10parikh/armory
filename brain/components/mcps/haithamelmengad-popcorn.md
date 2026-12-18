@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-02-05T12:49:19Z"
+pushed_at: "2026-11-23T06:12:45Z"
 ---
 ## What it is
 MCP server `Popcorn`, catalogued on PulseMCP. Extracts keyframes and generates transcripts from video files using FFmpeg and Whisper backends with intelligent preset configurations for different video types and analysis objectives.

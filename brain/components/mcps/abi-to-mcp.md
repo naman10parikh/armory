@@ -8,13 +8,13 @@ source_url: https://github.com/nirholas/UCAI
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 12
-pushed_at: "2026-09-15T08:00:25Z"
+forks: 11
+pushed_at: "2026-12-14T06:34:47Z"
 ---
 ## What it is
 Generates MCP servers from smart contract ABIs, enabling Claude to interact with any Ethereum contract via natural language commands.

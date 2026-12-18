@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-05T19:10:59Z"
+pushed_at: "2026-12-17T18:33:56Z"
 ---
 ## What it is
 MCP server for Ironscales — phishing incident management, email classification, and remediation

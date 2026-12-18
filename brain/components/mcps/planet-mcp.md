@@ -8,12 +8,12 @@ source_url: https://github.com/planetlabs/planet-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 2
 pushed_at: "2026-09-09T00:33:56Z"
 ---
 ## What it is

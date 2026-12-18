@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-30T14:07:11Z"
+pushed_at: "2026-12-10T09:03:13Z"
 ---
 ## What it is
 MCP server `Telldone`, catalogued on PulseMCP. Voice-first planning app with notes, tasks, events, and AI reports for iOS and Apple Watch.

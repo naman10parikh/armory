@@ -8,11 +8,11 @@ source_url: https://github.com/baranwang/mcp-trends-hub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 270
+stars: 273
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 38
+forks: 37
 pushed_at: "2026-01-31T04:13:24Z"
 ---
 ## What it is

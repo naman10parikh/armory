@@ -8,13 +8,13 @@ source_url: https://github.com/kh0pper/crow
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 29
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-10-09T12:55:00Z"
+forks: 9
+pushed_at: "2026-12-10T20:02:37Z"
 ---
 ## What it is
 AI-powered project management with persistent memory, encrypted P2P sharing, and 20+ integrations, enabling your AI assistant to manage projects, share memories, and collaborate securely across platforms.

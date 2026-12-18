@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T00:53:47Z"
+pushed_at: "2026-11-16T02:03:30Z"
 ---
 ## What it is
 MCP server `Accessibility AI`, catalogued on PulseMCP. AI-powered accessibility analysis and WCAG compliance checking tools.

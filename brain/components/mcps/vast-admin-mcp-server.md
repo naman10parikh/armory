@@ -8,13 +8,13 @@ source_url: https://github.com/vast-data/vast-admin-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-07T16:29:32Z"
+forks: 8
+pushed_at: "2026-11-29T16:15:14Z"
 ---
 ## What it is
 MCP server for VAST Data administration, enabling AI assistants to monitor, list, and manage VAST clusters.

@@ -8,11 +8,11 @@ source_url: https://github.com/lamaalrajih/kicad-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 524
+stars: 544
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 84
+forks: 87
 pushed_at: "2025-10-17T16:30:09Z"
 ---
 ## What it is

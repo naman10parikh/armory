@@ -8,12 +8,12 @@ source_url: https://github.com/anirbanbasu/frankfurtermcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-10-05T12:48:17Z"
+pushed_at: "2026-12-15T13:16:06Z"
 ---
 ## What it is
 MCP server `Frankfurter`, catalogued on PulseMCP. Integrates with the Frankfurter API to provide real-time currency exchange rates, historical rate data, and currency conversion capabilities for financial applications and currency analysis workflows.

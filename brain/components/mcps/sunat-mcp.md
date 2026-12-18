@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-28T17:39:14Z"
+pushed_at: "2026-10-28T16:09:04Z"
 ---
 ## What it is
 Local MCP server for validating and querying Peruvian RUCs using SUNAT's official reduced registry, stored locally to keep data private.

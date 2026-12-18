@@ -12,8 +12,8 @@ stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-09-07T22:44:00Z"
+forks: 5
+pushed_at: "2026-11-19T00:46:16Z"
 ---
 ## What it is
 MCP server `GuildBridge`, catalogued on PulseMCP. Remotely hosted Discord integration deployed on Cloudflare Workers providing authenticated access to Discord servers.

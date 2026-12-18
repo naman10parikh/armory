@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T18:07:13Z"
+pushed_at: "2026-12-16T15:12:46Z"
 ---
 ## What it is
 Enables querying Microsoft's Bing Copilot AI to retrieve structured answers, citations, and brand mention checks as JSON, designed for AEO/GEO monitoring.

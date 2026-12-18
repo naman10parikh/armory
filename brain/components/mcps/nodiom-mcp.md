@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-04T08:33:54Z"
+pushed_at: "2026-10-22T03:44:39Z"
 ---
 ## What it is
 Enables AI agents to read, write, append, and delete content in Markdown files using structural selectors, without regex or string hacking.

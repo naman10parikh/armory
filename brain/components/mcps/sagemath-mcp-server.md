@@ -8,13 +8,13 @@ source_url: https://github.com/XBP-Europe/sagemath-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-05T21:38:30Z"
+pushed_at: "2026-12-18T08:49:35Z"
 ---
 ## What it is
 A universal mathematics MCP server that gives LLM clients full access to SageMath for symbolic calculus, number theory, linear algebra, and more, with persistent state across tool calls.

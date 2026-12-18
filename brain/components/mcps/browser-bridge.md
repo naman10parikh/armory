@@ -8,13 +8,13 @@ source_url: https://github.com/jordandubu/browser-bridge
 license: ISC License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-17T22:40:22Z"
+forks: 2
+pushed_at: "2026-12-06T09:24:12Z"
 ---
 ## What it is
 Bridges opencode into Firefox, letting you read pages, run JavaScript, and audit for security flaws from the terminal.

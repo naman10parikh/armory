@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-02T04:36:08Z"
+pushed_at: "2026-10-21T07:49:47Z"
 ---
 ## What it is
 Enables AI agents to search, browse, and apply hundreds of tokenized design styles from Curio's library to slides, websites, and products.

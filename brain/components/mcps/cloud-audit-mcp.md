@@ -8,12 +8,12 @@ source_url: https://github.com/badchars/cloud-audit-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 5
 pushed_at: "2026-03-14T21:37:16Z"
 ---
 ## What it is

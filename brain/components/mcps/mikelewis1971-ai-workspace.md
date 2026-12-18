@@ -8,11 +8,11 @@ source_url: https://github.com/mikelewis1971/ai_workspace_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 4
 pushed_at: "2026-06-18T12:25:08Z"
 ---
 ## What it is

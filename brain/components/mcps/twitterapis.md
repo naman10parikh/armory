@@ -8,13 +8,13 @@ source_url: https://github.com/TwitterAPIs/twitterapis-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-03T20:11:47Z"
+forks: 3
+pushed_at: "2026-12-14T16:44:45Z"
 ---
 ## What it is
 MCP server for the Twitter/X read API, enabling search, user profiles, tweets, followers, and more via natural language.

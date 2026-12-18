@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T23:07:12Z"
+pushed_at: "2026-11-09T13:46:29Z"
 ---
 ## What it is
 DataCambridge MCP — Cambridge open data (data.cambridgema.gov, Socrata SODA API).

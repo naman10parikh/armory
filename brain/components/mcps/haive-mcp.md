@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T00:54:34Z"
+pushed_at: "2026-12-15T06:50:03Z"
 ---
 ## What it is
 Enforces team knowledge and workflow policies for AI coding agents by providing context, decisions, and gates before code changes are made.

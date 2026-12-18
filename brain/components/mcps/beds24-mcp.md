@@ -8,13 +8,13 @@ source_url: https://github.com/jverneuer/beds24-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-08T05:46:58Z"
+pushed_at: "2026-11-17T23:38:45Z"
 ---
 ## What it is
 MCP server for the Beds24 API, providing semantic search over documentation and schema validation for API payloads.

@@ -8,13 +8,13 @@ source_url: https://github.com/paulf280-ui/solana-safe-sniper-mcp-template
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-01T20:38:23Z"
+forks: 1
+pushed_at: "2026-12-08T20:30:28Z"
 ---
 ## What it is
 On-chain Solana token safety for trading agents — traces coordinated wallet funding, same-block Jito bundles, serial-rug deployers and live coordinated dumps into one Exit-Liquidity Risk verdict before a swap. Free tier, then $0.02 USDC/query via x402.

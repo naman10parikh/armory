@@ -8,13 +8,13 @@ source_url: https://github.com/major7apps/tiingo-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-04T22:01:15Z"
+forks: 2
+pushed_at: "2026-12-14T02:09:34Z"
 ---
 ## What it is
 An MCP server that wraps the Tiingo financial data API, enabling access to stocks, forex, crypto, news, fundamentals, and corporate actions through natural language.

@@ -8,13 +8,13 @@ source_url: https://github.com/icip-cas/LiveMCPBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 105
+stars: 106
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, mcps]
-forks: 18
+forks: 20
 pushed_at: "2025-12-18T12:22:37Z"
 ---
 ## What it is

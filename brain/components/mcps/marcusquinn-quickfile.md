@@ -8,12 +8,12 @@ source_url: https://github.com/marcusquinn/quickfile-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-10-08T12:37:03Z"
+forks: 5
+pushed_at: "2026-12-18T05:28:19Z"
 ---
 ## What it is
 MCP server `QuickFile`, catalogued on PulseMCP. Integrates with QuickFile UK accounting software to manage clients, invoices, estimates, suppliers, bank accounts, transactions, and generate comprehensive financial reports including P&L statements, balance sheets, VAT obligations, and ageing reports for complete UK business accounting automation.

@@ -8,11 +8,11 @@ source_url: https://github.com/milescool/rednote-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 8
 pushed_at: "2025-06-26T10:37:50Z"
 ---
 ## What it is

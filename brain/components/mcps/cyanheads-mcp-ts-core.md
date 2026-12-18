@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/mcp-ts-core
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 152
+stars: 154
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 31
-pushed_at: "2026-10-08T10:30:55Z"
+pushed_at: "2026-12-13T16:58:56Z"
 ---
 ## What it is
 A TypeScript framework for building MCP servers with declarative tool, resource, and prompt definitions, built-in auth, multi-backend storage, and observability.

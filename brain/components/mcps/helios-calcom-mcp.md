@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-16T12:39:56Z"
+pushed_at: "2026-10-28T20:49:43Z"
 ---
 ## What it is
 Secure MCP wrapper for Cal.com integration, exposing calendar booking tools to Hermes/Helios.

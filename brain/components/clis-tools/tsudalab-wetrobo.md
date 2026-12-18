@@ -8,14 +8,14 @@ source_url: https://github.com/tsudalab/WetRobo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-09-18T12:32:18Z"
+pushed_at: "2026-11-02T08:24:47Z"
 ---
 ## What it is
 WetRobo: cited by 1 practitioner note in the Sentinel brain.

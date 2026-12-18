@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-fmcsa
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T12:29:20Z"
+pushed_at: "2026-11-09T14:01:01Z"
 ---
 ## What it is
 Provides keyless access to US FMCSA motor-carrier registry data, enabling lookup of DOT/MC numbers, names, operating authority, and safety information.

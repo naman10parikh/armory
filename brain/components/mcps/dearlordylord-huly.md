@@ -8,12 +8,12 @@ source_url: https://github.com/dearlordylord/huly-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 58
+stars: 64
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-10-09T03:54:38Z"
+forks: 28
+pushed_at: "2026-12-12T13:42:12Z"
 ---
 ## What it is
 MCP server `Huly`, catalogued on PulseMCP. Connects to the Huly project management platform for task and issue tracking.

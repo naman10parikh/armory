@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-22T16:31:22Z"
+pushed_at: "2026-12-02T04:45:18Z"
 ---
 ## What it is
 An MCP server enabling video processing via natural language: transcription with Whisper, segment cutting with FFmpeg, and file management.

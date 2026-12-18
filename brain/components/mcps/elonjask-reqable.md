@@ -8,11 +8,11 @@ source_url: https://github.com/elonjask/reqable-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 240
+stars: 232
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
+forks: 19
 pushed_at: "2026-05-10T13:39:06Z"
 ---
 ## What it is

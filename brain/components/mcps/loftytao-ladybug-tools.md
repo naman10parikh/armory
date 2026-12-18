@@ -8,12 +8,12 @@ source_url: https://github.com/loftytao/ladybug-tools-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-24T10:04:47Z"
+pushed_at: "2026-12-01T09:32:55Z"
 ---
 ## What it is
 MCP server `Ladybug Tools`, catalogued on PulseMCP. Enables AI agents to access Ladybug Tools building simulation, energy analysis, and Radiance calculations without CAD software.

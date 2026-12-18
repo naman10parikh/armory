@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T21:57:19Z"
+pushed_at: "2026-11-09T13:31:58Z"
 ---
 ## What it is
 Enables search and query of City of Seattle GIS open geospatial datasets such as parcels, zoning, and public works via ArcGIS Feature Services.

@@ -8,13 +8,13 @@ source_url: https://github.com/alex-pradas/mcp-proton-email
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-07-22T10:28:01Z"
+forks: 2
+pushed_at: "2026-11-04T21:06:00Z"
 ---
 ## What it is
 A safe-by-default MCP server that gives Claude access to your Proton Mail through Proton Mail Bridge's localhost IMAP/SMTP. Sending requires human approval and destructive operations are limited.

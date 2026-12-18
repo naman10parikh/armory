@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-08-24T18:26:11Z"
+pushed_at: "2026-10-10T15:54:38Z"
 ---
 ## What it is
 MCP server `DERO Blockchain`, catalogued on PulseMCP. MCP interface for the DERO privacy blockchain — accounts, transactions, and smart contracts.

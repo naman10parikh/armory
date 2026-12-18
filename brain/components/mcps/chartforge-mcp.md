@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-16T04:08:39Z"
+pushed_at: "2026-11-24T04:03:17Z"
 ---
 ## What it is
 Generates publication-quality charts and diagrams from natural language descriptions directly within Claude.

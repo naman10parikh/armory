@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-14T13:29:52Z"
+pushed_at: "2026-12-16T11:46:52Z"
 ---
 ## What it is
 Find and vet paid x402 API services before an agent spends money on them, with live reliability scores and recency-weighted probing.

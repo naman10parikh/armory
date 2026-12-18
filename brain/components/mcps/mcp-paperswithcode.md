@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T20:56:45Z"
+pushed_at: "2026-11-09T14:31:20Z"
 ---
 ## What it is
 Papers With Code MCP — browse ML research papers and their code repositories.

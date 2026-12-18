@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T14:55:33Z"
+pushed_at: "2026-11-21T14:16:02Z"
 ---
 ## What it is
 MCP server for the Congress.gov API that tracks US federal legislative process, providing tools to search bills and get bill details.

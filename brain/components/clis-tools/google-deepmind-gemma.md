@@ -8,14 +8,14 @@ source_url: https://github.com/google-deepmind/gemma
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5781
+stars: 5949
 eval_score: 1
 mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1031
-pushed_at: "2026-10-06T09:16:03Z"
+forks: 1081
+pushed_at: "2026-12-18T09:45:36Z"
 ---
 ## What it is
 Gemma open-weight LLM library, from Google DeepMind

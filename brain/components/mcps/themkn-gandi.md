@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-28T04:13:44Z"
+pushed_at: "2026-12-17T03:37:26Z"
 ---
 ## What it is
 MCP server `Gandi LiveDNS`, catalogued on PulseMCP. MCP server for managing Gandi LiveDNS records with tools for domain listing, DNS record CRUD operations, and zone snapshots.

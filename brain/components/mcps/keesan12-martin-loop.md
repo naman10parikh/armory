@@ -8,12 +8,12 @@ source_url: https://github.com/keesan12/martin-loop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 409
+stars: 261
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 68
-pushed_at: "2026-10-08T13:31:26Z"
+forks: 28
+pushed_at: "2026-12-17T09:05:02Z"
 ---
 ## What it is
 MCP server `Martin Loop`, catalogued on PulseMCP. Governed MCP server with tool lifecycle management and permission controls for AI coding agents.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T12:29:19Z"
+pushed_at: "2026-10-24T16:26:12Z"
 ---
 ## What it is
 Enables managing support tickets from Claude, Cursor, and other AI tools, including listing, creating, updating, and replying to tickets.

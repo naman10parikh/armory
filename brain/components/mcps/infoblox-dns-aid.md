@@ -8,12 +8,12 @@ source_url: https://github.com/infobloxopen/dns-aid-core
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 70
+stars: 81
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 30
-pushed_at: "2026-09-24T04:14:27Z"
+forks: 34
+pushed_at: "2026-12-17T04:06:01Z"
 ---
 ## What it is
 MCP server `DNS AID`, catalogued on PulseMCP. Discover and publish AI agents via DNS using SVCB records per RFC 9460.

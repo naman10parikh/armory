@@ -8,7 +8,7 @@ source_url: https://github.com/sallu-786/Unitree_Go2_Web_Portal
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []

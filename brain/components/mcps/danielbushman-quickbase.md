@@ -8,11 +8,11 @@ source_url: https://github.com/danielbushman/mcp-quickbase
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2026-03-16T11:03:32Z"
 ---
 ## What it is

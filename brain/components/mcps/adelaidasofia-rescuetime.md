@@ -8,12 +8,12 @@ source_url: https://github.com/adelaidasofia/rescuetime-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-01T05:22:30Z"
+forks: 1
+pushed_at: "2026-12-17T16:55:18Z"
 ---
 ## What it is
 MCP server `RescueTime`, catalogued on PulseMCP. Query RescueTime productivity analytics — daily summaries, productivity scores, and time-usage reports.

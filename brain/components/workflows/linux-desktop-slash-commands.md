@@ -13,7 +13,7 @@ related: []
 tags: [claude-code, slash-commands]
 stars: 30
 forks: 6
-pushed_at: "2025-10-31T22:31:21Z"
+pushed_at: "2026-11-03T18:41:54Z"
 ---
 ## What it is
 A library of slash commands intended specifically to facilitate common and advanced operations on Linux desktop environments (although many would also be useful on Linux servers). Command groups include hardware benchmarking, filesystem organisation, and security posture validation.

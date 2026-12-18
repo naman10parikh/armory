@@ -8,7 +8,7 @@ source_url: https://github.com/kayba-ai/agentic-context-engine
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2589
+stars: 2623
 eval_score: null
 mentions: null
 verified_at: 2026-09-07

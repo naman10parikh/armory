@@ -8,12 +8,12 @@ source_url: https://github.com/proticom/gnosys
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-07T04:14:48Z"
+pushed_at: "2026-12-17T00:01:54Z"
 ---
 ## What it is
 MCP server `Gnosys`, catalogued on PulseMCP. Agent-first persistent memory and knowledge management using SQLite with Markdown safety net, dream consolidation, hybrid search, and Obsidian vault export.

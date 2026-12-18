@@ -8,13 +8,13 @@ source_url: https://github.com/Vangardo/unity-mcp-efficient
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-02T06:30:13Z"
+pushed_at: "2026-11-15T04:25:28Z"
 ---
 ## What it is
 Enables AI clients to control a Unity Editor with a small, token-efficient six-tool facade while retaining access to the full upstream Unity MCP operation catalog.

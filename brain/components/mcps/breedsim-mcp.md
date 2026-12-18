@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T09:26:12Z"
+pushed_at: "2026-12-02T23:20:07Z"
 ---
 ## What it is
 Enables interactive breeding program simulation and comparison via MCP, returning statistical distributions (mean, sd, CI) instead of single stochastic runs.

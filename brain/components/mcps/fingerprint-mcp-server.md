@@ -8,13 +8,13 @@ source_url: https://github.com/fingerprintjs/fingerprint-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-08T14:45:25Z"
+forks: 1
+pushed_at: "2026-12-14T13:28:34Z"
 ---
 ## What it is
 Enables MCP-compatible clients to interact with Fingerprint's identification events and management APIs, supporting both private and public modes with tool filtering and multiple transport protocols.

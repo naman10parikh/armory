@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T04:00:53Z"
+pushed_at: "2026-11-07T14:00:45Z"
 ---
 ## What it is
 MCP server `BlindOracle`, catalogued on PulseMCP. Privacy-preserving decision engine using differential privacy and secure computation.

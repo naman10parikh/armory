@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-07-31T02:31:04Z"
+pushed_at: "2026-11-11T05:27:39Z"
 ---
 ## What it is
 MCP server `Rippr`, catalogued on PulseMCP. Extract YouTube video transcripts in multiple formats for use in AI workflows.

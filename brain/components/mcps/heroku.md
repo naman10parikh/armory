@@ -8,13 +8,13 @@ source_url: https://github.com/heroku/heroku-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 82
+stars: 83
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 30
-pushed_at: "2026-10-06T18:21:56Z"
+forks: 31
+pushed_at: "2026-12-17T23:39:53Z"
 ---
 ## What it is
 MCP server `Heroku`, catalogued on PulseMCP. Facilitate seamless interaction between LLMs and the Heroku Platform.

@@ -8,13 +8,13 @@ source_url: https://github.com/xyTom/coding-tools-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1185
+stars: 1294
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 206
-pushed_at: "2026-10-06T04:51:43Z"
+forks: 233
+pushed_at: "2026-12-14T07:31:04Z"
 ---
 ## What it is
 Empower any MCP-compatible AI Agent(MCP Client) with engineering-grade capabilities to understand, modify, run, and deliver real-world code repositories.

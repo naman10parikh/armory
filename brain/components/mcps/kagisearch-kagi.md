@@ -8,12 +8,12 @@ source_url: https://github.com/kagisearch/kagimcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 535
+stars: 587
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 48
-pushed_at: "2026-07-07T15:26:36Z"
+forks: 54
+pushed_at: "2026-12-08T21:54:34Z"
 ---
 ## What it is
 MCP server `Kagi Search`, catalogued on PulseMCP. Integrates Kagi's advanced search capabilities into workflows, enabling high-quality, privacy-focused web information retrieval for informed decision-making and analysis.

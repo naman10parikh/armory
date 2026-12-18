@@ -8,13 +8,13 @@ source_url: https://github.com/groundlens-dev/groundlens
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 68
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-10-03T20:54:28Z"
+forks: 10
+pushed_at: "2026-12-16T10:57:37Z"
 ---
 ## What it is
 Groundlens is a proofreader for what your model writes. It marks the words your sources don't back — and shows you what each one should have said.

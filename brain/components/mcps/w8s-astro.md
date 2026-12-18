@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-06T21:12:48Z"
+pushed_at: "2026-10-24T01:34:14Z"
 ---
 ## What it is
 MCP server `Astro`, catalogued on PulseMCP. Astrological computation with natal charts, transits, aspects, composite and Davison charts via SQLite storage.

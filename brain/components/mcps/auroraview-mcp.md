@@ -8,13 +8,13 @@ source_url: https://github.com/loonghao/auroraview
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 47
+stars: 48
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-10-09T11:56:27Z"
+forks: 5
+pushed_at: "2026-12-18T07:16:39Z"
 ---
 ## What it is
 Enables AI agents to manage and interact with WebViews in DCC applications through tools like screenshot, load URL, eval JS, and event streaming via the Model Context Protocol.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 2699
-forks: 436
-pushed_at: "2026-06-22T16:50:50Z"
+stars: 2761
+forks: 454
+pushed_at: "2026-11-12T03:16:39Z"
 ---
 ## What it is
 MetaMCP is the one unified middleware MCP server that manages your MCP connections with GUI.

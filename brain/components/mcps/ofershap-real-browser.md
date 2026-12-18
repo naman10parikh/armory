@@ -8,12 +8,12 @@ source_url: https://github.com/ofershap/real-browser-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 55
+stars: 63
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-10-05T13:07:48Z"
+forks: 13
+pushed_at: "2026-12-14T13:05:41Z"
 ---
 ## What it is
 MCP server `Real Browser`, catalogued on PulseMCP. Connects to the user's actual Chrome browser via extension for real-session automation, inspection, and verification.

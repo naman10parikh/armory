@@ -8,7 +8,7 @@ source_url: https://github.com/mikeyny/ai-image-gen-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 123
+stars: 124
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

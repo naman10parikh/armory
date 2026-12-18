@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-02T23:41:46Z"
+pushed_at: "2026-12-06T20:12:22Z"
 ---
 ## What it is
 MCP server `Nagoya Bus`, catalogued on PulseMCP. Integrates with Nagoya City's transportation API to retrieve bus station information and timetable data for travel planning and transit applications.

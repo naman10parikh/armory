@@ -8,12 +8,12 @@ source_url: https://github.com/alleybo55/gocode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 46
+stars: 49
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-09-24T06:37:40Z"
+forks: 25
+pushed_at: "2026-12-15T14:30:00Z"
 ---
 ## What it is
 MCP server `Gocode`, catalogued on PulseMCP. Claude Code reimplemented in Go as a fast AI coding agent runtime with MCP server support.

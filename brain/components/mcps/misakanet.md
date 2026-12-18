@@ -8,13 +8,13 @@ source_url: https://github.com/Ikalus1988/MisakaNet
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 526
+stars: 547
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 219
-pushed_at: "2026-10-09T13:44:31Z"
+forks: 235
+pushed_at: "2026-12-18T13:25:45Z"
 ---
 ## What it is
 Agent failure memory network. Search 235+ verified debugging lessons from real engineering sessions. Includes guided prompts for failure triage and release auditing.

@@ -8,12 +8,12 @@ source_url: https://github.com/quantoracledev/quantoracle
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-06T00:00:16Z"
+forks: 2
+pushed_at: "2026-12-18T02:51:16Z"
 ---
 ## What it is
 MCP server `QuantOracle`, catalogued on PulseMCP. Calculate options pricing, derivatives metrics, and risk management analytics.

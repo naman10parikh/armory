@@ -8,13 +8,13 @@ source_url: https://github.com/atomno-labs/mcp-sudact
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-01T18:29:33Z"
+pushed_at: "2026-12-01T22:25:57Z"
 ---
 ## What it is
 MCP server for Russian court practice (Sudact): full-text case search by law article, court, instance and dates, with access to full decision texts.

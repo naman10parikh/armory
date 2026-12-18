@@ -8,12 +8,12 @@ source_url: https://github.com/fastly/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39
+stars: 42
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-10-08T11:51:30Z"
+pushed_at: "2026-12-16T15:33:01Z"
 ---
 ## What it is
 MCP server `Fastly CDN`, catalogued on PulseMCP. Integrates with Fastly CDN to enable direct management of services, domains, cache settings, and security configurations for streamlined DevOps automation and maintenance tasks.

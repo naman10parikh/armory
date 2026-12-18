@@ -8,12 +8,12 @@ source_url: https://github.com/AJBogo9/supercollider-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-10-05T12:15:07Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/agigante80/actual-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 66
+stars: 92
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
-pushed_at: "2026-10-09T08:21:52Z"
+forks: 34
+pushed_at: "2026-12-18T11:51:51Z"
 ---
 ## What it is
 MCP server that connects AI assistants to Actual Budget for budget management, enabling natural language queries, transaction creation, and spending analysis.

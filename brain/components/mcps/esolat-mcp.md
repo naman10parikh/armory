@@ -8,13 +8,13 @@ source_url: https://github.com/zubir2k/esolat-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-10T02:20:14Z"
+pushed_at: "2026-12-02T16:55:00Z"
 ---
 ## What it is
 MCP server providing Malaysian/global prayer times (JAKIM + Aladhan fallback), nearest mosque/surau finder, and Islamic calendar events.

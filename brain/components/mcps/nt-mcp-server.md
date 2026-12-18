@@ -8,13 +8,13 @@ source_url: https://github.com/Mzzj114/nt-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-18T19:58:17Z"
+pushed_at: "2026-12-01T01:15:52Z"
 ---
 ## What it is
 MCP server for reading, writing, and monitoring FRC NetworkTables data, enabling AI agents to interact with a robot's NetworkTables over the NetworkTables protocol.

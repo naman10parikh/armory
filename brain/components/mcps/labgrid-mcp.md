@@ -8,13 +8,13 @@ source_url: https://github.com/onurcelep/labgrid-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-05T10:05:09Z"
+forks: 1
+pushed_at: "2026-12-16T19:04:40Z"
 ---
 ## What it is
 Local or self hosted LLM server for Labgrid hardware-in-the-loop device operations

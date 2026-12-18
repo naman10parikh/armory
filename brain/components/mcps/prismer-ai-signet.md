@@ -8,12 +8,12 @@ source_url: https://github.com/prismer-ai/signet
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39
+stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-09-24T02:30:59Z"
+forks: 3
+pushed_at: "2026-11-10T11:05:27Z"
 ---
 ## What it is
 MCP server `Signet`, catalogued on PulseMCP. Cryptographic signing, verification, and content hash tools for AI agent workflows.

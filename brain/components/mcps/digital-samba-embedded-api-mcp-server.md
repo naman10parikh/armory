@@ -8,13 +8,13 @@ source_url: https://github.com/digitalsamba/embedded-api-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-14T12:19:48Z"
+pushed_at: "2026-12-11T12:00:57Z"
 ---
 ## What it is
 Enables managing video conferencing platform tasks like creating rooms, managing recordings, and controlling live sessions through natural language with AI assistants.

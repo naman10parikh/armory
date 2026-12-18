@@ -8,13 +8,13 @@ source_url: https://github.com/HuangYincan/VideoNote-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 96
+stars: 108
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-09-15T03:29:18Z"
+forks: 8
+pushed_at: "2026-12-14T11:21:08Z"
 ---
 ## What it is
 MCP server that converts video links into AI-generated Markdown notes, with tools for task management, transcription engines, and LLM providers.

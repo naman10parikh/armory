@@ -8,14 +8,14 @@ source_url: https://github.com/zjunlp/AutoSciRub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 40
+stars: 45
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2
-pushed_at: "2026-09-05T04:28:22Z"
+forks: 3
+pushed_at: "2026-10-17T15:36:11Z"
 ---
 ## What it is
 Learning to Evaluate Before Improving: Automatic Rubric Induction for Automatic Research Agents

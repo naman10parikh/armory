@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T22:02:17Z"
+pushed_at: "2026-11-17T01:24:10Z"
 ---
 ## What it is
 Wraps the Open Trivia Database to provide trivia categories and questions via MCP tools.

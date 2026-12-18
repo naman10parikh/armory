@@ -8,13 +8,13 @@ source_url: https://github.com/mharnett/mcp-search-console
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-09T04:29:44Z"
+pushed_at: "2026-12-10T19:47:14Z"
 ---
 ## What it is
 Enables querying Google Search Console search analytics (clicks, impressions, CTR, position) with flexible dimensions, inspecting URL indexing and mobile usability, and listing verified properties, all via Claude.

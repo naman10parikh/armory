@@ -8,12 +8,12 @@ source_url: https://github.com/Smokestack-Games/rbxsync
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 33
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-07-25T19:18:20Z"
 ---
 ## What it is

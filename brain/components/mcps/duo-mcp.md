@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-04T03:01:57Z"
+pushed_at: "2026-11-23T12:50:27Z"
 ---
 ## What it is
 MCP server for the Cisco Duo Admin API, enabling management of Duo MFA, users, groups, devices, policies, and more via 160 tools across 20 categories.

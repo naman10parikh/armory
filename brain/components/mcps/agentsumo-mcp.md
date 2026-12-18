@@ -8,13 +8,13 @@ source_url: https://github.com/urban-ai-institute/kra35-prismx-agentsumo
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-06-17T10:00:30Z"
+pushed_at: "2026-11-17T11:47:17Z"
 ---
 ## What it is
 Enables interactive design, execution, and analysis of SUMO traffic simulations through natural language, providing tools for scenario generation, policy experimentation, result analysis, and visualization.

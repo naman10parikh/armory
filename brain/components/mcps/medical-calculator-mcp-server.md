@@ -8,13 +8,13 @@ source_url: https://github.com/u9401066/medical-calc-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-14T15:40:45Z"
+pushed_at: "2026-12-17T03:46:28Z"
 ---
 ## What it is
 Provides validated clinical scoring tools for AI agents via MCP, with evidence-based calculators and smart tool discovery.

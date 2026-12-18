@@ -8,11 +8,11 @@ source_url: https://github.com/non-dirty/imap-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 58
+stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
+forks: 23
 pushed_at: "2025-04-03T00:14:05Z"
 ---
 ## What it is

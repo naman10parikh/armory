@@ -8,11 +8,11 @@ source_url: https://github.com/dryas/mail-shadow-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 4
 pushed_at: "2026-06-04T00:08:56Z"
 ---
 ## What it is

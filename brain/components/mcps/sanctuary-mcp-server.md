@@ -8,13 +8,13 @@ source_url: https://github.com/eriknewton/sanctuary-framework
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T03:36:57Z"
+pushed_at: "2026-12-18T10:36:15Z"
 ---
 ## What it is
 Wraps any AI agent harness with kernel-level protection, cryptographic signing, and portable audit trails, ensuring your agents act within your sovereignty.

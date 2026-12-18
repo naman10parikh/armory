@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T23:18:03Z"
+pushed_at: "2026-11-09T13:48:24Z"
 ---
 ## What it is
 Enables querying and exploring Nashville open data from data.nashville.gov and ArcGIS REST API through natural language.

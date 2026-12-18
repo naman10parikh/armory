@@ -8,13 +8,13 @@ source_url: https://github.com/beautyfree/appstore-connect-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 mentions: null
-forks: 4
+forks: 5
 pushed_at: "2026-04-27T13:20:06Z"
 ---
 ## What it is

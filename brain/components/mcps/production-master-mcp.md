@@ -8,13 +8,13 @@ source_url: https://github.com/ProductionMasterAI/production-master-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-07T22:33:20Z"
+pushed_at: "2026-12-13T23:11:23Z"
 ---
 ## What it is
 MCP server for the Production Master incident-investigation service, enabling any MCP client to drive investigations via tool calls with pass-through authentication.

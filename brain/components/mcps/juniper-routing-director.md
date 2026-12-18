@@ -8,12 +8,12 @@ source_url: https://github.com/juniper/routing-director-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-09-24T19:03:48Z"
+forks: 2
+pushed_at: "2026-12-16T17:03:20Z"
 ---
 ## What it is
 MCP server `Routing Director`, catalogued on PulseMCP. Provides intelligent access to Juniper's Routing Director for network routing, optimization, and intelligence.

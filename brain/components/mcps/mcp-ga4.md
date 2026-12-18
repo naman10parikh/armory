@@ -8,13 +8,13 @@ source_url: https://github.com/mharnett/mcp-ga4
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-29T23:07:32Z"
+pushed_at: "2026-12-17T21:40:18Z"
 ---
 ## What it is
 Enables natural language querying of Google Analytics 4, including reports, realtime data, custom dimensions, and property management.

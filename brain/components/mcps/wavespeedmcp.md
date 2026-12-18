@@ -8,13 +8,13 @@ source_url: https://github.com/WaveSpeedAI/mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 34
+stars: 40
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-10-05T06:46:13Z"
+pushed_at: "2026-12-17T05:35:42Z"
 ---
 ## What it is
 Provides a standardized interface for accessing WaveSpeed's image and video generation capabilities through the MCP protocol.

@@ -8,11 +8,11 @@ source_url: https://github.com/flightradar24/fr24api-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 4
 pushed_at: "2026-01-22T10:17:47Z"
 ---
 ## What it is

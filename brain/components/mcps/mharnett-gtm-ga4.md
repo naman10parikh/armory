@@ -8,12 +8,12 @@ source_url: https://github.com/mharnett/mcp-gtm-ga4
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-04T21:58:16Z"
+pushed_at: "2026-12-08T23:05:41Z"
 ---
 ## What it is
 MCP server `GTM + GA4`, catalogued on PulseMCP. Manages Google Tag Manager and GA4 through MCP: tags, consent auditing, versioning, and reports.

@@ -8,13 +8,13 @@ source_url: https://github.com/Socialpranker/agentburn
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 112
+stars: 77
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-10-05T18:21:42Z"
+pushed_at: "2026-12-15T06:32:01Z"
 ---
 ## What it is
 Enables AI agents to self-audit their token usage and costs, providing burn reports, forensics, and optimization recommendations via MCP.

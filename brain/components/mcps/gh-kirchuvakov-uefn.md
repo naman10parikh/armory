@@ -8,12 +8,12 @@ source_url: https://github.com/kirchuvakov/uefn-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 71
+stars: 75
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
-pushed_at: "2026-10-02T13:32:08Z"
+forks: 17
+pushed_at: "2026-12-07T13:16:20Z"
 ---
 ## What it is
 MCP server `UEFN`, catalogued on PulseMCP. Controls Unreal Editor for Fortnite from Claude Code with 28 tools for actors, assets, levels, viewport, and Python execution.

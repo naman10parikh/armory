@@ -8,13 +8,13 @@ source_url: https://github.com/SolutionAVAutomation/crestron-mcp-client
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-18T22:05:50Z"
+pushed_at: "2026-12-02T03:47:56Z"
 ---
 ## What it is
 Enables natural language control of Crestron 4-Series AV systems via MCP tools, connecting Claude to a processor over TCP with TLS authentication.

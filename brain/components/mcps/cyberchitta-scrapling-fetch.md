@@ -8,12 +8,12 @@ source_url: https://github.com/cyberchitta/scrapling-fetch-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 120
+stars: 131
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 23
-pushed_at: "2026-10-08T07:03:48Z"
+forks: 26
+pushed_at: "2026-11-23T13:53:29Z"
 ---
 ## What it is
 MCP server `Scrapling Fetch`, catalogued on PulseMCP. Enables AI to access text content from websites protected by bot detection mechanisms through three protection levels (basic, stealth, max-stealth), retrieving complete pages or specific content patterns without manual copying.

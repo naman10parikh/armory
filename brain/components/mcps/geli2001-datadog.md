@@ -8,11 +8,11 @@ source_url: https://github.com/geli2001/datadog-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 69
+stars: 70
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 17
+forks: 15
 pushed_at: "2025-12-28T03:35:43Z"
 ---
 ## What it is

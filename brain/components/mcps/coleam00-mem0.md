@@ -8,11 +8,11 @@ source_url: https://github.com/coleam00/mcp-mem0
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 685
+stars: 686
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 235
+forks: 233
 pushed_at: "2025-04-13T01:17:14Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-25T22:56:48Z"
+pushed_at: "2026-11-09T13:42:40Z"
 ---
 ## What it is
 MCP server `Coinpaprika`, catalogued on PulseMCP. Access cryptocurrency market data from Coinpaprika including prices, historical data, coin details, and exchange information.

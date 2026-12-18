@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T05:18:22Z"
+pushed_at: "2026-10-30T05:18:40Z"
 ---
 ## What it is
 Local coordination for coding agents that share a Git working tree.

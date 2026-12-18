@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
-pushed_at: "2026-10-02T03:27:08Z"
+forks: 16
+pushed_at: "2026-12-10T13:12:25Z"
 ---
 ## What it is
 Provides comprehensive access to Celo blockchain data, token operations, NFT management, smart contract interactions, transaction handling, governance, and staking operations.

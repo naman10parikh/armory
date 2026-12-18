@@ -8,14 +8,14 @@ source_url: https://github.com/openai/openai-agents-python
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 29935
+stars: 31350
 eval_score: null
 mentions: 6
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4855
-pushed_at: "2026-10-08T19:41:57Z"
+forks: 5264
+pushed_at: "2026-12-18T13:37:23Z"
 ---
 ## What it is
 A lightweight, powerful framework for multi-agent workflows

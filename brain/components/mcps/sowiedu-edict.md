@@ -8,12 +8,12 @@ source_url: https://github.com/sowiedu/edict
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-03T07:33:39Z"
+pushed_at: "2026-12-17T03:53:11Z"
 ---
 ## What it is
 MCP server `Edict`, catalogued on PulseMCP. Programming language for AI agents with JSON AST input and WASM output.

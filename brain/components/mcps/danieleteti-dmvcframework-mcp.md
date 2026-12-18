@@ -8,12 +8,12 @@ source_url: https://github.com/danieleteti/mcp-server-delphi
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-07-01T15:34:55Z"
+forks: 7
+pushed_at: "2026-12-14T19:41:26Z"
 ---
 ## What it is
 MCP server `DMVCFramework MCP`, catalogued on PulseMCP. MCP server implementation for Delphi applications using DMVCFramework, exposing tools, resources, and prompts via HTTP streamable and stdio transports.

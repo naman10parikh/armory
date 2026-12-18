@@ -8,12 +8,12 @@ source_url: https://github.com/hyunjae-labs/lore
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-05-13T04:37:54Z"
+pushed_at: "2026-12-18T10:59:06Z"
 ---
 ## What it is
 MCP server `Lore`, catalogued on PulseMCP. Semantic search across Claude Code conversations using hybrid vector and keyword search, fully local with no API keys required.

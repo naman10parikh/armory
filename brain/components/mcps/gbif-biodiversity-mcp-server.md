@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/gbif-biodiversity-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T06:52:33Z"
+pushed_at: "2026-12-15T12:46:30Z"
 ---
 ## What it is
 Search GBIF species taxonomy, occurrence records, datasets, and publishers via MCP.

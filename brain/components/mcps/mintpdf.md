@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-08T18:59:10Z"
+pushed_at: "2026-11-24T10:37:11Z"
 ---
 ## What it is
 MCP server that converts HTML or Markdown to PDF and can generate PDFs from URLs, with tools generate_pdf and pdf_from_url.

@@ -8,11 +8,11 @@ source_url: https://github.com/akalaric/mcp-wolframalpha
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 86
+stars: 88
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 15
 pushed_at: "2026-01-12T15:27:26Z"
 ---
 ## What it is

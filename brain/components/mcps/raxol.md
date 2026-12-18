@@ -8,13 +8,13 @@ source_url: https://github.com/DROOdotFOO/raxol
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 79
+stars: 84
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-10-09T02:14:21Z"
+forks: 8
+pushed_at: "2026-12-14T19:33:42Z"
 ---
 ## What it is
 Drive Elixir terminal UIs headlessly from an agent: start a TUI session, send keystrokes, take structured screenshots, and read TEA model state as MCP resources. Also exposes adaptive-UI recommendation tools and, when raxol_agent is loaded, read-only coding-agent session tools.

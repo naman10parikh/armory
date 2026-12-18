@@ -8,13 +8,13 @@ source_url: https://github.com/Eastmapquest735/konquest-meta-ads-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T13:47:49Z"
+pushed_at: "2026-10-13T07:04:03Z"
 ---
 ## What it is
 A Windows-ready MCP server to manage Meta Ads with Claude Code, providing ad creation, targeting checks, diagnostics, and safety gates for supervised ad operations.

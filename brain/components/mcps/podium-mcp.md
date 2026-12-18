@@ -8,12 +8,12 @@ source_url: https://github.com/hoainho/podium-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-06-30T16:04:55Z"
 ---
 ## What it is

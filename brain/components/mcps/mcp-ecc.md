@@ -8,13 +8,13 @@ source_url: https://github.com/karljsamuel/mcp-ecc
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-05T23:39:21Z"
+forks: 1
+pushed_at: "2026-12-14T23:36:30Z"
 ---
 ## What it is
 A comprehensive MCP server that aggregates email, calendar, and contacts across Google, Microsoft, Zoho, and IMAP/SMTP services, designed for headless environments with OAuth device flow support.

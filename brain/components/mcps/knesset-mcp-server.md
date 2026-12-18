@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-21T07:34:49Z"
+pushed_at: "2026-12-13T15:35:40Z"
 ---
 ## What it is
 Enables AI assistants to query bills, committees, and members from the Israeli Knesset parliamentary information API via MCP tools.

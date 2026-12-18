@@ -8,13 +8,13 @@ source_url: https://github.com/fsbondtec/kicad-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-18T06:04:16Z"
+pushed_at: "2026-12-17T07:26:07Z"
 ---
 ## What it is
 Enables natural language interaction with KiCad projects, schematics, and PCBs, supporting project management, design rule checking, netlist extraction, and datasheet RAG search.

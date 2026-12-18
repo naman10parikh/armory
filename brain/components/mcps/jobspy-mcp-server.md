@@ -8,12 +8,12 @@ source_url: https://github.com/borgius/jobspy-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 117
+stars: 136
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 45
+forks: 44
 pushed_at: "2026-03-13T14:56:08Z"
 ---
 ## What it is

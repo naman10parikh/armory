@@ -8,13 +8,13 @@ source_url: https://github.com/benethos-hub/lexware-office-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T07:34:50Z"
+pushed_at: "2026-12-18T09:09:19Z"
 ---
 ## What it is
 Connects to the Lexware Office API to provide read and write access to accounting data such as invoices, contacts, vouchers, and articles. Enables natural language queries and management operations through an MCP client.

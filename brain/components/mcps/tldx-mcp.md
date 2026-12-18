@@ -8,13 +8,13 @@ source_url: https://github.com/brandonyoungdev/tldx
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1929
+stars: 1944
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 82
-pushed_at: "2026-09-28T02:13:52Z"
+forks: 86
+pushed_at: "2026-12-18T08:17:59Z"
 ---
 ## What it is
 An MCP server for tldx that allows AI agents to brainstorm brand names and instantly verify domain availability using lightning-fast, concurrent RDAP lookups.

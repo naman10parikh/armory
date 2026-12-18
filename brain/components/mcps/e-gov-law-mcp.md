@@ -8,13 +8,13 @@ source_url: https://github.com/kannkyo/e-gov-law-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-29T09:07:35Z"
+forks: 1
+pushed_at: "2026-11-04T07:11:00Z"
 ---
 ## What it is
 MCP server wrapping the e-Gov law API v2 to search and retrieve Japanese law data, including law lists, revision histories, full text, attachments, and keyword search.

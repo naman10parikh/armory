@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-09-05T12:44:17Z"
+pushed_at: "2026-12-06T19:03:06Z"
 ---
 ## What it is
 MCP server `MPM Coding`, catalogued on PulseMCP. Reliable long-running coding workflows with checkpoint and recovery support.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-07-30T13:41:08Z"
+pushed_at: "2026-11-09T14:19:04Z"
 ---
 ## What it is
 MCP server `SSH Liaison`, catalogued on PulseMCP. Provides secure remote server access and command execution through SSH connections with persistent shell sessions.

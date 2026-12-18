@@ -8,13 +8,13 @@ source_url: https://github.com/rungalileo/galileo-python
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 22
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, hallucination, observability, sdk]
-forks: 11
-pushed_at: "2026-10-08T22:37:39Z"
+forks: 12
+pushed_at: "2026-12-18T01:54:15Z"
 ---
 ## What it is
 Galileo evaluation and observability SDK for detecting hallucinations, data errors, and model weaknesses in LLM pipelines.

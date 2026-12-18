@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-15T19:17:17Z"
+forks: 1
+pushed_at: "2026-12-12T11:36:26Z"
 ---
 ## What it is
 Enables persistent memory storage and retrieval for MCP clients, allowing AI assistants to remember facts and context across conversations.

@@ -8,13 +8,13 @@ source_url: https://github.com/surajinacademia/Fiji_imageJ_mcp
 license: BSD 3-Clause
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-27T07:49:44Z"
+pushed_at: "2026-11-20T06:20:32Z"
 ---
 ## What it is
 Enables AI agents to control Fiji/ImageJ for microscopy image analysis through natural language commands, supporting operations like image opening, filtering, particle analysis, and automated workflows.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-04T21:55:04Z"
+pushed_at: "2026-11-19T15:43:21Z"
 ---
 ## What it is
 Unified MCP server enabling leaders to query and modify Finnegans data via natural language, with mandatory validation before any write operations.

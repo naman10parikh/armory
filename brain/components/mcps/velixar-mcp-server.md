@@ -8,13 +8,13 @@ source_url: https://github.com/VelixarAi/velixar-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T20:44:19Z"
+pushed_at: "2026-11-03T20:44:59Z"
 ---
 ## What it is
 The first cognitive memory server for AI assistants, providing persistent memory, knowledge graph, identity awareness, contradiction detection, and belief tracking across sessions.

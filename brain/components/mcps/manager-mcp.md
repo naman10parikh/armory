@@ -8,13 +8,13 @@ source_url: https://github.com/flumpiey/manager-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-08-03T21:35:40Z"
+pushed_at: "2026-12-15T08:23:55Z"
 ---
 ## What it is
 Read-only MCP server for self-hosted Manager.io bookkeeping, providing curated GET tools to access accounting data like invoices, balances, and reports.

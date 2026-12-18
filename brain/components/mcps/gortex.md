@@ -8,13 +8,13 @@ source_url: https://github.com/zzet/gortex
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1881
+stars: 2952
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 171
-pushed_at: "2026-10-06T18:43:50Z"
+forks: 348
+pushed_at: "2026-12-18T13:13:59Z"
 ---
 ## What it is
 High-performance code graph and code intelligence engine. Index code base into knowledge graph, supports 257 languages and native multi repositories environment

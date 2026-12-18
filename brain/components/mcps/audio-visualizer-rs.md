@@ -8,12 +8,12 @@ source_url: https://github.com/JuzzyDee/audio-analyzer-rs
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 63
+stars: 84
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 12
+forks: 16
 pushed_at: "2026-03-15T10:29:47Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/anaisbetts/mcp-installer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1530
+stars: 1546
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 192
+forks: 191
 pushed_at: "2024-11-26T20:05:09Z"
 ---
 ## What it is

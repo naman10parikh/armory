@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:18:38Z"
+pushed_at: "2026-11-16T20:31:02Z"
 ---
 ## What it is
 Wraps IPQualityScore's fraud-prevention API to enable AI agents to check IP reputation, email verification, and other fraud detection data through natural language queries.

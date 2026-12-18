@@ -8,12 +8,12 @@ source_url: https://github.com/mingrath/chatgpt-sol-local-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 4
 pushed_at: "2026-08-16T17:50:17Z"
 ---
 ## What it is

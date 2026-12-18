@@ -8,12 +8,12 @@ source_url: https://github.com/fancyboi999/goofish-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 308
+stars: 585
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 64
-pushed_at: "2026-10-09T12:50:43Z"
+forks: 106
+pushed_at: "2026-12-14T08:01:04Z"
 ---
 ## What it is
 MCP server `Xianyu`, catalogued on PulseMCP. Automate Xianyu secondhand marketplace workflows including listing items, messaging, and order management.

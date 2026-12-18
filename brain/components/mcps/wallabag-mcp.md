@@ -8,13 +8,13 @@ source_url: https://github.com/rusty4444/wallabag-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-05-31T09:30:56Z"
+forks: 5
+pushed_at: "2026-12-14T15:31:41Z"
 ---
 ## What it is
 MCP server providing AI assistants with a structured interface to manage wallabag articles, tags, and annotations.

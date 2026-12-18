@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-24T16:07:32Z"
+pushed_at: "2026-10-25T00:11:05Z"
 ---
 ## What it is
 Enables real-time web search and clean webpage content extraction for AI coding agents, using local CPA with multiple search engines including Gemini, Grok, GLM, and DuckDuckGo.

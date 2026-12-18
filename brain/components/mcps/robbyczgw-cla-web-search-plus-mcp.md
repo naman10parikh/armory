@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
-stars: 5
-forks: 2
-pushed_at: "2026-10-08T11:06:10Z"
+stars: 6
+forks: 5
+pushed_at: "2026-12-16T12:16:00Z"
 ---
 ## What it is
 Multi-provider web search with intelligent auto-routing (Serper, Tavily, Exa). Available via `uvx web-search-plus-mcp`.

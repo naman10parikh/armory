@@ -8,13 +8,13 @@ source_url: https://github.com/619-owen/Recaf_MCP
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-08-21T19:39:05Z"
+forks: 1
+pushed_at: "2026-12-08T08:26:15Z"
 ---
 ## What it is
 Enables LLMs to perform JVM bytecode analysis and editing by operating a Recaf workspace through MCP tools. Supports class browsing, decompilation, bytecode manipulation, search, cross-references, and refactoring operations.

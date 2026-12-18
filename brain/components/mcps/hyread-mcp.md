@@ -8,13 +8,13 @@ source_url: https://github.com/lunkerchen/hyread-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 105
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-08-08T21:28:26Z"
+forks: 5
+pushed_at: "2026-12-09T16:08:42Z"
 ---
 ## What it is
 MCP server for querying HyRead ebook collections across 41 Taiwan public libraries, enabling search, book details, and library availability checks via natural language.

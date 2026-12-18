@@ -8,11 +8,11 @@ source_url: https://github.com/aurafriday/mcp_link_blender
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 4
 pushed_at: "2026-01-03T11:20:01Z"
 ---
 ## What it is

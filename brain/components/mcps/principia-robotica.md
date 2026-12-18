@@ -8,13 +8,13 @@ source_url: https://github.com/EngineerAbdullahBinZafar/principia-robotica
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-02T13:44:39Z"
+pushed_at: "2026-11-19T17:19:09Z"
 ---
 ## What it is
 World-first unified MCP gateway + Control Barrier Function (CBF-QP) safety engine for agentic robotics, enabling LLMs to control physical robots with mathematically proven safety.

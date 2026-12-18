@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-02T19:32:37Z"
+pushed_at: "2026-12-15T22:07:24Z"
 ---
 ## What it is
 Enables AI agents to research, create, optimize, publish, and track content using the Frase content operating system, integrating directly with WordPress, Sanity, Webflow, Wix, and FraseCMS.

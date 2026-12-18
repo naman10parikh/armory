@@ -8,12 +8,12 @@ source_url: https://github.com/programcomputer/nasa-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 93
+stars: 96
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
-pushed_at: "2026-10-09T01:53:01Z"
+forks: 15
+pushed_at: "2026-10-11T04:57:51Z"
 ---
 ## What it is
 MCP server `NASA APIs`, catalogued on PulseMCP. Integrates with NASA and JPL APIs to provide access to astronomy images, satellite data, space weather information, Mars rover photos, and more through a unified interface built with TypeScript.

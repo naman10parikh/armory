@@ -8,13 +8,13 @@ source_url: https://github.com/nicolasestrem/mcp-intermarche-drive
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-06T14:49:35Z"
+forks: 4
+pushed_at: "2026-12-11T10:42:30Z"
 ---
 ## What it is
 Enables product search and basket management for Intermarché Drive through a visible Chromium browser, using the browser session to handle anti-bot measures. Provides tools to search products, view and modify the basket, and set substitutions, while checkout and payment remain on the website.

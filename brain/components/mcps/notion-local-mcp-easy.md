@@ -8,13 +8,13 @@ source_url: https://github.com/oleg494/notion-local-mcp-easy
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-28T12:36:16Z"
+pushed_at: "2026-10-26T12:36:05Z"
 ---
 ## What it is
 A Windows MCP server for personal Notion Agent integration, providing file read, search, and modification tools in a selected workspace, with an optional trusted developer mode for Python, Git, Node, etc.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T23:08:34Z"
+pushed_at: "2026-11-09T13:46:52Z"
 ---
 ## What it is
 Enables querying Dallas open data via the Socrata SODA API, allowing access to municipal datasets through natural language.

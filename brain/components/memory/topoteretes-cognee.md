@@ -8,14 +8,14 @@ source_url: https://github.com/topoteretes/cognee
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31859
+stars: 34070
 eval_score: null
 mentions: 4
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 3289
-pushed_at: "2026-10-09T14:02:49Z"
+forks: 3625
+pushed_at: "2026-12-18T13:36:32Z"
 ---
 ## What it is
 Use when an agent needs long-term memory backed by a knowledge graph you can host yourself.

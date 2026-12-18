@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T23:28:18Z"
+pushed_at: "2026-11-09T13:51:39Z"
 ---
 ## What it is
 Enables searching and retrieving metadata from Deezer's public catalog including tracks, albums, artists, and charts without authentication.

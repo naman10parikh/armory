@@ -8,13 +8,13 @@ source_url: https://github.com/juan-sibbo/gam-seller-mcp-node
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-29T22:33:01Z"
+pushed_at: "2026-12-04T13:04:44Z"
 ---
 ## What it is
 A governed, read-only MCP server for ad inventory discovery from Google Ad Manager, exposing three tools (well_known_capabilities, discover_products, get_forecast) to buyer-side agents without modifying or accessing the ad server.

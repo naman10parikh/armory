@@ -8,12 +8,12 @@ source_url: https://github.com/jkoelker/schwab-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 62
+stars: 73
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
-pushed_at: "2026-10-07T02:12:00Z"
+forks: 27
+pushed_at: "2026-12-16T22:11:29Z"
 ---
 ## What it is
 MCP server `Schwab`, catalogued on PulseMCP. Bridges Claude with Schwab API for accessing financial account information, stock quotes, and transaction history through OAuth authentication and nine specialized tools for retrieving financial data.

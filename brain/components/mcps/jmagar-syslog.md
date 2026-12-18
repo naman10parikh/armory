@@ -8,12 +8,12 @@ source_url: https://github.com/jmagar/syslog-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-04T06:57:15Z"
+forks: 4
+pushed_at: "2026-12-06T12:58:49Z"
 ---
 ## What it is
 MCP server `Syslog`, catalogued on PulseMCP. Self-hosted syslog receiver and MCP server for homelab log intelligence and analysis.

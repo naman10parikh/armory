@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-07-03T12:53:23Z"
+pushed_at: "2026-12-06T13:23:39Z"
 ---
 ## What it is
 MCP server `Slack Explorer`, catalogued on PulseMCP. Retrieves Slack messages, threads, and user profiles with advanced search and filtering capabilities.

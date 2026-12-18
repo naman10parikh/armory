@@ -8,12 +8,12 @@ source_url: https://github.com/sachitrafa/yourmemory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 270
+stars: 279
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
-pushed_at: "2026-09-19T23:53:34Z"
+forks: 20
+pushed_at: "2026-11-29T09:30:30Z"
 ---
 ## What it is
 MCP server `YourMemory`, catalogued on PulseMCP. Ebbinghaus-based persistent memory with decay and recall strengthening, backed by PostgreSQL and pgvector.

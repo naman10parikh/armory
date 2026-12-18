@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-21T20:41:15Z"
+pushed_at: "2026-11-10T19:24:31Z"
 ---
 ## What it is
 MCP server for Project Zomboid mod development, offering tools to search the game's Java API, access vanilla game files, and scaffold/validate mod projects.

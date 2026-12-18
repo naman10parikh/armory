@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-15T10:55:32Z"
+pushed_at: "2026-12-13T10:30:48Z"
 ---
 ## What it is
 Enables MCP-capable LLM clients to read browser screenshots captured by the SnapStack extension, stored locally and served over Streamable HTTP.

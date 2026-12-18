@@ -12,8 +12,8 @@ stars: 90
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
-pushed_at: "2026-07-13T10:44:23Z"
+forks: 20
+pushed_at: "2026-12-12T13:49:35Z"
 ---
 ## What it is
 MCP server `AniList`, catalogued on PulseMCP. Integrates with Anilist's anime/manga database through GraphQL queries, enabling search, retrieval, and analysis of Japanese media information for accurate conversations about anime and manga.

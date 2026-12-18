@@ -8,12 +8,12 @@ source_url: https://github.com/oscillatelabsllc/kiwix-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-08-18T04:31:39Z"
+forks: 3
+pushed_at: "2026-12-12T18:11:27Z"
 ---
 ## What it is
 MCP server `Kiwix`, catalogued on PulseMCP. Provides access to offline Wikipedia and other ZIM-format educational content from Kiwix HTTP servers with full-text search and article retrieval.

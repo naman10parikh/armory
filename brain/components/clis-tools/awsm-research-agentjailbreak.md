@@ -8,14 +8,14 @@ source_url: https://github.com/awsm-research/AgentJailbreak
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 1
-pushed_at: "2026-04-28T21:48:29Z"
+pushed_at: "2026-11-17T01:52:23Z"
 ---
 ## What it is
 AgentJailbreak: cited by 1 practitioner note in the Sentinel brain.

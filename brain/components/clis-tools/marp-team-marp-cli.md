@@ -8,13 +8,13 @@ source_url: https://github.com/marp-team/marp-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3861
+stars: 3971
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 194
+forks: 208
 pushed_at: "2026-09-08T14:24:15Z"
 ---
 ## What it is

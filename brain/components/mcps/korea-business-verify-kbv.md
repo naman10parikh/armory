@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-01T00:12:24Z"
+pushed_at: "2026-11-02T00:31:04Z"
 ---
 ## What it is
 Enables real-time verification of Korean business registration status and KYB identity checks using official Korea National Tax Service data.

@@ -8,13 +8,13 @@ source_url: https://github.com/RedHatInsights/insights-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 29
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 40
-pushed_at: "2026-10-09T00:48:22Z"
+forks: 46
+pushed_at: "2026-12-17T01:26:28Z"
 ---
 ## What it is
 A lightweight, self-hosted MCP server that connects LLM-based agents to Red Hat Lightspeed services, enabling natural language querying of read-only (and optionally write) operations across Advisor, Image Builder, Inventory, Planning, Remediations, and Vulnerability services.

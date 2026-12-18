@@ -8,13 +8,13 @@ source_url: https://github.com/QVerisAI/qveris-agent-toolkit
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 261
+stars: 263
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
-pushed_at: "2026-10-09T02:36:54Z"
+forks: 26
+pushed_at: "2026-12-18T02:34:36Z"
 ---
 ## What it is
 Capability routing network for AI agents to discover, inspect, and call 10,000+ real-world financial capabilities through one unified MCP protocol.

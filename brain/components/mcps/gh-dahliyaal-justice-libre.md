@@ -8,12 +8,12 @@ source_url: https://github.com/dahliyaal/justicelibre
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-10-06T12:56:45Z"
+forks: 5
+pushed_at: "2026-10-15T14:07:42Z"
 ---
 ## What it is
 MCP server `Justice Libre`, catalogued on PulseMCP. Provides access to open legal data and justice-related information through a hosted MCP endpoint.

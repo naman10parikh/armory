@@ -8,11 +8,11 @@ source_url: https://github.com/us-all/google-drive-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-07-10T01:28:32Z"
 ---
 ## What it is

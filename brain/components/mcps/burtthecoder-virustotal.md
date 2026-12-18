@@ -8,12 +8,12 @@ source_url: https://github.com/burtthecoder/mcp-virustotal
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 150
+stars: 158
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-09-08T18:22:44Z"
+pushed_at: "2026-12-12T02:23:10Z"
 ---
 ## What it is
 MCP server `VirusTotal`, catalogued on PulseMCP. This VirusTotal MCP server enables AI assistants to programmatically access VirusTotal's threat intelligence for security analysis and threat detection.

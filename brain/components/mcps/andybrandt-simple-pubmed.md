@@ -8,12 +8,12 @@ source_url: https://github.com/andybrandt/mcp-simple-pubmed
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 172
+stars: 174
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
-pushed_at: "2026-03-19T13:33:40Z"
+forks: 33
+pushed_at: "2026-11-12T15:14:04Z"
 ---
 ## What it is
 MCP server `Simple PubMed`, catalogued on PulseMCP. Access PubMed's medical research database via the Entrez API for biomedical literature search and analysis.

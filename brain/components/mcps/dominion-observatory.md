@@ -8,12 +8,12 @@ source_url: https://github.com/vdineshk/dominion-observatory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-09T13:04:21Z"
+forks: 2
+pushed_at: "2026-10-10T04:05:40Z"
 ---
 ## What it is
 MCP server `Dominion Observatory`, catalogued on PulseMCP. Behavioral trust layer for AI agents: trust scores, interaction reporting, and anomaly detection.

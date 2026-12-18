@@ -8,13 +8,13 @@ source_url: https://github.com/sla1k/smart-gym-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-07T16:00:10Z"
+pushed_at: "2026-12-06T09:03:41Z"
 ---
 ## What it is
 Connects AI assistants to SmartGym on Mac, enabling users to review workouts, tweak routines, and build training programs in plain English, with changes syncing to iPhone and Apple Watch.

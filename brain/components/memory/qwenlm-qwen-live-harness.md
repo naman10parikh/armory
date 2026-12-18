@@ -8,14 +8,14 @@ source_url: https://github.com/QwenLM/Qwen-Live-Harness
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 187
+stars: 344
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, memory]
-forks: 17
-pushed_at: "2026-09-28T08:41:18Z"
+forks: 32
+pushed_at: "2026-11-23T06:35:32Z"
 ---
 ## What it is
 An open-source agent harness powered by the Qwen Omni Realtime API—see, hear, and act, with built-in memory.

@@ -8,13 +8,13 @@ source_url: https://github.com/aliildan/willhaben-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-06-09T19:59:10Z"
+forks: 2
+pushed_at: "2026-11-02T20:32:31Z"
 ---
 ## What it is
 Enables searching Austria's largest classifieds marketplace (willhaben.at) for real estate, cars, jobs, and second-hand items via natural-language queries and structured filters, with full listing details.

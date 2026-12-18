@@ -8,11 +8,11 @@ source_url: https://github.com/teelaitila/deep-research-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 323
+stars: 327
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 33
+forks: 32
 pushed_at: "2026-01-28T10:48:24Z"
 ---
 ## What it is

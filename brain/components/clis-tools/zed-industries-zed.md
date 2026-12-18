@@ -8,14 +8,14 @@ source_url: https://github.com/zed-industries/zed
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 91500
+stars: 97174
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 10983
-pushed_at: "2026-10-09T14:07:10Z"
+forks: 12181
+pushed_at: "2026-12-18T13:09:13Z"
 ---
 ## What it is
 Code at the speed of thought – Zed is a high-performance, multiplayer code editor from the creators of Atom and Tree-sitter.

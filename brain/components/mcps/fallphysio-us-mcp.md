@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-17T17:10:37Z"
+pushed_at: "2026-10-31T16:17:41Z"
 ---
 ## What it is
 Sovereign, MIT-licensed MCP server wrapping the FallPhysio US SDK, providing Ed25519 signed listings and machine-callable tools for autonomous agents.

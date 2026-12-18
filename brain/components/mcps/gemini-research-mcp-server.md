@@ -8,13 +8,13 @@ source_url: https://github.com/machinemates-ai/gemini-research-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-09-04T07:30:15Z"
+pushed_at: "2026-10-23T23:13:31Z"
 ---
 ## What it is
 MCP server for AI-powered research using Gemini. Provides fast grounded web search, deep autonomous research, URL extraction, and session management.

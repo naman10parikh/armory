@@ -8,12 +8,12 @@ source_url: https://github.com/neverinfamous/db-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-29T01:08:17Z"
+pushed_at: "2026-12-18T06:33:12Z"
 ---
 ## What it is
 MCP server `Database Access (Multi-Database)`, catalogued on PulseMCP. Provides secure database access across SQLite, PostgreSQL, MySQL, MongoDB, Redis, and SQL Server with OAuth 2.0 authentication and granular scope-based permissions for enterprise environments requiring authenticated multi-database operations.

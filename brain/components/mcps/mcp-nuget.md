@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T20:03:48Z"
+pushed_at: "2026-11-09T14:25:39Z"
 ---
 ## What it is
 MCP server for querying the NuGet package registry. Enables searching packages and retrieving metadata, versions, and dependencies.

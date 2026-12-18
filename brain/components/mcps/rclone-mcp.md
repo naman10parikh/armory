@@ -8,13 +8,13 @@ source_url: https://github.com/rclone-ui/rclone-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-02-08T21:37:25Z"
+forks: 2
+pushed_at: "2026-11-11T18:07:28Z"
 ---
 ## What it is
 MCP server for the Rclone RC API. Gives AI assistants the ability to manage cloud storage remotes, copy/sync files, list directories, and more — all through natural language.

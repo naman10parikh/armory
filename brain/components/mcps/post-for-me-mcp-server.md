@@ -8,13 +8,13 @@ source_url: https://github.com/DayMoonDevelopment/post-for-me-typescript
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-07T01:30:53Z"
+pushed_at: "2026-11-18T18:34:15Z"
 ---
 ## What it is
 Enables AI assistants to interact with the Post For Me API, allowing them to explore endpoints, make test requests, and use documentation to help integrate this SDK into your application.

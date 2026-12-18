@@ -8,13 +8,13 @@ source_url: https://github.com/asgard-ai-platform/mcp-tw-judgment
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-19T15:38:58Z"
+pushed_at: "2026-12-15T08:31:45Z"
 ---
 ## What it is
 Enables searching and retrieving Taiwan judicial judgments, including full-text search, document details, PDF download, and legal term lookup via MCP tools.

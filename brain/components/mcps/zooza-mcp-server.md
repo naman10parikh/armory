@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T14:02:37Z"
+pushed_at: "2026-12-15T11:58:12Z"
 ---
 ## What it is
 An open-source Model Context Protocol (MCP) server that connects Claude, ChatGPT, and other AI assistants directly to your Zooza account. Natural language scheduling, attendance tracking, and class management — no dashboard required.

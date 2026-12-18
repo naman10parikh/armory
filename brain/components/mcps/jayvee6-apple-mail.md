@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-23T06:30:19Z"
+pushed_at: "2026-11-01T06:09:43Z"
 ---
 ## What it is
 MCP server `Apple Mail`, catalogued on PulseMCP. Reads, searches, composes, replies to, flags, and deletes Apple Mail and iCloud messages via AppleScript.

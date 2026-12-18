@@ -8,13 +8,13 @@ source_url: https://github.com/PDBeurope/PDBe-MCP-Servers
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 41
+stars: 48
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-29T20:35:58Z"
+pushed_at: "2026-12-08T19:30:24Z"
 ---
 ## What it is
 Provides seamless access to the Protein Data Bank in Europe (PDBe) API and search capabilities, enabling AI clients to query protein structures, perform advanced searches, and retrieve structural biology data.

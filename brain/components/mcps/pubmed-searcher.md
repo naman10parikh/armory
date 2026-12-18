@@ -8,12 +8,12 @@ source_url: https://github.com/darkroaster/pubmearch
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 149
+stars: 150
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 26
-pushed_at: "2025-05-07T11:23:36Z"
+pushed_at: "2026-12-18T07:54:43Z"
 ---
 ## What it is
 MCP server `PubMed Searcher`, catalogued on PulseMCP. Search, retrieve, and analyze scientific literature from PubMed with capabilities for identifying research trends and generating statistical reports.

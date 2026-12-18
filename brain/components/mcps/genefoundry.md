@@ -8,13 +8,13 @@ source_url: https://github.com/berntpopp/genefoundry-router
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-04T16:41:04Z"
+pushed_at: "2026-12-12T11:02:30Z"
 ---
 ## What it is
 Federates 13 gene-related MCP backends (gnomAD, GTEx, etc.) behind a single Streamable HTTP endpoint with collision-free namespacing and search-based tool discovery.

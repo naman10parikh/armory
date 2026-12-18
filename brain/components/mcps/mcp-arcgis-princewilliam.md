@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T21:54:42Z"
+pushed_at: "2026-11-09T13:31:14Z"
 ---
 ## What it is
 MCP server for accessing Prince William County, Virginia geospatial data (ArcGIS). Enables searching datasets, querying layers, and retrieving schema information.

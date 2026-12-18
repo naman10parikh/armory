@@ -8,11 +8,11 @@ source_url: https://github.com/andrewmusser/br-automation-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
+forks: 6
 pushed_at: "2026-01-19T13:46:26Z"
 ---
 ## What it is

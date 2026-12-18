@@ -8,14 +8,14 @@ source_url: https://github.com/greyhaven-ai/autocontext
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1306
+stars: 1357
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 114
-pushed_at: "2026-10-07T00:34:53Z"
+pushed_at: "2026-12-16T00:34:02Z"
 ---
 ## What it is
 a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task

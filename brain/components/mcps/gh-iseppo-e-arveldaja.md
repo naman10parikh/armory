@@ -8,12 +8,12 @@ source_url: https://github.com/iseppo/e-arveldaja-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 46
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-10-02T18:14:11Z"
+pushed_at: "2026-12-17T19:34:15Z"
 ---
 ## What it is
 MCP server `e-Arveldaja`, catalogued on PulseMCP. Interfaces with Estonian RIK e-Financials accounting API.

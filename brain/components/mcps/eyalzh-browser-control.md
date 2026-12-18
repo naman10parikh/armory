@@ -8,11 +8,11 @@ source_url: https://github.com/eyalzh/browser-control-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 331
+stars: 370
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 78
+forks: 84
 pushed_at: "2026-08-23T18:44:48Z"
 ---
 ## What it is

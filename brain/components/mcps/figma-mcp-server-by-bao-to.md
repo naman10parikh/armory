@@ -8,12 +8,12 @@ source_url: https://github.com/tothienbao6a0/Figma-Context-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 29
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 4
 pushed_at: "2025-06-02T02:35:28Z"
 ---
 ## What it is

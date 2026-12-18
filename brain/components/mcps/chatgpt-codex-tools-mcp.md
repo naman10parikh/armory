@@ -8,13 +8,13 @@ source_url: https://github.com/Kerberos255/chatgpt-codex-tools-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-27T10:54:50Z"
+pushed_at: "2026-12-08T16:18:55Z"
 ---
 ## What it is
 Enables ChatGPT to inspect and edit local projects through a secure MCP interface, offering workspace management, file operations, git integration, and safe command execution.

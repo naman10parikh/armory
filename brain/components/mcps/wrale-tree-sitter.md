@@ -8,11 +8,11 @@ source_url: https://github.com/wrale/mcp-server-tree-sitter
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 309
+stars: 311
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 41
+forks: 45
 pushed_at: "2026-05-21T01:35:36Z"
 ---
 ## What it is

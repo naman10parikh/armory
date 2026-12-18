@@ -8,13 +8,13 @@ source_url: https://github.com/antoineschaller/shopify-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 10
-pushed_at: "2025-08-04T10:53:15Z"
+pushed_at: "2026-12-11T23:37:33Z"
 ---
 ## What it is
 A comprehensive MCP server for Shopify Admin API integration, enabling AI assistants to manage products, orders, customers, inventory, analytics, and more through natural language.

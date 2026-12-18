@@ -8,13 +8,13 @@ source_url: https://github.com/JiaHuiRed/IndexGraph
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-12T08:58:11Z"
+pushed_at: "2026-11-14T06:59:07Z"
 ---
 ## What it is
 Enables querying functions and their call relationships in frontend HTML inline scripts via indexgraph_node and indexgraph_explore tools.

@@ -8,12 +8,12 @@ source_url: https://github.com/awkoy/replicate-flux-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 106
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
-pushed_at: "2026-10-01T21:27:39Z"
+forks: 18
+pushed_at: "2026-12-12T19:57:17Z"
 ---
 ## What it is
 MCP server `Replicate Flux`, catalogued on PulseMCP. Integrates with Replicate's Flux image generation model, enabling image creation capabilities within conversation interfaces through a simple API token setup and TypeScript implementation available as both an npm module and Docker container.

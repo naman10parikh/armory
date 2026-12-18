@@ -8,12 +8,12 @@ source_url: https://github.com/zebbern/zebbern-kali-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 48
+stars: 58
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
+forks: 14
 pushed_at: "2026-10-03T18:36:36Z"
 ---
 ## What it is

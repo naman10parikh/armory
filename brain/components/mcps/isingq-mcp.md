@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-26T06:05:20Z"
+pushed_at: "2026-11-18T08:47:08Z"
 ---
 ## What it is
 MCP server for modeling optimization problems as QUBO and solving them via IsingQ cloud with local validation and user confirmation.

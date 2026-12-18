@@ -8,13 +8,13 @@ source_url: https://github.com/SinboBoop/vibe-blueprint
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-29T04:54:20Z"
+forks: 1
+pushed_at: "2026-10-21T14:11:22Z"
 ---
 ## What it is
 Generates a technical starting plan for your app shape, data, login, deployment, and boundaries, saving decisions and reasons for later review only when requested.

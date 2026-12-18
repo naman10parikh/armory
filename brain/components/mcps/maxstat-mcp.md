@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-29T12:04:44Z"
+pushed_at: "2026-12-14T10:13:26Z"
 ---
 ## What it is
 Official remote MCP server for searching, analyzing, and monitoring channels and publications in the MAX messenger.

@@ -8,12 +8,12 @@ source_url: https://github.com/kingpanther13/hubitat-local-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-10-09T13:14:28Z"
+forks: 11
+pushed_at: "2026-12-18T13:16:48Z"
 ---
 ## What it is
 MCP server `Hubitat Elevation`, catalogued on PulseMCP. Native Hubitat Elevation smart home hub integration that provides device control, automation management, and comprehensive hub administration.

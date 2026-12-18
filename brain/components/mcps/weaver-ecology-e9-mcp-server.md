@@ -8,12 +8,12 @@ source_url: https://github.com/wenzhengclaude/weaver-ecology-mcp-openone
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-07-22T14:37:11Z"
 ---
 ## What it is

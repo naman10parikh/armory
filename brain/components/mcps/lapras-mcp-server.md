@@ -8,13 +8,13 @@ source_url: https://github.com/lapras-inc/lapras-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 106
+stars: 112
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-07-24T10:35:45Z"
+forks: 7
+pushed_at: "2026-10-28T04:18:40Z"
 ---
 ## What it is
 LAPRASの公式MCPサーバーで、求人検索や職歴・スキル管理を可能にします。

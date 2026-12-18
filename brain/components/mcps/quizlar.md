@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-05-21T18:30:50Z"
+pushed_at: "2026-10-24T16:56:28Z"
 ---
 ## What it is
 MCP server `Quizlar`, catalogued on PulseMCP. Voice-led flashcard system with spaced repetition from YouTube, PDFs, web pages, or text.

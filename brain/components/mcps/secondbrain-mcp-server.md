@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-11T13:19:31Z"
+pushed_at: "2026-12-12T05:51:24Z"
 ---
 ## What it is
 Enables external AI clients to query and interact with a personal knowledge assistant using retrieval-augmented generation and long-term memory.

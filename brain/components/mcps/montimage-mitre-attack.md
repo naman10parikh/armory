@@ -8,12 +8,12 @@ source_url: https://github.com/montimage/mitre-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-02T18:45:01Z"
+pushed_at: "2026-12-11T18:43:39Z"
 ---
 ## What it is
 MCP server `MITRE ATT&CK`, catalogued on PulseMCP. Access the MITRE ATT&CK cybersecurity knowledge base

@@ -8,13 +8,13 @@ source_url: https://github.com/abdul-hamid-achik/codemap
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-08T06:34:15Z"
+pushed_at: "2026-11-19T08:33:52Z"
 ---
 ## What it is
 MCP server for local-first code intelligence, providing structural code graph, semantic search, and impact analysis to AI agents.

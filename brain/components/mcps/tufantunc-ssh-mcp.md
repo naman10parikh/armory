@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, coding-agents]
-stars: 790
-forks: 125
-pushed_at: "2026-10-04T14:35:22Z"
+stars: 963
+forks: 148
+pushed_at: "2026-12-14T23:33:06Z"
 ---
 ## What it is
 MCP server exposing SSH control for Linux and Windows servers via Model Context Protocol. Securely execute remote shell commands with password or SSH key authentication.

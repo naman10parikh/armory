@@ -8,13 +8,13 @@ source_url: https://github.com/JaviMaligno/langfuse-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-03T08:38:56Z"
+pushed_at: "2026-11-29T14:17:10Z"
 ---
 ## What it is
 Comprehensive MCP server for Langfuse, enabling AI assistants to access and manage traces, observations, scores, datasets, and sessions for observability.

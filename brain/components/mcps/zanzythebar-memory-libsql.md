@@ -8,11 +8,11 @@ source_url: https://github.com/zanzythebar/mcp-memory-libsql-go
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2025-10-11T23:12:51Z"
 ---
 ## What it is

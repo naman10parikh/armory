@@ -8,13 +8,13 @@ source_url: https://github.com/hl9020/mcp-all-inkl
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-05-31T14:53:51Z"
+forks: 1
+pushed_at: "2026-12-11T11:19:30Z"
 ---
 ## What it is
 MCP server for managing All-Inkl.com web hosting via the KAS SOAP API, providing tools for domains, DNS, email, databases, cronjobs, and SSL certificates.

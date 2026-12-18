@@ -8,13 +8,13 @@ source_url: https://github.com/johnisanerd/Apify-Yandex-Reverse-Image-Search-API
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T18:11:10Z"
+pushed_at: "2026-12-16T15:22:10Z"
 ---
 ## What it is
 Enables reverse image search using Yandex via Apify, returning structured JSON with matching pages, similar images, and more.

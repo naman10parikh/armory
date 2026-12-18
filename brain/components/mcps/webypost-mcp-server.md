@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-02T12:32:52Z"
+pushed_at: "2026-12-11T05:09:57Z"
 ---
 ## What it is
 MCP server that lets AI assistants like Grok automate webypost.com by checking account status and publishing posts with configurable privacy settings.

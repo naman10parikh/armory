@@ -8,13 +8,13 @@ source_url: https://github.com/760849256/houdini-mcp-cli
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-24T05:30:07Z"
+pushed_at: "2026-12-14T06:25:35Z"
 ---
 ## What it is
 Enables AI assistants and CLI tools to read and control Houdini scenes with a safety model that separates read and write operations.

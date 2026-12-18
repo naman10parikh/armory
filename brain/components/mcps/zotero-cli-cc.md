@@ -8,12 +8,12 @@ source_url: https://github.com/Agents365-ai/zotero-cli-cc
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 215
+stars: 223
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 23
+forks: 25
 pushed_at: "2026-09-07T05:07:30Z"
 ---
 ## What it is

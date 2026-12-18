@@ -8,12 +8,12 @@ source_url: https://github.com/mishrasanjeev/agentic-org
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-10-09T06:25:49Z"
+pushed_at: "2026-12-17T15:31:56Z"
 ---
 ## What it is
 MCP server `AgenticOrg`, catalogued on PulseMCP. Multi-agent platform with integrations for finance, HR, marketing, and operations workflows.

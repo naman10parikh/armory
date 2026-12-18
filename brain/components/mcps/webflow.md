@@ -8,12 +8,12 @@ source_url: https://github.com/webflow/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 140
+stars: 142
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 36
-pushed_at: "2026-10-06T16:05:36Z"
+forks: 39
+pushed_at: "2026-11-18T20:17:58Z"
 mentions: null
 ---
 ## What it is

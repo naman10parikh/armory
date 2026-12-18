@@ -8,13 +8,13 @@ source_url: https://github.com/xuanji86/gunstore-pos-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T12:57:04Z"
+pushed_at: "2026-12-17T21:29:11Z"
 ---
 ## What it is
 MCP server that wraps the GunStore-POS Frappe REST API, enabling AI agents to manage production settings, item pricing, records, and ATF operations via natural language commands.

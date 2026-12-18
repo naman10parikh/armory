@@ -8,13 +8,13 @@ source_url: https://github.com/recla93/NeuralStimulus
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-14T21:40:28Z"
+forks: 2
+pushed_at: "2026-12-15T23:27:17Z"
 ---
 ## What it is
 An MCP server that provides persistent semantic memory for LLMs by building a concept graph with vector search. It enables storing, linking, and retrieving concepts across conversations using Turso vector search and 256-dimensional embeddings.

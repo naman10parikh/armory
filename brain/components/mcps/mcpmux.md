@@ -8,12 +8,12 @@ source_url: https://github.com/mcpmux/mcp-mux
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-10-09T11:41:45Z"
+forks: 12
+pushed_at: "2026-12-17T14:25:55Z"
 ---
 ## What it is
 MCP server `McpMux`, catalogued on PulseMCP. Local gateway that connects all AI clients to configured servers through one endpoint.

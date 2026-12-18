@@ -8,12 +8,12 @@ source_url: https://github.com/daveyproctor/tika-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 1
 pushed_at: "2025-05-15T15:18:42Z"
 ---
 ## What it is

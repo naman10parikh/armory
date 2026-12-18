@@ -8,13 +8,13 @@ source_url: https://github.com/surendranb/free-image-library
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-03T13:21:52Z"
+pushed_at: "2026-12-11T08:32:11Z"
 ---
 ## What it is
 Enables keyless search and retrieval of millions of openly-licensed Creative Commons images and audio, with ready-to-paste attribution and license-awareness built into every result.

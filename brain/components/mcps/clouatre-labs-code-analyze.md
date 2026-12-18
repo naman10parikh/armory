@@ -8,12 +8,12 @@ source_url: https://github.com/clouatre-labs/aptu-coder
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-05T18:54:54Z"
+forks: 2
+pushed_at: "2026-12-14T02:53:04Z"
 ---
 ## What it is
 MCP server `Code Analyze`, catalogued on PulseMCP. Code structure analysis using tree-sitter with directory mapping and call graph tracing.

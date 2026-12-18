@@ -8,13 +8,13 @@ source_url: https://github.com/chainbase-labs/Agentkey
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 656
+stars: 687
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 69
-pushed_at: "2026-08-24T16:55:44Z"
+forks: 79
+pushed_at: "2026-12-11T07:29:47Z"
 ---
 ## What it is
 AgentKey is the execution layer between AI agents and the real internet. One MCP install gives your Claude / Cursor / n8n agent unified access to web search, scraping, and 20+ social platforms — no API juggling, one bill.

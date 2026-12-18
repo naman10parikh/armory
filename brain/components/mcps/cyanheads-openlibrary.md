@@ -12,8 +12,8 @@ stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-08T20:47:35Z"
+forks: 1
+pushed_at: "2026-12-15T06:29:28Z"
 ---
 ## What it is
 MCP server `Open Library`, catalogued on PulseMCP. Search books and authors, fetch editions, browse subjects, and resolve cover images from Open Library.

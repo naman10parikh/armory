@@ -8,13 +8,13 @@ source_url: https://github.com/aptabase/aptabase-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-08-10T13:43:06Z"
+forks: 1
+pushed_at: "2026-12-10T05:16:47Z"
 ---
 ## What it is
 Enables AI agents to query Aptabase analytics through MCP, including metrics, top events, countries, sessions, and more. Uses the dashboard's cookie-authenticated endpoints, so it requires an Aptabase auth session cookie.

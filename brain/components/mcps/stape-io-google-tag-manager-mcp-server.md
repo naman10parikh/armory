@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, marketing]
-stars: 227
-forks: 65
-pushed_at: "2026-10-07T12:36:37Z"
+stars: 259
+forks: 68
+pushed_at: "2026-12-17T20:14:19Z"
 ---
 ## What it is
 This server supports remote MCP connections, includes built-in Google OAuth, and provide an interface to the Google Tag Manager API.

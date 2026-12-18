@@ -8,13 +8,13 @@ source_url: https://github.com/sirsjg/flux
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 102
+stars: 110
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 21
-pushed_at: "2026-09-09T09:18:22Z"
+forks: 22
+pushed_at: "2026-12-14T13:04:59Z"
 ---
 ## What it is
 Enables AI agents to create, update, list, and delete tasks on a Kanban board via the Model Context Protocol, supporting multi-project management and real-time collaboration.

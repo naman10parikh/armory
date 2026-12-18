@@ -8,12 +8,12 @@ source_url: https://github.com/funplayai/funplay-godot-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 41
+stars: 62
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-07-31T04:00:09Z"
+pushed_at: "2026-10-10T04:09:40Z"
 ---
 ## What it is
 MCP server `Godot`, catalogued on PulseMCP. MCP server for Godot Engine: 120+ tools for AI agents to control scenes, scripts, and game assets in a running Godot project.

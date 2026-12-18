@@ -8,12 +8,12 @@ source_url: https://github.com/JosieBot26/prospector-mcp-email-finder
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 3
 pushed_at: "2026-03-05T05:53:30Z"
 ---
 ## What it is

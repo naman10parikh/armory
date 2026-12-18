@@ -8,13 +8,13 @@ source_url: https://github.com/mareurs/researcher
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-10T05:05:25Z"
+forks: 2
+pushed_at: "2026-11-15T05:44:34Z"
 ---
 ## What it is
 Fast AI research agent in Rust that plans sub-questions, searches the web, scrapes sources in parallel, and writes comprehensive markdown reports.

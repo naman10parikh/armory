@@ -8,13 +8,13 @@ source_url: https://github.com/KhanCold/merchantbench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 171
+stars: 174
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 19
+forks: 21
 pushed_at: "2026-10-09T15:43:01Z"
 ---
 ## What it is

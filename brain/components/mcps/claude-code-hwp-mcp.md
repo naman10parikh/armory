@@ -8,12 +8,12 @@ source_url: https://github.com/gmlcjf0326/claude-code-hwp-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-04-20T06:36:37Z"
 ---
 ## What it is

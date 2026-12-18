@@ -8,13 +8,13 @@ source_url: https://github.com/jgstew/bigfix-root-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-07T17:44:54Z"
+forks: 1
+pushed_at: "2026-12-13T06:51:52Z"
 ---
 ## What it is
 A read-only MCP server for the HCL BigFix root server REST API, enabling session relevance queries, client fast queries, and server/site/operator lookups through natural language.

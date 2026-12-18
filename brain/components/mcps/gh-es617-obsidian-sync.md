@@ -8,12 +8,12 @@ source_url: https://github.com/es617/obsidian-sync-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 59
+stars: 81
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-10-09T00:46:29Z"
+forks: 33
+pushed_at: "2026-12-17T05:09:03Z"
 ---
 ## What it is
 MCP server `Obsidian Sync`, catalogued on PulseMCP. Access Obsidian vaults via filesystem or CouchDB with Self-hosted LiveSync support.

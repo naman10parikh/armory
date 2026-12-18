@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:57:35Z"
+pushed_at: "2026-10-26T14:39:48Z"
 ---
 ## What it is
 An MCP server that tells your coding agent which analytics events your Payghaam journeys are waiting for, so it can add them to your app.

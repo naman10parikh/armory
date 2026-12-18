@@ -8,11 +8,11 @@ source_url: https://github.com/mthelm85/plutomcp.jl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 4
 pushed_at: "2026-09-24T02:45:57Z"
 ---
 ## What it is

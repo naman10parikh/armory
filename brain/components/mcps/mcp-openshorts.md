@@ -8,13 +8,13 @@ source_url: https://github.com/mutonby/openshorts
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6350
+stars: 10661
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1421
-pushed_at: "2026-10-09T10:03:45Z"
+forks: 2275
+pushed_at: "2026-12-18T00:21:38Z"
 ---
 ## What it is
 OpenShorts turns long videos into vertical clips readys for Social Media posting

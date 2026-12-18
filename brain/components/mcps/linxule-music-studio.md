@@ -8,12 +8,12 @@ source_url: https://github.com/linxule/mcp-music-studio
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 74
+stars: 82
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-10-05T08:12:58Z"
+forks: 11
+pushed_at: "2026-12-14T08:13:36Z"
 ---
 ## What it is
 MCP server `Music Studio`, catalogued on PulseMCP. Creative music composition tool with multi-instrument playback, style presets, visual sheet music, and ABC notation support.

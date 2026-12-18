@@ -8,13 +8,13 @@ source_url: https://github.com/workast/mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-28T05:50:25Z"
+pushed_at: "2026-12-07T05:29:14Z"
 ---
 ## What it is
 MCP host for Workast that exposes tools like task creation and health check over Streamable HTTP, authenticated via a workspace API key.

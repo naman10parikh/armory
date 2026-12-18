@@ -8,12 +8,12 @@ source_url: https://github.com/tocharianou/mcp-server-kibana
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 84
+stars: 89
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
-pushed_at: "2026-10-06T19:19:15Z"
+forks: 32
+pushed_at: "2026-12-04T22:22:03Z"
 ---
 ## What it is
 MCP server `Kibana`, catalogued on PulseMCP. Provides direct access to Kibana's API endpoints for querying server status, executing custom requests, and exploring available endpoints through a searchable interface for monitoring Elasticsearch clusters, managing visualizations, and troubleshooting deployments.

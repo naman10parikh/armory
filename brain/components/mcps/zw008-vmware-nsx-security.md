@@ -8,12 +8,12 @@ source_url: https://github.com/zw008/vmware-nsx-security
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-01T02:33:25Z"
+pushed_at: "2026-12-15T08:55:39Z"
 ---
 ## What it is
 MCP server `VMware NSX Security`, catalogued on PulseMCP. VMware NSX security management with DFW policies, security groups, Traceflow, and IDPS tools.

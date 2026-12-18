@@ -8,13 +8,13 @@ source_url: https://github.com/Bevel-Software/Hexis
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 94
+stars: 141
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-10-09T12:12:08Z"
+forks: 20
+pushed_at: "2026-12-18T13:11:58Z"
 ---
 ## What it is
 A git-backed MCP server that centrally manages AI agent skills, tools, and knowledge with role-based access, change requests, and a remote OAuth 2.1 endpoint.

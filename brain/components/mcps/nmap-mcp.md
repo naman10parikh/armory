@@ -8,12 +8,12 @@ source_url: https://github.com/Vorota-ai/nmap-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-02-11T18:48:45Z"
 ---
 ## What it is

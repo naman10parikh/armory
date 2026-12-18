@@ -8,13 +8,13 @@ source_url: https://github.com/Andiveli/mcp-cad
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T12:31:35Z"
+pushed_at: "2026-10-17T03:23:19Z"
 ---
 ## What it is
 MCP server for Autodesk Inventor that provides 32 tools for parametric control of CAD models via COM automation.

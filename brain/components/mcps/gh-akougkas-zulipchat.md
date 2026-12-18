@@ -8,12 +8,12 @@ source_url: https://github.com/akougkas/zulipchat-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 16
-pushed_at: "2026-09-17T10:47:11Z"
+pushed_at: "2026-12-11T13:37:52Z"
 ---
 ## What it is
 MCP server `Zulip Chat`, catalogued on PulseMCP. Connect AI to Zulip with 60+ tools for messaging, streams, events, and analytics.

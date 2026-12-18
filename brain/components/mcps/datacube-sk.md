@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-28T22:29:28Z"
+pushed_at: "2026-11-09T13:50:20Z"
 ---
 ## What it is
 Enables querying statistical data from the Statistical Office of the Slovak Republic via natural language or direct tool calls.

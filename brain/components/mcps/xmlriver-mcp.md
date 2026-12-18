@@ -8,13 +8,13 @@ source_url: https://github.com/artgas1/xmlriver-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-09-23T22:45:08Z"
+forks: 1
+pushed_at: "2026-11-24T10:36:36Z"
 ---
 ## What it is
 MCP server for XMLRiver enabling Google and Yandex SERP parsing, Yandex Wordstat keyword frequency, indexing checks, and account operations.

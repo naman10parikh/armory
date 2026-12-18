@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-03T12:47:57Z"
+pushed_at: "2026-12-17T14:47:36Z"
 ---
 ## What it is
 MCP server that helps AI assistants generate accurate code and guidance for Dynamsoft SDKs.

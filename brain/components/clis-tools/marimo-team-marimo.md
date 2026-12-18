@@ -8,14 +8,14 @@ source_url: https://github.com/marimo-team/marimo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23134
+stars: 24008
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1329
-pushed_at: "2026-10-13T00:19:25Z"
+forks: 1477
+pushed_at: "2026-12-18T12:09:20Z"
 ---
 ## What it is
 A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.

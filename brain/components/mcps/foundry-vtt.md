@@ -8,12 +8,12 @@ source_url: https://github.com/adambdooley/foundry-vtt-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 72
+stars: 92
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 95
-pushed_at: "2026-09-22T11:27:43Z"
+forks: 117
+pushed_at: "2026-12-05T16:29:59Z"
 ---
 ## What it is
 MCP server `Foundry VTT`, catalogued on PulseMCP. Connects Claude Desktop with Foundry Virtual Tabletop game sessions through Socket.IO to provide access to live character sheets, scene data, compendium searches, and world metadata for character analysis, rules lookups, campaign planning, and real-time game assistance.

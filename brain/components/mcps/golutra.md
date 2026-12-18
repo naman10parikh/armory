@@ -12,8 +12,8 @@ stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
-pushed_at: "2026-05-07T08:44:42Z"
+forks: 7
+pushed_at: "2026-11-18T08:14:20Z"
 ---
 ## What it is
 MCP server `Golutra`, catalogued on PulseMCP. Bridge for the Golutra collaboration platform providing chat, roadmap, context, and skill discovery tools.

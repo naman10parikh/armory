@@ -8,13 +8,13 @@ source_url: https://github.com/WillHsiaoNYC/NYC-Opendata-Capital-Projects-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-05T16:31:26Z"
+pushed_at: "2026-11-09T19:56:27Z"
 ---
 ## What it is
 Enables AI assistants to query NYC capital project data (schedule, budget, lifecycle) using 16 tools with domain rules like PID↔FMS many-to-many and role-aware agency attribution.

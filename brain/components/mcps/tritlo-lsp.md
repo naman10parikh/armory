@@ -8,11 +8,11 @@ source_url: https://github.com/tritlo/lsp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 127
+stars: 129
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 20
 pushed_at: "2025-07-21T16:43:01Z"
 ---
 ## What it is

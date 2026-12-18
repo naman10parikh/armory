@@ -8,13 +8,13 @@ source_url: https://github.com/OpenWeb-Ninja/openwebninja-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 41
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-09T11:51:50Z"
+forks: 6
+pushed_at: "2026-12-14T13:40:56Z"
 ---
 ## What it is
 Official MCP server for OpenWeb Ninja: 40+ real-time web data and SERP APIs (Google Maps, Amazon, jobs, Zillow, Trustpilot, web search, news, finance) exposed as MCP tools.

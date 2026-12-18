@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, cloud-platforms]
 stars: 1
-forks: 0
+forks: 1
 pushed_at: "2026-05-05T14:23:05Z"
 ---
 ## What it is

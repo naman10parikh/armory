@@ -8,11 +8,11 @@ source_url: https://github.com/pdmtt/brlaw_mcp_server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 38
+stars: 41
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 17
 pushed_at: "2025-07-29T16:27:53Z"
 ---
 ## What it is

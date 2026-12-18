@@ -8,13 +8,13 @@ source_url: https://github.com/DevinChen2014/douyin-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-20T06:56:42Z"
+pushed_at: "2026-10-20T07:25:20Z"
 ---
 ## What it is
 Read-only Douyin / 抖音 MCP by SocialDataX for hot search, work search/details, comments and replies, creator profiles, creator works, and creator series.

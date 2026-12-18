@@ -8,13 +8,13 @@ source_url: https://github.com/JuanCF/scrcpy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 114
+stars: 158
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
-pushed_at: "2026-09-23T04:45:08Z"
+forks: 25
+pushed_at: "2026-12-13T00:42:47Z"
 ---
 ## What it is
 MCP server that gives AI agents full vision and control over Android devices via ADB and scrcpy. Supports screenshots, input, apps, UI automation, shell, files, and clipboard.

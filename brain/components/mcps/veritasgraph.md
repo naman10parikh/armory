@@ -8,13 +8,13 @@ source_url: https://github.com/bibinprathap/VeritasGraph
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 324
+stars: 327
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 39
-pushed_at: "2026-10-06T17:46:40Z"
+forks: 40
+pushed_at: "2026-12-18T13:27:42Z"
 ---
 ## What it is
 Zero-trust, air-gapped Enterprise GraphRAG MCP server. Build knowledge graphs from local documents and run multi-hop, citation-grounded queries entirely offline with Ollama.

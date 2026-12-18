@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, sports]
 stars: 5
-forks: 3
+forks: 4
 pushed_at: "2026-03-04T20:11:48Z"
 ---
 ## What it is

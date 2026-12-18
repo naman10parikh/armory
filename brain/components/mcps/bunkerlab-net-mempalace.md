@@ -8,12 +8,12 @@ source_url: https://github.com/bunkerlab-net/mempalace
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 63
+stars: 69
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-10-03T08:41:20Z"
+pushed_at: "2026-12-12T09:20:02Z"
 ---
 ## What it is
 MCP server `Mempalace`, catalogued on PulseMCP. Local-first memory palace for AI assistants with structured memories, knowledge graphs, and diary entries.

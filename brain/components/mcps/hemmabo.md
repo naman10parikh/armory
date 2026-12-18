@@ -8,12 +8,12 @@ source_url: https://github.com/hemmabo-se/hemmabo-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-10-08T09:50:42Z"
+forks: 1
+pushed_at: "2026-12-18T06:18:51Z"
 ---
 ## What it is
 MCP server `HemmaBo`, catalogued on PulseMCP. Vacation rental booking infrastructure for independent hosts.

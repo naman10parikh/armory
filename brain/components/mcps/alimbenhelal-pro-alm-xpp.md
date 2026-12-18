@@ -8,11 +8,11 @@ source_url: https://github.com/alimbenhelal-pro/alm-xpp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-09-04T08:23:52Z"
 ---
 ## What it is

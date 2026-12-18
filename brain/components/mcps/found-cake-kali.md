@@ -8,12 +8,12 @@ source_url: https://github.com/found-cake/kali-mcp-go
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 25
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-20T15:49:28Z"
+pushed_at: "2026-12-12T23:51:49Z"
 ---
 ## What it is
 MCP server `Kali Linux Security Tools`, catalogued on PulseMCP. MCP server exposing Kali Linux security and penetration testing tools for use in authorized security research workflows.

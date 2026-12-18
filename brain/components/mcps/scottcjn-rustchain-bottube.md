@@ -12,8 +12,8 @@ stars: 119
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 54
-pushed_at: "2026-10-04T21:44:20Z"
+forks: 53
+pushed_at: "2026-12-06T02:52:24Z"
 ---
 ## What it is
 MCP server `RustChain + BoTTube`, catalogued on PulseMCP. Interacts with RustChain's Proof-of-Antiquity blockchain and BoTTube video platform for mining, video content, and agent-to-agent communication.

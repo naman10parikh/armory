@@ -8,13 +8,13 @@ source_url: https://github.com/oqva-digital/oqva-marketing-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T14:01:01Z"
+pushed_at: "2026-11-16T14:06:03Z"
 ---
 ## What it is
 Connect Claude to your marketing data from Google and Meta, enabling read and write operations on Search Console, Analytics, Tag Manager, Business Profile, and Meta platforms.

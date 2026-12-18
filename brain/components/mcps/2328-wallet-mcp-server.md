@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-16T23:53:41Z"
+pushed_at: "2026-12-02T05:39:52Z"
 ---
 ## What it is
 MCP server for managing a 2328 merchant account, providing tools for balances, exchange rates, invoices, static wallets, payouts, and conversions via natural language.

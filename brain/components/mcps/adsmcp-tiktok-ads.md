@@ -8,12 +8,12 @@ source_url: https://github.com/adsmcp/tiktok-ads-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 51
+stars: 57
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 17
-pushed_at: "2026-10-09T01:38:05Z"
+forks: 19
+pushed_at: "2026-12-06T14:49:23Z"
 ---
 ## What it is
 MCP server `TikTok Ads`, catalogued on PulseMCP. Integrates with TikTok's Business API to provide campaign management, performance analytics, creative asset handling, audience targeting, and automated report generation for advertising workflow automation across multiple advertiser accounts.

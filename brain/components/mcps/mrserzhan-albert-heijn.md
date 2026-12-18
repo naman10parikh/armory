@@ -8,11 +8,11 @@ source_url: https://github.com/mrserzhan/ah-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 29
 pushed_at: "2026-03-21T18:31:16Z"
 ---
 ## What it is

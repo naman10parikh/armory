@@ -8,13 +8,13 @@ source_url: https://github.com/GianlucaNaarden/theseo-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-11T10:33:00Z"
+pushed_at: "2026-10-29T11:40:42Z"
 ---
 ## What it is
 MCP server offering SEO scans, local Google Maps visibility checks, Dutch Claude skill search, and a business brain template.

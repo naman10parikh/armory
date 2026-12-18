@@ -8,12 +8,12 @@ source_url: https://github.com/gowtham0992/link
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 200
+stars: 233
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-09-28T21:28:17Z"
+pushed_at: "2026-12-16T04:53:06Z"
 ---
 ## What it is
 MCP server `Link`, catalogued on PulseMCP. Personal knowledge wiki maintained by LLMs with agent-optimized search and graph visualization.

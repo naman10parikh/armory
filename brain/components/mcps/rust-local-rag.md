@@ -8,11 +8,11 @@ source_url: https://github.com/ksaritek/rust-local-rag
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
+forks: 6
 pushed_at: "2025-06-11T00:44:49Z"
 ---
 ## What it is

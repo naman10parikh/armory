@@ -8,11 +8,11 @@ source_url: https://github.com/stevenstavrakis/obsidian-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 741
+stars: 757
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 94
+forks: 95
 pushed_at: "2026-10-08T10:08:26Z"
 mentions: 1
 ---

@@ -8,11 +8,11 @@ source_url: https://github.com/ryan7t/wanyi-watermark
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 29
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-06-20T20:38:17Z"
 ---
 ## What it is

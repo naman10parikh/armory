@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-25T20:19:56Z"
+pushed_at: "2026-10-19T16:07:28Z"
 ---
 ## What it is
 MCP server `CronAlert`, catalogued on PulseMCP. Manage CronAlert uptime monitors, check results, and handle incidents.

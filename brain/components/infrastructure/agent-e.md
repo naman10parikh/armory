@@ -8,13 +8,13 @@ source_url: https://github.com/EmergenceAI/Agent-E
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 1252
+stars: 1259
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, emergence]
-forks: 192
-pushed_at: "2026-05-04T07:51:00Z"
+forks: 194
+pushed_at: "2026-12-12T10:32:51Z"
 ---
 ## What it is
 Emergence AI agent-E browser agent: hierarchical LLM-based web automation that uses DOM distillation and action abstraction layers to achieve significantly higher benchmark accuracy than prior browser agents.

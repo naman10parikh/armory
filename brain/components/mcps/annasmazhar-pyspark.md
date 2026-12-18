@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-29T21:17:40Z"
+pushed_at: "2026-11-16T09:35:25Z"
 ---
 ## What it is
 MCP server `PySpark`, catalogued on PulseMCP. MCP server for running PySpark SQL queries and data transformations against Spark clusters.

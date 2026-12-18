@@ -8,13 +8,13 @@ source_url: https://github.com/markhm/billy-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2025-07-07T15:55:26Z"
+pushed_at: "2026-10-29T16:07:38Z"
 ---
 ## What it is
 Integrates Billy's accounting system with MCP, providing tools to manage invoices, contacts, products, payments, and more via natural language.

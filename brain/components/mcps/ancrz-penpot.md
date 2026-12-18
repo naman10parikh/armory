@@ -8,12 +8,12 @@ source_url: https://github.com/ancrz/penpot-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
-pushed_at: "2026-02-22T23:45:41Z"
+forks: 9
+pushed_at: "2026-11-15T22:20:03Z"
 ---
 ## What it is
 MCP server `Penpot`, catalogued on PulseMCP. Provides full programmatic access to self-hosted Penpot design instances with 68 tools covering projects, shapes, text, exports, comments, and component management.

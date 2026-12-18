@@ -8,13 +8,13 @@ source_url: https://github.com/drzamarian/n8n-mcp-community
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-05T12:12:09Z"
+pushed_at: "2026-12-14T12:34:28Z"
 ---
 ## What it is
 A security-focused MCP server for self-hosted n8n Community Edition, providing 44 bounded tools to manage workflows, nodes, executions, credentials, tags, and more via the n8n Public API.

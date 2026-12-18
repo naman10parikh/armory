@@ -8,12 +8,12 @@ source_url: https://github.com/briandconnelly/mcp-server-ipinfo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 44
+stars: 45
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-09-19T01:10:01Z"
+pushed_at: "2026-11-08T16:26:05Z"
 ---
 ## What it is
 MCP server `IP Geolocation`, catalogued on PulseMCP. Integrates with ipinfo.io API to provide IP geolocation services, enabling location-based insights and network analysis.

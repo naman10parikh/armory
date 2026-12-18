@@ -8,13 +8,13 @@ source_url: https://github.com/TIGER-AI-Lab/MMLU-Pro
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 429
+stars: 441
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, evals]
-forks: 58
+forks: 60
 pushed_at: "2026-03-18T03:57:33Z"
 ---
 ## What it is

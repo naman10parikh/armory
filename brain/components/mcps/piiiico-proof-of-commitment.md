@@ -8,12 +8,12 @@ source_url: https://github.com/piiiico/proof-of-commitment
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-06T00:25:14Z"
+pushed_at: "2026-11-29T06:25:21Z"
 ---
 ## What it is
 MCP server `Proof of Commitment`, catalogued on PulseMCP. Supply chain risk scoring for npm, PyPI, Cargo, and Go. 9 tools. Behavioral signals.

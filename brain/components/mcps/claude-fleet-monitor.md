@@ -8,13 +8,13 @@ source_url: https://github.com/andre-motta/claude-fleet-monitor
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-07T21:08:20Z"
+pushed_at: "2026-11-03T20:53:09Z"
 ---
 ## What it is
 Enables Claude Code sessions to query fleet status, focus terminals, and manage sessions programmatically via MCP tools.

@@ -8,13 +8,13 @@ source_url: https://github.com/aahlijia/dekko
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-09T11:59:36Z"
+forks: 1
+pushed_at: "2026-12-10T13:08:09Z"
 ---
 ## What it is
 Dekko is a static code map generator and codebase indexer.

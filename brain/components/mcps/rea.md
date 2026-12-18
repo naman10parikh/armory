@@ -8,13 +8,13 @@ source_url: https://github.com/morluto/rea
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 36983
+stars: 503566
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5322
-pushed_at: "2026-10-09T14:13:15Z"
+forks: 120501
+pushed_at: "2026-12-18T13:42:24Z"
 mentions: 2
 ---
 ## What it is

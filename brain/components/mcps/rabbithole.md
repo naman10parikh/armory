@@ -8,13 +8,13 @@ source_url: https://github.com/shlokkhemani/rabbithole
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 316
+stars: 338
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 43
-pushed_at: "2026-09-16T09:32:32Z"
+forks: 48
+pushed_at: "2026-10-27T06:14:28Z"
 ---
 ## What it is
 Rabbithole provides an infinite canvas for learning by allowing users to open documents, select text, ask questions, and receive answers that open as child documents, all running locally via an MCP server.

@@ -12,8 +12,8 @@ stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-09-04T14:18:41Z"
+forks: 3
+pushed_at: "2026-11-18T18:49:39Z"
 ---
 ## What it is
 MCP server `SeaTable`, catalogued on PulseMCP. Read, write, search, link, and query data in SeaTable bases.

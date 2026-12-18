@@ -8,12 +8,12 @@ source_url: https://github.com/ipgeolocation/ipgeolocation-io-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-10-09T13:55:24Z"
+forks: 6
+pushed_at: "2026-12-04T13:53:48Z"
 ---
 ## What it is
 MCP server `IPGeolocation.io`, catalogued on PulseMCP. IP geolocation, security intelligence, ASN lookups, timezone conversions, astronomy data, and user-agent parsing.

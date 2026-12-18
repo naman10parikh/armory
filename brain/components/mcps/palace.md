@@ -8,13 +8,13 @@ source_url: https://github.com/AncientiCe/palace-rs
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-27T09:59:40Z"
+forks: 4
+pushed_at: "2026-12-14T11:19:09Z"
 ---
 ## What it is
 A local-first memory retrieval engine for coding agents that stores project and conversation memory and retrieves source-grounded context through MCP.

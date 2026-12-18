@@ -12,8 +12,8 @@ stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-09-07T14:23:18Z"
+forks: 2
+pushed_at: "2026-12-14T13:01:47Z"
 ---
 ## What it is
 MCP server `Indigo Protocol`, catalogued on PulseMCP. Exposes Indigo Protocol iAsset prices, CDP analytics, stability pool data, staking positions, governance, and DEX operations on the Cardano blockchain.

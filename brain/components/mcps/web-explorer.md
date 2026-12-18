@@ -8,13 +8,13 @@ source_url: https://github.com/cutlerbenjamin1-cmd/web-explorer
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-13T00:10:53Z"
+pushed_at: "2026-12-17T10:30:26Z"
 ---
 ## What it is
 MCP server providing free, IP-direct tools for web search, crawling, anti-detect browsing, and structured data from Wikipedia, Wikidata, GitHub, and YouTube.

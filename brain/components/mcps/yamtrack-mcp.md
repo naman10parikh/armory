@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-29T04:42:50Z"
+forks: 1
+pushed_at: "2026-10-23T00:35:00Z"
 ---
 ## What it is
 Exposes the Yamtrack REST API as tools for LLMs, enabling media tracking and management through natural language.

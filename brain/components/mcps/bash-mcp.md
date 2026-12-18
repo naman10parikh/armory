@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2025-06-28T04:56:21Z"
+pushed_at: "2026-10-29T09:56:18Z"
 ---
 ## What it is
 Enables executing shell commands without permission prompts, including running commands and managing background processes.

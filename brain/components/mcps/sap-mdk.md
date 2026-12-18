@@ -8,12 +8,12 @@ source_url: https://github.com/sap/mdk-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-10-08T05:22:53Z"
+pushed_at: "2026-12-18T10:14:29Z"
 ---
 ## What it is
 MCP server `SAP MDK`, catalogued on PulseMCP. MCP server for AI-assisted development of SAP Mobile Development Kit cross-platform mobile applications.

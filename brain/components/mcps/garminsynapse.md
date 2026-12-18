@@ -8,13 +8,13 @@ source_url: https://github.com/kaivyy/garminsynapse
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-29T08:27:09Z"
+pushed_at: "2026-12-05T03:54:25Z"
 ---
 ## What it is
 Enables AI assistants to retrieve and analyze Garmin Connect health data, including daily summaries, sleep, HRV, workouts, and raw FIT files, while also supporting SQL queries on the underlying database.

@@ -8,11 +8,11 @@ source_url: https://github.com/zizzfizzix/mcp-server-bwt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-09-25T14:27:06Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-25T22:52:50Z"
+pushed_at: "2026-11-16T20:19:24Z"
 ---
 ## What it is
 MCP server `ClickUp`, catalogued on PulseMCP. ClickUp project management integration via the ClickUp REST API v2 with user-provided API credentials.

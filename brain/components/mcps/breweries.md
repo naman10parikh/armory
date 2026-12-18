@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-25T22:15:58Z"
+pushed_at: "2026-11-09T13:37:06Z"
 ---
 ## What it is
 MCP server `Breweries`, catalogued on PulseMCP. Brewery search and data from the Open Brewery DB.

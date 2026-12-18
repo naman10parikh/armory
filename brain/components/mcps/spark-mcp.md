@@ -8,13 +8,13 @@ source_url: https://github.com/feamster/spark-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-07-11T00:24:56Z"
+pushed_at: "2026-12-09T00:33:34Z"
 ---
 ## What it is
 Enables users to access, search, and analyze Spark Desktop meeting transcripts and emails through natural language via the Model Context Protocol.

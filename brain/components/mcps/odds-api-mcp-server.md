@@ -8,13 +8,13 @@ source_url: https://github.com/odds-api-io/odds-api-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-09-23T16:52:17Z"
+forks: 3
+pushed_at: "2026-12-18T12:29:09Z"
 ---
 ## What it is
 Enables AI assistants to access sports betting odds data from 265+ bookmakers across 34 sports, including events, odds, historical data, arbitrage, and value bets.

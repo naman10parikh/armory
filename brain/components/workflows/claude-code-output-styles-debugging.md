@@ -13,7 +13,7 @@ related: []
 tags: [claude-code, output-styles]
 stars: 2
 forks: 1
-pushed_at: "2025-09-18T18:14:32Z"
+pushed_at: "2026-11-12T07:28:11Z"
 ---
 ## What it is
 A small set of output styles for debugging: root cause analysis and a systematic, methodical approach to fixing bugs in Claude Code.

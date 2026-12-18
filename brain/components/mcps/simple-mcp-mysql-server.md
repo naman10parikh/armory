@@ -8,12 +8,12 @@ source_url: https://github.com/alexcc4/mcp-mysql-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
+forks: 11
 pushed_at: "2025-03-09T15:57:35Z"
 ---
 ## What it is

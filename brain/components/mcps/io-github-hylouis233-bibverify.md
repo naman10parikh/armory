@@ -8,13 +8,13 @@ source_url: https://github.com/Hylouis233/bibverify
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 99
+stars: 90
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-09T13:37:08Z"
+forks: 1
+pushed_at: "2026-12-10T00:33:24Z"
 ---
 ## What it is
 A multi-platform BibTeX reference verification and update tool with DOI-first lookup, dynamic source ranking, MCP tools, and skill export for AI assistants.

@@ -8,14 +8,14 @@ source_url: https://github.com/openai/codex
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 128373
+stars: 139033
 eval_score: null
 mentions: 287
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 20131
-pushed_at: "2026-10-09T13:15:57Z"
+forks: 21989
+pushed_at: "2026-12-18T13:33:14Z"
 ---
 ## What it is
 Lightweight coding agent that runs in your terminal

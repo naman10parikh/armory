@@ -8,11 +8,11 @@ source_url: https://github.com/fencith/openviking-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 1
 pushed_at: "2026-02-19T05:34:17Z"
 ---
 ## What it is

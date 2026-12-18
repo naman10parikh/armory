@@ -8,13 +8,13 @@ source_url: https://github.com/ChouChiu/MD3-Docs-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-29T12:36:56Z"
+pushed_at: "2026-11-09T11:12:55Z"
 ---
 ## What it is
 Provides AI assistants access to live Material Design 3 documentation including Foundations, Styles, and Components, returning official content as Markdown.

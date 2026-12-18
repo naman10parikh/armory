@@ -8,13 +8,13 @@ source_url: https://github.com/Stefan-Nitu/mcp-refactor-typescript
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-10-05T13:43:37Z"
+pushed_at: "2026-10-21T18:06:41Z"
 ---
 ## What it is
 A TypeScript/JavaScript refactoring MCP server that uses the TypeScript compiler to perform safe, type-aware code transformations such as renaming, extracting functions, and organizing imports across your codebase.

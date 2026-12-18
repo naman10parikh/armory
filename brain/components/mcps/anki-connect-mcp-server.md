@@ -8,13 +8,13 @@ source_url: https://github.com/spacholski1225/anki-connect-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2025-07-20T19:14:17Z"
+forks: 2
+pushed_at: "2026-11-02T16:49:57Z"
 ---
 ## What it is
 Enables AI assistants to interact with Anki flashcard collections through the AnkiConnect add-on, allowing creation, modification, searching, and management of flashcards and decks.

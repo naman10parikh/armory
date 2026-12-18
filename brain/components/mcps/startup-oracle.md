@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:44:19Z"
+pushed_at: "2026-11-09T14:44:04Z"
 ---
 ## What it is
 Evaluates startup ideas with a humorous, brutal verdict, including number of pivots required, a funny comparable, and a realistic YC rejection reason.

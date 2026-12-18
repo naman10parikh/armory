@@ -8,12 +8,12 @@ source_url: https://github.com/azeemkafridi/bulkpublish-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-05T18:51:13Z"
+pushed_at: "2026-12-15T06:51:32Z"
 ---
 ## What it is
 MCP server `BulkPublish`, catalogued on PulseMCP. Publish, schedule, and manage social media posts across 11 platforms via BulkPublish's API.

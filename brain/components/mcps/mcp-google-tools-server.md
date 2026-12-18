@@ -8,13 +8,13 @@ source_url: https://github.com/Artoxem/yet-another-google-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-02-27T06:58:02Z"
+forks: 5
+pushed_at: "2026-12-15T14:34:29Z"
 ---
 ## What it is
 A full-featured Model Context Protocol server that gives AI assistants real-time access to Google Workspace services including Drive, Gmail, Calendar, Sheets, Docs, and Apps Script.

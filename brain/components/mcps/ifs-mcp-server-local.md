@@ -8,13 +8,13 @@ source_url: https://github.com/knakit/ifs-mcp-server-local
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 21
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-09-08T06:45:26Z"
+forks: 12
+pushed_at: "2026-11-09T15:47:17Z"
 ---
 ## What it is
 Connect Claude to your IFS Cloud instance and interact with your ERP through natural conversation.

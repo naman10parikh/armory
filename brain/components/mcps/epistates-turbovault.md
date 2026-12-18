@@ -8,12 +8,12 @@ source_url: https://github.com/epistates/turbovault
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 155
+stars: 162
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
-pushed_at: "2026-10-08T18:22:44Z"
+forks: 31
+pushed_at: "2026-12-16T06:07:10Z"
 ---
 ## What it is
 MCP server `TurboVault (Obsidian)`, catalogued on PulseMCP. Transforms Obsidian vaults into intelligent knowledge systems with advanced editing capabilities, full-text search, link graph analysis, and atomic batch operations for research workflows and automated vault maintenance.

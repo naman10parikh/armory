@@ -8,13 +8,13 @@ source_url: https://github.com/Eyalm321/jlcpcb-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-06-03T22:46:18Z"
+forks: 1
+pushed_at: "2026-12-13T14:29:57Z"
 ---
 ## What it is
 MCP server for JLCPCB/LCSC component search, live stock and pricing, datasheets, and PCB/3D printing ordering via authenticated API.

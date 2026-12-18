@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T22:29:11Z"
+pushed_at: "2026-11-17T01:28:13Z"
 ---
 ## What it is
 MCP server `Zippopotam`, catalogued on PulseMCP. ZIP and postal code lookup via the Zippopotam.us API — returns city, state, country, and coordinates for any postal code.

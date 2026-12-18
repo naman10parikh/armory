@@ -8,14 +8,14 @@ source_url: https://github.com/OS-Copilot/ScienceBoard
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 137
+stars: 145
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, evals]
 forks: 14
-pushed_at: "2026-02-02T06:26:48Z"
+pushed_at: "2026-11-25T19:17:18Z"
 ---
 ## What it is
 [ICLR 2026] Code, benchmark and environment for "ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows"

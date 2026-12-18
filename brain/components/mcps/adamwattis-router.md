@@ -8,11 +8,11 @@ source_url: https://github.com/adamwattis/mcp-proxy-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 202
+stars: 201
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
+forks: 42
 pushed_at: "2025-02-02T01:42:51Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/Epochal-dev/open-notebook-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 46
+stars: 51
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
+forks: 15
 pushed_at: "2025-12-22T11:32:45Z"
 ---
 ## What it is

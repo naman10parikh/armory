@@ -8,13 +8,13 @@ source_url: https://github.com/jpazvd/unicefstats-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-06-08T02:29:36Z"
+pushed_at: "2026-11-16T07:31:02Z"
 ---
 ## What it is
 MCP server for UNICEF child development statistics. Query 790+ child-focused indicators across 200+ countries with disaggregations by sex, age, wealth quintile, and residence. No API key required.

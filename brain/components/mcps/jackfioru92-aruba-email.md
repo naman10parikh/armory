@@ -8,12 +8,12 @@ source_url: https://github.com/jackfioru92/mcp-aruba-email
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-02-24T08:38:54Z"
+forks: 7
+pushed_at: "2026-10-23T14:16:36Z"
 ---
 ## What it is
 MCP server `Aruba Email & Calendar`, catalogued on PulseMCP. Access Aruba email and calendar services

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-11T19:34:22Z"
+pushed_at: "2026-12-14T15:15:46Z"
 ---
 ## What it is
 MCP server that lists, installs, and removes applications on Linux targets via Peckboard, supporting local and remote SSH hosts with distro package managers and pip.

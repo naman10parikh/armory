@@ -8,11 +8,11 @@ source_url: https://github.com/box-community/mcp-server-box
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 101
+stars: 100
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 46
+forks: 48
 pushed_at: "2026-04-30T21:43:33Z"
 ---
 ## What it is

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-08T16:03:42Z"
+forks: 1
+pushed_at: "2026-12-08T02:30:23Z"
 ---
 ## What it is
 An MCP server that extends Jira and Confluence with tools for issue management, agile boards, attachments, and calendars.

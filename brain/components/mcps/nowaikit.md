@@ -8,13 +8,13 @@ source_url: https://github.com/aartiq/nowaikit
 license: Unlicense - libtelnet variant
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 21
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 11
-pushed_at: "2026-09-23T08:27:30Z"
+forks: 10
+pushed_at: "2026-11-21T00:34:38Z"
 ---
 ## What it is
 Enables AI to interact with ServiceNow instances via MCP, providing 400+ tools across all modules for automation, development, and management.

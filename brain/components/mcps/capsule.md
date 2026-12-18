@@ -8,13 +8,13 @@ source_url: https://github.com/hakiyaka/capsule
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-22T10:31:11Z"
+pushed_at: "2026-11-01T14:05:15Z"
 ---
 ## What it is
 Capsule is an MCP server that reduces model I/O by compressing outputs into exact-recoverable capsules, enabling efficient command execution, file editing, project analysis, and evidence expansion with safeguards.

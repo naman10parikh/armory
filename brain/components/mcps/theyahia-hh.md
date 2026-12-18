@@ -8,11 +8,11 @@ source_url: https://github.com/theyahia/hh-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 4
 pushed_at: "2026-09-06T08:40:59Z"
 ---
 ## What it is

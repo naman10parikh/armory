@@ -8,13 +8,13 @@ source_url: https://github.com/A1-x-Tech/mcp-avito-ads
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-04T11:15:10Z"
+pushed_at: "2026-12-10T20:57:31Z"
 ---
 ## What it is
 MCP server that enables natural-language interaction with the Avito Ads advertising API, including campaign, ad group, and creative management, statistics retrieval, fund transfers, and ORD paperwork filing.

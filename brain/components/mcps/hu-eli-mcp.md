@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-08T14:55:52Z"
+forks: 1
+pushed_at: "2026-11-21T14:13:43Z"
 ---
 ## What it is
 Enables AI agents to query Hungary's official legislation database (NJT) using native ELI identifiers, retrieving metadata and full text with verifiable citations.

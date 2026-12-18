@@ -8,12 +8,12 @@ source_url: https://github.com/yakub268/kalshi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-02-21T02:08:29Z"
+pushed_at: "2026-10-22T21:24:19Z"
 ---
 ## What it is
 MCP server `Kalshi Prediction Markets`, catalogued on PulseMCP. Search, analyze, and trade Kalshi prediction markets with portfolio tracking and order management.

@@ -8,12 +8,12 @@ source_url: https://github.com/ConnorBritain/mssql-mcp-reader
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 2
 pushed_at: "2026-08-04T21:36:02Z"
 ---
 ## What it is

@@ -12,8 +12,8 @@ stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-04-28T22:06:04Z"
+forks: 1
+pushed_at: "2026-10-09T17:56:17Z"
 ---
 ## What it is
 MCP server `PublishReady`, catalogued on PulseMCP. Analyzes writing quality and transforms AI-generated drafts into publication-ready prose using deterministic local analysis.

@@ -8,11 +8,11 @@ source_url: https://github.com/glassbead-tc/tinder-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 25
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2025-05-24T07:59:35Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-25T23:35:08Z"
+pushed_at: "2026-11-16T20:22:50Z"
 ---
 ## What it is
 MCP server `Disease Statistics`, catalogued on PulseMCP. COVID-19 and global disease statistics via the disease.sh API, with case counts by country, vaccination data, and historical trends.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-02T15:08:32Z"
+pushed_at: "2026-12-12T08:46:03Z"
 ---
 ## What it is
 Enables AI assistants to manage Backlog projects, issues, wikis, and pull requests via natural language, with multi-space support and secure OAuth authentication.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-04T10:08:12Z"
+pushed_at: "2026-10-15T07:01:56Z"
 ---
 ## What it is
 An MCP server that turns Gowin EDA build reports into structured data.

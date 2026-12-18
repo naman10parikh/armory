@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T04:07:24Z"
+pushed_at: "2026-12-09T19:54:53Z"
 ---
 ## What it is
 MCP server for Kenya community finance — SACCO finder, chama formation, cooperative benefits, loan guides, member rights.

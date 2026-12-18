@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, biology-medicine-and-bioinformatics]
-stars: 116
-forks: 36
-pushed_at: "2026-10-07T23:38:54Z"
+stars: 125
+forks: 39
+pushed_at: "2026-10-15T22:49:42Z"
 ---
 ## What it is
 An MCP server that provides access to medical information, drug databases, and healthcare resources. Enables AI assistants to query medical data, drug interactions, and clinical guidelines.

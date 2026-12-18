@@ -8,13 +8,13 @@ source_url: https://github.com/tum-gis/3dcitydb-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 24
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-07T22:56:19Z"
+forks: 3
+pushed_at: "2026-12-17T12:47:52Z"
 ---
 ## What it is
 Enables AI assistants to interact with 3DCityDB v5 through natural language, dynamically resolving object classes, properties, and codelists to answer spatial questions and execute SQL queries on CityGML data.

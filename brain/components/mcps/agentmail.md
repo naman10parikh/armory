@@ -8,14 +8,14 @@ source_url: https://github.com/agentmail-to/agentmail-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 68
+stars: 73
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
 mentions: null
-forks: 17
-pushed_at: "2026-10-09T04:53:59Z"
+forks: 20
+pushed_at: "2026-12-18T13:04:57Z"
 ---
 ## What it is
 MCP server `AgentMail`, catalogued on PulseMCP. Provides dedicated email inboxes for AI agents to send, receive, and query messages

@@ -8,13 +8,13 @@ source_url: https://github.com/conorbronsdon/avoid-ai-writing-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-03T03:43:05Z"
+pushed_at: "2026-12-18T02:03:17Z"
 ---
 ## What it is
 Provides local, deterministic scoring and detailed auditing of text for AI-writing patterns via two read-only tools, with no network calls or language models.

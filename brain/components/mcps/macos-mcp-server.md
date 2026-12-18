@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/macos-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-09T07:03:22Z"
+forks: 1
+pushed_at: "2026-11-21T18:37:10Z"
 ---
 ## What it is
 Control macOS system settings, apps, windows, audio, displays, screenshots, and Focus mode via MCP.

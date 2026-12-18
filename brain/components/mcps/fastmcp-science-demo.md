@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-09T20:06:09Z"
+pushed_at: "2026-12-01T06:40:31Z"
 ---
 ## What it is
 Exposes science functions like generating random points and plotting sine waves as MCP tools.

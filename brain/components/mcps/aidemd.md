@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-05-22T01:27:44Z"
+pushed_at: "2026-12-15T03:41:43Z"
 ---
 ## What it is
 MCP server `AIDE`, catalogued on PulseMCP. MCP server for intent-driven development that manages .aide specification files capturing architectural intent alongside code.

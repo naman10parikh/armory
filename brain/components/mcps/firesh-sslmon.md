@@ -8,12 +8,12 @@ source_url: https://github.com/firesh/sslmon-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-04-25T04:21:28Z"
+pushed_at: "2026-12-18T01:03:47Z"
 ---
 ## What it is
 MCP server `SSL Monitor`, catalogued on PulseMCP. Monitors SSL certificates and domain registrations with real-time certificate validation and WHOIS lookups to track expiration dates, registrar information, and certificate chain status for proactive renewal management and security auditing.

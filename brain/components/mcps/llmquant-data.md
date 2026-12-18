@@ -8,11 +8,11 @@ source_url: https://github.com/llmquant/data-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 80
+stars: 91
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 13
 pushed_at: "2026-08-27T18:27:42Z"
 ---
 ## What it is

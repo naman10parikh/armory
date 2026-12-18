@@ -8,12 +8,12 @@ source_url: https://github.com/dominodatalab/domino_mcp_server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-03-19T17:07:48Z"
 ---
 ## What it is

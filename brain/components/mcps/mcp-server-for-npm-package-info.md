@@ -8,13 +8,13 @@ source_url: https://github.com/snyk-labs/mcp-server-npm-goof
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 12
-pushed_at: "2026-09-02T10:14:10Z"
+forks: 19
+pushed_at: "2026-12-18T12:16:18Z"
 ---
 ## What it is
 Provides a tool to fetch npm package information via the Model Context Protocol.

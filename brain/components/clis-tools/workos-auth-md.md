@@ -8,14 +8,14 @@ source_url: https://github.com/workos/auth.md
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 626
+stars: 676
 eval_score: 1
 mentions: 2
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 54
-pushed_at: "2026-09-24T17:16:33Z"
+forks: 58
+pushed_at: "2026-11-24T19:10:32Z"
 ---
 ## What it is
 An open protocol that lets agents register for services on behalf of users — discoverable through a Markdown file at your domain.

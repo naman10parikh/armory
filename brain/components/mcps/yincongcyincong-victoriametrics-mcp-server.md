@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, databases]
 stars: 8
-forks: 8
+forks: 7
 pushed_at: "2026-10-08T02:12:48Z"
 ---
 ## What it is

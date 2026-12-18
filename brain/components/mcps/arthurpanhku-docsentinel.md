@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
-stars: 89
+stars: 94
 forks: 10
-pushed_at: "2026-10-09T07:01:48Z"
+pushed_at: "2026-12-09T18:15:20Z"
 ---
 ## What it is
 MCP server for AI agent for cybersecurity: automate assessment of documents, questionnaires & reports. Multi-format parsing, RAG knowledge base,Risks, compliance gaps, remediations.

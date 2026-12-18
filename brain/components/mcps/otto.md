@@ -8,13 +8,13 @@ source_url: https://github.com/0Smallcat0/otto
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-29T07:55:22Z"
+pushed_at: "2026-10-22T14:25:43Z"
 ---
 ## What it is
 Enables AI agents to operate a local financial terminal, including market data, backtesting, paper portfolio management, and news digest, through safe, gated tools over MCP.

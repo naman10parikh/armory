@@ -8,13 +8,13 @@ source_url: https://github.com/aws-samples/sample-mcp-identity-proxy-for-aws
 license: MIT No Attribution
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-02T06:15:32Z"
+pushed_at: "2026-11-01T23:35:54Z"
 ---
 ## What it is
 A client-side MCP proxy that injects OAuth 2.0 bearer tokens or API keys into MCP requests, enabling MCP clients to connect to OAuth/API-key-protected MCP servers like Amazon Bedrock AgentCore Gateway. It automatically fetches and refreshes credentials using AgentCore Identity or static values.

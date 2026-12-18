@@ -8,12 +8,12 @@ source_url: https://github.com/langfuse/mcp-server-langfuse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 175
+stars: 176
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 37
-pushed_at: "2025-02-16T14:03:25Z"
+forks: 40
+pushed_at: "2026-11-26T13:25:59Z"
 ---
 ## What it is
 MCP server `Langfuse Prompt Management`, catalogued on PulseMCP. Manages prompts in Langfuse with version control, label management, and support for both text and chat prompt formats.

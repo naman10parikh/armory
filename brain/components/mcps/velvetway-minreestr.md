@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-17T23:01:49Z"
+pushed_at: "2026-11-07T12:24:02Z"
 ---
 ## What it is
 MCP server `Russian Software Catalog`, catalogued on PulseMCP. Search Russia's official software catalog (каталогпо.рф) to discover domestic software alternatives and FSTEC/FSB-certified products.

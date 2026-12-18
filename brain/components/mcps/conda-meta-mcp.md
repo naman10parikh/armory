@@ -8,13 +8,13 @@ source_url: https://github.com/conda-incubator/conda-meta-mcp
 license: BSD 3-Clause
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-06T06:58:14Z"
+pushed_at: "2026-12-18T11:38:54Z"
 ---
 ## What it is
 An MCP server that exposes authoritative, read-only Conda ecosystem metadata for AI agents, enabling package search, dependency resolution, and other packaging queries without side effects.

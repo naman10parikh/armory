@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-01T20:28:50Z"
+pushed_at: "2026-12-08T19:17:45Z"
 ---
 ## What it is
 MCP server `CogmemAI`, catalogued on PulseMCP. Persistent encrypted cloud memory for AI coding assistants.

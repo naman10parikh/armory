@@ -8,11 +8,11 @@ source_url: https://github.com/neno-is-ooo/mcp-openverse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 22
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2025-06-12T15:38:34Z"
 ---
 ## What it is

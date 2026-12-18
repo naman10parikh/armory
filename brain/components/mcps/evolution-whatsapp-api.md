@@ -8,11 +8,11 @@ source_url: https://github.com/aiteks-ltda/mcp-evolution-whatsapp-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 33
+stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
+forks: 23
 pushed_at: "2025-10-15T07:10:44Z"
 ---
 ## What it is

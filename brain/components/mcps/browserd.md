@@ -8,13 +8,13 @@ source_url: https://github.com/Kawai-Senpai/Browsered
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-07T08:15:17Z"
+pushed_at: "2026-12-09T07:49:53Z"
 ---
 ## What it is
 A continuously-recording Chromium daemon exposed over MCP, enabling AI agents to query past network, console, and DOM activity and control a headed browser.

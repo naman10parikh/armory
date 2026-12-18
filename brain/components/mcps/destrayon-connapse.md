@@ -8,12 +8,12 @@ source_url: https://github.com/destrayon/connapse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-10-09T06:56:14Z"
+forks: 7
+pushed_at: "2026-12-15T18:46:45Z"
 ---
 ## What it is
 MCP server `Connapse`, catalogued on PulseMCP. Self-hosted knowledge backend for AI agents with persistent memory, hybrid search, and document management.

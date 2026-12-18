@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-13T15:00:20Z"
+pushed_at: "2026-10-15T10:42:18Z"
 ---
 ## What it is
 Enables tracking and managing expenses through a FastMCP server.

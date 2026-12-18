@@ -8,12 +8,12 @@ source_url: https://github.com/shadoprizm/cyberlens-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-20T14:11:02Z"
+pushed_at: "2026-12-10T13:53:39Z"
 ---
 ## What it is
 MCP server `CyberLens`, catalogued on PulseMCP. Security scanning for websites, public repositories, and Open CLAW skills.

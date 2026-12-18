@@ -8,12 +8,12 @@ source_url: https://github.com/jwulff/whisper-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-06T20:05:21Z"
+pushed_at: "2026-10-20T06:01:21Z"
 ---
 ## What it is
 MCP server `Whisper`, catalogued on PulseMCP. Local audio transcription using whisper.cpp with support for multiple Whisper models.

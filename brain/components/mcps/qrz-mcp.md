@@ -8,13 +8,13 @@ source_url: https://github.com/qso-graph/qrz-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-07T05:28:07Z"
+pushed_at: "2026-11-14T07:28:49Z"
 ---
 ## What it is
 MCP server for QRZ.com — callsign lookups, DXCC entity resolution, and logbook queries through any MCP-compatible AI assistant.

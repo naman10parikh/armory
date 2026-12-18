@@ -8,11 +8,11 @@ source_url: https://github.com/jackkuo666/semanticscholar-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 86
+stars: 88
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2025-03-25T09:36:38Z"
 ---
 ## What it is

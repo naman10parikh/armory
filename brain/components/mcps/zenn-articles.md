@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-01T01:01:57Z"
+pushed_at: "2026-12-01T02:23:30Z"
 ---
 ## What it is
 An MCP server for searching Zenn blog posts and generating frontend weekly content summaries.

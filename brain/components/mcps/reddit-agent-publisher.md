@@ -8,13 +8,13 @@ source_url: https://github.com/Bl0ck154/reddit-agent-publisher
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T08:30:34Z"
+pushed_at: "2026-12-01T01:46:33Z"
 ---
 ## What it is
 Enables AI agents to prepare, preview, and get human approval before publishing Reddit posts and comments via a local authenticated browser session, without Reddit API credentials.

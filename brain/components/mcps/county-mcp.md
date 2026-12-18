@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T04:07:20Z"
+pushed_at: "2026-12-09T19:40:48Z"
 ---
 ## What it is
 Provides access to Kenya 47-county local government data, including demographics, budgets, services, and contact information for all counties.

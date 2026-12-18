@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 5
 forks: 1
-pushed_at: "2026-03-09T00:48:27Z"
+pushed_at: "2026-10-29T06:58:39Z"
 ---
 ## What it is
 Argentine exchange rates for AI agents via DolarAPI. Dollar blue, oficial, MEP, CCL, crypto, tarjeta — plus currency conversion and spread calculator.

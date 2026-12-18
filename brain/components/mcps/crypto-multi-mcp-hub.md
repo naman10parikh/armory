@@ -8,13 +8,13 @@ source_url: https://github.com/PelleNybe/Crypto-MCP-Server---by-Corax-CoLAB
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-10-06T15:44:29Z"
+forks: 5
+pushed_at: "2026-12-15T22:55:10Z"
 ---
 ## What it is
 AI-driven command center for local crypto operations, integrating over a dozen MCPs for real-time market data, technical analysis, on-chain data, and autonomous trading agent execution.

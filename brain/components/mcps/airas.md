@@ -8,13 +8,13 @@ source_url: https://github.com/airas-org/airas
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 35
+stars: 45
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-09T11:26:52Z"
+forks: 3
+pushed_at: "2026-12-18T12:59:46Z"
 ---
 ## What it is
 MCP server for AIRAS, an open-source research automation platform. It provides tools for paper search, retrieval, hypothesis generation, experiment execution, and paper writing, enabling automated or interactive research directly from MCP clients.

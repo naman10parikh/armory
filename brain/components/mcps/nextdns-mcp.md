@@ -8,13 +8,13 @@ source_url: https://github.com/dmeiser/nextdns-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-07T17:26:03Z"
+pushed_at: "2026-12-18T03:21:40Z"
 ---
 ## What it is
 Enables AI assistants to manage NextDNS profiles, settings, logs, analytics, and security configurations through 70+ operations via the Model Context Protocol.

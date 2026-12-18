@@ -8,13 +8,13 @@ source_url: https://github.com/nestr-dev/nestr-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-05T09:34:02Z"
+pushed_at: "2026-12-18T09:34:34Z"
 ---
 ## What it is
 MCP server that connects AI assistants like Claude to your Nestr workspace, enabling task, project, role management, and organizational insights through natural language.

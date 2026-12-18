@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-10-09T10:34:39Z"
+forks: 5
+pushed_at: "2026-12-17T14:12:10Z"
 ---
 ## What it is
 Enables AI assistants to query, create, update, and propose changes to Infrahub infrastructure data through the Model Context Protocol, with branch isolation and human approval for changes.

@@ -8,13 +8,13 @@ source_url: https://github.com/barissozudogru/gha-intel-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T21:04:18Z"
+pushed_at: "2026-12-16T08:13:07Z"
 ---
 ## What it is
 MCP server that analyzes GitHub Actions workflow performance, audits configuration for optimization, and provides billing and cache usage insights.

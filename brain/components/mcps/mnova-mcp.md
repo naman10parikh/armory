@@ -8,13 +8,13 @@ source_url: https://github.com/cyx1874cyx/mnova-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-02T07:40:48Z"
+pushed_at: "2026-12-08T16:40:04Z"
 ---
 ## What it is
 MCP server for MestReNova 15 that enables processing 1D NMR data, importing ChemDraw structures, running Mnova Verify, and writing back assignments with audit trails.

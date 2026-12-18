@@ -8,11 +8,11 @@ source_url: https://github.com/cyanheads/filesystem-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 53
+stars: 55
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 30
+forks: 31
 pushed_at: "2025-07-22T08:38:17Z"
 ---
 ## What it is

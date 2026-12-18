@@ -8,12 +8,12 @@ source_url: https://github.com/wyre-technology/halopsa-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-06T12:11:09Z"
+pushed_at: "2026-12-17T18:35:06Z"
 ---
 ## What it is
 MCP server `HaloPSA`, catalogued on PulseMCP. Connects AI assistants to HaloPSA for managing tickets, clients, assets, agents, and invoices.

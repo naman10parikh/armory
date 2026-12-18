@@ -8,11 +8,11 @@ source_url: https://github.com/szhygulin/vaultpilot-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-09-30T18:57:35Z"
 ---
 ## What it is

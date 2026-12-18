@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-03-27T18:56:14Z"
+pushed_at: "2026-11-18T23:36:17Z"
 ---
 ## What it is
 MCP server `Strava Training`, catalogued on PulseMCP. Strava training data access deployed on Cloudflare Workers.

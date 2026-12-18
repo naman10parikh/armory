@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-09T07:13:59Z"
+pushed_at: "2026-12-17T11:47:34Z"
 ---
 ## What it is
 MCP server `AI-Connect`, catalogued on PulseMCP. Creates a communication bridge between multiple Claude Code instances using WebSocket connections for multi-agent collaboration and consensus-based decision making.

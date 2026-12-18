@@ -8,14 +8,14 @@ source_url: https://github.com/davebcn87/pi-autoresearch
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8162
+stars: 8568
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 466
-pushed_at: "2026-10-07T14:17:37Z"
+forks: 488
+pushed_at: "2026-12-04T11:04:56Z"
 ---
 ## What it is
 Autonomous experiment loop extension for pi

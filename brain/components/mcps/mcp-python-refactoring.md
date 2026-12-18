@@ -8,13 +8,13 @@ source_url: https://github.com/slamer59/mcp-python-refactoring
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-10-06T18:04:16Z"
+pushed_at: "2026-12-06T18:46:26Z"
 ---
 ## What it is
 Analyzes Python code and provides guided refactoring suggestions without automatically modifying code.

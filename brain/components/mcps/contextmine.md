@@ -8,13 +8,13 @@ source_url: https://github.com/mayflower/contextmine
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-10-05T04:41:02Z"
+forks: 9
+pushed_at: "2026-11-30T04:48:13Z"
 ---
 ## What it is
 Self-hosted documentation and code indexing with MCP integration.

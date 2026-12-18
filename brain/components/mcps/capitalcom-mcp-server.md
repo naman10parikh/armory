@@ -8,13 +8,13 @@ source_url: https://github.com/SimonTarara62/capitalcom-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-07T12:35:15Z"
+forks: 1
+pushed_at: "2026-12-16T13:34:25Z"
 ---
 ## What it is
 Unofficial Model Context Protocol server for the Capital.com Open API (built on capitalcom-cli)

@@ -8,11 +8,11 @@ source_url: https://github.com/whale-professor/3daistudio_skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 0
 pushed_at: "2026-04-26T20:45:38Z"
 ---
 ## What it is

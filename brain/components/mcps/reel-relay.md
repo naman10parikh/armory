@@ -8,12 +8,12 @@ source_url: https://github.com/siemd2/reel-relay
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 2
 pushed_at: "2026-07-16T21:21:03Z"
 ---
 ## What it is

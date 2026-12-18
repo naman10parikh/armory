@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-20T13:21:12Z"
+pushed_at: "2026-10-14T09:34:32Z"
 ---
 ## What it is
 MCP server for calculating profitable food combos from delivery chains in Voronezh. Provides menu parsing, best combo selection, price comparison, and health checks across multiple restaurant networks.

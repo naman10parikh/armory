@@ -8,12 +8,12 @@ source_url: https://github.com/acacian/aegis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 19
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-08-29T14:36:46Z"
+forks: 7
+pushed_at: "2026-12-02T00:12:20Z"
 ---
 ## What it is
 MCP server `Aegis`, catalogued on PulseMCP. Governs AI agent actions with YAML-based policies, approval gates, audit trails, and risk classification.

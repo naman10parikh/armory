@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-02T06:00:54Z"
+pushed_at: "2026-10-23T06:22:32Z"
 ---
 ## What it is
 MCP server that integrates with OneDrive and Excel Workbooks via Microsoft Graph API for creating and modifying worksheets.

@@ -8,12 +8,12 @@ source_url: https://github.com/memory-graph/memory-graph
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 251
+stars: 263
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 85
+forks: 84
 pushed_at: "2026-09-16T14:46:40Z"
 ---
 ## What it is

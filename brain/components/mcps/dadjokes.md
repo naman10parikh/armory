@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T23:04:37Z"
+pushed_at: "2026-11-09T13:45:46Z"
 ---
 ## What it is
 Provides dad jokes from icanhazdadjoke.com with tools for random jokes, keyword search, and retrieval by ID.

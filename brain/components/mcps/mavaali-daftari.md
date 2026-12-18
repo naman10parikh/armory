@@ -8,12 +8,12 @@ source_url: https://github.com/mavaali/daftari
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-05T01:06:09Z"
+pushed_at: "2026-12-12T19:13:17Z"
 ---
 ## What it is
 MCP server `Daftari`, catalogued on PulseMCP. Provides a curated markdown knowledge vault with hybrid search, RBAC, and git provenance tracking.

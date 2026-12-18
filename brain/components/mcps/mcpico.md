@@ -8,13 +8,13 @@ source_url: https://github.com/lxg2it/mcpico
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-03T06:08:32Z"
+pushed_at: "2026-10-17T12:32:46Z"
 ---
 ## What it is
 MCP proxy that bundles flat tool lists into hierarchical subcommand groups, reducing context token usage and improving tool discovery.

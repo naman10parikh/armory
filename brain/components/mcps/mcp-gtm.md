@@ -8,13 +8,13 @@ source_url: https://github.com/jamestomasino/mcp-gtm
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-14T17:53:02Z"
+pushed_at: "2026-12-14T20:02:28Z"
 ---
 ## What it is
 Enables LLMs to manage Google Tag Manager containers through exported JSON files, with full CRUD operations on tags, triggers, variables, and folders, plus validation and analysis tools.

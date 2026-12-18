@@ -8,13 +8,13 @@ source_url: https://github.com/tiptreesystems/althea-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-14T01:54:58Z"
+pushed_at: "2026-11-30T19:25:11Z"
 ---
 ## What it is
 Connects your personal Althea AI assistant to MCP-compatible tools like Codex and Claude, allowing you to send messages and retrieve conversation history.

@@ -8,13 +8,13 @@ source_url: https://github.com/yoruuuchan/akari-pulse
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-09-27T06:59:08Z"
+forks: 5
+pushed_at: "2026-11-24T09:02:22Z"
 ---
 ## What it is
 MCP server exposing self-hosted health data from a vivo WATCH GT via 14 tools for querying metrics like heart rate, SpO2, stress, and sleep over stdio and Streamable HTTP.

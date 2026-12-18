@@ -8,12 +8,12 @@ source_url: https://github.com/rwestergren/cronometer-api-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 60
+stars: 85
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 31
-pushed_at: "2026-10-08T11:19:23Z"
+forks: 51
+pushed_at: "2026-12-14T11:34:07Z"
 ---
 ## What it is
 MCP server `Cronometer`, catalogued on PulseMCP. Access Cronometer nutrition data including diary entries, macros, food search, and fasting history via the mobile API.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, communication]
-stars: 13
+stars: 15
 forks: 5
-pushed_at: "2026-09-22T05:39:23Z"
+pushed_at: "2026-12-02T01:58:06Z"
 ---
 ## What it is
 Local MCP server for Hey.com email. Read, search, send, reply, and manage the screener via locally cached session from Hey's webview auth.

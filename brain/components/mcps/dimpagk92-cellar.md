@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, os-automation]
-stars: 5
+stars: 6
 forks: 1
-pushed_at: "2026-10-07T14:25:21Z"
+pushed_at: "2026-12-17T14:48:20Z"
 ---
 ## What it is
 Hybrid computer-use runtime. Fuses accessibility tree + Chrome DevTools Protocol + vision into structured context with per-element confidence. 4 MCP tools (see/act/think/perceive). Continuous awareness engine (Cortex) with freshness + side-effect detection. Works offline with Ollama + local models.

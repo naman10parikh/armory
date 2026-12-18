@@ -8,12 +8,12 @@ source_url: https://github.com/king-of-the-grackles/reddit-research-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 254
+stars: 291
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
-pushed_at: "2026-09-08T09:48:22Z"
+forks: 32
+pushed_at: "2026-11-18T23:35:00Z"
 ---
 ## What it is
 MCP server `Reddit Research`, catalogued on PulseMCP. Turn Reddit into structured insights with full citations

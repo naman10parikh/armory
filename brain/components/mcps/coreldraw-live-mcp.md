@@ -8,12 +8,12 @@ source_url: https://github.com/CubicDev1/corel-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 7
 pushed_at: "2026-08-01T04:33:37Z"
 ---
 ## What it is

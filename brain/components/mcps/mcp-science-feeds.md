@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:24:40Z"
+pushed_at: "2026-11-09T14:39:08Z"
 ---
 ## What it is
 Provides curated science and space feeds (RSS/Atom/RDF) with tools to list feeds, read items, and fetch any feed by URL, enabling AI agents to access the latest scientific news.

@@ -8,12 +8,12 @@ source_url: https://github.com/zafety-vibin/grimoire-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-13T02:16:32Z"
+pushed_at: "2026-12-05T22:49:51Z"
 ---
 ## What it is
 MCP server `Grimoire`, catalogued on PulseMCP. TTRPG campaign database for AI assistants: NPCs, locations, factions, quests, sessions, lore, and knowledge graphs.

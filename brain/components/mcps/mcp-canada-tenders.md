@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-canada-tenders
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T22:19:05Z"
+pushed_at: "2026-11-09T13:38:31Z"
 ---
 ## What it is
 Access Canada government procurement opportunities from CanadaBuys open data, enabling tender searches and procurement monitoring without an API key.

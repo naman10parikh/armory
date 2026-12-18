@@ -8,11 +8,11 @@ source_url: https://github.com/secretiveshell/mcp-wolfram-alpha
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 75
+stars: 76
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
+forks: 20
 pushed_at: "2025-08-18T14:01:31Z"
 ---
 ## What it is

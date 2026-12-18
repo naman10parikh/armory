@@ -8,12 +8,12 @@ source_url: https://github.com/dakera-ai/dakera-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-08T17:20:59Z"
+forks: 2
+pushed_at: "2026-12-14T03:06:52Z"
 ---
 ## What it is
 MCP server `Dakera`, catalogued on PulseMCP. Decay-weighted vector memory for AI agents — 83 MCP tools for storing, recalling, searching, and building knowledge graphs with self-hosted Rust backend.

@@ -8,11 +8,11 @@ source_url: https://github.com/egulatee/mcp-server-codecov
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-02-20T12:09:11Z"
 ---
 ## What it is

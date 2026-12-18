@@ -8,12 +8,12 @@ source_url: https://github.com/erp-mafia/fortnox-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 40
+stars: 52
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
-pushed_at: "2026-04-28T15:53:16Z"
+forks: 35
+pushed_at: "2026-11-28T08:15:17Z"
 ---
 ## What it is
 MCP server `Fortnox`, catalogued on PulseMCP. Integrates with the Fortnox Swedish accounting system for managing invoices, customers, suppliers, orders, accounts, vouchers, and business intelligence analytics.

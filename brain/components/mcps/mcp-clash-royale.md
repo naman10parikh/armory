@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-25T22:52:20Z"
+forks: 1
+pushed_at: "2026-11-09T13:41:12Z"
 ---
 ## What it is
 Enables querying Clash Royale game data, including clan members, war logs, clan search, and tournament information, through natural language or direct tool calls.

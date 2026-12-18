@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2025-03-16T19:56:30Z"
+pushed_at: "2026-12-01T12:14:58Z"
 ---
 ## What it is
 MCP server `Pushover`, catalogued on PulseMCP. Integrates with Pushover.net to enable sending push notifications to various devices for real-time alerts and updates

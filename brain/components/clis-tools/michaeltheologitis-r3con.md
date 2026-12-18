@@ -8,14 +8,14 @@ source_url: https://github.com/michaeltheologitis/r3con
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-10-10T20:15:20Z"
+pushed_at: "2026-11-26T20:24:15Z"
 ---
 ## What it is
 R3Con: cited by 1 practitioner note in the Sentinel brain.

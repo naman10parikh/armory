@@ -8,12 +8,12 @@ source_url: https://github.com/harimxchoi/google-surf-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 291
+stars: 305
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 33
-pushed_at: "2026-09-10T17:08:27Z"
+pushed_at: "2026-11-19T09:59:38Z"
 ---
 ## What it is
 MCP server `Google Surf`, catalogued on PulseMCP. Search Google and extract article content using Playwright with a persistent Chrome profile, no API key required.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-29T04:24:08Z"
+pushed_at: "2026-10-21T14:18:29Z"
 ---
 ## What it is
 MCP server providing tools to verify task completion (tests pass and changes match claim) and confirm bug reproduction before fixing.

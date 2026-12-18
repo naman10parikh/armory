@@ -8,12 +8,12 @@ source_url: https://github.com/shareed2k/honey
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-10T02:17:47Z"
+pushed_at: "2026-10-18T14:22:54Z"
 ---
 ## What it is
 MCP server `Honey`, catalogued on PulseMCP. Search service instances across GCP, AWS, Kubernetes, Consul, and Proxmox.

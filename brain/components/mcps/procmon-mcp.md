@@ -8,12 +8,12 @@ source_url: https://github.com/0xhackerfren/ProcMon-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 87
+stars: 94
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 6
 pushed_at: "2026-05-06T16:19:13Z"
 ---
 ## What it is

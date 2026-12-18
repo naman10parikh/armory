@@ -8,12 +8,12 @@ source_url: https://github.com/MrMartiniMo/docmost-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 31
+stars: 36
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
+forks: 22
 pushed_at: "2026-02-01T03:24:54Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-04T09:43:46Z"
+pushed_at: "2026-10-22T12:55:17Z"
 ---
 ## What it is
 A Python MCP server that extracts URLs, page content (with browser rendering fallback), and text from images via OCR.

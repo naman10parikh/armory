@@ -8,13 +8,13 @@ source_url: https://github.com/nickgeorgeseo/mcp-gatehouse
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T14:58:29Z"
+pushed_at: "2026-12-14T15:59:41Z"
 ---
 ## What it is
 Permission tiers, approval gates, and audit logging for MCP servers.

@@ -8,13 +8,13 @@ source_url: https://github.com/PayRam/payram-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 158
+stars: 157
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-10-08T15:26:03Z"
+pushed_at: "2026-12-16T20:20:14Z"
 ---
 ## What it is
 Enables AI agents to deploy and operate a self-hosted, no-signup crypto payment gateway with multi-chain support, card-to-crypto checkout, and MCP tools for payment links and integration snippets.

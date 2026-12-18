@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4
-pushed_at: "2026-09-08T12:29:08Z"
+forks: 6
+pushed_at: "2026-11-20T13:49:14Z"
 ---
 ## What it is
 An interactive terminal UI, built with OpenTUI and React, that shows statistics for a GitHub user, e.g., time to review, size of authored PRs, comments, and more.

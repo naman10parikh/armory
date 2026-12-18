@@ -8,12 +8,12 @@ source_url: https://github.com/cyfrin/aderyn
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 796
+stars: 807
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 119
-pushed_at: "2026-10-04T14:49:16Z"
+forks: 127
+pushed_at: "2026-11-17T12:02:18Z"
 ---
 ## What it is
 MCP server `Aderyn`, catalogued on PulseMCP. Provides intelligent Solidity smart contract analysis through the Aderyn static analyzer, scanning codebases to identify security vulnerabilities, code quality issues, and potential exploits across multiple severity levels with support for Foundry and Hardhat projects.

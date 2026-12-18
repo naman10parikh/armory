@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-17T13:08:39Z"
+pushed_at: "2026-10-10T10:56:09Z"
 ---
 ## What it is
 Archives live web pages for offline replay with full interactivity, enabling AI agents to analyze page structure and behavior.

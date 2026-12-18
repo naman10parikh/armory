@@ -8,12 +8,12 @@ source_url: https://github.com/georgejeffers/etsy-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 8
 pushed_at: "2025-05-07T12:47:53Z"
 ---
 ## What it is

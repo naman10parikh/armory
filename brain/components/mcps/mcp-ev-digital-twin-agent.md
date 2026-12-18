@@ -8,13 +8,13 @@ source_url: https://github.com/mahmutcanborann/mcp-ev-digital-twin-agent
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-01T16:05:54Z"
+pushed_at: "2026-10-26T22:08:58Z"
 ---
 ## What it is
 An AI-powered EV Digital Twin platform for battery health monitoring, predictive maintenance, fleet analytics, and intelligent decision support using MCP tools for SOH prediction and RUL estimation.

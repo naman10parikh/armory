@@ -8,7 +8,7 @@ source_url: https://github.com/edwin-hao-ai/Awareness-Local
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 199
+stars: 201
 eval_score: null
 verified_at: 2026-05-27
 related: []

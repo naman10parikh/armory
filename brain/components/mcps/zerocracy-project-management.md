@@ -12,8 +12,8 @@ stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
-pushed_at: "2026-10-07T02:51:59Z"
+forks: 18
+pushed_at: "2026-12-18T12:38:59Z"
 ---
 ## What it is
 MCP server `Zerocracy`, catalogued on PulseMCP. Provides a bridge between Zerocracy's project management platform and development teams, offering actionable recommendations to improve productivity and focus through AI-assisted insights.

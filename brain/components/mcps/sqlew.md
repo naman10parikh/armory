@@ -8,13 +8,13 @@ source_url: https://github.com/sqlew-io/sqlew
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-08T01:38:17Z"
+pushed_at: "2026-11-12T07:39:53Z"
 ---
 ## What it is
 Stores architectural decisions in a SQL database for persistent AI agent memory, enabling cross-session continuity and duplicate detection.

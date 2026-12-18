@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T22:09:22Z"
+pushed_at: "2026-11-09T14:51:38Z"
 ---
 ## What it is
 Enables real-time access to US electricity generation, fuel mix, and demand data through natural language queries.

@@ -8,13 +8,13 @@ source_url: https://github.com/sandraschi/worldlabs-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-08T23:38:13Z"
+forks: 5
+pushed_at: "2026-12-18T03:45:38Z"
 ---
 ## What it is
 MCP gateway to World Labs Marble + Spark 2.0 for generating navigable 3D worlds from text, images, panoramas, multi-view sets, or video, and grounding a voice agent in scene coordinates.

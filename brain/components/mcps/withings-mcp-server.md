@@ -8,13 +8,13 @@ source_url: https://github.com/akutishevsky/withings-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 43
+stars: 50
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 11
-pushed_at: "2026-09-09T10:59:49Z"
+forks: 12
+pushed_at: "2026-12-12T10:17:27Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server that brings your Withings health data into Claude, allowing natural conversation access to sleep patterns, body measurements, workouts, heart data, and more.

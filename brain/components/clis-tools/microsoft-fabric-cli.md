@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/fabric-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 173
+stars: 178
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 65
-pushed_at: "2026-10-07T14:16:51Z"
+forks: 71
+pushed_at: "2026-12-10T19:13:33Z"
 ---
 ## What it is
 ⚡ Microsoft Fabric CLI

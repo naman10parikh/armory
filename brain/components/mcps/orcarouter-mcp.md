@@ -8,13 +8,13 @@ source_url: https://github.com/Continuum-AI-Corp/orcarouter-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-05-26T19:28:40Z"
+forks: 6
+pushed_at: "2026-10-22T07:05:30Z"
 ---
 ## What it is
 OrcaRouter MCP — browse 160+ LLM models with live pricing (no API key needed for catalog) and route chat completions through the OrcaRouter gateway with automatic fallback.

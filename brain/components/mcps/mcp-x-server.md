@@ -8,12 +8,12 @@ source_url: https://github.com/ccampora/mcp_xpp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 41
+stars: 42
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 24
+forks: 23
 pushed_at: "2026-06-16T15:01:20Z"
 ---
 ## What it is

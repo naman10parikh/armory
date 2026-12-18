@@ -8,13 +8,13 @@ source_url: https://github.com/punitarani/fli
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3215
+stars: 3580
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 400
-pushed_at: "2026-09-20T23:05:06Z"
+forks: 442
+pushed_at: "2026-11-25T22:59:19Z"
 ---
 ## What it is
 Enables flight search and fare calendar exploration by interacting with Google Flights' API, supporting detailed filters for origin, destination, dates, cabin class, airlines, and more.

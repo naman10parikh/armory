@@ -8,13 +8,13 @@ source_url: https://github.com/claude-world/notebooklm-skill
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 467
+stars: 517
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 60
-pushed_at: "2026-07-18T11:29:16Z"
+forks: 69
+pushed_at: "2026-10-21T05:52:48Z"
 ---
 ## What it is
 Bridges NotebookLM's research capabilities with Claude's content generation, enabling creation of notebooks, deep research queries, and structured content output from URLs, PDFs, or trending topics.

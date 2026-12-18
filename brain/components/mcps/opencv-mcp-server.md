@@ -8,12 +8,12 @@ source_url: https://github.com/GongRzhe/opencv-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 111
+stars: 114
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
+forks: 19
 pushed_at: "2025-09-11T04:41:40Z"
 ---
 ## What it is

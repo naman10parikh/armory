@@ -12,8 +12,8 @@ stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-02T03:34:53Z"
+forks: 1
+pushed_at: "2026-12-09T23:00:24Z"
 ---
 ## What it is
 MCP server `Petal Components`, catalogued on PulseMCP. Provides Phoenix LiveView component schemas from petal_components to AI coding assistants.

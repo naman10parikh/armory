@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-02T05:33:42Z"
+pushed_at: "2026-11-11T21:19:26Z"
 ---
 ## What it is
 Expense management and Gmail receipt capture for AI assistants and automation platforms.

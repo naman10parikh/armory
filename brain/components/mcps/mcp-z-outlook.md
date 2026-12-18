@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-09T12:57:11Z"
+pushed_at: "2026-12-07T13:13:28Z"
 ---
 ## What it is
 MCP server `Outlook`, catalogued on PulseMCP. Integrates with Microsoft Outlook for email search, composition, and category management with OAuth authentication.

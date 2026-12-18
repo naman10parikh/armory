@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-26T22:12:15Z"
+pushed_at: "2026-12-12T10:22:32Z"
 ---
 ## What it is
 Provides startup valuation methods with auditable calculations, readiness checks, and explanations through MCP tools.

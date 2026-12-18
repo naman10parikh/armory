@@ -8,11 +8,11 @@ source_url: https://github.com/qpd-v/mcp-deepwebresearch
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 86
+stars: 88
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
+forks: 22
 pushed_at: "2025-03-05T22:02:16Z"
 ---
 ## What it is

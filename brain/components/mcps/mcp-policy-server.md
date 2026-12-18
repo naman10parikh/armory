@@ -8,13 +8,13 @@ source_url: https://github.com/rcrsr/mcp-policy-server
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T21:38:35Z"
+pushed_at: "2026-12-01T16:42:58Z"
 ---
 ## What it is
 Provides token-efficient access to team policies and standards by allowing subagents to fetch specific sections using § notation, reducing context waste.

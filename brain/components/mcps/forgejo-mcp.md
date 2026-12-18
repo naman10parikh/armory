@@ -8,13 +8,13 @@ source_url: https://github.com/Sqcows/forgejo-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-06-18T10:05:41Z"
+forks: 4
+pushed_at: "2026-11-22T21:33:38Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server for Forgejo and Gitea instances, enabling AI assistants to interact with repositories, issues, pull requests, and more.

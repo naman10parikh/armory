@@ -8,12 +8,12 @@ source_url: https://github.com/builtwith/builtwith-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 41
+stars: 43
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-09-14T00:22:38Z"
+forks: 11
+pushed_at: "2026-12-06T10:06:20Z"
 ---
 ## What it is
 MCP server `BuiltWith`, catalogued on PulseMCP. Integrates with BuiltWith's technology detection API to identify and analyze web technologies used on specified domains, providing marketers and developers with comprehensive website stack information.

@@ -8,13 +8,13 @@ source_url: https://github.com/Liyan06/MiniCheck
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 228
+stars: 234
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 22
+forks: 24
 pushed_at: "2025-08-27T21:09:59Z"
 ---
 ## What it is

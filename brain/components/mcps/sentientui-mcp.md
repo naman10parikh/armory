@@ -8,13 +8,13 @@ source_url: https://github.com/SentientUI/mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T16:36:53Z"
+pushed_at: "2026-11-22T14:26:15Z"
 ---
 ## What it is
 MCP server for SentientUI that gives AI agents in Claude Code, Cursor, and Copilot direct access to experiment data and management actions.

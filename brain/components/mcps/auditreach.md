@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-25T04:28:57Z"
+pushed_at: "2026-11-04T03:54:48Z"
 ---
 ## What it is
 BYOK Reddit/YouTube research CLI with a tamper-evident, hash-chained audit log. Includes an MCP server for agent-native use.

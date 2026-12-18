@@ -8,11 +8,11 @@ source_url: https://github.com/pskill9/website-downloader
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 156
+stars: 158
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
+forks: 33
 pushed_at: "2024-12-24T20:29:17Z"
 ---
 ## What it is

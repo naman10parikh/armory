@@ -8,12 +8,12 @@ source_url: https://github.com/felixgeelhaar/coverctl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-05T14:36:55Z"
+pushed_at: "2026-12-14T06:46:31Z"
 ---
 ## What it is
 MCP server `Coverctl`, catalogued on PulseMCP. Provides domain-aware test coverage enforcement for Go projects.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-09T14:09:02Z"
+forks: 1
+pushed_at: "2026-12-16T16:47:08Z"
 ---
 ## What it is
 Enables natural-language access to OurFamilyWizard for co-parenting messages, calendar, expenses, and journal.

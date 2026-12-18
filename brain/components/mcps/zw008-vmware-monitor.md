@@ -8,12 +8,12 @@ source_url: https://github.com/zw008/vmware-monitor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-10-01T05:01:38Z"
+forks: 7
+pushed_at: "2026-12-16T13:11:10Z"
 ---
 ## What it is
 MCP server `VMware Monitor`, catalogued on PulseMCP. Read-only VMware vCenter and ESXi monitoring with code-level enforced safety.

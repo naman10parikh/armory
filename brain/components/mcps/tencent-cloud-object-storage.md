@@ -8,11 +8,11 @@ source_url: https://github.com/tencent/cos-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 38
+stars: 41
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 13
 pushed_at: "2025-11-14T02:56:32Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-16T03:02:15Z"
+pushed_at: "2026-12-10T08:41:42Z"
 ---
 ## What it is
 Sourced carbon emission factors + audit-traced calculations an AI can cite.

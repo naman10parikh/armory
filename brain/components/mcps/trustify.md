@@ -8,12 +8,12 @@ source_url: https://github.com/guacsec/trustify-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-06T09:12:59Z"
+pushed_at: "2026-12-18T11:32:33Z"
 ---
 ## What it is
 MCP server `Trustify`, catalogued on PulseMCP. Integrates with Trustify supply chain security platforms to query SBOMs and packages, retrieve vulnerability information by CVE ID or PURL, analyze dependencies for security issues, and access advisory data for vulnerability management and compliance tracking.

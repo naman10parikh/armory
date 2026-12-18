@@ -8,13 +8,13 @@ source_url: https://github.com/AndyAnh174/vibe-hnindex
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T00:37:23Z"
+pushed_at: "2026-10-23T04:42:50Z"
 ---
 ## What it is
 Local MCP server to index your codebase once and search it across AI sessions with keyword, semantic, or hybrid search, keeping all data on disk.

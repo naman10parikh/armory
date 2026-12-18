@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:21:56Z"
+pushed_at: "2026-11-09T14:38:27Z"
 ---
 ## What it is
 Converts RSS/Atom feeds to JSON via a single tool, enabling fetch of feed data as structured JSON through MCP.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-08-10T06:17:39Z"
+pushed_at: "2026-10-24T20:50:37Z"
 ---
 ## What it is
 Exposes Django admin's ModelAdmin as MCP tools, with identical permissions, form validation, and session authentication.

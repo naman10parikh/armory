@@ -8,11 +8,11 @@ source_url: https://github.com/addcontent/nuclei-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 49
+stars: 52
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 12
 pushed_at: "2025-08-04T11:23:07Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/Kir4kami/mcp-steamdt
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2025-12-04T02:43:00Z"
+pushed_at: "2026-10-20T15:35:58Z"
 ---
 ## What it is
 Enables querying Steam item prices, wear, and price history via the SteamDT API, allowing AI assistants to retrieve and analyze Steam marketplace data.

@@ -8,13 +8,13 @@ source_url: https://github.com/julioalberto64/iron-mcp-framework
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-08T07:10:22Z"
+pushed_at: "2026-10-19T20:35:20Z"
 ---
 ## What it is
 A framework for building MCP servers with standardized tools, authentication, logging, and multiple transports. Enables rapid development of secure, auditable MCP tools.

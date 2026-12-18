@@ -8,13 +8,13 @@ source_url: https://github.com/G-Core/gcore-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-09-17T04:14:21Z"
+forks: 7
+pushed_at: "2026-12-17T07:58:31Z"
 ---
 ## What it is
 Enables interaction with Gcore Cloud API via LLM assistants, providing tools for managing instances, networking, storage, AI/ML, and more.

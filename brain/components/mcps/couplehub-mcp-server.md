@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-12T00:50:23Z"
+pushed_at: "2026-11-17T22:32:27Z"
 ---
 ## What it is
 Enables couples to manage recipes, meal plans, calendar events, and grocery lists together.

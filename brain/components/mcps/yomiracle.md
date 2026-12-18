@@ -8,13 +8,13 @@ source_url: https://github.com/Yomiracle/trinity-lite
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-22T08:03:09Z"
+pushed_at: "2026-10-12T03:50:54Z"
 ---
 ## What it is
 Host MCP Servers

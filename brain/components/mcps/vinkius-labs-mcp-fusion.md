@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, frameworks]
-stars: 256
+stars: 255
 forks: 25
-pushed_at: "2026-09-20T18:36:06Z"
+pushed_at: "2026-11-23T14:29:49Z"
 ---
 ## What it is
 A TypeScript framework for building production-ready MCP servers with automatic tool discovery, multi-transport support (stdio/SSE/HTTP), built-in validation, and zero-config setup.

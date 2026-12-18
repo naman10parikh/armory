@@ -8,13 +8,13 @@ source_url: https://github.com/Space-C0wboy/Reliaquest-Greymatter-MCP-Server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-06-10T22:17:56Z"
+pushed_at: "2026-12-17T22:34:38Z"
 ---
 ## What it is
 Enables AI assistants to interact with the ReliaQuest GreyMatter platform via 146 tools across 22 domains for incident response, playbooks, cases, and more, including a generic graphql_query escape hatch.

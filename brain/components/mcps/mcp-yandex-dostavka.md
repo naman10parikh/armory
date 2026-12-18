@@ -8,13 +8,13 @@ source_url: https://github.com/A1-x-Tech/mcp-yandex-dostavka
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-04T11:31:22Z"
+pushed_at: "2026-12-10T21:00:53Z"
 ---
 ## What it is
 MCP server for Yandex Delivery B2B API, enabling natural language interaction to calculate delivery costs, create and manage express and platform delivery orders, track couriers, and handle pickup points.

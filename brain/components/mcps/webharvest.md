@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T23:08:09Z"
+pushed_at: "2026-12-05T23:06:56Z"
 ---
 ## What it is
 Enables web search and scraping through MCP, running locally with courtesy rate limiting and caching.

@@ -8,13 +8,13 @@ source_url: https://github.com/HasData/indeed-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T10:47:02Z"
+pushed_at: "2026-12-08T07:04:36Z"
 ---
 ## What it is
 Enables MCP clients to search Indeed job listings by keyword and location and retrieve full job postings as structured JSON, without requiring an Indeed developer account or partner approval.

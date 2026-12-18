@@ -8,12 +8,12 @@ source_url: https://github.com/mp-tool/komodo-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 43
+stars: 63
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
-pushed_at: "2026-10-05T10:07:27Z"
+forks: 19
+pushed_at: "2026-12-12T19:08:13Z"
 ---
 ## What it is
 MCP server `Komodo`, catalogued on PulseMCP. Manage Komodo container deployments, Docker stacks, servers, and infrastructure via AI.

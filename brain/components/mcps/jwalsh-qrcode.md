@@ -8,12 +8,12 @@ source_url: https://github.com/jwalsh/mcp-server-qrcode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-09-29T08:46:51Z"
+pushed_at: "2026-11-03T14:49:06Z"
 ---
 ## What it is
 MCP server `QR Code Generator`, catalogued on PulseMCP. Integrates with the qrencode utility to generate QR codes dynamically, supporting various output formats and configuration options for flexible use in applications and workflows.

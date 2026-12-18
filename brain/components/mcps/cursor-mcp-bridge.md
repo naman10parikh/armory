@@ -8,13 +8,13 @@ source_url: https://github.com/JaimeJunr/cursor-mcp-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-08T00:37:57Z"
+forks: 1
+pushed_at: "2026-12-15T17:12:15Z"
 ---
 ## What it is
 MCP server that lets any agent or MCP host delegate tasks to the Cursor CLI agent for fast, headless execution. Supports task delegation, project discovery, file analysis, and follow-up sessions.

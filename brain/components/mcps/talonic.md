@@ -12,8 +12,8 @@ stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-09T08:28:56Z"
+forks: 3
+pushed_at: "2026-12-18T12:17:00Z"
 ---
 ## What it is
 MCP server `Talonic`, catalogued on PulseMCP. Extracts structured, schema-validated data from PDFs, scans, images, spreadsheets, and forms.

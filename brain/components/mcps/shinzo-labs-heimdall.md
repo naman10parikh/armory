@@ -8,11 +8,11 @@ source_url: https://github.com/shinzo-labs/heimdall
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 4
 pushed_at: "2025-04-02T18:00:29Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/mwhesse/dataverse-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 23
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 16
 pushed_at: "2025-08-15T13:38:48Z"
 ---
 ## What it is

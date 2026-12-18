@@ -8,12 +8,12 @@ source_url: https://github.com/deltologic/datadoe-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-06T10:39:39Z"
+forks: 1
+pushed_at: "2026-12-18T12:52:29Z"
 ---
 ## What it is
 MCP server `DataDoe`, catalogued on PulseMCP. Connects to Amazon Seller Central, Vendor Central, and Amazon Ads APIs with managed authentication and rate limiting.

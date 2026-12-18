@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-02T12:58:15Z"
+pushed_at: "2026-12-10T14:23:22Z"
 ---
 ## What it is
 MCP server `P4 Plan`, catalogued on PulseMCP. Manage tasks, sprints, bugs, and comments in Perforce P4 Plan via its GraphQL API.

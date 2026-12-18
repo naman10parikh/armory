@@ -8,11 +8,11 @@ source_url: https://github.com/datastax/astra-db-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 42
+stars: 43
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
+forks: 23
 pushed_at: "2026-10-03T02:37:05Z"
 ---
 ## What it is

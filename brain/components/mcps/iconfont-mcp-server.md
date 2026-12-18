@@ -8,13 +8,13 @@ source_url: https://github.com/NingYuanLee/search-iconfont-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-17T03:39:05Z"
+pushed_at: "2026-11-02T04:17:31Z"
 ---
 ## What it is
 Enables AI assistants to search and download SVG icons from iconfont.cn, with support for style filtering and automatic login.

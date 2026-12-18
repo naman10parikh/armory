@@ -8,13 +8,13 @@ source_url: https://github.com/Mason-Levyy/myfitnesspal-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 22
+stars: 45
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
-pushed_at: "2026-09-30T18:01:23Z"
+forks: 29
+pushed_at: "2026-12-16T20:34:38Z"
 ---
 ## What it is
 Connect MyFitnessPal to Claude or any MCP client. Log meals, search food database with macros, track trends, and export nutrition history against your real MyFitnessPal diary.

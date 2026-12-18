@@ -8,13 +8,13 @@ source_url: https://github.com/JohnBreault/xlights-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 36
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-04-06T20:02:06Z"
+forks: 15
+pushed_at: "2026-12-07T00:36:33Z"
 ---
 ## What it is
 Analyzes music and generates xLights light show sequences, compatible with any MCP-compatible AI tool.

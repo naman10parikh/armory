@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T21:57:32Z"
+pushed_at: "2026-11-09T14:47:15Z"
 ---
 ## What it is
 MCP server `Ticketmaster`, catalogued on PulseMCP. Ticketmaster Discovery API for event search, venues, and attractions via a managed MCP endpoint.

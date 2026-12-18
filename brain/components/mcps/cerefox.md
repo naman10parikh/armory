@@ -8,13 +8,13 @@ source_url: https://github.com/fstamatelopoulos/cerefox
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-08T19:17:50Z"
+forks: 6
+pushed_at: "2026-12-14T02:36:03Z"
 ---
 ## What it is
 User-owned shared memory for AI agents, providing a persistent, curated knowledge layer with hybrid search and cross-agent coordination via Postgres + pgvector.

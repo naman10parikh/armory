@@ -8,12 +8,12 @@ source_url: https://github.com/selfagency/beans-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-05-07T00:26:43Z"
+pushed_at: "2026-11-02T17:55:19Z"
 ---
 ## What it is
 MCP server `Beans`, catalogued on PulseMCP. Integrates with the Beans CLI issue tracker for AI-powered workspace management.

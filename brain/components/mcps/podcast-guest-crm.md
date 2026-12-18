@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-25T04:29:12Z"
+pushed_at: "2026-11-21T09:09:08Z"
 ---
 ## What it is
 Manage podcast guest pipeline, outreach drafts, and analytics via 5 MCP tools.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-30T19:39:18Z"
+pushed_at: "2026-11-20T23:08:30Z"
 ---
 ## What it is
 Conecta sua conta Dock a agentes de IA via Open Finance Brasil para consultar saldos, extratos, faturas de cartão e investimentos em linguagem natural, com segurança e apenas leitura.

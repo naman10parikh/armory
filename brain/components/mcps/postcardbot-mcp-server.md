@@ -13,7 +13,7 @@ related: []
 tags: [mcp, communication]
 stars: 5
 forks: 1
-pushed_at: "2026-03-10T06:10:48Z"
+pushed_at: "2026-12-18T07:01:34Z"
 ---
 ## What it is
 Send real physical postcards worldwide via AI agents. Bulk send up to 500 recipients. Volume pricing from $0.72/card.

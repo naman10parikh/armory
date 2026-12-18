@@ -8,11 +8,11 @@ source_url: https://github.com/2051project/cryptoweather
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 5
 pushed_at: "2026-07-26T02:21:38Z"
 ---
 ## What it is

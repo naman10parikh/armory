@@ -8,13 +8,13 @@ source_url: https://github.com/ohneben/Anytype-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T10:52:32Z"
+pushed_at: "2026-12-13T17:08:47Z"
 ---
 ## What it is
 Enables AI assistants to interact with Anytype knowledge base via natural language, with Docker-based HTTP transport for always-on background operation.

@@ -8,13 +8,13 @@ source_url: https://github.com/handaas/agriculture-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-28T07:07:44Z"
+pushed_at: "2026-12-07T13:32:43Z"
 ---
 ## What it is
 Provides agricultural product price monitoring, price index tracking, and daily/weekly/monthly market report queries to support price fluctuation identification and market trend analysis.

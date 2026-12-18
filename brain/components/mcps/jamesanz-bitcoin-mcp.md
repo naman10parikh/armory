@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
 stars: 4
-forks: 4
-pushed_at: "2025-12-10T04:24:01Z"
+forks: 5
+pushed_at: "2026-10-15T22:49:37Z"
 ---
 ## What it is
 An MCP server that enables AI models to query the Bitcoin blockchain.

@@ -8,14 +8,14 @@ source_url: https://github.com/DaRL-GenAI/MASkills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4
+stars: 6
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 0
-pushed_at: "2026-09-22T00:15:55Z"
+forks: 2
+pushed_at: "2026-10-19T19:41:38Z"
 ---
 ## What it is
 [EMNLP'26 Findings] MASkills: Continual Skills Optimization for Multi-Agent LLM Systems

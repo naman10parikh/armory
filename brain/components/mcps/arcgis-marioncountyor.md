@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T21:51:37Z"
+pushed_at: "2026-11-09T13:30:19Z"
 ---
 ## What it is
 Enables access to Marion County, Oregon open geospatial data (parcels, addresses, zoning, public works) via ArcGIS Feature Services, allowing search, query, and schema inspection through natural language.

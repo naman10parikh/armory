@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:20:59Z"
+pushed_at: "2026-11-09T14:38:06Z"
 ---
 ## What it is
 Enables AI agents to query Swedish Parliament open data through natural language.

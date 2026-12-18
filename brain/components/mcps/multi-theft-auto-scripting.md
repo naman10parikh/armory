@@ -8,11 +8,11 @@ source_url: https://github.com/multitheftauto/mta-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 5
 pushed_at: "2026-07-31T13:48:20Z"
 ---
 ## What it is

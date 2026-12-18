@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T12:33:11Z"
+pushed_at: "2026-11-09T14:02:33Z"
 ---
 ## What it is
 Wraps the CheapShark API to enable game deal searches and price comparisons via MCP, no authentication required.

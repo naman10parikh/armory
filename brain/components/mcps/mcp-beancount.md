@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-10T10:03:29Z"
+pushed_at: "2026-12-15T07:00:40Z"
 ---
 ## What it is
 A read-only MCP server that gives AI agents structured access to a Beancount personal finance ledger.

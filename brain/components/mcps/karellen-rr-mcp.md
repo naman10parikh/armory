@@ -8,13 +8,13 @@ source_url: https://github.com/karellen/karellen-rr-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-30T00:06:32Z"
+pushed_at: "2026-10-11T00:21:50Z"
 ---
 ## What it is
 Enables LLM-powered debugging with rr reverse execution, allowing record and replay of program execution via GDB/MI for forward and reverse state inspection.

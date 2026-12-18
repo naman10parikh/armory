@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-05T17:26:10Z"
+forks: 1
+pushed_at: "2026-12-16T03:06:02Z"
 ---
 ## What it is
 Enables querying public transit data through the Transitous MOTIS API, including station search, journey routing, and generic API actions with caching and rate limiting.

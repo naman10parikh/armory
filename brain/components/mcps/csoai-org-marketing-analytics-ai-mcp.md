@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T03:48:15Z"
+pushed_at: "2026-12-07T02:18:15Z"
 ---
 ## What it is
 MCP server `Marketing Analytics AI`, catalogued on PulseMCP. Python MCP server for marketing analytics and campaign performance tools.

@@ -8,12 +8,12 @@ source_url: https://github.com/virtualsms-io/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-09-23T12:56:53Z"
+pushed_at: "2026-12-16T12:12:24Z"
 ---
 ## What it is
 MCP server `VirtualSMS`, catalogued on PulseMCP. Receive SMS verifications across 145+ countries using real physical SIM infrastructure.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-09-15T11:06:45Z"
+pushed_at: "2026-10-23T04:31:10Z"
 ---
 ## What it is
 MCP server `Unichat`, catalogued on PulseMCP. Interact with multiple LLM chat APIs through a unified interface.

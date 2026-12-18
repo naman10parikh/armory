@@ -8,11 +8,11 @@ source_url: https://github.com/arjunkmrm/mcp-minecraft
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 101
+stars: 105
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 12
 pushed_at: "2025-03-19T01:33:59Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/SakanaAI/AI-Scientist
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14692
+stars: 15153
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2057
-pushed_at: "2025-12-19T07:46:21Z"
+forks: 2097
+pushed_at: "2026-12-09T09:56:06Z"
 ---
 ## What it is
 The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑‍🔬

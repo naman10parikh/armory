@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-29T00:42:12Z"
+pushed_at: "2026-12-12T23:18:16Z"
 ---
 ## What it is
 MCP server `Snowflake`, catalogued on PulseMCP. Integrates with Snowflake databases through external browser authentication, enabling secure schema exploration and SQL query execution without storing credentials on disk.

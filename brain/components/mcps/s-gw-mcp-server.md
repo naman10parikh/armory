@@ -8,13 +8,13 @@ source_url: https://github.com/sgateway/s-gw
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-06T06:05:02Z"
+pushed_at: "2026-12-16T19:56:50Z"
 ---
 ## What it is
 A local stdio MCP server that enables coding agents to discover credential handles and create scoped action requests with local approval and sanitized output.

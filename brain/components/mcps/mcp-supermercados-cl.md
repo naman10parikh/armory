@@ -8,13 +8,13 @@ source_url: https://github.com/NLACE-COM/mcp-supermercados-cl
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 66
+stars: 71
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 11
-pushed_at: "2026-08-02T02:09:39Z"
+forks: 14
+pushed_at: "2026-10-16T15:05:56Z"
 ---
 ## What it is
 Enables searching products, comparing prices, and building optimal shopping lists across major Chilean supermarkets, using your local machine to access real-time prices and loyalty deals.

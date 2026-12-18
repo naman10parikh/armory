@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T10:19:52Z"
+pushed_at: "2026-12-10T15:17:56Z"
 ---
 ## What it is
 WordPress plugin that provides an MCP server for governed, agent-assisted Gutenberg content creation and revision with validation and design contracts.

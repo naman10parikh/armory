@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:45:12Z"
+pushed_at: "2026-11-09T14:44:18Z"
 ---
 ## What it is
 Enables querying tables from Moldova's National Bureau of Statistics via PxWeb, supporting metadata lookup and data retrieval.

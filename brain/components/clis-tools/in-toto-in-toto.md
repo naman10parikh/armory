@@ -8,13 +8,13 @@ source_url: https://github.com/in-toto/in-toto
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1052
+stars: 1070
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 168
+forks: 182
 pushed_at: "2026-08-27T21:33:28Z"
 ---
 ## What it is

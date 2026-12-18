@@ -8,13 +8,13 @@ source_url: https://github.com/HashLips/hashlips_art_engine
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7200
+stars: 7190
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4181
+forks: 4151
 pushed_at: "2024-04-24T07:56:29Z"
 ---
 ## What it is

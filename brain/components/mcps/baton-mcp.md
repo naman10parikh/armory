@@ -8,13 +8,13 @@ source_url: https://github.com/Kaseban/baton
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 27
+stars: 29
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-09-01T20:36:04Z"
+pushed_at: "2026-10-16T17:09:56Z"
 ---
 ## What it is
 Enables coding agents to convert and transfer sessions between different agent interfaces, allowing seamless continuation of work across agents.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-04-19T00:24:11Z"
+pushed_at: "2026-11-17T01:59:57Z"
 ---
 ## What it is
 MCP server `UnCorreoTemporal`, catalogued on PulseMCP. Temporary email for AI agents — create inboxes, wait for verification emails, extract OTPs, and automate signup flows.

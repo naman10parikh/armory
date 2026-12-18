@@ -8,11 +8,11 @@ source_url: https://github.com/gongrzhe/office-powerpoint-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1855
+stars: 1863
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 250
+forks: 255
 pushed_at: "2025-12-31T13:23:39Z"
 ---
 ## What it is

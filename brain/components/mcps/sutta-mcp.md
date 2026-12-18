@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-03T02:08:23Z"
+pushed_at: "2026-10-30T13:30:55Z"
 ---
 ## What it is
 Connects Claude with SuttaCentral to answer Buddhist questions with scriptural citations.

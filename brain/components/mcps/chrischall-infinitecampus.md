@@ -8,12 +8,12 @@ source_url: https://github.com/chrischall/infinitecampus-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-09T14:06:54Z"
+pushed_at: "2026-12-13T17:55:37Z"
 ---
 ## What it is
 MCP server `Infinite Campus`, catalogued on PulseMCP. Access Infinite Campus parent portal for grades, attendance, assignments, and messages.

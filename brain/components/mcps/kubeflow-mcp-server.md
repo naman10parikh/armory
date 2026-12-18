@@ -8,13 +8,13 @@ source_url: https://github.com/kubeflow/mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 47
+stars: 69
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 64
-pushed_at: "2026-10-06T19:24:33Z"
+forks: 129
+pushed_at: "2026-12-15T09:20:21Z"
 ---
 ## What it is
 Enables AI agents to plan, submit, monitor, and manage Kubeflow training jobs through natural language, without needing to learn Kubernetes or the Kubeflow SDK.

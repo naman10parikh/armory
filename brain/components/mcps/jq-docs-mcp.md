@@ -8,13 +8,13 @@ source_url: https://github.com/jiaweizhang1995/jq-docs-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-03-22T16:49:30Z"
+forks: 3
+pushed_at: "2026-12-03T10:01:16Z"
 ---
 ## What it is
 MCP server that provides AI with documentation for 221 JointQuant API functions and 2,479 data table fields, enabling accurate code generation without hallucination.

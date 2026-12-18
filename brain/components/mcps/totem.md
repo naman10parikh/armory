@@ -8,13 +8,13 @@ source_url: https://github.com/thebriangao/totem
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 125
+stars: 148
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 31
-pushed_at: "2026-09-16T00:45:26Z"
+forks: 43
+pushed_at: "2026-11-23T20:32:25Z"
 ---
 ## What it is
 Totem provides Claude with full read and write access to wearable device data, starting with Whoop, through its private iOS API.

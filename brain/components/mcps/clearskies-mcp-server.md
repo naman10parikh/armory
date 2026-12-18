@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-27T13:44:27Z"
+pushed_at: "2026-12-07T11:00:19Z"
 ---
 ## What it is
 Provides AI assistants with tools for code generation, documentation, and project scaffolding when building applications with the clearskies Python framework.

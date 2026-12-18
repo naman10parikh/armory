@@ -8,13 +8,13 @@ source_url: https://github.com/gtkcyber/compact_prompt
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-24T03:44:07Z"
+pushed_at: "2026-10-23T16:02:31Z"
 ---
 ## What it is
 This MCP server compacts prompts to save on token usage.

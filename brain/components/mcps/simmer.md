@@ -8,12 +8,12 @@ source_url: https://github.com/spartanlabsxyz/simmer-sdk
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 50
+stars: 58
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 17
-pushed_at: "2026-10-02T07:03:43Z"
+forks: 16
+pushed_at: "2026-12-14T06:18:47Z"
 ---
 ## What it is
 MCP server `Simmer`, catalogued on PulseMCP. Trade prediction markets with AI agents — skill discovery, automated research, and order execution on Simmer.markets.

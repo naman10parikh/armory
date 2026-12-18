@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-04-12T07:41:45Z"
+pushed_at: "2026-11-01T17:10:06Z"
 ---
 ## What it is
 MCP server `Microsoft Teams`, catalogued on PulseMCP. Connect AI agents to Microsoft Teams to read and send messages, list channels, and search chats.

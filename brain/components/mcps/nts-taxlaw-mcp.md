@@ -8,13 +8,13 @@ source_url: https://github.com/zisu17/korean-taxlaw-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-30T15:30:02Z"
+forks: 4
+pushed_at: "2026-12-15T07:52:33Z"
 ---
 ## What it is
 MCP server that directly queries the Korean National Tax Service tax law information system for tax law interpretations, precedents, and guidance. It supports exact document-number lookup, keyword search, and structured retrieval of ruling details and legal grounds.

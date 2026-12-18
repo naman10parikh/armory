@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 55
-forks: 8
-pushed_at: "2026-08-14T21:23:42Z"
+stars: 60
+forks: 9
+pushed_at: "2026-11-30T21:01:37Z"
 ---
 ## What it is
 Browse the web using filesystem commands (ls, cd, grep, click). 38 MCP tools map Chrome's Accessibility Tree to a virtual filesystem via a Chrome Extension.

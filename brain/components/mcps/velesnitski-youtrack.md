@@ -8,12 +8,12 @@ source_url: https://github.com/velesnitski/yt-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-10-02T07:31:49Z"
+forks: 5
+pushed_at: "2026-12-08T13:33:12Z"
 ---
 ## What it is
 MCP server `YouTrack`, catalogued on PulseMCP. Provides comprehensive access to YouTrack for issue tracking, agile boards, time tracking, and knowledge base management.

@@ -8,7 +8,7 @@ source_url: https://github.com/freestylefly/mcp-server-weread
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 578
+stars: 585
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

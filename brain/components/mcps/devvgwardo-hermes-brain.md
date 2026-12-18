@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-07-25T15:14:57Z"
+pushed_at: "2026-11-08T01:25:07Z"
 ---
 ## What it is
 MCP server `Hermes Brain`, catalogued on PulseMCP. Multi-agent orchestration MCP server with 30+ tools across 9 categories and shared SQLite database for agent coordination.

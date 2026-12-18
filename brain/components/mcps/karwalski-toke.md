@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-04T03:32:49Z"
+pushed_at: "2026-11-24T10:15:34Z"
 ---
 ## What it is
 MCP server `Toke`, catalogued on PulseMCP. Execute and analyze Toke programming language code with syntax checking and debugging.

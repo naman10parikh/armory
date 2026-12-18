@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-08-30T11:10:26Z"
+pushed_at: "2026-12-09T07:16:16Z"
 ---
 ## What it is
 MCP server `SlideForge`, catalogued on PulseMCP. Generate consulting-quality PowerPoint slides and decks from natural language using 38 professional templates.

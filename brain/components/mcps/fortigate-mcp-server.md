@@ -8,13 +8,13 @@ source_url: https://github.com/alpadalar/fortigate-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 46
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
-pushed_at: "2026-10-06T20:37:31Z"
+forks: 32
+pushed_at: "2026-12-03T08:38:00Z"
 ---
 ## What it is
 A production-ready MCP server for managing FortiGate firewalls, enabling AI assistants to manage firewall policies, network objects, routing, and device configurations.

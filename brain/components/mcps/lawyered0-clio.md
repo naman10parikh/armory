@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-04-24T01:46:05Z"
+pushed_at: "2026-11-05T05:09:18Z"
 ---
 ## What it is
 MCP server `Clio Manage`, catalogued on PulseMCP. Reads and writes Clio Manage legal practice data including contacts, matters, activities, and flat-fee billing.

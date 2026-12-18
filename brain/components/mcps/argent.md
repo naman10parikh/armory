@@ -8,13 +8,13 @@ source_url: https://github.com/software-mansion/argent
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3007
+stars: 3386
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 129
-pushed_at: "2026-10-09T12:28:45Z"
+forks: 174
+pushed_at: "2026-12-18T13:15:33Z"
 ---
 ## What it is
 Enables AI assistants to interact with iOS Simulators and Android Emulators, allowing autonomous app development, UI interaction, profiling, and debugging through natural language.

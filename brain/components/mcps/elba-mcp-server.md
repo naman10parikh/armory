@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-07T08:44:14Z"
+pushed_at: "2026-12-16T20:23:42Z"
 ---
 ## What it is
 Manage voice AI agents from Claude Code, Cursor, VS Code, or any MCP-compatible assistant.

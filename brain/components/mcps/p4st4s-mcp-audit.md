@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 8
 forks: 7
-pushed_at: "2026-09-07T14:06:20Z"
+pushed_at: "2026-10-18T11:51:51Z"
 ---
 ## What it is
 Transparent Go proxy that intercepts, signs, rate-limits, redacts, and audits all MCP JSON-RPC tool calls without modifying client or server.

@@ -8,13 +8,13 @@ source_url: https://github.com/ratelworks/agent-quality-oss
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-28T03:39:09Z"
+pushed_at: "2026-12-10T06:07:12Z"
 ---
 ## What it is
 An MCP server that provides 46 tools for construction quality management, enabling users to generate and review documents like ITP, NCR, and test reports using a domain ontology and legal standards.

@@ -8,13 +8,13 @@ source_url: https://github.com/bluematador/blue-matador-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2025-11-18T19:05:58Z"
+forks: 1
+pushed_at: "2026-12-14T22:31:23Z"
 ---
 ## What it is
 Enables natural language management of Bluematador monitoring, including cloud integrations, alerts, notifications, and team management.

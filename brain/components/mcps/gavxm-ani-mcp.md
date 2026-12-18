@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, art-culture]
-stars: 3
-forks: 2
+stars: 6
+forks: 4
 pushed_at: "2026-08-06T18:38:29Z"
 ---
 ## What it is

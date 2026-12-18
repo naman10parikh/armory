@@ -8,14 +8,14 @@ source_url: https://github.com/jdx/mise
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 34890
+stars: 37168
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1472
-pushed_at: "2026-10-10T23:07:11Z"
+forks: 1578
+pushed_at: "2026-12-18T05:17:56Z"
 ---
 ## What it is
 dev tools, env vars, task runner

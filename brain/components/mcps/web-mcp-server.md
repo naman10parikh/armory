@@ -8,13 +8,13 @@ source_url: https://github.com/RyanDam/EssentialMCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-10T03:08:18Z"
+pushed_at: "2026-10-29T00:40:04Z"
 ---
 ## What it is
 MCP server that exposes web_search and web_fetch tools, allowing LLM applications to search the web via DuckDuckGo and fetch page content as cleaned markdown.

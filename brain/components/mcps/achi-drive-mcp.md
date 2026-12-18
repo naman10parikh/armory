@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T08:10:46Z"
+pushed_at: "2026-12-03T19:13:13Z"
 ---
 ## What it is
 MCP server that lets AI agents access the user's Achi workspace (Drive files, Properties, Mail, Agent notes) with one token, enabling file operations, search, property management, and more.

@@ -8,12 +8,12 @@ source_url: https://github.com/dondai1234/master-fetch
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 887
+stars: 910
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 78
+forks: 80
 pushed_at: "2026-07-24T07:33:25Z"
 ---
 ## What it is

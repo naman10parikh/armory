@@ -8,12 +8,12 @@ source_url: https://github.com/hkopenai/hk-finance-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 7
 pushed_at: "2026-10-02T14:08:14Z"
 ---
 ## What it is

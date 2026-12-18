@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
 stars: 15
-forks: 4
-pushed_at: "2026-09-20T12:52:27Z"
+forks: 3
+pushed_at: "2026-11-17T15:11:22Z"
 ---
 ## What it is
 [finmap.org](https://finmap.org/) MCP server provides comprehensive historical data from the US, UK, Russian and Turkish stock exchanges. Access sectors, tickers, company profiles, market cap, volume, value, and trade counts, as well as treemap and histogram visualizations.

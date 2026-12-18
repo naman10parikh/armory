@@ -8,12 +8,12 @@ source_url: https://github.com/wilddatax/suppr-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 256
+stars: 257
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-09T07:45:35Z"
+pushed_at: "2026-11-28T15:17:43Z"
 ---
 ## What it is
 MCP server `Suppr`, catalogued on PulseMCP. AI-powered document translation and academic literature search with support for PDF, DOCX, and PPTX across 11 languages

@@ -8,13 +8,13 @@ source_url: https://github.com/rossshannon/Things3-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 45
+stars: 48
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-05-09T16:32:49Z"
+pushed_at: "2026-11-15T10:13:06Z"
 ---
 ## What it is
 Enables Claude to interact with Things 3 task management, allowing natural language task creation, project analysis, and GTD workflow automation.

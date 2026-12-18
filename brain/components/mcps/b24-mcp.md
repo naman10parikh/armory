@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-06T15:55:11Z"
+pushed_at: "2026-11-09T13:16:33Z"
 ---
 ## What it is
 A local MCP server for Bitrix24 that provides read-only access to portal data including calendar, tasks, chats, projects, call analytics, and people information.

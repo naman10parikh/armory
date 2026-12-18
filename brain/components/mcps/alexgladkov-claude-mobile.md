@@ -8,12 +8,12 @@ source_url: https://github.com/alexgladkov/claude-in-mobile
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 379
+stars: 387
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 35
-pushed_at: "2026-09-25T01:57:49Z"
+forks: 37
+pushed_at: "2026-11-24T11:58:06Z"
 ---
 ## What it is
 MCP server `Claude Mobile`, catalogued on PulseMCP. Provides unified mobile device automation for Android devices via ADB and iOS simulators via simctl, enabling screenshots, UI interactions, touch gestures, text input, and app management.

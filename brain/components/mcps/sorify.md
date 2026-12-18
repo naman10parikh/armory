@@ -8,13 +8,13 @@ source_url: https://github.com/rakutentech/sorify
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 49
+stars: 60
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-10-06T10:50:58Z"
+forks: 10
+pushed_at: "2026-10-21T07:44:26Z"
 ---
 ## What it is
 MCP server for Sorify QA testing platform, enabling AI agents to manage test suites, generate and run tests, and receive notifications through natural language commands.

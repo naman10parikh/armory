@@ -8,13 +8,13 @@ source_url: https://github.com/davenicoll/google-keep-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-04-06T22:01:42Z"
+pushed_at: "2026-10-18T20:04:28Z"
 ---
 ## What it is
 Enables AI-powered management of Google Keep notes, including search, create, update, delete, archive, and label operations.

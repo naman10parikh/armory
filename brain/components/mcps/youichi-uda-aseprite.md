@@ -8,12 +8,12 @@ source_url: https://github.com/youichi-uda/aseprite-mcp-pro
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-07-20T17:18:49Z"
+forks: 7
+pushed_at: "2026-12-16T03:31:15Z"
 ---
 ## What it is
 MCP server `Aseprite`, catalogued on PulseMCP. MCP server for controlling Aseprite pixel art editor, enabling AI assistants to create and edit sprites and animations.

@@ -8,13 +8,13 @@ source_url: https://github.com/romanstark/dorico-maestro
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-10T07:28:28Z"
+pushed_at: "2026-11-19T11:12:40Z"
 ---
 ## What it is
 An AI composition partner that remote-controls Steinberg Dorico through the Model Context Protocol, enabling composers to create, edit, play back, and refine musical scores using natural language.

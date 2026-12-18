@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T01:55:39Z"
+pushed_at: "2026-12-18T01:19:51Z"
 ---
 ## What it is
 MCP server for automating Detective Conan short video channel operations, enabling daily topic search, video frame extraction/analysis, and template-based script writing.

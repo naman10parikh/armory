@@ -8,13 +8,13 @@ source_url: https://github.com/esinecan/doctolib-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-08-05T20:32:44Z"
+forks: 3
+pushed_at: "2026-11-29T11:36:35Z"
 ---
 ## What it is
 MCP server for Doctolib that enables searching practitioners, checking availability, and booking or canceling appointments across Doctolib Germany, France, and Italy.

@@ -8,13 +8,13 @@ source_url: https://github.com/1clawAI/1claw-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-10-01T18:25:27Z"
+pushed_at: "2026-12-17T05:01:00Z"
 ---
 ## What it is
 MCP server for secure, just-in-time secret retrieval from 1claw vault and malicious content inspection, enabling AI agents to access secrets and security analysis.

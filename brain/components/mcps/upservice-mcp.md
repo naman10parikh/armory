@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-27T14:05:20Z"
+pushed_at: "2026-12-14T11:36:07Z"
 ---
 ## What it is
 Manages employees, projects, sprints, tasks, tags, directories, and channel messages via the Upservice Public API.

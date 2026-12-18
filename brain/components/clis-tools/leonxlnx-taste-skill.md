@@ -8,14 +8,14 @@ source_url: https://github.com/Leonxlnx/taste-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 94412
+stars: 130784
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6422
-pushed_at: "2026-10-09T21:58:20Z"
+forks: 8867
+pushed_at: "2026-12-18T13:15:09Z"
 ---
 ## What it is
 Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop

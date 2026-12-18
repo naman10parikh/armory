@@ -8,11 +8,11 @@ source_url: https://github.com/orellazri/coda-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 63
+stars: 62
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 34
+forks: 33
 pushed_at: "2026-03-31T02:54:01Z"
 ---
 ## What it is

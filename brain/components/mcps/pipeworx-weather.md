@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T22:20:40Z"
+pushed_at: "2026-11-06T20:49:37Z"
 ---
 ## What it is
 MCP server `Pipeworx Weather`, catalogued on PulseMCP. Real-time weather conditions and multi-day forecasts via Open-Meteo, with no API key required.

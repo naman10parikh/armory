@@ -8,13 +8,13 @@ source_url: https://github.com/algony-tony/mymcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T03:41:17Z"
+pushed_at: "2026-12-14T03:38:04Z"
 ---
 ## What it is
 Exposes full Linux system control to AI clients via MCP tools for bash execution, file operations, and search, with configurable permissions and audit logging.

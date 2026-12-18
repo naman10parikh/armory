@@ -8,12 +8,12 @@ source_url: https://github.com/techdocsstudio/biel-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-09T13:49:15Z"
+pushed_at: "2026-12-09T14:16:43Z"
 ---
 ## What it is
 MCP server `Biel`, catalogued on PulseMCP. Provides access to documentation and knowledge bases through a remote proxy architecture, enabling conversational queries of product documentation, API specifications, and troubleshooting guides without direct API integration.

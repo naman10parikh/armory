@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T01:35:32Z"
+pushed_at: "2026-12-15T04:23:00Z"
 ---
 ## What it is
 Enables text-to-speech generation via Fish Audio models, including voice library browsing and task management.

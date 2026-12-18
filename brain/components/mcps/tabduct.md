@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T14:01:59Z"
+pushed_at: "2026-11-24T16:40:38Z"
 ---
 ## What it is
 Enables CLI coding agents to interact with your live browser tabs via MCP, using your real sessions and cookies without a sandbox.

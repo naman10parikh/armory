@@ -8,11 +8,11 @@ source_url: https://github.com/songpengfei1111-dot/tracesearch_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 22
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 8
 pushed_at: "2026-01-23T10:41:36Z"
 ---
 ## What it is

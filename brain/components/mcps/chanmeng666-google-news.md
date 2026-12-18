@@ -8,12 +8,12 @@ source_url: https://github.com/chanmeng666/server-google-news
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 129
+stars: 133
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 21
-pushed_at: "2026-09-18T00:07:30Z"
+pushed_at: "2026-11-06T00:46:13Z"
 ---
 ## What it is
 MCP server `Google News`, catalogued on PulseMCP. Integrates with Google News via SerpAPI to enable querying and retrieving current news articles, headlines, and related information for applications like news aggregation and trend analysis.

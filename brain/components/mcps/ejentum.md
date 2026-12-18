@@ -12,8 +12,8 @@ stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-06-11T11:19:12Z"
+forks: 5
+pushed_at: "2026-12-14T02:19:50Z"
 ---
 ## What it is
 MCP server `Ejentum`, catalogued on PulseMCP. Augmented AI reasoning with 4 harnesses, 679 runtime abilities, and dynamic capability injection.

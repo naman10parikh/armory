@@ -8,11 +8,11 @@ source_url: https://github.com/sverklo/sverklo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 82
+stars: 83
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 12
 pushed_at: "2026-08-12T15:48:37Z"
 ---
 ## What it is

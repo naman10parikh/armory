@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T21:26:46Z"
+pushed_at: "2026-11-09T14:39:43Z"
 ---
 ## What it is
 MCP server `Pipeworx SEC`, catalogued on PulseMCP. Wraps SEC EDGAR public APIs for company filings, financial disclosures, and regulatory data.

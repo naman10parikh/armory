@@ -8,13 +8,13 @@ source_url: https://github.com/Arav-Arun/Spenzo
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-09T10:57:45Z"
+pushed_at: "2026-12-02T14:49:53Z"
 ---
 ## What it is
 Omni-chain financial MCP server that tracks expenses, manages Web3 portfolios, simulates DEX swaps, and generates payment links via natural language in WhatsApp and Claude Desktop.

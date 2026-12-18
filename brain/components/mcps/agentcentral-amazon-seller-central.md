@@ -8,12 +8,12 @@ source_url: https://github.com/agentcentral-to/agent-central-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-06T15:52:32Z"
+pushed_at: "2026-12-05T18:37:57Z"
 ---
 ## What it is
 MCP server `Agent Central Amazon Seller Central`, catalogued on PulseMCP. Access Amazon Ads, Seller Central, inventory, orders, and finance data through Agent Central's hosted MCP service.

@@ -8,12 +8,12 @@ source_url: https://github.com/aaymeloglu/venmo-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-09-09T03:37:38Z"
+forks: 1
+pushed_at: "2026-12-15T21:30:21Z"
 ---
 ## What it is
 MCP server `Venmo`, catalogued on PulseMCP. Integrates with Venmo for sending money, requesting payments, searching users, and managing transactions.

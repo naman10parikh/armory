@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T12:21:22Z"
+pushed_at: "2026-11-16T20:25:07Z"
 ---
 ## What it is
 MCP server `Exchange`, catalogued on PulseMCP. Retrieves real-time and historical currency exchange rates sourced from the European Central Bank via the Frankfurter API.

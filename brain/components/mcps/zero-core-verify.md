@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-23T20:12:47Z"
+pushed_at: "2026-12-14T10:46:44Z"
 ---
 ## What it is
 MCP server `Zero Core Verify`, catalogued on PulseMCP. Post-transaction outcome verification for agents using LLM-as-judge scoring.

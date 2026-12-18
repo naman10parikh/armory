@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-05T13:46:19Z"
+pushed_at: "2026-12-16T00:29:25Z"
 ---
 ## What it is
 MCP server `Rendezvous`, catalogued on PulseMCP. Finds fair meeting points for multiple participants using isochrone-based travel time calculations.

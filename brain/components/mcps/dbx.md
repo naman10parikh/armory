@@ -8,13 +8,13 @@ source_url: https://github.com/t8y2/dbx
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25380
+stars: 33895
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2296
-pushed_at: "2026-10-09T13:47:27Z"
+forks: 3051
+pushed_at: "2026-12-18T11:53:39Z"
 ---
 ## What it is
 MCP server for DBX, a universal database manager supporting 70+ databases, enabling natural language queries and database management through MCP.

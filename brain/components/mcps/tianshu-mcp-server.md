@@ -8,13 +8,13 @@ source_url: https://github.com/magicyuan876/mineru-tianshu
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 837
+stars: 876
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 129
-pushed_at: "2026-09-28T00:49:06Z"
+forks: 142
+pushed_at: "2026-10-16T01:47:45Z"
 ---
 ## What it is
 Enables AI assistants to process documents, images, audio, and video via MCP protocol, converting unstructured data into structured Markdown/JSON.

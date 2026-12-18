@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
-stars: 10
+stars: 11
 forks: 8
-pushed_at: "2026-09-27T03:27:36Z"
+pushed_at: "2026-12-04T01:55:32Z"
 ---
 ## What it is
 An integration that allows Claude Desktop to interact with Hacker News using the Model Context Protocol (MCP).

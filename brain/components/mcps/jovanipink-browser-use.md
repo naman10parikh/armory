@@ -8,12 +8,12 @@ source_url: https://github.com/jovanipink/mcp-browser-use
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 62
+stars: 64
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-09-26T11:02:58Z"
+pushed_at: "2026-12-18T03:06:39Z"
 ---
 ## What it is
 MCP server `Browser Use`, catalogued on PulseMCP. Integrates browser automation with natural language commands for web scraping, form filling, and visual interaction tasks.

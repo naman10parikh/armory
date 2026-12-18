@@ -8,11 +8,11 @@ source_url: https://github.com/daniviber/infomaniak_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 32
+stars: 44
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 16
 pushed_at: "2026-05-21T13:52:00Z"
 ---
 ## What it is

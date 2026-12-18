@@ -8,13 +8,13 @@ source_url: https://github.com/davidmosiah/polar-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-10-08T10:13:53Z"
+pushed_at: "2026-12-10T10:38:11Z"
 ---
 ## What it is
 Local-first MCP server that connects AI agents to your Polar training, sleep, Nightly Recharge and continuous-sample data.

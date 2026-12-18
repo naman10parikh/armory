@@ -8,12 +8,12 @@ source_url: https://github.com/designcomputer/mysql_mcp_server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1398
+stars: 1431
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 261
-pushed_at: "2026-08-02T13:36:20Z"
+forks: 260
+pushed_at: "2026-10-28T19:14:33Z"
 ---
 ## What it is
 MCP server `MySQL`, catalogued on PulseMCP. Explore schemas and execute read-only SQL queries on MySQL databases.

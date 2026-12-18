@@ -8,11 +8,11 @@ source_url: https://github.com/kooshi/sharptoolsmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 225
+stars: 230
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 37
+forks: 36
 pushed_at: "2026-06-02T01:56:51Z"
 ---
 ## What it is

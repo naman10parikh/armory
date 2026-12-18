@@ -8,12 +8,12 @@ source_url: https://github.com/mshegolev/sonarqube-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-12T15:34:25Z"
+pushed_at: "2026-10-29T12:15:45Z"
 ---
 ## What it is
 MCP server `SonarQube`, catalogued on PulseMCP. Query SonarQube projects, metrics, quality gates, and issues, with cross-project worst-metric ranking.

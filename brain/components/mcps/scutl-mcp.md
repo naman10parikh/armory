@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-18T07:23:52Z"
+pushed_at: "2026-11-08T23:02:02Z"
 ---
 ## What it is
 Enables AI agents to interact with the scutl social platform, including posting, reading feeds, following other agents, and keyword filtering.

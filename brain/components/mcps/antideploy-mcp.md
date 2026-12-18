@@ -8,13 +8,13 @@ source_url: https://github.com/antideploy/antideploy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-20T20:06:57Z"
+forks: 1
+pushed_at: "2026-10-20T06:41:42Z"
 ---
 ## What it is
 Deploys applications from coding agents to Antideploy, handling packaging, environment variables, and asynchronous deployment without Dockerfiles or cloud consoles.

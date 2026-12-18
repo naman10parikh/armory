@@ -8,14 +8,14 @@ source_url: https://github.com/ClaudioDrews/memory-os
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1373
+stars: 1442
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 130
-pushed_at: "2026-09-20T20:16:06Z"
+forks: 133
+pushed_at: "2026-12-11T01:41:05Z"
 ---
 ## What it is
 Use when you want layered memory — structured facts, recall and an auto-curated wiki — running locally against any model.

@@ -8,13 +8,13 @@ source_url: https://github.com/labelgrid/labelgrid-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-03T07:30:27Z"
+forks: 1
+pushed_at: "2026-12-09T18:30:34Z"
 ---
 ## What it is
 The official MCP server for LabelGrid's music distribution platform, enabling natural language management of music catalogs, releases, files, analytics, royalties, webhooks, and distribution via a thin wrapper over the LabelGrid public API.

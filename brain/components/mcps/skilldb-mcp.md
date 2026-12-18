@@ -8,13 +8,13 @@ source_url: https://github.com/devchad-cmd/skilldb-sdk
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-05T23:56:07Z"
+pushed_at: "2026-10-23T07:13:06Z"
 ---
 ## What it is
 MCP server for SkillDB that enables AI assistants to search, load, and manage AI agent skills directly.

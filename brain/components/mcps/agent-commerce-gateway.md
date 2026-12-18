@@ -8,13 +8,13 @@ source_url: https://github.com/devlab-group/agent-commerce
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 47
+stars: 84
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-05T20:23:13Z"
+forks: 5
+pushed_at: "2026-12-14T17:40:14Z"
 ---
 ## What it is
 Enables AI agents to discover, call, and pay for existing HTTP APIs over MCP with x402 paywalls, non-custodial settlement, and no code changes to the backend.

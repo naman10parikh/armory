@@ -8,13 +8,13 @@ source_url: https://github.com/andreasd083/amazing-marvin-complete-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-18T18:40:58Z"
+forks: 2
+pushed_at: "2026-12-02T17:03:49Z"
 ---
 ## What it is
 An MCP server that exposes the full Amazing Marvin public API (34 tools across ~31 endpoints) so assistants can manage tasks, habits, time blocks, reminders, and reward points through natural language.

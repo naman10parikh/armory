@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/reliefweb-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-09T08:18:16Z"
+pushed_at: "2026-11-18T05:48:24Z"
 ---
 ## What it is
 MCP server `ReliefWeb`, catalogued on PulseMCP. Search humanitarian reports, disasters, jobs, training, and country profiles from ReliefWeb.

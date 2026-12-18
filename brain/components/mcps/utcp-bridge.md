@@ -8,11 +8,11 @@ source_url: https://github.com/universal-tool-calling-protocol/utcp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 206
+stars: 224
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
+forks: 29
 pushed_at: "2026-05-03T19:52:26Z"
 ---
 ## What it is

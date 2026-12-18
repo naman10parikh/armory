@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-04-07T15:54:54Z"
+pushed_at: "2026-12-17T09:37:57Z"
 ---
 ## What it is
 MCP server `Aibolit Java Code Analyzer`, catalogued on PulseMCP. Integrates with the Aibolit Java code analyzer to identify critical design issues in Java code, focusing on maintainability, readability, and architectural concerns rather than cosmetic problems.

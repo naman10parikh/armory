@@ -8,12 +8,12 @@ source_url: https://github.com/bmccarn/garmin-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-09-08T00:51:14Z"
+forks: 1
+pushed_at: "2026-12-12T02:54:55Z"
 ---
 ## What it is
 MCP server `Garmin Connect`, catalogued on PulseMCP. Garmin Connect health and fitness data access with 34 tools.

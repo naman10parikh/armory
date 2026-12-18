@@ -8,13 +8,13 @@ source_url: https://github.com/tools-mcp/vessel-traffic-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-06T13:14:03Z"
+pushed_at: "2026-11-03T13:14:22Z"
 ---
 ## What it is
 Read-only MCP server for vessel identity lookup, AIS-style positions, tracks, port calls, carrier schedules, vessel schedules, and delay heuristics with source attribution and BYOK provider support.

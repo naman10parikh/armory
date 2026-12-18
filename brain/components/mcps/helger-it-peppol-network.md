@@ -8,12 +8,12 @@ source_url: https://github.com/helger-it/phoss-peppol-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-08T20:08:34Z"
+forks: 1
+pushed_at: "2026-12-17T23:28:18Z"
 ---
 ## What it is
 MCP server `Peppol Network`, catalogued on PulseMCP. Look up Peppol network participants, document types, SMP endpoints, and validate e-procurement identifiers via AI assistants.

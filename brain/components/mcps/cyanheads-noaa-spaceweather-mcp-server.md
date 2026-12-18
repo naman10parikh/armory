@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/noaa-spaceweather-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-09T04:38:48Z"
+forks: 1
+pushed_at: "2026-12-15T12:30:45Z"
 ---
 ## What it is
 Query NOAA SWPC space weather data including geomagnetic storm scales, Kp index, aurora forecasts, solar wind, solar activity, and alerts via MCP. Supports STDIO and Streamable HTTP transports.

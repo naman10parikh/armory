@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 194
-forks: 28
-pushed_at: "2026-03-30T01:18:26Z"
+stars: 199
+forks: 27
+pushed_at: "2026-10-23T04:05:43Z"
 ---
 ## What it is
 A MCP server that supports searching for Bilibili content. Provides LangChain integration examples and test scripts.

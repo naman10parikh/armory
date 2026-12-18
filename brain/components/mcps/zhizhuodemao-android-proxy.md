@@ -8,11 +8,11 @@ source_url: https://github.com/zhizhuodemao/android_proxy_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 234
+stars: 249
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
+forks: 47
 pushed_at: "2026-02-09T07:26:29Z"
 ---
 ## What it is

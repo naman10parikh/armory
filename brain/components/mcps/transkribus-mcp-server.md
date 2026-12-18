@@ -8,13 +8,13 @@ source_url: https://github.com/lazyants/transkribus-mcp-server
 license: Functional Source License, Version 1.1, MIT Future License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T07:10:11Z"
+pushed_at: "2026-12-18T13:33:18Z"
 ---
 ## What it is
 MCP server for the Transkribus REST API. Manage collections, documents, HTR/OCR recognition, models, and more through the Model Context Protocol.

@@ -8,12 +8,12 @@ source_url: https://github.com/nirholas/crypto-market-data
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-09-15T08:00:14Z"
+pushed_at: "2026-12-17T14:18:48Z"
 ---
 ## What it is
 MCP server `Crypto Market Data`, catalogued on PulseMCP. Access real-time cryptocurrency prices, OHLCV charts, DeFi protocol TVL, and yield farming data from CoinGecko and DeFiLlama.

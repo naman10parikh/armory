@@ -8,11 +8,11 @@ source_url: https://github.com/unununununununun/delphi-compiler-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 5
 pushed_at: "2025-08-25T23:29:54Z"
 ---
 ## What it is

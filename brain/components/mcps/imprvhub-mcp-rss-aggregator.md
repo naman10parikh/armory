@@ -13,7 +13,7 @@ related: []
 tags: [mcp, search-data-extraction]
 stars: 27
 forks: 9
-pushed_at: "2026-09-27T03:27:19Z"
+pushed_at: "2026-12-04T01:55:33Z"
 ---
 ## What it is
 Model Context Protocol Server for aggregating RSS feeds in Claude Desktop.

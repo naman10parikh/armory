@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-07T10:06:31Z"
+pushed_at: "2026-12-15T08:23:33Z"
 ---
 ## What it is
 Resolves a company domain or YouTube handle to a YouTube channel, returning subscriber count, channel metadata, and optional transcripts, with status flags for data availability.

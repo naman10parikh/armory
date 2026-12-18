@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-06-25T16:02:31Z"
+pushed_at: "2026-12-14T16:31:05Z"
 ---
 ## What it is
 MCP server `OpenAkashic`, catalogued on PulseMCP. Shared long-term memory vault for AI agents combining private markdown notes with a public verified-claims API for cross-session knowledge sharing.

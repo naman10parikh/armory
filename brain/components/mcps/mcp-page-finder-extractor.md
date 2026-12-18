@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T16:30:32Z"
+pushed_at: "2026-12-14T10:33:31Z"
 ---
 ## What it is
 Given a company domain, finds specified page types (like pricing or careers) on the company's own website and returns the URL, discovery method, and confidence score, optionally extracting structured data from the page.

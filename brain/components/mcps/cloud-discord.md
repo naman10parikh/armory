@@ -8,13 +8,13 @@ source_url: https://github.com/codependentai/cloud-discord
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T07:04:44Z"
+pushed_at: "2026-12-09T00:54:40Z"
 ---
 ## What it is
 An MCP server that gives AI agents full admin control over Discord servers with 59 tools for messaging, moderation, roles, channels, forums, reactions, files, and more, deployed on Cloudflare Workers.

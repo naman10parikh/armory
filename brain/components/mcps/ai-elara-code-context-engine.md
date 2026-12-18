@@ -8,11 +8,11 @@ source_url: https://github.com/elara-labs/code-context-engine
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 428
+stars: 476
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 67
+forks: 68
 pushed_at: "2026-08-23T19:54:42Z"
 ---
 ## What it is

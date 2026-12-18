@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-06T07:59:09Z"
+forks: 4
+pushed_at: "2026-12-03T13:10:33Z"
 ---
 ## What it is
 MCP server `PyNet Bridge`, catalogued on PulseMCP. Bridges AI agents with PyNet Platform for BIM and engineering automation in Autodesk tools.

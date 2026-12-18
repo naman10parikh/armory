@@ -8,12 +8,12 @@ source_url: https://github.com/jmatsuzaki-inc/homebrew-tap
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-08-31T07:39:16Z"
+pushed_at: "2026-11-19T09:40:33Z"
 ---
 ## What it is
 MCP server `TaskChute Cloud 2`, catalogued on PulseMCP. CLI tool for managing tasks in TaskChute Cloud 2 with MCP integration.

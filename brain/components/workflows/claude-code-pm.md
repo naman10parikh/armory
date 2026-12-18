@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [workflow, guide]
-stars: 8408
-forks: 842
-pushed_at: "2026-03-18T12:15:24Z"
+stars: 8515
+forks: 839
+pushed_at: "2026-11-04T13:13:23Z"
 ---
 ## What it is
 A community workflow/command, catalogued in awesome-claude-code. A project-management workflow for Claude Code with specialised agents, slash commands and documentation.

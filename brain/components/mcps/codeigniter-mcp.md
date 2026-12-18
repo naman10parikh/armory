@@ -8,13 +8,13 @@ source_url: https://github.com/X-Gunner/codeigniter-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-05T19:45:31Z"
+forks: 2
+pushed_at: "2026-11-09T19:46:05Z"
 ---
 ## What it is
 A Model Context Protocol server that accelerates CodeIgniter-inspired PHP framework development by generating, validating, and maintaining idiomatic MVC plus Services/Repository code via 7 tools and 4 resources.

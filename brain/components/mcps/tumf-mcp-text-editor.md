@@ -8,11 +8,11 @@ source_url: https://github.com/tumf/mcp-text-editor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 201
+stars: 202
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 26
 pushed_at: "2026-09-12T10:47:35Z"
 ---
 ## What it is

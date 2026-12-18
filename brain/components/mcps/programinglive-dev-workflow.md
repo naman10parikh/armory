@@ -8,12 +8,12 @@ source_url: https://github.com/programinglive/dev-workflow-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-07-13T02:22:57Z"
+pushed_at: "2026-12-18T07:36:42Z"
 ---
 ## What it is
 MCP server `Dev Workflow`, catalogued on PulseMCP. Enforces development workflow discipline through structured stages

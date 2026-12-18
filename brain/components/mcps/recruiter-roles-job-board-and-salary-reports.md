@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-29T10:42:20Z"
+pushed_at: "2026-11-01T07:58:41Z"
 ---
 ## What it is
 Search Recruiter Roles: live recruiter jobs, companies, sectors, locations, and market stats.

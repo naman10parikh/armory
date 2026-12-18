@@ -8,11 +8,11 @@ source_url: https://github.com/mrelph/teamsnapmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 6
 pushed_at: "2026-07-05T00:54:46Z"
 ---
 ## What it is
