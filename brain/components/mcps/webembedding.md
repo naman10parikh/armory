@@ -8,13 +8,13 @@ source_url: https://github.com/jongko54/webEmbedding
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-25T05:30:52Z"
+pushed_at: "2026-12-15T04:38:33Z"
 ---
 ## What it is
 webEmbedding is a source-first website cloning engine for AI coding agents that captures live pages with Playwright, replays network evidence, and self-verifies the result.

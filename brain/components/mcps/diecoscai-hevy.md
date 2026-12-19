@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-10T08:54:20Z"
+pushed_at: "2026-12-16T22:34:53Z"
 ---
 ## What it is
 MCP server `Hevy`, catalogued on PulseMCP. Manages workouts, routines, exercises, and body measurements through the Hevy fitness app API.

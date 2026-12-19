@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-12T22:04:18Z"
+pushed_at: "2026-12-18T22:14:09Z"
 ---
 ## What it is
 MCP server `Lviv Timetable`, catalogued on PulseMCP. Real-time Lviv public transport stops, routes, vehicle positions, and terminus timetables.

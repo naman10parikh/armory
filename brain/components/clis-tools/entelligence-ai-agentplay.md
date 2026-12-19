@@ -8,14 +8,14 @@ source_url: https://github.com/Entelligence-AI/agentplay
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 379
+stars: 381
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 51
-pushed_at: "2026-12-09T21:05:11Z"
+forks: 52
+pushed_at: "2026-12-17T14:36:58Z"
 ---
 ## What it is
 Replay your coding agent sessions as a map and a timeline

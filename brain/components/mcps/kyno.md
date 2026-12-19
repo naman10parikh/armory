@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-04T03:53:48Z"
+pushed_at: "2026-12-17T08:40:39Z"
 ---
 ## What it is
 A coherence control plane that provides a versioned source of truth for an agent system's mission and principles over MCP, enabling agents to pull the current direction and receive change notifications.

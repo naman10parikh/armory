@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-12T11:20:49Z"
+pushed_at: "2026-12-19T08:50:25Z"
 ---
 ## What it is
 MCP server `Levea`, catalogued on PulseMCP. AI video editor for autonomous clip generation, captioning, reframing, and export via cloud API.

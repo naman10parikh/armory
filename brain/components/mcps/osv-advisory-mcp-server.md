@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/osv-advisory-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-03T12:22:37Z"
+pushed_at: "2026-12-15T00:47:01Z"
 ---
 ## What it is
 Query OSV.dev for package vulnerabilities, batch-audit dependency lists, and fetch full advisory records via MCP.

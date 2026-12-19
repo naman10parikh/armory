@@ -8,13 +8,13 @@ source_url: https://github.com/diwenne/openreply
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3788
+stars: 3857
 eval_score: null
 mentions: 3
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1992
+forks: 2075
 pushed_at: "2026-11-26T23:26:05Z"
 ---
 ## What it is

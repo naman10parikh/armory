@@ -8,12 +8,12 @@ source_url: https://github.com/jerry-ai-dev/MODULAR-RAG-MCP-SERVER
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1221
+stars: 1225
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 282
+forks: 283
 pushed_at: "2026-03-10T07:00:39Z"
 ---
 ## What it is

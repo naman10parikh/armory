@@ -8,12 +8,12 @@ source_url: https://github.com/mikechao/brave-search-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 133
+stars: 134
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 22
-pushed_at: "2026-12-08T21:30:22Z"
+pushed_at: "2026-12-17T22:35:53Z"
 mentions: 1
 ---
 ## What it is

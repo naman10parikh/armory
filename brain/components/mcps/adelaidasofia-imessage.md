@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-07T03:56:58Z"
+pushed_at: "2026-12-18T21:06:43Z"
 ---
 ## What it is
 MCP server `iMessage`, catalogued on PulseMCP. Reads macOS iMessage history from the local chat.db for conversation search and analysis.

@@ -8,7 +8,7 @@ source_url: https://github.com/Atomic-Mail/atomic-mail-agentic
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 260
+stars: 261
 eval_score: null
 verified_at: 2026-05-27
 related: []

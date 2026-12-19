@@ -8,11 +8,11 @@ source_url: https://github.com/wso2/fhir-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 139
+stars: 145
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 60
+forks: 61
 pushed_at: "2026-11-06T17:16:17Z"
 ---
 ## What it is

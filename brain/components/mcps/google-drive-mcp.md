@@ -15,7 +15,7 @@ related: []
 tags: [glama, mcp]
 mentions: null
 forks: 3
-pushed_at: "2026-12-09T13:44:11Z"
+pushed_at: "2026-12-16T23:46:17Z"
 ---
 ## What it is
 MCP server for Google Drive that enables listing, searching, uploading, downloading, and managing files and folders, as well as handling comments and permissions.

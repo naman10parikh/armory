@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-11T15:25:56Z"
+pushed_at: "2026-12-14T22:33:49Z"
 ---
 ## What it is
 Enables browsing the 4PDA forum through MCP tools for listing forums, topics, and posts using the lightweight lofi text version, with built-in rate-limit handling.

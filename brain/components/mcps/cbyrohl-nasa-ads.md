@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-10T18:20:55Z"
+pushed_at: "2026-12-17T02:45:25Z"
 ---
 ## What it is
 MCP server `NASA ADS`, catalogued on PulseMCP. Provides access to NASA's Astrophysics Data System for searching papers, traversing citation graphs, exporting bibliographies, computing metrics, and managing reading lists.

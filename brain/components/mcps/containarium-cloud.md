@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 64
-pushed_at: "2026-12-12T18:14:32Z"
+forks: 65
+pushed_at: "2026-12-19T11:51:42Z"
 ---
 ## What it is
 Persistent, secure LXC sandbox environments for AI agents with native MCP support.

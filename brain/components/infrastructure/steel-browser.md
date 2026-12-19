@@ -8,13 +8,13 @@ source_url: https://github.com/steel-dev/steel-browser
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 8097
+stars: 8123
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, steel]
-forks: 1030
-pushed_at: "2026-12-12T20:48:48Z"
+forks: 1038
+pushed_at: "2026-12-18T20:59:30Z"
 ---
 ## What it is
 Open-source browser API optimised for AI agents. It provides session management, stealth settings, proxy rotation, and a REST/WebSocket interface on top of Chromium for cloud-scale agent browser access.

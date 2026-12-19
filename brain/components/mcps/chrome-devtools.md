@@ -8,13 +8,13 @@ source_url: https://github.com/chromedevtools/chrome-devtools-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 63493
+stars: 63949
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 5133
-pushed_at: "2026-12-11T17:44:21Z"
+forks: 4617
+pushed_at: "2026-12-18T13:00:55Z"
 mentions: 4
 ---
 ## What it is

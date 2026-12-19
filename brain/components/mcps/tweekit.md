@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-10T19:42:18Z"
+pushed_at: "2026-12-19T08:24:05Z"
 ---
 ## What it is
 MCP server `TweekIT`, catalogued on PulseMCP. Universal file conversion service supporting 400+ formats including legacy Office, design files, and CAD documents

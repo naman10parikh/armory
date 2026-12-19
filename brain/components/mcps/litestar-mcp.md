@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-12T22:56:16Z"
+pushed_at: "2026-12-19T00:17:19Z"
 ---
 ## What it is
 A Litestar plugin that automatically exposes marked routes as MCP tools and resources over Streamable HTTP.

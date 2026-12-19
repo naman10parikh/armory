@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-04T14:54:09Z"
+pushed_at: "2026-12-15T01:49:01Z"
 ---
 ## What it is
 Converts PDF and CSV files to Markdown from AI agents via cloud API, with browser-based Google login and saved convert defaults.

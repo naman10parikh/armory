@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 12
 forks: 8
-pushed_at: "2026-10-29T16:19:34Z"
+pushed_at: "2026-12-13T06:00:03Z"
 ---
 ## What it is
 A zero-configuration Go library to automatically expose any existing Echo web framework APIs as MCP tools.

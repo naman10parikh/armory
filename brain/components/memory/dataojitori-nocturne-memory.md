@@ -8,14 +8,14 @@ source_url: https://github.com/Dataojitori/nocturne_memory
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1448
+stars: 1454
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
 forks: 178
-pushed_at: "2026-11-03T20:01:16Z"
+pushed_at: "2026-12-14T10:59:00Z"
 ---
 ## What it is
 Use when you want to see and roll back what your agent remembered, instead of trusting an opaque vector store.

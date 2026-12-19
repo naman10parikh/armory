@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
 forks: 0
-pushed_at: "2026-12-03T23:47:20Z"
+pushed_at: "2026-12-19T10:46:21Z"
 ---
 ## What it is
 Personal developer portfolio with A2A integration

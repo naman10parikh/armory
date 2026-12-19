@@ -8,12 +8,12 @@ source_url: https://github.com/rohitg00/kubectl-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 976
+stars: 978
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 188
-pushed_at: "2026-10-22T16:13:23Z"
+forks: 189
+pushed_at: "2026-12-16T23:32:18Z"
 ---
 ## What it is
 MCP server `kubectl`, catalogued on PulseMCP. Enables natural language interaction with Kubernetes resources, allowing developers to manage clusters through conversational interfaces instead of complex kubectl commands.

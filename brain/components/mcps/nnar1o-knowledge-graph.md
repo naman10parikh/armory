@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-10T19:18:50Z"
+pushed_at: "2026-12-13T15:25:05Z"
 ---
 ## What it is
 MCP server `Knowledge Graph`, catalogued on PulseMCP. Local knowledge graph memory server for storing and querying interconnected information.

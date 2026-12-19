@@ -8,12 +8,12 @@ source_url: https://github.com/muhwagwa0112/photoshop-full-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 3
 pushed_at: "2026-11-15T14:04:02Z"
 ---
 ## What it is

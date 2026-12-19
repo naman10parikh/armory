@@ -8,12 +8,12 @@ source_url: https://github.com/paulieb89/property-shared
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-12T19:26:06Z"
+pushed_at: "2026-12-16T20:57:23Z"
 ---
 ## What it is
 MCP server `UK Property Data`, catalogued on PulseMCP. Aggregates UK property data from Land Registry, EPC ratings, Rightmove listings, and Companies House records for property research and analysis.

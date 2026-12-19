@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-12T09:21:46Z"
+pushed_at: "2026-12-19T08:39:16Z"
 ---
 ## What it is
 MCP server `TestingBot`, catalogued on PulseMCP. Automated web and mobile testing integration

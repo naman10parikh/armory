@@ -8,13 +8,13 @@ source_url: https://github.com/ilyautov/marketplaces-mcp-ru
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 74
+stars: 80
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 18
-pushed_at: "2026-12-06T12:20:31Z"
+pushed_at: "2026-12-16T19:49:05Z"
 ---
 ## What it is
 AI-доступ к кабинетам Wildberries и Ozon через MCP-сервера над Seller API. Обеспечивает 793 метода для управления продажами, остатками, ценами, финансами, отзывами и рекламой с safety-гейтом и авто-пагинацией.

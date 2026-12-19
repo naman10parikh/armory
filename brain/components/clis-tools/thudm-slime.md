@@ -8,14 +8,14 @@ source_url: https://github.com/THUDM/slime
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8936
+stars: 8951
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1402
-pushed_at: "2026-12-04T06:21:25Z"
+forks: 1411
+pushed_at: "2026-12-18T03:57:19Z"
 ---
 ## What it is
 slime is an LLM post-training framework for RL Scaling.

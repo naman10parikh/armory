@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-03T09:34:05Z"
+pushed_at: "2026-12-17T21:10:48Z"
 ---
 ## What it is
 MCP server `Rapid7`, catalogued on PulseMCP. Queries vulnerability and threat data across Rapid7 InsightVM, InsightIDR, and Metasploit Pro using natural language.

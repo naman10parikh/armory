@@ -8,13 +8,13 @@ source_url: https://github.com/lucasmella-stack/misMEM
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T02:40:23Z"
+pushed_at: "2026-12-18T09:07:40Z"
 ---
 ## What it is
 Provides persistent, cooperative memory for LLMs via MCP, with SQLite storage and tools for capturing, recalling, consolidating, crystallizing, and forgetting memories across sessions.

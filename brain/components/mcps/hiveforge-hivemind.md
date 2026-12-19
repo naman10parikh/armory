@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-10T06:18:22Z"
+pushed_at: "2026-12-17T03:28:13Z"
 ---
 ## What it is
 MCP server `Hivemind`, catalogued on PulseMCP. Transforms Obsidian worldbuilding vaults into queryable knowledge graphs with automatic entity detection and relationship mapping.

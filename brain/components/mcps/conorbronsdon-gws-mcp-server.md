@@ -13,7 +13,7 @@ related: []
 tags: [mcp, workplace-productivity]
 stars: 14
 forks: 11
-pushed_at: "2026-12-01T08:58:49Z"
+pushed_at: "2026-12-18T01:54:13Z"
 ---
 ## What it is
 Google Workspace MCP server exposing 23 curated tools for Drive, Sheets, Calendar, Docs, and Gmail via the gws CLI.

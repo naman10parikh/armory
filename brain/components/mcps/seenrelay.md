@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T05:43:49Z"
+pushed_at: "2026-12-14T23:20:36Z"
 ---
 ## What it is
 Enables AI agents to check and contribute recent observations of source-backed facts, reducing redundant revalidation of unchanged information.

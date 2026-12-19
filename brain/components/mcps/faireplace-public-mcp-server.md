@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-02T14:07:24Z"
+pushed_at: "2026-12-19T10:52:51Z"
 ---
 ## What it is
 Enables AI agents to access French residential rental tools including lease creation and e-signing, rent control checks, rent revision, and document generation.

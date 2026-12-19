@@ -8,11 +8,11 @@ source_url: https://github.com/flux159/mcp-server-kubernetes
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1621
+stars: 1622
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 293
+forks: 294
 pushed_at: "2026-12-07T05:14:25Z"
 ---
 ## What it is

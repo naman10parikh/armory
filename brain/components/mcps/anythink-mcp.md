@@ -8,13 +8,13 @@ source_url: https://github.com/anythink-cloud/anythink-cli
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-12-05T00:46:13Z"
+forks: 8
+pushed_at: "2026-12-16T23:34:13Z"
 ---
 ## What it is
 Build and run a complete backend from your agent: relational data with row-/field-level security, full-text + semantic + geo search, RBAC and BYOK, a workflow/automation engine, a growth & retention engine (email, push, promotions, per-user referral codes, rewards and points), payments and marketpla

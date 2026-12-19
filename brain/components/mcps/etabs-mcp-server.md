@@ -8,13 +8,13 @@ source_url: https://github.com/mdvaleed7/ETABS-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-06-23T09:34:18Z"
+pushed_at: "2026-12-13T07:13:42Z"
 ---
 ## What it is
 Connects AI assistants to CSI ETABS for structural engineering tasks, enabling model creation, analysis, design, and seismic checks via the COM API.

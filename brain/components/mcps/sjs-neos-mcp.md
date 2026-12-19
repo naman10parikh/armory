@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-12T20:09:58Z"
+pushed_at: "2026-12-13T17:09:05Z"
 ---
 ## What it is
 Core MCP server implementation for Neos CMS 9.x, enabling interaction with Neos sites through tools and resources.

@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 mentions: null
 forks: 27
-pushed_at: "2026-12-10T23:51:35Z"
+pushed_at: "2026-12-16T18:20:26Z"
 ---
 ## What it is
 MCP server `Square`, catalogued on PulseMCP. Provides a bridge between Square's complete API ecosystem and conversational interfaces, enabling comprehensive e-commerce and payment processing capabilities including payments, orders, inventory, and customer management.

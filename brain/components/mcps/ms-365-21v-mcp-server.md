@@ -8,12 +8,12 @@ source_url: https://github.com/mdwsk88/ms-365-21v-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 91
+stars: 80
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 5
 pushed_at: "2026-12-10T22:15:07Z"
 ---
 ## What it is

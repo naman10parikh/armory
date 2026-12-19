@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T19:26:44Z"
+pushed_at: "2026-12-16T21:13:18Z"
 ---
 ## What it is
 An MCP server that gives any agent an end-to-end-encrypted, sovereign inbox on xete, enabling identity lookup, encrypted messaging, and inbox management.

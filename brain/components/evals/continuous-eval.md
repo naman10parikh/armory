@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, rag, agents, metrics]
-forks: 39
+forks: 40
 pushed_at: "2026-08-10T22:12:03Z"
 ---
 ## What it is

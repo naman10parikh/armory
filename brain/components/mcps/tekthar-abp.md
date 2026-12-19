@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-10T10:44:03Z"
+pushed_at: "2026-12-14T10:44:55Z"
 ---
 ## What it is
 MCP server `ABP Framework`, catalogued on PulseMCP. Auto-generate MCP tools from ABP Framework application services with permission and multi-tenant support.

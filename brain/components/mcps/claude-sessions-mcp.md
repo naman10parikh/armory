@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-10T18:19:48Z"
+pushed_at: "2026-12-13T13:56:55Z"
 ---
 ## What it is
 Browse, search, rename, split, and clean up Claude Code sessions via MCP, Web UI, or VSCode extension.

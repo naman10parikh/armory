@@ -8,12 +8,12 @@ source_url: https://github.com/vulk-dev/vulk-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-08T20:26:10Z"
+pushed_at: "2026-12-13T22:29:40Z"
 ---
 ## What it is
 MCP server `Vulk`, catalogued on PulseMCP. Build, edit, deploy, and export full-stack web applications from natural language prompts.

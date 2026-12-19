@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-08-22T14:53:51Z"
+forks: 4
+pushed_at: "2026-12-18T04:40:32Z"
 ---
 ## What it is
 AI-powered website feedback and visual bug reporting MCP server that lets AI coding assistants access Vynix projects, annotations, and create GitHub issues with rich debugging context.

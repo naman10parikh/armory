@@ -8,14 +8,14 @@ source_url: https://github.com/triggerdotdev/trigger.dev
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16950
+stars: 16984
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1575
-pushed_at: "2026-12-12T21:10:48Z"
+forks: 1578
+pushed_at: "2026-12-18T11:03:12Z"
 ---
 ## What it is
 Trigger.dev – build and deploy durable AI agents and workflows

@@ -8,12 +8,12 @@ source_url: https://github.com/RollingGo-AI/RollingGo-Hotel-MCP-Global
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 90
+stars: 82
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 19
+forks: 15
 pushed_at: "2026-11-19T06:31:24Z"
 ---
 ## What it is

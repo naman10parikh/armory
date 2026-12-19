@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, databases]
-stars: 31
-forks: 5
-pushed_at: "2026-06-02T10:03:09Z"
+stars: 32
+forks: 6
+pushed_at: "2026-12-18T09:04:47Z"
 ---
 ## What it is
 🗄️ - provides AI-powered PostgreSQL performance tuning capabilities.

@@ -8,14 +8,14 @@ source_url: https://github.com/NovaSky-AI/SkyRL
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2617
+stars: 2632
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 531
-pushed_at: "2026-12-11T05:46:09Z"
+forks: 534
+pushed_at: "2026-12-19T07:58:45Z"
 ---
 ## What it is
 SkyRL: A Modular Full-stack RL Library for LLMs

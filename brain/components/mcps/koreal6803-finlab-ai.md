@@ -8,12 +8,12 @@ source_url: https://github.com/koreal6803/finlab-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 428
+stars: 430
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 72
-pushed_at: "2026-12-11T03:44:58Z"
+forks: 73
+pushed_at: "2026-12-18T15:39:59Z"
 ---
 ## What it is
 MCP server `FinLab AI`, catalogued on PulseMCP. Quantitative trading toolkit with extensive data access, backtesting, and strategy development tools.

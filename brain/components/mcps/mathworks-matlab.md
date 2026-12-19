@@ -8,11 +8,11 @@ source_url: https://github.com/matlab/matlab-mcp-core-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1955
+stars: 1983
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 160
+forks: 164
 pushed_at: "2026-12-10T09:44:29Z"
 ---
 ## What it is

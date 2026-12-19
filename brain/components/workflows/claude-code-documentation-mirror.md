@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, workflows-knowledge-guides]
-stars: 1006
+stars: 1007
 forks: 137
-pushed_at: "2026-12-12T10:50:53Z"
+pushed_at: "2026-12-19T08:49:18Z"
 ---
 ## What it is
 A mirror of Anthropic's documentation pages for Claude Code, updated every few hours.

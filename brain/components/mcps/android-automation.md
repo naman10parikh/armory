@@ -8,11 +8,11 @@ source_url: https://github.com/cursortouch/android-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 951
+stars: 957
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 127
+forks: 128
 pushed_at: "2026-11-22T10:43:15Z"
 ---
 ## What it is

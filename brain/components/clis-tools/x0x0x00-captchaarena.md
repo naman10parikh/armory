@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 1
-pushed_at: "2026-09-29T20:13:54Z"
+pushed_at: "2026-12-17T13:44:29Z"
 ---
 ## What it is
 Code for CaptchaArena: a live dataset server for 20 interactive CAPTCHA types, a screenshot-only computer-use agent, and tools for browsing the 50K-puzzle dataset and agent trajectories.

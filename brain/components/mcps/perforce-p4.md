@@ -8,11 +8,11 @@ source_url: https://github.com/perforce/p4mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 127
+stars: 131
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
+forks: 29
 pushed_at: "2026-11-02T16:45:08Z"
 ---
 ## What it is

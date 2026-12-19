@@ -8,14 +8,14 @@ source_url: https://github.com/tobi/qmd
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 32014
+stars: 32138
 eval_score: null
 mentions: 10
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2026
-pushed_at: "2026-12-05T15:37:12Z"
+forks: 2034
+pushed_at: "2026-12-19T03:07:50Z"
 ---
 ## What it is
 mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local

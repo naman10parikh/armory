@@ -8,12 +8,12 @@ source_url: https://github.com/radareorg/radare2-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 397
+stars: 402
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 59
-pushed_at: "2026-11-26T11:21:40Z"
+forks: 60
+pushed_at: "2026-12-14T00:45:25Z"
 ---
 ## What it is
 MCP server `Radare2`, catalogued on PulseMCP. Provides direct access to radare2's binary analysis framework for reverse engineering, malware analysis, and debugging through a simple stdin/stdout communication model.

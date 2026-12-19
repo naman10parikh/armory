@@ -8,14 +8,14 @@ source_url: https://github.com/tensorflow/tensorflow
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 201297
+stars: 200260
 eval_score: 1
 mentions: 3
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 77196
-pushed_at: "2026-12-12T17:27:02Z"
+forks: 76826
+pushed_at: "2026-12-19T12:27:47Z"
 ---
 ## What it is
 An Open Source Machine Learning Framework for Everyone

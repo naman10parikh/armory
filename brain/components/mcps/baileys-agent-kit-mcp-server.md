@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-07T20:49:38Z"
+pushed_at: "2026-12-18T01:22:06Z"
 ---
 ## What it is
 Enables agents to send and manage WhatsApp messages, groups, and media using Baileys, with QR pairing and risk controls.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-02T13:19:01Z"
+pushed_at: "2026-12-18T13:02:49Z"
 ---
 ## What it is
 MCP server for the Kilkaya analytics API, enabling querying analytics data, listing schemas, and retrieving metadata via MCP tools.

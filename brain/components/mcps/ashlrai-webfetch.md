@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-11-28T07:25:25Z"
+forks: 1
+pushed_at: "2026-12-15T06:10:58Z"
 ---
 ## What it is
 MCP server `WebFetch`, catalogued on PulseMCP. MCP server federating 25 image providers with license-first ranking, providing structured metadata and attribution for safe image sourcing.

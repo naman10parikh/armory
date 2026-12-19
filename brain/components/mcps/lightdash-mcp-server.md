@@ -8,13 +8,13 @@ source_url: https://github.com/poddubnyoleg/lightdash_mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-07-01T19:42:07Z"
+pushed_at: "2026-12-18T10:42:42Z"
 ---
 ## What it is
 A Model Context Protocol server for interacting with Lightdash, enabling AI assistants to discover data, create charts, and manage dashboards programmatically.

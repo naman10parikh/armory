@@ -8,13 +8,13 @@ source_url: https://github.com/rianvdm/lastfm-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 59
+stars: 60
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 10
-pushed_at: "2026-11-20T19:17:18Z"
+pushed_at: "2026-12-18T18:32:54Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server for Last.fm. Gives AI assistants access to your listening history, music discovery, and detailed track/artist/album information.

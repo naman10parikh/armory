@@ -8,14 +8,14 @@ source_url: https://github.com/elmohq/elmo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 857
+stars: 919
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 253
-pushed_at: "2026-12-11T19:59:41Z"
+forks: 273
+pushed_at: "2026-12-19T01:05:57Z"
 ---
 ## What it is
 Open-source Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) platform. Track how ChatGPT, Claude, Perplexity, Gemini, Copilot, Grok, and Google AI Overviews mention and cite your brand in AI search. MIT-licensed, self-hostable, every metric auditable in code.

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 13
 forks: 10
-pushed_at: "2026-12-09T23:09:30Z"
+pushed_at: "2026-12-16T17:44:02Z"
 ---
 ## What it is
 MCP server for Zitadel identity management — manage users, projects, OIDC apps, roles, and service accounts through natural language.

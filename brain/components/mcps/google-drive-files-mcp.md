@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-12T13:04:32Z"
+pushed_at: "2026-12-17T07:01:35Z"
 ---
 ## What it is
 A focused MCP server for Google Drive file management, Google Sheets editing, and surgical Google Docs editing with 23 granular, single-purpose tools.

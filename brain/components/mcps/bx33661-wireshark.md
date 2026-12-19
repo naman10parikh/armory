@@ -8,12 +8,12 @@ source_url: https://github.com/bx33661/wireshark-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 444
+stars: 449
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
-pushed_at: "2026-12-12T06:59:22Z"
+forks: 53
+pushed_at: "2026-12-19T10:41:30Z"
 ---
 ## What it is
 MCP server `Wireshark`, catalogued on PulseMCP. TShark network packet analysis with capture, protocol stats, field extraction, and security analysis.

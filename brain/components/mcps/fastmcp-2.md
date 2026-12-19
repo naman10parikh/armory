@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, frameworks]
 stars: 3293
-forks: 362
-pushed_at: "2026-12-12T22:39:12Z"
+forks: 364
+pushed_at: "2026-12-18T19:20:28Z"
 ---
 ## What it is
 A high-level framework for building MCP servers in TypeScript

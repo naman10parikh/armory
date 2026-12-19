@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-08-01T02:34:25Z"
+pushed_at: "2026-12-15T22:38:04Z"
 ---
 ## What it is
 The first MCP server for NetLogo, enabling AI assistants to create, run, and analyze agent-based models through natural conversation.

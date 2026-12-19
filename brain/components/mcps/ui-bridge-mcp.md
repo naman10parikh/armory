@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-12T15:14:34Z"
+pushed_at: "2026-12-19T07:43:01Z"
 ---
 ## What it is
 Enables AI to inspect and interact with UI elements, supporting control mode for the runner's own UI and SDK mode for external applications.

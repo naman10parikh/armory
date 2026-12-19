@@ -8,11 +8,11 @@ source_url: https://github.com/laurynas-biveinis/org-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 79
+stars: 80
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 13
 pushed_at: "2026-08-25T08:19:11Z"
 ---
 ## What it is

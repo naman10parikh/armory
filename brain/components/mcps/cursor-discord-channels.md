@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-08-13T07:45:16Z"
+pushed_at: "2026-12-14T02:07:36Z"
 ---
 ## What it is
 Bridges Discord channels to Cursor's headless agent, enabling always-on Discord MCP interactions on a server.

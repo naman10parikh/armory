@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T02:07:52Z"
+pushed_at: "2026-12-15T02:21:54Z"
 ---
 ## What it is
 Encrypted-at-rest credential vault with MCP server for agent credential lookup and management.

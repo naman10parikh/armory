@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-29T16:45:00Z"
+pushed_at: "2026-12-13T16:43:17Z"
 ---
 ## What it is
 Enables interaction with Open Traffic Generators (OTG) through a standardized API, allowing configuration, traffic control, and metrics collection via MCP.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-12T06:20:10Z"
+pushed_at: "2026-12-19T10:44:40Z"
 ---
 ## What it is
 MCP server `GuardVibe`, catalogued on PulseMCP. Security scanner for AI-generated code with 330+ rules covering Next.js, Supabase, Stripe, Prisma, and the full vibe-coding stack.

@@ -8,13 +8,13 @@ source_url: https://github.com/dcc-mcp/dcc-mcp-shogun
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-12T11:27:40Z"
+pushed_at: "2026-12-15T08:59:55Z"
 ---
 ## What it is
 A local-first MCP adapter for Vicon Shogun Post that provides read-only inspection of motion-capture scenes, including subject markers and trajectory queries via the official SDK.

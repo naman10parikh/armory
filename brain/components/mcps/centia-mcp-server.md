@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-10T11:51:59Z"
+pushed_at: "2026-12-15T09:32:01Z"
 ---
 ## What it is
 Exposes the Centia API as MCP tools generated from its OpenAPI spec, enabling natural language interaction with Centia services.

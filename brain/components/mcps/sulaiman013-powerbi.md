@@ -8,11 +8,11 @@ source_url: https://github.com/sulaiman013/powerbi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 128
+stars: 129
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
+forks: 52
 pushed_at: "2026-11-11T15:22:20Z"
 ---
 ## What it is

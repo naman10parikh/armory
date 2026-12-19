@@ -8,13 +8,13 @@ source_url: https://github.com/Fozikio/cortex-engine
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 51
+stars: 52
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-10T17:12:30Z"
+pushed_at: "2026-12-18T10:14:21Z"
 ---
 ## What it is
 Persistent memory for AI agents with semantic memory, belief tracking, and dream consolidation, enabling cross-session knowledge retention.

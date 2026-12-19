@@ -8,11 +8,11 @@ source_url: https://github.com/6figr-com/jobgpt-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 27
+stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2026-11-26T17:50:33Z"
 ---
 ## What it is

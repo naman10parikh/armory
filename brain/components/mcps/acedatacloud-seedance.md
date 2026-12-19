@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-08T16:49:55Z"
+pushed_at: "2026-12-15T04:22:56Z"
 ---
 ## What it is
 MCP server `AceDataCloud Seedance`, catalogued on PulseMCP. ByteDance Seedance AI video generation through the AceDataCloud API platform.

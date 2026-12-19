@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-12-09T03:29:44Z"
+pushed_at: "2026-12-19T11:51:16Z"
 ---
 ## What it is
 Enables AI tools to create and manage API requests and collections in Thunder Client, with automated collection and folder creation.

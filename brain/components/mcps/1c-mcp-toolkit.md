@@ -8,12 +8,12 @@ source_url: https://github.com/ROCTUP/1c-mcp-toolkit
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 406
+stars: 420
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 96
+forks: 100
 pushed_at: "2026-11-01T07:20:18Z"
 ---
 ## What it is

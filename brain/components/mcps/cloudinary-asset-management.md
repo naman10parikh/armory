@@ -12,8 +12,8 @@ stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-12-12T13:14:12Z"
+forks: 2
+pushed_at: "2026-12-18T11:33:47Z"
 ---
 ## What it is
 MCP server `Cloudinary Asset Management`, catalogued on PulseMCP. Provides asset management capabilities for uploading, searching, transforming, and organizing media assets in Cloudinary.

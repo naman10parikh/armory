@@ -8,13 +8,13 @@ source_url: https://github.com/Leo-Martin-Pala/voro-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T14:30:20Z"
+pushed_at: "2026-12-18T22:04:28Z"
 ---
 ## What it is
 An MCP server for working with the Võro language: local dictionary and corpus lookup, GiellaLT-backed analysis/spellcheck/grammar tools, and Neurotõlge translation.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-11T14:20:32Z"
+pushed_at: "2026-12-14T10:46:42Z"
 ---
 ## What it is
 MCP server `Zero Core Budget`, catalogued on PulseMCP. Agent spending management, budget tracking, and ROI analysis for AI workflows.

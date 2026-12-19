@@ -8,12 +8,12 @@ source_url: https://github.com/mhajder/ghostfolio-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 22
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-11T19:03:47Z"
+pushed_at: "2026-12-18T19:05:16Z"
 ---
 ## What it is
 MCP server `Ghostfolio`, catalogued on PulseMCP. Python integration for Ghostfolio portfolio management, supporting account queries, transaction imports, and market data access.

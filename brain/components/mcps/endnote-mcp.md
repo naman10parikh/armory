@@ -8,13 +8,13 @@ source_url: https://github.com/gokmengokhan/endnote-mcp
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 66
+stars: 67
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-11-15T07:45:43Z"
+pushed_at: "2026-12-19T08:47:44Z"
 ---
 ## What it is
 Connect your EndNote reference library to Claude AI. Search references, read PDFs, format citations, find related papers, and generate bibliographies directly in Claude Desktop conversations.

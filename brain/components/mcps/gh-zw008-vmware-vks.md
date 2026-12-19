@@ -8,12 +8,12 @@ source_url: https://github.com/zw008/vmware-vks
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-12T14:25:54Z"
+pushed_at: "2026-12-19T08:05:06Z"
 ---
 ## What it is
 MCP server `VMware VKS`, catalogued on PulseMCP. Manage VMware vSphere with Tanzu supervisor clusters, namespaces, and TanzuKubernetesCluster lifecycle with 20 tools.

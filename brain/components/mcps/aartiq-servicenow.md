@@ -8,11 +8,11 @@ source_url: https://github.com/aartiq/servicenow-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 233
+stars: 346
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 95
+forks: 100
 pushed_at: "2026-11-21T00:34:41Z"
 ---
 ## What it is

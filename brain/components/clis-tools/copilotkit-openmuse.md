@@ -8,14 +8,14 @@ source_url: https://github.com/CopilotKit/openmuse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6684
+stars: 6718
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 991
-pushed_at: "2026-12-12T13:59:12Z"
+forks: 992
+pushed_at: "2026-12-18T20:01:33Z"
 ---
 ## What it is
 A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.

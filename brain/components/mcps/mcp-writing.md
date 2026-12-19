@@ -8,12 +8,12 @@ source_url: https://github.com/hannasdev/mcp-writing
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-06-29T09:22:50Z"
 ---
 ## What it is

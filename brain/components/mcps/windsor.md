@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-08T14:11:57Z"
+pushed_at: "2026-12-14T08:09:47Z"
 ---
 ## What it is
 MCP server `Windsor`, catalogued on PulseMCP. Interpret, explore, and extract insights from the data you’ve already integrated with Windsor.ai.

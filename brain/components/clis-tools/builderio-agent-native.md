@@ -8,14 +8,14 @@ source_url: https://github.com/BuilderIO/agent-native
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7874
+stars: 7886
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 740
-pushed_at: "2026-12-12T22:55:17Z"
+forks: 743
+pushed_at: "2026-12-19T12:57:35Z"
 ---
 ## What it is
 A framework for building agentic apps

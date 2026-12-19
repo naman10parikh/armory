@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 mentions: null
 forks: 3
-pushed_at: "2026-12-03T20:05:34Z"
+pushed_at: "2026-12-16T15:49:45Z"
 ---
 ## What it is
 MCP server `Deepgram`, catalogued on PulseMCP. Integrates Deepgram speech and audio intelligence APIs with AI assistants.

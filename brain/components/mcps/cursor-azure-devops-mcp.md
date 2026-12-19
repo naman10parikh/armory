@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2025-04-07T11:57:58Z"
+pushed_at: "2026-12-16T11:34:54Z"
 ---
 ## What it is
 An MCP server that integrates Azure DevOps with Cursor IDE, allowing Claude AI to manage projects, work items, repositories, pull requests, and test plans.

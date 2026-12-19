@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-19T14:27:18Z"
+pushed_at: "2026-12-18T13:47:19Z"
 ---
 ## What it is
 Search Jellyseerr/Overseerr, check availability, and create guarded media requests via MCP.

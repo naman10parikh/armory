@@ -8,7 +8,7 @@ source_url: https://github.com/markuspfundstein/mcp-obsidian
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4582
+stars: 4589
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

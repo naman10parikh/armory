@@ -8,12 +8,12 @@ source_url: https://github.com/oraios/serena
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 32160
+stars: 32368
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2221
-pushed_at: "2026-12-11T16:22:47Z"
+forks: 2240
+pushed_at: "2026-12-14T21:40:42Z"
 ---
 ## What it is
 MCP server `Serena`, catalogued on PulseMCP. Provides intelligent code analysis and manipulation across multiple programming languages through language server protocols, enabling developers to explore, understand, and refactor complex codebases.

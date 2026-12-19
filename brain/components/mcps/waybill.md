@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-10T20:50:22Z"
+pushed_at: "2026-12-17T21:12:31Z"
 ---
 ## What it is
 A token accounting plugin for Claude Code that meters AI token usage, attributes costs to Jira stories, and generates evidence-backed reports for performance reviews and budget requests.

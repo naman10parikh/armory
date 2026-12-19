@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-11T22:07:23Z"
+pushed_at: "2026-12-19T12:33:41Z"
 ---
 ## What it is
 MCP server `OCI Registry`, catalogued on PulseMCP. Integrates with OCI registries to retrieve container image metadata, list repository tags, access manifests and configurations, and perform security analysis with support for multiple authentication methods.

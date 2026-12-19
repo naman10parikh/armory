@@ -12,8 +12,8 @@ stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-12-10T21:29:18Z"
+forks: 3
+pushed_at: "2026-12-16T05:12:10Z"
 ---
 ## What it is
 MCP server `HefestoAI`, catalogued on PulseMCP. Pre-commit code quality guardian that detects semantic drift in AI-generated code.

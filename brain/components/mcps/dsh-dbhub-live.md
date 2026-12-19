@@ -8,13 +8,13 @@ source_url: https://github.com/mr-mihu/dsh-dbhub-live
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-27T03:22:34Z"
+pushed_at: "2026-12-16T12:20:28Z"
 ---
 ## What it is
 This MCP server enables AI models to directly and securely query databases using persistent or temporary connections, supporting multiple data sources with automatic connection management.

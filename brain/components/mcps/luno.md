@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-11T08:05:30Z"
+pushed_at: "2026-12-16T12:16:57Z"
 ---
 ## What it is
 MCP server `Luno`, catalogued on PulseMCP. Bridges AI systems with the Luno cryptocurrency exchange API for trading operations, market data retrieval, and account management with automatic currency code normalization

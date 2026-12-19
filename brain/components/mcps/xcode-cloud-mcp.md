@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T00:07:46Z"
+pushed_at: "2026-12-13T17:49:51Z"
 ---
 ## What it is
 MCP server for managing Xcode Cloud workflows, builds, and test artifacts via the App Store Connect API.

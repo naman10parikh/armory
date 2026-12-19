@@ -8,13 +8,13 @@ source_url: https://github.com/cclawton/reascript-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-11T08:23:03Z"
+pushed_at: "2026-12-19T04:28:40Z"
 ---
 ## What it is
 Enables AI agents to control Reaper DAW by parsing .rpp project files and generating Lua ReaScripts for project-level tasks.

@@ -8,14 +8,14 @@ source_url: https://github.com/nimbalyst/nimbalyst
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2179
+stars: 2206
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 363
-pushed_at: "2026-12-12T21:01:14Z"
+forks: 369
+pushed_at: "2026-12-17T19:09:52Z"
 ---
 ## What it is
 Nimbalyst - The open-source visual workspace for Claude Code, Codex, and OpenCode. Run multiple coding agents in parallel, edit their work visually in markdown, mockups, and diagrams, and track tasks. Free, MIT-licensed desktop app for macOS, Windows, Linux, with mobile companion for iOS and Android.

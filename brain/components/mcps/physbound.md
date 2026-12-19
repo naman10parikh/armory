@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-23T22:16:07Z"
+pushed_at: "2026-12-14T22:10:47Z"
 ---
 ## What it is
 MCP server `Physbound`, catalogued on PulseMCP. Validates RF link budgets, Shannon capacity, and noise floors against fundamental physical limits.

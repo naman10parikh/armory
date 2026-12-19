@@ -8,11 +8,11 @@ source_url: https://github.com/nodeblue-ai/studio5000-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 33
+stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-09-24T18:34:59Z"
 ---
 ## What it is

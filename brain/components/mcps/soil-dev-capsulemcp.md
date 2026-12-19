@@ -13,7 +13,7 @@ related: []
 tags: [mcp, data-platforms]
 stars: 5
 forks: 1
-pushed_at: "2026-12-10T11:05:03Z"
+pushed_at: "2026-12-17T00:24:35Z"
 ---
 ## What it is
 MCP server for [Capsule CRM](https://capsulecrm.com). 81 tools (49 in read-only mode) covering contacts, opportunities, projects, tasks, timeline activity, structured + saved filters, workflow tracks, and file attachments. Two transports — stdio (`npx capsulemcp`) and HTTP+OAuth for hosted Custom Connectors. Read-only-mode env flag for safer defaults. Apache 2.0.

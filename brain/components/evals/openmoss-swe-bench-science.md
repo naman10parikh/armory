@@ -8,14 +8,14 @@ source_url: https://github.com/OpenMOSS/SWE-bench-Science
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 88
+stars: 89
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
 forks: 4
-pushed_at: "2026-10-01T15:54:12Z"
+pushed_at: "2026-12-16T19:23:04Z"
 ---
 ## What it is
 A benchmark for testing whether coding agents can resolve engineering tasks in scientific software
