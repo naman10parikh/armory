@@ -8,13 +8,13 @@ source_url: https://github.com/the-mace/loseit-mcp-local
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-07T17:13:00Z"
+forks: 2
+pushed_at: "2026-12-16T17:48:42Z"
 ---
 ## What it is
 MCP server that reads local SQLite database populated by a Playwright scraper to provide daily summary, food log, weight history, and water log from LoseIt.

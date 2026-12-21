@@ -13,7 +13,7 @@ related: []
 tags: [mcp, browser-automation]
 stars: 36
 forks: 11
-pushed_at: "2026-11-16T18:29:27Z"
+pushed_at: "2026-12-10T07:15:28Z"
 ---
 ## What it is
 Fetch content from login-protected web pages (Notion, Google Docs, Jira, Confluence, etc.) by opening a real browser for authentication with persistent session caching.

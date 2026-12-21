@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-09T16:03:33Z"
+pushed_at: "2026-12-15T19:44:44Z"
 ---
 ## What it is
 MCP server for foldkit, exposing the 7-prime spine, 7 κ-bands, and 6 fold operations as native tools and resources for any MCP client.

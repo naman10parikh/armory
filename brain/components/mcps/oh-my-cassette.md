@@ -8,13 +8,13 @@ source_url: https://github.com/Cassette-Editor/oh-my-cassette
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 219
+stars: 209
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
-pushed_at: "2026-12-03T03:52:57Z"
+forks: 13
+pushed_at: "2026-12-17T03:18:35Z"
 ---
 ## What it is
 Chat raw clips into a finished cut. Ingest local media, then drive a persistent multi-turn editing thread on the Cassette agent.

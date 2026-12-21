@@ -8,13 +8,13 @@ source_url: https://github.com/Infomaniak/mcp-server-contact
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-05T23:10:47Z"
+pushed_at: "2026-12-19T17:21:58Z"
 ---
 ## What it is
 MCP server for the Infomaniak Contacts API, enabling listing and searching contacts across address books.

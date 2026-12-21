@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T14:36:47Z"
+pushed_at: "2026-12-08T02:52:27Z"
 ---
 ## What it is
 Connects AI assistants to Querit for live web search and clean webpage content retrieval, supporting both anonymous access and bring-your-own-key authentication.

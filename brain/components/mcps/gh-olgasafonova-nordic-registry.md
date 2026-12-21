@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-07T20:33:43Z"
+pushed_at: "2026-12-17T09:57:50Z"
 ---
 ## What it is
 MCP server `Nordic Business Registries`, catalogued on PulseMCP. Access Nordic business registries for Norway, Denmark, Finland, and Sweden. 23 tools.

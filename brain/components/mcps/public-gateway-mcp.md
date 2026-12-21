@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-10T14:27:37Z"
+pushed_at: "2026-12-08T11:31:55Z"
 ---
 ## What it is
 Connects AI assistants to Axcient for real-time data retrieval and actions through natural conversation.

@@ -12,8 +12,8 @@ stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
-pushed_at: "2026-12-07T09:23:16Z"
+forks: 13
+pushed_at: "2026-12-21T09:21:22Z"
 ---
 ## What it is
 MCP server `ADR Analysis`, catalogued on PulseMCP. Analyzes Architecture Decision Records (ADRs) to extract decision context, validate against best practices, and identify architectural patterns for maintaining documentation quality and tracking technical debt evolution.

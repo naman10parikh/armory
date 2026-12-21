@@ -12,8 +12,8 @@ stars: 25
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-12-01T02:15:22Z"
+forks: 12
+pushed_at: "2026-12-18T19:08:30Z"
 ---
 ## What it is
 MCP server `Gravity Forms`, catalogued on PulseMCP. Integrates with Gravity Forms REST API v2 to provide comprehensive form, entry, submission, feed, and notification management with intelligent field operations, advanced search capabilities, file upload handling, and dual environment support for safe WordPress development workflows.

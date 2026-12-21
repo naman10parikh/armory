@@ -8,13 +8,13 @@ source_url: https://github.com/nvdigitalsolutions/mcp-ai-wpoos
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-07T20:38:57Z"
+pushed_at: "2026-12-21T16:38:20Z"
 ---
 ## What it is
 Enables AI-powered operations on WordPress sites, integrating multiple LLM providers and providing MCP server capabilities for chat, tools, and automation.

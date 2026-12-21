@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-06T17:19:55Z"
+pushed_at: "2026-12-19T20:38:56Z"
 ---
 ## What it is
 MCP server `BACH CodeCommander`, catalogued on PulseMCP. Code analysis, JSON repair, encoding fix, format conversion, diff, and regex tools.

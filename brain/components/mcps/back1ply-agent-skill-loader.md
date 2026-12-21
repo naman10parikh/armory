@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-07T02:58:49Z"
+pushed_at: "2026-12-21T12:33:41Z"
 ---
 ## What it is
 MCP server `Agent Skill Loader`, catalogued on PulseMCP. Dynamically loads Claude Code skills into AI agents without copying files.

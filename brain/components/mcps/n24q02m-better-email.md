@@ -8,12 +8,12 @@ source_url: https://github.com/n24q02m/better-email-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 40
+stars: 41
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-12-07T11:24:22Z"
+pushed_at: "2026-12-21T06:19:15Z"
 ---
 ## What it is
 MCP server `Better Email`, catalogued on PulseMCP. Provides IMAP/SMTP email operations across multiple accounts with 5 composite tools for search, read, send, organize, and attachment management.

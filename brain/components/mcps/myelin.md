@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T20:35:47Z"
+pushed_at: "2026-12-18T00:23:09Z"
 ---
 ## What it is
 Myelin provides persistent, brain-inspired memory for AI agents, enabling cross-session and cross-tool context retention with local, private storage.

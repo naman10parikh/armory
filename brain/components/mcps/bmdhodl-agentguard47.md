@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-01T13:06:06Z"
+pushed_at: "2026-12-15T17:57:42Z"
 ---
 ## What it is
 MCP server `AgentGuard47`, catalogued on PulseMCP. Read-only MCP server for inspecting AgentGuard47 runtime safety framework traces, alerts, costs, and usage metrics.

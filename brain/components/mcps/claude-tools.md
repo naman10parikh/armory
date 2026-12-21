@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-10T00:28:59Z"
+pushed_at: "2026-12-09T16:00:30Z"
 ---
 ## What it is
 Local MCP servers that give Claude Code access to other tools mid-session.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T16:59:04Z"
+pushed_at: "2026-12-10T13:48:33Z"
 ---
 ## What it is
 Enables AI clients to fetch, crawl, and screenshot web pages using Crawlee, supporting multiple URLs and stealth mode for JavaScript-rendered sites.

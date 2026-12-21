@@ -8,11 +8,11 @@ source_url: https://github.com/jingcheng-chen/rhinomcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1272
+stars: 1269
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 114
+forks: 117
 pushed_at: "2026-12-07T12:23:38Z"
 ---
 ## What it is

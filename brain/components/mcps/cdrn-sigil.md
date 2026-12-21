@@ -8,12 +8,12 @@ source_url: https://github.com/cdrn/sigil
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-25T12:25:01Z"
+pushed_at: "2026-12-16T12:23:28Z"
 ---
 ## What it is
 MCP server `Sigil`, catalogued on PulseMCP. Local keystore enabling AI agents to sign EVM transactions without exposing private keys.

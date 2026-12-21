@@ -8,12 +8,12 @@ source_url: https://github.com/jupyter-ai-contrib/jupyter-server-mcp
 license: BSD 3-Clause
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 35
+stars: 36
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 17
+forks: 19
 pushed_at: "2026-11-23T08:34:41Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-19T15:39:19Z"
+pushed_at: "2026-12-15T06:26:34Z"
 ---
 ## What it is
 Find EV charging stations by location and connector, get full station detail, resolve reference IDs, and read community reliability check-ins via MCP.

@@ -8,13 +8,13 @@ source_url: https://github.com/shaqmughal/seekstone
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 41
+stars: 42
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-04T23:38:15Z"
+pushed_at: "2026-12-20T09:34:47Z"
 ---
 ## What it is
 MCP Server for Obsidian.

@@ -8,13 +8,13 @@ source_url: https://github.com/darknodebros/EleSync
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T20:26:23Z"
+pushed_at: "2026-12-21T11:13:39Z"
 ---
 ## What it is
 Privacy-first local memory vault every AI shares over MCP. Markdown + SQLite on your machine; Claude, ChatGPT, Cursor, and any MCP client read and write it live. No cloud, no account, no telemetry

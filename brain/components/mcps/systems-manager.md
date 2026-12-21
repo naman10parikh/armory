@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T05:16:35Z"
+pushed_at: "2026-12-20T06:46:06Z"
 ---
 ## What it is
 Enables AI agents to manage system updates, application installations, and remote host orchestration through MCP tools.

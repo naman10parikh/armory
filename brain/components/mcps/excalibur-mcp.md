@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T09:11:05Z"
+pushed_at: "2026-12-21T01:10:51Z"
 ---
 ## What it is
 Enables AI agents to post richly formatted tweets to X (Twitter) with optional images, monetized via Bitcoin Lightning micropayments and secured with OAuth2 PKCE, Nostr identity, and encrypted credential vaulting.

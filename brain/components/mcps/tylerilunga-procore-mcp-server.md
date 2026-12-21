@@ -13,7 +13,7 @@ related: []
 tags: [mcp, product-management]
 stars: 25
 forks: 12
-pushed_at: "2026-11-26T04:32:51Z"
+pushed_at: "2026-12-21T02:12:47Z"
 ---
 ## What it is
 MCP server exposing the full Procore REST API (2,636 endpoints) for construction project management. Includes 7 discovery and execution tools covering projects, RFIs, submittals, daily logs, budgets, and more. Single-user OAuth with auto-refresh.

@@ -8,13 +8,13 @@ source_url: https://github.com/unmateria/MCP-Access
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 68
+stars: 70
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-11-28T15:39:02Z"
+forks: 18
+pushed_at: "2026-12-18T15:48:59Z"
 ---
 ## What it is
 Gives AI assistants full control over Microsoft Access databases, enabling creation and management of forms, VBA, tables, queries, and more through natural language.

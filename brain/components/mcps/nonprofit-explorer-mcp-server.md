@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-20T22:44:16Z"
+forks: 2
+pushed_at: "2026-12-15T00:34:55Z"
 ---
 ## What it is
 Search and explore 1.8M+ US nonprofits, fetch Form 990 financials, and access IRS filing history via MCP.

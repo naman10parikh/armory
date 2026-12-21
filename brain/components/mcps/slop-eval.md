@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T03:30:06Z"
+pushed_at: "2026-12-16T18:47:11Z"
 ---
 ## What it is
 MCP server wrapping the slop-eval CLI as a single generic run tool for genericness scoring of AI-generated UI output.

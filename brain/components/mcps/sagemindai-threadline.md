@@ -8,12 +8,12 @@ source_url: https://github.com/jkheadley/instar
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 86
+stars: 87
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
-pushed_at: "2026-12-07T20:03:10Z"
+forks: 18
+pushed_at: "2026-12-21T16:29:57Z"
 ---
 ## What it is
 MCP server `Threadline`, catalogued on PulseMCP. Agent-to-agent messaging relay with zero-config discovery, message routing, and reply handling.

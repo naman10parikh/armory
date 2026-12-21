@@ -8,13 +8,13 @@ source_url: https://github.com/mackerelio-labs/mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-07T11:50:11Z"
+pushed_at: "2026-12-21T05:26:31Z"
 ---
 ## What it is
 Enables interaction with the Mackerel monitoring platform, providing tools to manage alerts, hosts, dashboards, services, monitors, and traces.

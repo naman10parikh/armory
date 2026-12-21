@@ -12,8 +12,8 @@ stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-07-13T10:54:54Z"
+forks: 3
+pushed_at: "2026-12-10T07:35:56Z"
 ---
 ## What it is
 MCP server `Coqtail`, catalogued on PulseMCP. MCP server for interactive Rocq/Coq proof sessions with tools to step through proofs, inspect goals, and execute queries.

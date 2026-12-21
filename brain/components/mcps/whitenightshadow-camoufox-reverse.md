@@ -8,12 +8,12 @@ source_url: https://github.com/whitenightshadow/camoufox-reverse-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 599
+stars: 617
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 117
-pushed_at: "2026-12-07T10:06:02Z"
+forks: 120
+pushed_at: "2026-12-18T02:38:31Z"
 ---
 ## What it is
 MCP server `Camoufox Reverse`, catalogued on PulseMCP. JavaScript reverse engineering via Camoufox anti-fingerprinting browser with 57 tools for debugging, function hooking, and network analysis.

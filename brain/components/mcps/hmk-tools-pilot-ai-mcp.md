@@ -8,13 +8,13 @@ source_url: https://github.com/hmertkaramann/hmk-pilot-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-27T21:32:24Z"
+forks: 1
+pushed_at: "2026-12-21T15:29:17Z"
 ---
 ## What it is
 Drive Autodesk Revit, AutoCAD & Civil 3D from Claude over MCP — 190+ real actions, runs locally.

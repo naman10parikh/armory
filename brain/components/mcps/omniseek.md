@@ -8,12 +8,12 @@ source_url: https://github.com/Battam1111/omniseek
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 101
+stars: 104
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
+forks: 15
 pushed_at: "2026-12-07T10:25:01Z"
 ---
 ## What it is

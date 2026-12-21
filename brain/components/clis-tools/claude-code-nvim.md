@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: [claude-code-ide-el, claudix-claude-code-for-vscode]
 tags: [tooling, cli, ide-integrations]
 stars: 2103
-forks: 74
+forks: 73
 pushed_at: "2026-02-04T14:44:51Z"
 ---
 ## What it is

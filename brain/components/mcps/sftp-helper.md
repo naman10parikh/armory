@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T11:08:16Z"
+pushed_at: "2026-12-21T07:50:31Z"
 ---
 ## What it is
 Provides SFTP file operations (upload, download, check existence, create directories) via MCP tools.

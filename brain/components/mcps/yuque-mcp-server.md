@@ -8,13 +8,13 @@ source_url: https://github.com/yuque/yuque-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 274
+stars: 281
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 29
-pushed_at: "2026-12-07T15:42:14Z"
+forks: 28
+pushed_at: "2026-12-16T03:39:20Z"
 ---
 ## What it is
 MCP server for Yuque (语雀) that exposes your knowledge base to AI assistants through the Model Context Protocol.

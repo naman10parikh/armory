@@ -8,7 +8,7 @@ source_url: https://github.com/shannhk/llm-wikid
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 434
+stars: 438
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10

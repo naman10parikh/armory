@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-11-19T20:15:22Z"
+pushed_at: "2026-12-11T21:03:02Z"
 ---
 ## What it is
 MCP server `FiftyOne`, catalogued on PulseMCP. Control FiftyOne computer vision datasets through MCP tools

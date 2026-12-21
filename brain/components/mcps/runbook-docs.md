@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-10T09:51:22Z"
+pushed_at: "2026-12-21T05:53:49Z"
 ---
 ## What it is
 MCP server `Runbook Documentation`, catalogued on PulseMCP. Integrates with Runbook documentation systems to provide direct access to articles, books, and search functionality within Claude conversations, eliminating context switching when referencing team documentation.

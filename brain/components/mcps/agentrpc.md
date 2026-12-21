@@ -8,11 +8,11 @@ source_url: https://github.com/agentrpc/agentrpc
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 135
+stars: 136
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
+forks: 23
 pushed_at: "2026-06-22T10:53:17Z"
 ---
 ## What it is

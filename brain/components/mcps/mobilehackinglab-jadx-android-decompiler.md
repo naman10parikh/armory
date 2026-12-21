@@ -8,11 +8,11 @@ source_url: https://github.com/mobilehackinglab/jadx-mcp-plugin
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 107
+stars: 108
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 14
 pushed_at: "2026-02-04T20:08:59Z"
 ---
 ## What it is

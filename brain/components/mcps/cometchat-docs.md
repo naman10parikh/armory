@@ -8,13 +8,13 @@ source_url: https://github.com/cometchat/docs-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 160
+stars: 165
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-13T05:10:12Z"
+pushed_at: "2026-12-18T15:44:58Z"
 ---
 ## What it is
 CometChat docs search + implementation bundles: add chat, voice, video & moderation to your app through your AI coding agent.

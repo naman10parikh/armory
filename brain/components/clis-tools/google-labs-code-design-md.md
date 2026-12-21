@@ -8,14 +8,14 @@ source_url: https://github.com/google-labs-code/design.md
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 29695
+stars: 30150
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2403
-pushed_at: "2026-12-07T19:48:16Z"
+forks: 2390
+pushed_at: "2026-12-10T15:10:39Z"
 ---
 ## What it is
 A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.

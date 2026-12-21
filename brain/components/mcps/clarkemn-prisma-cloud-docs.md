@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-12-06T02:02:20Z"
+forks: 1
+pushed_at: "2026-12-17T05:14:49Z"
 ---
 ## What it is
 MCP server `Prisma Cloud Docs`, catalogued on PulseMCP. Provides search access to Prisma Cloud documentation by crawling and indexing pages from both main docs and API documentation, implementing caching with TTL expiration and relevance scoring to return structured results with snippets and URLs for quick documentation access.

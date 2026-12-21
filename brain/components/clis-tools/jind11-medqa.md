@@ -8,13 +8,13 @@ source_url: https://github.com/jind11/MedQA
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 410
+stars: 413
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 37
+forks: 38
 pushed_at: "2022-12-01T18:23:49Z"
 ---
 ## What it is

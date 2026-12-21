@@ -8,13 +8,13 @@ source_url: https://github.com/raintree-technology/hig-doctor
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 176
+stars: 187
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
-pushed_at: "2026-12-07T01:15:03Z"
+forks: 16
+pushed_at: "2026-12-18T18:03:06Z"
 ---
 ## What it is
 MCP server for Apple HIG compliance auditing, providing tools to list skills, search/lookup HIG references, audit files/projects, and explain findings.

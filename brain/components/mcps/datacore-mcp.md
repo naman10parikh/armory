@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-27T23:29:16Z"
+pushed_at: "2026-12-19T13:11:44Z"
 ---
 ## What it is
 MCP server exposing Datacore's knowledge base, GTD, and engram memory to any AI assistant.

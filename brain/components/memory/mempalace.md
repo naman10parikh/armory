@@ -8,14 +8,14 @@ source_url: https://github.com/MemPalace/mempalace
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 60868
+stars: 61061
 eval_score: null
 mentions: 2
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 7687
-pushed_at: "2026-12-06T20:08:05Z"
+forks: 7696
+pushed_at: "2026-12-21T02:02:04Z"
 ---
 ## What it is
 Use when you want an agent memory system whose recall quality has actually been benchmarked rather than asserted.

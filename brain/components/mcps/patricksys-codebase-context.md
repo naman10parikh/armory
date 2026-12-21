@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 69
+stars: 70
 forks: 12
-pushed_at: "2026-12-06T10:59:12Z"
+pushed_at: "2026-12-21T11:00:50Z"
 ---
 ## What it is
 Local MCP server that shows AI agents which patterns your team actually uses, what files a change will affect, and when there is not enough context to trust an edit. 30+ languages, fully local.

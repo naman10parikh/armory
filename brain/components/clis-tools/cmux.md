@@ -8,14 +8,14 @@ source_url: https://github.com/manaflow-ai/cmux
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 29106
+stars: 29265
 eval_score: 1
 mentions: 1
 verified_at: 
 related: []
 tags: [terminal]
-forks: 2732
-pushed_at: "2026-12-07T20:35:10Z"
+forks: 2773
+pushed_at: "2026-12-21T16:43:02Z"
 ---
 
 # cmux

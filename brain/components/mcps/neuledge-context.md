@@ -8,12 +8,12 @@ source_url: https://github.com/neuledge/context
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 452
+stars: 457
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 48
-pushed_at: "2026-12-07T06:47:34Z"
+forks: 50
+pushed_at: "2026-12-21T08:44:10Z"
 ---
 ## What it is
 MCP server `Neuledge Context`, catalogued on PulseMCP. Local-first documentation retrieval for coding agents with a community-driven registry of pre-built packages for popular libraries.

@@ -8,13 +8,13 @@ source_url: https://github.com/jo-inc/camofox-browser
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12634
+stars: 12793
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1288
+forks: 1311
 pushed_at: "2026-12-03T01:47:25Z"
 ---
 ## What it is

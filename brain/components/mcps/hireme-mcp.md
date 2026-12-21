@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-21T19:24:49Z"
+pushed_at: "2026-12-16T06:18:29Z"
 ---
 ## What it is
 Enables AI agents to vet a developer's shipped products, check fixed pricing and availability, and submit project briefs on behalf of users.

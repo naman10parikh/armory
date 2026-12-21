@@ -8,12 +8,12 @@ source_url: https://github.com/fradser/mcp-server-mas-sequential-thinking
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 308
+stars: 310
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
-pushed_at: "2026-11-14T03:44:23Z"
+forks: 41
+pushed_at: "2026-12-19T23:59:45Z"
 ---
 ## What it is
 MCP server `Sequential Thinking Multi-Agent System`, catalogued on PulseMCP. Orchestrates a team of specialized agents working in parallel to break down complex problems through structured thinking steps, enabling multi-disciplinary analysis with greater depth than single-agent approaches.

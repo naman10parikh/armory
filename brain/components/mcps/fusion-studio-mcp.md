@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-07T03:37:48Z"
+pushed_at: "2026-12-11T23:06:17Z"
 ---
 ## What it is
 MCP server for inspecting and controlling Blackmagic Fusion Studio through its scripting API.

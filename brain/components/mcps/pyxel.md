@@ -12,8 +12,8 @@ stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-12-06T08:59:37Z"
+forks: 5
+pushed_at: "2026-12-13T10:03:22Z"
 ---
 ## What it is
 MCP server `Pyxel`, catalogued on PulseMCP. Enables AI-assisted retro game development with Pyxel engine through script execution, screenshot capture, sprite inspection, and audio analysis.

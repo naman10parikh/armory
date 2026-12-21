@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T00:42:39Z"
+pushed_at: "2026-12-16T06:15:23Z"
 ---
 ## What it is
 Enables AI agents to directly access native macOS services, media, system health, and administration tools through a local MCP server.

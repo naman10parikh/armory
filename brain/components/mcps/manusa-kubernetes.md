@@ -8,12 +8,12 @@ source_url: https://github.com/containers/kubernetes-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2306
+stars: 2347
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 497
-pushed_at: "2026-12-07T19:09:26Z"
+forks: 502
+pushed_at: "2026-12-21T07:05:09Z"
 ---
 ## What it is
 MCP server `Kubernetes`, catalogued on PulseMCP. Manage Kubernetes, with additional support for OpenShift.

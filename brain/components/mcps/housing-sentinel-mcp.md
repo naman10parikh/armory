@@ -8,13 +8,13 @@ source_url: https://github.com/SheldonZhuang/housing-sentinel-ai
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T07:32:45Z"
+pushed_at: "2026-12-21T05:58:18Z"
 ---
 ## What it is
 Connects official daily housing-transaction data and market signals (offense/defense) for 12 major Chinese cities to AI agents via MCP, REST API, or Claude Skill.

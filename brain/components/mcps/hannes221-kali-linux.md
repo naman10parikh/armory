@@ -8,11 +8,11 @@ source_url: https://github.com/hannes221/kali-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-03-23T15:04:57Z"
 ---
 ## What it is

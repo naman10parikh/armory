@@ -8,13 +8,13 @@ source_url: https://github.com/Edge0-AI/Edge0
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11595
+stars: 11421
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1862
+forks: 1506
 pushed_at: "2026-12-01T06:42:40Z"
 ---
 ## What it is

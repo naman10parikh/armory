@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
-stars: 48
-forks: 13
-pushed_at: "2026-10-16T08:47:08Z"
+stars: 49
+forks: 15
+pushed_at: "2026-12-07T21:59:37Z"
 ---
 ## What it is
 INFATON MCP Server for 1C:Enterprise ERP — 35 tools for metadata inspection, document CRUD, register queries, and BSP integration. First MCP server for Russian ERP systems. JSON-RPC 2.0 compliant BSL implementation.

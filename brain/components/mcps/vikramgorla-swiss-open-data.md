@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-07T07:56:22Z"
+pushed_at: "2026-12-21T07:57:31Z"
 ---
 ## What it is
 MCP server `Swiss Open Data`, catalogued on PulseMCP. Provides access to Swiss public data including transport schedules, weather, hydrology, geodata, company registries, and exchange rates.

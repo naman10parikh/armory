@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T09:03:44Z"
+pushed_at: "2026-12-20T09:02:41Z"
 ---
 ## What it is
 MCP server for deploying files via FTP and running SQL via phpMyAdmin on cdmon shared hosting, with safety features like path traversal protection and rate limiting.

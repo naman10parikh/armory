@@ -8,12 +8,12 @@ source_url: https://github.com/blitzdotdev/blitz-mac
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1769
+stars: 1773
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 142
-pushed_at: "2026-07-14T00:05:46Z"
+pushed_at: "2026-12-08T18:37:52Z"
 ---
 ## What it is
 MCP server `Blitz`, catalogued on PulseMCP. Gives AI agents full control over the iOS development lifecycle through a native macOS app providing simulator management, device control, database operations, and App Store Connect integration.

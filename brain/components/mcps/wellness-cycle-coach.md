@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-05T16:38:24Z"
+pushed_at: "2026-12-13T13:20:49Z"
 ---
 ## What it is
 Local-first cycle coach MCP for phase-aware nutrition and training context.

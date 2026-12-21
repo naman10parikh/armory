@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-23T15:58:02Z"
+pushed_at: "2026-12-08T11:12:45Z"
 ---
 ## What it is
 MCP server `Inbox Check`, catalogued on PulseMCP. Tests email inbox placement across Gmail, Outlook, Yahoo, and more with SPF, DKIM, and DMARC analysis.

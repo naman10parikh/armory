@@ -16,7 +16,7 @@ related: [claude-code-ide-el, claude-code-nvim]
 tags: [tooling, cli]
 stars: 167
 forks: 19
-pushed_at: "2026-12-04T00:13:13Z"
+pushed_at: "2026-12-08T17:57:30Z"
 ---
 ## What it is
 A community CLI tool by Cihat Gündüz, catalogued in awesome-claude-code. A systematic development framework that transforms Claude Code into a proactive development partner. Features 4-phase planning methodology, specialized quality agents, and structured workflows that help AI produce production-ready code on first try.

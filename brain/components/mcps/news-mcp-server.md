@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T13:35:49Z"
+pushed_at: "2026-12-08T07:05:12Z"
 ---
 ## What it is
 Enables real-time monitoring and analysis of enterprise public opinion with sentiment statistics and news list retrieval for reputation management and decision support.

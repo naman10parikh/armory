@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-15T09:59:33Z"
+pushed_at: "2026-12-10T21:59:09Z"
 ---
 ## What it is
 A stdio MCP server for LibreOffice Writer that enables creating, editing, and exporting Writer documents via natural language commands.

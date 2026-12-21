@@ -8,12 +8,12 @@ source_url: https://github.com/acedatacloud/wanmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-06T17:14:13Z"
+pushed_at: "2026-12-15T21:30:17Z"
 ---
 ## What it is
 MCP server `AceDataCloud Wan`, catalogued on PulseMCP. AI video generation through the Wan model on the AceDataCloud platform.

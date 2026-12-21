@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-12-07T06:33:30Z"
+pushed_at: "2026-12-12T21:40:44Z"
 ---
 ## What it is
 MCP server `Mem0 (Autonomous Memory)`, catalogued on PulseMCP. Provides autonomous memory capabilities for storing, retrieving, and utilizing conversation information across sessions, with automatic extraction and categorization of user data for enhanced contextual interactions.

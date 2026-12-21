@@ -8,12 +8,12 @@ source_url: https://github.com/playcanvas/editor-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 154
+stars: 156
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 33
-pushed_at: "2026-11-11T21:29:50Z"
+forks: 32
+pushed_at: "2026-12-15T14:10:18Z"
 ---
 ## What it is
 MCP server `PlayCanvas Editor`, catalogued on PulseMCP. Enables real-time interaction with the PlayCanvas game engine through a Chrome extension that injects WebSocket capabilities into the Editor, allowing creation and modification of game objects, assets, and scene settings.

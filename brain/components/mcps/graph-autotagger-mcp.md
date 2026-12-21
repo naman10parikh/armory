@@ -8,13 +8,13 @@ source_url: https://github.com/adelaidasofia/graph-autotagger-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-17T21:54:48Z"
+forks: 1
+pushed_at: "2026-12-17T16:55:10Z"
 ---
 ## What it is
 A FastMCP server that suggests wikilinks for Obsidian notes based on a pre-computed knowledge graph, helping surface connections while writing.

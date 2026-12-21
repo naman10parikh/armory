@@ -8,12 +8,12 @@ source_url: https://github.com/ralfbecher/orionbelt-analytics
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 60
+stars: 61
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-12-07T11:38:15Z"
+forks: 10
+pushed_at: "2026-12-21T13:25:04Z"
 ---
 ## What it is
 MCP server `OrionBelt Analytics`, catalogued on PulseMCP. Ontology-based database schema analysis and RDF/OWL ontology generation.

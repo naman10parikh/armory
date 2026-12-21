@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-07T15:31:25Z"
+pushed_at: "2026-12-08T23:23:57Z"
 ---
 ## What it is
 MCP server `Sinch`, catalogued on PulseMCP. Integrates with Sinch's communication APIs to send messages across SMS, WhatsApp, RCS, and email channels, manage voice calls and conferences, and perform phone number verification and lookup operations with multi-region support and webhook event tracking.

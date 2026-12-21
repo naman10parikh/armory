@@ -8,13 +8,13 @@ source_url: https://github.com/fullread/DeepADB
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-04T05:23:27Z"
+pushed_at: "2026-12-18T05:23:32Z"
 ---
 ## What it is
 A comprehensive MCP server that enables AI agents to interact with Android devices through Android Debug Bridge (ADB), offering 198 tools for device control, app management, diagnostics, and more.

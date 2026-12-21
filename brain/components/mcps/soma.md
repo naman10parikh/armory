@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T14:47:41Z"
+pushed_at: "2026-12-21T15:09:18Z"
 ---
 ## What it is
 A batteries-included server runtime for provider-backed agents, offering MCP, CLI, REST, and plugin support.

@@ -8,12 +8,12 @@ source_url: https://github.com/antonio-mello-ai/mcp-proxmox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-11-12T11:47:29Z"
+pushed_at: "2026-12-18T09:43:22Z"
 ---
 ## What it is
 MCP server `Proxmox VE`, catalogued on PulseMCP. Manage Proxmox VE clusters through AI assistants with VM, container, snapshot, and storage operations.

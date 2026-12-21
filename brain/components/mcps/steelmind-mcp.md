@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-03-28T14:00:28Z"
+pushed_at: "2026-12-18T23:46:48Z"
 ---
 ## What it is
 Provides structured thinking with step-by-step reasoning and steel-manning verification for AI agents, backed by cognitive science research.

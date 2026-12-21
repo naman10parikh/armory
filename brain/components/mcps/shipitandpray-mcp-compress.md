@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, data-science-tools]
 stars: 3
-forks: 1
+forks: 0
 pushed_at: "2026-03-25T18:36:29Z"
 ---
 ## What it is

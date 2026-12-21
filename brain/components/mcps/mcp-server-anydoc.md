@@ -8,13 +8,13 @@ source_url: https://github.com/ofershap/mcp-server-anydoc
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-04T20:44:10Z"
+pushed_at: "2026-12-18T20:44:23Z"
 ---
 ## What it is
 Local MCP server that converts PDF, Word, PowerPoint, Excel and more to Markdown on your machine, enabling coding agents like Claude Code and Cursor to read office files in the repo.

@@ -8,13 +8,13 @@ source_url: https://github.com/alejandro-technology/opencode-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-11-27T12:11:04Z"
+pushed_at: "2026-12-17T13:49:41Z"
 ---
 ## What it is
 Enables Claude Code to delegate tasks to OpenCode subagents asynchronously, with tools for starting tasks, polling status, and fetching results.

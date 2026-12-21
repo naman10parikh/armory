@@ -8,14 +8,14 @@ source_url: https://github.com/Niko1221/Strata
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 56008
+stars: 67230
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6475
-pushed_at: "2026-12-07T19:23:12Z"
+forks: 7529
+pushed_at: "2026-12-20T23:42:34Z"
 ---
 ## What it is
 Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.

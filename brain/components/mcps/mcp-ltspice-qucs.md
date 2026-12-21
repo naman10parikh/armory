@@ -8,13 +8,13 @@ source_url: https://github.com/RFingAdam/mcp-ltspice-qucs
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-22T08:45:13Z"
+pushed_at: "2026-12-15T16:00:58Z"
 ---
 ## What it is
 Enables AI agents to design RF filters and SMPS-EMC from spec using three MCP servers that drive LTspice, Qucs-S, and scikit-rf, with closed-form synthesis, real-component optimization, and CISPR-aware compliance checking.

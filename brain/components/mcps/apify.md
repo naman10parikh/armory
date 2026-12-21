@@ -8,13 +8,13 @@ source_url: https://github.com/apify/apify-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19691
+stars: 21858
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 521
-pushed_at: "2026-12-07T13:47:05Z"
+forks: 560
+pushed_at: "2026-12-21T15:54:00Z"
 ---
 ## What it is
 MCP server `Apify`, catalogued on PulseMCP. Extract data from any website with thousands of scrapers, crawlers, and automations on Apify Store. Use ready-made tools to access all popular social media, e-commerce, search engines, maps, and travel sites.

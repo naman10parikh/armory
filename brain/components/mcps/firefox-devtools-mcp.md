@@ -8,13 +8,13 @@ source_url: https://github.com/mozilla/firefox-devtools-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 652
+stars: 694
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 81
-pushed_at: "2026-12-04T09:35:39Z"
+forks: 85
+pushed_at: "2026-12-14T09:47:33Z"
 ---
 ## What it is
 Automates Firefox via WebDriver BiDi for browser control, including navigation, screenshot, network capture, and script execution, using natural language through MCP clients.

@@ -8,13 +8,13 @@ source_url: https://github.com/Heratiki/locallama-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 43
+stars: 44
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-05T14:12:13Z"
+pushed_at: "2026-12-15T00:26:00Z"
 ---
 ## What it is
 Routes coding tasks to local and remote LLMs with intelligent cost-quality optimization, supports benchmarking and code search.

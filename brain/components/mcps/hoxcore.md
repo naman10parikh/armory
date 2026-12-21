@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-11-16T03:11:22Z"
+pushed_at: "2026-12-19T23:44:25Z"
 ---
 ## What it is
 Enables LLMs to manage organizational metadata (projects, missions, activities, programs) via a file-based registry, providing CRUD operations and search capabilities through the Model Context Protocol.

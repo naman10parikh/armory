@@ -8,13 +8,13 @@ source_url: https://github.com/pydantic/logfire
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 4581
+stars: 4606
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, opentelemetry, logging]
-forks: 400
-pushed_at: "2026-12-07T16:59:39Z"
+forks: 405
+pushed_at: "2026-12-21T15:57:06Z"
 ---
 ## What it is
 Logfire by Pydantic: OpenTelemetry-based structured logging and tracing for Python applications with built-in support for FastAPI, SQLAlchemy, and Anthropic.

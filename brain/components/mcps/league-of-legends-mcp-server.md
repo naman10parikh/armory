@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-03T03:21:51Z"
+pushed_at: "2026-12-16T23:35:54Z"
 ---
 ## What it is
 MCP server exposing 30 tools for League of Legends player analysis, match review, and training-plan generation.

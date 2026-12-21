@@ -8,14 +8,14 @@ source_url: https://github.com/AlexsJones/llmfit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 39654
+stars: 41776
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2583
-pushed_at: "2026-12-07T07:26:34Z"
+forks: 2754
+pushed_at: "2026-12-21T11:40:32Z"
 ---
 ## What it is
 Hundreds of models & providers. One command to find what runs on your hardware.

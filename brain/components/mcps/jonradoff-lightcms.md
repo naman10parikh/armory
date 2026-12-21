@@ -8,12 +8,12 @@ source_url: https://github.com/jonradoff/lightcms
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 38
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
-pushed_at: "2026-11-19T00:30:03Z"
+forks: 8
+pushed_at: "2026-12-08T16:32:38Z"
 ---
 ## What it is
 MCP server `LightCMS`, catalogued on PulseMCP. AI-native CMS with 41 tools for managing websites through natural language.

@@ -8,13 +8,13 @@ source_url: https://github.com/devnullvoid/mcp-ssh-tmux
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-03T13:44:41Z"
+pushed_at: "2026-12-14T05:29:05Z"
 ---
 ## What it is
 A high-performance MCP server that manages persistent SSH sessions via a local tmux instance, enabling command execution, file transfer, and session monitoring for AI agents.

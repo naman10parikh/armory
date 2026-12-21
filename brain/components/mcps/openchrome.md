@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 41
-pushed_at: "2026-09-29T07:47:19Z"
+pushed_at: "2026-12-08T02:10:37Z"
 ---
 ## What it is
 Controls a real Chrome browser for AI agents, enabling authenticated automation with parallel lanes, token-efficient page reads, and robust recovery mechanisms.

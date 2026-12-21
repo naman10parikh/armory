@@ -8,12 +8,12 @@ source_url: https://github.com/shaikhspeare/wanderlog-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 200
+stars: 203
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 77
-pushed_at: "2026-11-30T23:46:05Z"
+forks: 84
+pushed_at: "2026-12-19T06:22:13Z"
 ---
 ## What it is
 MCP server `Wanderlog`, catalogued on PulseMCP. Build and manage Wanderlog trip itineraries with 14 tools for places, hotels, notes, and expenses.

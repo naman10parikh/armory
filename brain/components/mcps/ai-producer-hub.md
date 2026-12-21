@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T03:11:31Z"
+pushed_at: "2026-12-20T10:02:15Z"
 ---
 ## What it is
 Integrates AI-powered music generation with professional production tools, enabling autonomous music creation workflows from MIDI input to live streaming.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-10T22:19:04Z"
+pushed_at: "2026-12-09T17:18:10Z"
 ---
 ## What it is
 MCP server `Shrike Security`, catalogued on PulseMCP. AI agent security scanner with prompt injection detection.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-26T06:44:05Z"
+pushed_at: "2026-12-13T01:42:02Z"
 ---
 ## What it is
 MCP server `AI Group Markdown to Word`, catalogued on PulseMCP. Converts Markdown documents to professional Word files with advanced formatting

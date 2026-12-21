@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-08-31T20:37:07Z"
+pushed_at: "2026-12-16T11:29:29Z"
 ---
 ## What it is
 MCP server `MCPSpend`, catalogued on PulseMCP. Track MCP tool call costs, latency, and errors across AI agent sessions with budget alerts and attribution.

@@ -8,13 +8,13 @@ source_url: https://github.com/TheOtherBrad/cisco-ise-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-11-30T16:06:03Z"
+pushed_at: "2026-12-07T21:02:19Z"
 ---
 ## What it is
 Cisco ISE MCP Server

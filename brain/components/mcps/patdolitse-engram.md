@@ -8,7 +8,7 @@ source_url: https://github.com/patdolitse/piia-engram
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 166
+stars: 160
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

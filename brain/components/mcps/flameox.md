@@ -8,12 +8,12 @@ source_url: https://github.com/morluto/flameox
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 250
+stars: 240
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 35
+forks: 38
 pushed_at: "2026-12-02T23:40:25Z"
 ---
 ## What it is

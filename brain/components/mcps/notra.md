@@ -8,12 +8,12 @@ source_url: https://github.com/usenotra/notra-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-07T12:57:18Z"
+pushed_at: "2026-12-21T14:09:49Z"
 ---
 ## What it is
 MCP server `Notra`, catalogued on PulseMCP. Access the Notra API for managing posts, brand identities, and integrations with GitHub, Slack, and Linear.

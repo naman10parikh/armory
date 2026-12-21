@@ -8,12 +8,12 @@ source_url: https://github.com/nhadaututtheky/neural-memory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 246
+stars: 248
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 69
-pushed_at: "2026-11-30T16:20:36Z"
+forks: 68
+pushed_at: "2026-12-10T06:02:15Z"
 ---
 ## What it is
 MCP server `Neural Memory`, catalogued on PulseMCP. Persistent memory for AI agents with 55 MCP tools and spreading activation recall.

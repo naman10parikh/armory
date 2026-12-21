@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T13:14:30Z"
+pushed_at: "2026-12-14T08:17:35Z"
 ---
 ## What it is
 Connects AI coding assistants to Shipbook for investigating issues using real application logs with error classification, log search, and session tracing.

@@ -8,12 +8,12 @@ source_url: https://github.com/norrietaylor/distillery
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 26
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-12-06T19:06:07Z"
+pushed_at: "2026-12-17T12:24:47Z"
 ---
 ## What it is
 MCP server `Distillery`, catalogued on PulseMCP. Team knowledge base that captures, organizes, and retrieves collaborative knowledge from working sessions, meetings, bookmarks, and conversations.

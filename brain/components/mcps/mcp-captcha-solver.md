@@ -8,12 +8,12 @@ source_url: https://github.com/2captcha/mcp-captcha-solver
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 7
 pushed_at: "2026-04-16T09:03:55Z"
 ---
 ## What it is

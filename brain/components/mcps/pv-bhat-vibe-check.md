@@ -8,11 +8,11 @@ source_url: https://github.com/pv-bhat/vibe-check-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 507
+stars: 505
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 67
+forks: 68
 pushed_at: "2026-11-01T13:52:12Z"
 ---
 ## What it is

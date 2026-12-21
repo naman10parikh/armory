@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T01:35:16Z"
+pushed_at: "2026-12-15T22:34:34Z"
 ---
 ## What it is
 Enables management of ZynoHosting sites, files, and deployments through a local stdio MCP server.

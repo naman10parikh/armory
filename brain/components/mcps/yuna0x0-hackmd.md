@@ -8,12 +8,12 @@ source_url: https://github.com/yuna0x0/hackmd-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 70
+stars: 71
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 16
-pushed_at: "2026-07-13T10:44:07Z"
+pushed_at: "2026-12-12T13:49:32Z"
 ---
 ## What it is
 MCP server `HackMD`, catalogued on PulseMCP. Integrates with HackMD API to enable document creation, reading, updating, and deletion within collaborative markdown environments through authentication-secured personal and team workflows.

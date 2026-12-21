@@ -8,11 +8,11 @@ source_url: https://github.com/skyworkai/mureka-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 127
+stars: 131
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
+forks: 30
 pushed_at: "2025-05-13T10:25:27Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-02T11:38:02Z"
+pushed_at: "2026-12-15T17:34:53Z"
 ---
 ## What it is
 Provides group air travel booking and flight search via IATA-accredited services, supporting group quotes and flight fares.

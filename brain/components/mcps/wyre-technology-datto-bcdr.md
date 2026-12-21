@@ -12,8 +12,8 @@ stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-11-23T12:56:20Z"
+forks: 3
+pushed_at: "2026-12-21T12:55:02Z"
 ---
 ## What it is
 MCP server `Datto BCDR`, catalogued on PulseMCP. Manage Datto BCDR appliances, agents, recovery points, and alerts via MCP.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-11-19T20:10:42Z"
+pushed_at: "2026-12-17T15:09:03Z"
 ---
 ## What it is
 MCP server `Apache Druid`, catalogued on PulseMCP. Integrates with Apache Druid clusters to enable SQL querying, data ingestion management, cluster monitoring, and administrative operations including datasource management, task control, retention policies, and health diagnostics.

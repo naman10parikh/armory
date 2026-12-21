@@ -8,14 +8,14 @@ source_url: https://github.com/567-labs/instructor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14173
+stars: 14205
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1450
-pushed_at: "2026-12-03T23:33:30Z"
+forks: 1486
+pushed_at: "2026-12-14T22:49:08Z"
 ---
 ## What it is
 structured outputs for llms

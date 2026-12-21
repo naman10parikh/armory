@@ -8,11 +8,11 @@ source_url: https://github.com/promptpartner/bexio-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 47
+stars: 49
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 16
 pushed_at: "2026-12-03T13:15:42Z"
 ---
 ## What it is

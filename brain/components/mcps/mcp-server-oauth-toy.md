@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-05T06:35:51Z"
+pushed_at: "2026-12-18T04:57:02Z"
 ---
 ## What it is
 A simple MCP server with OAuth 2.0 authentication for testing OAuth support in mcp-cli.

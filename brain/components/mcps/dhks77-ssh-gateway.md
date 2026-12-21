@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-19T11:43:01Z"
+pushed_at: "2026-12-16T08:02:56Z"
 ---
 ## What it is
 MCP server `SSH Gateway`, catalogued on PulseMCP. Enables secure SSH connections through gateway servers with Kerberos authentication for remote command execution and server management.

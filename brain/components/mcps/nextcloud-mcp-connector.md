@@ -8,13 +8,13 @@ source_url: https://github.com/street1983nk/nextcloud-mcp-connector
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 36
+stars: 39
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 19
-pushed_at: "2026-12-07T04:39:15Z"
+forks: 18
+pushed_at: "2026-12-21T04:29:32Z"
 ---
 ## What it is
 A curated MCP server that connects your Nextcloud (files, calendar, notes, deck, contacts) to AI assistants.

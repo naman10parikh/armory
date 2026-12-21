@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 9
 forks: 0
-pushed_at: "2026-04-19T15:36:43Z"
+pushed_at: "2026-12-09T12:35:44Z"
 ---
 ## What it is
 Shared research cache across AI agents. Hit → instant answer from verified sources. Miss → your research saves the next dev's tokens. `npx wellread`, free.

@@ -8,13 +8,13 @@ source_url: https://github.com/h-d-engineer/OpenEMT
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-11-15T11:23:33Z"
+forks: 6
+pushed_at: "2026-12-14T21:42:06Z"
 ---
 ## What it is
 MCP server for the OpenEMT electromagnetic transient simulator, enabling AI agents to enumerate the physics catalog, build circuits, solve power flow and EMT studies, and query simulation results by stable block ID.

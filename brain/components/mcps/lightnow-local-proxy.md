@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-05T09:02:31Z"
+pushed_at: "2026-12-20T21:14:04Z"
 ---
 ## What it is
 Lets local MCP clients use one LightNow-managed MCP entry instead of storing every MCP server configuration and secret in every client.

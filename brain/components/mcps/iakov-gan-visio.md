@@ -8,11 +8,11 @@ source_url: https://github.com/iakov-gan/mcp-server-visio
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 13
 pushed_at: "2026-03-18T21:15:05Z"
 ---
 ## What it is

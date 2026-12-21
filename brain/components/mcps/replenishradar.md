@@ -8,12 +8,12 @@ source_url: https://github.com/replenishradar/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-04T04:16:10Z"
+pushed_at: "2026-12-13T19:33:44Z"
 ---
 ## What it is
 MCP server `ReplenishRadar`, catalogued on PulseMCP. Multi-channel inventory intelligence for Shopify and Amazon with stockout risk analysis, demand forecasts, and purchase order management.

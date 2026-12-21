@@ -8,13 +8,13 @@ source_url: https://github.com/Context-Fabric/context-fabric
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-02T13:57:17Z"
+pushed_at: "2026-12-20T13:33:17Z"
 ---
 ## What it is
 Enables AI agents to perform corpus analysis tasks such as discovery, search, and data access via the Model Context Protocol.

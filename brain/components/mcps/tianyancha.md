@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-05-06T01:43:29Z"
+pushed_at: "2026-12-16T08:24:38Z"
 ---
 ## What it is
 MCP server `Tianyancha`, catalogued on PulseMCP. Access Chinese enterprise business data through 162 tools organized in four semantic layers for banking, investment, legal, and supply chain intelligence.

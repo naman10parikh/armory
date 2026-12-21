@@ -8,11 +8,11 @@ source_url: https://github.com/dicklesworthstone/mcp_agent_mail
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2248
+stars: 2257
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 229
+forks: 228
 pushed_at: "2026-12-03T05:16:03Z"
 ---
 ## What it is

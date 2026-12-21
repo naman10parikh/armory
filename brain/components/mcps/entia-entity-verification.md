@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-03T22:11:30Z"
+pushed_at: "2026-12-21T09:15:52Z"
 ---
 ## What it is
 MCP server `ENTIA`, catalogued on PulseMCP. Verified business intelligence for AI agents, covering 5.5M+ entities across 34 countries.

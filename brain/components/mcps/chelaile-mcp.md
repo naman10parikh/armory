@@ -8,12 +8,12 @@ source_url: https://github.com/PeanutSplash/chelaile-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 41
+stars: 49
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 4
 pushed_at: "2026-05-28T01:59:02Z"
 ---
 ## What it is

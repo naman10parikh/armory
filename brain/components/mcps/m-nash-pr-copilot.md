@@ -12,8 +12,8 @@ stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-12-04T23:17:51Z"
+forks: 3
+pushed_at: "2026-12-14T23:14:25Z"
 ---
 ## What it is
 MCP server `PR Copilot`, catalogued on PulseMCP. Monitors GitHub pull requests with automated state machine-driven CI checks, review comment handling, merge conflict detection, and TUI dashboard visualization.

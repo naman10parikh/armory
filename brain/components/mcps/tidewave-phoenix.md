@@ -8,12 +8,12 @@ source_url: https://github.com/tidewave-ai/tidewave_phoenix
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 870
+stars: 871
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 76
+forks: 75
 pushed_at: "2026-11-30T21:03:19Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/kirodotdev/Kiro
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4524
+stars: 4560
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 338
-pushed_at: "2026-11-23T14:55:43Z"
+forks: 339
+pushed_at: "2026-12-08T22:49:06Z"
 ---
 ## What it is
 Kiro is an agentic IDE that works alongside you from prototype to production.

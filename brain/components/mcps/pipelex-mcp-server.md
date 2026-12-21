@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T09:07:07Z"
+pushed_at: "2026-12-20T00:31:55Z"
 ---
 ## What it is
 Enables AI agents to build and execute Pipelex pipelines on-the-fly from natural language descriptions.

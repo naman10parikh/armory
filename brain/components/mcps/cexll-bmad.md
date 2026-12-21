@@ -8,11 +8,11 @@ source_url: https://github.com/cexll/bmad-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 3
 pushed_at: "2025-10-10T02:18:35Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/jackccrawford/Geniuz
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 36
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-04T22:28:52Z"
+pushed_at: "2026-12-20T09:53:42Z"
 ---
 ## What it is
 Geniuz stores everything in a local database locally on Mac, Windows, Linux, Raspberry Pi. No cloud. No account. No API keys. Nothing leaves your machine. It's open source; you can read every line of code.

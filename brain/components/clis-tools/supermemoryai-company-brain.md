@@ -8,14 +8,14 @@ source_url: https://github.com/supermemoryai/company-brain
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1154
+stars: 1180
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 156
-pushed_at: "2026-10-02T18:39:55Z"
+forks: 157
+pushed_at: "2026-12-16T19:40:09Z"
 ---
 ## What it is
 Open-sourcing our company brain - A teammate in your Slack that remembers everything your team says, and can go do the work.

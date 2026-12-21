@@ -8,13 +8,13 @@ source_url: https://github.com/bensenescu/downy
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 199
+stars: 200
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 36
+forks: 37
 pushed_at: "2026-05-06T16:41:36Z"
 ---
 ## What it is

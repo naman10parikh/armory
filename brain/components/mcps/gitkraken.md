@@ -8,12 +8,12 @@ source_url: https://github.com/gitkraken/gk-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 474
+stars: 473
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 381
-pushed_at: "2026-11-12T08:53:50Z"
+forks: 385
+pushed_at: "2026-12-16T11:11:07Z"
 ---
 ## What it is
 MCP server `GitKraken`, catalogued on PulseMCP. Git CLI with integrated MCP server for GitHub, GitLab, Bitbucket, Azure DevOps, and Jira

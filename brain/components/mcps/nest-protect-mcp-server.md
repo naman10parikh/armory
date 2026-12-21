@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T03:23:35Z"
+pushed_at: "2026-12-20T10:00:48Z"
 ---
 ## What it is
 A production-ready FastMCP server that integrates Google Nest Protect devices with MCP, enabling monitoring and control of smoke and carbon monoxide detectors via Claude Desktop.

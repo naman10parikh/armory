@@ -8,14 +8,14 @@ source_url: https://github.com/Qiskit/qiskit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8031
+stars: 8074
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3167
-pushed_at: "2026-12-07T17:40:00Z"
+forks: 3180
+pushed_at: "2026-12-21T00:02:48Z"
 ---
 ## What it is
 Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives.

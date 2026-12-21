@@ -8,13 +8,13 @@ source_url: https://github.com/pedro-angel/mcp-for-kibana
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T19:15:00Z"
+pushed_at: "2026-12-21T11:49:24Z"
 ---
 ## What it is
 Enables LLMs to interact with Kibana through composable toolboxes for building dashboards, managing data, and handling alerts, among other operations.

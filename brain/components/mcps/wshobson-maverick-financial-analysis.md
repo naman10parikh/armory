@@ -8,12 +8,12 @@ source_url: https://github.com/wshobson/maverick-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 739
+stars: 745
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 174
-pushed_at: "2026-11-13T21:07:35Z"
+forks: 178
+pushed_at: "2026-12-14T20:33:23Z"
 ---
 ## What it is
 MCP server `Maverick Financial Analysis`, catalogued on PulseMCP. Personal-use financial market analysis server that provides technical analysis tools including RSI, MACD, and moving averages with stock screening capabilities for supply/demand breakouts and momentum patterns using Tiingo and Yahoo Finance data.

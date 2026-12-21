@@ -8,12 +8,12 @@ source_url: https://github.com/dorialn68/blender-mcp-enhanced
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 3
 pushed_at: "2025-10-14T08:21:30Z"
 ---
 ## What it is

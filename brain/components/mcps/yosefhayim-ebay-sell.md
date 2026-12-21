@@ -8,12 +8,12 @@ source_url: https://github.com/yosefhayim/ebay-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 226
+stars: 233
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 80
-pushed_at: "2026-12-07T20:16:18Z"
+forks: 81
+pushed_at: "2026-12-09T23:22:08Z"
 ---
 ## What it is
 MCP server `eBay Sell`, catalogued on PulseMCP. Comprehensive eBay Sell API access for inventory, orders, marketing campaigns, analytics, and account management

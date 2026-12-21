@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-02T23:49:57Z"
+pushed_at: "2026-12-13T08:54:01Z"
 ---
 ## What it is
 Enables AI clients to interact with AdonisJS applications through tools, resources, and prompts. Integrates authentication and authorization seamlessly.

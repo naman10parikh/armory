@@ -8,11 +8,11 @@ source_url: https://github.com/refinist/lanhu-context-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 54
+stars: 56
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 10
 pushed_at: "2026-10-14T15:18:41Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/SkillLens
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 214
+stars: 271
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, skills]
-forks: 26
+forks: 34
 pushed_at: "2026-12-02T18:59:13Z"
 ---
 ## What it is

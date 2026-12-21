@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, multimedia-process]
-stars: 175
-forks: 28
-pushed_at: "2026-12-05T22:50:10Z"
+stars: 191
+forks: 34
+pushed_at: "2026-12-20T02:08:27Z"
 ---
 ## What it is
 The first MCP server for Final Cut Pro. 53 tools that parse, edit, and generate FCPXML timelines — health checks, flash frame detection, chapter markers, rough cuts, NLE export. 912 tests, MIT licensed.

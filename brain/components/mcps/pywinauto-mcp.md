@@ -8,13 +8,13 @@ source_url: https://github.com/sandraschi/pywinauto-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 63
+stars: 66
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
-pushed_at: "2026-12-07T03:36:11Z"
+forks: 19
+pushed_at: "2026-12-20T10:05:28Z"
 ---
 ## What it is
 A Windows computer use agent — FastMCP server that gives AI assistants hands on the real desktop: windows, UI elements, mouse, keyboard, screenshots, OCR, shortcuts, dialogs, and outcome verification.

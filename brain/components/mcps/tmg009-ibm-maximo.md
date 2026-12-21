@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-24T15:20:17Z"
+pushed_at: "2026-12-17T22:14:02Z"
 ---
 ## What it is
 MCP server `IBM Maximo MAS 9.x`, catalogued on PulseMCP. Comprehensive integration with IBM Maximo Application Suite 9.x covering work orders, assets, inventory, service requests, purchase orders, preventive maintenance, and analytics.

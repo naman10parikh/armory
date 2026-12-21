@@ -8,11 +8,11 @@ source_url: https://github.com/blackwell-systems/knowing
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 25
+stars: 26
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2026-09-29T02:22:10Z"
 ---
 ## What it is

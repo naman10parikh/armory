@@ -8,13 +8,13 @@ source_url: https://github.com/1aleksa/hansatic-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-07T08:34:41Z"
+pushed_at: "2026-12-11T18:57:02Z"
 ---
 ## What it is
 Enables AI agents to pack trucks and shipping containers by generating validated 3D load plans with metrics like LDM, linear feet, and pallet positions through the Hansatic packing API.

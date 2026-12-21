@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-22T11:10:42Z"
+pushed_at: "2026-12-11T13:38:08Z"
 ---
 ## What it is
 Remote MCP server that enables composing Moji illustrations from asset catalogs, validating layers, and returning importable .moji.json files.

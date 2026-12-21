@@ -8,12 +8,12 @@ source_url: https://github.com/Freento/Magento-2-Mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-11-26T13:15:23Z"
 ---
 ## What it is

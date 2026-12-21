@@ -8,12 +8,12 @@ source_url: https://github.com/coco-ari/runbook-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 2
 pushed_at: "2026-10-17T09:16:28Z"
 ---
 ## What it is

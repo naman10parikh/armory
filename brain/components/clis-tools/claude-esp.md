@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-tmux, omnara]
 tags: [claude-code, alternative-clients]
-stars: 159
+stars: 160
 forks: 7
 pushed_at: "2026-11-19T18:20:57Z"
 ---

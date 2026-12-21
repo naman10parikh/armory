@@ -8,12 +8,12 @@ source_url: https://github.com/nrwl/nx-console
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1416
+stars: 1419
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 245
-pushed_at: "2026-12-07T19:05:46Z"
+forks: 248
+pushed_at: "2026-12-21T16:23:30Z"
 ---
 ## What it is
 MCP server `Nx Console`, catalogued on PulseMCP. Exposes monorepo workspace architecture, generators, tasks, and documentation to language models

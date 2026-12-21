@@ -8,13 +8,13 @@ source_url: https://github.com/md0-code/dosbox-x-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-06T01:14:08Z"
+pushed_at: "2026-12-12T16:38:50Z"
 ---
 ## What it is
 Enables headless control of a DOSBox-X guest, including memory reading and patching, framebuffer capture, input injection, and live code tracing without interfering with the host desktop.

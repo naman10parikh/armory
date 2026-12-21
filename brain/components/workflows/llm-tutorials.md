@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, tutorials-learning-resources]
 forks: 0
-pushed_at: "2026-11-28T04:48:21Z"
+pushed_at: "2026-12-14T09:22:05Z"
 ---
 ## What it is
 AI drawing learning guide

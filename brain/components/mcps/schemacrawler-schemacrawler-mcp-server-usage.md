@@ -13,7 +13,7 @@ related: []
 tags: [mcp, databases]
 stars: 30
 forks: 4
-pushed_at: "2026-12-04T02:39:39Z"
+pushed_at: "2026-12-20T06:54:14Z"
 ---
 ## What it is
 Connect to any relational database, and be able to get valid SQL, and ask questions like what does a certain column prefix mean.

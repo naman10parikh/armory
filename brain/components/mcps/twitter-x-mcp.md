@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-05T08:11:59Z"
+pushed_at: "2026-12-10T17:54:34Z"
 ---
 ## What it is
 Enables reading public X posts, replies, and profiles, and searching X, via Rettiwt by default or the official X API.

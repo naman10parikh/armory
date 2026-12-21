@@ -8,12 +8,12 @@ source_url: https://github.com/hetpatel-11/adobe_premiere_pro_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1014
+stars: 1099
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 178
-pushed_at: "2026-11-28T00:13:59Z"
+forks: 188
+pushed_at: "2026-12-19T05:42:17Z"
 ---
 ## What it is
 MCP server `Adobe Premiere Pro`, catalogued on PulseMCP. Integrates with Adobe Premiere Pro through ExtendScript and UXP plugin communication to enable natural language video editing commands for project management, media import, timeline operations, effects application, and rendering workflows.

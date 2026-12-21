@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
-stars: 12
+stars: 13
 forks: 2
-pushed_at: "2026-11-23T04:23:28Z"
+pushed_at: "2026-12-15T22:36:04Z"
 ---
 ## What it is
 OPNsense firewall operations via API. Query ARP, DHCP, firewall rules, logs, interfaces, system status, and packet capture via STDIO or SSE.

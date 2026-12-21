@@ -8,12 +8,12 @@ source_url: https://github.com/spritecook/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 67
+stars: 72
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-11-27T22:34:49Z"
+forks: 8
+pushed_at: "2026-12-21T14:17:37Z"
 ---
 ## What it is
 MCP server `SpriteCook`, catalogued on PulseMCP. Generate game sprites and assets from text prompts.

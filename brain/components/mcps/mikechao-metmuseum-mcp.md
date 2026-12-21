@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, art-culture]
-stars: 36
+stars: 37
 forks: 15
-pushed_at: "2026-12-07T20:29:07Z"
+pushed_at: "2026-12-08T00:10:38Z"
 ---
 ## What it is
 Metropolitan Museum of Art Collection API integration to search and display artworks in the collection.

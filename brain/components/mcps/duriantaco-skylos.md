@@ -8,12 +8,12 @@ source_url: https://github.com/duriantaco/skylos
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 962
+stars: 967
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 75
-pushed_at: "2026-12-07T02:14:22Z"
+forks: 79
+pushed_at: "2026-12-21T09:33:37Z"
 ---
 ## What it is
 MCP server `Skylos`, catalogued on PulseMCP. Privacy-first SAST tool for Python, TypeScript, and Go that detects dead code, security vulnerabilities, and code quality issues with hybrid AST and optional LLM analysis.

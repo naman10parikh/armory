@@ -8,11 +8,11 @@ source_url: https://github.com/incomestreamsurfer/paperclip-surfers
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 79
+stars: 80
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 33
+forks: 34
 pushed_at: "2026-11-14T20:03:47Z"
 ---
 ## What it is

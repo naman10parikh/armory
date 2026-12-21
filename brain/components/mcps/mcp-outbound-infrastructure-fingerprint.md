@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-03T23:40:05Z"
+forks: 1
+pushed_at: "2026-12-17T23:04:32Z"
 ---
 ## What it is
 Detects whether a company runs cold email outbound and identifies the email sending infrastructure, including sending domains, platforms, and authentication status.

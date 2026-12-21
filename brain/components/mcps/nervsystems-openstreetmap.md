@@ -8,12 +8,12 @@ source_url: https://github.com/nervsystems/osmmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 33
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-08T03:53:52Z"
+pushed_at: "2026-12-11T16:15:49Z"
 ---
 ## What it is
 MCP server `OpenStreetMap`, catalogued on PulseMCP. Integrates with OpenStreetMap to provide location-based services including geocoding, points of interest search, route planning, and neighborhood analysis for applications requiring geospatial intelligence without API keys.

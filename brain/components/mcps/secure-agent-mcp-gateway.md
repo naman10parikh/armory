@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-22T08:54:51Z"
+pushed_at: "2026-12-20T09:35:00Z"
 ---
 ## What it is
 Enables AI agents to safely call MCP tools through a security gateway that enforces per-role authorization and least-privilege tool scoping.

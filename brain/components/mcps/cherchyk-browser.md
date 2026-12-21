@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-25T20:07:41Z"
+pushed_at: "2026-12-15T15:04:49Z"
 ---
 ## What it is
 MCP server `Browser`, catalogued on PulseMCP. Load authenticated web pages using Chrome DevTools Protocol

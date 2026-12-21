@@ -8,13 +8,13 @@ source_url: https://github.com/schneidavie/fundmomentum
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T18:37:04Z"
+pushed_at: "2026-12-21T14:24:56Z"
 ---
 ## What it is
 Connects Claude or any MCP-compatible AI to a database of 960+ active VC funds for searching, fund profiles, live GP signals, and AI-powered startup-investor matching.

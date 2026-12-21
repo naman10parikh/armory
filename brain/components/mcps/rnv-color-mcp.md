@@ -8,13 +8,13 @@ source_url: https://github.com/RNVizion/rnv-color-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-14T06:25:16Z"
+pushed_at: "2026-12-17T21:04:44Z"
 ---
 ## What it is
 Exposes RNV color workflow tools for color mixing, conversion, harmony generation, text transformation, and palette management, allowing LLMs to directly compute colors and manipulate palettes.

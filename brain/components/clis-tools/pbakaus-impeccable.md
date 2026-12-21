@@ -8,14 +8,14 @@ source_url: https://github.com/pbakaus/impeccable
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 123504
+stars: 129170
 eval_score: null
 mentions: 5
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7538
-pushed_at: "2026-12-07T20:33:53Z"
+forks: 7914
+pushed_at: "2026-12-21T14:34:17Z"
 ---
 ## What it is
 The design language that makes your AI harness better at design.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-04T12:40:15Z"
+pushed_at: "2026-12-17T15:25:02Z"
 ---
 ## What it is
 MCP server `Hertwill`, catalogued on PulseMCP. Official Hertwill dropshipping MCP server with 12 tools for product discovery, margins, and Shopify/WooCommerce sync.

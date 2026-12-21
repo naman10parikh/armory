@@ -12,8 +12,8 @@ stars: 54
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-09-10T16:59:09Z"
+forks: 12
+pushed_at: "2026-12-21T00:00:44Z"
 ---
 ## What it is
 MCP server `Dashboards by KyuRish`, catalogued on PulseMCP. Interactive charts, dashboards, and KPI widgets rendered directly inside AI conversations.

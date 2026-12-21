@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-15T01:59:48Z"
+pushed_at: "2026-12-21T01:56:17Z"
 ---
 ## What it is
 MCP server `BrowseGrab`, catalogued on PulseMCP. Token-efficient browser automation agent using Playwright accessibility tree and markdown extraction.

@@ -12,8 +12,8 @@ stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-06-10T10:03:05Z"
+forks: 28
+pushed_at: "2026-12-19T10:51:57Z"
 ---
 ## What it is
 MCP server `DeFi Trading Agent`, catalogued on PulseMCP. Transforms conversational interfaces into autonomous DeFi trading agents with real-time market analysis, portfolio management, and seamless trade execution across 17+ blockchains including Ethereum, Base, and Arbitrum through 0x API swap aggregation and gasless trading support.

@@ -8,12 +8,12 @@ source_url: https://github.com/fatwang2/search1api-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 178
+stars: 177
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 38
-pushed_at: "2026-12-04T18:08:20Z"
+forks: 40
+pushed_at: "2026-12-21T02:44:58Z"
 ---
 ## What it is
 MCP server `Search1API`, catalogued on PulseMCP. Execute web searches, news queries, and content extraction.

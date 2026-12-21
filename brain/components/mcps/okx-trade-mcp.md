@@ -8,13 +8,13 @@ source_url: https://github.com/okx/agent-trade-kit
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 530
+stars: 545
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 87
-pushed_at: "2026-11-25T03:53:06Z"
+forks: 89
+pushed_at: "2026-12-17T03:49:45Z"
 ---
 ## What it is
 MCP server connecting AI assistants to OKX exchange, enabling trading, market data, account management, and more via 150+ tools across 11 modules.

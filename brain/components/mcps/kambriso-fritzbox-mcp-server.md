@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, home-automation]
-stars: 28
+stars: 32
 forks: 10
 pushed_at: "2026-11-17T09:02:13Z"
 ---

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T05:13:06Z"
+pushed_at: "2026-12-21T05:13:02Z"
 ---
 ## What it is
 Tierward is a development framework that governs Claude Code sessions through a tiered pipeline with STOP gates, audit skills, and test enforcement, enabling teams to review and approve AI-generated code before merging.

@@ -8,13 +8,13 @@ source_url: https://github.com/mokksy/ai-mocks
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 53
+stars: 55
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, frameworks]
 forks: 4
-pushed_at: "2026-11-30T01:04:35Z"
+pushed_at: "2026-12-20T23:14:43Z"
 ---
 ## What it is
 Mock HTTP/SSE and LLM servers, inspired by wiremock, with response streaming and SSE

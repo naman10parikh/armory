@@ -8,11 +8,11 @@ source_url: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 160455
-forks: 16876
+stars: 166380
+forks: 17434
 eval_score: null
 mentions: null
-pushed_at: "2026-12-07T13:04:45Z"
+pushed_at: "2026-12-21T16:04:47Z"
 verified_at: 2026-09-07
 related: []
 tags: [sentinel-feed, skills]

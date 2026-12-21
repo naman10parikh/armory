@@ -8,13 +8,13 @@ source_url: https://github.com/brandon-fryslie/room-eq-wizard-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-22T21:38:50Z"
+pushed_at: "2026-12-13T10:29:06Z"
 ---
 ## What it is
 Enables natural language control of Room EQ Wizard for acoustic measurements, analysis, and EQ optimization, with peak/null detection and room-mode analysis.

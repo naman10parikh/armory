@@ -8,12 +8,12 @@ source_url: https://github.com/tsmztech/mcp-server-salesforce
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 167
+stars: 169
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 96
-pushed_at: "2026-12-04T02:42:44Z"
+forks: 95
+pushed_at: "2026-12-18T02:42:51Z"
 ---
 ## What it is
 MCP server `Salesforce`, catalogued on PulseMCP. Integrates with Salesforce CRM for natural language-driven data management, querying, and administration tasks.

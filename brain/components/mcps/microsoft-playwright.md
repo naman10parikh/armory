@@ -9,12 +9,12 @@ source_url: https://github.com/microsoft/playwright-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 40687
+stars: 41302
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3556
-pushed_at: "2026-12-07T17:05:28Z"
+forks: 3654
+pushed_at: "2026-12-21T14:50:55Z"
 mentions: 4
 ---
 ## What it is

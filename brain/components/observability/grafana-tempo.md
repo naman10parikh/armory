@@ -8,13 +8,13 @@ source_url: https://github.com/grafana/tempo
 license: AGPL-3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 5611
+stars: 5630
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, tracing, distributed]
-forks: 799
-pushed_at: "2026-12-07T16:14:46Z"
+forks: 810
+pushed_at: "2026-12-21T09:51:23Z"
 ---
 ## What it is
 Grafana Tempo is a cost-efficient distributed tracing backend (OpenTelemetry-native) that pairs with Loki for logs and Prometheus for metrics in LLM stacks.

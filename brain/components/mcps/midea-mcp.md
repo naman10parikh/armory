@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-12T10:38:20Z"
+pushed_at: "2026-12-16T04:49:34Z"
 ---
 ## What it is
 Local MCP server for controlling Midea air conditioners via LAN or cloud, providing tools for device management and state control.

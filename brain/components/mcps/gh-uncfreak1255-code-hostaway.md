@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-03T23:33:23Z"
+pushed_at: "2026-12-10T07:30:19Z"
 ---
 ## What it is
 MCP server `Hostaway`, catalogued on PulseMCP. Read-only property management integration for Hostaway providing guest conversations, reservations, and listing queries.

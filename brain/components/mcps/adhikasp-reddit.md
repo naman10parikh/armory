@@ -8,11 +8,11 @@ source_url: https://github.com/adhikasp/mcp-reddit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 440
+stars: 449
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 54
+forks: 55
 pushed_at: "2025-05-11T12:18:01Z"
 ---
 ## What it is
