@@ -8,12 +8,12 @@ source_url: https://github.com/csoai-org/dora-compliance-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T04:07:42Z"
+pushed_at: "2026-12-21T16:18:30Z"
 ---
 ## What it is
 MCP server `DORA Compliance`, catalogued on PulseMCP. Tools for Digital Operational Resilience Act compliance and documentation.

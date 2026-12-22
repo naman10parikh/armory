@@ -12,8 +12,8 @@ stars: 520
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
-pushed_at: "2026-12-14T23:33:34Z"
+forks: 54
+pushed_at: "2026-12-21T23:03:41Z"
 ---
 ## What it is
 MCP server `Traditional Chinese Text Linting`, catalogued on PulseMCP. Enforces Taiwan Ministry of Education standards for Traditional Chinese text, catching Mainland Chinese regional drift in vocabulary, punctuation, and character shapes.

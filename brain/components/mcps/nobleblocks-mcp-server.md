@@ -8,13 +8,13 @@ source_url: https://github.com/nobleblocks/nobleblocks-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T05:32:49Z"
+pushed_at: "2026-12-22T12:58:26Z"
 ---
 ## What it is
 Enables searching and exploring 340 million academic papers from 15+ databases with semantic search, citation graphs, and knowledge graph connections for biomedical entities.

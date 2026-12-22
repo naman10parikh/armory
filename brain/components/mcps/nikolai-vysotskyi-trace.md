@@ -8,12 +8,12 @@ source_url: https://github.com/nikolai-vysotskyi/trace-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 209
+stars: 210
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-12-14T06:46:16Z"
+forks: 3
+pushed_at: "2026-12-22T14:54:06Z"
 ---
 ## What it is
 MCP server `Trace`, catalogued on PulseMCP. Framework-aware code intelligence MCP server with 44+ tools for code tracing, analysis, and debugging.

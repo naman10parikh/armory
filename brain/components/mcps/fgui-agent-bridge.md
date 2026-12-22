@@ -8,13 +8,13 @@ source_url: https://github.com/Wilson520403/fgui-agent-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 93
+stars: 95
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
-pushed_at: "2026-12-10T03:22:32Z"
+forks: 24
+pushed_at: "2026-12-21T06:50:13Z"
 ---
 ## What it is
 MCP server that enables AI agents to operate FairyGUI Editor through structured tools, using a local JSON file queue and the editor plugin to invoke FairyGUI APIs.

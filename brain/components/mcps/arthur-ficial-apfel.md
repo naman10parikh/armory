@@ -8,11 +8,11 @@ source_url: https://github.com/arthur-ficial/apfel-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 36
+stars: 37
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
+forks: 8
 pushed_at: "2026-11-15T19:35:49Z"
 ---
 ## What it is

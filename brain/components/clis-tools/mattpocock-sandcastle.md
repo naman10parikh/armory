@@ -8,14 +8,14 @@ source_url: https://github.com/mattpocock/sandcastle
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9535
+stars: 9623
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1023
-pushed_at: "2026-12-15T02:03:19Z"
+forks: 1030
+pushed_at: "2026-12-21T15:41:52Z"
 ---
 ## What it is
 Orchestrate sandboxed coding agents in TypeScript with sandcastle.run()

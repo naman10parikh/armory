@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:39Z"
+pushed_at: "2026-12-22T02:40:10Z"
 ---
 ## What it is
 MCP server `A2A Governance Bridge`, catalogued on PulseMCP. Compliance verification and governance tools for agent-to-agent transactions.

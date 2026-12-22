@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T16:26:10Z"
+pushed_at: "2026-12-22T14:27:16Z"
 ---
 ## What it is
 Self-hosted MCP server to access your Gmail / Outlook / IMAP email

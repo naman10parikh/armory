@@ -12,8 +12,8 @@ stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 53
-pushed_at: "2026-12-14T23:38:18Z"
+forks: 56
+pushed_at: "2026-12-22T01:57:16Z"
 ---
 ## What it is
 MCP server `ConnectWise Manage`, catalogued on PulseMCP. Enables AI assistants to manage ConnectWise Manage tickets, companies, contacts, projects, time entries, and configurations.

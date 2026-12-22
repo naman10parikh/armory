@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T08:26:56Z"
+pushed_at: "2026-12-16T13:02:07Z"
 ---
 ## What it is
 MCP server that provides crypto market intelligence signals, risk assessments, and forecasts via the ForgeMesh Crypto Signals API, with paid access through x402 microtransactions on Base.

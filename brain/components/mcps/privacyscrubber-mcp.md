@@ -8,13 +8,13 @@ source_url: https://github.com/moxno/privacyscrubber-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-09T20:29:47Z"
+pushed_at: "2026-12-21T11:24:23Z"
 ---
 ## What it is
 Sanitizes text and files by removing PII, secrets, and custom patterns locally before sending to LLMs, with optional reverse-scrubbing.

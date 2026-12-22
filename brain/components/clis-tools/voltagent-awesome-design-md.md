@@ -8,14 +8,14 @@ source_url: https://github.com/VoltAgent/awesome-design-md
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 140605
+stars: 144154
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 15242
-pushed_at: "2026-12-11T11:18:58Z"
+forks: 15485
+pushed_at: "2026-12-21T15:13:32Z"
 ---
 ## What it is
 A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.

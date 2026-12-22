@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-12T07:48:14Z"
+pushed_at: "2026-12-22T07:02:27Z"
 ---
 ## What it is
 Enables AI assistants to access Neshan maps services for location search, routing, traffic analysis, and more through natural language.

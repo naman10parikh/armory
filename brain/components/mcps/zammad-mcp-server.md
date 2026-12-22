@@ -8,13 +8,13 @@ source_url: https://github.com/basher83/Zammad-MCP
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 51
+stars: 53
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 36
-pushed_at: "2026-12-14T21:49:19Z"
+pushed_at: "2026-12-21T06:10:56Z"
 ---
 ## What it is
 An MCP server that connects AI assistants to Zammad, providing tools for managing tickets, users, organizations, and attachments.

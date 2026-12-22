@@ -8,12 +8,12 @@ source_url: https://github.com/fysh1010/mcp-server-fanqie
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 61
+stars: 62
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 9
 pushed_at: "2026-11-30T02:16:13Z"
 ---
 ## What it is

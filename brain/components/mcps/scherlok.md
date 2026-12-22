@@ -8,13 +8,13 @@ source_url: https://github.com/rbmuller/scherlok
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-12-10T18:36:11Z"
+forks: 9
+pushed_at: "2026-12-21T12:52:36Z"
 ---
 ## What it is
 Zero-config data quality monitoring as MCP tools. Profiles a warehouse (Postgres, BigQuery, Snowflake, MySQL, DuckDB), detects anomalies, and gates CI — read-only with the connection resolved server-side, never via the model.

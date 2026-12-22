@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/gogcli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8659
+stars: 8673
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 748
-pushed_at: "2026-12-12T02:29:46Z"
+forks: 745
+pushed_at: "2026-12-22T03:37:51Z"
 ---
 ## What it is
 Google Workspace in your terminal.

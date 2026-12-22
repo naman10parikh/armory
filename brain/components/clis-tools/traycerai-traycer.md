@@ -8,14 +8,14 @@ source_url: https://github.com/traycerai/traycer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1898
+stars: 1917
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 240
-pushed_at: "2026-12-15T03:07:11Z"
+forks: 244
+pushed_at: "2026-12-22T14:40:16Z"
 ---
 ## What it is
 Traycer: Nerve Center for Agentic Coding

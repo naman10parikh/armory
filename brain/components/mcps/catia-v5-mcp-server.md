@@ -8,13 +8,13 @@ source_url: https://github.com/daiemon12/catia-v5-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 223
+stars: 235
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 49
-pushed_at: "2026-12-14T19:16:06Z"
+forks: 55
+pushed_at: "2026-12-22T10:14:41Z"
 ---
 ## What it is
 Connect Claude AI to Dassault Systemes CATIA V5 via the Model Context Protocol (MCP). Drive CATIA V5 CAD modeling from Claude Desktop or Claude Code using natural language.

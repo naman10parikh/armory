@@ -15,7 +15,7 @@ verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
 forks: 30
-pushed_at: "2026-12-13T23:45:45Z"
+pushed_at: "2026-12-22T07:24:33Z"
 ---
 ## What it is
 Use when an agent needs its own email address so people and systems can reach it, and it can act on what arrives.

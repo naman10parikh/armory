@@ -8,13 +8,13 @@ source_url: https://github.com/marianfoo/abap-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 102
+stars: 103
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 17
-pushed_at: "2026-11-20T14:21:14Z"
+pushed_at: "2026-12-17T20:25:48Z"
 ---
 ## What it is
 Provides ABAP developers with unified search, document retrieval, feature matrix lookup, SAP Community search, and local ABAP linting capabilities via MCP.

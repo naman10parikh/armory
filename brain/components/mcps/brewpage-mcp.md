@@ -8,13 +8,13 @@ source_url: https://github.com/kochetkov-ma/brewpage-openapi
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-14T19:36:49Z"
+pushed_at: "2026-12-22T14:49:06Z"
 ---
 ## What it is
 MCP server for BrewPage, a free no-signup hosting service. Lets AI agents publish HTML, Markdown, JSON, files, or a full multi-file static site and get a public URL instantly via a REST API.

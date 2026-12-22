@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
 forks: 0
-pushed_at: "2026-12-04T00:10:16Z"
+pushed_at: "2026-12-21T20:04:28Z"
 ---
 ## What it is
 Data solutions blog

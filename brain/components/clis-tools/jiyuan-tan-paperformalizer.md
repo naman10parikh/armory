@@ -15,7 +15,7 @@ verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-13T18:51:34Z"
+pushed_at: "2026-12-19T21:28:25Z"
 ---
 ## What it is
 Author-in-the-Loop Autoformalization of Research Papers in Lean

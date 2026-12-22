@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-11-27T19:04:33Z"
+pushed_at: "2026-12-18T19:03:37Z"
 ---
 ## What it is
 Multi-account Google Workspace MCP server — Gmail, Calendar, and Drive with smart routing.

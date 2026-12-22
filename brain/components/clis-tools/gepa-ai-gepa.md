@@ -8,13 +8,13 @@ source_url: https://github.com/gepa-ai/gepa
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7832
+stars: 7940
 eval_score: null
 mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 663
+forks: 678
 pushed_at: "2026-12-14T12:45:03Z"
 ---
 ## What it is

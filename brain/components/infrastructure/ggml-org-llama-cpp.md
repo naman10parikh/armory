@@ -8,14 +8,14 @@ source_url: https://github.com/ggml-org/llama.cpp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 139210
+stars: 140226
 eval_score: null
 mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 27202
-pushed_at: "2026-12-15T03:04:14Z"
+forks: 27627
+pushed_at: "2026-12-22T14:51:46Z"
 ---
 ## What it is
 LLM inference in C/C++

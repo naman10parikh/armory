@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-09T14:25:25Z"
+pushed_at: "2026-12-22T05:50:01Z"
 ---
 ## What it is
 MCP server `MCP Compliance`, catalogued on PulseMCP. CLI and MCP server that tests any MCP server for spec compliance across 88 tests with letter-grade scoring.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T02:17:51Z"
+pushed_at: "2026-12-22T14:19:12Z"
 ---
 ## What it is
 Provides stateless MCP discovery and health tools, and supports current and legacy protocol metadata.

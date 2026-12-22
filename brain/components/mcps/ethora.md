@@ -8,12 +8,12 @@ source_url: https://github.com/dappros/ethora-mcp-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-10T19:53:38Z"
+pushed_at: "2026-12-17T19:53:33Z"
 ---
 ## What it is
 MCP server `Ethora`, catalogued on PulseMCP. Integrates AI assistants with the Ethora chat platform for messaging, AI bots, and ERC-20 wallets.

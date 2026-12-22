@@ -8,13 +8,13 @@ source_url: https://github.com/higebu/3gpp-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 22
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-14T15:08:02Z"
+pushed_at: "2026-12-21T15:07:14Z"
 ---
 ## What it is
 MCP server that parses 3GPP .docx specifications into structured sections with full-text search, letting LLMs browse, search, and follow cross-references without a vector database.

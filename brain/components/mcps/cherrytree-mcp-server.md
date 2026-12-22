@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-27T16:36:20Z"
+pushed_at: "2026-12-22T06:36:07Z"
 ---
 ## What it is
 An MCP server for reading and writing CherryTree .ctd files, enabling node management, rich text editing, codeboxes, tables, and bookmarks with automatic byte-level audit for safe writes.

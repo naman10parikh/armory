@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-13T12:52:20Z"
+pushed_at: "2026-12-22T01:03:38Z"
 ---
 ## What it is
 Enables AI assistants to manage payments via Spreedly API, including gateways, transactions, and payment method tokenization.

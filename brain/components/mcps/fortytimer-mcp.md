@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T10:15:49Z"
+pushed_at: "2026-12-21T16:28:34Z"
 ---
 ## What it is
 A read-only MCP server for fortyTimer, exposing tools to fetch time balances, time entries, project times, and leave requests.

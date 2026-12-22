@@ -8,11 +8,11 @@ source_url: https://github.com/mibayy/token-savior
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1247
+stars: 1257
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 116
+forks: 117
 pushed_at: "2026-12-02T00:07:30Z"
 ---
 ## What it is

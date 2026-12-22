@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-14T21:56:36Z"
+pushed_at: "2026-12-21T20:13:47Z"
 ---
 ## What it is
 MCP server `Squad`, catalogued on PulseMCP. Integrates with Squad's product management platform to enable feedback management, knowledge organization, and workspace operations for product teams streamlining their workflows.

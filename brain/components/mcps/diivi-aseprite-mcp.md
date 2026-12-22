@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, art-culture]
-stars: 1180
-forks: 125
-pushed_at: "2026-12-12T13:03:31Z"
+stars: 1252
+forks: 127
+pushed_at: "2026-12-21T22:55:03Z"
 ---
 ## What it is
 MCP server using the Aseprite API to create pixel art

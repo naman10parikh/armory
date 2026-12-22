@@ -8,14 +8,14 @@ source_url: https://github.com/CodebuffAI/freebuff
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14711
+stars: 15038
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1610
-pushed_at: "2026-12-15T01:16:41Z"
+forks: 1652
+pushed_at: "2026-12-22T09:20:20Z"
 ---
 ## What it is
 The free coding agent

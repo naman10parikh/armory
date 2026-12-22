@@ -8,13 +8,13 @@ source_url: https://github.com/morluto/leantoken
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 201
+stars: 207
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 44
-pushed_at: "2026-12-14T09:11:38Z"
+forks: 43
+pushed_at: "2026-12-21T09:03:08Z"
 ---
 ## What it is
 Local-first code intelligence MCP server that enables coding agents to search code, inspect structure, read exact ranges, and explore Git history with explicit token budgets.

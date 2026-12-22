@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-14T08:50:45Z"
+pushed_at: "2026-12-19T15:53:00Z"
 ---
 ## What it is
 MCP server `Kentik`, catalogued on PulseMCP. Integrates with the Kentik network observability platform to query flow data, manage devices and interfaces, monitor synthetic tests, and analyze traffic patterns.

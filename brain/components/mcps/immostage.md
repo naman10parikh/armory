@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-08-05T08:37:39Z"
+pushed_at: "2026-12-18T08:53:40Z"
 ---
 ## What it is
 MCP server `ImmoStage`, catalogued on PulseMCP. AI-powered virtual staging for real estate, transforming empty room photos into furnished spaces with style recommendations and listing optimization.

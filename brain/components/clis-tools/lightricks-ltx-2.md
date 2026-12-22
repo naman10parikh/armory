@@ -8,13 +8,13 @@ source_url: https://github.com/Lightricks/LTX-2
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10654
+stars: 10781
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1717
+forks: 1743
 pushed_at: "2026-11-24T17:23:51Z"
 ---
 ## What it is

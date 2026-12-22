@@ -8,12 +8,12 @@ source_url: https://github.com/discourse/discourse-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 81
+stars: 83
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 45
-pushed_at: "2026-12-09T15:21:42Z"
+forks: 46
+pushed_at: "2026-12-17T18:27:43Z"
 ---
 ## What it is
 MCP server `Discourse`, catalogued on PulseMCP. Integrates with Discourse forums through API tools and remote tool discovery, enabling search, content management, user lookup, and automated community operations with configurable security controls and authentication support.

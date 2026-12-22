@@ -8,13 +8,13 @@ source_url: https://github.com/Boulea7/agy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26
+stars: 28
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-10-14T00:16:57Z"
+pushed_at: "2026-12-19T22:02:00Z"
 ---
 ## What it is
 Wraps Google Antigravity CLI into 11 typed MCP tools, enabling any MCP client to invoke agy for code review, prototyping, execution, and long-running tasks.

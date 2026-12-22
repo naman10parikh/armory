@@ -8,7 +8,7 @@ source_url: https://github.com/WJZ-P/gemini-skill
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 840
+stars: 842
 eval_score: null
 verified_at: 2026-05-27
 related: []

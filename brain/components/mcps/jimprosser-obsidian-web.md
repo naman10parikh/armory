@@ -8,11 +8,11 @@ source_url: https://github.com/jimprosser/obsidian-web-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 192
+stars: 195
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 62
+forks: 64
 pushed_at: "2026-11-16T20:56:15Z"
 ---
 ## What it is

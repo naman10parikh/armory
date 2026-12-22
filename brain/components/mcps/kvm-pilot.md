@@ -8,12 +8,12 @@ source_url: https://github.com/DustinTrap/kvm-pilot
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
+forks: 9
 pushed_at: "2026-12-03T14:54:13Z"
 ---
 ## What it is

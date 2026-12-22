@@ -8,12 +8,12 @@ source_url: https://github.com/yamadashy/repomix
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29914
+stars: 30067
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1696
-pushed_at: "2026-12-14T15:32:34Z"
+forks: 1718
+pushed_at: "2026-12-21T15:27:30Z"
 mentions: 1
 ---
 ## What it is

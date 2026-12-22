@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-17T15:02:17Z"
+pushed_at: "2026-12-17T04:48:52Z"
 ---
 ## What it is
 MCP server for Korean public procurement law, offering LLM-free deterministic rule-based contract-method decisions, statute/regulation search, and live court precedents from law.go.kr.

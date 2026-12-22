@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T08:21:15Z"
+pushed_at: "2026-12-18T07:47:03Z"
 ---
 ## What it is
 MCP server for high-dimensional algebraic structure analysis, enabling AI agents to compute within sedenion and higher Cayley-Dickson algebras using formally verified transforms.

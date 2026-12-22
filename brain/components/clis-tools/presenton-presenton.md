@@ -8,14 +8,14 @@ source_url: https://github.com/presenton/presenton
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12306
+stars: 12402
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1857
-pushed_at: "2026-12-14T13:53:24Z"
+forks: 1874
+pushed_at: "2026-12-22T09:08:03Z"
 ---
 ## What it is
 Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)

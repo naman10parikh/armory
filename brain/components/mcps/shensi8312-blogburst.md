@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-03-31T10:34:51Z"
+pushed_at: "2026-12-19T10:01:02Z"
 ---
 ## What it is
 MCP server `BlogBurst`, catalogued on PulseMCP. Autonomous AI social media marketing agent for content generation, auto-pilot publishing, and analytics across 9 platforms.

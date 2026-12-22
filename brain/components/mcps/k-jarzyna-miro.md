@@ -8,11 +8,11 @@ source_url: https://github.com/k-jarzyna/mcp-miro
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 65
+stars: 64
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 23
+forks: 22
 pushed_at: "2026-11-13T12:24:12Z"
 ---
 ## What it is

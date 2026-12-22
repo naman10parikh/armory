@@ -8,13 +8,13 @@ source_url: https://github.com/ddevetak/footballcharts-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-12T13:56:45Z"
+pushed_at: "2026-12-19T17:21:34Z"
 ---
 ## What it is
 Provides AI assistants with live football data for 90+ leagues including tables, results, fixtures, model probabilities, and Monte Carlo season projections from football-charts.com.

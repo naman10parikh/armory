@@ -8,14 +8,14 @@ source_url: https://github.com/OpenPipe/OpenPipe
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2838
+stars: 2839
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 177
-pushed_at: "2024-05-25T00:18:13Z"
+pushed_at: "2026-12-15T19:58:46Z"
 ---
 ## What it is
 Turn expensive prompts into cheap fine-tuned models

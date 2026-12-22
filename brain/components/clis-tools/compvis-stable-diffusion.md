@@ -8,13 +8,13 @@ source_url: https://github.com/CompVis/stable-diffusion
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 73625
+stars: 73631
 eval_score: null
 mentions: 6
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 10595
+forks: 10590
 pushed_at: "2024-06-18T01:53:49Z"
 ---
 ## What it is

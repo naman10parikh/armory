@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-07T05:21:29Z"
+pushed_at: "2026-12-15T21:49:39Z"
 ---
 ## What it is
 Enables programmatic control of Obsidian vaults via REST API and MCP server for automation and AI assistant integration.

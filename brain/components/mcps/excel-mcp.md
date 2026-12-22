@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-10T15:58:45Z"
+pushed_at: "2026-12-22T01:25:18Z"
 ---
 ## What it is
 An MCP server for performing Excel file operations including read, write, and manipulation, with enterprise security features and VS Code integration.

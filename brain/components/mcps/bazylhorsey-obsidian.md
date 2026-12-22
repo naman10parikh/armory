@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-06T00:18:16Z"
+pushed_at: "2026-12-21T12:18:17Z"
 ---
 ## What it is
 MCP server `Obsidian`, catalogued on PulseMCP. Integrates with Obsidian vaults to provide knowledge graph analysis, note creation and editing, template management, tag-based searching, and Canvas file manipulation with support for multiple vault configurations and real-time file watching.

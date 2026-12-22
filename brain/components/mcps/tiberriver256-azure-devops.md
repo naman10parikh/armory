@@ -8,12 +8,12 @@ source_url: https://github.com/tiberriver256/mcp-server-azure-devops
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 407
+stars: 409
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 144
-pushed_at: "2026-12-15T00:22:46Z"
+pushed_at: "2026-12-19T12:59:01Z"
 ---
 ## What it is
 MCP server `Azure DevOps`, catalogued on PulseMCP. Integrates with Azure DevOps to enable AI-driven management of projects, work items, repositories, pull requests, branches, and pipelines for enhanced DevOps workflows and automation.

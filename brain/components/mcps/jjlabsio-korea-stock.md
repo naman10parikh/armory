@@ -8,12 +8,12 @@ source_url: https://github.com/jjlabsio/korea-stock-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 198
+stars: 204
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 47
-pushed_at: "2026-12-14T09:19:50Z"
+pushed_at: "2026-12-22T02:29:41Z"
 ---
 ## What it is
 MCP server `Korean Stock Market (DART & KRX)`, catalogued on PulseMCP. Integrates with DART and KRX APIs to provide Korean stock market data including company information, trading data, financial statements, and disclosure documents for KOSPI, KOSDAQ, and KONEX markets.

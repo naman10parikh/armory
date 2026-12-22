@@ -8,12 +8,12 @@ source_url: https://github.com/yuruotong1/autoMate
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4011
+stars: 4014
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 495
+forks: 496
 pushed_at: "2026-12-07T09:38:42Z"
 ---
 ## What it is

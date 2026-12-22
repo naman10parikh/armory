@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:01Z"
+pushed_at: "2026-12-22T02:51:44Z"
 ---
 ## What it is
 Provides string utility operations via the MCP protocol, with built-in EU AI Act compliance.

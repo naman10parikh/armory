@@ -8,13 +8,13 @@ source_url: https://github.com/superradcompany/microsandbox-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-11T15:50:44Z"
+pushed_at: "2026-12-19T05:49:51Z"
 ---
 ## What it is
 Connects AI agents to microsandbox for creating lightweight sandboxes, executing code, managing files, and monitoring resources.

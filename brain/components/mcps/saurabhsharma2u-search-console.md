@@ -8,12 +8,12 @@ source_url: https://github.com/saurabhsharma2u/search-console-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 342
+stars: 346
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
-pushed_at: "2026-12-11T15:42:20Z"
+forks: 34
+pushed_at: "2026-12-20T13:39:57Z"
 ---
 ## What it is
 MCP server `Google Search Console`, catalogued on PulseMCP. Integrates with Google Search Console to provide search analytics, SEO opportunity detection, keyword cannibalization analysis, URL inspection, and sitemap management.

@@ -8,13 +8,13 @@ source_url: https://github.com/Sentient-OS-Labs/sentient-os
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 817
+stars: 857
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 90
+forks: 98
 pushed_at: "2026-12-11T21:12:10Z"
 ---
 ## What it is

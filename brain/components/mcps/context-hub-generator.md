@@ -8,11 +8,11 @@ source_url: https://github.com/context-hub/generator
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 345
+stars: 346
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
+forks: 25
 pushed_at: "2026-10-22T11:24:51Z"
 ---
 ## What it is

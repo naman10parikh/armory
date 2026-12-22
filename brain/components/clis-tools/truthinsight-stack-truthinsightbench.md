@@ -8,7 +8,7 @@ source_url: https://github.com/TruthInsight-stack/TruthInsightBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10

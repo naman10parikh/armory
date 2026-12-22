@@ -8,13 +8,13 @@ source_url: https://github.com/context-labs/halo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1238
+stars: 1241
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 100
+forks: 99
 pushed_at: "2026-12-10T01:32:08Z"
 ---
 ## What it is

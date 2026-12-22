@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-07T09:33:35Z"
+pushed_at: "2026-12-22T03:24:10Z"
 ---
 ## What it is
 Enables infinite searchable memory for coding agents across sessions, allowing them to recall past decisions and context.

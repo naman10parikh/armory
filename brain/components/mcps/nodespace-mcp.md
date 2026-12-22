@@ -8,13 +8,13 @@ source_url: https://github.com/NodeSpaceAI/nodespace-core
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T03:10:20Z"
+pushed_at: "2026-12-22T12:46:39Z"
 ---
 ## What it is
 Enables AI coding assistants to query a local knowledge base for persistent, searchable project context, reducing re-explanation and token usage.

@@ -8,7 +8,7 @@ source_url: https://github.com/answerlink/mcp-workspace-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 133
+stars: 134
 verified_at: 2026-05-26
 related: []
 tags: [devops, knowledge, mcp]

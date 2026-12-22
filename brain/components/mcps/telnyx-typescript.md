@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
 forks: 32
-pushed_at: "2026-12-14T17:25:28Z"
+pushed_at: "2026-12-21T03:26:55Z"
 ---
 ## What it is
 MCP server `Telnyx`, catalogued on PulseMCP. Integrates with Telnyx's telecommunications APIs for voice calling, SMS/MMS messaging, phone number management, and AI assistants

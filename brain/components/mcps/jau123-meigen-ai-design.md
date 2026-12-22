@@ -8,12 +8,12 @@ source_url: https://github.com/jau123/meigen-ai-design-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1822
+stars: 1842
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 237
-pushed_at: "2026-12-12T03:38:10Z"
+forks: 239
+pushed_at: "2026-12-21T11:52:50Z"
 ---
 ## What it is
 MCP server `MeiGen AI Design`, catalogued on PulseMCP. Unified image generation across local ComfyUI workflows, OpenAI APIs, and MeiGen Cloud with a curated prompt library.

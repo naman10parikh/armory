@@ -8,12 +8,12 @@ source_url: https://github.com/pnp/cli-microsoft365-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 141
+stars: 142
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 30
-pushed_at: "2026-12-13T01:35:05Z"
+pushed_at: "2026-12-19T17:11:54Z"
 ---
 ## What it is
 MCP server `SharePoint Lists`, catalogued on PulseMCP. Enables AI to interact with SharePoint lists through the CLI for Microsoft 365, allowing natural language management of content without requiring SharePoint structure knowledge.

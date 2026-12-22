@@ -8,14 +8,14 @@ source_url: https://github.com/JayPokale/Chisle
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1367
+stars: 1391
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 91
-pushed_at: "2026-12-11T13:26:46Z"
+forks: 92
+pushed_at: "2026-12-22T05:50:51Z"
 ---
 ## What it is
 Cut your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression. Claude Code, Pi, Cursor, Codex, Gemini + 4 more. Zero deps, published benchmarks including the runs it loses.

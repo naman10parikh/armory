@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-09T15:59:31Z"
+pushed_at: "2026-12-16T23:46:26Z"
 ---
 ## What it is
 MCP server `Google Calendar`, catalogued on PulseMCP. List, create, update, and manage calendar events

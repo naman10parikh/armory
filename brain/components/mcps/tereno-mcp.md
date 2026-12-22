@@ -8,13 +8,13 @@ source_url: https://github.com/tereno-xyz/tereno-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T12:45:33Z"
+pushed_at: "2026-12-16T12:33:11Z"
 ---
 ## What it is
 MCP server for verifying blockchain safety on Base via x402, with free pricing/receipt tools and paid per-call guard, contract, and metadata checks settled in USDC.

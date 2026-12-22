@@ -8,11 +8,11 @@ source_url: https://github.com/janwilmake/openapi-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 905
+stars: 904
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 93
+forks: 92
 pushed_at: "2026-12-14T12:48:46Z"
 ---
 ## What it is

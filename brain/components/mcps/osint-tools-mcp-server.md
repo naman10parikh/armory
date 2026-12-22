@@ -8,12 +8,12 @@ source_url: https://github.com/frishtik/osint-tools-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 256
+stars: 257
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 31
+forks: 32
 pushed_at: "2025-08-07T13:52:10Z"
 ---
 ## What it is

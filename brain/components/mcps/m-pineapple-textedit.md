@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-12T10:07:52Z"
+pushed_at: "2026-12-17T02:41:02Z"
 ---
 ## What it is
 MCP server `TextEdit`, catalogued on PulseMCP. Integrates with macOS TextEdit to enable rich text document creation, editing, and formatting operations through RTF manipulation without manual TextEdit interaction.

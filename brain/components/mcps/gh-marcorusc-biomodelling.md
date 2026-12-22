@@ -8,12 +8,12 @@ source_url: https://github.com/marcorusc/mcp-biomodelling-servers
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-28T07:05:58Z"
+pushed_at: "2026-12-21T02:21:08Z"
 ---
 ## What it is
 MCP server `BioModelling`, catalogued on PulseMCP. Integrates biological mechanistic modeling tools MaBoSS, NeKo, and PhysiCell with AI assistants for simulation workflows.

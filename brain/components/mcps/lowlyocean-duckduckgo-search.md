@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2025-04-30T15:47:47Z"
+pushed_at: "2026-12-20T23:00:18Z"
 ---
 ## What it is
 MCP server `DuckDuckGo Search`, catalogued on PulseMCP. Integrates with DuckDuckGo to enable web search functionality, returning results as structured data for easy incorporation into AI workflows.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-05T12:43:33Z"
+pushed_at: "2026-12-22T14:47:32Z"
 ---
 ## What it is
 Connects AI assistants to Big Red Cloud accounting data, allowing natural-language queries and controlled write operations with safety checks.

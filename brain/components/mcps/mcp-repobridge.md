@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-14T16:15:49Z"
+pushed_at: "2026-12-18T05:24:10Z"
 ---
 ## What it is
 Enables safe repository inspection and Docker-sandboxed command execution via MCP, with optional Codex handoff for implementation tasks.

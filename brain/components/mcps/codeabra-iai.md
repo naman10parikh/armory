@@ -8,11 +8,11 @@ source_url: https://github.com/codeabra/iai-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 931
+stars: 936
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 111
+forks: 110
 pushed_at: "2026-12-10T11:24:47Z"
 ---
 ## What it is

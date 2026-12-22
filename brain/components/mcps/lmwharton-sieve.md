@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-11T00:14:23Z"
+pushed_at: "2026-12-18T02:38:00Z"
 ---
 ## What it is
 MCP server `Sieve`, catalogued on PulseMCP. Venture capital due diligence with startup screening across seven investment dimensions.

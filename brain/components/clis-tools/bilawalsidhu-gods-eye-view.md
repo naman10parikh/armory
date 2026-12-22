@@ -8,14 +8,14 @@ source_url: https://github.com/bilawalsidhu/gods-eye-view
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 69349
+stars: 69966
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 13821
-pushed_at: "2026-12-15T02:49:10Z"
+forks: 13949
+pushed_at: "2026-12-22T13:52:48Z"
 ---
 ## What it is
 A spy satellite simulator in your browser, except the data is real. Live open source spatial intelligence on a photorealistic 3D globe.

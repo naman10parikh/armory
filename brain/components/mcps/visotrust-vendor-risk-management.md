@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-11T00:25:40Z"
+pushed_at: "2026-12-18T08:27:16Z"
 ---
 ## What it is
 MCP server `Viso Trust`, catalogued on PulseMCP. Provides a bridge to VISO TRUST's vendor risk management API, enabling third-party assessment, relationship tracking, and vendor information querying without switching contexts.

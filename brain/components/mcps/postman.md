@@ -8,11 +8,11 @@ source_url: https://github.com/postmanlabs/postman-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 338
+stars: 337
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 86
+forks: 87
 pushed_at: "2026-12-03T15:50:33Z"
 ---
 ## What it is

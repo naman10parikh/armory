@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-13T13:28:39Z"
+pushed_at: "2026-12-16T08:04:34Z"
 ---
 ## What it is
 MCP server `VCF Automation Orchestrator`, catalogued on PulseMCP. MCP server exposing VMware VCF Automation Orchestrator REST API operations for managing workflows, actions, and subscriptions via AI assistants.

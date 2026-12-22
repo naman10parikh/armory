@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/wikipedia-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-06T00:17:15Z"
+pushed_at: "2026-12-15T12:59:24Z"
 ---
 ## What it is
 MCP server `Wikipedia`, catalogued on PulseMCP. Search Wikipedia, read summaries and full text, target sections, find nearby pages, list languages.

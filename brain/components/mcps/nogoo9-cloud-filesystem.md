@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-11T01:40:49Z"
+pushed_at: "2026-12-19T02:24:35Z"
 ---
 ## What it is
 MCP server `Cloud Filesystem`, catalogued on PulseMCP. Drop-in cloud storage replacement for the standard filesystem MCP server, supporting Amazon S3, Azure Blob Storage, Google Cloud Storage, and S3-compatible backends.

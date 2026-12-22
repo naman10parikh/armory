@@ -8,11 +8,11 @@ source_url: https://github.com/abuiles/codex-whatsapp-relay
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 54
+stars: 55
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
+forks: 21
 pushed_at: "2026-03-31T13:08:49Z"
 ---
 ## What it is

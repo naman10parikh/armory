@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-23T10:15:42Z"
+pushed_at: "2026-12-21T21:30:07Z"
 ---
 ## What it is
 MCP server `Structured Workflow`, catalogued on PulseMCP. Provides structured workflow guidance for disciplined software engineering practices through four specialized methodologies (refactoring, feature creation, test writing, and test-driven development) with phase-specific validation, file operation safety rules, and session state tracking for systematic code development.

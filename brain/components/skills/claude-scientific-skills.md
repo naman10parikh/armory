@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, agent-skills]
-stars: 60563
-forks: 5269
-pushed_at: "2026-12-14T09:21:10Z"
+stars: 61360
+forks: 5344
+pushed_at: "2026-12-21T09:16:34Z"
 ---
 ## What it is
 A set of ready-to-use Agent Skills for research, science, engineering, analysis, finance and writing.

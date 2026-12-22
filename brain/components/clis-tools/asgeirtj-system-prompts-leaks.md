@@ -8,14 +8,14 @@ source_url: https://github.com/asgeirtj/system_prompts_leaks
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 74670
+stars: 75033
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 12220
-pushed_at: "2026-12-13T15:33:02Z"
+forks: 12215
+pushed_at: "2026-12-22T12:51:27Z"
 ---
 ## What it is
 Documented system prompts from Anthropic - Claude Fable 5.1, Opus 5.5, Claude Design, Claude Code. OpenAI - ChatGPT GPT-6-Astra, Codex. Google - Gemini 3.8 Flash, 3.1 Pro, Antigravity. xAI - Grok, Grok Bot, Cursor, Kimi and more! Updated regularly.

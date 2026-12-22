@@ -8,13 +8,13 @@ source_url: https://github.com/sapn95/taxme-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-13T23:34:53Z"
+pushed_at: "2026-12-20T23:34:46Z"
 ---
 ## What it is
 MCP server for the Canton of Bern tax portal TaxMe/BE-Login that reads account statements and tax returns via Playwright browser automation.

@@ -8,11 +8,11 @@ source_url: https://github.com/dilane-kamga/brvm-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 4
 pushed_at: "2026-10-18T10:06:04Z"
 ---
 ## What it is

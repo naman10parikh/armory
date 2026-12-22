@@ -8,13 +8,13 @@ source_url: https://github.com/glips/figma-context-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 16441
+stars: 16471
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 1312
-pushed_at: "2026-12-08T06:30:42Z"
+forks: 1317
+pushed_at: "2026-12-20T06:26:13Z"
 ---
 ## What it is
 MCP server `Figma Context`, catalogued on PulseMCP. Integrates with Figma's design platform API to enable AI-driven design operations, asset management, and team collaboration within Figma workflows.

@@ -8,14 +8,14 @@ source_url: https://github.com/paperclipai/paperclip
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 121955
+stars: 123690
 eval_score: null
 mentions: 3
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 20380
-pushed_at: "2026-12-15T03:10:56Z"
+forks: 20652
+pushed_at: "2026-12-22T14:51:01Z"
 ---
 ## What it is
 The open-source app everyone uses to manage agents at work

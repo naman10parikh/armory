@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-08-13T01:01:18Z"
+pushed_at: "2026-12-21T03:42:25Z"
 ---
 ## What it is
 MCP server `Super Shell`, catalogued on PulseMCP. Enables secure execution of shell commands across Windows, macOS, and Linux with a three-tier whitelist security model for controlled system access.

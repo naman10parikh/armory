@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-03-24T20:55:33Z"
+pushed_at: "2026-12-17T21:50:23Z"
 ---
 ## What it is
 MCP server `UI Annotator`, catalogued on PulseMCP. Adds interactive hover annotations to web pages via a reverse proxy, enabling AI assistants to reference visible UI elements.

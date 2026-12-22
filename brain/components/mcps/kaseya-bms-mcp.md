@@ -8,13 +8,13 @@ source_url: https://github.com/wyre-technology/kaseya-bms-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T23:38:38Z"
+pushed_at: "2026-12-21T18:25:24Z"
 ---
 ## What it is
 MCP server for Kaseya BMS PSA — tickets, accounts, time entries, and contracts. Enables AI assistants to manage service desk operations via the Kaseya BMS API.

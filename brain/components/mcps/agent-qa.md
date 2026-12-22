@@ -8,13 +8,13 @@ source_url: https://github.com/vostride/agent-qa
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 839
+stars: 845
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 27
-pushed_at: "2026-12-14T09:25:55Z"
+forks: 28
+pushed_at: "2026-12-16T18:26:00Z"
 ---
 ## What it is
 Self improving QA agent for software teams

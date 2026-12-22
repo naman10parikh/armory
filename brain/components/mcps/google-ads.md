@@ -8,13 +8,13 @@ source_url: https://github.com/googleads/google-ads-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1304
+stars: 1336
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 411
-pushed_at: "2026-12-14T14:37:13Z"
+forks: 422
+pushed_at: "2026-12-18T17:00:15Z"
 ---
 ## What it is
 MCP server `Google Ads`, catalogued on PulseMCP. Access Google Ads API for campaign management and performance reporting.

@@ -8,12 +8,12 @@ source_url: https://github.com/Tapetide-hq/nse-bse-indian-stock-market-data-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 158
+stars: 160
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 34
+forks: 35
 pushed_at: "2026-11-25T07:58:18Z"
 ---
 ## What it is

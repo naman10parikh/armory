@@ -8,11 +8,11 @@ source_url: https://github.com/coding-solo/godot-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7077
+stars: 7251
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 574
+forks: 592
 pushed_at: "2026-04-16T23:37:00Z"
 ---
 ## What it is

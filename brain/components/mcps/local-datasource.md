@@ -8,13 +8,13 @@ source_url: https://github.com/jarvislee90s-dot/local-datasource
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-06T09:29:36Z"
+pushed_at: "2026-12-17T11:00:38Z"
 ---
 ## What it is
 将akshare、yfinance、wbgapi、arxiv等免费公开接口封装为4个标准MCP工具，使支持MCP的智能体无需第三方账号和云额度即可直接查询金融市场、宏观经济和学术论文数据。

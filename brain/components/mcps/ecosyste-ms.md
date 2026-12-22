@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-09T14:10:15Z"
+pushed_at: "2026-12-16T07:14:29Z"
 ---
 ## What it is
 MCP server `Ecosyste.ms`, catalogued on PulseMCP. Queries package ecosystem data from ecosyste.ms across 30+ ecosystems including npm, PyPI, Maven, and Cargo, combining local SQLite database for fast lookups with API fallback for package metadata, security advisories, and dependency information.

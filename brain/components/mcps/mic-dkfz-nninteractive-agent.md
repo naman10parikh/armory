@@ -8,14 +8,14 @@ source_url: https://github.com/MIC-DKFZ/nninteractive-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 103
+stars: 108
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 12
-pushed_at: "2026-12-14T09:29:35Z"
+forks: 14
+pushed_at: "2026-12-17T12:09:41Z"
 ---
 ## What it is
 nnInteractive as a tool for AI agents: say what to segment, the agent does the rest (Claude Code, Codex, any MCP client)

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-11-30T02:23:20Z"
+pushed_at: "2026-12-16T12:09:47Z"
 ---
 ## What it is
 MCP server `Network Sketcher`, catalogued on PulseMCP. AI-native MCP server for designing and managing Cisco network diagrams — L1/L2/L3, PPT and SVG output.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-14T20:36:19Z"
+pushed_at: "2026-12-15T10:25:54Z"
 ---
 ## What it is
 MCP server `PiQrypt`, catalogued on PulseMCP. Cryptographic audit trail for AI agents using Ed25519-signed, hash-chained event records.

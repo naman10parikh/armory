@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-15T02:08:27Z"
+pushed_at: "2026-12-22T02:10:21Z"
 ---
 ## What it is
 MCP server `GitLab`, catalogued on PulseMCP. Connects AI agents to GitLab API with 44 tools across 18 entity types, CQRS architecture, and OAuth 2.1 support

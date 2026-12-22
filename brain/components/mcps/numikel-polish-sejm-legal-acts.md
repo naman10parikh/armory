@@ -8,12 +8,12 @@ source_url: https://github.com/numikel/law-scrapper-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 25
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-09T10:29:22Z"
+pushed_at: "2026-12-16T20:35:47Z"
 ---
 ## What it is
 MCP server `Polish Sejm Legal Acts`, catalogued on PulseMCP. Integrates with Poland's official Sejm API to provide search, retrieval, and analysis of legal documents from Dziennik Ustaw and Monitor Polski with keyword filtering, metadata access, and structural examination capabilities for legal research and compliance workflows.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T16:37:48Z"
+pushed_at: "2026-12-15T19:48:07Z"
 ---
 ## What it is
 Exposes the Mediagraph digital asset management API as an MCP server, enabling AI agents to search, organize, tag, and manage media assets through natural language.

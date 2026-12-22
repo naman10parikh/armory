@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-10T13:53:55Z"
+pushed_at: "2026-12-17T01:14:50Z"
 ---
 ## What it is
 Enables an AI assistant to read and collaboratively edit Rustpad pads via the Model Context Protocol, using operational transformation for clean concurrent edits with human collaborators.

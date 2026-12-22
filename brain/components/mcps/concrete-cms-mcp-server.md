@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-12-09T11:10:30Z"
+forks: 6
+pushed_at: "2026-12-18T05:53:49Z"
 ---
 ## What it is
 Enables interaction with Concrete CMS sites through the Concrete CMS REST API, allowing content management, user operations, and file uploads via natural language.

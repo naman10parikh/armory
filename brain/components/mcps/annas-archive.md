@@ -8,12 +8,12 @@ source_url: https://github.com/iosifache/annas-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1169
+stars: 1183
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 75
-pushed_at: "2026-12-13T14:50:18Z"
+forks: 76
+pushed_at: "2026-12-20T22:19:04Z"
 ---
 ## What it is
 MCP server `Anna's Archive`, catalogued on PulseMCP. Integrates with Anna's Archive to provide search and download capabilities for Creative Commons publications and public domain materials, requiring API key authentication and emphasizing responsible use for research and educational workflows.

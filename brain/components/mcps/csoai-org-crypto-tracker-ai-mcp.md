@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:29Z"
+pushed_at: "2026-12-22T02:44:02Z"
 ---
 ## What it is
 MCP server `Crypto Tracker AI`, catalogued on PulseMCP. Tools for tracking cryptocurrency prices, portfolios, and market data.

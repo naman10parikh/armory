@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, sports]
-stars: 12
+stars: 14
 forks: 2
 pushed_at: "2026-03-23T23:38:29Z"
 ---

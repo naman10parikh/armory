@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-12-14T13:35:45Z"
+pushed_at: "2026-12-22T11:22:35Z"
 ---
 ## What it is
 MCP server `Apache Airflow`, catalogued on PulseMCP. Integrates with Apache Airflow clusters through REST API to provide complete workflow management including DAG operations, task monitoring, pool and variable management, XCom data access, and performance analytics with event logging and import error tracking.

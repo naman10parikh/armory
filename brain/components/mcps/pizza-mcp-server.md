@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 35
-pushed_at: "2026-12-14T22:17:24Z"
+pushed_at: "2026-12-22T08:05:17Z"
 ---
 ## What it is
 Enables AI agents to browse pizza menus, place orders, and track order status via the Model Context Protocol.

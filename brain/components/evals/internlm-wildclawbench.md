@@ -8,14 +8,14 @@ source_url: https://github.com/InternLM/WildClawBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 539
+stars: 540
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, evals]
-forks: 68
-pushed_at: "2026-11-18T09:52:40Z"
+forks: 69
+pushed_at: "2026-12-18T07:02:35Z"
 ---
 ## What it is
 An in-the-wild benchmark for AI agents in the production harness.

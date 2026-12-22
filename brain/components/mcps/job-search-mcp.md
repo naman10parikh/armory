@@ -8,13 +8,13 @@ source_url: https://github.com/VincenzoImp/job-search-tool
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-13T18:53:55Z"
+pushed_at: "2026-12-17T17:25:11Z"
 ---
 ## What it is
 MCP server that exposes job search data from multiple boards, enabling clients to query and manage job listings via natural language.

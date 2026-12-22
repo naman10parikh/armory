@@ -8,13 +8,13 @@ source_url: https://github.com/ophis-fi/ophis
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-15T00:26:37Z"
+pushed_at: "2026-12-22T14:43:34Z"
 ---
 ## What it is
 Agent tools for the Ophis intent-based DEX: parse, quote, build, relay orders, look up fee tiers.

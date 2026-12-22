@@ -8,12 +8,12 @@ source_url: https://github.com/idoru/influxdb-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 52
+stars: 53
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 20
-pushed_at: "2026-12-04T01:50:45Z"
+pushed_at: "2026-12-18T00:03:12Z"
 ---
 ## What it is
 MCP server `InfluxDB`, catalogued on PulseMCP. Connects to InfluxDB time-series databases for querying measurements, writing data, and managing buckets through a bridge that exposes database functionality via tools and resources.

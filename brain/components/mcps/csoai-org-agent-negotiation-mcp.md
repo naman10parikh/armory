@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:38Z"
+pushed_at: "2026-12-22T02:42:12Z"
 ---
 ## What it is
 MCP server `Agent Negotiation`, catalogued on PulseMCP. Negotiation protocol tools for autonomous agent-to-agent interactions.

@@ -1,6 +1,6 @@
 # mcps/: 58,414 MCP server install configs
 
-**Last updated:** 2026-12-21T16:46:57.318Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-22T14:55:43.444Z (UTC), when `catalog.json` was last generated.
 
 Each `<slug>.json` is a minimal install config:
 ```json

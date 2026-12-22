@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, agent-skills]
-stars: 12703
-forks: 1268
-pushed_at: "2026-12-14T21:07:24Z"
+stars: 12766
+forks: 1276
+pushed_at: "2026-12-20T14:04:02Z"
 ---
 ## What it is
 A Claude Code plugin with 65 skills for full-stack development across many frameworks, 9 workflow commands for Jira and Confluence, and a /common-ground command that lists Claude's assumptions about your project.

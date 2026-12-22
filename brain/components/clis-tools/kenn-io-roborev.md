@@ -8,14 +8,14 @@ source_url: https://github.com/kenn-io/roborev
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1852
+stars: 1879
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 184
-pushed_at: "2026-12-15T03:04:52Z"
+forks: 188
+pushed_at: "2026-12-22T11:35:40Z"
 ---
 ## What it is
 Continuous background code review database for agents, work faster and smarter with accountability for every line of generated code.

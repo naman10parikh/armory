@@ -8,12 +8,12 @@ source_url: https://github.com/rastrian/discordmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-12T09:03:07Z"
+pushed_at: "2026-12-19T21:23:27Z"
 ---
 ## What it is
 MCP server `Discord`, catalogued on PulseMCP. Control Discord servers programmatically with 39 tools covering guilds, channels, messages, roles, and moderation.

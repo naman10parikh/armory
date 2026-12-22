@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-08T02:45:52Z"
+pushed_at: "2026-12-21T21:25:49Z"
 ---
 ## What it is
 Enables local-first personal finance management through deterministic tools for importing, categorizing, and analyzing bank transactions.

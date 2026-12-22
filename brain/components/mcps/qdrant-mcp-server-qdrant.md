@@ -8,11 +8,11 @@ source_url: https://github.com/qdrant/mcp-server-qdrant
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1588
+stars: 1590
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 314
+forks: 316
 pushed_at: "2026-12-04T00:13:00Z"
 ---
 ## What it is

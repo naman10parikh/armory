@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-14T22:16:48Z"
+pushed_at: "2026-12-18T06:46:23Z"
 ---
 ## What it is
 An MCP server for querying KBBI (Kamus Besar Bahasa Indonesia / KBBI Daring).

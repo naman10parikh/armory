@@ -8,13 +8,13 @@ source_url: https://github.com/Vanszs/tiktok-viral-factory
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 57
+stars: 58
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 17
-pushed_at: "2026-06-22T09:46:31Z"
+forks: 18
+pushed_at: "2026-12-19T09:37:07Z"
 ---
 ## What it is
 Enables automated generation and publishing of TikTok Shop Affiliate videos using 7 AI agents. Integrates research, script writing, video production, and publishing through the MCP protocol.

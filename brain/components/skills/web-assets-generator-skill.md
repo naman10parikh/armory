@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, agent-skills]
-stars: 553
-forks: 51
+stars: 557
+forks: 52
 pushed_at: "2026-01-28T09:11:01Z"
 ---
 ## What it is

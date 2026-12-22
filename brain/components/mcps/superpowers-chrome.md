@@ -8,12 +8,12 @@ source_url: https://github.com/obra/superpowers-chrome
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 380
+stars: 382
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 58
+forks: 60
 pushed_at: "2026-12-11T02:47:44Z"
 ---
 ## What it is

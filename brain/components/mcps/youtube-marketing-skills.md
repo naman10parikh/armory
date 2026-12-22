@@ -8,12 +8,12 @@ source_url: https://github.com/adityaarsharma/youtube-marketing-skills
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 104
+stars: 108
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
+forks: 28
 pushed_at: "2026-12-14T03:45:44Z"
 ---
 ## What it is

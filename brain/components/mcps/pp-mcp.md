@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-07T10:07:07Z"
+pushed_at: "2026-12-18T11:52:55Z"
 ---
 ## What it is
 A read-only MCP server that provides filtered account and portfolio data from Portfolio Performance .portfolio files to generate reports.

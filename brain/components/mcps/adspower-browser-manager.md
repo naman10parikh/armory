@@ -8,12 +8,12 @@ source_url: https://github.com/adspower/adspower-browser
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 166
+stars: 171
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-12-10T07:09:35Z"
+pushed_at: "2026-12-22T08:21:37Z"
 ---
 ## What it is
 MCP server `AdsPower Browser Manager`, catalogued on PulseMCP. Enables AI-driven browser profile management through AdsPower's local API, providing tools for creating, updating, opening, and deleting browsers with customizable fingerprints and proxy configurations.

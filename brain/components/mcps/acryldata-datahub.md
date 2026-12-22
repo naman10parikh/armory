@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 96
-pushed_at: "2026-12-14T23:31:26Z"
+pushed_at: "2026-12-22T03:46:47Z"
 ---
 ## What it is
 MCP server `DataHub`, catalogued on PulseMCP. Integrates with DataHub's API to enable metadata management, discovery, and governance across diverse data assets in complex ecosystems.

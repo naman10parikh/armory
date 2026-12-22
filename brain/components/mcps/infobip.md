@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-09-28T07:54:03Z"
+pushed_at: "2026-12-18T11:58:04Z"
 ---
 ## What it is
 MCP server `Infobip`, catalogued on PulseMCP. Integration with the Infobip communication platform that allows you to reach your customers globally across any channel.

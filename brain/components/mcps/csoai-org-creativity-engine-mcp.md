@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:30Z"
+pushed_at: "2026-12-22T02:43:53Z"
 ---
 ## What it is
 MCP server `Creativity Engine`, catalogued on PulseMCP. AI tools for brainstorming, ideation, and creative content generation.

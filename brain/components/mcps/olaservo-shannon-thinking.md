@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-12-14T06:09:31Z"
+pushed_at: "2026-12-21T06:09:36Z"
 ---
 ## What it is
 MCP server `Shannon Thinking (Problem Solving)`, catalogued on PulseMCP. Implements Claude Shannon's systematic problem-solving methodology to guide users through structured stages of complex problem breakdown and solution refinement.

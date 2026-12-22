@@ -8,13 +8,13 @@ source_url: https://github.com/fpytloun/mnemory
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 290
+stars: 292
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 28
-pushed_at: "2026-12-10T09:54:16Z"
+pushed_at: "2026-12-20T19:16:31Z"
 ---
 ## What it is
 Self-hosted MCP server giving AI agents persistent memory for personalization and context across conversations.

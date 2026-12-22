@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 2632
-forks: 216
+stars: 2646
+forks: 217
 pushed_at: "2026-12-04T22:29:12Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/ast-grep/ast-grep
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17090
+stars: 17162
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 547
-pushed_at: "2026-12-14T21:28:31Z"
+forks: 553
+pushed_at: "2026-12-21T21:30:39Z"
 ---
 ## What it is
 ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust

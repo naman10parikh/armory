@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-10T14:42:29Z"
+pushed_at: "2026-12-18T13:25:14Z"
 ---
 ## What it is
 Offline-first MCP proxy with policy engine and immutable audit trail for secure AI coding agents.

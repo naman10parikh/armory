@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T06:07:16Z"
+pushed_at: "2026-12-16T15:20:02Z"
 ---
 ## What it is
 Provides competitor intelligence and private company data, including named competitors, revenue estimates, employee counts, funding totals, and firmographics from company URLs.

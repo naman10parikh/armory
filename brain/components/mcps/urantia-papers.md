@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-26T03:44:27Z"
+pushed_at: "2026-12-18T19:14:58Z"
 ---
 ## What it is
 MCP server `Urantia Papers`, catalogued on PulseMCP. Free, open API and MCP server for The Urantia Book with 197 papers, full-text search, and entity browsing.

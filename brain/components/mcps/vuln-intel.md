@@ -8,13 +8,13 @@ source_url: https://github.com/rozetyp/vuln-intel-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-02T07:10:58Z"
+pushed_at: "2026-12-20T18:47:17Z"
 ---
 ## What it is
 Enables prioritized vulnerability intelligence with exploitation-aware ranking, fact-checking of agent claims, and transferable attack mechanics from disclosed bug bounty reports.

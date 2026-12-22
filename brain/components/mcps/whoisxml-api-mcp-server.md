@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T23:14:39Z"
+pushed_at: "2026-12-22T04:30:38Z"
 ---
 ## What it is
 The official WhoisXML API MCP server providing 32 first-party tools for WHOIS, DNS, IP geolocation, threat intelligence, typosquatting, email verification, and native bulk lookups.

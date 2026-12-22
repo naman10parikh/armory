@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-18T07:55:51Z"
+pushed_at: "2026-12-21T04:27:28Z"
 ---
 ## What it is
 Global MCP router and gateway for Cocos Creator, connecting Codex, Claude Code, and other stdio MCP clients to project extensions for offline Prefab querying and project snapshots.

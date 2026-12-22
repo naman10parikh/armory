@@ -8,13 +8,13 @@ source_url: https://github.com/sapn95/epost-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-13T21:47:13Z"
+pushed_at: "2026-12-20T21:47:38Z"
 ---
 ## What it is
 Enables listing and downloading scanned letters from the Swiss ePost digital letterbox through browser automation, requiring manual SwissID login for session establishment.

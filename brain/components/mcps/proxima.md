@@ -8,13 +8,13 @@ source_url: https://github.com/Zen4-bit/Proxima
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1231
+stars: 1237
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 174
-pushed_at: "2026-12-09T07:24:39Z"
+forks: 175
+pushed_at: "2026-12-21T11:22:29Z"
 ---
 ## What it is
 A local AI gateway that connects multiple AI providers (ChatGPT, Claude, Gemini, Perplexity) to your development environment via MCP tools, enabling coding, search, analysis, and more without API keys.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T01:32:52Z"
+pushed_at: "2026-12-21T15:07:29Z"
 ---
 ## What it is
 Static preflight safety gate for MCP servers — scan configs before you run them. Never executes.

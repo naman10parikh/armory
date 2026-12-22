@@ -8,13 +8,13 @@ source_url: https://github.com/BlZvi/asana-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-05T21:01:44Z"
+forks: 1
+pushed_at: "2026-12-21T19:05:55Z"
 ---
 ## What it is
 Enables AI assistants to fully interact with Asana, including creating and managing tasks, projects, time tracking, and search, all through natural language.

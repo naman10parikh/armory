@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-14T05:15:29Z"
+pushed_at: "2026-12-21T21:54:47Z"
 ---
 ## What it is
 MCP server `Promptheus`, catalogued on PulseMCP. Prompt refinement with adaptive questioning and multi-provider LLM support

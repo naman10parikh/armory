@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-10T08:07:13Z"
+pushed_at: "2026-12-17T08:07:04Z"
 ---
 ## What it is
 MCP server `Local by Flywheel`, catalogued on PulseMCP. Automatically detects and connects to Local by Flywheel WordPress development environments by scanning running processes to find active mysqld instances and dynamically building correct connection parameters, providing reliable database access for WordPress developers without manual path configuration.

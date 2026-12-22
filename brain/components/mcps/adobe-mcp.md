@@ -8,13 +8,13 @@ source_url: https://github.com/AJSMonty/adobe-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-03T08:50:29Z"
+pushed_at: "2026-12-17T14:45:43Z"
 ---
 ## What it is
 Drives After Effects, Photoshop, Illustrator, Premiere Pro (and Character Animator puppet authoring) from Claude.

@@ -8,12 +8,12 @@ source_url: https://github.com/higress-group/himarket
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1350
+stars: 1356
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 189
-pushed_at: "2026-10-23T06:41:30Z"
+forks: 192
+pushed_at: "2026-12-18T10:21:33Z"
 ---
 ## What it is
 MCP server `HiMarket`, catalogued on PulseMCP. Enterprise marketplace platform for packaging, publishing, and managing AI assets like Model APIs and MCP Servers with developer onboarding, subscription management, and automated approval workflows.

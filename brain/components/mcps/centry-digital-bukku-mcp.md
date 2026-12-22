@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-12-14T09:15:16Z"
+forks: 5
+pushed_at: "2026-12-22T09:16:10Z"
 ---
 ## What it is
 MCP server enabling AI assistants to manage invoices, contacts, products, and other accounting data through the Bukku API.

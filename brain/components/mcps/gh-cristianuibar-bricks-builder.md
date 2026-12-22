@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-12-12T07:22:31Z"
+pushed_at: "2026-12-22T00:49:11Z"
 ---
 ## What it is
 MCP server `Bricks Builder`, catalogued on PulseMCP. WordPress plugin providing MCP server for Bricks Builder site management with natural language control.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-09-18T23:08:04Z"
+pushed_at: "2026-12-22T06:23:39Z"
 ---
 ## What it is
 MCP server `Australian Bureau of Statistics`, catalogued on PulseMCP. Integrates with the Australian Bureau of Statistics API to provide access to statistical datasets for economic analysis, demographic research, and data-driven policy making.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 13
-pushed_at: "2026-11-16T06:01:04Z"
+pushed_at: "2026-12-21T19:10:39Z"
 ---
 ## What it is
 Self-hosted email for AI agents: unlimited mailboxes on your own domain, with OTP extraction. 7 MCP tools via npx -y @openagentemail/mcp. Apache-2.0.

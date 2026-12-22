@@ -8,12 +8,12 @@ source_url: https://github.com/amazon-mq/mcp-server-rabbitmq
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 43
+stars: 45
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
+forks: 11
 pushed_at: "2026-11-20T01:46:53Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-26T17:00:33Z"
+pushed_at: "2026-12-17T11:31:33Z"
 ---
 ## What it is
 MCP server `Docdex`, catalogued on PulseMCP. Lightweight per-repository documentation indexer providing fast full-text search over local markdown and text files with automatic file change detection.

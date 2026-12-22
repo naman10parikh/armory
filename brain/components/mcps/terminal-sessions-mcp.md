@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 15
-pushed_at: "2026-11-18T20:58:53Z"
+pushed_at: "2026-12-21T13:25:46Z"
 ---
 ## What it is
 Interactive, persistent terminal sessions for AI assistants via Model Context Protocol.

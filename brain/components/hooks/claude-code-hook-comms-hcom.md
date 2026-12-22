@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: [britfix, cc-notify]
 tags: [claude-code, hooks]
-stars: 711
-forks: 118
+stars: 731
+forks: 120
 pushed_at: "2026-11-28T22:30:50Z"
 ---
 ## What it is

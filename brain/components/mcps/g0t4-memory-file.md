@@ -8,7 +8,7 @@ source_url: https://github.com/g0t4/mcp-server-memory-file
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

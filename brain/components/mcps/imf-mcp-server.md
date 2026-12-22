@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-10T14:37:24Z"
+pushed_at: "2026-12-15T19:27:48Z"
 ---
 ## What it is
 Query IMF SDMX 3.0 macroeconomic data — hundreds of dataflows across 190 countries, including WEO projections, BOP, CPI, exchange rates, and national accounts — via MCP tools and resources.

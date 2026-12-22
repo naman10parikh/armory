@@ -8,14 +8,14 @@ source_url: https://github.com/inovector/mixpost
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4016
+stars: 4064
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 618
-pushed_at: "2026-12-14T17:25:27Z"
+forks: 626
+pushed_at: "2026-12-18T13:06:57Z"
 ---
 ## What it is
 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)
