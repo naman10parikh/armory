@@ -8,13 +8,13 @@ source_url: https://github.com/julesbonnard/afpnews-mcp-server
 license: ISC License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T17:24:57Z"
+pushed_at: "2026-12-21T23:28:03Z"
 ---
 ## What it is
 MCP server exposing AFP news content as tools for AI assistants, enabling article search, retrieval, and analysis via natural language.

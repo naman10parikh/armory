@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-24T16:22:17Z"
+pushed_at: "2026-12-17T20:27:56Z"
 ---
 ## What it is
 MCP server `StepSecurity`, catalogued on PulseMCP. Official StepSecurity MCP server for CI/CD security, supply chain threat response, and anomaly detection.

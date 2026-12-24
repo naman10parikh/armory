@@ -8,13 +8,13 @@ source_url: https://github.com/honlnk/linkseek
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-22T12:21:34Z"
+pushed_at: "2026-12-22T15:15:38Z"
 ---
 ## What it is
 自托管的远程 MCP 服务，为 AI 编程工具提供联网搜索和网页获取能力，并配有网页端管理后台进行密钥和用量管理。

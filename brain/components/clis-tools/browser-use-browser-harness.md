@@ -8,13 +8,13 @@ source_url: https://github.com/browser-use/browser-harness
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19520
+stars: 19573
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1937
+forks: 1942
 pushed_at: "2026-12-14T13:12:22Z"
 ---
 ## What it is

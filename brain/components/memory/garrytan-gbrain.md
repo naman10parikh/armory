@@ -8,14 +8,14 @@ source_url: https://github.com/garrytan/gbrain
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 34469
+stars: 34638
 eval_score: null
 mentions: 16
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 5137
-pushed_at: "2026-12-17T13:49:17Z"
+forks: 5131
+pushed_at: "2026-12-24T14:16:20Z"
 ---
 ## What it is
 Garry's Opinionated OpenClaw/Hermes Agent Brain

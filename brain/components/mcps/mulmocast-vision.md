@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-05T07:53:14Z"
+pushed_at: "2026-12-24T03:02:32Z"
 ---
 ## What it is
 MCP server `Mulmocast Vision`, catalogued on PulseMCP. AI-powered presentation slide generator with 80+ business templates

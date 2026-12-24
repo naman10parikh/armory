@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-09T05:18:03Z"
+pushed_at: "2026-12-23T07:38:48Z"
 ---
 ## What it is
 Provides tools to search books by keyword, retrieve books by author, and compute reading statistics from a local Bookmeter reading log.

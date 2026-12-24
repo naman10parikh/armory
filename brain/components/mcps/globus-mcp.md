@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-16T13:55:17Z"
+pushed_at: "2026-12-23T13:55:07Z"
 ---
 ## What it is
 MCP server enabling LLMs to manage Globus data transfers and compute tasks.

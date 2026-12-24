@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-24T16:18:52Z"
+pushed_at: "2026-12-24T13:43:08Z"
 ---
 ## What it is
 MCP server `Movi Organizer`, catalogued on PulseMCP. Review-first local file organizer for photos, screenshots, documents, and audio with AI-assisted drafting.

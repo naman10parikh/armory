@@ -8,13 +8,13 @@ source_url: https://github.com/openai/parameter-golf
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5206
+stars: 5204
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3205
+forks: 3201
 pushed_at: "2026-10-22T23:34:20Z"
 ---
 ## What it is

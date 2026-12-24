@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:27Z"
+pushed_at: "2026-12-24T02:33:48Z"
 ---
 ## What it is
 MCP server `Deepfake Detector`, catalogued on PulseMCP. Tools for detecting AI-generated synthetic media and deepfake content.

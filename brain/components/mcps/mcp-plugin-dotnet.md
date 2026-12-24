@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-12-15T02:00:07Z"
+pushed_at: "2026-12-24T14:36:13Z"
 ---
 ## What it is
 Open-source .NET library/SDK that turns any .NET application into an MCP server (in-app plugin + SignalR server, stdio/HTTP transport).

@@ -8,12 +8,12 @@ source_url: https://github.com/elevenlabs/elevenlabs-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1565
+stars: 1564
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 273
+forks: 278
 pushed_at: "2026-08-20T17:12:11Z"
 ---
 ## What it is

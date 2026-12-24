@@ -8,12 +8,12 @@ source_url: https://github.com/launchdarkly/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 27
+stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 18
-pushed_at: "2026-12-17T00:11:29Z"
+pushed_at: "2026-12-24T00:12:23Z"
 ---
 ## What it is
 MCP server `LaunchDarkly`, catalogued on PulseMCP. Enables AI agents to manage LaunchDarkly feature flags, AI configs, targeting rules, and gradual rollouts across multiple environments.

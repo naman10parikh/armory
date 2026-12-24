@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
-stars: 5
-forks: 1
+stars: 4
+forks: 0
 pushed_at: "2026-11-15T23:40:47Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-12T13:08:48Z"
+pushed_at: "2026-12-20T03:41:54Z"
 ---
 ## What it is
 Maps a company domain to its official social media URLs and follower counts across LinkedIn, X, Instagram, Facebook, and YouTube.

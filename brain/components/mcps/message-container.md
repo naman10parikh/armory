@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-18T08:35:52Z"
+pushed_at: "2026-12-22T23:06:21Z"
 ---
 ## What it is
 Enables AI clients to read and search macOS Messages history through a read-only MCP interface.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T11:22:58Z"
+pushed_at: "2026-12-23T13:17:03Z"
 ---
 ## What it is
 Enables AI assistants to check tour availability, book tours via HubSpot Scheduler, and log call sessions to Supabase.

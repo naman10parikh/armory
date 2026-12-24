@@ -8,13 +8,13 @@ source_url: https://github.com/clickhouse/mcp-clickhouse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 934
+stars: 938
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 218
-pushed_at: "2026-12-11T16:28:50Z"
+forks: 221
+pushed_at: "2026-12-22T04:40:41Z"
 ---
 ## What it is
 MCP server `ClickHouse`, catalogued on PulseMCP. Integrates with ClickHouse to enable natural language querying and exploration of large datasets while maintaining read-only safeguards.

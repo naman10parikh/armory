@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-09-27T01:22:42Z"
+pushed_at: "2026-12-23T07:03:50Z"
 ---
 ## What it is
 MCP server `ENCODE Toolkit`, catalogued on PulseMCP. Search ENCODE genomics data and cross-reference biomedical databases.

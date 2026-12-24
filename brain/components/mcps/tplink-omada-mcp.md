@@ -8,13 +8,13 @@ source_url: https://github.com/MiguelTVMS/tplink-omada-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 32
+stars: 33
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 13
-pushed_at: "2026-04-01T15:19:48Z"
+pushed_at: "2026-12-24T14:41:32Z"
 ---
 ## What it is
 Exposes TP-Link Omada controller APIs to AI copilots, enabling listing of sites, devices, and clients, and executing arbitrary Omada API calls via natural language.

@@ -8,11 +8,11 @@ source_url: https://github.com/ajhcs/cameo-mcp-bridge
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 66
+stars: 67
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 26
 pushed_at: "2026-12-12T00:11:35Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/tidewave-ai/tidewave_rails
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 476
+stars: 477
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 29
-pushed_at: "2026-10-27T16:43:16Z"
+pushed_at: "2026-12-22T09:42:26Z"
 ---
 ## What it is
 Better agentic Rails development, runtime-level tools for your agent to talk to your running app.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-15T17:34:46Z"
+pushed_at: "2026-12-23T07:07:15Z"
 ---
 ## What it is
 MCP server `SageMath`, catalogued on PulseMCP. Access SageMath's computer algebra system with 10 symbolic-math tools for LLMs.

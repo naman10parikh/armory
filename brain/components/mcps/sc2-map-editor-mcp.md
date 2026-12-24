@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-20T18:53:17Z"
+pushed_at: "2026-12-21T03:48:13Z"
 ---
 ## What it is
 An MCP server for inspecting and editing StarCraft II maps and mods directly, enabling file-level manipulation of map components, triggers, scripts, and more without the Galaxy Editor UI.

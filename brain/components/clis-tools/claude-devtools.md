@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 4078
-forks: 317
-pushed_at: "2026-11-28T08:40:34Z"
+stars: 4102
+forks: 318
+pushed_at: "2026-12-19T08:46:41Z"
 ---
 ## What it is
 A desktop app that shows your Claude Code sessions by reading their logs: context use per turn across categories, compaction, sub-agent execution trees and custom notification triggers.

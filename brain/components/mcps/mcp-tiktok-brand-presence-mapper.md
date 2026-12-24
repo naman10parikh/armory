@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T00:33:29Z"
+pushed_at: "2026-12-22T00:33:36Z"
 ---
 ## What it is
 Resolves TikTok handles or company domains to brand accounts, returning follower, like, video counts, verification status, and more.

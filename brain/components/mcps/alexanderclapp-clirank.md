@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-15T12:57:27Z"
+pushed_at: "2026-12-24T05:39:36Z"
 ---
 ## What it is
 MCP server `CLIRank`, catalogued on PulseMCP. Connects AI agents to CLIRank's directory of 210+ APIs ranked by CLI relevance for discovery, comparison, and documentation retrieval.

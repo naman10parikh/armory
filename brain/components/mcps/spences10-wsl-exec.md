@@ -12,8 +12,8 @@ stars: 26
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-12-14T02:47:42Z"
+forks: 9
+pushed_at: "2026-12-19T00:07:47Z"
 ---
 ## What it is
 MCP server `WSL Exec`, catalogued on PulseMCP. Provides secure command execution in WSL with built-in safety features like path validation, timeouts, and error handling.

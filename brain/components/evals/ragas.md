@@ -8,12 +8,12 @@ source_url: https://github.com/vibrantlabsai/ragas
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 16625
+stars: 16684
 eval_score: 0
 verified_at: 2026-09-26
 related: []
 tags: [evals, rag, metrics]
-forks: 1929
+forks: 1970
 pushed_at: "2026-11-14T03:06:20Z"
 mentions: 2
 ---

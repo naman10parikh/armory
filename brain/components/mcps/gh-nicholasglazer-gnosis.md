@@ -8,12 +8,12 @@ source_url: https://github.com/nicholasglazer/gnosis-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 33
+stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
-pushed_at: "2026-10-15T05:13:50Z"
+forks: 12
+pushed_at: "2026-12-22T23:29:17Z"
 ---
 ## What it is
 MCP server `Gnosis`, catalogued on PulseMCP. Zero-config searchable documentation with SQLite or PostgreSQL storage.

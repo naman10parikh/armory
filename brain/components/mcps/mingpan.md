@@ -8,12 +8,12 @@ source_url: https://github.com/ChesterRa/mingpan
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 146
+stars: 148
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 42
+forks: 43
 pushed_at: "2026-11-22T17:30:02Z"
 ---
 ## What it is

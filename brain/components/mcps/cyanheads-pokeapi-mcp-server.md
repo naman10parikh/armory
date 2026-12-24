@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-26T03:54:48Z"
+forks: 1
+pushed_at: "2026-12-20T02:39:20Z"
 ---
 ## What it is
 Look up Pokémon, moves, abilities, items, natures, and type matchups from PokéAPI v2 via MCP. Supports STDIO or Streamable HTTP.

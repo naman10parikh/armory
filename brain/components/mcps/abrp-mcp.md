@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-06-09T21:08:00Z"
+pushed_at: "2026-12-22T09:09:21Z"
 ---
 ## What it is
 An unofficial MCP server for A Better Routeplanner that enables EV route planning with charging stops, charger search, vehicle models, and live telemetry using the ABRP API.

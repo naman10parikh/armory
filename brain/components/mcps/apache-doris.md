@@ -8,12 +8,12 @@ source_url: https://github.com/apache/doris-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 363
+stars: 364
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 111
-pushed_at: "2026-12-07T22:11:18Z"
+pushed_at: "2026-12-23T02:33:29Z"
 ---
 ## What it is
 MCP server `Apache Doris`, catalogued on PulseMCP. Enables direct SQL query execution and metadata retrieval from Apache Doris databases without switching contexts.

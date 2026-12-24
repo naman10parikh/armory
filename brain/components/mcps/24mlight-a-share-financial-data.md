@@ -8,7 +8,7 @@ source_url: https://github.com/24mlight/a-share-mcp-is-just-i-need
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 648
+stars: 649
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

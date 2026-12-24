@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-11T13:07:17Z"
+pushed_at: "2026-12-18T07:22:32Z"
 ---
 ## What it is
 MCP server `Sevalla`, catalogued on PulseMCP. Full PaaS hosting API access for managing applications, databases, and deployments.

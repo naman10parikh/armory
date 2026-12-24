@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T01:39:53Z"
+pushed_at: "2026-12-21T09:47:59Z"
 ---
 ## What it is
 MCP server for Unitrends Backup — appliances, jobs, recovery points, replication, alerts

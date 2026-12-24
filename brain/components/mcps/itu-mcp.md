@@ -8,13 +8,13 @@ source_url: https://github.com/yatuk/itu-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 20
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-14T18:13:54Z"
+forks: 2
+pushed_at: "2026-12-21T14:35:50Z"
 ---
 ## What it is
 İTÜ MCP connects your ITU Ninova and OBS accounts to Claude, Cursor, Codex and other MCP clients, enabling natural language queries for courses, assignments, grades, and more.

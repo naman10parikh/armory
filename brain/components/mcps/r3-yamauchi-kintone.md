@@ -12,8 +12,8 @@ stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-10-23T21:36:51Z"
+forks: 9
+pushed_at: "2026-12-18T03:26:56Z"
 ---
 ## What it is
 MCP server `Kintone`, catalogued on PulseMCP. Integrates with Kintone's low-code platform API, enabling data retrieval, record creation, and workflow automation in Kintone applications.

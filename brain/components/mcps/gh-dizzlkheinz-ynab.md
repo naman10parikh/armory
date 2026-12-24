@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-11-24T22:02:28Z"
+pushed_at: "2026-12-22T23:14:02Z"
 ---
 ## What it is
 MCP server `YNAB`, catalogued on PulseMCP. You Need A Budget integration for budgets, accounts, transactions, and categories.

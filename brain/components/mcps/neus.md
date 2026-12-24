@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-09-13T21:10:54Z"
+pushed_at: "2026-12-20T00:23:10Z"
 ---
 ## What it is
 MCP server `NEUS`, catalogued on PulseMCP. Hosted MCP for NEUS verifiable proof receipts, agent verification flows, and identity proofs.

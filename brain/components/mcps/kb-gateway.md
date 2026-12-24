@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T06:58:55Z"
+pushed_at: "2026-12-18T11:09:50Z"
 ---
 ## What it is
 HTTP MCP gateway enabling remote agents to query a learning corpus combining Pinecone vector search and Neo4j graph database through tools like route_query, query_namespace, and graph_query.

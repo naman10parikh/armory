@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-07T19:42:43Z"
+pushed_at: "2026-12-24T06:34:33Z"
 ---
 ## What it is
 MCP server `GoHighLevel`, catalogued on PulseMCP. Exposes all 413 GoHighLevel CRM API endpoints for contacts, pipelines, conversations, and marketing automation.

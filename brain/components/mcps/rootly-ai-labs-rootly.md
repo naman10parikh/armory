@@ -12,8 +12,8 @@ stars: 45
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-12-17T13:43:11Z"
+forks: 28
+pushed_at: "2026-12-21T13:48:53Z"
 ---
 ## What it is
 MCP server `Rootly`, catalogued on PulseMCP. Integrates with Rootly's incident management API to enable real-time production incident resolution directly within code editors, focusing on core endpoints with optimized pagination to prevent context overflow.

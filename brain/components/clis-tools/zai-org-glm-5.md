@@ -8,14 +8,14 @@ source_url: https://github.com/zai-org/GLM-5
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7527
+stars: 7551
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1039
-pushed_at: "2026-10-15T01:36:08Z"
+forks: 1045
+pushed_at: "2026-12-24T03:59:54Z"
 ---
 ## What it is
 GLM-5: From Vibe Coding to Agentic Engineering

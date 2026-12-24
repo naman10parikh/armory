@@ -8,7 +8,7 @@ source_url: https://github.com/synpulse8-opensource/pulse8-ai-cortex-knowledge-v
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []

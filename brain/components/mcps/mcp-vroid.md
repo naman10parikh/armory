@@ -8,12 +8,12 @@ source_url: https://github.com/nhodges/mcp-vroid
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 9
 pushed_at: "2026-08-24T10:49:09Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/arcadedata/arcadedb
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1309
+stars: 1317
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 179
-pushed_at: "2026-12-17T13:51:50Z"
+forks: 182
+pushed_at: "2026-12-24T14:41:54Z"
 ---
 ## What it is
 MCP server `ArcadeDB`, catalogued on PulseMCP. Multi-model database with built-in MCP support for SQL, Cypher, Gremlin, and GraphQL queries.

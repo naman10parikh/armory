@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
 stars: 30
-forks: 8
+forks: 9
 pushed_at: "2026-12-12T23:22:16Z"
 ---
 ## What it is

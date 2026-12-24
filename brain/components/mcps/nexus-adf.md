@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-14T18:24:49Z"
+forks: 1
+pushed_at: "2026-12-24T10:48:36Z"
 ---
 ## What it is
 Enables Claude to diagnose and fix Azure Data Factory pipeline failures with automated rollback.

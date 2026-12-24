@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2025-06-03T18:25:01Z"
+pushed_at: "2026-12-17T20:26:51Z"
 ---
 ## What it is
 Enables personalized book recommendations by managing reading profiles and preferences, with tools to add genres, authors, and track books, then get AI-powered suggestions.

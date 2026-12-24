@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-16T21:16:44Z"
+pushed_at: "2026-12-22T14:22:17Z"
 ---
 ## What it is
 Exposes optimization solver tools to AI agents via the Model Context Protocol, enabling natural language problem solving.

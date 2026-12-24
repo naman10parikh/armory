@@ -8,7 +8,7 @@ source_url: https://github.com/korotovsky/slack-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1933
+stars: 1935
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T13:29:32Z"
+pushed_at: "2026-12-24T07:43:16Z"
 ---
 ## What it is
 Renders LEGO LDraw model files (.ldr, .mpd, .dat) to high-quality images using headless Blender, enabling MCP clients to visually inspect LEGO builds.

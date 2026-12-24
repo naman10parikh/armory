@@ -8,12 +8,12 @@ source_url: https://github.com/lfnovo/content-core
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 191
+stars: 193
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
-pushed_at: "2026-12-01T13:52:12Z"
+forks: 52
+pushed_at: "2026-12-24T13:45:46Z"
 ---
 ## What it is
 MCP server `Content Core`, catalogued on PulseMCP. Extracts content from diverse media sources including URLs, documents, videos, audio files, and images using intelligent auto-detection and multiple extraction engines for unified content processing and analysis.

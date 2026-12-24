@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-06-03T17:49:17Z"
+pushed_at: "2026-12-17T18:59:08Z"
 ---
 ## What it is
 MCP server `SOCFortress CoPilot`, catalogued on PulseMCP. Access to SOCFortress CoPilot security operations API for investigations, reports, and IOC management.

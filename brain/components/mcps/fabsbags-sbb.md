@@ -8,11 +8,11 @@ source_url: https://github.com/fabsbags/sbb-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-04-28T20:26:56Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/Mofesto/fubon-api-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 6
 pushed_at: "2026-10-19T22:24:24Z"
 ---
 ## What it is

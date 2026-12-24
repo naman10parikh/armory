@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-31T17:30:09Z"
+pushed_at: "2026-12-17T20:29:39Z"
 ---
 ## What it is
 MCP server for VMware vSphere, providing read-only access to inventory, monitoring, events, and alarms by default, with optional write and destructive modes for VM power operations, snapshots, cloning, reconfiguration, and migration.

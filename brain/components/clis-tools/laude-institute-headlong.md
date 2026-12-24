@@ -8,13 +8,13 @@ source_url: https://github.com/laude-institute/headlong
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1334
+stars: 1338
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 148
+forks: 147
 pushed_at: "2026-12-08T22:36:29Z"
 ---
 ## What it is

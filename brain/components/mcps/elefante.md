@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-20T00:58:11Z"
+pushed_at: "2026-12-23T12:21:19Z"
 ---
 ## What it is
 MCP server `Elefante`, catalogued on PulseMCP. Git-native memory protocol for MCP agents that stores memories as Markdown files in version-controlled repositories.

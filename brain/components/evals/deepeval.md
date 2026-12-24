@@ -8,13 +8,13 @@ source_url: https://github.com/confident-ai/deepeval
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 20303
+stars: 20458
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, metrics, rag, ci]
-forks: 2447
-pushed_at: "2026-12-15T01:50:32Z"
+forks: 2538
+pushed_at: "2026-12-21T08:12:12Z"
 mentions: 1
 ---
 ## What it is

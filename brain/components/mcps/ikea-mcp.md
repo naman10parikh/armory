@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-06T20:58:34Z"
+pushed_at: "2026-12-22T22:35:55Z"
 ---
 ## What it is
 Read-only MCP server for IKEA product search and in-store stock lookup.

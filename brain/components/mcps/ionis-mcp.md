@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-14T04:09:27Z"
+pushed_at: "2026-12-18T20:39:26Z"
 ---
 ## What it is
 MCP server for HF radio propagation analytics using 175M+ aggregated signatures from WSPR, RBN, Contest, DXpedition, and PSK Reporter datasets. Enables AI assistants to answer propagation questions through 11 specialized tools.

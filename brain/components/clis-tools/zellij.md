@@ -8,14 +8,14 @@ source_url: https://github.com/zellij-org/zellij
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 36658
+stars: 36831
 eval_score: 1
 mentions: null
 verified_at: 
 related: []
 tags: [terminal]
-forks: 1645
-pushed_at: "2026-12-17T10:21:07Z"
+forks: 1663
+pushed_at: "2026-12-23T09:53:33Z"
 ---
 
 # zellij

@@ -8,11 +8,13 @@ source_url: https://github.com/saml7n/parbaked
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: null
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
+forks: 0
+pushed_at: "2026-12-24T13:42:39Z"
 ---
 ## What it is
 Scaffold invite-only Python/FastAPI apps: auth, admin dashboard, dev server, deploy to fly.io.

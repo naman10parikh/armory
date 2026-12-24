@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-11-14T06:41:29Z"
+pushed_at: "2026-12-18T16:06:22Z"
 ---
 ## What it is
 MCP server `OpenSTAAD`, catalogued on PulseMCP. MCP server for Bentley STAAD.Pro structural analysis software via the OpenSTAAD API.

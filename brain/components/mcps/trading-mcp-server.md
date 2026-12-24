@@ -8,13 +8,13 @@ source_url: https://github.com/netanelavr/trading-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 75
+stars: 76
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2025-07-30T16:39:23Z"
+pushed_at: "2026-12-23T08:03:46Z"
 ---
 ## What it is
 A comprehensive MCP server for stock analysis and trading insights, including stock screening, fundamental analysis, insider trading, options analysis, social media research, and news analysis.

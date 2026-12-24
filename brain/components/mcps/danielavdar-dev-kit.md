@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-16T17:54:34Z"
+pushed_at: "2026-12-18T01:01:07Z"
 ---
 ## What it is
 MCP server `Dev Kit`, catalogued on PulseMCP. Transforms any codebase into a secure development environment with scoped file operations, Git repository management, Makefile execution, and code exploration tools while enforcing strict path validation to prevent unauthorized access outside the project directory.

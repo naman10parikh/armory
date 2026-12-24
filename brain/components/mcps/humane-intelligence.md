@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T03:41:56Z"
+pushed_at: "2026-12-24T05:48:53Z"
 ---
 ## What it is
 humane INTELLIGENCE IS A MEMORY AND GOVERNANCE mcp THAT KEEPS YOUR AI ACCOUNTABLE.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-16T12:24:26Z"
+pushed_at: "2026-12-23T12:24:25Z"
 ---
 ## What it is
 MCP server `Junos`, catalogued on PulseMCP. Manages and monitors Juniper Networks JunOS devices programmatically.

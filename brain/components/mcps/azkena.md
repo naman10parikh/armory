@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T20:24:45Z"
+pushed_at: "2026-12-23T03:27:07Z"
 ---
 ## What it is
 An MCP server that exposes Basque pelota competition data as tools, enabling AI assistants to query competitions, clubs, results, and more via natural language.

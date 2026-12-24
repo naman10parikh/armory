@@ -8,11 +8,11 @@ source_url: https://github.com/gregario/godot-forge
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 4
 pushed_at: "2026-04-26T12:49:02Z"
 ---
 ## What it is

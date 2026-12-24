@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-09-10T11:27:46Z"
+pushed_at: "2026-12-21T17:19:44Z"
 ---
 ## What it is
 MCP server for interacting with Keepit backup and data protection services. Enables monitoring, management, and security operations through natural language.

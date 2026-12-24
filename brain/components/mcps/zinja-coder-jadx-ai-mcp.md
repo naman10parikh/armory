@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
-stars: 3110
-forks: 300
+stars: 3119
+forks: 301
 pushed_at: "2026-12-01T06:23:21Z"
 ---
 ## What it is

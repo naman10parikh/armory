@@ -8,12 +8,12 @@ source_url: https://github.com/rayss868/mcp-web-curl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-26T02:53:41Z"
+pushed_at: "2026-12-20T04:27:02Z"
 ---
 ## What it is
 MCP server `Web Curl`, catalogued on PulseMCP. Enables web content retrieval and API interaction with customizable resource blocking, authentication options, and automatic URL/search query detection for information retrieval and web automation tasks

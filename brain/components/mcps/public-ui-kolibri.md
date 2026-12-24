@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 293
 forks: 63
-pushed_at: "2026-12-17T12:30:58Z"
+pushed_at: "2026-12-24T09:05:38Z"
 ---
 ## What it is
 Streaming KoliBri MCP server (NPM: `@public-ui/mcp`) delivering 200+ guaranteed accessible web component samples, specs, docs, and scenarios via hosted HTTP endpoint or local `kolibri-mcp` CLI.

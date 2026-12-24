@@ -8,13 +8,13 @@ source_url: https://github.com/ciaran-finnegan/cortex-xsiam-mcp-gateway
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T00:24:56Z"
+pushed_at: "2026-12-24T00:25:12Z"
 ---
 ## What it is
 Enables governed agent access to Cortex XSIAM security operations APIs, including XQL log search, issues, cases, endpoints, and assets, with dataset authorization and optional identity-based access control.

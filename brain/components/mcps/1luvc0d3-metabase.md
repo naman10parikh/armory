@@ -8,12 +8,12 @@ source_url: https://github.com/1luvc0d3/metabase-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-14T22:08:24Z"
+pushed_at: "2026-12-23T06:00:28Z"
 ---
 ## What it is
 MCP server `Metabase`, catalogued on PulseMCP. Write-enabled MCP server for Metabase with 28 tools covering read, write, and AI-driven insights operations.

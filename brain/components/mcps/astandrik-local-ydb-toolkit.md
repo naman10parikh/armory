@@ -13,7 +13,7 @@ related: []
 tags: [mcp, databases]
 stars: 4
 forks: 0
-pushed_at: "2026-12-16T12:36:39Z"
+pushed_at: "2026-12-24T14:05:30Z"
 ---
 ## What it is
 Local YDB MCP is a TypeScript stdio MCP server for operating Docker-based local-ydb deployments via local or SSH-backed profiles. Supports bootstrap, diagnostics, auth hardening, storage workflows, dump/restore, upgrades, and plan-first mutating operations.

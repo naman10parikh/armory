@@ -8,13 +8,13 @@ source_url: https://github.com/dcc-mcp/dcc-mcp-substance3d-painter
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-14T14:46:04Z"
+pushed_at: "2026-12-22T09:27:31Z"
 ---
 ## What it is
 Enables AI agents to control Substance 3D Painter, inspecting projects and exporting texture sets via a secure preset-based tool.

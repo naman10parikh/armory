@@ -8,12 +8,12 @@ source_url: https://github.com/promptexecution/just-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 60
+stars: 61
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-12-16T22:29:09Z"
+pushed_at: "2026-12-24T14:35:12Z"
 ---
 ## What it is
 MCP server `Just`, catalogued on PulseMCP. Execute Justfile recipes safely through curated command automation

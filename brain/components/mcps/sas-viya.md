@@ -8,11 +8,11 @@ source_url: https://github.com/sassoftware/sas-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 73
+stars: 74
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 31
+forks: 30
 pushed_at: "2026-12-15T14:07:15Z"
 ---
 ## What it is

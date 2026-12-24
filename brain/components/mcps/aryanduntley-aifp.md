@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-14T01:40:53Z"
+pushed_at: "2026-12-23T02:59:18Z"
 ---
 ## What it is
 MCP server `AIFP`, catalogued on PulseMCP. Database-driven FP enforcement and project management.

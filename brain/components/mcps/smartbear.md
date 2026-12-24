@@ -8,12 +8,12 @@ source_url: https://github.com/smartbear/smartbear-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 45
+stars: 47
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
-pushed_at: "2026-12-17T14:00:43Z"
+forks: 52
+pushed_at: "2026-12-24T14:40:44Z"
 ---
 ## What it is
 MCP server `SmartBear`, catalogued on PulseMCP. Integrates SmartBear's testing and monitoring tools

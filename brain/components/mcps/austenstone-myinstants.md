@@ -8,11 +8,11 @@ source_url: https://github.com/austenstone/myinstants-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
+forks: 7
 pushed_at: "2026-03-17T03:55:03Z"
 ---
 ## What it is

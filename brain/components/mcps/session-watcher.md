@@ -8,13 +8,13 @@ source_url: https://github.com/nomadop/session-watcher
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-09T15:14:02Z"
+pushed_at: "2026-12-24T13:16:31Z"
 ---
 ## What it is
 Session Watcher treats your prompt cache as inventory — it uses EOQ theory to tell you whether the current context is still worth carrying, and when to restart. Works with any session-based coding agent.

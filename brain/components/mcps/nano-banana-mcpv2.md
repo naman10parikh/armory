@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-13T08:25:21Z"
+pushed_at: "2026-12-24T00:13:34Z"
 ---
 ## What it is
 Enables AI image generation and editing using Google's Gemini Multimodal Image APIs.

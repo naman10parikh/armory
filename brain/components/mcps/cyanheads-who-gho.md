@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-13T21:42:35Z"
+pushed_at: "2026-12-20T19:33:03Z"
 ---
 ## What it is
 MCP server `WHO Global Health Observatory`, catalogued on PulseMCP. WHO Global Health Observatory — 3,059 indicators across 194 member states.

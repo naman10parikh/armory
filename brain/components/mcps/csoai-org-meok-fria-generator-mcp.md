@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T04:11:26Z"
+pushed_at: "2026-12-23T01:55:39Z"
 ---
 ## What it is
 MCP server `MEOK FRIA Generator`, catalogued on PulseMCP. Python MCP server for Fundamental Rights Impact Assessment generation.

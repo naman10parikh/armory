@@ -8,12 +8,12 @@ source_url: https://github.com/MCDxAI/minecraft-dev-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 50
+stars: 51
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 11
+forks: 12
 pushed_at: "2026-10-21T01:45:13Z"
 ---
 ## What it is

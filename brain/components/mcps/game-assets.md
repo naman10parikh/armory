@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-15T15:44:08Z"
+pushed_at: "2026-12-22T16:54:41Z"
 ---
 ## What it is
 MCP server `Ludo Game Assets`, catalogued on PulseMCP. Generate game assets with AI including sprites, 3D models, animations, sound effects, music, and voices.

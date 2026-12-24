@@ -8,12 +8,12 @@ source_url: https://github.com/us/crw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1390
+stars: 1414
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 114
-pushed_at: "2026-12-17T10:49:57Z"
+pushed_at: "2026-12-23T22:32:27Z"
 ---
 ## What it is
 MCP server `CRW`, catalogued on PulseMCP. Lightweight web scraper and crawler built in Rust, designed as a Firecrawl alternative for AI agents.

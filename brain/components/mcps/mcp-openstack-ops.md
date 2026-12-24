@@ -8,13 +8,13 @@ source_url: https://github.com/call518/MCP-OpenStack-Ops
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 55
+stars: 56
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 24
-pushed_at: "2026-12-14T02:54:09Z"
+pushed_at: "2026-12-22T10:03:46Z"
 ---
 ## What it is
 A comprehensive MCP server providing OpenStack project management and monitoring capabilities with built-in safety controls and single-project scope.

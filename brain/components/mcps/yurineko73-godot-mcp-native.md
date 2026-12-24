@@ -8,12 +8,12 @@ source_url: https://github.com/yurineko73/godot-mcp-native
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 899
+stars: 915
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 77
-pushed_at: "2026-08-03T07:00:08Z"
+pushed_at: "2026-12-22T10:48:20Z"
 ---
 ## What it is
 MCP server `Godot MCP Native`, catalogued on PulseMCP. Godot Engine plugin that runs an MCP server natively inside the editor, exposing 154 tools for node operations, script editing, scene management, and debugging.

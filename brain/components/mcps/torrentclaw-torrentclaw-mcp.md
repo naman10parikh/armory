@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, multimedia-process]
-stars: 19
+stars: 21
 forks: 4
 pushed_at: "2026-12-09T10:57:24Z"
 ---

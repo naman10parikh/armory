@@ -8,11 +8,11 @@ source_url: https://github.com/nowork-studio/notfair
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4416
+stars: 4439
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 555
+forks: 554
 pushed_at: "2026-12-14T16:17:32Z"
 ---
 ## What it is

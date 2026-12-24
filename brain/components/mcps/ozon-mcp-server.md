@@ -8,13 +8,13 @@ source_url: https://github.com/eduard256/ozon-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 109
+stars: 111
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-12-14T09:59:44Z"
+pushed_at: "2026-12-21T09:58:10Z"
 ---
 ## What it is
 MCP server for Ozon marketplace that enables AI assistants to search products, get detailed information, prices, and delivery info from Ozon.ru.

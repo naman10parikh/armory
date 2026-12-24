@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 40
 forks: 5
-pushed_at: "2026-09-13T05:03:08Z"
+pushed_at: "2026-12-23T21:44:17Z"
 ---
 ## What it is
 Native macOS markdown preview app with MCP server. Open and render Markdown files in MarkView directly from AI assistants via `npx mcp-server-markview`.

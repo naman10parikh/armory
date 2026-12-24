@@ -8,12 +8,12 @@ source_url: https://github.com/loonghao/pypi-query-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 4
 pushed_at: "2026-11-24T09:41:13Z"
 ---
 ## What it is

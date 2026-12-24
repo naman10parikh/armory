@@ -8,12 +8,12 @@ source_url: https://github.com/1panel-dev/mcp-1panel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 173
+stars: 174
 verified_at: 2026-05-26
 related: []
 tags: [database, devops, mcp]
 forks: 30
-pushed_at: "2026-12-16T03:10:44Z"
+pushed_at: "2026-12-23T06:14:14Z"
 ---
 
 ## What it is

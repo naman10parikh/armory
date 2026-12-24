@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T15:10:19Z"
+pushed_at: "2026-12-24T03:20:50Z"
 ---
 ## What it is
 Enables semantic recommendation for Obsidian vaults, allowing users to find related notes, forgotten knowledge, and missing connections through embedding similarity and wiki-link graph analysis.

@@ -8,12 +8,12 @@ source_url: https://github.com/thecodacus/okf-agent
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 354
+stars: 355
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 85
+forks: 87
 pushed_at: "2026-10-15T22:51:48Z"
 ---
 ## What it is

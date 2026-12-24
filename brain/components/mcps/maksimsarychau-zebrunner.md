@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-17T07:53:15Z"
+pushed_at: "2026-12-19T02:14:01Z"
 ---
 ## What it is
 MCP server `Zebrunner`, catalogued on PulseMCP. Connects Zebrunner Test Case Management with AI assistants for managing test cases, suites, and execution data through natural language

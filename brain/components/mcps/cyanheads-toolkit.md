@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-06T03:34:34Z"
+pushed_at: "2026-12-21T04:43:30Z"
 ---
 ## What it is
 MCP server `Toolkit (System Utilities)`, catalogued on PulseMCP. Provides system utilities and tools for network diagnostics, monitoring, cryptography, and QR code generation.

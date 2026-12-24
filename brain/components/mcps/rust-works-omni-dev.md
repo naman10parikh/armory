@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 2
 forks: 1
-pushed_at: "2026-12-14T00:32:11Z"
+pushed_at: "2026-12-21T00:33:05Z"
 ---
 ## What it is
 MCP server for Atlassian Jira and Confluence with schema-validated Markdown↔ADF conversion. Catches content-model violations at conversion time rather than silently dropping ADF-only nodes like panels, mentions, and layouts.

@@ -8,12 +8,12 @@ source_url: https://github.com/crunchtools/mcp-gemini
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-03T16:41:13Z"
+pushed_at: "2026-12-20T22:03:56Z"
 ---
 ## What it is
 MCP server `Google Gemini by crunchtools`, catalogued on PulseMCP. Integrates Google Gemini AI for text generation, image creation, video generation, web research, and document analysis.

@@ -8,13 +8,13 @@ source_url: https://github.com/Mirix-AI/MIRIX
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3533
+stars: 3537
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 275
+forks: 274
 pushed_at: "2026-12-07T17:28:54Z"
 ---
 ## What it is

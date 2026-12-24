@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 79
 forks: 28
-pushed_at: "2026-03-06T07:29:55Z"
+pushed_at: "2026-12-24T08:33:32Z"
 ---
 ## What it is
 Atlassian Jira Cloud integration. Enables AI systems to interact with Jira projects, issues, comments, and related development information in real time.

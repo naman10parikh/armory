@@ -13,7 +13,7 @@ related: []
 tags: [mcp, cloud-platforms]
 stars: 15
 forks: 13
-pushed_at: "2026-03-06T07:30:06Z"
+pushed_at: "2026-12-24T08:55:05Z"
 ---
 ## What it is
 AWS Single Sign-On (SSO) integration enabling AI systems to securely interact with AWS resources by initiating SSO login, listing accounts/roles, and executing AWS CLI commands using temporary credentials.

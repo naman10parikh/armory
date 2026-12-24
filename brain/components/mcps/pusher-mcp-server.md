@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-02T14:19:00Z"
+pushed_at: "2026-12-24T05:42:16Z"
 ---
 ## What it is
 MCP server `Pusher Channels`, catalogued on PulseMCP. Trigger events and manage realtime messaging on Pusher.

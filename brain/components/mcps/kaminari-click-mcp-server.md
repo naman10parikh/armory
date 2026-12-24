@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-04T12:36:41Z"
+pushed_at: "2026-12-21T08:39:12Z"
 ---
 ## What it is
 Enables querying traffic-quality statistics, managing reports, and downloading IP/UA risk databases via MCP.

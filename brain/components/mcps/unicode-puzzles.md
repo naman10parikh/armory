@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-29T05:21:08Z"
+pushed_at: "2026-12-22T14:30:50Z"
 ---
 ## What it is
 MCP server `Unicode Steganography Puzzles`, catalogued on PulseMCP. Creates and manages steganography puzzles that hide messages within Unicode characters, offering template-based generation with configurable difficulty levels and persistent storage of puzzle metadata.

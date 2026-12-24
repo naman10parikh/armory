@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T20:29:17Z"
+pushed_at: "2026-12-22T22:36:14Z"
 ---
 ## What it is
 Enables YouTube playlist curation including inventory, deduplication, merging, and deletion via MCP tools.

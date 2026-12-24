@@ -12,8 +12,8 @@ stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
-pushed_at: "2026-12-12T22:06:24Z"
+forks: 9
+pushed_at: "2026-12-21T23:54:54Z"
 ---
 ## What it is
 MCP server `BioContext Knowledgebase`, catalogued on PulseMCP. Provides unified access to over 20 biomedical databases and research tools including protein databases (UniProt, AlphaFold), genomics resources (Ensembl, KEGG), literature search (Europe PMC, Google Scholar), clinical data (ClinicalTrials.gov, OpenFDA), and ontologies (Gene Ontology, EFO, ChEBI) for researchers and bioinformatics teams.

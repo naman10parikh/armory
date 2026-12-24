@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T13:37:35Z"
+pushed_at: "2026-12-20T16:12:05Z"
 ---
 ## What it is
 MCP server for sharing and settling travel schedules and expenses, integrating with LLMs and Supabase.

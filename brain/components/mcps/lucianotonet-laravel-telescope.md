@@ -8,12 +8,12 @@ source_url: https://github.com/lucianotonet/laravel-telescope-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 23
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-15T15:18:28Z"
+pushed_at: "2026-12-19T03:38:24Z"
 ---
 ## What it is
 MCP server `Laravel Telescope`, catalogued on PulseMCP. Extends Laravel Telescope by exposing application telemetry data for natural language querying of logs, slow queries, HTTP requests, exceptions, and jobs directly within your coding environment.

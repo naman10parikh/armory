@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, general-purpose-implementations]
 forks: 39
-pushed_at: "2026-12-17T09:25:16Z"
+pushed_at: "2026-12-22T07:27:55Z"
 ---
 ## What it is
 Go implementation for A2A (Agent2Agent) protocol

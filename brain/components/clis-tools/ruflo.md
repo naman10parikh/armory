@@ -11,10 +11,10 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 84555
+stars: 85105
 mentions: 3
-forks: 9946
-pushed_at: "2026-12-17T07:27:20Z"
+forks: 9994
+pushed_at: "2026-12-24T07:24:19Z"
 ---
 ## What it is
 An orchestration platform for deploying and coordinating multi-agent swarms, with self-learning, vector-based layered memory, systematic planning and security guardrails.

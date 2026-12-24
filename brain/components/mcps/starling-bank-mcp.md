@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-16T23:34:07Z"
+pushed_at: "2026-12-23T16:21:46Z"
 ---
 ## What it is
 MCP server for Starling Bank API integration, enabling AI agents to manage accounts, view transactions, and send payments via natural language.

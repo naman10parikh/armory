@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-02-10T01:42:33Z"
+pushed_at: "2026-12-23T15:24:44Z"
 ---
 ## What it is
 MCP server `Bing Webmaster Tools`, catalogued on PulseMCP. Integrates with Bing Webmaster Tools API to provide website management and SEO analytics through over 40 specialized tools for site management, traffic analysis, crawling diagnostics, URL submission, sitemap management, keyword research, and link analysis.

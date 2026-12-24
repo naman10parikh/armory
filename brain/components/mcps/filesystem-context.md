@@ -12,8 +12,8 @@ stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
-pushed_at: "2026-12-15T06:10:37Z"
+forks: 9
+pushed_at: "2026-12-22T06:10:49Z"
 ---
 ## What it is
 MCP server `Filesystem Context`, catalogued on PulseMCP. Secure, read-only filesystem exploration and analysis

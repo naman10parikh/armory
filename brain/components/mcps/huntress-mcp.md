@@ -8,13 +8,13 @@ source_url: https://github.com/wyre-technology/huntress-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-17T01:43:23Z"
+pushed_at: "2026-12-23T02:54:55Z"
 ---
 ## What it is
 An MCP server for Huntress managed security platform, enabling management of agents, incidents, reports, and threat detections through Huntress's API.

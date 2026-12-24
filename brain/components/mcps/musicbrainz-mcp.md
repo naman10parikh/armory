@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/musicbrainz-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T23:16:26Z"
+pushed_at: "2026-12-23T13:23:54Z"
 ---
 ## What it is
 An MCP server that provides live access to MusicBrainz metadata and Cover Art Archive images, with optional OAuth-based submission of tags, ratings, and collection edits.

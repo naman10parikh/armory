@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-13T21:41:34Z"
+pushed_at: "2026-12-23T05:53:32Z"
 ---
 ## What it is
 MCP server `Binance.US`, catalogued on PulseMCP. Integrates with Binance.US cryptocurrency exchange API to enable spot trading, wallet management, market data analysis, staking operations, and institutional services with support for all order types, real-time WebSocket streams, and US regulatory compliance features.

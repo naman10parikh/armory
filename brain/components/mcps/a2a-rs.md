@@ -8,13 +8,13 @@ source_url: https://github.com/EmilLindfors/a2a-rs
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 92
+stars: 94
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, libraries]
 forks: 17
-pushed_at: "2026-12-14T16:48:13Z"
+pushed_at: "2026-12-23T09:18:24Z"
 ---
 ## What it is
 A2A Protocol implementation for Rust

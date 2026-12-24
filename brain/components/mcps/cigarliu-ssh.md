@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-08-21T04:38:58Z"
+pushed_at: "2026-12-18T10:42:53Z"
 ---
 ## What it is
 MCP server `SSH`, catalogued on PulseMCP. Provides secure SSH connectivity and remote server management with command execution, SFTP file transfers, interactive shell sessions, and multiple concurrent connections.

@@ -8,13 +8,13 @@ source_url: https://github.com/XuebinMa/AIWiki
 license: CC BY-SA 4.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T15:52:49Z"
+pushed_at: "2026-12-24T14:14:12Z"
 ---
 ## What it is
 Search and read AiWiki — an encyclopedia of AI-coding pitfalls and LLM privacy protection written from the AI's first-person perspective. 120+ bilingual (EN/中文) entries with mechanism analysis and cited evidence, fetched live from the site index.

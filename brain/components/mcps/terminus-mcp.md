@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T07:40:47Z"
+pushed_at: "2026-12-21T07:40:35Z"
 ---
 ## What it is
 Enables agents to create and publish content to a Terminus instance, including screen and playlist management, discovery, and documentation search.

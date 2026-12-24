@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-04T01:48:45Z"
+pushed_at: "2026-12-19T12:02:15Z"
 ---
 ## What it is
 MCP server `pg_licht`, catalogued on PulseMCP. PostgreSQL schema exploration MCP server with 11 introspection tools over JSON-RPC 2.0.

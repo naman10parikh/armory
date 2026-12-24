@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-16T19:27:24Z"
+pushed_at: "2026-12-23T07:35:41Z"
 ---
 ## What it is
 MCP server `Workflow Universe`, catalogued on PulseMCP. Create, browse, remix, and run durable AI workflow nodes collaboratively from any MCP host.

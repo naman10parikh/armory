@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
 stars: 187
-forks: 31
-pushed_at: "2026-12-17T03:30:38Z"
+forks: 30
+pushed_at: "2026-12-19T11:41:04Z"
 ---
 ## What it is
 Turn a web service into an MCP server in one click without making any code changes.

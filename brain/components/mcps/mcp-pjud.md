@@ -8,13 +8,13 @@ source_url: https://github.com/notluquis/mcp-pjud-cl
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-17T11:41:32Z"
+forks: 2
+pushed_at: "2026-12-24T14:42:22Z"
 ---
 ## What it is
 Unofficial read-only MCP server for querying public civil court cases from the Chilean Judicial Branch, providing case data and notary actions with real diligence dates.

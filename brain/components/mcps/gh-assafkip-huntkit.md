@@ -8,12 +8,12 @@ source_url: https://github.com/assafkip/huntkit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 81
+stars: 84
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-11-02T20:11:48Z"
+pushed_at: "2026-12-24T11:37:43Z"
 ---
 ## What it is
 MCP server `Huntkit`, catalogued on PulseMCP. OSINT investigation toolkit providing two MCP servers for infrastructure reconnaissance and threat intelligence lookups, covering WHOIS, DNS, Wayback, VirusTotal, URLhaus, ThreatFox, and certificate transparency.

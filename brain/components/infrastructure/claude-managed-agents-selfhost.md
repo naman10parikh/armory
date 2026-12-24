@@ -9,13 +9,13 @@ source_url: https://github.com/anthropics/anthropic-sdk-python
 license: MIT
 cli_compat: [claude]
 maturity: beta
-stars: 4178
+stars: 4217
 eval_score: null
 verified_at: 2026-05-26
 related: [e2b-sandbox, microsandbox, mcp-tunnels-cloudflared]
 tags: [managed-agents, hosted-control, enterprise, self-hosted-execution, runtime]
-forks: 961
-pushed_at: "2026-12-16T16:42:16Z"
+forks: 978
+pushed_at: "2026-12-22T18:33:10Z"
 ---
 
 ## What it is

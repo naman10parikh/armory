@@ -8,11 +8,11 @@ source_url: https://github.com/anaisbetts/mcp-youtube
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 555
+stars: 554
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 67
+forks: 66
 pushed_at: "2026-08-16T10:30:36Z"
 ---
 ## What it is

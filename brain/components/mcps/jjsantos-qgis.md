@@ -8,11 +8,11 @@ source_url: https://github.com/jjsantos01/qgis_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1187
+stars: 1196
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 193
+forks: 195
 pushed_at: "2025-10-01T01:23:25Z"
 ---
 ## What it is

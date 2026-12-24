@@ -13,7 +13,7 @@ related: []
 tags: [mcp, search-data-extraction]
 stars: 16
 forks: 3
-pushed_at: "2026-09-09T20:39:06Z"
+pushed_at: "2026-12-21T23:13:36Z"
 ---
 ## What it is
 Local-first web scraping, search, and crawling. Static pages extracted locally via trafilatura; optional Firecrawl fallback only when JS rendering is needed. Four tools: scrape, search (DuckDuckGo), map, crawl.

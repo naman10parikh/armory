@@ -8,14 +8,14 @@ source_url: https://github.com/collinear-ai/yc-bench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 141
+stars: 142
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 18
-pushed_at: "2026-12-14T22:26:17Z"
+forks: 19
+pushed_at: "2026-12-22T23:25:16Z"
 ---
 ## What it is
 Your Company Bench: Long-horizon coherence benchmark in simulated time to test AI agent abilities to manage resources and maximize returns as a tech startup founder

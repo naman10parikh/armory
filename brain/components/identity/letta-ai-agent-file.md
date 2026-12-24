@@ -8,14 +8,14 @@ source_url: https://github.com/letta-ai/agent-file
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1221
+stars: 1223
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
 forks: 120
-pushed_at: "2026-10-13T20:50:33Z"
+pushed_at: "2026-12-23T03:22:06Z"
 ---
 ## What it is
 Use when you need to save, share, version or move a whole agent — its persona, memory and behaviour — as one portable file.

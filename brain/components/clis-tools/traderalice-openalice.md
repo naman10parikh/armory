@@ -8,14 +8,14 @@ source_url: https://github.com/TraderAlice/OpenAlice
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7551
+stars: 7596
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1183
-pushed_at: "2026-12-15T08:22:56Z"
+forks: 1189
+pushed_at: "2026-12-21T09:36:57Z"
 ---
 ## What it is
 Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit.

@@ -15,7 +15,7 @@ related: []
 tags: [glama, mcp]
 mentions: null
 forks: 0
-pushed_at: "2026-09-08T20:56:55Z"
+pushed_at: "2026-12-21T06:09:23Z"
 ---
 ## What it is
 Hierarchical markdown-based memory system for AI agents. Enables efficient context management by loading only relevant rooms (directories) instead of full memory.

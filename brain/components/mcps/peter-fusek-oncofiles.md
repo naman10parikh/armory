@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-17T14:02:25Z"
+pushed_at: "2026-12-23T21:13:20Z"
 ---
 ## What it is
 MCP server `OncoFiles`, catalogued on PulseMCP. Medical document management for cancer patients integrating Google Drive, Gmail, and Calendar.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-12-17T09:33:32Z"
+pushed_at: "2026-12-24T14:43:55Z"
 ---
 ## What it is
 MCP server `Keboola`, catalogued on PulseMCP. An open-source bridge between your Keboola project and modern AI tools. It turns Keboola features - like storage access, SQL transformations, and job triggers - into callable tools for Claude, Cursor, CrewAI, LangChain, Amazon Q, and more.

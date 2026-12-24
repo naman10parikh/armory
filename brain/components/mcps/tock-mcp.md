@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/tock-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-12T21:55:26Z"
+pushed_at: "2026-12-23T16:19:15Z"
 ---
 ## What it is
 Enables restaurant discovery and availability checking on Tock via Claude, allowing users to list cities, search restaurants, and get venue details and bookable experiences.
