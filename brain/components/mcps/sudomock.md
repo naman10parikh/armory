@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-15T14:29:10Z"
+pushed_at: "2026-12-23T12:43:17Z"
 ---
 ## What it is
 MCP server `SudoMock`, catalogued on PulseMCP. Generates photorealistic product mockups from PSD templates via the SudoMock API.

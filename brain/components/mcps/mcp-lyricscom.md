@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T03:54:19Z"
+pushed_at: "2026-12-21T04:54:17Z"
 ---
 ## What it is
 MCP server for lyrics.com that enables searching songs by lyrics or title and retrieving full lyrics, with no API key required.

@@ -8,12 +8,12 @@ source_url: https://github.com/ndesv21/socialclaw
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 116
+stars: 119
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 32
+forks: 34
 pushed_at: "2026-10-12T14:41:21Z"
 ---
 ## What it is

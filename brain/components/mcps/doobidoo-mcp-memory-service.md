@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 2216
-forks: 455
-pushed_at: "2026-12-18T12:21:53Z"
+stars: 2236
+forks: 473
+pushed_at: "2026-12-25T06:44:57Z"
 ---
 ## What it is
 Universal memory service providing semantic search, persistent storage, and autonomous memory consolidation

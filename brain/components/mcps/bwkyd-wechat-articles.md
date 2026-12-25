@@ -8,11 +8,11 @@ source_url: https://github.com/bwkyd/wexin-read-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 471
+stars: 469
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 58
+forks: 57
 pushed_at: "2026-04-19T08:05:54Z"
 ---
 ## What it is

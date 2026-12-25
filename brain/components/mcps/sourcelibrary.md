@@ -12,8 +12,8 @@ stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-12-16T20:46:39Z"
+forks: 7
+pushed_at: "2026-12-23T03:34:01Z"
 ---
 ## What it is
 MCP server `Source Library`, catalogued on PulseMCP. Search thousands of rare pre-modern texts translated to English across philosophy, religion, and science.

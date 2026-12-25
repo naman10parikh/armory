@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:06Z"
+pushed_at: "2026-12-24T02:35:39Z"
 ---
 ## What it is
 MCP server `Quiz Generator AI`, catalogued on PulseMCP. Python MCP server for quiz generation and educational assessment tools.

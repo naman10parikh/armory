@@ -8,13 +8,13 @@ source_url: https://github.com/jurimaxam-dotcom/chemdraw-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 36
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-12-17T23:03:45Z"
+forks: 10
+pushed_at: "2026-12-23T08:34:31Z"
 ---
 ## What it is
 Enables generation of chemical structures, reactions, spectra, titration curves, 3D models, and more from natural language or SMILES, using RDKit for offline rendering and supporting formats like PNG, SVG, CDXML, and Anki decks.

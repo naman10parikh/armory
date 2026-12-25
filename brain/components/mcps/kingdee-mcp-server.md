@@ -8,13 +8,13 @@ source_url: https://github.com/WaHaiLong/KingdeeMCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 169
+stars: 174
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 49
-pushed_at: "2026-11-18T09:25:55Z"
+pushed_at: "2026-12-25T02:40:23Z"
 ---
 ## What it is
 Enables AI assistants to operate Kingdee Cloud Star ERP via natural language, including querying, creating, submitting, auditing, and deleting business documents.

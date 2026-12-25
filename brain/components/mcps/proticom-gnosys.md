@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-17T00:01:54Z"
+pushed_at: "2026-12-23T07:05:46Z"
 ---
 ## What it is
 MCP server `Gnosys`, catalogued on PulseMCP. Agent-first persistent memory and knowledge management using SQLite with Markdown safety net, dream consolidation, hybrid search, and Obsidian vault export.

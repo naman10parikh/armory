@@ -8,13 +8,13 @@ source_url: https://github.com/matrodrigs/shotcut-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 38
+stars: 41
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-12-14T11:30:19Z"
+pushed_at: "2026-12-22T13:28:48Z"
 ---
 ## What it is
 Enables AI clients to create, edit, validate, preview, and render Shotcut projects (saved as MLT XML) without operating the GUI, using structured timeline editing tools and local safety mechanisms.

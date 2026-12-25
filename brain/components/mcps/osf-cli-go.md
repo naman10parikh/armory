@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T00:30:21Z"
+pushed_at: "2026-12-21T04:43:42Z"
 ---
 ## What it is
 Read-only MCP tools for authenticated Open Science Framework projects, components, files, and contributors.

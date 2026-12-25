@@ -1,0 +1,7 @@
+{
+  "name": "grassy-inc-golfkit",
+  "description": "GolfKit by Grassy: golf API and MCP server for AI agents. Course data, GPS yardages, hole maps, 3D greens, handicaps, swing analysis. Pay per call.",
+  "source_repo": "Grassy-Inc/golfkit",
+  "source_url": "https://github.com/Grassy-Inc/golfkit",
+  "install": "# git clone --depth 1 https://github.com/Grassy-Inc/golfkit\n# See source for mcpServers config block"
+}

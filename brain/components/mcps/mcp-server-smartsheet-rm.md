@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T14:42:33Z"
+pushed_at: "2026-12-22T18:56:22Z"
 ---
 ## What it is
 MCP server for Smartsheet Resource Management (10,000ft API). It enables AI agents to orchestrate time tracking, resource scheduling, projects, leaves, expenses, and custom fields.

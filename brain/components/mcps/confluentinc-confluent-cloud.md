@@ -8,11 +8,11 @@ source_url: https://github.com/confluentinc/mcp-confluent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 172
+stars: 173
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 64
+forks: 65
 pushed_at: "2026-12-15T20:58:08Z"
 ---
 ## What it is

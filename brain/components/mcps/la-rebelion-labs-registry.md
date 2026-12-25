@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 1038
 pushed_at: "2026-10-31T20:57:49Z"
-mentions: 3
+mentions: 4
 eval_score: 1
 ---
 ## What it is

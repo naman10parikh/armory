@@ -8,13 +8,13 @@ source_url: https://github.com/djwmarcx/better-mealie-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 22
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-18T07:44:35Z"
+pushed_at: "2026-12-21T07:44:39Z"
 ---
 ## What it is
 Provides complete access to Mealie's API for managing recipes, meal plans, shopping lists, households, and more via natural language from AI assistants.

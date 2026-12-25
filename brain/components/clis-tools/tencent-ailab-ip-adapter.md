@@ -8,13 +8,13 @@ source_url: https://github.com/tencent-ailab/IP-Adapter
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6737
+stars: 6738
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 434
+forks: 436
 pushed_at: "2024-06-28T02:47:03Z"
 ---
 ## What it is

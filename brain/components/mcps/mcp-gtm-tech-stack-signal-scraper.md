@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T20:04:15Z"
+pushed_at: "2026-12-22T20:04:15Z"
 ---
 ## What it is
 Detects a company's technology stack from its public web presence. Returns structured tech signals for sales targeting and competitive analysis.

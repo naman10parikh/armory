@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-18T02:51:16Z"
+pushed_at: "2026-12-24T17:43:50Z"
 ---
 ## What it is
 MCP server `QuantOracle`, catalogued on PulseMCP. Calculate options pricing, derivatives metrics, and risk management analytics.

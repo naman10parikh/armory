@@ -8,7 +8,7 @@ source_url: https://github.com/unicity-aos/capsule-identity
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7876
+stars: 7874
 eval_score: null
 mentions: null
 verified_at: 2026-09-07

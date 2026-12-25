@@ -8,12 +8,12 @@ source_url: https://github.com/elastic/mcp-server-elasticsearch
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 751
+stars: 752
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 166
-pushed_at: "2026-12-18T11:47:47Z"
+forks: 165
+pushed_at: "2026-12-23T15:48:06Z"
 ---
 ## What it is
 MCP server `Elasticsearch`, catalogued on PulseMCP. Enables natural language interaction with Elasticsearch clusters for listing indices, inspecting field mappings, and executing Query DSL searches with automatic text highlighting

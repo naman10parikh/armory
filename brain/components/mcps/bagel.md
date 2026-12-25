@@ -8,13 +8,13 @@ source_url: https://github.com/Extelligence-ai/bagel
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 413
+stars: 415
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 34
-pushed_at: "2026-12-17T19:06:53Z"
+pushed_at: "2026-12-22T22:58:46Z"
 ---
 ## What it is
 MCP server for chatting with physical-world data from robotics, drones, automotive, and IoT sources using natural language. It generates auditable SQL queries over Apache Arrow/DuckDB to let you analyze, summarize, and build data pipelines.

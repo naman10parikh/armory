@@ -1,0 +1,14 @@
+---
+name: anil-matcha-open-dots
+type: memory
+source_repo: Anil-matcha/open-dots
+source_url: https://github.com/Anil-matcha/open-dots
+license: unknown
+---
+# anil-matcha-open-dots
+
+Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.
+
+**Source:** https://github.com/Anil-matcha/open-dots
+
+> Generated from the Armory catalog. Full metadata lives in `brain/components/memory/anil-matcha-open-dots.md`.

@@ -13,9 +13,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [hook]
-stars: 46
+stars: 47
 forks: 2
-pushed_at: "2026-12-15T14:14:54Z"
+pushed_at: "2026-12-22T14:15:05Z"
 ---
 ## What it is
 A community hook, catalogued in awesome-claude-code. Prompt injection scanner for Claude Code hooks. Scans tool inputs and outputs for injection attacks, secrets, and data exfiltration attempts. In early development when it was listed.

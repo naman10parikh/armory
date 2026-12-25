@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-26T08:52:40Z"
+pushed_at: "2026-12-24T14:02:55Z"
 ---
 ## What it is
 MCP server `Scalekit`, catalogued on PulseMCP. Provides tools for managing Scalekit environments, organizations, users, connections, and workspace operations. Built for developers who want to connect their AI tools to Scalekit context and capabilities based on simple natural language queries.

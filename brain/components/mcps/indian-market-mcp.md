@@ -8,12 +8,12 @@ source_url: https://github.com/afthabvp/indian-market-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 3
 pushed_at: "2026-06-08T17:45:52Z"
 ---
 ## What it is

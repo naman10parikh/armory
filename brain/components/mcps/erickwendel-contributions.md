@@ -8,11 +8,11 @@ source_url: https://github.com/erickwendel/erickwendel-contributions-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 417
+stars: 424
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 30
+forks: 31
 pushed_at: "2026-01-08T00:41:38Z"
 ---
 ## What it is

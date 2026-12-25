@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 26
-pushed_at: "2026-11-23T13:53:29Z"
+pushed_at: "2026-12-24T14:14:30Z"
 ---
 ## What it is
 MCP server `Scrapling Fetch`, catalogued on PulseMCP. Enables AI to access text content from websites protected by bot detection mechanisms through three protection levels (basic, stealth, max-stealth), retrieving complete pages or specific content patterns without manual copying.

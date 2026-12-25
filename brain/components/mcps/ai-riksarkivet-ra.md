@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-16T23:31:18Z"
+pushed_at: "2026-12-23T16:37:01Z"
 ---
 ## What it is
 MCP server `Riksarkivet`, catalogued on PulseMCP. Integrates with the Swedish National Archives (Riksarkivet) data platform to search transcribed historical documents, retrieve full page contexts with ALTO XML parsing, explore IIIF collections, and access OAI-PMH metadata records for document discovery and historical research.

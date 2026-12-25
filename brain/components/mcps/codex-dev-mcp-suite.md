@@ -8,13 +8,13 @@ source_url: https://github.com/verrysimatupang99/codex-dev-mcp-suite
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 96
+stars: 97
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T17:34:28Z"
+pushed_at: "2026-12-24T21:17:14Z"
 ---
 ## What it is
 A set of four local MCP servers that help solo developers maintain context across sessions by providing searchable memory, session journals, file checkpoints, and project overviews. All servers run locally with minimal dependencies and work with any MCP-capable client.

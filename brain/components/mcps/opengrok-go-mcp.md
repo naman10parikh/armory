@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-16T23:44:30Z"
+pushed_at: "2026-12-24T22:57:41Z"
 ---
 ## What it is
 Source-code intelligence for agents, powered by OpenGrok and Go.

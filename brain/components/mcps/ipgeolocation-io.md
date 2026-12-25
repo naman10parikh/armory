@@ -12,8 +12,8 @@ stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-12-04T13:53:48Z"
+forks: 7
+pushed_at: "2026-12-23T17:40:18Z"
 ---
 ## What it is
 MCP server `IPGeolocation.io`, catalogued on PulseMCP. IP geolocation, security intelligence, ASN lookups, timezone conversions, astronomy data, and user-agent parsing.

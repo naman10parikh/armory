@@ -8,12 +8,12 @@ source_url: https://github.com/devladpopov/windows-admin-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-05-18T11:33:06Z"
 ---
 ## What it is

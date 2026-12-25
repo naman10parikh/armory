@@ -8,12 +8,12 @@ source_url: https://github.com/jschuller/mcp-server-servicenow
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 32
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-12-18T03:48:21Z"
+pushed_at: "2026-12-24T23:36:05Z"
 ---
 ## What it is
 MCP server `ServiceNow`, catalogued on PulseMCP. ServiceNow integration with 18 tools for incidents, CMDB, and update sets with OAuth 2.1 support.

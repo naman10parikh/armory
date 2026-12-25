@@ -13,7 +13,7 @@ related: []
 tags: [mcp, legal]
 stars: 25
 forks: 5
-pushed_at: "2026-12-17T14:23:21Z"
+pushed_at: "2026-12-24T12:49:08Z"
 ---
 ## What it is
 Access Austrian federal laws, state laws, court decisions, and legal documents via the RIS (Rechtsinformationssystem) API with 12 specialized tools.

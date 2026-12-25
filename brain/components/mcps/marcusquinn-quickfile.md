@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-18T05:28:19Z"
+pushed_at: "2026-12-25T05:26:10Z"
 ---
 ## What it is
 MCP server `QuickFile`, catalogued on PulseMCP. Integrates with QuickFile UK accounting software to manage clients, invoices, estimates, suppliers, bank accounts, transactions, and generate comprehensive financial reports including P&L statements, balance sheets, VAT obligations, and ageing reports for complete UK business accounting automation.

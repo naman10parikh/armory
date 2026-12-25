@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-12-15T13:16:06Z"
+pushed_at: "2026-12-21T21:33:51Z"
 ---
 ## What it is
 MCP server `Frankfurter`, catalogued on PulseMCP. Integrates with the Frankfurter API to provide real-time currency exchange rates, historical rate data, and currency conversion capabilities for financial applications and currency analysis workflows.

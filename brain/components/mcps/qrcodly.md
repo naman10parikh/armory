@@ -8,12 +8,12 @@ source_url: https://github.com/flob95/qrcodly
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-18T10:46:35Z"
+pushed_at: "2026-12-24T11:51:45Z"
 ---
 ## What it is
 MCP server `QRcodly`, catalogued on PulseMCP. Creates, manages, and shares QR codes and short URLs via a hosted API.

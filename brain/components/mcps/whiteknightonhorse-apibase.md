@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 10
 forks: 5
-pushed_at: "2026-12-18T10:30:44Z"
+pushed_at: "2026-12-25T07:31:01Z"
 ---
 ## What it is
 Unified API hub for AI agents with 56+ tools across travel (Amadeus, Sabre), prediction markets (Polymarket), crypto, and weather. Pay-per-call via x402 micropayments in USDC.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-17T00:02:40Z"
+pushed_at: "2026-12-24T00:38:17Z"
 ---
 ## What it is
 MCP server `SocialNeuron`, catalogued on PulseMCP. Social media management suite with 52 tools for content creation, distribution, analysis, and optimization.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-09T19:29:27Z"
+pushed_at: "2026-12-23T07:38:04Z"
 ---
 ## What it is
 Transform AI-generated text into natural, human-sounding content that successfully bypasses AI detectors.

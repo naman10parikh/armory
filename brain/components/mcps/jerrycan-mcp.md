@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-30T21:19:40Z"
+forks: 1
+pushed_at: "2026-12-22T22:56:23Z"
 ---
 ## What it is
 The AI-native Rust backend framework + generation platform. Help agents design, generate, verify and package complete backends.

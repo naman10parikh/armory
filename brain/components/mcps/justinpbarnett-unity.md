@@ -8,12 +8,12 @@ source_url: https://github.com/coplaydev/unity-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 16794
+stars: 16963
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1708
-pushed_at: "2026-12-15T00:16:49Z"
+forks: 1729
+pushed_at: "2026-12-24T07:07:39Z"
 ---
 ## What it is
 MCP server `Unity`, catalogued on PulseMCP. Allow MCP clients to perform Unity Editor actions.

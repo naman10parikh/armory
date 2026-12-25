@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T23:50:46Z"
+pushed_at: "2026-12-21T02:29:28Z"
 ---
 ## What it is
 基于MCP协议的嵌入式板卡远程管理工具，提供串口、SSH和本地PowerShell的交互能力，支持会话管理、一键登录等功能。

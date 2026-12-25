@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-17T19:34:15Z"
+pushed_at: "2026-12-25T07:05:46Z"
 ---
 ## What it is
 MCP server `e-Arveldaja`, catalogued on PulseMCP. Interfaces with Estonian RIK e-Financials accounting API.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-04-07T11:40:56Z"
+pushed_at: "2026-12-23T11:16:11Z"
 ---
 ## What it is
 Enables AI assistants to manage Juejin articles directly via natural language, including publishing, drafting, and content management.

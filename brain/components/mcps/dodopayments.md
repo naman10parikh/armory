@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-12-18T13:05:44Z"
+pushed_at: "2026-12-24T11:33:57Z"
 ---
 ## What it is
 MCP server `Dodo Payments`, catalogued on PulseMCP. Provides a bridge to the Dodo Payments API for processing payments, managing subscriptions, and handling licensing through over 40 specialized tools for customer and product management.

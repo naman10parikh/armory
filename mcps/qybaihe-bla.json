@@ -1,0 +1,7 @@
+{
+  "name": "qybaihe-bla",
+  "description": "🛡️ BLA (bla-agents / Blind LLM Agents) — Open-source Blue Defense MCP server & CLI protecting JS/TS, Electron ASAR, WASM, Python, Native Binaries, SQLite, GGUF/Safetensors & Android DEX against AI reverse-engineering agents (REA).",
+  "source_repo": "qybaihe/bla",
+  "source_url": "https://github.com/qybaihe/bla",
+  "install": "# git clone --depth 1 https://github.com/qybaihe/bla\n# See source for mcpServers config block"
+}

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-10T13:59:21Z"
+pushed_at: "2026-12-19T18:42:23Z"
 ---
 ## What it is
 Enables LLM agents to query current time, DST schedules, timezone conversions, working hour overlaps, and meeting time suggestions across locations via the production findtime.io Time API, including natural-language time questions and location resolution.

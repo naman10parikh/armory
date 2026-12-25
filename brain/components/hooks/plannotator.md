@@ -13,9 +13,10 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [hook]
-stars: 17563
-forks: 1420
-pushed_at: "2026-12-18T13:27:44Z"
+stars: 17777
+forks: 1336
+pushed_at: "2026-12-25T07:33:14Z"
+mentions: 1
 ---
 ## What it is
 A community hook, catalogued in awesome-claude-code. Interactive plan review UI that intercepts ExitPlanMode via hooks, letting users visually annotate plans with comments, deletions, and replacements before approving or denying with detailed feedback.

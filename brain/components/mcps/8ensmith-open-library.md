@@ -12,8 +12,8 @@ stars: 105
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
-pushed_at: "2026-12-10T00:32:26Z"
+forks: 29
+pushed_at: "2026-12-23T18:50:42Z"
 ---
 ## What it is
 MCP server `Open Library`, catalogued on PulseMCP. Search and retrieve book and author information from the Internet Archive's Open Library

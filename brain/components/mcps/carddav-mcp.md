@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T08:47:24Z"
+pushed_at: "2026-12-24T06:13:21Z"
 ---
 ## What it is
 A CardDAV MCP server that exposes contacts and address books as tools for AI assistants.

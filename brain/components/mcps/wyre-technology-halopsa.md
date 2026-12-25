@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-17T18:35:06Z"
+pushed_at: "2026-12-23T02:53:25Z"
 ---
 ## What it is
 MCP server `HaloPSA`, catalogued on PulseMCP. Connects AI assistants to HaloPSA for managing tickets, clients, assets, agents, and invoices.

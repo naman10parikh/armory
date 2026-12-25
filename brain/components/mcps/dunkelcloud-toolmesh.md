@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-15T22:51:33Z"
+pushed_at: "2026-12-24T18:53:16Z"
 ---
 ## What it is
 MCP server `ToolMesh`, catalogued on PulseMCP. Self-hosted MCP gateway with authorization, credential injection, audit logging, and output policies.

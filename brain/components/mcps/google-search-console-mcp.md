@@ -8,12 +8,12 @@ source_url: https://github.com/AKzar1el/mcp-gsc
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 4
 pushed_at: "2026-12-15T18:13:48Z"
 ---
 ## What it is

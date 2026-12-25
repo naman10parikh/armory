@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-03-27T23:06:27Z"
+pushed_at: "2026-12-22T21:29:18Z"
 ---
 ## What it is
 Manages QNAP Virtualization Station (VMs, snapshots, disks, ISOs) via the QVS REST API, enabling VM lifecycle operations and resource monitoring through natural language.

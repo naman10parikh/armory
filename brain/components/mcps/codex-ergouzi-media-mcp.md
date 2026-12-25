@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-27T18:54:36Z"
+pushed_at: "2026-12-22T18:53:32Z"
 ---
 ## What it is
 This MCP server enables Codex to generate images and videos using Ergouzi's self-developed media generation models.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T16:31:05Z"
+pushed_at: "2026-12-20T22:37:03Z"
 ---
 ## What it is
 Enables lens selection, field of view calculation, Shopify product truth verification, and cart handling for Commonlands precision optics.

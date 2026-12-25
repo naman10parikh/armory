@@ -8,11 +8,11 @@ source_url: https://github.com/steipete/claude-code-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1315
+stars: 1317
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 171
+forks: 170
 pushed_at: "2026-05-15T08:26:29Z"
 ---
 ## What it is

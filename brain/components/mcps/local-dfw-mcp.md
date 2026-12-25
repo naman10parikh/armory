@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-19T02:16:53Z"
+pushed_at: "2026-12-23T01:53:04Z"
 ---
 ## What it is
 Enables AI assistants to answer DFW civic and property questions using official data sources without API keys.

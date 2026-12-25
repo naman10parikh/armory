@@ -8,12 +8,12 @@ source_url: https://github.com/ZSeven-W/dsh-crew
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 228
+stars: 232
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 23
+forks: 25
 pushed_at: "2026-11-10T15:45:03Z"
 ---
 ## What it is

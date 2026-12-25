@@ -8,12 +8,12 @@ source_url: https://github.com/chrisryugj/kordoc
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3357
+stars: 3402
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 587
-pushed_at: "2026-12-18T13:11:58Z"
+forks: 596
+pushed_at: "2026-12-25T06:39:02Z"
 ---
 ## What it is
 MCP server `KorDoc`, catalogued on PulseMCP. Parses Korean government and legal documents with structured data extraction and metadata analysis.

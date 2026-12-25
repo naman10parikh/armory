@@ -8,11 +8,11 @@ source_url: https://github.com/aminforou/mcp-gsc
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2435
+stars: 2493
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 314
+forks: 317
 pushed_at: "2026-12-09T17:04:21Z"
 ---
 ## What it is

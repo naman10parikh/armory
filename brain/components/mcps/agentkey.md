@@ -8,12 +8,12 @@ source_url: https://github.com/chainbase-labs/Agentkey
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 687
+stars: 695
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 79
+forks: 81
 pushed_at: "2026-12-11T07:29:47Z"
 ---
 ## What it is

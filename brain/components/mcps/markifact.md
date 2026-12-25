@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 8
 pushed_at: "2026-10-30T06:48:41Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Markifact`, catalogued on PulseMCP. Marketing artifact creation service with AI-powered campaign and content generation tools.

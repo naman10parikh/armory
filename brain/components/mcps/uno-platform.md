@@ -8,12 +8,12 @@ source_url: https://github.com/unoplatform/uno
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10143
+stars: 10145
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 951
-pushed_at: "2026-12-18T13:10:04Z"
+forks: 955
+pushed_at: "2026-12-24T22:24:30Z"
 ---
 ## What it is
 MCP server `Uno Platform`, catalogued on PulseMCP. Cross-platform .NET development framework documentation and prompts

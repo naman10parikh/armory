@@ -8,13 +8,13 @@ source_url: https://github.com/LiveCodeBench/LiveCodeBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 983
+stars: 985
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 212
+forks: 213
 pushed_at: "2025-07-16T00:58:38Z"
 ---
 ## What it is

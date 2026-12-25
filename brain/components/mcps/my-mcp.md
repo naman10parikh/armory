@@ -8,13 +8,13 @@ source_url: https://github.com/jordanburke/microsoft-todo-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 123
+stars: 124
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 41
-pushed_at: "2026-12-14T15:29:02Z"
+forks: 42
+pushed_at: "2026-12-21T15:05:11Z"
 ---
 ## What it is
 TO DO microsoft

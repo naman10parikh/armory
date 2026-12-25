@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-11T03:28:11Z"
+pushed_at: "2026-12-23T20:17:32Z"
 ---
 ## What it is
 MCP server for Ableton Live that exposes the Live Object Model to LLMs, enabling natural language control of music production.

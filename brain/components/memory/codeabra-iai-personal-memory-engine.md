@@ -8,14 +8,14 @@ source_url: https://github.com/CodeAbra/iai-personal-memory-engine
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 936
+stars: 935
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 111
-pushed_at: "2026-12-10T11:24:47Z"
+forks: 110
+pushed_at: "2026-12-23T00:25:17Z"
 ---
 ## What it is
 Use when the agent should remember not just facts but how you like to work, locally and for free.

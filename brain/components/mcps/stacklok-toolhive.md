@@ -1,0 +1,30 @@
+---
+name: stacklok-toolhive
+type: mcps
+description: >
+  ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.
+source_repo: stacklok/toolhive
+source_url: https://github.com/stacklok/toolhive
+license: unknown
+cli_compat: [claude, codex, cursor, gemini, opencode]
+maturity: experimental
+stars: 2410
+eval_score: null
+mentions: 1
+verified_at: 2026-12-25
+related: []
+tags: [sentinel-feed, mcps]
+forks: 381
+pushed_at: "2026-12-24T23:14:17Z"
+---
+## What it is
+ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.
+
+## When to use it
+See the source: https://github.com/stacklok/toolhive
+
+## How to install / invoke
+See the source README: https://github.com/stacklok/toolhive
+
+## Notes
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

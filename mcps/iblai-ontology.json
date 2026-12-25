@@ -1,0 +1,7 @@
+{
+  "name": "iblai-ontology",
+  "description": "On-premise knowledge layer that makes an organization's existing systems (PeopleSoft, Snowflake, Canvas, Salesforce, …) queryable by AI agents over MCP — no data extraction, your data stays in your network.",
+  "source_repo": "iblai/ontology",
+  "source_url": "https://github.com/iblai/ontology",
+  "install": "# git clone --depth 1 https://github.com/iblai/ontology\n# See source for mcpServers config block"
+}

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-12-18T13:31:06Z"
+pushed_at: "2026-12-18T14:51:31Z"
 ---
 ## What it is
 MCP server `SlideSpeak`, catalogued on PulseMCP. Generate presentations using the SlideSpeak API.

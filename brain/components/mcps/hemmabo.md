@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-18T06:18:51Z"
+pushed_at: "2026-12-24T10:57:02Z"
 ---
 ## What it is
 MCP server `HemmaBo`, catalogued on PulseMCP. Vacation rental booking infrastructure for independent hosts.

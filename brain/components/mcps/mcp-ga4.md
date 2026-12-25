@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T21:40:18Z"
+pushed_at: "2026-12-23T02:22:20Z"
 ---
 ## What it is
 Enables natural language querying of Google Analytics 4, including reports, realtime data, custom dimensions, and property management.

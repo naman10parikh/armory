@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T10:10:53Z"
+pushed_at: "2026-12-24T06:21:50Z"
 ---
 ## What it is
 Pith is an MCP server that enables LLM agents to scrape web pages to clean markdown, perform multi-page crawls, structured extraction with verifiable citations, and web search.

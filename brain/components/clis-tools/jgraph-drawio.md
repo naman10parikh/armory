@@ -8,14 +8,14 @@ source_url: https://github.com/jgraph/drawio
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9952
+stars: 10030
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1450
-pushed_at: "2026-12-18T10:07:10Z"
+forks: 1454
+pushed_at: "2026-12-23T22:30:39Z"
 ---
 ## What it is
 draw.io is a JavaScript, client-side editor for general diagramming.

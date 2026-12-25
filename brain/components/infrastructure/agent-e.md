@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, emergence]
-forks: 194
+forks: 193
 pushed_at: "2026-12-12T10:32:51Z"
 ---
 ## What it is

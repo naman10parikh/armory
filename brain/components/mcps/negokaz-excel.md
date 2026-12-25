@@ -8,7 +8,7 @@ source_url: https://github.com/negokaz/excel-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1051
+stars: 1052
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

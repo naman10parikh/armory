@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2025-08-25T23:29:54Z"
+pushed_at: "2026-12-24T08:20:37Z"
 ---
 ## What it is
 MCP server `Delphi Compiler`, catalogued on PulseMCP. Integrates with RAD Studio compilers and MSBuild to compile Delphi/Object Pascal projects with automatic project discovery, multi-platform support, and detailed error reporting.

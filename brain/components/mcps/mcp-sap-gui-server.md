@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 24
-pushed_at: "2026-12-12T19:44:26Z"
+forks: 26
+pushed_at: "2026-12-24T18:53:21Z"
 ---
 ## What it is
 An MCP server that enables AI assistants to interact with SAP GUI for Windows through the SAP GUI Scripting API.

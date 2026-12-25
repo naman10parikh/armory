@@ -8,11 +8,11 @@ source_url: https://github.com/llmsresearch/paperbanana
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2541
+stars: 2547
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 343
+forks: 344
 pushed_at: "2026-09-17T15:36:41Z"
 ---
 ## What it is

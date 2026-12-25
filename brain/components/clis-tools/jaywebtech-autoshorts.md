@@ -14,8 +14,8 @@ mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 289
-pushed_at: "2026-11-23T14:36:30Z"
+forks: 290
+pushed_at: "2026-12-19T23:53:19Z"
 ---
 ## What it is
 AutoShorts is a local-first desktop application for turning long-form video or audio recordings into high-impact, vertical short-form clip candidates (9:16 portrait) with AI-powered viral moment ranking.

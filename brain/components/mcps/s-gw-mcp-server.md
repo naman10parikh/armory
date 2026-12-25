@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-16T19:56:50Z"
+pushed_at: "2026-12-23T06:27:54Z"
 ---
 ## What it is
 A local stdio MCP server that enables coding agents to discover credential handles and create scoped action requests with local approval and sanitized output.

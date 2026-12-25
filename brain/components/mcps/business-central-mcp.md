@@ -8,13 +8,13 @@ source_url: https://github.com/SShadowS/business-central-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 55
+stars: 56
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 21
-pushed_at: "2026-12-14T11:40:10Z"
+pushed_at: "2026-12-25T00:36:29Z"
 ---
 ## What it is
 Give AI assistants direct access to Microsoft Dynamics 365 Business Central via native WebSocket protocol.

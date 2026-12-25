@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T08:26:12Z"
+pushed_at: "2026-12-23T08:26:31Z"
 ---
 ## What it is
 Enables travel search workflows including airport lookup, route comparison, travel timing guidance, and external booking links with commission-eligible links.

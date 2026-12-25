@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 32
 forks: 8
-pushed_at: "2026-11-16T07:39:24Z"
+pushed_at: "2026-12-25T07:01:02Z"
 ---
 ## What it is
 Static server that provides persistent tool-specific context and rules for AI models

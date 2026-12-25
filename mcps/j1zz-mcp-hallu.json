@@ -1,0 +1,7 @@
+{
+  "name": "j1zz-mcp-hallu",
+  "description": "MCP — the benchmark repository is at that URL; no other tools are named: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "J1zz/mcp_hallu",
+  "source_url": "https://github.com/J1zz/mcp_hallu",
+  "install": "# git clone --depth 1 https://github.com/J1zz/mcp_hallu\n# See source for mcpServers config block"
+}

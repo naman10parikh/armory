@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T21:51:37Z"
+pushed_at: "2026-12-23T06:12:46Z"
 ---
 ## What it is
 An MCP server that manages an IPython kernel, allowing LLMs to execute Python code in a project's virtual environment.

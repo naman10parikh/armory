@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T05:21:55Z"
+pushed_at: "2026-12-24T03:19:16Z"
 ---
 ## What it is
 Patentability pre-check for code — USPTO pillar scores, filing-readiness, and prior-art signals.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-18T13:23:15Z"
+pushed_at: "2026-12-24T22:33:56Z"
 ---
 ## What it is
 Local end-to-end RAG system for agentic code editors, exposing retrieval-augmented generation via MCP to any compatible client.

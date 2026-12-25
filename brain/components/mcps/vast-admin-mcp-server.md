@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-11-29T16:15:14Z"
+pushed_at: "2026-12-24T14:23:24Z"
 ---
 ## What it is
 MCP server for VAST Data administration, enabling AI assistants to monitor, list, and manage VAST clusters.

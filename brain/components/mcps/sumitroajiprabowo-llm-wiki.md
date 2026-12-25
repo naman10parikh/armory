@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-09T22:33:08Z"
+pushed_at: "2026-12-23T07:07:16Z"
 ---
 ## What it is
 MCP server `LLM Wiki`, catalogued on PulseMCP. Persistent knowledge base using the LLM Wiki pattern with structured markdown files.

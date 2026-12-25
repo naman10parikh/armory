@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-19T19:57:49Z"
+pushed_at: "2026-12-25T02:10:33Z"
 ---
 ## What it is
 An honest, cite-or-abstain persona engine that answers questions about a specific person based on a signed knowledge base, declining anything not in the notes.

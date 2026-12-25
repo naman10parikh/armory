@@ -8,11 +8,11 @@ source_url: https://github.com/sarthaksiddha/wireshark-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 10
 pushed_at: "2025-05-06T08:58:27Z"
 ---
 ## What it is

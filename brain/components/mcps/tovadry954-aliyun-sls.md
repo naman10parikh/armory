@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-14T07:18:06Z"
+pushed_at: "2026-12-23T11:33:40Z"
 ---
 ## What it is
 MCP server `Aliyun SLS`, catalogued on PulseMCP. Queries Alibaba Cloud Simple Log Service logs using natural language.

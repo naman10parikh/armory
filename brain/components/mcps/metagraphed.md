@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 91
-pushed_at: "2026-12-18T13:33:55Z"
+pushed_at: "2026-12-25T07:35:31Z"
 ---
 ## What it is
 MCP server that enables AI agents to explore Bittensor subnets, check their health and economics, and discover their public APIs and schemas.

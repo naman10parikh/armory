@@ -8,11 +8,11 @@ source_url: https://github.com/mphinance/momentum-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 38
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-12-07T18:46:30Z"
 ---
 ## What it is

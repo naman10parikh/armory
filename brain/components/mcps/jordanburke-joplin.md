@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-14T15:28:58Z"
+pushed_at: "2026-12-21T17:16:06Z"
 ---
 ## What it is
 MCP server `Joplin`, catalogued on PulseMCP. Integrates with Joplin's REST API to enable complete note and notebook management including search, read, create, edit, and delete operations with support for hierarchical structures and todo items.

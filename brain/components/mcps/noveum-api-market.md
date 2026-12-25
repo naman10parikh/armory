@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-09T12:14:39Z"
+pushed_at: "2026-12-22T19:32:27Z"
 ---
 ## What it is
 MCP server `API.market`, catalogued on PulseMCP. Converts OpenAPI specifications from API.market into tools for accessing over 200 services including image generation, geocoding, and content detection through a unified authentication system

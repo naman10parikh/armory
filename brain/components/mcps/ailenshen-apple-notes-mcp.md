@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 18
+stars: 19
 forks: 5
-pushed_at: "2026-11-22T17:44:38Z"
+pushed_at: "2026-12-25T03:00:00Z"
 ---
 ## What it is
 Read and write Apple Notes with bidirectional Markdown conversion. Fast SQLite queries for listing/searching, AppleScript + native import for full CRUD. Supports stdio and Streamable HTTP transports.

@@ -8,13 +8,13 @@ source_url: https://github.com/shiyu-coder/Kronos
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 50096
+stars: 50653
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 8227
+forks: 8308
 pushed_at: "2026-04-13T12:38:49Z"
 ---
 ## What it is

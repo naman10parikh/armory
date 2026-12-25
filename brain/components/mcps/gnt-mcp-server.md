@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 29
-pushed_at: "2026-12-14T19:29:52Z"
+forks: 34
+pushed_at: "2026-12-24T05:06:04Z"
 ---
 ## What it is
 Enables AI agents to query live, human-approved rules before taking actions, ensuring compliance and reducing errors.

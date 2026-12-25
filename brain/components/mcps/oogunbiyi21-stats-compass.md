@@ -12,8 +12,8 @@ stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-12-18T12:57:35Z"
+forks: 5
+pushed_at: "2026-12-18T16:45:09Z"
 ---
 ## What it is
 MCP server `Stats Compass`, catalogued on PulseMCP. 50+ pandas-powered tools for data loading, cleaning, visualization, and ML workflows

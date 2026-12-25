@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-12-18T03:06:39Z"
+pushed_at: "2026-12-24T02:14:10Z"
 ---
 ## What it is
 MCP server `Browser Use`, catalogued on PulseMCP. Integrates browser automation with natural language commands for web scraping, form filling, and visual interaction tasks.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, databases]
-stars: 3062
-forks: 474
-pushed_at: "2026-12-18T07:47:50Z"
+stars: 3072
+forks: 484
+pushed_at: "2026-12-24T06:03:36Z"
 ---
 ## What it is
 Official Supabase MCP server to connect AI assistants directly with your Supabase project and allows them to perform tasks like managing tables, fetching config, and querying data.

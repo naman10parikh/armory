@@ -8,13 +8,13 @@ source_url: https://github.com/midrender/revideo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4284
+stars: 4313
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 233
+forks: 234
 pushed_at: "2026-07-15T22:43:55Z"
 ---
 ## What it is

@@ -8,7 +8,7 @@ source_url: https://github.com/Aas-ee/open-webSearch
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1951
+stars: 1960
 eval_score: null
 verified_at: 2026-05-27
 related: []

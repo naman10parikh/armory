@@ -8,13 +8,13 @@ source_url: https://github.com/kud/mcp-lastfm
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T11:59:41Z"
+pushed_at: "2026-12-20T13:53:33Z"
 ---
 ## What it is
 Provides 41 read-only tools to search and browse Last.fm data, including artists, albums, tracks, user scrobble history, and charts.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 18
-pushed_at: "2026-12-12T19:57:17Z"
+pushed_at: "2026-12-24T23:53:50Z"
 ---
 ## What it is
 MCP server `Replicate Flux`, catalogued on PulseMCP. Integrates with Replicate's Flux image generation model, enabling image creation capabilities within conversation interfaces through a simple API token setup and TypeScript implementation available as both an npm module and Docker container.

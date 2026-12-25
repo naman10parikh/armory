@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-16T23:46:22Z"
+pushed_at: "2026-12-23T16:22:20Z"
 ---
 ## What it is
 MCP server `Shell Exec`, catalogued on PulseMCP. Execute bash commands with background job support.

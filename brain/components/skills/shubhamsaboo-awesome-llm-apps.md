@@ -8,14 +8,14 @@ source_url: https://github.com/Shubhamsaboo/awesome-llm-apps
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 148455
+stars: 149309
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, skills]
-forks: 21919
-pushed_at: "2026-12-18T08:07:18Z"
+forks: 22055
+pushed_at: "2026-12-24T03:47:16Z"
 ---
 ## What it is
 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.

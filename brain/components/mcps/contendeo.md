@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-09T10:14:01Z"
+pushed_at: "2026-12-19T16:43:34Z"
 ---
 ## What it is
 MCP server `Contendeo`, catalogued on PulseMCP. Multimodal video analysis — transcription, vision keyframe analysis, and OCR for any video URL.

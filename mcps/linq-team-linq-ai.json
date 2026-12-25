@@ -1,0 +1,7 @@
+{
+  "name": "linq-team-linq-ai",
+  "description": "Linq plugin for AI coding agents — rules, skills, and MCP for building iMessage, RCS, and SMS on Linq",
+  "source_repo": "linq-team/linq-ai",
+  "source_url": "https://github.com/linq-team/linq-ai",
+  "install": "# git clone --depth 1 https://github.com/linq-team/linq-ai\n# See source for mcpServers config block"
+}

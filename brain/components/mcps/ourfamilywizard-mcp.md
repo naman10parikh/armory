@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/alltrails-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-16T16:47:08Z"
+pushed_at: "2026-12-23T17:52:40Z"
 ---
 ## What it is
 Enables natural-language access to OurFamilyWizard for co-parenting messages, calendar, expenses, and journal.

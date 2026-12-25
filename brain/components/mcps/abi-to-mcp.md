@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-14T06:34:47Z"
+pushed_at: "2026-12-23T05:53:16Z"
 ---
 ## What it is
 Generates MCP servers from smart contract ABIs, enabling Claude to interact with any Ethereum contract via natural language commands.

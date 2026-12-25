@@ -16,7 +16,7 @@ related: [microsandbox, claude-managed-agents-selfhost, browserbase-bb]
 tags: [sandbox, runtime, firecracker, microvm, code-execution]
 forks: 1237
 pushed_at: "2026-12-24T07:14:48Z"
-mentions: 13
+mentions: 15
 ---
 
 ## What it is

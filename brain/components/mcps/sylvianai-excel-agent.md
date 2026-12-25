@@ -8,11 +8,11 @@ source_url: https://github.com/sylvianai/sv-excel-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 308
+stars: 309
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 39
+forks: 38
 pushed_at: "2025-12-12T01:53:47Z"
 ---
 ## What it is

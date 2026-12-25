@@ -1,0 +1,7 @@
+{
+  "name": "xagao-evomcp",
+  "description": "EvoMCP: Co-Evolving MCP Agents and Training Data. A closed loop of task evolution, trajectory evolution, and supervised fine-tuning for MCP agents.",
+  "source_repo": "xagao/EvoMCP",
+  "source_url": "https://github.com/xagao/EvoMCP",
+  "install": "# git clone --depth 1 https://github.com/xagao/EvoMCP\n# See source for mcpServers config block"
+}

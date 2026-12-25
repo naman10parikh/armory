@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T04:33:57Z"
+pushed_at: "2026-12-23T10:43:26Z"
 ---
 ## What it is
 Enables interaction with biometrics AI features, including risk management, transparency, bias detection, and compliance tracking, all compliant with the EU AI Act.

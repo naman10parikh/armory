@@ -8,12 +8,12 @@ source_url: https://github.com/Alex2Yang97/yahoo-finance-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 379
+stars: 378
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 174
+forks: 175
 pushed_at: "2026-09-19T13:00:47Z"
 ---
 ## What it is

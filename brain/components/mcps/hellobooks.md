@@ -12,8 +12,8 @@ stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-12-15T10:07:28Z"
+forks: 2
+pushed_at: "2026-12-24T13:07:27Z"
 ---
 ## What it is
 MCP server `HelloBooks`, catalogued on PulseMCP. Official public knowledge base for HelloBooks AI accounting platform — query plans, integrations, country support, and compliance frameworks.

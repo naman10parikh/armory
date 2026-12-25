@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-13T15:21:45Z"
+pushed_at: "2026-12-24T17:58:49Z"
 ---
 ## What it is
 Connects AI assistants and agentic frameworks to the Graphor API, enabling graph-based operations through natural language.

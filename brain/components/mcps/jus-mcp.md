@@ -8,12 +8,12 @@ source_url: https://github.com/mcp-dir/jus-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
+forks: 10
 pushed_at: "2026-08-30T19:39:52Z"
 ---
 ## What it is

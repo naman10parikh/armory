@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-18T15:14:20Z"
+pushed_at: "2026-12-21T15:41:25Z"
 ---
 ## What it is
 MCP server for sealing and opening JSON with φ-split keyword shares and benefit checks.

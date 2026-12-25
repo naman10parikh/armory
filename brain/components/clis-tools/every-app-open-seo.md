@@ -8,14 +8,14 @@ source_url: https://github.com/every-app/open-seo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 30904
+stars: 31395
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4529
-pushed_at: "2026-12-15T17:57:07Z"
+forks: 4615
+pushed_at: "2026-12-24T21:58:56Z"
 ---
 ## What it is
 Open source alternative to Semrush and Ahrefs

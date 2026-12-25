@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-17T22:58:16Z"
+pushed_at: "2026-12-23T20:53:05Z"
 ---
 ## What it is
 MCP server `Fulcra Context`, catalogued on PulseMCP. Integrates with Fulcra Context personal data through OAuth2 authentication to retrieve health metrics, workout data, sleep cycles, location information, and user profile details from Apple Health and other connected sources for personal health analysis and fitness tracking.

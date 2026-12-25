@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 mentions: null
 forks: 1
-pushed_at: "2026-12-15T06:20:38Z"
+pushed_at: "2026-12-25T05:08:48Z"
 ---
 ## What it is
 MCP server `Vugola`, catalogued on PulseMCP. AI video clipping and social media scheduling platform.

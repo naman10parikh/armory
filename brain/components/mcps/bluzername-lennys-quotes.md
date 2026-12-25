@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 13
 forks: 3
-pushed_at: "2026-12-15T11:06:49Z"
+pushed_at: "2026-12-21T21:55:36Z"
 ---
 ## What it is
 Query 269 episodes of Lenny's Podcast for product management wisdom. Search 51,000+ transcript segments with YouTube timestamps. Perfect for PRDs, strategy, and PM career advice.

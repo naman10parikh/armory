@@ -11,10 +11,10 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, frameworks]
-stars: 29055
+stars: 29114
 mentions: null
-forks: 2763
-pushed_at: "2026-12-18T13:15:29Z"
+forks: 2815
+pushed_at: "2026-12-25T07:16:52Z"
 ---
 ## What it is
 A high-level framework for building MCP servers in Python

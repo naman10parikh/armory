@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T23:28:13Z"
+pushed_at: "2026-12-24T10:06:23Z"
 ---
 ## What it is
 MCP server for psamvault — lets AI agents use your stored credentials without ever seeing their plaintext values.

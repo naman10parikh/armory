@@ -8,14 +8,14 @@ source_url: https://github.com/vigozhao/ai-visual-prompt-cookbook
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 999
+stars: 1015
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 95
-pushed_at: "2026-12-15T15:09:16Z"
+forks: 96
+pushed_at: "2026-12-22T08:49:35Z"
 ---
 ## What it is
 150+ plug-and-play JSON style prompts for Nano Banana Pro, GPT Image & Midjourney. Copy one style.json, get a consistent look. Updated daily.

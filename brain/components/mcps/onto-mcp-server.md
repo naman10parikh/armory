@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-13T16:30:13Z"
+pushed_at: "2026-12-18T22:36:01Z"
 ---
 ## What it is
 Enables interaction with the Onto platform through MCP, providing tools for managing realms, templates, entities, diagrams, and relations.

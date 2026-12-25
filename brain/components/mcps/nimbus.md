@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-12-17T09:05:37Z"
+forks: 18
+pushed_at: "2026-12-25T07:32:36Z"
 ---
 ## What it is
 glama.json already carries one, so this may prefill

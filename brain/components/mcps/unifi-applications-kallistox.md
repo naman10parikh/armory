@@ -8,12 +8,12 @@ source_url: https://github.com/kallistox/mcp-unifi-applications
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 45
+stars: 46
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
-pushed_at: "2026-12-14T22:46:05Z"
+forks: 8
+pushed_at: "2026-12-21T13:43:07Z"
 ---
 ## What it is
 MCP server `UniFi Applications`, catalogued on PulseMCP. Exposes UniFi API documentation for Network, Protect, and Site Manager as queryable tools with endpoint search, schema inspection, and code examples.
