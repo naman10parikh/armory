@@ -52,4 +52,7 @@ jobs:
 
       # 3. Feed → gate → promote → PR. Idempotent; opens a PR only if there are net-new components.
       - name: Crawl-to-PR (stage, gate, promote, open PR)
-        run: node scripts/crawl-to-pr.mjs --apply --pr --min-stars "${{ inputs.min_stars }}" --max "${{ inputs.max }}"
+        env: # typed text reaches the shell only as a variable, never as code
+          MIN_STARS: ${{ inputs.min_stars }}
+          MAX: ${{ inputs.max }}
+        run: node scripts/crawl-to-pr.mjs --apply --pr --min-stars "$MIN_STARS" --max "$MAX"
