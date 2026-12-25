@@ -8,11 +8,11 @@ source_url: https://github.com/balldontlie-api/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-10-02T13:01:28Z"
 ---
 ## What it is

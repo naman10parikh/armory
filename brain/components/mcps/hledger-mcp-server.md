@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-02-28T18:51:46Z"
+forks: 7
+pushed_at: "2026-12-24T17:16:49Z"
 ---
 ## What it is
 Provides AI assistants with direct access to HLedger accounting data and functionality, enabling natural language queries for balances, reports, journal entries, and financial analysis.

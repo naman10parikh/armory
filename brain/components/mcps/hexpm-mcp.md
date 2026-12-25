@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-27T22:55:59Z"
+pushed_at: "2026-12-23T14:58:57Z"
 ---
 ## What it is
 MCP server for querying the Elixir/Erlang package registry (hex.pm) and documentation (hexdocs.pm), enabling package search, inspection, comparison, auditing, and documentation browsing.

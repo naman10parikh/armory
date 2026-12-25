@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-18T12:03:58Z"
+pushed_at: "2026-12-23T15:42:18Z"
 ---
 ## What it is
 MCP server for searching, reading, listing, writing, and appending Markdown wiki content using RAG with ChromaDB.

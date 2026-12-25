@@ -8,13 +8,13 @@ source_url: https://github.com/Narasimhan-Lab/tacc-mcp-bio
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-08T17:57:49Z"
+pushed_at: "2026-12-15T17:53:07Z"
 ---
 ## What it is
 Enables Claude Code to interact with a TACC or SLURM HPC cluster for bioinformatics pipelines, allowing job management, log reading, file browsing, remote script execution, and job submission through natural language.

@@ -8,11 +8,11 @@ source_url: https://github.com/berlinbra/polymarket-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 144
+stars: 143
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
+forks: 23
 pushed_at: "2025-06-06T15:26:56Z"
 ---
 ## What it is

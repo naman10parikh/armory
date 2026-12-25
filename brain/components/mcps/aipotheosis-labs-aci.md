@@ -8,12 +8,12 @@ source_url: https://github.com/aipotheosis-labs/aci
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4921
+stars: 4947
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 486
-pushed_at: "2026-05-28T11:32:35Z"
+forks: 493
+pushed_at: "2026-12-01T19:12:31Z"
 ---
 ## What it is
 MCP server `ACI.dev`, catalogued on PulseMCP. Connects your AI agents to 600+ tool integrations with multi-tenant auth and granular permissions.

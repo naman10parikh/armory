@@ -8,13 +8,13 @@ source_url: https://github.com/SrinjoyDev/rewynd
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-14T20:34:52Z"
+pushed_at: "2026-12-17T12:58:27Z"
 ---
 ## What it is
 Enables coding agents to debug backend requests by providing tools to list, view, wait for, diagnose, and clear request traces.

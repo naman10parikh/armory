@@ -8,11 +8,11 @@ source_url: https://github.com/taidgh-robinson/nba-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2025-04-30T22:07:47Z"
 ---
 ## What it is

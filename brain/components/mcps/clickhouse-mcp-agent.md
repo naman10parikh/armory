@@ -8,13 +8,13 @@ source_url: https://github.com/AranNomante/clickhousemcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-06-07T02:07:02Z"
+pushed_at: "2026-11-21T14:34:42Z"
 ---
 ## What it is
 Enables querying ClickHouse databases using natural language with AI models, supporting multiple providers and access restrictions via per-call allow-lists.

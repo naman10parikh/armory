@@ -8,13 +8,13 @@ source_url: https://github.com/jkelleman/semantic-metrics-modeling-assistant
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-01-04T01:42:01Z"
+pushed_at: "2026-12-21T23:27:11Z"
 ---
 ## What it is
 A production-ready MCP agent that helps data teams define, validate, and visualize semantic metrics with enterprise-grade persistence, trust scoring, and BI integrations.

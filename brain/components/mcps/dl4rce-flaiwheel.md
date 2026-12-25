@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 6
 forks: 0
-pushed_at: "2026-09-11T20:15:08Z"
+pushed_at: "2026-12-04T20:04:10Z"
 ---
 ## What it is
 Self-hosted memory and governance layer for AI coding agents. 28 MCP tools with structured knowledge capture, hybrid search (semantic + BM25 + cross-encoder reranking), behavioral documentation nudges, cold-start codebase analyzer, and git-native storage. Single Docker container, zero cloud dependencies.

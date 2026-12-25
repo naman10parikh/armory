@@ -8,13 +8,13 @@ source_url: https://github.com/JoshuaRamirez/chrome-bookmarks-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-30T01:32:42Z"
+pushed_at: "2026-12-14T19:13:48Z"
 ---
 ## What it is
 Manages Chrome's synced bookmarks through an MCP server and Chrome extension, enabling operations like listing, searching, adding, moving, and deduplicating bookmarks.

@@ -8,14 +8,14 @@ source_url: https://github.com/hkust-nlp/Toolathlon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 503
+stars: 525
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 68
-pushed_at: "2026-08-18T18:27:01Z"
+forks: 74
+pushed_at: "2026-12-09T05:50:58Z"
 ---
 ## What it is
 [ICLR 2026] The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution

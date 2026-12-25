@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-14T04:17:00Z"
+pushed_at: "2026-12-21T10:22:59Z"
 ---
 ## What it is
 MCP server `GAIIA Expert Proxy`, catalogued on PulseMCP. MCP server providing access to GAIIA Expert Proxy for AI-powered code audits, refactoring, architectural analysis, and multi-protocol API interrogation.

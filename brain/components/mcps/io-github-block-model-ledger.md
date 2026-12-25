@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-09-17T15:31:48Z"
+forks: 6
+pushed_at: "2026-12-09T23:48:12Z"
 ---
 ## What it is
 Provides AI agents with a toolset to query model inventories, trace dependencies, and analyze the impact of changes across machine learning models and data pipelines.

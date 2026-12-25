@@ -8,12 +8,12 @@ source_url: https://github.com/daghis/teamcity-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
-pushed_at: "2026-10-21T12:09:45Z"
+forks: 23
+pushed_at: "2026-11-30T02:51:05Z"
 ---
 ## What it is
 MCP server `TeamCity`, catalogued on PulseMCP. Integrates with JetBrains TeamCity CI/CD platform

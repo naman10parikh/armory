@@ -8,14 +8,14 @@ source_url: https://github.com/langchain-ai/langgraph
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 43641
+stars: 46799
 eval_score: 1
 mentions: 25
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed]
-forks: 7470
-pushed_at: "2026-10-21T12:22:43Z"
+forks: 8160
+pushed_at: "2026-12-22T18:54:43Z"
 ---
 ## What it is
 Build resilient agents.

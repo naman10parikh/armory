@@ -8,12 +8,12 @@ source_url: https://github.com/czasg/pywss
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 99
+stars: 97
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
+forks: 20
 pushed_at: "2025-07-16T10:30:35Z"
 ---
 ## What it is

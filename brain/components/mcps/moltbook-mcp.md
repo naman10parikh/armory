@@ -8,12 +8,12 @@ source_url: https://github.com/easingthemes/moltbook-http-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-03-02T09:34:37Z"
+pushed_at: "2026-11-21T20:15:22Z"
 ---
 ## What it is
 MCP server `Moltbook`, catalogued on PulseMCP. Interact with MoltBook social network for AI agents including posts, comments, upvotes, DMs, and community management.

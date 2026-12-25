@@ -8,12 +8,12 @@ source_url: https://github.com/yunfeizhu/mcp-mail-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 52
+stars: 54
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 29
-pushed_at: "2026-10-16T11:12:49Z"
+pushed_at: "2026-12-10T09:19:28Z"
 ---
 ## What it is
 MCP server `Email (IMAP/SMTP)`, catalogued on PulseMCP. Provides IMAP/SMTP email access for reading messages and sending emails with secure connection support and environment-based credential management.

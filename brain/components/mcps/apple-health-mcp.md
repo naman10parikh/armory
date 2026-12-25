@@ -8,13 +8,13 @@ source_url: https://github.com/davidmosiah/apple-health-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T12:34:16Z"
+pushed_at: "2026-12-25T11:22:32Z"
 ---
 ## What it is
 Local-first MCP server that reads Apple Health export files (export.xml/zip) and exposes activity, sleep, HRV, and workout data to AI agents, keeping all data on your machine.

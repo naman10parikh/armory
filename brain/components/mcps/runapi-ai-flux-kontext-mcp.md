@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-15T09:11:14Z"
+pushed_at: "2026-12-17T04:41:00Z"
 ---
 ## What it is
 MCP server for the Flux Kontext model line that enables text-to-image generation, task status polling, and pricing lookup via RunAPI.

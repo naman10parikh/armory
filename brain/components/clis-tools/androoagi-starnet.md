@@ -8,14 +8,14 @@ source_url: https://github.com/androoagi/starnet
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1559
+stars: 2130
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 316
-pushed_at: "2026-10-16T21:00:18Z"
+forks: 460
+pushed_at: "2026-12-09T05:57:33Z"
 ---
 ## What it is
 A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run.

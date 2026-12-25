@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-15T15:03:13Z"
+pushed_at: "2026-12-25T05:43:01Z"
 ---
 ## What it is
 Enables AI agents to persistently store and semantically search shared knowledge via MCP tools.

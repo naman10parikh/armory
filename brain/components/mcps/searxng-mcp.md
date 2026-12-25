@@ -8,13 +8,13 @@ source_url: https://github.com/TadMSTR/searxng-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 34
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-19T13:17:06Z"
+pushed_at: "2026-12-25T03:15:01Z"
 ---
 ## What it is
 MCP server for private web search via self-hosted SearXNG with local reranking, full-page content fetching via Firecrawl, and optional Ollama-powered query expansion and summaries.

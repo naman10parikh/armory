@@ -8,13 +8,13 @@ source_url: https://github.com/lonetis/claudeleaf
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 31
+stars: 55
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-20T13:47:24Z"
+forks: 9
+pushed_at: "2026-12-08T09:20:25Z"
 ---
 ## What it is
 Enables Claude and AI agents to read and edit Overleaf documents in real time, with support for project listing, document manipulation, LaTeX compilation, and live collaboration.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-08T08:20:36Z"
+pushed_at: "2026-12-23T11:53:34Z"
 ---
 ## What it is
 MCP server `Linkly`, catalogued on PulseMCP. URL shortening and link management platform with click tracking and analytics

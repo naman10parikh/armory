@@ -8,13 +8,13 @@ source_url: https://github.com/ai-engineers-guild/apartment-hunter
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-08-23T16:25:17Z"
+forks: 2
+pushed_at: "2026-11-15T10:23:11Z"
 ---
 ## What it is
 An MCP server for rental apartment aggregation, enabling geographic polygon search, semantic vector search, and LLM-powered analysis. Integrates with AI agents like Claude Desktop to manage apartment hunting workflows.

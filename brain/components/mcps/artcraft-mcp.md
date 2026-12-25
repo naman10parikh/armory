@@ -8,12 +8,12 @@ source_url: https://github.com/smoermeow/artcraft-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 5
 pushed_at: "2026-07-17T05:01:02Z"
 ---
 ## What it is

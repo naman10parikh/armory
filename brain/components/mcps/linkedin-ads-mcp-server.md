@@ -8,13 +8,13 @@ source_url: https://github.com/stan-default/liam
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-21T02:53:48Z"
+pushed_at: "2026-11-11T21:27:28Z"
 ---
 ## What it is
 Create and manage LinkedIn ad campaigns as drafts via natural language, supporting campaign groups, targeting, creatives, and audience uploads through MCP tools.

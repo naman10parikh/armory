@@ -8,12 +8,12 @@ source_url: https://github.com/mikeadolan/claude-brain
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 41
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-05-27T02:16:31Z"
+forks: 6
+pushed_at: "2026-11-01T01:50:36Z"
 ---
 ## What it is
 MCP server `Claude Brain`, catalogued on PulseMCP. Persistent SQLite memory for Claude Code with cross-project search and email digests.

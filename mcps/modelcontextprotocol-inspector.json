@@ -1,0 +1,7 @@
+{
+  "name": "modelcontextprotocol-inspector",
+  "description": "Deterministic testing tools for MCP servers",
+  "source_repo": "modelcontextprotocol/inspector",
+  "source_url": "https://github.com/modelcontextprotocol/inspector",
+  "install": "# git clone --depth 1 https://github.com/modelcontextprotocol/inspector\n# See source for mcpServers config block"
+}

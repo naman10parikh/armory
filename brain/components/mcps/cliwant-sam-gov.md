@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 3
 pushed_at: "2026-10-26T06:52:07Z"
+mentions: 1
 ---
 ## What it is
 MCP server `SAM.gov`, catalogued on PulseMCP. Provides AI agents access to U.S. federal contracting and spending data from SAM.gov, USAspending, Federal Register, eCFR, and Grants.gov.

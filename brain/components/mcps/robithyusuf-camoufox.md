@@ -8,12 +8,12 @@ source_url: https://github.com/robithyusuf/mcp-camoufox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-08-19T19:06:06Z"
+forks: 7
+pushed_at: "2026-12-24T04:29:37Z"
 ---
 ## What it is
 MCP server `Camoufox`, catalogued on PulseMCP. Stealth browser automation using anti-fingerprinting Camoufox (patched Firefox) for navigation, interaction, and bot-detection bypass.

@@ -1,0 +1,7 @@
+{
+  "name": "flekschas-mcp-web",
+  "description": "A set of libraries to enable AI apps/agents to control frontend web apps by exposing state and actions as tools using MCP",
+  "source_repo": "flekschas/mcp-web",
+  "source_url": "https://github.com/flekschas/mcp-web",
+  "install": "# git clone --depth 1 https://github.com/flekschas/mcp-web\n# See source for mcpServers config block"
+}

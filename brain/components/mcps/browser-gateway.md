@@ -8,12 +8,12 @@ source_url: https://github.com/browser-gateway/browser-gateway
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-20T20:38:00Z"
+pushed_at: "2026-12-25T07:07:22Z"
 ---
 ## What it is
 MCP server `Browser Gateway`, catalogued on PulseMCP. Browser infrastructure gateway with multi-provider failover, load balancing, and built-in Chrome CDP tools.

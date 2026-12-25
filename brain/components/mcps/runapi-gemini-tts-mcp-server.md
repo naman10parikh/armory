@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-30T11:30:47Z"
+pushed_at: "2026-11-30T15:22:36Z"
 ---
 ## What it is
 Enables AI agents to generate speech using Gemini TTS models, with tools for text-to-speech, task polling, and pricing checks.

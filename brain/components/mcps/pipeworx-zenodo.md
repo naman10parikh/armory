@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T22:28:32Z"
+pushed_at: "2026-11-06T20:59:08Z"
 ---
 ## What it is
 MCP server `Pipeworx Zenodo`, catalogued on PulseMCP. Zenodo open research data repository search and retrieval via the Pipeworx MCP gateway.

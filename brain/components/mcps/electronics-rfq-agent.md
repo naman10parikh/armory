@@ -8,13 +8,13 @@ source_url: https://github.com/RudrenduPaul/electronics-rfq-agent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T13:40:56Z"
+pushed_at: "2026-11-24T02:34:55Z"
 ---
 ## What it is
 AI quoting agent for electronics distributors. RFQ in, quote out via MCP tools.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:03:14Z"
+pushed_at: "2026-11-09T14:06:45Z"
 ---
 ## What it is
 MCP server for querying statistical data from Hagstova Føroya (Statistics Faroe Islands) via PxWeb.

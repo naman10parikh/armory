@@ -8,13 +8,13 @@ source_url: https://github.com/longsizhuo/openInvest
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 127
+stars: 150
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 17
-pushed_at: "2026-10-21T11:00:04Z"
+forks: 21
+pushed_at: "2026-12-24T10:36:31Z"
 ---
 ## What it is
 Investment decision tools for AI agents: portfolio status, isolated multi-agent committee analysis, auditable verdict history, and lookahead-protected backtests. Advisory only, no auto-trading; negative research results published.

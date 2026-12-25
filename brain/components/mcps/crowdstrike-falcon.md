@@ -8,12 +8,12 @@ source_url: https://github.com/crowdstrike/falcon-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 272
+stars: 296
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 93
-pushed_at: "2026-10-08T14:46:47Z"
+forks: 102
+pushed_at: "2026-12-22T12:44:21Z"
 ---
 ## What it is
 MCP server `CrowdStrike Falcon`, catalogued on PulseMCP. Connect with the CrowdStrike Falcon platform for intelligent security analysis, providing programmatic access to detections, incidents, behaviors, threat intelligence, hosts, vulnerabilities, and identity protection capabilities.

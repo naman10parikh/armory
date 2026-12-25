@@ -8,12 +8,12 @@ source_url: https://github.com/sunwu51/tavily-proxy
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 8
 pushed_at: "2026-09-29T17:03:37Z"
 ---
 ## What it is

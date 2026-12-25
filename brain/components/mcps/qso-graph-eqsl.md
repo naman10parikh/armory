@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-19T17:09:49Z"
+pushed_at: "2026-11-14T07:15:50Z"
 ---
 ## What it is
 MCP server `eQSL`, catalogued on PulseMCP. Download incoming eQSLs, verify QSOs, check AG status, and query upload history.

@@ -1,0 +1,7 @@
+{
+  "name": "jaimealruiz-mcp-dsp",
+  "description": "mcp-dsp: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "jaimealruiz/mcp-dsp",
+  "source_url": "https://github.com/jaimealruiz/mcp-dsp",
+  "install": "# git clone --depth 1 https://github.com/jaimealruiz/mcp-dsp\n# See source for mcpServers config block"
+}

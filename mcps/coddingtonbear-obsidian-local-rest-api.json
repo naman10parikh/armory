@@ -1,0 +1,7 @@
+{
+  "name": "coddingtonbear-obsidian-local-rest-api",
+  "description": "A secure REST API and Model Context Protocol (MCP) server for your vault.",
+  "source_repo": "coddingtonbear/obsidian-local-rest-api",
+  "source_url": "https://github.com/coddingtonbear/obsidian-local-rest-api",
+  "install": "# git clone --depth 1 https://github.com/coddingtonbear/obsidian-local-rest-api\n# See source for mcpServers config block"
+}

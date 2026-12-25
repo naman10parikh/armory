@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/maxpreps-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-19T20:43:28Z"
+forks: 1
+pushed_at: "2026-12-23T16:19:29Z"
 ---
 ## What it is
 MCP server for MaxPreps that reads US high school team schedules, scores, records, rosters, stat leaders, and athlete careers without needing an account or API key.

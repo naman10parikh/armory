@@ -1,0 +1,7 @@
+{
+  "name": "wmde-wikidatamcp",
+  "description": "Model Context Protocol for Wikidata",
+  "source_repo": "wmde/WikidataMCP",
+  "source_url": "https://github.com/wmde/WikidataMCP",
+  "install": "# git clone --depth 1 https://github.com/wmde/WikidataMCP\n# See source for mcpServers config block"
+}

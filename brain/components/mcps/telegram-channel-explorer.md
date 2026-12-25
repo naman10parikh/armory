@@ -8,12 +8,12 @@ source_url: https://github.com/kfastov/tgcli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 44
+stars: 46
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-10-19T05:15:49Z"
+forks: 23
+pushed_at: "2026-12-01T06:59:13Z"
 ---
 ## What it is
 MCP server `Telegram Channel Explorer`, catalogued on PulseMCP. Enables access to Telegram channels and messages for searching content by keywords, listing available channels, retrieving specific messages, and filtering with regex patterns using the MTProto protocol.

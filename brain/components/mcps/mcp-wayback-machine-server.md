@@ -8,12 +8,12 @@ source_url: https://github.com/Mearman/mcp-wayback-machine
 license: Creative Commons Attribution Non Commercial Share Alike 4.0 International
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 59
+stars: 71
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
+forks: 13
 pushed_at: "2026-10-06T07:34:14Z"
 ---
 ## What it is

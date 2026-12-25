@@ -8,12 +8,12 @@ source_url: https://github.com/ccedacero/nyc-property-intel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-15T16:03:02Z"
+pushed_at: "2026-12-12T19:04:28Z"
 ---
 ## What it is
 MCP server `NYC Property Intel`, catalogued on PulseMCP. Access 20+ NYC public record databases for real estate due diligence, including violations, ownership, sales history, permits, and liens.

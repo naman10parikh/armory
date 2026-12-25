@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-14T20:45:21Z"
+pushed_at: "2026-12-02T14:14:37Z"
 ---
 ## What it is
 MCP servers for controlling SciREPL from coding agents and MCP clients, offering an app-connected broker and a Playwright driver for browser automation.

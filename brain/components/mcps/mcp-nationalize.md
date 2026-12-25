@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:52:19Z"
+pushed_at: "2026-11-09T14:22:19Z"
 ---
 ## What it is
 Predicts nationality from a first name using the nationalize.io API. Requires no authentication.

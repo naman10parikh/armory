@@ -8,12 +8,12 @@ source_url: https://github.com/riponcm/projectmem
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 868
+stars: 907
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
-pushed_at: "2026-10-03T00:01:18Z"
+forks: 59
+pushed_at: "2026-12-25T06:44:00Z"
 ---
 ## What it is
 MCP server `ProjectMem`, catalogued on PulseMCP. Local-first memory and judgment layer for AI coding agents with pre-commit warnings and cross-project lesson tracking.

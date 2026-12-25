@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-15T12:57:43Z"
+pushed_at: "2026-12-09T12:30:25Z"
 ---
 ## What it is
 MCP server `MyCase`, catalogued on PulseMCP. Connect to MyCase for case management, document storage, billing, contacts, calendar, and time entry data.

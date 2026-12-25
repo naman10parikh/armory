@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-07T04:36:22Z"
+pushed_at: "2026-10-23T17:40:28Z"
 ---
 ## What it is
 Enables reading, validating, comparing, and cleaning up Minecraft mod configuration files in .cfg, .toml, and .json formats.

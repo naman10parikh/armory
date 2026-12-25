@@ -8,13 +8,13 @@ source_url: https://github.com/Samik081/mcp-komodo
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-09-29T16:19:20Z"
+pushed_at: "2026-11-12T17:39:28Z"
 ---
 ## What it is
 MCP server for the Komodo DevOps platform that enables managing servers, stacks, deployments, builds, and more through natural language.

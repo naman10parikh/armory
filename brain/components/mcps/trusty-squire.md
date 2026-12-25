@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T20:20:58Z"
+pushed_at: "2026-12-17T02:15:18Z"
 ---
 ## What it is
 Signs up to SaaS platforms and vaults the credential so you can focus on coding

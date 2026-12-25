@@ -12,8 +12,8 @@ stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 34
-pushed_at: "2026-10-20T13:16:10Z"
+forks: 35
+pushed_at: "2026-12-24T10:50:31Z"
 ---
 ## What it is
 MCP server `Couchbase`, catalogued on PulseMCP. Connect to Couchbase clusters for document management, SQL++ queries, and performance analytics

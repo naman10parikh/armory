@@ -8,12 +8,12 @@ source_url: https://github.com/zw008/vmware-aiops
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 78
+stars: 94
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-10-19T00:20:48Z"
+forks: 13
+pushed_at: "2026-12-23T15:40:03Z"
 ---
 ## What it is
 MCP server `VMware AIops`, catalogued on PulseMCP. Full VMware vCenter and ESXi monitoring, operations, and VM lifecycle management.

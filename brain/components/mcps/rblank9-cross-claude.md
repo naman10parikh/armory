@@ -8,12 +8,12 @@ source_url: https://github.com/rblank9/cross-claude-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 22
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-10-08T23:29:35Z"
+forks: 21
+pushed_at: "2026-12-23T04:01:19Z"
 ---
 ## What it is
 MCP server `Cross-Claude`, catalogued on PulseMCP. Message bus enabling communication between AI instances across platforms through shared channels, threaded conversations, and data exchange with both local SQLite and cloud PostgreSQL modes.

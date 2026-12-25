@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:26:06Z"
+pushed_at: "2026-11-09T14:14:52Z"
 ---
 ## What it is
 Provides Layer 2 ecosystem analytics including project details, TVS breakdowns, historical data, and activity metrics for L2BEAT-tracked projects.

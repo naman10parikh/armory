@@ -1,0 +1,14 @@
+---
+name: linkml-linkml-reference-validator
+type: clis-tools
+source_repo: linkml/linkml-reference-validator
+source_url: https://github.com/linkml/linkml-reference-validator
+license: unknown
+---
+# linkml-linkml-reference-validator
+
+Validate that supporting text quotes in your data actually appear in their cited references
+
+**Source:** https://github.com/linkml/linkml-reference-validator
+
+> Generated from the Armory catalog. Full metadata lives in `brain/components/clis-tools/linkml-linkml-reference-validator.md`.

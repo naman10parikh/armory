@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:28:16Z"
+pushed_at: "2026-11-16T20:32:18Z"
 ---
 ## What it is
 Enables querying legislative data from the LegiScan API, including bills and votes, via natural language through an MCP gateway.

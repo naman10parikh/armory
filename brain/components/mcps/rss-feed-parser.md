@@ -8,11 +8,11 @@ source_url: https://github.com/veithly/rss-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 10
 pushed_at: "2025-12-12T14:25:53Z"
 ---
 ## What it is

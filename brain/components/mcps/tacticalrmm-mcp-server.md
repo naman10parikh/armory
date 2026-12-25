@@ -8,13 +8,13 @@ source_url: https://github.com/NightSquawk/tacticalrmm-mcp-server
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-21T12:41:03Z"
+forks: 4
+pushed_at: "2026-12-25T15:42:21Z"
 ---
 ## What it is
 Provides read-only access to TacticalRMM remote monitoring and management instances via the MCP protocol. It enables querying agents, clients, alerts, checks, and other RMM data through natural language.

@@ -8,13 +8,13 @@ source_url: https://github.com/oakplank/RevitMCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 64
+stars: 76
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
-pushed_at: "2026-09-30T06:44:54Z"
+forks: 20
+pushed_at: "2026-12-17T06:40:14Z"
 ---
 ## What it is
 A pyRevit extension and Python server that enables AI clients to interact with a live Autodesk Revit session through tools for project info, view management, element operations, and schedule management.

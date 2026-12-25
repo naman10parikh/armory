@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 2916
 pushed_at: "2026-12-24T07:37:58Z"
-mentions: 1
+mentions: 2
 ---
 ## What it is
 MCP server `Context Mode`. Runs tool calls in a sandbox and indexes full output in local SQLite with FTS5 search.

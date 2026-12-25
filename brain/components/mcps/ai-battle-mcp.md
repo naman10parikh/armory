@@ -8,12 +8,12 @@ source_url: https://github.com/vmos-dev/ai-battle-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-03-19T12:55:10Z"
 ---
 ## What it is

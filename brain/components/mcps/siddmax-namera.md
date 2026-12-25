@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-03T20:37:14Z"
+pushed_at: "2026-12-06T00:40:34Z"
 ---
 ## What it is
 MCP server `Namera`, catalogued on PulseMCP. Validates startup names by checking domain, trademark, and social media availability across registries.

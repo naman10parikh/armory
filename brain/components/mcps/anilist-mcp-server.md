@@ -8,13 +8,13 @@ source_url: https://github.com/Grinv/anilist-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T18:12:07Z"
+pushed_at: "2026-11-28T10:02:01Z"
 ---
 ## What it is
 Enables searching and browsing anime/manga, characters, staff, and more on AniList without credentials, and with a one-time login allows managing personal lists, favorites, follows, and activity.

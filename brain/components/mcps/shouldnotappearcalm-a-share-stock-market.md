@@ -8,11 +8,11 @@ source_url: https://github.com/shouldnotappearcalm/a-share-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-10-11T07:56:44Z"
 ---
 ## What it is

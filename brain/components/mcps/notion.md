@@ -8,13 +8,13 @@ source_url: https://github.com/awkoy/notion-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 177
+stars: 186
 verified_at: 2026-05-26
 related: []
 tags: [knowledge, mcp]
 mentions: null
-forks: 41
-pushed_at: "2026-10-21T07:22:09Z"
+forks: 45
+pushed_at: "2026-12-25T11:47:54Z"
 ---
 
 ## What it is

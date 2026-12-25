@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-06T09:26:05Z"
+pushed_at: "2026-11-16T07:47:28Z"
 ---
 ## What it is
 Manages autonomous desires for the M5 Petit robot, allowing Claude to read desire levels and update them via actions and sensor effects.

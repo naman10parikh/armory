@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T19:32:16Z"
+pushed_at: "2026-12-25T14:35:37Z"
 ---
 ## What it is
 An AI-judged options trading practice game with a dealer LLM that generates scenarios and a judge LLM that evaluates pitches. It includes red herrings, difficulty modes, options math, and monetization via Tollbooth-DPYC Bitcoin Lightning.

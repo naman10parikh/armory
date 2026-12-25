@@ -8,12 +8,12 @@ source_url: https://github.com/2389-research/mcp-socialmedia
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, social]
 forks: 7
-pushed_at: "2026-07-08T17:40:57Z"
+pushed_at: "2026-11-23T19:44:59Z"
 ---
 
 ## What it is

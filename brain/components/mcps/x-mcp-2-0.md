@@ -8,12 +8,12 @@ source_url: https://github.com/JialiangFan/X-MCP-2.0
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 0
 pushed_at: "2026-03-30T13:06:53Z"
 ---
 ## What it is

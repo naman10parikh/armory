@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-energy-charts
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T23:46:04Z"
+pushed_at: "2026-11-09T13:56:07Z"
 ---
 ## What it is
 Enables querying European electricity generation, prices, and capacity data from Fraunhofer ISE's Energy-Charts platform.

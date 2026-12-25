@@ -8,13 +8,13 @@ source_url: https://github.com/Aimino-Tech/opendocswork-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 163
+stars: 169
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-09-30T16:58:15Z"
+forks: 17
+pushed_at: "2026-11-10T12:24:15Z"
 ---
 ## What it is
 Rust-native MCP server for Office document processing (Excel, Word, PowerPoint) enabling sub-millisecond, local-first document manipulation and export to PDF.

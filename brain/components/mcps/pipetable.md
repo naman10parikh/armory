@@ -8,13 +8,13 @@ source_url: https://github.com/melihbirim/pipetable
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-27T12:55:35Z"
+pushed_at: "2026-10-30T21:27:42Z"
 ---
 ## What it is
 Query local CSV, Parquet, JSON and TSV files with real SQL via DuckDB. Gives your AI coding tool ground-truth data access instead of hallucinated answers.

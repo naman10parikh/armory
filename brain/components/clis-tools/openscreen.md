@@ -8,11 +8,14 @@ source_url: "https://github.com/getopenscreen/openscreen"
 license: MIT
 cli_compat: [claude, codex, cursor]
 maturity: beta
-stars: 10000
+stars: 9996
 eval_score: null
 verified_at: 2026-12-25
 related: [playwright-cli]
 tags: [screen-recording, demo, video, mcp, skill]
+mentions: 2
+forks: 732
+pushed_at: "2026-12-25T15:49:17Z"
 ---
 ## What it is
 A free, open-source screen recorder for macOS, Windows and Linux. It has a command line, an MCP server and an agent skill.

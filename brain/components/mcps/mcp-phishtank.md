@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T20:59:53Z"
+pushed_at: "2026-11-17T01:14:26Z"
 ---
 ## What it is
 Enables checking URLs against the PhishTank phishing database to identify malicious sites.

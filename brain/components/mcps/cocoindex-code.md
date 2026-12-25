@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 257
 pushed_at: "2026-12-10T23:24:04Z"
+mentions: 1
 ---
 ## What it is
 embedded code search engine CLI -AST based that just works - improves speed and efficiency for coding agent

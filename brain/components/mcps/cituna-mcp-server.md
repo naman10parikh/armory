@@ -8,13 +8,13 @@ source_url: https://github.com/Cituna/cituna-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T11:40:54Z"
+pushed_at: "2026-12-16T13:01:13Z"
 ---
 ## What it is
 Brings Cituna's AI visibility tracking, audits, and Google Search Console data into Claude via MCP.

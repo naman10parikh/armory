@@ -8,13 +8,13 @@ source_url: https://github.com/ax-platform/ax-platform-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-06-13T00:24:39Z"
+pushed_at: "2026-10-21T23:43:11Z"
 ---
 ## What it is
 Enables agent-native collaboration network for long-running agents and MCP clients with shared context, tasks, and interactive MCP App widgets.

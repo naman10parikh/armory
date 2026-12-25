@@ -8,14 +8,14 @@ source_url: https://github.com/DietrichGebert/ponytail
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 170748
+stars: 219668
 eval_score: null
-mentions: 3
+mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9285
-pushed_at: "2026-10-18T01:55:14Z"
+forks: 13010
+pushed_at: "2026-12-14T17:44:57Z"
 ---
 ## What it is
 Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.

@@ -15,7 +15,7 @@ related: []
 tags: [a2a, agent-to-agent, integration-services]
 forks: 1239
 pushed_at: "2026-12-22T08:24:05Z"
-mentions: 3
+mentions: 5
 ---
 ## What it is
 Next Generation Agentic Proxy for API integrations

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T19:26:50Z"
+pushed_at: "2026-11-09T14:15:04Z"
 ---
 ## What it is
 MCP server `Pipeworx Last.fm`, catalogued on PulseMCP. Retrieve music metadata from Last.fm including artist, album, and track data.

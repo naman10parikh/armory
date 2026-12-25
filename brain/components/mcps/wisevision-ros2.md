@@ -8,12 +8,12 @@ source_url: https://github.com/wise-vision/ros2_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 95
+stars: 102
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 17
-pushed_at: "2026-10-21T12:35:04Z"
+forks: 19
+pushed_at: "2026-12-10T14:28:04Z"
 ---
 ## What it is
 MCP server `ROS 2`, catalogued on PulseMCP. Bridges ROS 2 robotics systems with conversational interfaces, enabling topic publishing, service calling, message subscription, and historical data retrieval through natural language interactions for debugging and monitoring robotic applications.

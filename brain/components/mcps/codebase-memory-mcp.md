@@ -8,13 +8,13 @@ source_url: https://github.com/DeusData/codebase-memory-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 47085
+stars: 50376
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3862
-pushed_at: "2026-10-21T01:44:39Z"
+forks: 4192
+pushed_at: "2026-12-25T16:43:42Z"
 mentions: 2
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/scopecraft/command
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 174
+stars: 173
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
+forks: 21
 pushed_at: "2025-11-09T12:20:07Z"
 ---
 ## What it is

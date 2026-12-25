@@ -8,12 +8,12 @@ source_url: https://github.com/eunomia-bpf/mcptrace
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 75
+stars: 79
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-02-12T01:32:41Z"
+pushed_at: "2026-12-14T12:36:38Z"
 ---
 ## What it is
 MCP server `bpftrace`, catalogued on PulseMCP. Provides Linux kernel tracing capabilities through bpftrace integration with probe discovery, helper function documentation, asynchronous program execution with timeout protection, and buffered output retrieval for system debugging and performance monitoring.

@@ -12,8 +12,8 @@ stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-10-14T09:52:05Z"
+forks: 4
+pushed_at: "2026-12-24T22:03:23Z"
 ---
 ## What it is
 MCP server `Form.io UAG`, catalogued on PulseMCP. Universal Agent Gateway enabling agentic automation with Form.io forms and workflows.

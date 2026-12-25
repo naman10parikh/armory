@@ -8,13 +8,13 @@ source_url: https://github.com/jmpijll/fortimanager-code-mode-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-19T04:33:54Z"
+forks: 6
+pushed_at: "2026-12-21T05:23:59Z"
 ---
 ## What it is
 Enables AI agents to interact with Fortinet FortiManager through a minimal MCP interface using sandboxed JavaScript for querying the API spec and executing JSON-RPC calls.

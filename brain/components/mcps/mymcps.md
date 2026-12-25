@@ -8,13 +8,13 @@ source_url: https://github.com/0xtlt/MyMCPs
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T03:01:57Z"
+pushed_at: "2026-12-25T09:42:46Z"
 ---
 ## What it is
 Self-hosted MCP gateway that exposes a single MCP URL to AI agents and routes tools/resources to many upstream MCP servers behind it.

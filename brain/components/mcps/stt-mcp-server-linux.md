@@ -8,13 +8,13 @@ source_url: https://github.com/marcindulak/stt-mcp-server-linux
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-08-12T09:08:59Z"
+pushed_at: "2026-11-03T09:17:47Z"
 ---
 ## What it is
 Local speech-to-text MCP server for Linux that transcribes audio via push-to-talk (Right Ctrl) and injects the text into Claude's input stream in Tmux.

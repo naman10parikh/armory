@@ -8,13 +8,13 @@ source_url: https://github.com/rhishi99/agy-headless-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-09-29T03:02:17Z"
+forks: 7
+pushed_at: "2026-12-17T19:48:50Z"
 ---
 ## What it is
 Enables calling Google's Antigravity CLI (agy) headlessly through MCP, providing tools like agy_ask and agy_research for agents like Claude Code.

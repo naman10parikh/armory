@@ -8,12 +8,12 @@ source_url: https://github.com/peacprotocol/peac
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-19T17:37:11Z"
+pushed_at: "2026-12-24T15:43:12Z"
 ---
 ## What it is
 MCP server `PEAC Protocol`, catalogued on PulseMCP. Privacy-enhanced authentication and credential management protocol.

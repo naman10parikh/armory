@@ -8,13 +8,13 @@ source_url: https://github.com/xiaoxiao27110/taproot
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-30T06:04:38Z"
+pushed_at: "2026-12-07T05:56:50Z"
 ---
 ## What it is
 Enables managing SSH-managed clusters with tools for executing commands, file operations, and tmux sessions across multiple nodes.

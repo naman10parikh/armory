@@ -8,14 +8,14 @@ source_url: https://github.com/xlang-ai/OSWorld-V2
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 401
+stars: 500
 eval_score: null
-mentions: 1
+mentions: 3
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 58
-pushed_at: "2026-10-23T00:00:45Z"
+forks: 78
+pushed_at: "2026-12-20T11:26:38Z"
 ---
 ## What it is
 OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks

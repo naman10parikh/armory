@@ -1,0 +1,7 @@
+{
+  "name": "ptaczek-daw-mcp",
+  "description": "DAW MCP for prompting against Bitwig Studio and Ableton Live from Claude (and other AI agents)",
+  "source_repo": "ptaczek/daw-mcp",
+  "source_url": "https://github.com/ptaczek/daw-mcp",
+  "install": "# git clone --depth 1 https://github.com/ptaczek/daw-mcp\n# See source for mcpServers config block"
+}

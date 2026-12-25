@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-19T23:09:13Z"
+pushed_at: "2026-11-16T20:16:10Z"
 ---
 ## What it is
 MCP server `Ashby`, catalogued on PulseMCP. Ashby applicant tracking system integration for recruitment data via the Ashby ATS API.

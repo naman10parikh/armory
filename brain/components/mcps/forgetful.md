@@ -8,13 +8,13 @@ source_url: https://github.com/ScottRBK/forgetful
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 339
+stars: 347
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 34
-pushed_at: "2026-10-20T22:38:14Z"
+forks: 37
+pushed_at: "2026-12-22T05:06:26Z"
 ---
 ## What it is
 A storage and retrieval MCP server for AI agents using FastMCP, enabling persistent knowledge base with semantic search and automatic linking.

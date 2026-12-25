@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T01:09:33Z"
+pushed_at: "2026-11-09T14:23:03Z"
 ---
 ## What it is
 Access Great Britain electricity grid open data from the NESO API, enabling queries about generation, demand, and market data.

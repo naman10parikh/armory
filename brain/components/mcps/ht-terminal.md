@@ -8,12 +8,12 @@ source_url: https://github.com/memextech/ht-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 217
+stars: 219
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-02-02T11:26:04Z"
+pushed_at: "2026-12-09T15:57:17Z"
 ---
 ## What it is
 MCP server `HT Terminal`, catalogued on PulseMCP. Provides direct access to headless terminal sessions through a high-performance Rust implementation, enabling terminal automation, command execution with output capture, session management, and optional live preview for server administration workflows without manual console interaction.

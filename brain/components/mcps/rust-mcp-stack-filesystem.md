@@ -8,12 +8,12 @@ source_url: https://github.com/rust-mcp-stack/rust-mcp-filesystem
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 182
+stars: 194
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
-pushed_at: "2026-08-29T20:59:11Z"
+forks: 31
+pushed_at: "2026-12-25T15:45:36Z"
 ---
 ## What it is
 MCP server `Filesystem`, catalogued on PulseMCP. Provides secure, high-performance access to local filesystem operations with strict path validation, enabling read/write file manipulation while maintaining security boundaries.

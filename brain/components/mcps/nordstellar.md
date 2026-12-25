@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-20T08:10:02Z"
+pushed_at: "2026-12-21T11:49:00Z"
 ---
 ## What it is
 MCP server `NordStellar`, catalogued on PulseMCP. Official MCP server for NordStellar threat exposure management platform, enabling natural language queries for attack surface data, dark web search, and security monitoring.

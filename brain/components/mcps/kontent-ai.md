@@ -8,12 +8,12 @@ source_url: https://github.com/kontent-ai/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-10-21T11:42:13Z"
+pushed_at: "2026-11-12T12:39:00Z"
 ---
 ## What it is
 MCP server `Kontent.ai`, catalogued on PulseMCP. Manage content, types, taxonomies, and workflows in Kontent.ai headless CMS

@@ -8,11 +8,11 @@ source_url: https://github.com/verygoodplugins/robinhood-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 40
+stars: 43
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-07-29T15:44:26Z"
 ---
 ## What it is

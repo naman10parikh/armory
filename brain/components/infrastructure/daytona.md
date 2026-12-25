@@ -13,7 +13,7 @@ eval_score: 1
 verified_at: 2026-12-25
 related: []
 tags: [infrastructure, dev-environments]
-mentions: 9
+mentions: 12
 forks: 5655
 pushed_at: "2026-07-24T07:12:07Z"
 ---

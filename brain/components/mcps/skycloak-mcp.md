@@ -8,13 +8,13 @@ source_url: https://github.com/sky-cloak/skycloak-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-17T03:59:21Z"
+forks: 1
+pushed_at: "2026-12-25T20:03:57Z"
 ---
 ## What it is
 Official MCP server for Skycloak (managed Keycloak) that enables managing clusters, realms, applications, identity providers, users, themes, exports, SIEM destinations, and webhooks through natural language, with OAuth or API key authentication.

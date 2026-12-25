@@ -8,12 +8,12 @@ source_url: https://github.com/slingdata-io/sling-python
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 72
+stars: 71
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-09-30T11:03:42Z"
+pushed_at: "2026-12-23T19:02:28Z"
 ---
 ## What it is
 MCP server `Sling`, catalogued on PulseMCP. Data integration tool for querying databases, running data pipelines, and managing replications across 30+ systems

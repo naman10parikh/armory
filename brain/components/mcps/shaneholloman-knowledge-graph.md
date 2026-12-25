@@ -8,11 +8,11 @@ source_url: https://github.com/shaneholloman/mcp-knowledge-graph
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 886
+stars: 887
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 103
+forks: 100
 pushed_at: "2026-05-29T12:57:51Z"
 ---
 ## What it is

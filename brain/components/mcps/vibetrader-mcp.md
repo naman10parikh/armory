@@ -8,13 +8,13 @@ source_url: https://github.com/etbars/vibetrader-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-10-20T11:36:58Z"
+pushed_at: "2026-12-07T16:17:10Z"
 ---
 ## What it is
 Enables AI assistants to trade stocks directly through natural language by creating and managing bots, executing trades, accessing market data, and backtesting strategies.

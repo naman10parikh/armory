@@ -8,11 +8,11 @@ source_url: https://github.com/cookjohn/teammcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 56
+stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-06-15T15:23:42Z"
 ---
 ## What it is

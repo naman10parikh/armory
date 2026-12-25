@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-17T03:31:27Z"
+pushed_at: "2026-11-09T14:38:47Z"
 ---
 ## What it is
 Enables access to South African Reserve Bank data via natural language queries, part of the Pipeworx MCP gateway.

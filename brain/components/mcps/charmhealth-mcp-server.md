@@ -8,13 +8,13 @@ source_url: https://github.com/CharmHealth/charm-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-10-20T06:02:43Z"
+pushed_at: "2026-12-24T10:46:47Z"
 ---
 ## What it is
 An MCP server for CharmHealth EHR that allows LLMs and MCP clients to interact with patient records, encounters, and practice information.

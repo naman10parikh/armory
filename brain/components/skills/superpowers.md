@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [claude-code, agent-skills]
 stars: 343176
-mentions: 4
+mentions: 10
 forks: 30380
 pushed_at: "2026-12-24T02:10:43Z"
 ---

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-18T21:22:36Z"
+pushed_at: "2026-11-09T14:31:43Z"
 ---
 ## What it is
 MCP server `Patents`, catalogued on PulseMCP. Queries patent records, inventors, and assignees from PatentsView.

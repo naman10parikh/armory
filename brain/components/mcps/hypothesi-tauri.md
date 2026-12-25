@@ -8,12 +8,12 @@ source_url: https://github.com/hypothesi/mcp-server-tauri
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 325
+stars: 346
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 45
-pushed_at: "2026-10-13T03:11:55Z"
+forks: 48
+pushed_at: "2026-12-10T01:15:11Z"
 ---
 ## What it is
 MCP server `Tauri`, catalogued on PulseMCP. Integrates with Tauri v2 applications during development

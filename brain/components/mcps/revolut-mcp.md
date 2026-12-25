@@ -8,13 +8,13 @@ source_url: https://github.com/jeff-nasseri/revolut-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 34
+stars: 41
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-10-04T23:10:53Z"
+forks: 9
+pushed_at: "2026-11-11T17:48:30Z"
 ---
 ## What it is
 Bridges AI assistants with the Revolut Business API to enable banking operations such as listing accounts, checking balances, viewing transactions, managing counterparties, and initiating transfers through natural language.

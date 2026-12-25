@@ -8,13 +8,13 @@ source_url: https://github.com/jgravelle/jdatamunch-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 82
+stars: 84
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 20
-pushed_at: "2026-10-21T12:48:06Z"
+pushed_at: "2026-12-14T15:27:04Z"
 ---
 ## What it is
 MCP server for tabular data retrieval that indexes local CSV, Excel, Parquet, and JSONL files once and answers questions via column profiles, filtered rows, server-side aggregations, and joins, drastically reducing token usage for large datasets.

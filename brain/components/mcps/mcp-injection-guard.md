@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-16T02:11:46Z"
+pushed_at: "2026-12-08T17:10:23Z"
 ---
 ## What it is
 Blocks indirect prompt injection by tracking data provenance, not text patterns. Enables safe agent interaction with untrusted content.

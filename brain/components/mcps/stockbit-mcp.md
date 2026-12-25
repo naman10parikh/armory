@@ -8,13 +8,13 @@ source_url: https://github.com/INo-xious/stockbit-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 54
+stars: 72
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
-pushed_at: "2026-10-19T12:45:12Z"
+forks: 27
+pushed_at: "2026-12-21T12:44:55Z"
 ---
 ## What it is
 Read-only MCP server for Stockbit (IDX market data) providing broker summary/bandarmology, quotes, top movers, orderbook, fundamentals, and sentiment using your own session. Unofficial and does not place orders.

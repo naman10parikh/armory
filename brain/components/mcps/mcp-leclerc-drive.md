@@ -8,13 +8,13 @@ source_url: https://github.com/skunkobi/mcp-leclerc-drive
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 41
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-07-11T10:04:24Z"
+forks: 9
+pushed_at: "2026-12-21T06:32:24Z"
 ---
 ## What it is
 MCP server for E.Leclerc Drive that enables searching products, managing a cart, and preparing grocery orders natively through natural language.

@@ -15,7 +15,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 3654
 pushed_at: "2026-12-21T14:50:55Z"
-mentions: 4
+mentions: 5
 ---
 ## What it is
 MCP server `Playwright Browser Automation`, catalogued on PulseMCP. Enables web browser control for navigating websites, capturing page snapshots, interacting with elements, and taking screenshots through Playwright's automation capabilities.

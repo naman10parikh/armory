@@ -8,12 +8,12 @@ source_url: https://github.com/kentaroajisaka/labor-law-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 65
+stars: 67
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-09-14T06:06:12Z"
+forks: 8
+pushed_at: "2026-12-21T06:00:27Z"
 ---
 ## What it is
 MCP server `Japanese Labor Law`, catalogued on PulseMCP. Retrieves Japanese labor and social insurance laws, MHLW administrative notices, and JAISH safety regulations from government databases.

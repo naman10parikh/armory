@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-13T06:22:55Z"
+forks: 1
+pushed_at: "2026-12-07T05:28:05Z"
 ---
 ## What it is
 Enables AI agents to search local Markdown documents using natural language, with automatic indexing and section-level retrieval.

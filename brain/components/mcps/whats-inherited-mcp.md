@@ -8,13 +8,13 @@ source_url: https://github.com/stcmain/whats-inherited-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-17T07:22:42Z"
+forks: 1
+pushed_at: "2026-12-23T03:16:27Z"
 ---
 ## What it is
 Enumerates everything in a code checkout addressed to an AI agent, including instruction files, hook commands, declared MCP servers, and skills/subagents, so you can review what your agent will actually follow.

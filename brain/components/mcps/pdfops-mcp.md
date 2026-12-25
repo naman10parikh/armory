@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-30T21:00:43Z"
+pushed_at: "2026-12-24T08:42:23Z"
 ---
 ## What it is
 AI agents can inspect, fill, merge PDFs, and generate invoices deterministically using local file paths, without PDF bytes passing through the model context.

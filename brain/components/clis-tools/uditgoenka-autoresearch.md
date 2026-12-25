@@ -10,7 +10,7 @@ cli_compat: [claude, codex, opencode]
 maturity: experimental
 stars: 6994
 eval_score: null
-mentions: 1
+mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]

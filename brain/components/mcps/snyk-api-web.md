@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-09T12:24:33Z"
+pushed_at: "2026-11-28T11:04:17Z"
 ---
 ## What it is
 MCP server `Snyk API & Web`, catalogued on PulseMCP. Run DAST scans, onboard scan targets, configure authentication, and triage Dynamic Application Security Testing findings through natural language using the official Snyk MCP server.

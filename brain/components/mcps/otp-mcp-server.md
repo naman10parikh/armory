@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-10T01:50:33Z"
+pushed_at: "2026-10-30T14:08:00Z"
 ---
 ## What it is
 Enables AI assistants to query cross-organizational best practices, learnings, publishers, and patterns from the OTP network.

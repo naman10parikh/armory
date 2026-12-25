@@ -15,6 +15,7 @@ related: [frame-io]
 tags: [mcp, video, review]
 forks: 11
 pushed_at: "2026-12-14T08:08:41Z"
+mentions: 1
 ---
 ## What it is
 A review page on your own machine for video made by a coding agent. It works with Hyperframes, Remotion, or any tool that renders an mp4.

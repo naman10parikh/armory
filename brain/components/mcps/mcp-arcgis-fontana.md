@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T04:03:05Z"
+pushed_at: "2026-11-09T13:28:53Z"
 ---
 ## What it is
 Enables searching and querying City of Fontana, California open geospatial data (parcels, zoning, public works) via ArcGIS Feature Services.

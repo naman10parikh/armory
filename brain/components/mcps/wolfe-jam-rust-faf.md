@@ -8,12 +8,12 @@ source_url: https://github.com/wolfe-jam/rust-faf-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-14T21:57:31Z"
+pushed_at: "2026-12-13T18:23:29Z"
 ---
 ## What it is
 MCP server `Rust FAF`, catalogued on PulseMCP. Rust-native server for the FAF (Foundational AI-context Format), providing structured project context in IANA-registered YAML format.

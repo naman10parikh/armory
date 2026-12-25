@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-05T12:42:17Z"
+pushed_at: "2026-12-22T17:46:22Z"
 ---
 ## What it is
 MCP server `Mac Letterhead`, catalogued on PulseMCP. Professional letterhead PDF generator for macOS with Markdown support and smart margin detection

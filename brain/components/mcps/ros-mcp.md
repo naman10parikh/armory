@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-08T04:43:14Z"
+pushed_at: "2026-11-21T03:48:41Z"
 ---
 ## What it is
 Enables management of multiple MikroTik RouterOS devices over SSH via two tools: device listing and command execution.

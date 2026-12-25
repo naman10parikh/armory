@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T20:09:04Z"
+pushed_at: "2026-11-09T14:27:32Z"
 ---
 ## What it is
 OpenCorporates MCP provides free, no-auth access to global company registry data with rate limiting, enabling AI agents to look up company information.

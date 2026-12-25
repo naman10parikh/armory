@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-19T05:45:05Z"
+forks: 1
+pushed_at: "2026-12-23T04:30:17Z"
 ---
 ## What it is
 An asynchronous MCP server for Sophos Firewall, enabling AI assistants to manage, audit, and troubleshoot network security infrastructure.

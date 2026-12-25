@@ -8,13 +8,13 @@ source_url: https://github.com/McCANNParis/MCP_server_labellevie
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-21T05:23:39Z"
+forks: 4
+pushed_at: "2026-12-21T05:19:25Z"
 ---
 ## What it is
 MCP server for La Belle Vie grocery that lets an AI agent search the catalog, manage the basket, reorder past orders, check delivery coverage and slots, and prepare a ready-to-pay checkout summary without automating payment.

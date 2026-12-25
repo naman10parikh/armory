@@ -8,13 +8,13 @@ source_url: https://github.com/vvooki-sys/loomem
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-21T12:00:55Z"
+pushed_at: "2026-12-24T13:04:51Z"
 ---
 ## What it is
 { "mcpServers": { "loomem": { "command": "loomem-cli", "args": ["mcp-stdio", "--url", "http://127.0.0.1:3030"] } } }

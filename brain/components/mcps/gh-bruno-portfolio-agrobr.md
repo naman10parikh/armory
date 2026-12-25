@@ -8,12 +8,12 @@ source_url: https://github.com/bruno-portfolio/agrobr-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
-pushed_at: "2026-10-10T19:57:08Z"
+forks: 10
+pushed_at: "2026-12-06T13:11:11Z"
 ---
 ## What it is
 MCP server `AgroBR`, catalogued on PulseMCP. Brazilian agricultural data — commodity prices, crop statistics, climate data, and deforestation tracking.

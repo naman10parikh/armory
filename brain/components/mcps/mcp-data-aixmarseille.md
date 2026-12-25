@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T03:48:45Z"
+pushed_at: "2026-11-09T13:46:00Z"
 ---
 ## What it is
 Enables searching and querying datasets from Aix-Marseille-Provence Open Data portal. Supports filtering, aggregation, and pagination via ODSQL.

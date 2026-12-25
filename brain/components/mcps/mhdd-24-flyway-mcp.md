@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-08T12:18:06Z"
+pushed_at: "2026-10-23T15:44:34Z"
 ---
 ## What it is
 MCP server that runs Flyway repair + migrate across multiple database projects for QA or Development environments.

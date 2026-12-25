@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-18T18:54:55Z"
+pushed_at: "2026-12-18T22:40:31Z"
 ---
 ## What it is
 MCP server `FusionAuth`, catalogued on PulseMCP. Identity and authentication platform with comprehensive user management capabilities

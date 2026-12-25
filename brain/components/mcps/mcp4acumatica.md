@@ -8,13 +8,13 @@ source_url: https://github.com/hallboys/MCP4Acumatica
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 21
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
-pushed_at: "2026-09-29T23:08:04Z"
+forks: 21
+pushed_at: "2026-12-19T19:18:53Z"
 ---
 ## What it is
 Enables Claude to interact with Acumatica ERP through a remote MCP server with per-user OAuth, role-based access, and 44 tools for querying and managing ERP data.

@@ -8,13 +8,13 @@ source_url: https://github.com/eddiesanjuan/markupr
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-05-01T12:52:10Z"
+pushed_at: "2026-11-20T03:15:25Z"
 ---
 ## What it is
 Enables AI coding agents to capture screen and voice recordings, extract timestamped frames, and receive structured Markdown reports with context for bug fixing and UI feedback.

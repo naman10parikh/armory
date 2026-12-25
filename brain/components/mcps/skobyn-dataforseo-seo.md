@@ -8,11 +8,11 @@ source_url: https://github.com/skobyn/dataforseo-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 82
+stars: 83
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 30
+forks: 29
 pushed_at: "2026-06-04T04:34:02Z"
 ---
 ## What it is

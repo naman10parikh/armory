@@ -8,13 +8,13 @@ source_url: https://github.com/streamsapps/nuberea-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-19T20:34:37Z"
+pushed_at: "2026-12-21T02:39:49Z"
 ---
 ## What it is
 Enables AI assistants to perform scholarly biblical research, including cross-references, Greek/Hebrew word studies, exegesis, and manuscript analysis, using NuBerea's theological tools.

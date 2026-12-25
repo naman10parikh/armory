@@ -8,14 +8,14 @@ source_url: https://github.com/ai-dynamo/dynamo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8768
+stars: 8769
 eval_score: null
-mentions: 2
+mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 2075
-pushed_at: "2026-12-25T07:24:36Z"
+pushed_at: "2026-12-25T19:06:06Z"
 ---
 ## What it is
 A Datacenter Scale Distributed Inference Serving Framework

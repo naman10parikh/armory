@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 1
 forks: 1
-pushed_at: "2026-09-04T15:50:39Z"
+pushed_at: "2026-12-02T08:59:11Z"
 ---
 ## What it is
 Central Bank of Russia (ЦБ РФ) data — currency exchange rates (daily and historical), key interest rate, inflation, and aggregated macro statistics. Five typed tools backed by an in-memory TTL cache. No API key required.

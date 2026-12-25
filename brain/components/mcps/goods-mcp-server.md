@@ -8,13 +8,13 @@ source_url: https://github.com/handaas/goods-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-19T09:57:26Z"
+pushed_at: "2026-12-08T07:05:02Z"
 ---
 ## What it is
 提供商品搜索、画像、品牌、价格、渠道和销售趋势分析能力，帮助用户开展选品、竞品研究和电商经营分析。

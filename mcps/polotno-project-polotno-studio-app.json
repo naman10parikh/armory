@@ -1,0 +1,7 @@
+{
+  "name": "polotno-project-polotno-studio-app",
+  "description": "Polotno App — free desktop design editor with a built-in MCP server for AI agents",
+  "source_repo": "polotno-project/polotno-studio-app",
+  "source_url": "https://github.com/polotno-project/polotno-studio-app",
+  "install": "# git clone --depth 1 https://github.com/polotno-project/polotno-studio-app\n# See source for mcpServers config block"
+}

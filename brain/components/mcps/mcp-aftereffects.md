@@ -8,13 +8,13 @@ source_url: https://github.com/kumoproductions/mcp-aftereffects
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 126
+stars: 260
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-10-16T08:40:53Z"
+forks: 22
+pushed_at: "2026-12-16T17:27:01Z"
 ---
 ## What it is
 MCP server that lets LLMs drive Adobe After Effects, enabling project inspection, comp/layer mutations with undo support, JSON checkpoint/restore, and render-verification of edits.

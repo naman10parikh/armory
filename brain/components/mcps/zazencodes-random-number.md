@@ -8,11 +8,11 @@ source_url: https://github.com/zazencodes/random-number-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 51
+stars: 50
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
+forks: 6
 pushed_at: "2026-07-18T15:20:26Z"
 ---
 ## What it is

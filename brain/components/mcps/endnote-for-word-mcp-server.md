@@ -8,13 +8,13 @@ source_url: https://github.com/felimet/endnote-for-word
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T07:24:07Z"
+pushed_at: "2026-12-22T07:23:44Z"
 ---
 ## What it is
 Enables AI agents to manage citations in Microsoft Word via EndNote, including DOI-verified paper search, RIS import/export, and genuine CWYW IEEE citations.

@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 32
 pushed_at: "2026-11-25T23:31:59Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Secondhand Marketplace Search`, catalogued on PulseMCP. Searches multiple secondhand marketplaces including Facebook Marketplace, eBay, and Depop through a unified interface for price comparison and deal hunting across platforms.

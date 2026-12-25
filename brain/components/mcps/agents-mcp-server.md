@@ -8,13 +8,13 @@ source_url: https://github.com/Piotr1215/agents-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-02T13:17:04Z"
+forks: 1
+pushed_at: "2026-12-24T11:02:13Z"
 ---
 ## What it is
 MCP server for agent-to-agent communication over NATS with live session push via Claude Code Channels.

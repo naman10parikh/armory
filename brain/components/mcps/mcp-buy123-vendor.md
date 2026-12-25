@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-12T03:34:46Z"
+pushed_at: "2026-12-15T08:33:51Z"
 ---
 ## What it is
 Read-only MCP server for buy123 vendor portal, enabling AI assistants to query orders, returns, shipments, products, inventory, and more.

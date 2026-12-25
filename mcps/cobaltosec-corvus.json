@@ -1,0 +1,7 @@
+{
+  "name": "cobaltosec-corvus",
+  "description": "MCP server security testing framework",
+  "source_repo": "CobaltoSec/corvus",
+  "source_url": "https://github.com/CobaltoSec/corvus",
+  "install": "# git clone --depth 1 https://github.com/CobaltoSec/corvus\n# See source for mcpServers config block"
+}

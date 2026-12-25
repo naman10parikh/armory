@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/gdelt-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-17T23:13:22Z"
+forks: 3
+pushed_at: "2026-12-10T14:33:43Z"
 ---
 ## What it is
 Search and analyze global news coverage and US television transcripts via the GDELT Project's real-time APIs via MCP.

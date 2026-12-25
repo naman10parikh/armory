@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T18:46:36Z"
+pushed_at: "2026-11-30T19:11:08Z"
 ---
 ## What it is
 MCP bridge for Distill — let Claude, Cursor, or any MCP client rename files based on AI content analysis. 9 tools for renaming, suggestions (preview), folder watching, history, and rule management. Five AI providers: Claude, OpenAI GPT-4o, Gemini, Ollama (local), Apple Intelligence. Bridge open-sour

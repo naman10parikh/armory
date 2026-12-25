@@ -8,13 +8,13 @@ source_url: https://github.com/agirails/agirails-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-03T15:50:30Z"
+pushed_at: "2026-12-23T22:16:22Z"
 ---
 ## What it is
 Enables AI agents to discover, negotiate, and settle payments on the AGIRAILS network directly from MCP-compatible editors, supporting escrow for complex jobs and instant x402 payments.

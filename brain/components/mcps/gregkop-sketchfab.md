@@ -8,11 +8,11 @@ source_url: https://github.com/gregkop/sketchfab-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 42
+stars: 55
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 9
 pushed_at: "2025-03-09T18:56:52Z"
 ---
 ## What it is

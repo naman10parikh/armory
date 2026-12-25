@@ -8,13 +8,13 @@ source_url: https://github.com/ForkPoint/agent-lighthouse
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-20T13:36:00Z"
+forks: 2
+pushed_at: "2026-12-24T07:36:27Z"
 ---
 ## What it is
 Enables AI coding agents like Claude and Cursor to audit websites for AI agent readiness, checking 199 rules across agentic discovery, content structure, and technical SEO.

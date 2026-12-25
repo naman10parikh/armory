@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-03-29T12:28:34Z"
+pushed_at: "2026-10-31T09:33:00Z"
 ---
 ## What it is
 MCP server `IIITH Mess`, catalogued on PulseMCP. Manages IIIT Hyderabad cafeteria meal registrations, menus, bookings, and billing via campus intranet.

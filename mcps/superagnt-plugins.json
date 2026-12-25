@@ -1,0 +1,7 @@
+{
+  "name": "superagnt-plugins",
+  "description": "superagnt plugins for Claude Code: the MCP server and skills in one install, with blueprint workflows on top",
+  "source_repo": "superagnt/plugins",
+  "source_url": "https://github.com/superagnt/plugins",
+  "install": "# git clone --depth 1 https://github.com/superagnt/plugins\n# See source for mcpServers config block"
+}

@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, os-automation]
 stars: 15
-forks: 4
+forks: 7
 pushed_at: "2026-04-15T08:32:32Z"
 ---
 ## What it is

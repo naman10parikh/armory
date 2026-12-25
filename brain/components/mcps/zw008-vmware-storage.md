@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-19T00:29:58Z"
+pushed_at: "2026-12-23T15:40:30Z"
 ---
 ## What it is
 MCP server `VMware Storage by zw008`, catalogued on PulseMCP. VMware vSphere storage management covering datastores, iSCSI configuration, and vSAN health monitoring.

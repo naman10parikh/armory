@@ -15,6 +15,7 @@ related: []
 tags: [browser, e2b]
 forks: 195
 pushed_at: "2026-12-24T11:33:34Z"
+mentions: 1
 ---
 ## What it is
 E2B Desktop Sandbox: a cloud virtual desktop (Ubuntu + VNC) with Python SDK for screenshot, mouse, keyboard, and process control; designed for AI agents that need a full GUI environment in an isolated VM.

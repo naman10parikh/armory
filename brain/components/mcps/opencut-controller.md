@@ -8,13 +8,13 @@ source_url: https://github.com/JXUE0/opencut-controller
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-07-19T06:00:53Z"
+pushed_at: "2026-10-22T23:22:11Z"
 ---
 ## What it is
 Enables AI models to fully automate and control the OpenCut Video Editor through a comprehensive set of MCP tools for timeline manipulation, scene management, media handling, and rendering.

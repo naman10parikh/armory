@@ -8,12 +8,12 @@ source_url: https://github.com/marlinjai/email-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 25
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-10-20T11:47:37Z"
+forks: 20
+pushed_at: "2026-12-20T16:42:09Z"
 ---
 ## What it is
 MCP server `Email Sender`, catalogued on PulseMCP. Send emails via SMTP with attachment support and HTML formatting.

@@ -8,14 +8,14 @@ source_url: https://github.com/stickerdaniel/linkedin-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3967
+stars: 4608
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, mcps]
-forks: 699
-pushed_at: "2026-10-21T11:43:32Z"
+forks: 811
+pushed_at: "2026-12-25T04:46:42Z"
 ---
 ## What it is
 Open-source MCP server for LinkedIn. Give Claude and any MCP-compatible AI agent access to profiles, companies, jobs, and messages.

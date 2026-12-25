@@ -8,13 +8,13 @@ source_url: https://github.com/Liyux3/scholar-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-08T12:28:15Z"
+forks: 2
+pushed_at: "2026-11-18T15:57:32Z"
 ---
 ## What it is
 Multi-source academic paper search, citation graph exploration, and PDF download as an MCP server, designed for LLM agents doing research.

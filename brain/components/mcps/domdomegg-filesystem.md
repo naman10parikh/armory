@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-21T07:25:36Z"
+forks: 2
+pushed_at: "2026-12-23T16:22:31Z"
 ---
 ## What it is
 MCP server `Filesystem`, catalogued on PulseMCP. Read, create, and edit files

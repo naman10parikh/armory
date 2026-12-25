@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-24T15:38:00Z"
+pushed_at: "2026-12-13T14:56:06Z"
 ---
 ## What it is
 MCP server `Octopus Energy Japan`, catalogued on PulseMCP. Integrates with Octopus Energy Japan's GraphQL API for electricity consumption monitoring, account information, and postal area lookups.

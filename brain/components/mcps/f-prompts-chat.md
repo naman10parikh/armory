@@ -8,11 +8,11 @@ source_url: https://github.com/f/prompts.chat-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 36
+stars: 43
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 8
 pushed_at: "2026-03-28T21:22:49Z"
 ---
 ## What it is

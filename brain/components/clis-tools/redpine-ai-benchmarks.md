@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-10-05T15:00:47Z"
+pushed_at: "2026-11-18T12:23:45Z"
 ---
 ## What it is
 Public benchmarks for Redpine's products, starting with Redpine Science.

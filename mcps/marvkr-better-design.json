@@ -1,0 +1,7 @@
+{
+  "name": "marvkr-better-design",
+  "description": "Open-source design MCP server and shadcn/ui registry: every Better Design design system, with design tokens, UI principles and accessibility rules for Claude Code, Cursor, Codex and any MCP client. Browse the catalog at better-design.com/design-systems.",
+  "source_repo": "marvkr/better-design",
+  "source_url": "https://github.com/marvkr/better-design",
+  "install": "# git clone --depth 1 https://github.com/marvkr/better-design\n# See source for mcpServers config block"
+}

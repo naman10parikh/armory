@@ -8,13 +8,13 @@ source_url: https://github.com/GSA-TTS/mcp-hackathon-template
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
-pushed_at: "2026-10-07T20:57:10Z"
+forks: 29
+pushed_at: "2026-11-23T15:26:05Z"
 ---
 ## What it is
 Provides a template for building an MCP server with example tools, prompts, and resources, enabling developers to create a server that exposes data and actions to AI clients.

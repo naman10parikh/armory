@@ -8,13 +8,13 @@ source_url: https://github.com/AgriciDaniel/claude-seo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 36816
+stars: 36877
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, subagents]
-forks: 4820
+forks: 4829
 pushed_at: "2026-12-24T14:41:30Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/redhat-community-ai-tools/slack-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 42
+stars: 49
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 50
-pushed_at: "2026-10-17T03:02:32Z"
+forks: 56
+pushed_at: "2026-12-22T02:47:27Z"
 ---
 ## What it is
 Enables AI assistants to interact with Slack workspaces, providing tools for reading messages, posting content, managing channels, and more.

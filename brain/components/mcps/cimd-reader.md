@@ -8,13 +8,13 @@ source_url: https://github.com/AkxenTech/cimd-reader
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-24T22:07:53Z"
+pushed_at: "2026-10-29T01:04:51Z"
 ---
 ## What it is
 Enables testing and validation of MCP OAuth clients by observing whether they use Client ID Metadata Documents (CIMD), fall back to Dynamic Client Registration, or send static client IDs via a fake OAuth server and dashboard.

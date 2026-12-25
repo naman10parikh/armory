@@ -8,11 +8,11 @@ source_url: https://github.com/gomarble-ai/google-ads-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 146
+stars: 147
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 47
+forks: 48
 pushed_at: "2026-08-05T09:45:27Z"
 ---
 ## What it is

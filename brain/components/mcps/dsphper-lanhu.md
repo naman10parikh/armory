@@ -8,12 +8,12 @@ source_url: https://github.com/dsphper/lanhu-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2503
+stars: 2676
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 272
-pushed_at: "2026-10-13T12:39:44Z"
+forks: 291
+pushed_at: "2026-11-30T09:24:28Z"
 ---
 ## What it is
 MCP server `Lanhu`, catalogued on PulseMCP. Extracts design specifications and requirements from Lanhu design collaboration platform

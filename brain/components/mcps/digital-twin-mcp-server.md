@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-03T20:46:13Z"
+pushed_at: "2026-12-25T17:38:04Z"
 ---
 ## What it is
 MCP server for Digital Twin learner data, providing tools for AI Guide to explore metamodel and manage twin data with access control.

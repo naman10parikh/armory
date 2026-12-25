@@ -8,12 +8,12 @@ source_url: https://github.com/rm-rf-prod/groundtruth-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-10-15T12:34:08Z"
+forks: 1
+pushed_at: "2026-12-25T19:49:25Z"
 ---
 ## What it is
 MCP server `GroundTruth`, catalogued on PulseMCP. Live documentation fetcher and code auditor covering 363+ libraries with 100+ security and best-practice audit patterns.

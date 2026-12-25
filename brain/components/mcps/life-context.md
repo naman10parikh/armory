@@ -8,12 +8,12 @@ source_url: https://github.com/MSIH/life-context
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-08-01T22:58:06Z"
 ---
 ## What it is

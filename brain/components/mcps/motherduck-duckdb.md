@@ -8,12 +8,12 @@ source_url: https://github.com/motherduckdb/mcp-server-motherduck
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 533
+stars: 550
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 89
-pushed_at: "2026-10-07T14:42:51Z"
+forks: 97
+pushed_at: "2026-11-14T04:51:26Z"
 ---
 ## What it is
 MCP server `MotherDuck & DuckDB`, catalogued on PulseMCP. Integrates MotherDuck and local DuckDB databases for flexible querying and analysis of structured data in MCP-compatible environments.

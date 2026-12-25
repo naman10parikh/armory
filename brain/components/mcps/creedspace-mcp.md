@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-19T17:28:47Z"
+pushed_at: "2026-12-18T05:46:43Z"
 ---
 ## What it is
 AI safety guardrails for any LLM in ~10 seconds: constitutional-AI content evaluation over MCP, with six configurable personas.

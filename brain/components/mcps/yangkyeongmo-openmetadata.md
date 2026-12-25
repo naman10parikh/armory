@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 18
-pushed_at: "2025-08-26T04:30:53Z"
+pushed_at: "2026-11-16T05:18:26Z"
 ---
 ## What it is
 MCP server `OpenMetadata`, catalogued on PulseMCP. Integrates with OpenMetadata to enable querying and manipulating metadata across data assets for governance, cataloging, and lineage tracking.

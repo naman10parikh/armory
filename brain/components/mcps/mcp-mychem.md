@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:49:08Z"
+pushed_at: "2026-11-09T14:21:24Z"
 ---
 ## What it is
 Provides access to dataset statistics and metadata for MyChem.info, a chemical database.

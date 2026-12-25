@@ -8,12 +8,12 @@ source_url: https://github.com/automatelab-tech/n8n-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-20T08:20:11Z"
+pushed_at: "2026-10-22T08:22:55Z"
 ---
 ## What it is
 MCP server `ratamaha-git n8n`, catalogued on PulseMCP. Community MCP server for n8n that provides workflow generation, linting, execution diagnosis, and live n8n instance management.

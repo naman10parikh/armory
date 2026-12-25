@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T03:46:24Z"
+pushed_at: "2026-12-24T02:34:46Z"
 ---
 ## What it is
 MCP server `Keyword Extractor AI`, catalogued on PulseMCP. Python MCP server for extracting keywords from text content.

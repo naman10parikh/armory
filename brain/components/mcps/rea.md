@@ -15,7 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 121349
 pushed_at: "2026-12-25T07:36:27Z"
-mentions: 2
+mentions: 3
 ---
 ## What it is
 MCP server that enables agents to reverse engineer applications, from high-level behavior down to native binaries, using tools like Hopper and Ghidra.

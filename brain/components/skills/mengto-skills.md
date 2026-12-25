@@ -8,13 +8,13 @@ source_url: https://github.com/MengTo/Skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13947
+stars: 14025
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 1449
+forks: 1457
 pushed_at: "2026-12-21T09:29:42Z"
 ---
 ## What it is

@@ -12,8 +12,8 @@ stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-10-02T18:37:20Z"
+forks: 5
+pushed_at: "2026-10-22T15:59:19Z"
 ---
 ## What it is
 MCP server `Agentic Terminal`, catalogued on PulseMCP. Verified merchant directory for agentic payments over Lightning, L402, BOLT12, and USDT — search, verify, and pay.

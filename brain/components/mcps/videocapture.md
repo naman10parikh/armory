@@ -12,7 +12,7 @@ stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp]
-forks: 9
+forks: 11
 pushed_at: "2025-03-28T01:38:43Z"
 ---
 

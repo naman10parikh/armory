@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-23T14:40:17Z"
+pushed_at: "2026-12-21T07:00:47Z"
 ---
 ## What it is
 MCP server `IQ.wiki`, catalogued on PulseMCP. Provides structured access to IQ.wiki's blockchain encyclopedia data through GraphQL queries for retrieving specific wikis, user contributions, and detailed content change histories

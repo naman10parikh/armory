@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-29T19:16:21Z"
+pushed_at: "2026-12-03T12:08:46Z"
 ---
 ## What it is
 MCP server that connects an LLM via Ollama to security tools for autonomous or guided penetration testing from a terminal interface.

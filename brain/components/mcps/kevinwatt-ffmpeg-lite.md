@@ -8,11 +8,11 @@ source_url: https://github.com/kevinwatt/ffmpeg-mcp-lite
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 28
+stars: 29
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
+forks: 6
 pushed_at: "2026-05-08T15:55:54Z"
 ---
 ## What it is

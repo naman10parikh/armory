@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-08T22:26:33Z"
+pushed_at: "2026-11-05T11:08:32Z"
 ---
 ## What it is
 MCP server providing tools to search luxury watch inventory, auction records, market estimates, and brand info from mostexpensivewatches.net. Enables AI agents to access documented ultra-luxury watch data without an API key.

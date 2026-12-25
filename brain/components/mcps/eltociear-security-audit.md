@@ -12,8 +12,8 @@ stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-09-30T04:21:59Z"
+forks: 3
+pushed_at: "2026-12-25T15:14:08Z"
 ---
 ## What it is
 MCP server `MCP Security Audit`, catalogued on PulseMCP. Scan MCP servers, AI agent skills, and plugins for 68+ security attack signatures including credential theft and code execution patterns.

@@ -8,12 +8,12 @@ source_url: https://github.com/ninetails-io/gnucash-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 80
+stars: 97
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
+forks: 20
 pushed_at: "2026-10-09T12:17:25Z"
 ---
 ## What it is

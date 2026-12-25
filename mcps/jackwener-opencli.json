@@ -1,0 +1,7 @@
+{
+  "name": "jackwener-opencli",
+  "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+  "source_repo": "jackwener/opencli",
+  "source_url": "https://github.com/jackwener/opencli",
+  "install": "# git clone --depth 1 https://github.com/jackwener/opencli\n# See source for mcpServers config block"
+}

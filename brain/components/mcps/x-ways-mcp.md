@@ -8,13 +8,13 @@ source_url: https://github.com/Donovoi/X-Ways-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-03T10:59:08Z"
+pushed_at: "2026-11-11T04:18:28Z"
 ---
 ## What it is
 Enables triage, installation validation, and controlled automation of X-Ways Forensics and related tools through structured MCP tools for agents.

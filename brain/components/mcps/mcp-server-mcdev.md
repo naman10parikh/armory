@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T12:01:50Z"
+pushed_at: "2026-12-18T22:33:06Z"
 ---
 ## What it is
 Enables AI assistants to search sfmc-devtools wiki offline, explain config concepts, walk component checklists, and list metadata types via mcdev.

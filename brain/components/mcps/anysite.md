@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 20
-pushed_at: "2026-08-06T23:39:21Z"
+pushed_at: "2026-12-23T22:29:18Z"
 ---
 ## What it is
 MCP server `Anysite`, catalogued on PulseMCP. Access LinkedIn, Instagram, Twitter, and Reddit data through one API. No scraping. No maintenance.

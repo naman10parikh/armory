@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-03-10T22:29:07Z"
+pushed_at: "2026-10-28T10:09:50Z"
 ---
 ## What it is
 MCP server that gives Claude Code reliable access to clipboard images and screenshots, fixing broken paste in iTerm2.

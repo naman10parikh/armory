@@ -1,0 +1,7 @@
+{
+  "name": "timurrakhmatullin86-mcp-drill",
+  "description": "Fault injection and reliability scoring for MCP servers",
+  "source_repo": "TimurRakhmatullin86/mcp-drill",
+  "source_url": "https://github.com/TimurRakhmatullin86/mcp-drill",
+  "install": "# git clone --depth 1 https://github.com/TimurRakhmatullin86/mcp-drill\n# See source for mcpServers config block"
+}

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
-stars: 87
-forks: 31
-pushed_at: "2026-10-07T15:44:27Z"
+stars: 91
+forks: 30
+pushed_at: "2026-12-11T07:51:01Z"
 ---
 ## What it is
 MCP server for Naver Search API integration, supporting blog, news, shopping search and DataLab analytics features.

@@ -8,11 +8,11 @@ source_url: https://github.com/jeenyjai/mcp-test-utils
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2026-10-19T15:17:45Z"
 ---
 ## What it is

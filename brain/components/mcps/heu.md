@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-25T16:32:54Z"
+pushed_at: "2026-11-23T16:16:42Z"
 ---
 ## What it is
 MCP server `HEU Legal`, catalogued on PulseMCP. Manages HEU Legal e-signature documents, prompts signers, and downloads signed PDFs via API.

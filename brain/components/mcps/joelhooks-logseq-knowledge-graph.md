@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-01-21T15:28:41Z"
+pushed_at: "2026-12-09T17:45:20Z"
 ---
 ## What it is
 MCP server `Logseq Knowledge Graph`, catalogued on PulseMCP. Integrates with Logseq knowledge graphs to enable retrieval, analysis, and manipulation of personal knowledge bases through tools for page content access, journal summaries, connection analysis, and concept linking.

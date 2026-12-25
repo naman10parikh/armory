@@ -8,13 +8,13 @@ source_url: https://github.com/kristianedlund/hardcover-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-20T12:38:42Z"
+forks: 2
+pushed_at: "2026-12-01T12:41:18Z"
 ---
 ## What it is
 Connects AI assistants to the Hardcover book library, enabling natural language book searches, reading status updates, list management, and library exploration.

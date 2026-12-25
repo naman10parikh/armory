@@ -8,12 +8,12 @@ source_url: https://github.com/google/BIG-bench
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 3245
+stars: 3241
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, benchmark, google, academic]
-forks: 617
+forks: 619
 pushed_at: "2024-07-19T11:57:37Z"
 ---
 ## What it is

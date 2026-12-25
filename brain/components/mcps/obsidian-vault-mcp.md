@@ -8,13 +8,13 @@ source_url: https://github.com/luffysolution-svg/obsidian-vault-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 94
+stars: 97
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-08-11T06:56:17Z"
+forks: 8
+pushed_at: "2026-12-05T22:52:47Z"
 ---
 ## What it is
 An MCP server that integrates Zotero and MinerU pipelines to import and manage academic literature in an Obsidian vault, enabling automated note creation, PDF parsing, and vault maintenance.

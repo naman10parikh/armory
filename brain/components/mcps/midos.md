@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-05-03T06:37:26Z"
+pushed_at: "2026-11-30T01:40:29Z"
 ---
 ## What it is
 MCP server `MidOS`, catalogued on PulseMCP. Curated developer knowledge library with validated patterns across 20+ tech stacks for AI coding agents.

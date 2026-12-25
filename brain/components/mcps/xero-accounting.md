@@ -8,12 +8,12 @@ source_url: https://github.com/xeroapi/xero-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 383
+stars: 404
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 205
-pushed_at: "2026-06-05T06:52:56Z"
+forks: 213
+pushed_at: "2026-11-10T01:23:24Z"
 ---
 ## What it is
 MCP server `Xero`, catalogued on PulseMCP. Provides a bridge to the Xero accounting API, enabling financial data interactions and accounting operations through OAuth2 custom connections for automated workflow management.

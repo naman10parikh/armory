@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-01T14:38:00Z"
+pushed_at: "2026-12-20T00:32:22Z"
 ---
 ## What it is
 Scans MCP tools for trust drift, composition risks, and runtime policy violations, with optional LLM explanations.

@@ -8,11 +8,11 @@ source_url: https://github.com/mineru98/mysql-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 28
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 7
 pushed_at: "2025-03-23T12:46:08Z"
 ---
 ## What it is

@@ -1,0 +1,7 @@
+{
+  "name": "dan6684-smart-connections-mcp",
+  "description": "MCP server that exposes Obsidian Smart Connections vector database to Claude Code via semantic search",
+  "source_repo": "dan6684/smart-connections-mcp",
+  "source_url": "https://github.com/dan6684/smart-connections-mcp",
+  "install": "# git clone --depth 1 https://github.com/dan6684/smart-connections-mcp\n# See source for mcpServers config block"
+}

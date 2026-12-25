@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-31T05:42:48Z"
+pushed_at: "2026-11-13T17:01:24Z"
 ---
 ## What it is
 MCP server `Ratchet Clinical Charting`, catalogued on PulseMCP. Clinical charting with Claude — document patient visits and send to EMR systems.

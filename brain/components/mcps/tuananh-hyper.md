@@ -8,12 +8,12 @@ source_url: https://github.com/hyper-mcp-rs/hyper-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 882
+stars: 885
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 66
-pushed_at: "2026-10-21T09:56:35Z"
+forks: 67
+pushed_at: "2026-12-24T17:36:35Z"
 ---
 ## What it is
 MCP server `Hyper`, catalogued on PulseMCP. Enhance this server with plugins written in any WebAssembly-compatible programming language.

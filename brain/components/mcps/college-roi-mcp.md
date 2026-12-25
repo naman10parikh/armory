@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T01:09:38Z"
+pushed_at: "2026-11-10T04:30:35Z"
 ---
 ## What it is
 MCP server providing U.S. college ROI data (30-year NPV, major ROI, best-value rankings, and out-of-state tuition penalty) by wrapping a free, keyless API.

@@ -8,13 +8,13 @@ source_url: https://github.com/habedi/omni-lpr
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26
+stars: 28
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-07-05T19:30:55Z"
+pushed_at: "2026-11-02T18:48:54Z"
 ---
 ## What it is
 A multi-interface (REST and MCP) server for automatic license plate recognition.

@@ -1,0 +1,7 @@
+{
+  "name": "facebook-mcpguard-dynamic",
+  "description": "Kernel-level eBPF sandbox for securing LLM agent tool calls made through the Model Context Protocol (MCP)",
+  "source_repo": "facebook/mcpguard-dynamic",
+  "source_url": "https://github.com/facebook/mcpguard-dynamic",
+  "install": "# git clone --depth 1 https://github.com/facebook/mcpguard-dynamic\n# See source for mcpServers config block"
+}

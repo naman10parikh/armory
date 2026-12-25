@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-10T15:20:01Z"
+pushed_at: "2026-11-17T10:13:25Z"
 ---
 ## What it is
 Enables AI assistants to search arXiv papers, retrieve metadata, browse categories, and read paper text.

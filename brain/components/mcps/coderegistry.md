@@ -8,12 +8,12 @@ source_url: https://github.com/the-code-registry/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-23T21:49:59Z"
+pushed_at: "2026-11-18T16:28:38Z"
 ---
 ## What it is
 MCP server `The Code Registry`, catalogued on PulseMCP. Enterprise code intelligence for M&A, security audits, and technical debt analysis.

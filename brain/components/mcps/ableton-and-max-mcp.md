@@ -8,13 +8,13 @@ source_url: https://github.com/TropinAlexey/ableton-and-max-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T23:02:12Z"
+pushed_at: "2026-12-08T15:37:52Z"
 ---
 ## What it is
 Enables Claude AI to control Ableton Live and Max for Live, allowing music production tasks like track management, MIDI editing, and pattern generation directly from conversation.

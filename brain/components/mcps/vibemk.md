@@ -8,13 +8,13 @@ source_url: https://github.com/chexma/vibeMK
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
-pushed_at: "2026-10-03T00:20:40Z"
+forks: 15
+pushed_at: "2026-11-01T09:57:50Z"
 ---
 ## What it is
 Enables complete management of CheckMK monitoring environments through natural language, including live monitoring, downtime scheduling, problem management, and configuration.

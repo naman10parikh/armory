@@ -8,13 +8,13 @@ source_url: https://github.com/strvmarv/total-recall
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-19T00:37:16Z"
+forks: 6
+pushed_at: "2026-12-25T20:30:40Z"
 ---
 ## What it is
 Persistent, cross-tool memory for AI coding assistants, enabling context retention across sessions, tools, and devices with a three-tier memory model and hybrid search.

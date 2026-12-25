@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-16T02:53:57Z"
+pushed_at: "2026-11-14T19:02:56Z"
 ---
 ## What it is
 An MCP server and CLI tool that allow LLMs to interact with CERN ROOT files.

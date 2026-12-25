@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2025-11-27T10:46:48Z"
+pushed_at: "2026-11-06T09:22:55Z"
 ---
 ## What it is
 MCP server `Gemini Image`, catalogued on PulseMCP. Integrates with Google's Gemini 2.5 Flash Image Preview model to generate images from text descriptions and edit existing images with configurable aspect ratios, automatic watermarking, and intelligent filename generation for content creation workflows.

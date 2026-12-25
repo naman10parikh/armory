@@ -8,11 +8,11 @@ source_url: https://github.com/alexander-zuev/supabase-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 833
+stars: 837
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 103
+forks: 104
 pushed_at: "2026-08-21T20:27:19Z"
 ---
 ## What it is

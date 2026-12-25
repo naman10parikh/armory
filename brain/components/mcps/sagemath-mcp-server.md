@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 1
 pushed_at: "2026-12-23T08:44:31Z"
+mentions: 1
 ---
 ## What it is
 A universal mathematics MCP server that gives LLM clients full access to SageMath for symbolic calculus, number theory, linear algebra, and more, with persistent state across tool calls.

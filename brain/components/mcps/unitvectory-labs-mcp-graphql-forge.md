@@ -13,7 +13,7 @@ related: []
 tags: [mcp, other-tools-and-integrations]
 stars: 5
 forks: 3
-pushed_at: "2026-10-18T12:54:54Z"
+pushed_at: "2026-12-19T14:58:44Z"
 ---
 ## What it is
 A lightweight, configuration-driven MCP server that exposes curated GraphQL queries as modular tools, enabling intentional API interactions from your agents.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T00:59:20Z"
+pushed_at: "2026-12-24T02:33:11Z"
 ---
 ## What it is
 MCP server `Canada AIDA AI`, catalogued on PulseMCP. Compliance tools for Canada's Artificial Intelligence and Data Act requirements.

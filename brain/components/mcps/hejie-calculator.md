@@ -8,12 +8,12 @@ source_url: https://github.com/githejie/mcp-server-calculator
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 160
+stars: 161
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-08-08T03:40:19Z"
+forks: 28
+pushed_at: "2026-12-11T09:20:59Z"
 ---
 ## What it is
 MCP server `Calculator`, catalogued on PulseMCP. Provides a secure mathematical expression evaluation service using Python's AST module for basic operations without relying on eval(), enabling quick calculations within conversations.

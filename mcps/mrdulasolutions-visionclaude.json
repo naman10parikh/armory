@@ -1,0 +1,7 @@
+{
+  "name": "mrdulasolutions-visionclaude",
+  "description": "Vision Claude allows users to connect phone or meta ray bans to claude cowork and chat via MCP server hosted locally.",
+  "source_repo": "mrdulasolutions/visionclaude",
+  "source_url": "https://github.com/mrdulasolutions/visionclaude",
+  "install": "# git clone --depth 1 https://github.com/mrdulasolutions/visionclaude\n# See source for mcpServers config block"
+}

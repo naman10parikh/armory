@@ -8,11 +8,11 @@ source_url: https://github.com/humansignal/label-studio-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 15
 pushed_at: "2025-05-30T10:03:53Z"
 ---
 ## What it is

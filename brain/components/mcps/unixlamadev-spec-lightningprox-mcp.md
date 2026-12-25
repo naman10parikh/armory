@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 2
 forks: 0
-pushed_at: "2026-03-18T03:03:52Z"
+pushed_at: "2026-11-05T19:14:34Z"
 ---
 ## What it is
 MCP server for LightningProx — pay-per-request AI access via Bitcoin Lightning. Supports vision/multimodal.

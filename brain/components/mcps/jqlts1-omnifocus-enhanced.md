@@ -8,7 +8,7 @@ source_url: https://github.com/jqlts1/omnifocus-mcp-enhanced
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 63
+stars: 68
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

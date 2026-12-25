@@ -8,11 +8,11 @@ source_url: https://github.com/gomarble-ai/facebook-ads-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 366
+stars: 374
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 111
+forks: 114
 pushed_at: "2026-08-05T09:45:30Z"
 ---
 ## What it is

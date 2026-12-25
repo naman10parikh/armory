@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T22:09:44Z"
+pushed_at: "2026-11-09T14:51:45Z"
 ---
 ## What it is
 Enables listing and reading curated US news, politics & government feeds, and fetching any RSS/Atom/RDF feed by URL.

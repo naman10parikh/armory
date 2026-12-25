@@ -8,13 +8,13 @@ source_url: https://github.com/Gen-Verse/RSI-Anything
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 829
+stars: 1276
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 67
+forks: 134
 pushed_at: "2026-10-13T10:00:45Z"
 ---
 ## What it is

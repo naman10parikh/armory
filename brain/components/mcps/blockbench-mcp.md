@@ -8,13 +8,13 @@ source_url: https://github.com/jasonjgardner/blockbench-mcp-plugin
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 546
+stars: 694
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 60
-pushed_at: "2026-10-16T23:06:38Z"
+forks: 73
+pushed_at: "2026-12-24T23:45:26Z"
 ---
 ## What it is
 Enables AI agents to create and edit 3D models in Blockbench via the Model Context Protocol.

@@ -8,12 +8,12 @@ source_url: https://github.com/thehesiod/psquare-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-09-29T21:16:50Z"
+forks: 8
+pushed_at: "2026-12-10T04:24:02Z"
 ---
 ## What it is
 MCP server `ParentSquare`, catalogued on PulseMCP. Access ParentSquare school-parent communication platform data including feeds, calendar events, messages, directories, and student information.

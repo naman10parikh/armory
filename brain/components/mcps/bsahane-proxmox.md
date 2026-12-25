@@ -8,11 +8,11 @@ source_url: https://github.com/bsahane/mcp-proxmox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 11
 pushed_at: "2025-11-01T14:56:15Z"
 ---
 ## What it is

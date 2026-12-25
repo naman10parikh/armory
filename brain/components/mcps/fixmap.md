@@ -8,13 +8,13 @@ source_url: https://github.com/aryamthecodebreaker/FixMap
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 28
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-21T10:05:25Z"
+pushed_at: "2026-12-23T06:29:36Z"
 ---
 ## What it is
 Deterministic, local-first repository context for coding agents. Maps an issue, prompt, or git diff to ranked files to read first, likely test commands, and review-risk notes—no API key required.

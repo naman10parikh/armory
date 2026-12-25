@@ -8,12 +8,12 @@ source_url: https://github.com/madebyaris/agent-orchestration
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-04-05T06:17:21Z"
 ---
 ## What it is

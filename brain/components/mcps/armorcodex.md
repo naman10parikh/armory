@@ -8,13 +8,13 @@ source_url: https://github.com/armoriq/armorCodex
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-20T21:07:43Z"
+pushed_at: "2026-12-22T16:43:26Z"
 ---
 ## What it is
 Intent-based security governance for OpenAI Codex and ChatGPT. Register intent plans before tool calls, apply natural-language policy rules, and get per-request audit logs across all your AI agents.

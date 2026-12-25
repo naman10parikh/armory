@@ -8,13 +8,13 @@ source_url: https://github.com/letta-ai/letta
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 25214
+stars: 25827
 eval_score: null
 mentions: 19
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, memory]
-forks: 2651
+forks: 2699
 pushed_at: "2026-10-18T22:28:04Z"
 ---
 ## What it is

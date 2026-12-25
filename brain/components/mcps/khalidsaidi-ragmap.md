@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 6
-forks: 2
-pushed_at: "2026-10-06T18:58:42Z"
+stars: 8
+forks: 3
+pushed_at: "2026-12-25T14:17:16Z"
 ---
 ## What it is
 MapRag: RAG-focused subregistry + MCP server to discover and route to retrieval-capable MCP servers using structured constraints and explainable ranking.

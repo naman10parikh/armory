@@ -8,13 +8,13 @@ source_url: https://github.com/ChrisBrooksbank/uk-parliament-mcp-lab
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-01T21:02:36Z"
+pushed_at: "2026-10-30T21:42:05Z"
 ---
 ## What it is
 An MCP server that gives AI assistants access to UK Parliament data. Query MPs, Lords, bills, votes, committees, debates, and more through AI assistants like Claude Desktop and VS Code Copilot.

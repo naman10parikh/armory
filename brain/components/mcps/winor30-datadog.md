@@ -8,12 +8,12 @@ source_url: https://github.com/winor30/mcp-server-datadog
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 143
+stars: 142
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 75
-pushed_at: "2026-10-21T04:08:45Z"
+forks: 72
+pushed_at: "2026-11-11T17:24:18Z"
 ---
 ## What it is
 MCP server `Datadog`, catalogued on PulseMCP. Integrates with Datadog's API to enable incident management, including listing and retrieving incident information for system monitoring and observability workflows.

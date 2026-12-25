@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-11T10:55:14Z"
+forks: 5
+pushed_at: "2026-11-17T08:41:12Z"
 ---
 ## What it is
 MCP server `Apache Sling`, catalogued on PulseMCP. Bridges Apache Sling web framework with development capabilities including servlet generation, OSGi component management, and system diagnostics.

@@ -8,12 +8,12 @@ source_url: https://github.com/smart-mcp-proxy/mcpproxy-go
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 398
+stars: 471
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 66
-pushed_at: "2026-10-21T11:36:03Z"
+forks: 96
+pushed_at: "2026-12-25T19:24:12Z"
 ---
 ## What it is
 MCP server `MCPProxy`, catalogued on PulseMCP. Smart proxy with BM25 tool discovery, quarantine security, and token savings.

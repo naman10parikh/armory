@@ -8,13 +8,13 @@ source_url: https://github.com/flupke91/spss-studio-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-08-07T11:23:47Z"
+forks: 1
+pushed_at: "2026-11-19T05:35:40Z"
 ---
 ## What it is
 Enables AI agents to drive IBM SPSS Statistics for statistical analysis and publication-quality chart generation through natural language, returning structured results and ensuring safe execution.

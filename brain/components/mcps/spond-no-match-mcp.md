@@ -8,13 +8,13 @@ source_url: https://github.com/Starefossen/spond-no-match-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-04T11:08:42Z"
+forks: 7
+pushed_at: "2026-12-05T17:24:53Z"
 ---
 ## What it is
 An MCP server for managing kids' sports activities on Spond. Built for parents who want to give AI assistants access to upcoming matches, training schedules, and attendance.

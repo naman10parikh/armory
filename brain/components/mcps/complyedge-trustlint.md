@@ -8,13 +8,13 @@ source_url: https://github.com/ComplyEdge/complyedge
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-11T00:33:14Z"
+pushed_at: "2026-12-23T01:26:01Z"
 ---
 ## What it is
 Offline MCP server that checks and scans your own AI prompts and outputs against a local compliance rule corpus. Returns rule ID, severity, citation, and remediation per finding — no API key, Apache 2.0.

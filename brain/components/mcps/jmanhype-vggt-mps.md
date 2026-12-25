@@ -8,11 +8,11 @@ source_url: https://github.com/jmanhype/vggt-mps
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 92
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2026-03-25T16:58:35Z"
 ---
 ## What it is

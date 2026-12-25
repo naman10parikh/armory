@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2025-12-01T00:44:46Z"
+pushed_at: "2026-11-26T09:10:49Z"
 ---
 ## What it is
 MCP server `Trino (SQL Query Engine)`, catalogued on PulseMCP. Connects AI systems to Trino/Iceberg databases for SQL execution, data exploration, and table optimization with seamless connection management and catalog navigation.

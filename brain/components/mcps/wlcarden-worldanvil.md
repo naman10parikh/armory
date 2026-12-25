@@ -8,11 +8,11 @@ source_url: https://github.com/wlcarden/worldanvil-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 9
 pushed_at: "2026-06-01T21:16:45Z"
 ---
 ## What it is

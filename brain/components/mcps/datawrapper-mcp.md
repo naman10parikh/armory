@@ -8,13 +8,13 @@ source_url: https://github.com/palewire/datawrapper-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 59
+stars: 66
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 12
-pushed_at: "2026-10-01T02:54:54Z"
+forks: 13
+pushed_at: "2026-12-24T21:18:30Z"
 ---
 ## What it is
 Enables AI assistants to create, update, publish, and manage Datawrapper charts via the Model Context Protocol.

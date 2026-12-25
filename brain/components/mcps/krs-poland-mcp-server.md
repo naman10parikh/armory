@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T17:51:15Z"
+pushed_at: "2026-12-04T12:45:59Z"
 ---
 ## What it is
 Enables querying the Polish National Court Register (KRS) to retrieve current and historical entity data.

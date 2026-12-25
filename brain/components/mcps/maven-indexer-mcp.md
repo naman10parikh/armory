@@ -8,13 +8,13 @@ source_url: https://github.com/tangcent/maven-indexer-mcp
 license: ISC License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-10-08T23:12:54Z"
+forks: 7
+pushed_at: "2026-12-16T00:11:04Z"
 ---
 ## What it is
 Indexes local Maven and Gradle caches to enable AI agents to search for Java classes, method signatures, and source code, including from internal or obscure libraries.

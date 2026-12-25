@@ -8,12 +8,12 @@ source_url: https://github.com/logitale/toreador-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-06T06:19:00Z"
+pushed_at: "2026-12-08T19:04:24Z"
 ---
 ## What it is
 MCP server `Toreador`, catalogued on PulseMCP. Generate crypto QR codes for BTC, ETH, SOL, USDC, USDT, and EURC and manage payment sessions.

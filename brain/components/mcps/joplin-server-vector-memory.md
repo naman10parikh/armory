@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-15T21:24:43Z"
+pushed_at: "2026-12-14T13:15:05Z"
 ---
 ## What it is
 Enables AI assistants to securely search and retrieve information from a user's encrypted Joplin notebook via vector memory and MCP.

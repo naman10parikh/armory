@@ -8,12 +8,12 @@ source_url: https://github.com/paulieb89/pinescript-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-08-27T10:55:20Z"
+pushed_at: "2026-11-19T03:06:35Z"
 ---
 ## What it is
 MCP server `Pine Script`, catalogued on PulseMCP. Provides Pine Script v6 documentation, function lookup, and syntax validation tools for AI coding assistants.

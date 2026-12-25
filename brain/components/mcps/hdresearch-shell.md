@@ -8,11 +8,11 @@ source_url: https://github.com/hdresearch/mcp-shell
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 41
+stars: 42
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2025-12-15T18:04:59Z"
 ---
 ## What it is

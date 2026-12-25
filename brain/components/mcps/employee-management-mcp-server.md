@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-27T11:14:47Z"
+pushed_at: "2026-12-21T20:38:21Z"
 ---
 ## What it is
 Enables employee management operations including listing, searching, creating, updating, and deactivating employees, as well as generating organizational summaries, using a synthetic JSON dataset.

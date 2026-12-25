@@ -8,13 +8,13 @@ source_url: https://github.com/psenger/obsidian-markdown-lint-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-29T13:58:57Z"
+pushed_at: "2026-12-15T09:01:38Z"
 ---
 ## What it is
 An MCP server that lints, validates, and renders your Obsidian vault markdown — all inside Docker.

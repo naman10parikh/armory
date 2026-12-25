@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, cloud-platforms]
-stars: 4399
-forks: 559
-pushed_at: "2026-10-21T11:03:15Z"
+stars: 4553
+forks: 593
+pushed_at: "2026-12-21T10:57:48Z"
 ---
 ## What it is
 Integration with Cloudflare services including Workers, KV, R2, and D1

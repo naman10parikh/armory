@@ -8,12 +8,12 @@ source_url: https://github.com/songt-50/korean-agriculture-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-03-08T23:59:33Z"
+pushed_at: "2026-11-08T05:21:39Z"
 ---
 ## What it is
 MCP server `Korean Agriculture Market`, catalogued on PulseMCP. Korean wholesale agriculture market auction data covering real-time prices, trends, and market comparisons across 32+ markets.

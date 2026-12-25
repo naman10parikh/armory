@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-sefaria
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:29:16Z"
+pushed_at: "2026-11-09T14:40:27Z"
 ---
 ## What it is
 Enables AI agents to access and query the Sefaria digital library of Jewish texts through natural language or direct tool calls.

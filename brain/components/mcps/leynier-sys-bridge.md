@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-19T18:26:18Z"
+pushed_at: "2026-12-25T06:27:25Z"
 ---
 ## What it is
 MCP server `System Bridge`, catalogued on PulseMCP. Provides native OS functionality for opening URLs in the default browser, copying text to the clipboard, and retrieving detailed current date/time information including timestamps, day/month names, leap year status, and quarter calculations.

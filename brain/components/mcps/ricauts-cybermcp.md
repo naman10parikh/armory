@@ -8,11 +8,11 @@ source_url: https://github.com/ricauts/cybermcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 16
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 12
 pushed_at: "2025-05-28T05:19:08Z"
 ---
 ## What it is

@@ -15,7 +15,7 @@ tags: [mcp, pulsemcp]
 eval_score: 1
 forks: 4617
 pushed_at: "2026-12-18T13:00:55Z"
-mentions: 4
+mentions: 5
 ---
 ## What it is
 MCP server `Chrome DevTools`, catalogued on PulseMCP. Provides direct Chrome browser control through DevTools for web automation, debugging, and performance analysis using accessibility tree snapshots for reliable element targeting, automatic page event handling, and integrated performance tracing with actionable insights.

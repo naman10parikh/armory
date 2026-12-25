@@ -8,12 +8,12 @@ source_url: https://github.com/zenrows/zenrows-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-10-21T09:24:52Z"
+forks: 7
+pushed_at: "2026-12-23T06:44:16Z"
 ---
 ## What it is
 MCP server `ZenRows`, catalogued on PulseMCP. Scrapes any webpage through the ZenRows Universal Scraper API, including JavaScript-rendered content and anti-bot protected sites.

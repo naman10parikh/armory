@@ -8,13 +8,13 @@ source_url: https://github.com/IH8E/express-cli
 license: ISC License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-16T08:57:44Z"
+forks: 2
+pushed_at: "2026-12-18T12:54:38Z"
 ---
 ## What it is
 MCP server for the eXpress corporate messenger, enabling AI agents to list chats, search contacts, send messages, and wait for incoming messages with end-to-end encryption.

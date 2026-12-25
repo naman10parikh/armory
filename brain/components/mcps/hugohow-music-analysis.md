@@ -8,11 +8,11 @@ source_url: https://github.com/hugohow/mcp-music-analysis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 13
 pushed_at: "2025-08-12T18:46:06Z"
 ---
 ## What it is

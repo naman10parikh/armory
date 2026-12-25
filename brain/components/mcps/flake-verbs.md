@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-25T04:12:30Z"
+pushed_at: "2026-12-25T19:06:10Z"
 ---
 ## What it is
 Enables analyzing Nix flakes to identify which inputs are actually used and to detect locked-input drift, including unportable or orphaned inputs, through MCP tools.

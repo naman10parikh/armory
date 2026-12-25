@@ -9,13 +9,13 @@ source_url: https://github.com/naman10parikh/wikimem
 license: MIT
 cli_compat: [claude]
 maturity: beta
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-26
 related: [obsidian-mcpvault, four-layer-memory, mem0-mcp]
 tags: [memory, knowledge-base, wiki, ingest, search, vault]
-forks: 4
-pushed_at: "2026-10-21T04:07:36Z"
+forks: 5
+pushed_at: "2026-12-25T20:23:49Z"
 ---
 
 ## What it is

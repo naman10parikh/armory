@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2025-10-20T14:50:53Z"
+pushed_at: "2026-12-12T21:39:07Z"
 ---
 ## What it is
 Enables GitHub Copilot to perform markdown review, dependency checking, and AI-powered code review through serverless Azure Functions, demonstrating educational and production MCP tool patterns.

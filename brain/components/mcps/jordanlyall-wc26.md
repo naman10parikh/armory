@@ -8,12 +8,12 @@ source_url: https://github.com/jordanlyall/wc26-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-10-20T13:25:55Z"
+pushed_at: "2026-12-25T15:33:27Z"
 ---
 ## What it is
 MCP server `World Cup 2026`, catalogued on PulseMCP. FIFA World Cup 2026 data and information.

@@ -8,13 +8,13 @@ source_url: https://github.com/matematicsolutions/fr-eli-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T13:28:16Z"
+pushed_at: "2026-11-21T14:13:21Z"
 ---
 ## What it is
 MCP server for querying French legislation and case law via the Legifrance API, enabling search and retrieval of laws, codes, and court decisions with verifiable citations.

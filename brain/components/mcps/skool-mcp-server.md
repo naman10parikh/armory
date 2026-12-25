@@ -8,13 +8,13 @@ source_url: https://github.com/louiewoof2026/skool-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 49
+stars: 67
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
-pushed_at: "2026-03-22T21:44:38Z"
+forks: 24
+pushed_at: "2026-12-09T05:17:50Z"
 ---
 ## What it is
 MCP server for interacting with Skool.com communities, enabling community management, post operations, member management, and course access through natural language.

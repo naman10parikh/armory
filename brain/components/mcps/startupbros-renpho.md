@@ -8,12 +8,12 @@ source_url: https://github.com/startupbros/renpho-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-10-19T03:57:15Z"
+forks: 10
+pushed_at: "2026-12-25T12:49:50Z"
 ---
 ## What it is
 MCP server `Renpho`, catalogued on PulseMCP. Connects to Renpho smart scales to retrieve body composition data including weight, BMI, body fat percentage, muscle mass, and water content with intelligent caching and trend analysis for fitness tracking and health monitoring.

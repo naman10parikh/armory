@@ -8,13 +8,13 @@ source_url: https://github.com/LGDiMaggio/predictive-maintenance-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 105
+stars: 135
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 33
-pushed_at: "2026-10-21T09:11:13Z"
+forks: 34
+pushed_at: "2026-12-25T20:38:42Z"
 ---
 ## What it is
 Enables AI assistants to analyze vibration data, detect machinery faults, and generate professional diagnostic reports through natural conversation.

@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 91
 pushed_at: "2026-09-18T08:23:57Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Idea Reality Check`, catalogued on PulseMCP. Prevents redundant development by searching GitHub, Hacker News, npm, PyPI, and Product Hunt to assess project similarity and provide reality scores with pivot suggestions before starting new coding projects.

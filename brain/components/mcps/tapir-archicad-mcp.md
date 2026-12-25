@@ -8,13 +8,13 @@ source_url: https://github.com/SzamosiMate/tapir-archicad-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 124
+stars: 152
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 27
-pushed_at: "2026-10-20T21:10:56Z"
+forks: 32
+pushed_at: "2026-12-25T16:06:35Z"
 ---
 ## What it is
 A bridge allowing AI agents to control Archicad projects via dynamically generated tools from the Tapir and official Archicad JSON APIs.

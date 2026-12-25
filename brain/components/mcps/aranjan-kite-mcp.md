@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 6
 forks: 1
-pushed_at: "2026-03-27T22:30:32Z"
+pushed_at: "2026-12-23T23:11:47Z"
 ---
 ## What it is
 Trade Indian stocks on Zerodha Kite via natural conversation. 14 tools for holdings, orders, quotes, GTT triggers, and more with automated TOTP login.

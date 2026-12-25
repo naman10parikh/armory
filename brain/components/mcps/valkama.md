@@ -8,13 +8,13 @@ source_url: https://github.com/Muratovnik/valkama
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-12T12:28:59Z"
+pushed_at: "2026-12-25T12:34:05Z"
 ---
 ## What it is
 A local MCP server with a web board that lets coding agents manage kanban cards, checklists, and work tracking through 30 MCP tools, with live updates and session tracking.

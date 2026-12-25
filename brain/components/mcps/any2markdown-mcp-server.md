@@ -8,12 +8,12 @@ source_url: https://github.com/WW-AI-Lab/any2markdown
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 51
+stars: 53
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 8
 pushed_at: "2026-02-10T06:48:36Z"
 ---
 ## What it is

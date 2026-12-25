@@ -8,13 +8,13 @@ source_url: https://github.com/alea-institute/folio-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-04-02T13:50:01Z"
+forks: 2
+pushed_at: "2026-11-12T15:55:02Z"
 ---
 ## What it is
 MCP server for FOLIO, the Federated Open Legal Information Ontology. Makes the full ontology available to AI agents as searchable, browsable tools.

@@ -1,0 +1,30 @@
+---
+name: openai-mcp-extensions
+type: mcps
+description: >
+  Build plugins that feel like native, first-class features of ChatGPT.
+source_repo: openai/mcp-extensions
+source_url: https://github.com/openai/mcp-extensions
+license: unknown
+cli_compat: [claude, codex, cursor, gemini, opencode]
+maturity: experimental
+stars: 1252
+eval_score: null
+mentions: 1
+verified_at: 2026-12-25
+related: []
+tags: [sentinel-feed, mcps]
+forks: 69
+pushed_at: "2026-12-17T18:03:40Z"
+---
+## What it is
+Build plugins that feel like native, first-class features of ChatGPT.
+
+## When to use it
+See the source: https://github.com/openai/mcp-extensions
+
+## How to install / invoke
+See the source README: https://github.com/openai/mcp-extensions
+
+## Notes
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

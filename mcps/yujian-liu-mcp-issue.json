@@ -1,0 +1,7 @@
+{
+  "name": "yujian-liu-mcp-issue",
+  "description": "MCPFix: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "yujian-liu/mcp-issue",
+  "source_url": "https://github.com/yujian-liu/mcp-issue",
+  "install": "# git clone --depth 1 https://github.com/yujian-liu/mcp-issue\n# See source for mcpServers config block"
+}

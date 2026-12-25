@@ -8,14 +8,14 @@ source_url: https://github.com/HKUDS/DeepCode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16739
+stars: 16951
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2174
-pushed_at: "2026-10-21T10:11:38Z"
+forks: 2217
+pushed_at: "2026-12-24T14:16:20Z"
 ---
 ## What it is
 "DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)"

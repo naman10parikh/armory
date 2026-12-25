@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-19T23:09:02Z"
+pushed_at: "2026-11-16T20:15:59Z"
 ---
 ## What it is
 MCP server `Asana`, catalogued on PulseMCP. Asana project management integration for workspaces and tasks via the Asana REST API with OAuth credentials.

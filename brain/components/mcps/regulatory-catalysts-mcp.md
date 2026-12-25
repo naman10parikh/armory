@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-16T22:06:49Z"
+pushed_at: "2026-11-09T14:37:01Z"
 ---
 ## What it is
 Provides access to high-value biotech regulatory calendar events without requiring an API key.

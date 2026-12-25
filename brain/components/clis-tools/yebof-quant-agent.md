@@ -8,14 +8,14 @@ source_url: https://github.com/yebof/quant-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11
+stars: 16
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2
-pushed_at: "2026-10-23T10:46:50Z"
+forks: 4
+pushed_at: "2026-12-22T21:07:21Z"
 ---
 ## What it is
 LLM multi-agent quantitative trading system for US equities. 9 specialized agents (8 daily + 1 quarterly meta-reflector) with schema-enforced reasoning chains, deterministic Python risk filters, real Alpaca integration, and quarterly self-evolution under a 10-invariant safety system.

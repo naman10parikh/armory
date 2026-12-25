@@ -8,13 +8,13 @@ source_url: https://github.com/kayhendriksen/foehn
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 45
+stars: 47
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-19T16:59:36Z"
+forks: 2
+pushed_at: "2026-12-24T01:07:40Z"
 ---
 ## What it is
 MCP server for querying MeteoSwiss open weather data, providing access to station data, forecasts, radar composites, and more via natural language.

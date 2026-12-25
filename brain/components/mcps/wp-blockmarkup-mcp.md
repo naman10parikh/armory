@@ -8,12 +8,12 @@ source_url: https://github.com/pluginslab/wp-blockmarkup-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 40
+stars: 42
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-05-13T10:34:59Z"
 ---
 ## What it is

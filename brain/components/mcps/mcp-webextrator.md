@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T19:03:28Z"
+pushed_at: "2026-12-15T04:19:59Z"
 ---
 ## What it is
 Enables structured content extraction and JavaScript rendering from URLs via the AceDataCloud WebExtrator platform.

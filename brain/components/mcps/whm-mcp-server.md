@@ -8,13 +8,13 @@ source_url: https://github.com/hosthobbit/whm-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-09-23T19:14:30Z"
+forks: 8
+pushed_at: "2026-12-16T09:35:08Z"
 ---
 ## What it is
 Enables AI assistants to manage WHM hosting accounts and server administration tasks including account management, server stats, updates, SSL, backups, and email through a secure API.

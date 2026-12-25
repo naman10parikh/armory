@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-20T01:30:58Z"
+pushed_at: "2026-12-23T01:16:35Z"
 ---
 ## What it is
 MCP server `Fleet`, catalogued on PulseMCP. Docker production management CLI with 23 tools for container orchestration, systemd services, nginx configuration, encrypted secrets, Git workflows, health monitoring, and Telegram alerts.

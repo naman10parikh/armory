@@ -8,12 +8,12 @@ source_url: https://github.com/freepeak/db-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 470
+stars: 493
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 86
-pushed_at: "2026-10-17T04:44:22Z"
+forks: 87
+pushed_at: "2026-12-25T17:34:18Z"
 ---
 ## What it is
 MCP server `DB Connector (MySQL/PostgreSQL)`, catalogued on PulseMCP. Enables direct interaction with MySQL and PostgreSQL databases through a Go-based connectivity layer that supports both local stdio and production SSE transport modes for querying, analyzing, and manipulating structured data.

@@ -8,11 +8,11 @@ source_url: https://github.com/dkruyt/mcp-hetzner
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 147
+stars: 163
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
+forks: 27
 pushed_at: "2025-04-10T07:58:13Z"
 ---
 ## What it is

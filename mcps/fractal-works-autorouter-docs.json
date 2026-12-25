@@ -1,0 +1,7 @@
+{
+  "name": "fractal-works-autorouter-docs",
+  "description": "Docs, Claude Code plugin, public MCP server and setup skill for AutoRouter, the Mac app that brings every leading model into every coding agent you use and picks the model for each task.",
+  "source_repo": "fractal-works/autorouter-docs",
+  "source_url": "https://github.com/fractal-works/autorouter-docs",
+  "install": "# git clone --depth 1 https://github.com/fractal-works/autorouter-docs\n# See source for mcpServers config block"
+}

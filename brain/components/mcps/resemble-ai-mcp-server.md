@@ -8,13 +8,13 @@ source_url: https://github.com/resemble-ai/resemble-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-24T22:54:43Z"
+forks: 1
+pushed_at: "2026-11-17T22:16:42Z"
 ---
 ## What it is
 Enables coding assistants to query Resemble AI documentation, search pages, and access OpenAPI schemas for code generation.

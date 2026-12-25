@@ -8,12 +8,12 @@ source_url: https://github.com/vpetersson/apple-health-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-20T08:04:22Z"
+pushed_at: "2026-12-21T15:24:39Z"
 ---
 ## What it is
 MCP server `Apple Health`, catalogued on PulseMCP. Query Apple Health export data using DuckDB with support for records, workouts, ECG readings, and GPS routes.

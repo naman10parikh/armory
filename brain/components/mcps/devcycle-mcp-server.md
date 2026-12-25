@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-10-19T18:38:49Z"
+pushed_at: "2026-12-21T14:44:05Z"
 ---
 ## What it is
 Enables AI coding assistants like Cursor and Claude to manage DevCycle feature flags directly from the development environment.

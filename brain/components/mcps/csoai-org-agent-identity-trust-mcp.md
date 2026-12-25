@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T00:54:54Z"
+pushed_at: "2026-12-24T02:32:51Z"
 ---
 ## What it is
 MCP server `Agent Identity Trust`, catalogued on PulseMCP. Trust verification and identity management tools for multi-agent systems.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-01T07:21:39Z"
+pushed_at: "2026-11-28T13:34:13Z"
 ---
 ## What it is
 Read-only MCP server for Telegram chats and channels that provides digest summaries, message search, and action items.

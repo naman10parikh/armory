@@ -8,11 +8,11 @@ source_url: https://github.com/efforthye/fast-filesystem-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 64
+stars: 66
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
+forks: 23
 pushed_at: "2026-05-23T03:34:06Z"
 ---
 ## What it is

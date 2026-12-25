@@ -8,12 +8,12 @@ source_url: https://github.com/mnemox-ai/tradememory-protocol
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1430
+stars: 1486
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 170
-pushed_at: "2026-10-09T20:14:18Z"
+forks: 174
+pushed_at: "2026-12-22T22:35:50Z"
 ---
 ## What it is
 MCP server `TradeMemory`, catalogued on PulseMCP. Persistent outcome-weighted memory for trading agents with trade journaling, behavioral bias detection, and strategy adjustment.

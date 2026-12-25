@@ -8,12 +8,12 @@ source_url: https://github.com/esaio/esa-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 62
+stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-10-21T09:09:10Z"
+pushed_at: "2026-12-23T06:21:45Z"
 ---
 ## What it is
 MCP server `esa`, catalogued on PulseMCP. Manage posts, comments, categories, tags, and team members on the esa.io documentation sharing platform.

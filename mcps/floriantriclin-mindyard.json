@@ -1,0 +1,7 @@
+{
+  "name": "floriantriclin-mindyard",
+  "description": "Your personal LLM wiki: a git-versioned Markdown vault served over MCP",
+  "source_repo": "floriantriclin/mindyard",
+  "source_url": "https://github.com/floriantriclin/mindyard",
+  "install": "# git clone --depth 1 https://github.com/floriantriclin/mindyard\n# See source for mcpServers config block"
+}

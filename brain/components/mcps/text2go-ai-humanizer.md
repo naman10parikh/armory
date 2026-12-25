@@ -8,11 +8,11 @@ source_url: https://github.com/text2go/ai-humanizer-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 62
+stars: 66
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 21
 pushed_at: "2024-12-27T09:12:44Z"
 ---
 ## What it is

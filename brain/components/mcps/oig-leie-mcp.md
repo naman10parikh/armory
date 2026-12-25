@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-25T18:24:44Z"
+pushed_at: "2026-12-09T14:53:03Z"
 ---
 ## What it is
 Screens individuals and entities against the OIG LEIE exclusion list, returning candidate matches that require human verification.

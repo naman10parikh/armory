@@ -1,0 +1,7 @@
+{
+  "name": "mmzha2013-scan-mcp",
+  "description": "SCAN-MCP: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "mmzha2013/scan-mcp",
+  "source_url": "https://github.com/mmzha2013/scan-mcp",
+  "install": "# git clone --depth 1 https://github.com/mmzha2013/scan-mcp\n# See source for mcpServers config block"
+}

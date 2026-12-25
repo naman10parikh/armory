@@ -8,13 +8,13 @@ source_url: https://github.com/jghiringhelli/codeseeker
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 20
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-04T03:43:46Z"
+forks: 2
+pushed_at: "2026-12-03T04:45:01Z"
 ---
 ## What it is
 Four-layer hybrid search and knowledge graph for AI coding assistants: BM25 + vector embeddings + RAPTOR directory summaries + graph expansion fused into a single MCP tool.

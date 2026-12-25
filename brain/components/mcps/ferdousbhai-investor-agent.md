@@ -8,12 +8,12 @@ source_url: https://github.com/ferdousbhai/investor-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 347
+stars: 351
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 63
-pushed_at: "2026-10-09T13:58:27Z"
+forks: 58
+pushed_at: "2026-12-25T11:51:14Z"
 ---
 ## What it is
 MCP server `Investor Agent (Financial Analysis)`, catalogued on PulseMCP. Provides real-time financial analysis tools leveraging market data from yfinance and CNN's Fear & Greed Index for investment research, portfolio analysis, and market sentiment evaluation.

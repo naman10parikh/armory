@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-26T12:34:21Z"
+pushed_at: "2026-11-09T14:02:50Z"
 ---
 ## What it is
 MCP server `GDACS`, catalogued on PulseMCP. Access GDACS real-time global disaster alerts for earthquakes, cyclones, floods, and volcanoes.

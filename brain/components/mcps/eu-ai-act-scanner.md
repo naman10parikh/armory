@@ -8,13 +8,13 @@ source_url: https://github.com/ark-forge/mcp-eu-ai-act
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-09-25T09:04:40Z"
+forks: 4
+pushed_at: "2026-12-22T11:17:47Z"
 ---
 ## What it is
 Scans codebases for AI frameworks, checks EU AI Act compliance, and generates compliance reports, roadmaps, and audit-ready packages.

@@ -8,13 +8,13 @@ source_url: https://github.com/andrey-tut/nummeropslag-api
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-04T19:59:08Z"
+pushed_at: "2026-12-22T15:19:19Z"
 ---
 ## What it is
 Enables AI agents to look up Danish phone numbers for operator, company (CVR), and spam/trust information using official open data.

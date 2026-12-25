@@ -8,14 +8,14 @@ source_url: https://github.com/warpdotdev/warp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 65610
+stars: 66438
 eval_score: null
-mentions: 22
+mentions: 23
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 5686
-pushed_at: "2026-10-21T12:39:42Z"
+forks: 5844
+pushed_at: "2026-12-25T20:40:23Z"
 ---
 ## What it is
 Warp is an agentic development environment, born out of the terminal.

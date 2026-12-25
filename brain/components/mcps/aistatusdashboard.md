@@ -12,8 +12,8 @@ stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-19T03:05:27Z"
+forks: 2
+pushed_at: "2026-12-21T03:05:32Z"
 ---
 ## What it is
 MCP server `AIStatusDashboard`, catalogued on PulseMCP. Read-only access to AI provider status, incidents, metrics, and fallback recommendations.

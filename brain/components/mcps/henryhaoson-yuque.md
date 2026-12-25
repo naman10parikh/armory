@@ -8,11 +8,11 @@ source_url: https://github.com/henryhaoson/yuque-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 69
+stars: 70
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
+forks: 19
 pushed_at: "2025-10-31T08:32:39Z"
 ---
 ## What it is

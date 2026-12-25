@@ -8,11 +8,11 @@ source_url: https://github.com/azure/azure-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1225
+stars: 1224
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 354
+forks: 350
 pushed_at: "2026-02-06T15:52:58Z"
 ---
 ## What it is

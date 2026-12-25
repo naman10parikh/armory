@@ -8,14 +8,14 @@ source_url: https://github.com/mattpocock/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 299328
+stars: 357446
 eval_score: null
-mentions: 5
+mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 25132
-pushed_at: "2026-10-19T15:52:15Z"
+forks: 30258
+pushed_at: "2026-12-23T14:30:54Z"
 ---
 ## What it is
 Skills for Real Engineers. Straight from my .agents directory.

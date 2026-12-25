@@ -8,11 +8,11 @@ source_url: https://github.com/7gugu/zip-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 16
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp]
-forks: 4
+forks: 5
 pushed_at: "2026-07-30T02:17:30Z"
 ---
 

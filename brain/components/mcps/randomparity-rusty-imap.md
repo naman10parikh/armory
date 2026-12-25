@@ -12,8 +12,8 @@ stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-21T12:51:37Z"
+forks: 2
+pushed_at: "2026-12-24T17:23:12Z"
 ---
 ## What it is
 MCP server `Rusty IMAP`, catalogued on PulseMCP. Security-first IMAP email MCP server written in Rust with prompt-injection defenses.

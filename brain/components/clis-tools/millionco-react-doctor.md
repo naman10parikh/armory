@@ -8,14 +8,14 @@ source_url: https://github.com/millionco/react-doctor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15058
+stars: 15365
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 492
-pushed_at: "2026-10-29T07:15:33Z"
+forks: 511
+pushed_at: "2026-12-21T16:28:39Z"
 ---
 ## What it is
 Your agent writes bad React. This catches it

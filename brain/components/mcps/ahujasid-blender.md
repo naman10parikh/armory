@@ -8,12 +8,13 @@ source_url: https://github.com/ahujasid/blender-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31856
+stars: 41361
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2888
-pushed_at: "2026-10-20T14:06:32Z"
+forks: 3920
+pushed_at: "2026-12-21T11:01:24Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Blender`, catalogued on PulseMCP. Enables natural language control of Blender for 3D scene creation, manipulation, and rendering without requiring knowledge of Blender's interface or Python API.

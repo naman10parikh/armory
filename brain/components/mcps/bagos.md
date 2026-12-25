@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-21T09:38:38Z"
+pushed_at: "2026-12-23T03:32:08Z"
 ---
 ## What it is
 MCP server for Bags on Solana. Reads token analytics, creator-fee data and trade quotes; executes swaps and fee claims only behind a token gate, a hard SOL spend cap, and a single-use confirmation token bound to the exact arguments. The first call to a write tool signs nothing — it returns a preview

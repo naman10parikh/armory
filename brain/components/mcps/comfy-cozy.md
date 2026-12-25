@@ -8,13 +8,13 @@ source_url: https://github.com/JosephOIbrahim/Comfy-Cozy
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 24
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-19T19:35:47Z"
+pushed_at: "2026-12-23T19:52:09Z"
 ---
 ## What it is
 A plain-English co-pilot for ComfyUI that lets you describe image generation changes in natural language, automatically loading workflows, swapping models, tweaking parameters, and running generations while learning your preferences.

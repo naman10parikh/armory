@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-19T15:39:01Z"
+pushed_at: "2026-12-10T11:16:05Z"
 ---
 ## What it is
 MCP server `Linear`, catalogued on PulseMCP. Multi-workspace Linear project management integration with PAT authentication, 57 tools, and prompt support.

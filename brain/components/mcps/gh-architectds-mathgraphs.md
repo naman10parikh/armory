@@ -12,8 +12,8 @@ stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-03T00:34:47Z"
+forks: 1
+pushed_at: "2026-12-22T01:52:32Z"
 ---
 ## What it is
 MCP server `MathTalking`, catalogued on PulseMCP. Computes and renders interactive math visualizations including function plots, geometry, histograms, regression curves, and hypothesis tests with graph-verified results.

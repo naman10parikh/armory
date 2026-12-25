@@ -8,11 +8,11 @@ source_url: https://github.com/bengineer19/digikey_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 38
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
+forks: 17
 pushed_at: "2025-06-28T16:54:18Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/MSPbotsAI/connectwise-asio-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-04T02:55:17Z"
+forks: 2
+pushed_at: "2026-11-23T12:50:24Z"
 ---
 ## What it is
 Exposes ConnectWise Platform APIs as MCP tools, enabling management of companies, contacts, devices, policies, patches, and tickets through natural language.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-19T13:55:09Z"
+pushed_at: "2026-10-31T06:28:56Z"
 ---
 ## What it is
 Read-only MCP server for querying the lead database and pipeline statistics.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-21T14:00:46Z"
+pushed_at: "2026-12-23T02:03:21Z"
 ---
 ## What it is
 MCP server `GitLab`, catalogued on PulseMCP. Integrates with GitLab API for repository management, issue tracking, merge requests, and code search with configurable scan depth.

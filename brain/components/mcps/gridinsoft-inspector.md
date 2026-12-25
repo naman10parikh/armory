@@ -8,12 +8,12 @@ source_url: https://github.com/gridinsoft/mcp-inspector
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-01-19T02:50:56Z"
+pushed_at: "2026-11-17T18:03:02Z"
 ---
 ## What it is
 MCP server `GridinSoft Website Inspector`, catalogued on PulseMCP. Website safety and trust analysis. Verify domain reputation and detect phishing.

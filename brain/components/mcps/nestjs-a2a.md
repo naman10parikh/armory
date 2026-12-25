@@ -8,12 +8,12 @@ source_url: https://github.com/thestupd/nestjs-a2a
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 17
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, libraries]
-forks: 5
+forks: 6
 pushed_at: "2025-04-10T19:18:36Z"
 ---
 ## What it is

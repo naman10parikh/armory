@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-30T19:39:22Z"
+pushed_at: "2026-11-20T23:12:25Z"
 ---
 ## What it is
 Connects your Necton account to AI assistants via Open Finance Brazil, enabling natural language queries about balances, statements, credit card bills, and investments in read-only mode.

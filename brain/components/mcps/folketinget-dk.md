@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T12:29:54Z"
+pushed_at: "2026-11-09T14:01:09Z"
 ---
 ## What it is
 Enables querying Danish Parliament (Folketinget) open data via OData v3 API using natural language.

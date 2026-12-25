@@ -8,13 +8,13 @@ source_url: https://github.com/agoda-com/api-agent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 295
+stars: 304
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 42
-pushed_at: "2026-06-19T05:50:08Z"
+forks: 44
+pushed_at: "2026-10-23T07:42:17Z"
 ---
 ## What it is
 Turn any API into an MCP server. Query in English. Get results—even when the API can't.

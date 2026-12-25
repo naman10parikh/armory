@@ -8,12 +8,12 @@ source_url: https://github.com/migratorywhale/stackchan-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 94
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
-pushed_at: "2026-10-07T08:56:42Z"
+forks: 29
+pushed_at: "2026-12-14T00:10:17Z"
 ---
 ## What it is
 MCP server `Stack-chan`, catalogued on PulseMCP. Controls Stack-chan robots via AI with text-to-speech, camera, and servo management through M5Stack CoreS3.

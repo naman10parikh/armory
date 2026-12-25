@@ -8,13 +8,13 @@ source_url: https://github.com/Connected-Mate/gptimage
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-05T21:09:29Z"
+forks: 2
+pushed_at: "2026-12-10T07:37:57Z"
 ---
 ## What it is
 Image generation for Claude Code via ChatGPT subscription token. No API key needed.

@@ -8,13 +8,13 @@ source_url: https://github.com/sweetrb/apple-mail-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 96
+stars: 134
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 32
-pushed_at: "2026-10-21T11:52:28Z"
+forks: 44
+pushed_at: "2026-12-23T12:52:41Z"
 ---
 ## What it is
 This MCP server allows AI assistants to read, send, search, and manage emails in Apple Mail on macOS. It uses AppleScript to interact with the Mail app locally.

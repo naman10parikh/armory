@@ -8,12 +8,12 @@ source_url: https://github.com/nicktcode/swissgroceries-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 36
+stars: 55
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-10-20T12:26:18Z"
+forks: 7
+pushed_at: "2026-10-30T13:14:54Z"
 ---
 ## What it is
 MCP server `Swiss Groceries`, catalogued on PulseMCP. Real-time Swiss grocery shopping across Migros, Coop, Aldi, Denner, Lidl, and more with price comparison and store location.

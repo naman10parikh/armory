@@ -8,11 +8,11 @@ source_url: https://github.com/adancurusul/serial-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 94
+stars: 100
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 27
 pushed_at: "2026-07-07T08:10:23Z"
 ---
 ## What it is

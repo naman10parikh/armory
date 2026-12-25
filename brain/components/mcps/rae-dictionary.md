@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2025-09-02T09:03:40Z"
+pushed_at: "2026-12-14T10:48:29Z"
 ---
 ## What it is
 MCP server `RAE Dictionary`, catalogued on PulseMCP. Integrates with the Royal Spanish Academy (RAE) dictionary to provide authoritative Spanish word definitions, daily vocabulary features, and random word discovery with length filtering for language learning and linguistic research.

@@ -13,8 +13,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [hook]
-stars: 242
-forks: 22
+stars: 245
+forks: 21
 pushed_at: "2026-06-12T10:38:05Z"
 ---
 ## What it is

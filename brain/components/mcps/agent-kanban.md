@@ -8,13 +8,13 @@ source_url: https://github.com/graywrk/agent-kanban
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-07-08T12:41:42Z"
+forks: 2
+pushed_at: "2026-12-11T07:14:03Z"
 ---
 ## What it is
 An AI-native kanban board MCP server where agents pull tasks via the Model Context Protocol. It provides tools for task discovery, claiming, progress updates, and review workflows.

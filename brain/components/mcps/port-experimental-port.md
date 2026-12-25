@@ -8,12 +8,12 @@ source_url: https://github.com/port-labs/remote-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-01-12T08:40:56Z"
+forks: 3
+pushed_at: "2026-11-26T09:52:14Z"
 ---
 ## What it is
 MCP server `Port`, catalogued on PulseMCP. Integrates with Port.io's API to enable AI-assisted task management and workflow orchestration through authentication, prompt triggering, and response handling.

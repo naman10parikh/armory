@@ -8,11 +8,11 @@ source_url: https://github.com/90barricade93/msfs-sdk-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 8
 pushed_at: "2025-08-05T12:52:45Z"
 ---
 ## What it is

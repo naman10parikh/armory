@@ -8,12 +8,12 @@ source_url: https://github.com/animaapp/mcp-server-guide
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-09-28T15:26:23Z"
+forks: 3
+pushed_at: "2026-12-22T07:42:41Z"
 ---
 ## What it is
 MCP server `Anima`, catalogued on PulseMCP. Connect AI agents to Anima Playground, Figma, and design systems.

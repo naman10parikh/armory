@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-03-02T03:32:07Z"
+pushed_at: "2026-12-03T05:48:31Z"
 ---
 ## What it is
 MCP server `Concilium`, catalogued on PulseMCP. Multi-agent consultation framework that enables parallel queries to OpenAI, Gemini, Qwen, and DeepSeek with fallback chains and error detection.

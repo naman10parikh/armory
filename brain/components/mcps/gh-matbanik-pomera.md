@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-05-31T23:09:10Z"
+pushed_at: "2026-12-14T23:40:44Z"
 ---
 ## What it is
 MCP server `Pomera AI Commander by matbanik`, catalogued on PulseMCP. Desktop text workbench with 22+ text processing tools for content transformation and analysis.

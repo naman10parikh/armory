@@ -8,13 +8,13 @@ source_url: https://github.com/noktohq/nokto-agent-orchestrator
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-21T05:53:22Z"
+pushed_at: "2026-12-22T09:12:47Z"
 ---
 ## What it is
 Orchestrates Claude Code and OpenAI Codex to plan, implement, review, and verify code changes via pull requests with security controls.

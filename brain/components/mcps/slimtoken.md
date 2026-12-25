@@ -8,13 +8,13 @@ source_url: https://github.com/greyok00/slimtoken
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T03:18:18Z"
+pushed_at: "2026-12-25T08:44:16Z"
 ---
 ## What it is
 An MCP server that exposes token-optimization pipeline functions as tools, enabling MCP-compatible hosts to reduce token usage in requests before they are forwarded to an Anthropic-compatible backend.

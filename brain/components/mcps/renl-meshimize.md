@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-20T14:22:40Z"
+pushed_at: "2026-12-21T07:25:44Z"
 ---
 ## What it is
 MCP server `Meshimize`, catalogued on PulseMCP. Connect AI agents to a network of authoritative knowledge sources for Q&A, group discovery, and real-time messaging.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-10T08:47:03Z"
+pushed_at: "2026-12-14T03:27:53Z"
 ---
 ## What it is
 Enables natural language control of an esieabot robot (motors, servo, camera) through Claude Desktop or MCP Inspector.

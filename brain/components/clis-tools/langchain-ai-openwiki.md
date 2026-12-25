@@ -8,14 +8,14 @@ source_url: https://github.com/langchain-ai/openwiki
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17313
+stars: 18470
 eval_score: null
-mentions: 4
+mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 1275
-pushed_at: "2026-10-21T08:29:22Z"
+forks: 1364
+pushed_at: "2026-12-25T09:23:38Z"
 ---
 ## What it is
 OpenWiki is a CLI that writes and maintains agent documentation for your codebase.

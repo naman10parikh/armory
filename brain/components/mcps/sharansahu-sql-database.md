@@ -8,11 +8,11 @@ source_url: https://github.com/sharansahu/mcp-sql
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2025-08-15T09:09:29Z"
 ---
 ## What it is

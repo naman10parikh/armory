@@ -8,11 +8,11 @@ source_url: https://github.com/opendatalab/mineru-ecosystem
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 226
+stars: 240
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 17
+forks: 19
 pushed_at: "2026-09-22T12:30:10Z"
 ---
 ## What it is

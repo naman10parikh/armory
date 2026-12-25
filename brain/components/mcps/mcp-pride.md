@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:06:16Z"
+pushed_at: "2026-11-09T14:34:32Z"
 ---
 ## What it is
 MCP server for querying the EBI PRIDE Archive, a proteomics (mass-spectrometry) data repository, through natural language or direct tool calls.

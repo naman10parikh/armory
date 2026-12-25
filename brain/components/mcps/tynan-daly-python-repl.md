@@ -8,11 +8,11 @@ source_url: https://github.com/hdresearch/mcp-python
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 43
+stars: 45
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 14
 pushed_at: "2025-12-15T18:05:01Z"
 ---
 ## What it is

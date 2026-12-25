@@ -8,9 +8,9 @@ source_url: https://github.com/AutoMedBench/AutoMedBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 62
+stars: 67
 eval_score: null
-mentions: 1
+mentions: 2
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, evals]

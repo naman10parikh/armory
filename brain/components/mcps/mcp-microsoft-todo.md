@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T19:45:26Z"
+pushed_at: "2026-11-09T14:19:58Z"
 ---
 ## What it is
 Enables AI agents to manage Microsoft To Do tasks via natural language queries through the Pipeworx gateway.

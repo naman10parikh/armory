@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T23:44:26Z"
+pushed_at: "2026-11-16T20:24:09Z"
 ---
 ## What it is
 Wraps the Emailable API for email verification, enabling AI agents to verify email addresses through natural language queries.

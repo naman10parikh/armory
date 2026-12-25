@@ -8,12 +8,12 @@ source_url: https://github.com/mhajder/zabbix-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-21T10:11:00Z"
+pushed_at: "2026-12-24T21:43:13Z"
 ---
 ## What it is
 MCP server `Zabbix`, catalogued on PulseMCP. Integrates with Zabbix monitoring infrastructure for managing hosts, templates, items, triggers, problems, events, users, proxies, and maintenance periods.

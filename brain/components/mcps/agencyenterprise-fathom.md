@@ -12,8 +12,8 @@ stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
-pushed_at: "2026-09-30T06:59:27Z"
+forks: 13
+pushed_at: "2026-10-22T07:44:55Z"
 ---
 ## What it is
 MCP server `Fathom`, catalogued on PulseMCP. Provides AI-driven meeting analysis and summarization through the Fathom platform.

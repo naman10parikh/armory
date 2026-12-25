@@ -8,13 +8,13 @@ source_url: https://github.com/Pexafy/pexafy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-16T15:58:34Z"
+forks: 1
+pushed_at: "2026-11-17T21:19:43Z"
 ---
 ## What it is
 An MCP server that enables AI assistants to search royalty-free stock photos using natural language, example images, or similarity, and render results as an inline thumbnail grid.

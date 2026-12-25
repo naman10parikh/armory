@@ -7,14 +7,14 @@ source_url: https://github.com/open-telemetry/opentelemetry-js
 license: Apache-2.0
 cli_compat: []
 maturity: stable
-stars: 3498
+stars: 3570
 eval_score: 1
 mentions: null
 verified_at: 2026-12-25
 related: []
 tags: [observability]
-forks: 1184
-pushed_at: "2026-10-21T11:52:14Z"
+forks: 1241
+pushed_at: "2026-12-23T09:40:12Z"
 ---
 
 # opentelemetry

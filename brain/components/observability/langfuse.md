@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, tracing, evals]
-mentions: 10
+mentions: 11
 forks: 4511
 pushed_at: "2026-12-21T16:45:59Z"
 ---

@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/reference-data-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-09T07:40:58Z"
+pushed_at: "2026-12-21T01:51:20Z"
 ---
 ## What it is
 MCP server `Reference Data`, catalogued on PulseMCP. Look up countries, timezones, elements, constants, HTTP status codes, units, and MIME types.

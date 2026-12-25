@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-04T13:57:03Z"
+pushed_at: "2026-12-23T11:27:10Z"
 ---
 ## What it is
 Provides market intelligence including asset search, market state, cues, events, and paper trading via the Model Context Protocol.

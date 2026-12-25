@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T08:32:40Z"
+pushed_at: "2026-12-24T16:36:09Z"
 ---
 ## What it is
 A read-only MCP server for operator-grade release inspection and benchmark browsing.

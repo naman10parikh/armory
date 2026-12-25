@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/powerbi-modeling-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1239
+stars: 1345
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 220
-pushed_at: "2026-09-29T07:50:22Z"
+forks: 255
+pushed_at: "2026-12-21T09:30:22Z"
 ---
 ## What it is
 The Power BI Modeling MCP Server implements the MCP specification to create a seamless connection between AI agents and Power BI semantic models. This allows developers and AI applications to interact with Power BI models in entirely new ways, from using natural language to execute modeling changes 

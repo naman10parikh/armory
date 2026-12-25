@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 598
-forks: 60
-pushed_at: "2025-11-12T15:12:43Z"
+stars: 601
+forks: 62
+pushed_at: "2026-12-05T13:01:18Z"
 ---
 ## What it is
 Visual DOM element selector for agentic coding tools. Chrome extension + MCP server bridge for Claude Code, Cursor, Windsurf etc. Option+Click to capture elements.

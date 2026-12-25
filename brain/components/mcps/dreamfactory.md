@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-01-23T00:10:17Z"
+pushed_at: "2026-12-07T23:49:08Z"
 ---
 ## What it is
 MCP server `DreamFactory`, catalogued on PulseMCP. Enables AI to interact with databases through DreamFactory's REST API, providing secure, structured access to schemas, data, and stored procedures without direct credential exposure.
