@@ -5,7 +5,7 @@
 // test-gate.mjs (full-catalog behavioral gate). Nothing ships unless these pass.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, writeFileSync, existsSync, readFileSync, rmSync, copyFileSync, realpathSync } from "node:fs";
+import { mkdtempSync, mkdirSync, writeFileSync, existsSync, readFileSync, readdirSync, rmSync, copyFileSync, realpathSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
@@ -766,4 +766,18 @@ test("integration: crawl-exptrack writes each tag once, so enrichRelated links t
     const keepsake = parseFrontmatter(readFileSync(join(components, "observability", "keepsake.md"), "utf8"));
     assert.deepEqual(keepsake.related, ["metaflow", "guild-ai"], "metaflow shares six tags, guild-ai five");
   } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── CP166: a harness loads .claude/ and .cursor/rules/ by itself. Catalog files there steered every chat opened here. ──
+test("integration: no cataloged component sits where a harness would load it", () => {
+  const root = new URL("../", import.meta.url);
+  const own = (name) => name.startsWith("armory-") || name.startsWith(".");
+  for (const dir of [".claude/rules", ".claude/skills", ".claude/agents", ".claude/commands", ".claude/hooks", ".cursor/rules"]) {
+    const at = new URL(dir + "/", root);
+    const strangers = existsSync(at) ? readdirSync(at).filter((name) => !own(name)) : [];
+    assert.deepEqual(strangers, [], dir);
+  }
+  const plugin = JSON.parse(readFileSync(new URL(".claude-plugin/plugin.json", root), "utf8"));
+  for (const path of plugin.skills) assert.match(path, /armory-/, "the plugin lists only Armory's own skills");
+  assert.equal(plugin.commands, undefined);
 });

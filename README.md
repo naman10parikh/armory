@@ -212,7 +212,8 @@ The catalog is not only metadata. The real component files are vendored in:
 
 - `skills/ subagents/ workflows/ hooks/ claudemd-rules/`: ~3,170 actual files at the repository root (content
   verbatim, with a provenance header).
-- Harness-native drops: `.claude/{skills,agents,commands,hooks}` and `.cursor/rules/`, ready to use as they are.
+- `.claude/`, `.cursor/`, `.codex/`, `.opencode/` and `.gemini/` hold a pointer, not copies. `armory install <name>` puts one
+  component where your harness loads it, so nothing loads that you did not choose.
 - `brain/` stays the metadata knowledge graph (the source of truth). MCP details live in
   `brain/components/mcps/<slug>.md`. MCP servers are cataloged as install specs in `catalog.json`; the servers
   themselves run elsewhere.

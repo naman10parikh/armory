@@ -22,7 +22,7 @@ There is exactly **one** Armory MCP server (`armory-mcp/`). It is **not** one of
 | **The brain** | `brain/` | Obsidian metadata graph (frontmatter + `[[wikilinks]]`) — source of truth |
 | **The index** | `catalog.json` | generated, never hand-typed |
 | **The actual gear** | `skills/ subagents/ workflows/ hooks/ claudemd-rules/` | the **real files** at repo root |
-| **Harness drops** | `.claude/ .cursor/ .codex/ .opencode/ .gemini/` | the catalog laid out in each harness's native format |
+| **Harness pointers** | `.claude/ .cursor/ .codex/ .opencode/ .gemini/` | a README each: where the files are and the command that installs one. No catalog file sits where a harness would load it |
 
 ## The one rule that prevents confusion
 

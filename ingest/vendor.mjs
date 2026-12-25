@@ -1,13 +1,11 @@
 #!/usr/bin/env node
 // Armory vendor.mjs — copies ACTUAL component files from upstream repos into
-// root type folders and harness-native dot-folders.
+// root type folders. Never into .claude/ or .cursor/rules/: a harness loads those
+// by itself, so 2,956 strangers' files would steer every chat opened here (CP166).
 //
 // Owned surfaces (touched, reset on --apply):
 //   {skills,subagents,workflows,hooks,claudemd-rules}/
-//   .claude/{skills,agents,commands,hooks}/
-//   .cursor/rules/
-//   .claude/rules/           (mirror of cursor rules)
-//   .codex/README.md  .opencode/README.md  .gemini/README.md
+//   {.claude,.cursor,.codex,.opencode,.gemini}/README.md
 //
 // NEVER touched: brain/, catalog.json, armory-mcp/, cli/, armory-skill/,
 //                armory-plugin/, README.md, package.json, ingest/* (other files)
@@ -334,77 +332,15 @@ function processDisler(cloneDir, destHooks, seenH) {
 const HARNESS_POINTER_MSG = (harness) =>
   `# Armory components for ${harness}\n\nReal files live at the repo root: skills/ subagents/ workflows/ hooks/ claudemd-rules/\nInstall a component: \`armory install <name> --cli ${harness}\`\n`;
 
-function buildHarnessFolders(destSkills, destAgents, destCommands, destHooks, destRules) {
-  // .claude/ harness
-  const clauDir = join(ROOT, ".claude");
-  const clauSkills   = join(clauDir, "skills");
-  const clauAgents   = join(clauDir, "agents");
-  const clauCommands = join(clauDir, "commands");
-  const clauHooks    = join(clauDir, "hooks");
-  const clauRules    = join(clauDir, "rules");
-
-  if (!DRY_RUN) {
-    for (const d of [clauSkills, clauAgents, clauCommands, clauHooks, clauRules]) resetVendoredDir(d);
+/** One pointer per harness: where the files are, and the command that installs one. */
+function writeHarnessPointers() {
+  if (DRY_RUN) return;
+  for (const [folder, harness] of [
+    [".claude", "claude"], [".cursor", "cursor"], [".codex", "codex"], [".opencode", "opencode"], [".gemini", "gemini"],
+  ]) {
+    ensureDir(join(ROOT, folder));
+    writeFileSync(join(ROOT, folder, "README.md"), HARNESS_POINTER_MSG(harness), "utf8");
   }
-  let copied = 0;
-
-  // skills: copy each <slug>/ dir
-  for (const entry of readdirSync(destSkills, { withFileTypes: true })) {
-    if (entry.isDirectory()) {
-      const src = join(destSkills, entry.name);
-      const dst = join(clauSkills, entry.name);
-      if (!DRY_RUN) {
-        ensureDir(dst);
-        for (const f of readdirSync(src, { withFileTypes: true })) {
-          if (f.isFile()) copyFileSync(join(src, f.name), join(dst, f.name));
-        }
-      }
-      copied++;
-    }
-  }
-
-  // agents/commands/hooks/rules: flat .md / .py files
-  function mirrorFlat(srcDir, dstDir, ext) {
-    for (const entry of readdirSync(srcDir, { withFileTypes: true })) {
-      if (!entry.isFile()) continue;
-      if (ext && !entry.name.endsWith(ext)) continue;
-      if (!DRY_RUN) copyFileSync(join(srcDir, entry.name), join(dstDir, entry.name));
-      copied++;
-    }
-  }
-  mirrorFlat(destAgents,   clauAgents,   ".md");
-  mirrorFlat(destCommands, clauCommands, ".md");
-  // hooks: all files
-  for (const entry of readdirSync(destHooks, { withFileTypes: true })) {
-    if (!entry.isFile()) continue;
-    if (!DRY_RUN) copyFileSync(join(destHooks, entry.name), join(clauHooks, entry.name));
-    copied++;
-  }
-  // rules: all .md
-  mirrorFlat(destRules, clauRules, ".md");
-
-  // .cursor/rules/ (Cursor-native)
-  const cursorRules = join(ROOT, ".cursor", "rules");
-  if (!DRY_RUN) resetDir(cursorRules);
-  for (const entry of readdirSync(destRules, { withFileTypes: true })) {
-    if (!entry.isFile() || !entry.name.endsWith(".md")) continue;
-    if (!DRY_RUN) copyFileSync(join(destRules, entry.name), join(cursorRules, entry.name));
-    copied++;
-  }
-
-  // pointer READMEs for other harnesses
-  if (!DRY_RUN) {
-    for (const [dir, harness] of [
-      [join(ROOT, ".codex"),    "codex"],
-      [join(ROOT, ".opencode"), "opencode"],
-      [join(ROOT, ".gemini"),   "gemini"],
-    ]) {
-      ensureDir(dir);
-      writeFileSync(join(dir, "README.md"), HARNESS_POINTER_MSG(harness), "utf8");
-    }
-  }
-
-  return copied;
 }
 
 // ─── COMPONENTS README ───────────────────────────────────────────────────────
@@ -551,7 +487,7 @@ async function main() {
 
   // ── harness folders ──────────────────────────────────────────────────────────
   console.log("\n── Building harness-native folders ──\n");
-  const mirroredFiles = buildHarnessFolders(destSkills, destAgents, destCommands, destHooks, destRules);
+  writeHarnessPointers();
 
   // ── report ───────────────────────────────────────────────────────────────────
   const total = counts.skills + counts.subagents + counts.workflows + counts.hooks + counts["claudemd-rules"];
@@ -565,7 +501,6 @@ async function main() {
   console.log(`  claudemd-rules: ${counts["claudemd-rules"]}`);
   console.log(`  ─────────────────────────`);
   console.log(`  TOTAL:    ${total}`);
-  if (!DRY_RUN) console.log(`  harness mirror files: ${mirroredFiles}`);
   console.log("\n  Clone status:");
   for (const [repo, status] of Object.entries(cloneResults)) {
     console.log(`    ${status.startsWith("ok") ? "✓" : "✗"} ${repo}: ${status}`);
