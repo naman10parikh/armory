@@ -12,15 +12,15 @@ what is specific to Claude Code.
 
 ## The plugin
 
-- `.claude-plugin/plugin.json` ships the Armory MCP server, `skills/` (Armory's own `armory-*` skills beside the
-  vendored ones), `armory-skill/`, the commands in `workflows/`, the two `armory-*` sub-agents and one SessionStart
-  reminder (`scripts/hooks/plugin-hooks.json`). Check it with `claude plugin validate .`.
+- `.claude-plugin/plugin.json` ships the Armory MCP server, Armory's own four skills, the two `armory-*` sub-agents and
+  one SessionStart reminder (`scripts/hooks/plugin-hooks.json`). It lists no vendored skill or command: 1,400 of them
+  would crowd out the user's own. Check it with `claude plugin validate .`.
 - `.mcp.json` holds only Armory's own server (`npx -y armory-mcp`), so it is safe for anyone who installs the plugin.
 
 ## Working here
 
-- `.claude/skills/`, `.claude/agents/`, `.claude/commands/` and `.claude/hooks/` hold cataloged components laid out
-  for Claude Code. Only files named `armory-*` are Armory's own.
+- Never put a cataloged component in `.claude/`. Until 25 December 2026 it held 2,956 of them, and every chat here
+  loaded 256 strangers' rules (about a million characters) and listed 804 sub-agents. A test now stops that.
 - Run `pnpm test && pnpm eval` before you say a change is done. For a catalog change, also run
   `node ingest/catalog.mjs` and commit the regenerated `catalog.json`.
 - The nightly loop (`autolab.yml`) commits to `main` around 07:00 UTC. Pull before you start, keep commits small,

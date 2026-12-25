@@ -61,9 +61,9 @@ catalog.json                  ← generated index at the repo root (never hand-e
 armory-mcp/                   ← the Armory MCP server (search_components / get_component / submit_component)
 armory-skill/                 ← the `armory` skill (teaches an agent when to reach into the registry)
 cli/                          ← the `armory` CLI (armory search / armory install)
-.claude/                      ← Armory's OWN working harness (the skills/hooks it runs with)
+.claude/                      ← Armory's OWN working harness (one hook, two sub-agents)
 .claude-plugin/  .codex-plugin/  .hermes-plugin/   ← per-harness plugin manifests
-.cursor/  .codex/  .opencode/  .gemini/            ← per-harness install drops / configs
+.cursor/  .codex/  .opencode/  .gemini/            ← one pointer or config per harness, no catalog copies
 opencode.json  .mcp.json                            ← MCP server wiring
 install.sh  install.ps1                             ← auto-detect harness + wire armory-mcp
 ```

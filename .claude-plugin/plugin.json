@@ -1,7 +1,7 @@
 {
   "name": "armory",
   "version": "0.2.0",
-  "description": "Armory — aggregator-of-aggregators. Bundles the Armory MCP server (search + install across 60,000+ components) plus 2,546 vendored skills, agents, commands, and hooks so any agent can gear up in one install.",
+  "description": "Armory: search 60,000+ agent components, ranked on public evidence, and install the one you need. Ships the Armory MCP server, four Armory skills and two sub-agents. Nothing else loads until you install it.",
   "author": {
     "name": "Naman Parikh",
     "url": "https://x.com/naman10parikh"
@@ -27,15 +27,17 @@
   "mcpServers": {
     "armory": {
       "command": "npx",
-      "args": ["-y", "armory-mcp"]
+      "args": [
+        "-y",
+        "armory-mcp"
+      ]
     }
   },
   "skills": [
-    "./skills/",
-    "./armory-skill/"
-  ],
-  "commands": [
-    "./workflows/"
+    "./armory-skill/",
+    "./skills/armory-restock/",
+    "./skills/armory-submit/",
+    "./skills/armory-vet-component/"
   ],
   "agents": [
     "./.claude/agents/armory-curator.md",

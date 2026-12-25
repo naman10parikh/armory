@@ -40,8 +40,8 @@ from GitHub with `npx -y -p github:naman10parikh/armory armory <command>`. Every
 [`armory-restock`](./skills/armory-restock/SKILL.md) (refresh the registry the way the nightly loop does).
 
 **Sub-agents:** `.claude/agents/armory-curator.md` (reviews candidates before promotion) and
-`.claude/agents/armory-catalog-auditor.md` (audits the whole catalog). The other `.claude/agents/` files are
-cataloged personas, not Armory's own.
+`.claude/agents/armory-catalog-auditor.md` (audits the whole catalog). Nothing from the catalog sits in `.claude/`:
+there it would load into every chat.
 
 **Hooks:** `.claude/settings.json` blocks hand-edits to `catalog.json` (`scripts/hooks/protect-catalog.mjs`). The
 plugin adds one SessionStart reminder to search before hand-rolling (`scripts/hooks/gear-hint.mjs`).

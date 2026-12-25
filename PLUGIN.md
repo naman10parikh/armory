@@ -2,7 +2,10 @@
 
 One install gives any coding harness:
 - **Armory MCP** (`armory-mcp`) — `search_components` / `get_component` / `submit_component` across 60,000+ cataloged harness components (61,739 on 28 September 2026)
-- **2,546 vendored components** — skills, agents, commands, hooks ready to use immediately
+- **Armory's own skills**, which teach the agent to search, check and install a component
+
+The 2,546 vendored files stay in this repository until you ask for one: `armory install <name>`. In Claude Code the plugin
+lists none of them, because 1,400 extra skills and commands would crowd out your own.
 
 ---
 
