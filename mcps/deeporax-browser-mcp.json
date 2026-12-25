@@ -3,5 +3,5 @@
   "description": "MCP server to control a real Chrome browser from Claude, enabling navigation, DOM snapshots, clicks, typing, screenshots, and JS execution via a Chrome extension bridge.",
   "source_repo": "imfaisii/deeporax-browser-mcp",
   "source_url": "https://github.com/imfaisii/deeporax-browser-mcp",
-  "install": "npx -y deeporax-browser-mcp"
+  "install": "# git clone --depth 1 https://github.com/imfaisii/deeporax-browser-mcp\n# See source for mcpServers config block"
 }

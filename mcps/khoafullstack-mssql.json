@@ -3,5 +3,5 @@
   "description": "Secure read-only access to Microsoft SQL Server databases with schema exploration and query execution.",
   "source_repo": "khoafullstack/mssql-mcp",
   "source_url": "https://github.com/khoafullstack/mssql-mcp",
-  "install": "npx -y mssql-mcp"
+  "install": "# git clone --depth 1 https://github.com/khoafullstack/mssql-mcp\n# See source for mcpServers config block"
 }

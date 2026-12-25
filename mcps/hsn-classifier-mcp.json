@@ -3,5 +3,5 @@
   "description": "Indian HSN/GST code lookup by description (4,676 entries)",
   "source_repo": "guptaprakhariitr/hsn-classifier-mcp",
   "source_url": "https://github.com/guptaprakhariitr/hsn-classifier-mcp",
-  "install": "npx -y hsn-classifier-mcp"
+  "install": "# git clone --depth 1 https://github.com/guptaprakhariitr/hsn-classifier-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI agents with tools to access Nigerian trade statistics, live FX rates, bank account resolution, and electricity meter validation data.",
   "source_repo": "Braynexservices/nigeria-mcp",
   "source_url": "https://github.com/Braynexservices/nigeria-mcp",
-  "install": "npx -y nigeria-mcp"
+  "install": "# git clone --depth 1 https://github.com/Braynexservices/nigeria-mcp\n# See source for mcpServers config block"
 }

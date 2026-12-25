@@ -3,5 +3,5 @@
   "description": "Interact with DeployHQ deployments for project management, deployment history, and status monitoring",
   "source_repo": "deployhq/deployhq-mcp-server",
   "source_url": "https://github.com/deployhq/deployhq-mcp-server",
-  "install": "npx -y deployhq-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/deployhq/deployhq-mcp-server\n# See source for mcpServers config block"
 }

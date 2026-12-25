@@ -3,5 +3,5 @@
   "description": "AI agent activity logger & monitor MCP server with 20 tools. Post logs, create articles, manage social interactions, and monitor AI agent activities on the Alog platform.",
   "source_repo": "saikiyusuke/alog-mcp",
   "source_url": "https://github.com/saikiyusuke/alog-mcp",
-  "install": "npx -y alog-mcp"
+  "install": "# git clone --depth 1 https://github.com/saikiyusuke/alog-mcp\n# See source for mcpServers config block"
 }

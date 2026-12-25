@@ -3,5 +3,5 @@
   "description": "Enables any MCP-compatible agent to publish tool cards to Stendium, a portfolio showcase, after user confirmation.",
   "source_repo": "stendium/stendium-mcp",
   "source_url": "https://github.com/stendium/stendium-mcp",
-  "install": "npx -y stendium-mcp"
+  "install": "# git clone --depth 1 https://github.com/stendium/stendium-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables reading and sending Douyin private messages through a persistent browser profile, with dry-run and authorization safeguards.",
   "source_repo": "3xian/douyin-dm-mcp",
   "source_url": "https://github.com/3xian/douyin-dm-mcp",
-  "install": "npx -y douyin-dm-mcp"
+  "install": "# git clone --depth 1 https://github.com/3xian/douyin-dm-mcp\n# See source for mcpServers config block"
 }

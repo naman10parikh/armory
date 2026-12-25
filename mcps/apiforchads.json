@@ -3,5 +3,5 @@
   "description": "Crypto prices, prediction market data, web research, and page rendering with Solana micropayments.",
   "source_repo": "chadbot0x/apiforchads-mcp",
   "source_url": "https://github.com/chadbot0x/apiforchads-mcp",
-  "install": "npx -y apiforchads-mcp"
+  "install": "# git clone --depth 1 https://github.com/chadbot0x/apiforchads-mcp\n# See source for mcpServers config block"
 }

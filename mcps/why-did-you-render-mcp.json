@@ -3,5 +3,5 @@
   "description": "Bridges unnecessary React re-render data from the browser to coding agents, enabling performance diagnosis and optimization through MCP tools.",
   "source_repo": "0x1f320/why-did-you-render-mcp",
   "source_url": "https://github.com/0x1f320/why-did-you-render-mcp",
-  "install": "npx -y why-did-you-render-mcp"
+  "install": "# git clone --depth 1 https://github.com/0x1f320/why-did-you-render-mcp\n# See source for mcpServers config block"
 }

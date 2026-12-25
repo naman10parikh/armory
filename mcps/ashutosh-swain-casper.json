@@ -3,5 +3,5 @@
   "description": "Query and manage Terraform infrastructure with tools for resource discovery, change simulation, AWS drift detection, and YAML-based policy enforcement.",
   "source_repo": "ashutosh-swain-git/casper-mcp",
   "source_url": "https://github.com/ashutosh-swain-git/casper-mcp",
-  "install": "npx -y casper-mcp"
+  "install": "# git clone --depth 1 https://github.com/ashutosh-swain-git/casper-mcp\n# See source for mcpServers config block"
 }

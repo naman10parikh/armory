@@ -3,5 +3,5 @@
   "description": "Provides software supply-chain intelligence for AI agents, enabling them to query package metadata, versions, downloads, dependencies, and health signals for npm, PyPI, and crates.io packages without API keys.",
   "source_repo": "datakoot/package-intel-mcp",
   "source_url": "https://github.com/datakoot/package-intel-mcp",
-  "install": "npx -y package-intel-mcp"
+  "install": "# git clone --depth 1 https://github.com/datakoot/package-intel-mcp\n# See source for mcpServers config block"
 }

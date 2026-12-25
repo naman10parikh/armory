@@ -3,5 +3,5 @@
   "description": "Provides image generation capabilities via Manus AI as MCP tools for Claude AI.",
   "source_repo": "jamie442532-hash/manus-mcp-server",
   "source_url": "https://github.com/jamie442532-hash/manus-mcp-server",
-  "install": "npx -y manus-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jamie442532-hash/manus-mcp-server\n# See source for mcpServers config block"
 }

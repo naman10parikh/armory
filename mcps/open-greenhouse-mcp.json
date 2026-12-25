@@ -3,5 +3,5 @@
   "description": "Production-ready MCP server for Greenhouse ATS that provides comprehensive recruitment tools—screening, pipeline analytics, search, and safe write operations—across read-only, recruiter, and full profiles.",
   "source_repo": "Comradery64/open-greenhouse-mcp",
   "source_url": "https://github.com/Comradery64/open-greenhouse-mcp",
-  "install": "npx -y open-greenhouse-mcp"
+  "install": "# git clone --depth 1 https://github.com/Comradery64/open-greenhouse-mcp\n# See source for mcpServers config block"
 }

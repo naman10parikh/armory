@@ -3,5 +3,5 @@
   "description": "Enables Claude to speak responses out loud using ElevenLabs text-to-speech API, with tools to list voices and convert text to speech.",
   "source_repo": "krystiangw/elevenlabs-voice-mcp",
   "source_url": "https://github.com/krystiangw/elevenlabs-voice-mcp",
-  "install": "npx -y elevenlabs-voice-mcp"
+  "install": "# git clone --depth 1 https://github.com/krystiangw/elevenlabs-voice-mcp\n# See source for mcpServers config block"
 }

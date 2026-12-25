@@ -3,5 +3,5 @@
   "description": "Synthetic user testing for web pages, copy, flows, and UI components with simulated audience feedback.",
   "source_repo": "victorgulchenko/mimiq-mcp",
   "source_url": "https://github.com/victorgulchenko/mimiq-mcp",
-  "install": "npx -y mimiq-mcp"
+  "install": "# git clone --depth 1 https://github.com/victorgulchenko/mimiq-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes professional SEO tools (content briefs, keyword research, SERP analysis, backlink profiles, and on-page audits) to MCP-compatible AI agents with automatic x402 micropayment handling on Base.",
   "source_repo": "SEODesignLab/seo-mcp-server",
   "source_url": "https://github.com/SEODesignLab/seo-mcp-server",
-  "install": "npx -y seo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/SEODesignLab/seo-mcp-server\n# See source for mcpServers config block"
 }

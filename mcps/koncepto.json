@@ -3,5 +3,5 @@
   "description": "Semantic concept graph MCP server for codebases — what your code means, not just what it does.",
   "source_repo": "yourtechtribe-labs/koncept-mcp",
   "source_url": "https://github.com/yourtechtribe-labs/koncept-mcp",
-  "install": "npx -y koncept-mcp"
+  "install": "# git clone --depth 1 https://github.com/yourtechtribe-labs/koncept-mcp\n# See source for mcpServers config block"
 }

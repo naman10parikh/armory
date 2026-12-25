@@ -3,5 +3,5 @@
   "description": "Manages iOS/macOS localization workflows with Xcode String Catalog files, providing automated translation using OpenAI with intelligent chunking, batch processing, and placeholder preservation for multi-language app development.",
   "source_repo": "iamnotagentleman/localizable-xcstrings-mcp",
   "source_url": "https://github.com/iamnotagentleman/localizable-xcstrings-mcp",
-  "install": "npx -y localizable-xcstrings-mcp"
+  "install": "# git clone --depth 1 https://github.com/iamnotagentleman/localizable-xcstrings-mcp\n# See source for mcpServers config block"
 }

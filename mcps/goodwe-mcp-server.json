@@ -3,5 +3,5 @@
   "description": "Implementation of MCP server for GoodWe inverters",
   "source_repo": "marcinn2/goodwe-inverter-mcp",
   "source_url": "https://github.com/marcinn2/goodwe-inverter-mcp",
-  "install": "npx -y goodwe-inverter-mcp"
+  "install": "# git clone --depth 1 https://github.com/marcinn2/goodwe-inverter-mcp\n# See source for mcpServers config block"
 }

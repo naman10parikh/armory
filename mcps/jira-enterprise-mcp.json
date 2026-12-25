@@ -3,5 +3,5 @@
   "description": "Small MCP server for connecting to enterprise Jira using a personal access token. It enables issue operations, project listing, JQL searches, and attachment handling.",
   "source_repo": "w-10-m/jira-enterprise-mcp",
   "source_url": "https://github.com/w-10-m/jira-enterprise-mcp",
-  "install": "npx -y jira-enterprise-mcp"
+  "install": "# git clone --depth 1 https://github.com/w-10-m/jira-enterprise-mcp\n# See source for mcpServers config block"
 }

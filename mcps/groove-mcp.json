@@ -3,5 +3,5 @@
   "description": "Enables management of customer support tickets, contacts, agents, and knowledge base articles through the Groove HQ GraphQL API.",
   "source_repo": "ebenpaul/groovehq-mcp",
   "source_url": "https://github.com/ebenpaul/groovehq-mcp",
-  "install": "npx -y groovehq-mcp"
+  "install": "# git clone --depth 1 https://github.com/ebenpaul/groovehq-mcp\n# See source for mcpServers config block"
 }

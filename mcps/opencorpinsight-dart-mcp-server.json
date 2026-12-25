@@ -3,5 +3,5 @@
   "description": "Analyzes corporate financial information using Korea's DART API, supporting financial statements, ratios, news sentiment, and portfolio optimization.",
   "source_repo": "surplus96/OpenCorpInsight-MCP",
   "source_url": "https://github.com/surplus96/OpenCorpInsight-MCP",
-  "install": "npx -y OpenCorpInsight-MCP"
+  "install": "# git clone --depth 1 https://github.com/surplus96/OpenCorpInsight-MCP\n# See source for mcpServers config block"
 }

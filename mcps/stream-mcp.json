@@ -3,5 +3,5 @@
   "description": "Enables deployment of MCP servers over HTTP, providing ready-to-use tools for text processing, math calculations, and social media content generation, accessible to AI assistants like GitHub Copilot and Claude.",
   "source_repo": "ai-engineer-devansh-singh/stream_mcp",
   "source_url": "https://github.com/ai-engineer-devansh-singh/stream_mcp",
-  "install": "npx -y stream_mcp"
+  "install": "# git clone --depth 1 https://github.com/ai-engineer-devansh-singh/stream_mcp\n# See source for mcpServers config block"
 }

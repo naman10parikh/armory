@@ -3,5 +3,5 @@
   "description": "MCP server to query Microsoft Dynamics 365 CRM records and support workflows using streamable HTTP transport.",
   "source_repo": "kavingas/dynamics-mcp",
   "source_url": "https://github.com/kavingas/dynamics-mcp",
-  "install": "npx -y dynamics-mcp"
+  "install": "# git clone --depth 1 https://github.com/kavingas/dynamics-mcp\n# See source for mcpServers config block"
 }

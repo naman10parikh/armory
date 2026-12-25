@@ -3,5 +3,5 @@
   "description": "Enables AI agents to draft, publish, and schedule posts on Substack, bypassing the lack of an official publishing API.",
   "source_repo": "alxgntv/substack-api-mcp",
   "source_url": "https://github.com/alxgntv/substack-api-mcp",
-  "install": "npx -y substack-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/alxgntv/substack-api-mcp\n# See source for mcpServers config block"
 }

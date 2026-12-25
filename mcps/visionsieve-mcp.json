@@ -3,5 +3,5 @@
   "description": "Enables text-first agents to inspect images via focused questions, returning compact, checked evidence packets. Reduces visual context by ~90% while preserving expected fields.",
   "source_repo": "scy7796/visionsieve-mcp",
   "source_url": "https://github.com/scy7796/visionsieve-mcp",
-  "install": "npx -y visionsieve-mcp"
+  "install": "# git clone --depth 1 https://github.com/scy7796/visionsieve-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Retrieves Japanese labor and social insurance laws, MHLW administrative notices, and JAISH safety regulations from government databases.",
   "source_repo": "kentaroajisaka/labor-law-mcp",
   "source_url": "https://github.com/kentaroajisaka/labor-law-mcp",
-  "install": "npx -y labor-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/kentaroajisaka/labor-law-mcp\n# See source for mcpServers config block"
 }

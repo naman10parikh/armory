@@ -3,5 +3,5 @@
   "description": "A bounded MCP server for C++ analysis through Compiler Explorer, providing compiler discovery, compilation, assembly comparison, analyzers, and shortlink sharing.",
   "source_repo": "Malkovsky/compiler-explorer-mcp",
   "source_url": "https://github.com/Malkovsky/compiler-explorer-mcp",
-  "install": "npx -y compiler-explorer-mcp"
+  "install": "# git clone --depth 1 https://github.com/Malkovsky/compiler-explorer-mcp\n# See source for mcpServers config block"
 }

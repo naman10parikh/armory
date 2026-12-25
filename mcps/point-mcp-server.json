@@ -3,5 +3,5 @@
   "description": "MCP server for the Point Knowledge API that enables AI coding assistants to search and retrieve curated technical documentation (RFCs, framework docs, etc.) with hybrid search and precise citations.",
   "source_repo": "mcdonaldsam/point-mcp",
   "source_url": "https://github.com/mcdonaldsam/point-mcp",
-  "install": "npx -y point-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcdonaldsam/point-mcp\n# See source for mcpServers config block"
 }

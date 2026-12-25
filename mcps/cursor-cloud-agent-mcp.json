@@ -3,5 +3,5 @@
   "description": "Enables Claude to launch and manage Cursor Cloud Agents on GitHub repos, including polling status, sending follow-ups, and reading conversations/PRs.",
   "source_repo": "Tanya7z/cursor-cloud-agent-mcp",
   "source_url": "https://github.com/Tanya7z/cursor-cloud-agent-mcp",
-  "install": "npx -y cursor-cloud-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/Tanya7z/cursor-cloud-agent-mcp\n# See source for mcpServers config block"
 }

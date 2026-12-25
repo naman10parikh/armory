@@ -3,5 +3,5 @@
   "description": "MCP server for the Guerrilla Mail temporary/disposable email API. Spin up throwaway inboxes, poll for mail, and read messages from any MCP client.",
   "source_repo": "cv3inx/guerrillamail-mcp",
   "source_url": "https://github.com/cv3inx/guerrillamail-mcp",
-  "install": "npx -y guerrillamail-mcp"
+  "install": "# git clone --depth 1 https://github.com/cv3inx/guerrillamail-mcp\n# See source for mcpServers config block"
 }

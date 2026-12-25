@@ -3,5 +3,5 @@
   "description": "Creates Apple .icon bundles with Liquid Glass effects for iOS 26+.",
   "source_repo": "ethbak/icon-composer-mcp",
   "source_url": "https://github.com/ethbak/icon-composer-mcp",
-  "install": "npx -y icon-composer-mcp"
+  "install": "# git clone --depth 1 https://github.com/ethbak/icon-composer-mcp\n# See source for mcpServers config block"
 }

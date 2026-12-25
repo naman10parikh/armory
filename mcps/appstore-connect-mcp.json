@@ -3,5 +3,5 @@
   "description": "Enables automated management of iOS apps, builds, TestFlight beta testing, and user access control through Apple's App Store Connect API.",
   "source_repo": "onmyway133/appstore-connect-mcp",
   "source_url": "https://github.com/onmyway133/appstore-connect-mcp",
-  "install": "npx -y appstore-connect-mcp"
+  "install": "# git clone --depth 1 https://github.com/onmyway133/appstore-connect-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Titan-co/a-mem-mcp-server",
   "source_url": "https://mcp.so/server/a-mem-mcp-server/Titan-co",
-  "install": "npx -y a-mem-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Titan-co/a-mem-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with direct access to Wind Financial Terminal data, including market data, fundamentals, screening, macro economics, and portfolio management through 23 tools and a resource.",
   "source_repo": "QmQsun/Wind-MCP",
   "source_url": "https://github.com/QmQsun/Wind-MCP",
-  "install": "npx -y Wind-MCP"
+  "install": "# git clone --depth 1 https://github.com/QmQsun/Wind-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for the negotiate.v1 protocol, enabling Claude to discover stores, list products, and negotiate deals through native tools.",
   "source_repo": "sanjana-pier39/negotiate-mcp",
   "source_url": "https://github.com/sanjana-pier39/negotiate-mcp",
-  "install": "npx -y negotiate-mcp"
+  "install": "# git clone --depth 1 https://github.com/sanjana-pier39/negotiate-mcp\n# See source for mcpServers config block"
 }

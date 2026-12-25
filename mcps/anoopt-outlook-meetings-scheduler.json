@@ -3,5 +3,5 @@
   "description": "Integrates with Microsoft Outlook to create, read, update, and delete calendar events, find people, and schedule meetings with specific parameters like time, location, and attendees.",
   "source_repo": "anoopt/outlook-meetings-scheduler-mcp-server",
   "source_url": "https://github.com/anoopt/outlook-meetings-scheduler-mcp-server",
-  "install": "npx -y outlook-meetings-scheduler-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/anoopt/outlook-meetings-scheduler-mcp-server\n# See source for mcpServers config block"
 }

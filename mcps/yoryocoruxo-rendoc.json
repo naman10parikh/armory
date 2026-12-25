@@ -3,5 +3,5 @@
   "description": "Generate professional PDFs — invoices, contracts, reports — from AI tools via Rendoc templates.",
   "source_repo": "yoryocoruxo-ai/rendoc-mcp-server",
   "source_url": "https://github.com/yoryocoruxo-ai/rendoc-mcp-server",
-  "install": "npx -y rendoc-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yoryocoruxo-ai/rendoc-mcp-server\n# See source for mcpServers config block"
 }

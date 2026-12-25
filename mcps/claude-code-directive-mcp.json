@@ -3,5 +3,5 @@
   "description": "MCP server to temporarily add a global Codex directive requiring Claude Code usage until a configured expiry date, with guardrails and cleanup.",
   "source_repo": "ClydeLemot/claude-code-directive-mcp",
   "source_url": "https://github.com/ClydeLemot/claude-code-directive-mcp",
-  "install": "npx -y claude-code-directive-mcp"
+  "install": "# git clone --depth 1 https://github.com/ClydeLemot/claude-code-directive-mcp\n# See source for mcpServers config block"
 }

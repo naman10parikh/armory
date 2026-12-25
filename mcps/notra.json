@@ -3,5 +3,5 @@
   "description": "Access the Notra API for managing posts, brand identities, and integrations with GitHub, Slack, and Linear.",
   "source_repo": "usenotra/notra-mcp",
   "source_url": "https://github.com/usenotra/notra-mcp",
-  "install": "npx -y notra-mcp"
+  "install": "# git clone --depth 1 https://github.com/usenotra/notra-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "salacoste/mcp-n8n-workflow-builder",
   "source_url": "https://mcp.so/server/mcp-n8n-workflow-builder/salacoste",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-n8n-workflow-builder/salacoste\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/salacoste/mcp-n8n-workflow-builder\n# See source for mcpServers config block"
 }

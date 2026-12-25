@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to draft content such as PR descriptions, tickets, or messages, with a review window for live preview, editing, and approval before submission.",
   "source_repo": "sgasser/draft-mcp-server",
   "source_url": "https://github.com/sgasser/draft-mcp-server",
-  "install": "npx -y draft-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sgasser/draft-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for the OSINT Intelligence Platform, enabling AI assistants to interact with Telegram intelligence archives via 65 tools for search, entity analysis, event tracking, social graph, and platform monitoring.",
   "source_repo": "osintukraine/osint-mcp-server",
   "source_url": "https://github.com/osintukraine/osint-mcp-server",
-  "install": "npx -y osint-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/osintukraine/osint-mcp-server\n# See source for mcpServers config block"
 }

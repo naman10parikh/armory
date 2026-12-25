@@ -3,5 +3,5 @@
   "description": "Enables read-only database exploration and analysis through secure query execution and schema summarization for YugabyteDB instances",
   "source_repo": "yugabyte/yugabytedb-mcp-server",
   "source_url": "https://github.com/yugabyte/yugabytedb-mcp-server",
-  "install": "npx -y yugabytedb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yugabyte/yugabytedb-mcp-server\n# See source for mcpServers config block"
 }

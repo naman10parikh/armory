@@ -3,5 +3,5 @@
   "description": "Klarna-style product discovery for AI shopping agents. Makes product catalogs machine-readable so AI agents can search, compare, and purchase products programmatically.",
   "source_repo": "AiAgentKarl/agentic-product-protocol-mcp",
   "source_url": "https://github.com/AiAgentKarl/agentic-product-protocol-mcp",
-  "install": "npx -y agentic-product-protocol-mcp"
+  "install": "# git clone --depth 1 https://github.com/AiAgentKarl/agentic-product-protocol-mcp\n# See source for mcpServers config block"
 }

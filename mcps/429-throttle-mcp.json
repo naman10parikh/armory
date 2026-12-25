@@ -3,5 +3,5 @@
   "description": "Transparent rate-limiting MCP proxy that prevents HTTP 429 errors by throttling API calls and tokens. Includes tools to check usage and dynamically adjust rate limits.",
   "source_repo": "iqingyoung/429-throttle-mcp",
   "source_url": "https://github.com/iqingyoung/429-throttle-mcp",
-  "install": "npx -y 429-throttle-mcp"
+  "install": "# git clone --depth 1 https://github.com/iqingyoung/429-throttle-mcp\n# See source for mcpServers config block"
 }

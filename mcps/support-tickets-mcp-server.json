@@ -3,5 +3,5 @@
   "description": "Enables asking questions in plain English about 61,765 customer-support tickets, returning exact answers computed via SQL queries over DuckDB.",
   "source_repo": "RFNOACH/support-tickets-mcp",
   "source_url": "https://github.com/RFNOACH/support-tickets-mcp",
-  "install": "npx -y support-tickets-mcp"
+  "install": "# git clone --depth 1 https://github.com/RFNOACH/support-tickets-mcp\n# See source for mcpServers config block"
 }

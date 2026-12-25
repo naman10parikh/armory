@@ -3,5 +3,5 @@
   "description": "Controls Adobe Premiere Pro through CEP plugin bridge with 269 tools covering ExtendScript and QE DOM APIs for timeline editing, effects, keyframes, export, and professional video workflows.",
   "source_repo": "bis-code/premiere-pro-mcp",
   "source_url": "https://github.com/bis-code/premiere-pro-mcp",
-  "install": "npx -y premiere-pro-mcp"
+  "install": "# git clone --depth 1 https://github.com/bis-code/premiere-pro-mcp\n# See source for mcpServers config block"
 }

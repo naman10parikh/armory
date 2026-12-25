@@ -3,5 +3,5 @@
   "description": "Enables AI agents to render branded charts as inline images and persistent hosted URLs, supporting explicit chart types and automatic chart suggestion from data.",
   "source_repo": "zhugejun/chartone-mcp",
   "source_url": "https://github.com/zhugejun/chartone-mcp",
-  "install": "npx -y chartone-mcp"
+  "install": "# git clone --depth 1 https://github.com/zhugejun/chartone-mcp\n# See source for mcpServers config block"
 }

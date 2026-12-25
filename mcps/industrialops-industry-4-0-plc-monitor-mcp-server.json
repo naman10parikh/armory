@@ -3,5 +3,5 @@
   "description": "Enables LLMs to connect to factory PLC sensors, read register data, analyze predictive maintenance, and monitor energy consumption in industrial environments.",
   "source_repo": "jdbruh18/industrialops-mcp-server",
   "source_url": "https://github.com/jdbruh18/industrialops-mcp-server",
-  "install": "npx -y industrialops-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jdbruh18/industrialops-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes eight QCA (quantum calibration) tools via a standards-based MCP stdio server for MCP-compatible agents to interact with backend status, experiments, schemas, parameters, dry-runs, history, and arrays.",
   "source_repo": "Black-Jony/qca-agent-mcp",
   "source_url": "https://github.com/Black-Jony/qca-agent-mcp",
-  "install": "npx -y qca-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/Black-Jony/qca-agent-mcp\n# See source for mcpServers config block"
 }

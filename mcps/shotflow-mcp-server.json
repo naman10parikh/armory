@@ -3,5 +3,5 @@
   "description": "Enables AI agents to generate professional storyboards and videos from scripts or creative descriptions via MCP-compatible clients.",
   "source_repo": "JOHNZhang-ui/shotflow-mcp",
   "source_url": "https://github.com/JOHNZhang-ui/shotflow-mcp",
-  "install": "npx -y shotflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/JOHNZhang-ui/shotflow-mcp\n# See source for mcpServers config block"
 }

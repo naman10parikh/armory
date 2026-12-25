@@ -3,5 +3,5 @@
   "description": "Integrates with Anki flashcard decks via AnkiConnect to enable automated creation, retrieval, and management of study materials.",
   "source_repo": "camdenclark/anki-mcp-server",
   "source_url": "https://github.com/camdenclark/anki-mcp-server",
-  "install": "npx -y anki-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/camdenclark/anki-mcp-server\n# See source for mcpServers config block"
 }

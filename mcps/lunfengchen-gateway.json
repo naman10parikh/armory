@@ -3,5 +3,5 @@
   "description": "Aggregates multiple MCP servers into unified tool interfaces to reduce LLM context occupation",
   "source_repo": "lunfengchen/gateway-mcp",
   "source_url": "https://github.com/lunfengchen/gateway-mcp",
-  "install": "npx -y gateway-mcp"
+  "install": "# git clone --depth 1 https://github.com/lunfengchen/gateway-mcp\n# See source for mcpServers config block"
 }

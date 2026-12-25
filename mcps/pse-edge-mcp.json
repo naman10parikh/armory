@@ -3,5 +3,5 @@
   "description": "Provides unofficial access to Philippine Stock Exchange data including quotes, price history, disclosures, financial reports, and market data via MCP.",
   "source_repo": "phdwight/pse-edge-mcp",
   "source_url": "https://github.com/phdwight/pse-edge-mcp",
-  "install": "npx -y pse-edge-mcp"
+  "install": "# git clone --depth 1 https://github.com/phdwight/pse-edge-mcp\n# See source for mcpServers config block"
 }

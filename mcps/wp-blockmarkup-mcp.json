@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with a verified database of WordPress Gutenberg block schemas, attributes, and validated markup examples to prevent hallucinations and broken block markup.",
   "source_repo": "pluginslab/wp-blockmarkup-mcp",
   "source_url": "https://github.com/pluginslab/wp-blockmarkup-mcp",
-  "install": "npx -y wp-blockmarkup-mcp"
+  "install": "# git clone --depth 1 https://github.com/pluginslab/wp-blockmarkup-mcp\n# See source for mcpServers config block"
 }

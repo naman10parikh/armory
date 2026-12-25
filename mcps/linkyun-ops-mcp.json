@@ -3,5 +3,5 @@
   "description": "Provides MCP tools for querying LinkYun operations metrics, including listing metrics, querying metrics, managing agents, and home recommendations, by forwarding requests to the LinkYun Agent Ops HTTP API.",
   "source_repo": "stelee410/linkyun-ops-mcp",
   "source_url": "https://github.com/stelee410/linkyun-ops-mcp",
-  "install": "npx -y linkyun-ops-mcp"
+  "install": "# git clone --depth 1 https://github.com/stelee410/linkyun-ops-mcp\n# See source for mcpServers config block"
 }

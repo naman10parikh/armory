@@ -3,5 +3,5 @@
   "description": "Integration of A2A with MCP",
   "source_repo": "anshulLuhsna/a2a_with_mcp",
   "source_url": "https://github.com/anshulLuhsna/a2a_with_mcp",
-  "install": "npx -y a2a_with_mcp"
+  "install": "# git clone --depth 1 https://github.com/anshulLuhsna/a2a_with_mcp\n# See source for mcpServers config block"
 }

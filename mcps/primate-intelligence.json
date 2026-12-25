@@ -3,5 +3,5 @@
   "description": "Real-time video intelligence",
   "source_repo": "Primate-Intelligence/primate-intelligence-mcp",
   "source_url": "https://github.com/Primate-Intelligence/primate-intelligence-mcp",
-  "install": "npx -y primate-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/Primate-Intelligence/primate-intelligence-mcp\n# See source for mcpServers config block"
 }

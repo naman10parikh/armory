@@ -3,5 +3,5 @@
   "description": "OTC crypto trading with HTLC atomic settlement on Ethereum and Bitcoin.",
   "source_repo": "hashlock-tech/hashlock-mcp",
   "source_url": "https://github.com/hashlock-tech/hashlock-mcp",
-  "install": "npx -y hashlock-mcp"
+  "install": "# git clone --depth 1 https://github.com/hashlock-tech/hashlock-mcp\n# See source for mcpServers config block"
 }

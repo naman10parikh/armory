@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search FamilySearch's Family Tree, view person details, explore ancestors and descendants, and search historical records using browser session authentication.",
   "source_repo": "JonathanReiss15/familysearch-mcp",
   "source_url": "https://github.com/JonathanReiss15/familysearch-mcp",
-  "install": "npx -y familysearch-mcp"
+  "install": "# git clone --depth 1 https://github.com/JonathanReiss15/familysearch-mcp\n# See source for mcpServers config block"
 }

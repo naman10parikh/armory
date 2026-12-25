@@ -3,5 +3,5 @@
   "description": "Self-hosted trading server for Polymarket prediction markets on Polygon.",
   "source_repo": "joinquantish/polymarket-mcp",
   "source_url": "https://github.com/joinquantish/polymarket-mcp",
-  "install": "npx -y polymarket-mcp"
+  "install": "# git clone --depth 1 https://github.com/joinquantish/polymarket-mcp\n# See source for mcpServers config block"
 }

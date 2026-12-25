@@ -3,5 +3,5 @@
   "description": "MCP server that lets LLMs execute code through the Piston remote code execution engine, with a zero-config `uv` setup and a ready-to-use Claude Desktop config example.",
   "source_repo": "alvii147/piston-mcp",
   "source_url": "https://github.com/alvii147/piston-mcp",
-  "install": "npx -y piston-mcp"
+  "install": "# git clone --depth 1 https://github.com/alvii147/piston-mcp\n# See source for mcpServers config block"
 }

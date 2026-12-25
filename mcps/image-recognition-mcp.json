@@ -3,5 +3,5 @@
   "description": "Gives vision-less LLMs the ability to recognize clipboard screenshots and images by proxying to an OpenAI-compatible vision model.",
   "source_repo": "llt22/image-recognition-mcp",
   "source_url": "https://github.com/llt22/image-recognition-mcp",
-  "install": "npx -y image-recognition-mcp"
+  "install": "# git clone --depth 1 https://github.com/llt22/image-recognition-mcp\n# See source for mcpServers config block"
 }

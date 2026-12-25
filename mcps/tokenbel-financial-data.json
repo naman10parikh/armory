@@ -3,5 +3,5 @@
   "description": "Read-only MCP server providing access to Belarusian securities data: tokens, shares, bonds, companies, ticker search, and company name or UNP search.",
   "source_repo": "Red-Panda-Dev/tokenbel-mcp",
   "source_url": "https://github.com/Red-Panda-Dev/tokenbel-mcp",
-  "install": "npx -y tokenbel-mcp"
+  "install": "# git clone --depth 1 https://github.com/Red-Panda-Dev/tokenbel-mcp\n# See source for mcpServers config block"
 }

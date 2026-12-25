@@ -3,5 +3,5 @@
   "description": "Enables storing and querying structured information about software code entities (classes, functions, files) and their relationships (calls, imports) along with qualitative observations like design decisions and change rationale.",
   "source_repo": "jigneshsuvariya/codenexus-mcp",
   "source_url": "https://github.com/jigneshsuvariya/codenexus-mcp",
-  "install": "npx -y codenexus-mcp"
+  "install": "# git clone --depth 1 https://github.com/jigneshsuvariya/codenexus-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Typed MCP gateway for Cork Protocol operations, enabling secure and deterministic interaction with operation core and signing gate.",
   "source_repo": "Cork-Technology/cork-mcp",
   "source_url": "https://github.com/Cork-Technology/cork-mcp",
-  "install": "npx -y cork-mcp"
+  "install": "# git clone --depth 1 https://github.com/Cork-Technology/cork-mcp\n# See source for mcpServers config block"
 }

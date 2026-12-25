@@ -3,5 +3,5 @@
   "description": "MCP server for querying summarized Brazilian NFC-e (electronic invoice) data from the official SEFAZ RS source. It provides a read-only tool for consulting tax invoice summaries via natural language in any MCP-compatible client.",
   "source_repo": "mcp-dir/sefaz_rs_nfce_resumida-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_rs_nfce_resumida-mcp",
-  "install": "npx -y sefaz_rs_nfce_resumida-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_rs_nfce_resumida-mcp\n# See source for mcpServers config block"
 }

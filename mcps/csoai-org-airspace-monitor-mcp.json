@@ -3,5 +3,5 @@
   "description": "Airspace monitoring and drone flight coordination tools.",
   "source_repo": "csoai-org/airspace-monitor-mcp",
   "source_url": "https://github.com/csoai-org/airspace-monitor-mcp",
-  "install": "npx -y airspace-monitor-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/airspace-monitor-mcp\n# See source for mcpServers config block"
 }

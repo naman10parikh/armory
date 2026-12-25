@@ -3,5 +3,5 @@
   "description": "Enables space-aware daily briefings, stargazing condition reports, and astronomy picture exploration from within the IDE by connecting to NASA and weather APIs.",
   "source_repo": "pyraenix/space-weather-mcp",
   "source_url": "https://github.com/pyraenix/space-weather-mcp",
-  "install": "npx -y space-weather-mcp"
+  "install": "# git clone --depth 1 https://github.com/pyraenix/space-weather-mcp\n# See source for mcpServers config block"
 }

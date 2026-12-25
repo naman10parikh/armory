@@ -3,5 +3,5 @@
   "description": "Drives SolidWorks 2022 on Windows via COM to perform CAD operations like sketching, features, dimensioning, and mass property inspection from AI assistants.",
   "source_repo": "blussyya/solidworks-mcp",
   "source_url": "https://github.com/blussyya/solidworks-mcp",
-  "install": "npx -y solidworks-mcp"
+  "install": "# git clone --depth 1 https://github.com/blussyya/solidworks-mcp\n# See source for mcpServers config block"
 }

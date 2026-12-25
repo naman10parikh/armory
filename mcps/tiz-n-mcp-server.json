@@ -3,5 +3,5 @@
   "description": "MCP server for operating a fictional restaurant, providing tools to consult the menu, manage active orders, view shift summaries, update dish availability, and advance order statuses. Includes a playground that teaches JSON-RPC by showing live protocol interactions.",
   "source_repo": "Valdivia94x/tizon-mcp",
   "source_url": "https://github.com/Valdivia94x/tizon-mcp",
-  "install": "npx -y tizon-mcp"
+  "install": "# git clone --depth 1 https://github.com/Valdivia94x/tizon-mcp\n# See source for mcpServers config block"
 }

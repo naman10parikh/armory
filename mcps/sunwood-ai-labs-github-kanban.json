@@ -3,5 +3,5 @@
   "description": "Integrates with GitHub's API to enable Kanban-style project management and issue tracking for streamlined software development workflows.",
   "source_repo": "sunwood-ai-labs/github-kanban-mcp-server",
   "source_url": "https://github.com/sunwood-ai-labs/github-kanban-mcp-server",
-  "install": "npx -y github-kanban-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sunwood-ai-labs/github-kanban-mcp-server\n# See source for mcpServers config block"
 }

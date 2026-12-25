@@ -3,5 +3,5 @@
   "description": "Enables checking of package vulnerabilities and supply-chain risks using Attestd API. Supports single and batch checks, CVE details, and covered products listing.",
   "source_repo": "attestd-io/attestd-mcp",
   "source_url": "https://github.com/attestd-io/attestd-mcp",
-  "install": "npx -y attestd-mcp"
+  "install": "# git clone --depth 1 https://github.com/attestd-io/attestd-mcp\n# See source for mcpServers config block"
 }

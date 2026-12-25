@@ -3,5 +3,5 @@
   "description": "An MCP server that lets LLMs drive a real iPhone through macOS iPhone Mirroring, with tools for screen capture, OCR, taps, typing, and Xcode build/test/install automation.",
   "source_repo": "nickatnight96/iphone-mirror-mcp",
   "source_url": "https://github.com/nickatnight96/iphone-mirror-mcp",
-  "install": "npx -y iphone-mirror-mcp"
+  "install": "# git clone --depth 1 https://github.com/nickatnight96/iphone-mirror-mcp\n# See source for mcpServers config block"
 }

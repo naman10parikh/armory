@@ -3,5 +3,5 @@
   "description": "Helps LLMs choose the best AI model for each coding agent by fetching real-time data from OpenCode subscriptions and matching with benchmarks and reasoning capabilities from OpenRouter.",
   "source_repo": "AlonsoSG0/model-advisor-mcp",
   "source_url": "https://github.com/AlonsoSG0/model-advisor-mcp",
-  "install": "npx -y model-advisor-mcp"
+  "install": "# git clone --depth 1 https://github.com/AlonsoSG0/model-advisor-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides structured build, compile, and test operations with parsed output to reduce token usage and improve readability.",
   "source_repo": "egn88/build-runner-mcp",
   "source_url": "https://github.com/egn88/build-runner-mcp",
-  "install": "npx -y build-runner-mcp"
+  "install": "# git clone --depth 1 https://github.com/egn88/build-runner-mcp\n# See source for mcpServers config block"
 }

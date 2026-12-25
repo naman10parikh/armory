@@ -3,5 +3,5 @@
   "description": "Provides a robust InstantDB server for executing database queries, retrieving results, and serving code examples across admin, CLI, and data modeling contexts.",
   "source_repo": "christophersutton/instantdb-mcp",
   "source_url": "https://github.com/christophersutton/instantdb-mcp",
-  "install": "npx -y instantdb-mcp"
+  "install": "# git clone --depth 1 https://github.com/christophersutton/instantdb-mcp\n# See source for mcpServers config block"
 }

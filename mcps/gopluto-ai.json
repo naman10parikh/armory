@@ -3,5 +3,5 @@
   "description": "Access human experts on-demand.",
   "source_repo": "gopluto-ai/gopluto-ai-mcp",
   "source_url": "https://github.com/gopluto-ai/gopluto-ai-mcp",
-  "install": "npx -y gopluto-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/gopluto-ai/gopluto-ai-mcp\n# See source for mcpServers config block"
 }

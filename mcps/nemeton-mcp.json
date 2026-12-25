@@ -3,5 +3,5 @@
   "description": "MCP bridge for Nemeton — control native macOS virtual machines (Apple Virtualization.framework) from Claude Desktop, Claude Code, or any MCP client. 50+ tools across VM lifecycle, snapshots, console, files, networking, and host metrics. Bridge open-source (MIT), Nemeton app is commercial.",
   "source_repo": "juergenkoller-software/nemeton-mcp",
   "source_url": "https://github.com/juergenkoller-software/nemeton-mcp",
-  "install": "npx -y nemeton-mcp"
+  "install": "# git clone --depth 1 https://github.com/juergenkoller-software/nemeton-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables Claude to manage NinjaOne RMM infrastructure, including devices, patches, ticketing, and organizations through natural language commands.",
   "source_repo": "SoroushAlamdari/Ninjaone-MCP",
   "source_url": "https://github.com/SoroushAlamdari/Ninjaone-MCP",
-  "install": "npx -y Ninjaone-MCP"
+  "install": "# git clone --depth 1 https://github.com/SoroushAlamdari/Ninjaone-MCP\n# See source for mcpServers config block"
 }

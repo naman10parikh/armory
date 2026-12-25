@@ -3,5 +3,5 @@
   "description": "MCP server for querying vehicle debts (débitos de veículo) from SEFAZ SP, the São Paulo state tax authority. Provides a read-only tool to consult official vehicle debt information directly from the source.",
   "source_repo": "mcp-dir/sefaz_sp_debitos_veiculo-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_sp_debitos_veiculo-mcp",
-  "install": "npx -y sefaz_sp_debitos_veiculo-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_sp_debitos_veiculo-mcp\n# See source for mcpServers config block"
 }

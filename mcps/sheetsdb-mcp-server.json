@@ -3,5 +3,5 @@
   "description": "An MCP server that enables Claude to interact with Google Sheets via the SheetsDB API, supporting CRUD operations and smart data addition.",
   "source_repo": "SarthakS97/sheetsdb-mcp-server",
   "source_url": "https://github.com/SarthakS97/sheetsdb-mcp-server",
-  "install": "npx -y sheetsdb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/SarthakS97/sheetsdb-mcp-server\n# See source for mcpServers config block"
 }

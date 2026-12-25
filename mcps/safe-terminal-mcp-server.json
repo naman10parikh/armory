@@ -3,5 +3,5 @@
   "description": "A secure, controlled terminal MCP server that enables executing whitelisted shell commands safely with multiple security layers.",
   "source_repo": "Kristos/safe-terminal-mcp",
   "source_url": "https://github.com/Kristos/safe-terminal-mcp",
-  "install": "npx -y safe-terminal-mcp"
+  "install": "# git clone --depth 1 https://github.com/Kristos/safe-terminal-mcp\n# See source for mcpServers config block"
 }

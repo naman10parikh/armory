@@ -3,5 +3,5 @@
   "description": "Reads top-level sessions from Claude Code, Codex CLI, and Grok Build, filters and anonymizes them, then writes snapshots to Google Drive for mixed semantic search, portrait retrieval, and status queries.",
   "source_repo": "qianh/ai-session-mcp",
   "source_url": "https://github.com/qianh/ai-session-mcp",
-  "install": "npx -y ai-session-mcp"
+  "install": "# git clone --depth 1 https://github.com/qianh/ai-session-mcp\n# See source for mcpServers config block"
 }

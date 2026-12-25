@@ -3,5 +3,5 @@
   "description": "Enables precise search of financial statement footnotes from Korean DART electronic disclosure, filtering by market, industry, and topic with high precision through rule-based topic matching.",
   "source_repo": "kim-go-chon/dart-notes-mcp",
   "source_url": "https://github.com/kim-go-chon/dart-notes-mcp",
-  "install": "npx -y dart-notes-mcp"
+  "install": "# git clone --depth 1 https://github.com/kim-go-chon/dart-notes-mcp\n# See source for mcpServers config block"
 }

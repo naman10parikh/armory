@@ -3,5 +3,5 @@
   "description": "A lightweight MCP server that lets distributed AI agent teams query a designated project lead before making design decisions, preventing divergence.",
   "source_repo": "JiHungLin/lead-agent-mcp",
   "source_url": "https://github.com/JiHungLin/lead-agent-mcp",
-  "install": "npx -y lead-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/JiHungLin/lead-agent-mcp\n# See source for mcpServers config block"
 }

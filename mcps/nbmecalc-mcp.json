@@ -3,5 +3,5 @@
   "description": "An open-source MCP server for offline, uncertainty-aware practice-exam score conversion across NBME, UWSA, Free 120, AMBOSS, and CMS inputs.",
   "source_repo": "jiankn/nbmecalc-mcp",
   "source_url": "https://github.com/jiankn/nbmecalc-mcp",
-  "install": "npx -y nbmecalc-mcp"
+  "install": "# git clone --depth 1 https://github.com/jiankn/nbmecalc-mcp\n# See source for mcpServers config block"
 }

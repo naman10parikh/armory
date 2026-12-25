@@ -3,5 +3,5 @@
   "description": "Intelligent interview assistant that parses resumes, generates interview questions, records conversations, and produces evaluation reports for technical interviews.",
   "source_repo": "HelloGGX/interview-mcp-server",
   "source_url": "https://github.com/HelloGGX/interview-mcp-server",
-  "install": "npx -y interview-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/HelloGGX/interview-mcp-server\n# See source for mcpServers config block"
 }

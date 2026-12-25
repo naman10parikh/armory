@@ -3,5 +3,5 @@
   "description": "Integrates FFmpeg for video editing operations, enabling tasks like trimming, merging, and format conversion through natural language commands.",
   "source_repo": "kush36agrawal/video_editor_mcp",
   "source_url": "https://github.com/kush36agrawal/video_editor_mcp",
-  "install": "npx -y video_editor_mcp"
+  "install": "# git clone --depth 1 https://github.com/kush36agrawal/video_editor_mcp\n# See source for mcpServers config block"
 }

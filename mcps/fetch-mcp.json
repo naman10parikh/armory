@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "jae-jae/fetch-mcp",
   "source_url": "https://mcp.so/server/fetch-mcp/jae-jae",
-  "install": "npx -y fetch-mcp"
+  "install": "# git clone --depth 1 https://github.com/jae-jae/fetch-mcp\n# See source for mcpServers config block"
 }

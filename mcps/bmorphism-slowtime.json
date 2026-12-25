@@ -3,5 +3,5 @@
   "description": "Integrates drand and tlock-js to enable secure, time-locked encryption for managing scheduled events with cryptographic guarantees.",
   "source_repo": "bmorphism/slowtime-mcp-server",
   "source_url": "https://github.com/bmorphism/slowtime-mcp-server",
-  "install": "npx -y slowtime-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/bmorphism/slowtime-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Task planning and execution MCP server with durable SQLite storage and a browser UI for reviewing plans and following progress.",
   "source_repo": "dassader/steps-mcp",
   "source_url": "https://github.com/dassader/steps-mcp",
-  "install": "npx -y steps-mcp"
+  "install": "# git clone --depth 1 https://github.com/dassader/steps-mcp\n# See source for mcpServers config block"
 }

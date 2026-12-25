@@ -3,5 +3,5 @@
   "description": "Semantic code graph MCP server for coding agents",
   "source_repo": "Neko1313/graphlens-mcp",
   "source_url": "https://github.com/Neko1313/graphlens-mcp",
-  "install": "npx -y graphlens-mcp"
+  "install": "# git clone --depth 1 https://github.com/Neko1313/graphlens-mcp\n# See source for mcpServers config block"
 }

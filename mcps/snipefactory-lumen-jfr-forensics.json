@@ -3,5 +3,5 @@
   "description": "JVM Flight Recorder forensic analysis engine providing exception tracing, slow SQL detection, network I/O profiling, CPU hotspot identification, and memory analysis for AI agents.",
   "source_repo": "snipefactory/lumen-mcp",
   "source_url": "https://github.com/snipefactory/lumen-mcp",
-  "install": "npx -y lumen-mcp"
+  "install": "# git clone --depth 1 https://github.com/snipefactory/lumen-mcp\n# See source for mcpServers config block"
 }

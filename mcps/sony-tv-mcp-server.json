@@ -3,5 +3,5 @@
   "description": "Enables control of Sony TVs via IRCC remote commands through Model Context Protocol.",
   "source_repo": "melenas1414/sony-mcp",
   "source_url": "https://github.com/melenas1414/sony-mcp",
-  "install": "npx -y sony-mcp"
+  "install": "# git clone --depth 1 https://github.com/melenas1414/sony-mcp\n# See source for mcpServers config block"
 }

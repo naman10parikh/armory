@@ -3,5 +3,5 @@
   "description": "MCP server for QTM4J (QMetry Test Management for Jira) Open API, enabling test case and cycle management via natural language.",
   "source_repo": "denis-platonov/qtm4j-mcp-server",
   "source_url": "https://github.com/denis-platonov/qtm4j-mcp-server",
-  "install": "npx -y qtm4j-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/denis-platonov/qtm4j-mcp-server\n# See source for mcpServers config block"
 }

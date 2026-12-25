@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for Stockbit (IDX market data) providing broker summary/bandarmology, quotes, top movers, orderbook, fundamentals, and sentiment using your own session. Unofficial and does not place orders.",
   "source_repo": "INo-xious/stockbit-mcp",
   "source_url": "https://github.com/INo-xious/stockbit-mcp",
-  "install": "npx -y stockbit-mcp"
+  "install": "# git clone --depth 1 https://github.com/INo-xious/stockbit-mcp\n# See source for mcpServers config block"
 }

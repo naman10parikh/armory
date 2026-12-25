@@ -3,5 +3,5 @@
   "description": "Triage failing DeviceCloud runs by pulling failure evidence (screenshots, logs, analytics) into your editor so an AI assistant can diagnose and fix issues without opening the dashboard.",
   "source_repo": "RubenGlez/devicecloud-mcp",
   "source_url": "https://github.com/RubenGlez/devicecloud-mcp",
-  "install": "npx -y devicecloud-mcp"
+  "install": "# git clone --depth 1 https://github.com/RubenGlez/devicecloud-mcp\n# See source for mcpServers config block"
 }

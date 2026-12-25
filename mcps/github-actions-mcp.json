@@ -3,5 +3,5 @@
   "description": "Analyzes GitHub Actions workflows and performance, helping identify bottlenecks, failures, and optimization opportunities in CI/CD pipelines.",
   "source_repo": "lailo/github-actions-mcp",
   "source_url": "https://github.com/lailo/github-actions-mcp",
-  "install": "npx -y github-actions-mcp"
+  "install": "# git clone --depth 1 https://github.com/lailo/github-actions-mcp\n# See source for mcpServers config block"
 }

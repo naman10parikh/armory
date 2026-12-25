@@ -3,5 +3,5 @@
   "description": "Enables AI agents to read and draw on Figma canvas safely, with built-in safeguards for layout, overlays, and verification.",
   "source_repo": "hoangpm96/reqwise-figma-mcp",
   "source_url": "https://github.com/hoangpm96/reqwise-figma-mcp",
-  "install": "npx -y reqwise-figma-mcp"
+  "install": "# git clone --depth 1 https://github.com/hoangpm96/reqwise-figma-mcp\n# See source for mcpServers config block"
 }

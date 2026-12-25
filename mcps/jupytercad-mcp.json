@@ -3,5 +3,5 @@
   "description": "Controls JupyterCAD using natural language, enabling creation, modification, and boolean operations on 3D CAD models.",
   "source_repo": "asmith26/jupytercad-mcp",
   "source_url": "https://github.com/asmith26/jupytercad-mcp",
-  "install": "npx -y jupytercad-mcp"
+  "install": "# git clone --depth 1 https://github.com/asmith26/jupytercad-mcp\n# See source for mcpServers config block"
 }

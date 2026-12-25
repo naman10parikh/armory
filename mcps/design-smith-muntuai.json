@@ -3,5 +3,5 @@
   "description": "MCP server for managing email outreach campaigns, lead imports, domain verification, and workspace events programmatically.",
   "source_repo": "design-smith/muntuai-mcp",
   "source_url": "https://github.com/design-smith/muntuai-mcp",
-  "install": "npx -y muntuai-mcp"
+  "install": "# git clone --depth 1 https://github.com/design-smith/muntuai-mcp\n# See source for mcpServers config block"
 }

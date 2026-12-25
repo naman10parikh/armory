@@ -3,5 +3,5 @@
   "description": "Create and manage tasks in Todoist through natural language.",
   "source_repo": "abhiz123/todoist-mcp-server",
   "source_url": "https://github.com/abhiz123/todoist-mcp-server",
-  "install": "npx -y todoist-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/abhiz123/todoist-mcp-server\n# See source for mcpServers config block"
 }

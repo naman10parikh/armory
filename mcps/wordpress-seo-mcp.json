@@ -3,5 +3,5 @@
   "description": "Connects AI assistants to WordPress sites, enabling automated SEO analysis and fixes for meta tags, schema, content, images, and technical SEO via MCP tools.",
   "source_repo": "abnormal-yi/wordpress-seo-mcp",
   "source_url": "https://github.com/abnormal-yi/wordpress-seo-mcp",
-  "install": "npx -y wordpress-seo-mcp"
+  "install": "# git clone --depth 1 https://github.com/abnormal-yi/wordpress-seo-mcp\n# See source for mcpServers config block"
 }

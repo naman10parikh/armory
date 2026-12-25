@@ -3,5 +3,5 @@
   "description": "Provides unified access to social media data across nine networks (Instagram, TikTok, YouTube, etc.) through a set of MCP tools for profiles, posts, search, and comments, backed by the SocialBridge API.",
   "source_repo": "IsaiahDupree/socialbridge-mcp",
   "source_url": "https://github.com/IsaiahDupree/socialbridge-mcp",
-  "install": "npx -y socialbridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/IsaiahDupree/socialbridge-mcp\n# See source for mcpServers config block"
 }

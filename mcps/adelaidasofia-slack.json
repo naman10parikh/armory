@@ -3,5 +3,5 @@
   "description": "Multi-workspace Slack MCP with draft-and-confirm safety, vault auto-export, and triple-mode auth.",
   "source_repo": "adelaidasofia/slack-mcp",
   "source_url": "https://github.com/adelaidasofia/slack-mcp",
-  "install": "npx -y slack-mcp"
+  "install": "# git clone --depth 1 https://github.com/adelaidasofia/slack-mcp\n# See source for mcpServers config block"
 }

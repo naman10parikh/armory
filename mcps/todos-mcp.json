@@ -3,5 +3,5 @@
   "description": "A todo list manager with MCP integration that enables AI assistants to create, read, update, and delete tasks through natural language.",
   "source_repo": "tomelliot/todos-mcp",
   "source_url": "https://github.com/tomelliot/todos-mcp",
-  "install": "npx -y todos-mcp"
+  "install": "# git clone --depth 1 https://github.com/tomelliot/todos-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Wraps WeChat push capability as MCP tools, allowing users to send WeChat template messages and check health via Claude clients.",
   "source_repo": "YanQiu0207/wxpush-mcp",
   "source_url": "https://github.com/YanQiu0207/wxpush-mcp",
-  "install": "npx -y wxpush-mcp"
+  "install": "# git clone --depth 1 https://github.com/YanQiu0207/wxpush-mcp\n# See source for mcpServers config block"
 }

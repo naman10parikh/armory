@@ -3,5 +3,5 @@
   "description": "Provides offline semantic validation for TcGen Structured Text (ST) review bundles by normalizing ST code, generating STruC++ tests from JSON specs, and executing them via the strucpp CLI.",
   "source_repo": "AgileAutomationTechnologies/tcgen-st-test-mcp",
   "source_url": "https://github.com/AgileAutomationTechnologies/tcgen-st-test-mcp",
-  "install": "npx -y tcgen-st-test-mcp"
+  "install": "# git clone --depth 1 https://github.com/AgileAutomationTechnologies/tcgen-st-test-mcp\n# See source for mcpServers config block"
 }

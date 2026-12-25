@@ -3,5 +3,5 @@
   "description": "Controls Ableton Live for music production workflows.",
   "source_repo": "jmedure/talkback-mcp",
   "source_url": "https://github.com/jmedure/talkback-mcp",
-  "install": "npx -y talkback-mcp"
+  "install": "# git clone --depth 1 https://github.com/jmedure/talkback-mcp\n# See source for mcpServers config block"
 }

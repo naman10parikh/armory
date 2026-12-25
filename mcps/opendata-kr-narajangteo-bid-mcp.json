@@ -3,5 +3,5 @@
   "description": "MCP server for searching Korean public procurement bid notices (나라장터) using natural language.",
   "source_repo": "opendata-kr/narajangteo-bid-mcp",
   "source_url": "https://github.com/opendata-kr/narajangteo-bid-mcp",
-  "install": "npx -y narajangteo-bid-mcp"
+  "install": "# git clone --depth 1 https://github.com/opendata-kr/narajangteo-bid-mcp\n# See source for mcpServers config block"
 }

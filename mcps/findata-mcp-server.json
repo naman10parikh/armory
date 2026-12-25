@@ -3,5 +3,5 @@
   "description": "Provides professional financial data access for LLMs via MCP, supporting providers like Tushare, Wind, and DataYes.",
   "source_repo": "zlinzzzz/finData-mcp-server",
   "source_url": "https://github.com/zlinzzzz/finData-mcp-server",
-  "install": "npx -y finData-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/zlinzzzz/finData-mcp-server\n# See source for mcpServers config block"
 }

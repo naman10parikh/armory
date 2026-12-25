@@ -3,5 +3,5 @@
   "description": "Enables recording and analyzing coding practice attempts, comparing LLM verdicts with platform results, and gradually improving LLM judgment through correction rules.",
   "source_repo": "JrJuni/handson-mcp",
   "source_url": "https://github.com/JrJuni/handson-mcp",
-  "install": "npx -y handson-mcp"
+  "install": "# git clone --depth 1 https://github.com/JrJuni/handson-mcp\n# See source for mcpServers config block"
 }

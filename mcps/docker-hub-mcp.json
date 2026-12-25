@@ -3,5 +3,5 @@
   "description": "Official MCP server to interact with Docker Hub, providing access to repositories, hub search and Docker Hardened Images",
   "source_repo": "docker/hub-mcp",
   "source_url": "https://github.com/docker/hub-mcp",
-  "install": "npx -y hub-mcp"
+  "install": "# git clone --depth 1 https://github.com/docker/hub-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Local MCP server for searching a voidtools Everything 1.5a index from Codex, Claude, and other MCP clients.",
   "source_repo": "nanpuhaha/voidtools-everything-mcp",
   "source_url": "https://github.com/nanpuhaha/voidtools-everything-mcp",
-  "install": "npx -y voidtools-everything-mcp"
+  "install": "# git clone --depth 1 https://github.com/nanpuhaha/voidtools-everything-mcp\n# See source for mcpServers config block"
 }

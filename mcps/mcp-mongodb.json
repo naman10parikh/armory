@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "nan-qin/mcp-mongodb",
   "source_url": "https://mcp.so/server/mcp-mongodb/nan-qin",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-mongodb/nan-qin\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/nan-qin/mcp-mongodb\n# See source for mcpServers config block"
 }

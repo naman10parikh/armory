@@ -3,5 +3,5 @@
   "description": "Self-hosted syslog receiver and MCP server for homelab log intelligence and analysis.",
   "source_repo": "jmagar/syslog-mcp",
   "source_url": "https://github.com/jmagar/syslog-mcp",
-  "install": "npx -y syslog-mcp"
+  "install": "# git clone --depth 1 https://github.com/jmagar/syslog-mcp\n# See source for mcpServers config block"
 }

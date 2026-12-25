@@ -3,7 +3,7 @@ name: every-app-open-seo
 type: clis-tools
 source_repo: every-app/open-seo
 source_url: https://github.com/every-app/open-seo
-license: unknown
+license: MIT
 ---
 # every-app-open-seo
 

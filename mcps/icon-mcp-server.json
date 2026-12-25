@@ -3,5 +3,5 @@
   "description": "Provides unified search across multiple icon libraries with fuzzy search, caching, and comprehensive filtering for easy icon discovery and retrieval via the Model Context Protocol.",
   "source_repo": "agentic-ph/icon-mcp",
   "source_url": "https://github.com/agentic-ph/icon-mcp",
-  "install": "npx -y icon-mcp"
+  "install": "# git clone --depth 1 https://github.com/agentic-ph/icon-mcp\n# See source for mcpServers config block"
 }

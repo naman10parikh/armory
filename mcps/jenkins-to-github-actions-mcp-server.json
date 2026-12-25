@@ -3,5 +3,5 @@
   "description": "Converts Jenkins declarative pipelines into GitHub Actions workflow YAML files, facilitating migration from Jenkins to GitHub Actions CI/CD.",
   "source_repo": "ajaychinthapalli/jenkins-to-github-actions-mcp-server",
   "source_url": "https://github.com/ajaychinthapalli/jenkins-to-github-actions-mcp-server",
-  "install": "npx -y jenkins-to-github-actions-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ajaychinthapalli/jenkins-to-github-actions-mcp-server\n# See source for mcpServers config block"
 }

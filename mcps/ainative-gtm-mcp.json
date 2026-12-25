@@ -3,5 +3,5 @@
   "description": "MCP server for Google Tag Manager and Google Ads, enabling AI agents to audit, fix, and manage GTM containers and Google Ads campaigns programmatically.",
   "source_repo": "AINative-Studio/ainative-gtm-mcp",
   "source_url": "https://github.com/AINative-Studio/ainative-gtm-mcp",
-  "install": "npx -y ainative-gtm-mcp"
+  "install": "# git clone --depth 1 https://github.com/AINative-Studio/ainative-gtm-mcp\n# See source for mcpServers config block"
 }

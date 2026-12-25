@@ -3,5 +3,5 @@
   "description": "Persistent AI knowledge base for Claude via Model Context Protocol — fully offline, no cloud API key required. Stores architectural decisions, technical debt, project progress, and domain knowledge in versioned Markdown files.",
   "source_repo": "pnientiedt/project-memory-mcp",
   "source_url": "https://github.com/pnientiedt/project-memory-mcp",
-  "install": "npx -y project-memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/pnientiedt/project-memory-mcp\n# See source for mcpServers config block"
 }

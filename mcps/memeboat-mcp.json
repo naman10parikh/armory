@@ -3,5 +3,5 @@
   "description": "Search 25,000+ meme templates and create shareable memes directly from your AI assistant.",
   "source_repo": "memebo-at/memeboat-mcp",
   "source_url": "https://github.com/memebo-at/memeboat-mcp",
-  "install": "npx -y memeboat-mcp"
+  "install": "# git clone --depth 1 https://github.com/memebo-at/memeboat-mcp\n# See source for mcpServers config block"
 }

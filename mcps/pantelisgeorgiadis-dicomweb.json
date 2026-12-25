@@ -3,5 +3,5 @@
   "description": "Exposes DICOMweb DICOM medical imaging archives to AI agents via QIDO-RS metadata queries and WADO-RS image retrieval.",
   "source_repo": "pantelisgeorgiadis/dicomweb-mcp-server",
   "source_url": "https://github.com/pantelisgeorgiadis/dicomweb-mcp-server",
-  "install": "npx -y dicomweb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/pantelisgeorgiadis/dicomweb-mcp-server\n# See source for mcpServers config block"
 }

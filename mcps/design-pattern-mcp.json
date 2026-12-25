@@ -3,5 +3,5 @@
   "description": "Provides design pattern templates and anti-pattern guidance to AI coding agents for correct pattern implementation.",
   "source_repo": "sirius-zuo/design-pattern-mcp",
   "source_url": "https://github.com/sirius-zuo/design-pattern-mcp",
-  "install": "npx -y design-pattern-mcp"
+  "install": "# git clone --depth 1 https://github.com/sirius-zuo/design-pattern-mcp\n# See source for mcpServers config block"
 }

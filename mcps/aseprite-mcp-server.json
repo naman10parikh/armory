@@ -3,5 +3,5 @@
   "description": "Enables AI to create pixel art in Aseprite through pixel-level drawing primitives, read canvas screenshots, and iterate until satisfied.",
   "source_repo": "ZhangDongyang800/Aseprite_MCP",
   "source_url": "https://github.com/ZhangDongyang800/Aseprite_MCP",
-  "install": "npx -y Aseprite_MCP"
+  "install": "# git clone --depth 1 https://github.com/ZhangDongyang800/Aseprite_MCP\n# See source for mcpServers config block"
 }

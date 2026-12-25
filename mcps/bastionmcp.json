@@ -3,5 +3,5 @@
   "description": "Secure broker gateway and stateful trading SaaS that bridges LLM AI agents with brokerage accounts via MCP, encrypting credentials and supporting connectors for Bybit, MetaTrader 5, TradingView, and more.",
   "source_repo": "626gl1ch/sentinal-mcp",
   "source_url": "https://github.com/626gl1ch/sentinal-mcp",
-  "install": "npx -y sentinal-mcp"
+  "install": "# git clone --depth 1 https://github.com/626gl1ch/sentinal-mcp\n# See source for mcpServers config block"
 }

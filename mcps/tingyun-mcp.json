@@ -3,5 +3,5 @@
   "description": "Allows AI assistants to query Tingyun (Wukong) platform monitoring data for App, Browser, and MiniProgram, covering performance, exceptions, user experience, network, and more via RUM REST API.",
   "source_repo": "manza7014/tingyun-mcp",
   "source_url": "https://github.com/manza7014/tingyun-mcp",
-  "install": "npx -y tingyun-mcp"
+  "install": "# git clone --depth 1 https://github.com/manza7014/tingyun-mcp\n# See source for mcpServers config block"
 }

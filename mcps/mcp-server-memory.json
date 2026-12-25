@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "jcdiv47/mcp-server-memory",
   "source_url": "https://mcp.so/server/mcp-server-memory/jcdiv47",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-server-memory/jcdiv47\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/jcdiv47/mcp-server-memory\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "AI cover letter generation with job analysis, profile matching, and narrative writing.",
   "source_repo": "benediktgirz/storylenses-mcp-server",
   "source_url": "https://github.com/benediktgirz/storylenses-mcp-server",
-  "install": "npx -y storylenses-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/benediktgirz/storylenses-mcp-server\n# See source for mcpServers config block"
 }

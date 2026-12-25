@@ -3,5 +3,5 @@
   "description": "Enables AI agents to safely upgrade JavaScript and TypeScript projects through dependency analysis, upgrade path detection, breaking change identification, codemod application, and PR summary generation.",
   "source_repo": "kdinisv/upgrade-pilot-mcp",
   "source_url": "https://github.com/kdinisv/upgrade-pilot-mcp",
-  "install": "npx -y upgrade-pilot-mcp"
+  "install": "# git clone --depth 1 https://github.com/kdinisv/upgrade-pilot-mcp\n# See source for mcpServers config block"
 }

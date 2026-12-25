@@ -3,5 +3,5 @@
   "description": "Connects to EQI accounts via Open Finance Brasil, enabling read-only access to balances, statements, credit card bills, investments, and loans through natural language.",
   "source_repo": "mcp-dir/eqi-mcp",
   "source_url": "https://github.com/mcp-dir/eqi-mcp",
-  "install": "npx -y eqi-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/eqi-mcp\n# See source for mcpServers config block"
 }

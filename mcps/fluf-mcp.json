@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage multichannel e-commerce inventory, list products, view orders, and raise support tickets across connected marketplaces via FLUF Connect, without per-marketplace API complexity.",
   "source_repo": "FLUF-io/fluf-mcp",
   "source_url": "https://github.com/FLUF-io/fluf-mcp",
-  "install": "npx -y fluf-mcp"
+  "install": "# git clone --depth 1 https://github.com/FLUF-io/fluf-mcp\n# See source for mcpServers config block"
 }

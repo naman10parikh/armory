@@ -3,5 +3,5 @@
   "description": "8 bundled intelligence endpoints (security, company, threat, compliance, sales, sports, property, health) via x402 micropayments on Base.",
   "source_repo": "8randonpickart5/alderpost-mcp",
   "source_url": "https://github.com/8randonpickart5/alderpost-mcp",
-  "install": "npx -y alderpost-mcp"
+  "install": "# git clone --depth 1 https://github.com/8randonpickart5/alderpost-mcp\n# See source for mcpServers config block"
 }

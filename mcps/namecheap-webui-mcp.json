@@ -3,5 +3,5 @@
   "description": "Manages Namecheap domains and account settings through the web dashboard without requiring an API key or IP allowlist.",
   "source_repo": "Microck/namecheap-webui-mcp",
   "source_url": "https://github.com/Microck/namecheap-webui-mcp",
-  "install": "npx -y namecheap-webui-mcp"
+  "install": "# git clone --depth 1 https://github.com/Microck/namecheap-webui-mcp\n# See source for mcpServers config block"
 }

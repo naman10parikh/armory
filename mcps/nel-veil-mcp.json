@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform passive security scans on domains, checking email spoofing (DMARC/SPF/DKIM), TLS weaknesses, security headers, exposed files, and subdomain-takeover risk without needing an API key.",
   "source_repo": "NELPROINC/nel-veil-mcp",
   "source_url": "https://github.com/NELPROINC/nel-veil-mcp",
-  "install": "npx -y nel-veil-mcp"
+  "install": "# git clone --depth 1 https://github.com/NELPROINC/nel-veil-mcp\n# See source for mcpServers config block"
 }

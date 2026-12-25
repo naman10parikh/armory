@@ -3,5 +3,5 @@
   "description": "HTTP MCP server for TaskFrame that enables AI agents to manage projects, tasks, comments, and documents through the TaskFrame API.",
   "source_repo": "DozZzeR/vertical-unit-mcp",
   "source_url": "https://github.com/DozZzeR/vertical-unit-mcp",
-  "install": "npx -y vertical-unit-mcp"
+  "install": "# git clone --depth 1 https://github.com/DozZzeR/vertical-unit-mcp\n# See source for mcpServers config block"
 }

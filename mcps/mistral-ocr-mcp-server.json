@@ -3,5 +3,5 @@
   "description": "Extracts text and images from PDFs and image files using the Mistral OCR API, with a security sandbox for file writes.",
   "source_repo": "ORDIS-Co-Ltd/mistral-ocr-mcp",
   "source_url": "https://github.com/ORDIS-Co-Ltd/mistral-ocr-mcp",
-  "install": "npx -y mistral-ocr-mcp"
+  "install": "# git clone --depth 1 https://github.com/ORDIS-Co-Ltd/mistral-ocr-mcp\n# See source for mcpServers config block"
 }

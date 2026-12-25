@@ -3,5 +3,5 @@
   "description": "Calendar API purpose-built for AI agents. Exposes tools to manage agents, calendars, and events, find meeting times, run scheduling proposals, set availability rules, manage webhooks, and subscribe to iCal feeds.",
   "source_repo": "Chronary/chronary-mcp",
   "source_url": "https://github.com/Chronary/chronary-mcp",
-  "install": "npx -y chronary-mcp"
+  "install": "# git clone --depth 1 https://github.com/Chronary/chronary-mcp\n# See source for mcpServers config block"
 }

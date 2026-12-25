@@ -3,5 +3,5 @@
   "description": "MCP server for generating Word documents and Google Docs with structured formatting, templates, and rich text.",
   "source_repo": "mideliberto/docgen-mcp",
   "source_url": "https://github.com/mideliberto/docgen-mcp",
-  "install": "npx -y docgen-mcp"
+  "install": "# git clone --depth 1 https://github.com/mideliberto/docgen-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server that aggregates department notices and provides structured answers to queries about courses, schedules, and academic dates via tool calling.",
   "source_repo": "Maroco0109/who-will-notify-mcp",
   "source_url": "https://github.com/Maroco0109/who-will-notify-mcp",
-  "install": "npx -y who-will-notify-mcp"
+  "install": "# git clone --depth 1 https://github.com/Maroco0109/who-will-notify-mcp\n# See source for mcpServers config block"
 }

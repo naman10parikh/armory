@@ -3,5 +3,5 @@
   "description": "Converts Thai text to Roman script with ranked transliteration variants, word-level processing, and fuzzy English matching.",
   "source_repo": "arjanvandermeer/thai-transliterate-mcp",
   "source_url": "https://github.com/arjanvandermeer/thai-transliterate-mcp",
-  "install": "npx -y thai-transliterate-mcp"
+  "install": "# git clone --depth 1 https://github.com/arjanvandermeer/thai-transliterate-mcp\n# See source for mcpServers config block"
 }

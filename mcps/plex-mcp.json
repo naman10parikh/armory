@@ -3,5 +3,5 @@
   "description": "Enables full management of a Plex Media Server via Claude, including browsing libraries, fixing metadata, managing collections, and more.",
   "source_repo": "ericwarthan/Plex-MCP",
   "source_url": "https://github.com/ericwarthan/Plex-MCP",
-  "install": "npx -y Plex-MCP"
+  "install": "# git clone --depth 1 https://github.com/ericwarthan/Plex-MCP\n# See source for mcpServers config block"
 }

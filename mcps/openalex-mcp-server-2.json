@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search and analyze OpenAlex scholarly database for OSINT research, including works, authors, institutions, funding, citations, and collaboration networks.",
   "source_repo": "NimaZahediN/openalex-mcp",
   "source_url": "https://github.com/NimaZahediN/openalex-mcp",
-  "install": "npx -y openalex-mcp"
+  "install": "# git clone --depth 1 https://github.com/NimaZahediN/openalex-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP wrapper for TdxQuant providing Chinese stock market data and trading via the 通达信 platform.",
   "source_repo": "lingfan/tdxquant-mcp",
   "source_url": "https://github.com/lingfan/tdxquant-mcp",
-  "install": "npx -y tdxquant-mcp"
+  "install": "# git clone --depth 1 https://github.com/lingfan/tdxquant-mcp\n# See source for mcpServers config block"
 }

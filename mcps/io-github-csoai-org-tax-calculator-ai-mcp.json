@@ -3,5 +3,5 @@
   "description": "Calculate income tax (UK/US brackets), EU VAT, UK corporation tax, and capital gains tax. Provides estimates only - not professional tax advice.",
   "source_repo": "CSOAI-ORG/tax-calculator-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/tax-calculator-ai-mcp",
-  "install": "npx -y tax-calculator-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/tax-calculator-ai-mcp\n# See source for mcpServers config block"
 }

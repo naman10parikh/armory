@@ -3,5 +3,5 @@
   "description": "Validates and checks packages across 19 ecosystems to prevent AI agents from installing hallucinated, deprecated, or malicious packages.",
   "source_repo": "cuttalo/depscope-mcp",
   "source_url": "https://github.com/cuttalo/depscope-mcp",
-  "install": "npx -y depscope-mcp"
+  "install": "# git clone --depth 1 https://github.com/cuttalo/depscope-mcp\n# See source for mcpServers config block"
 }

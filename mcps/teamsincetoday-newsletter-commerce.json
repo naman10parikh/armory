@@ -3,5 +3,5 @@
   "description": "Extracts product mentions, scores sponsors, and tracks affiliate trends from newsletters.",
   "source_repo": "teamsincetoday/newsletter-commerce-mcp",
   "source_url": "https://github.com/teamsincetoday/newsletter-commerce-mcp",
-  "install": "npx -y newsletter-commerce-mcp"
+  "install": "# git clone --depth 1 https://github.com/teamsincetoday/newsletter-commerce-mcp\n# See source for mcpServers config block"
 }

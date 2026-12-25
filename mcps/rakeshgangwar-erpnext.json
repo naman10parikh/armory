@@ -3,5 +3,5 @@
   "description": "Integrates with ERPNext/Frappe API to enable document operations, report generation, and metadata discovery for enterprise resource planning data access without direct database interaction.",
   "source_repo": "rakeshgangwar/erpnext-mcp-server",
   "source_url": "https://github.com/rakeshgangwar/erpnext-mcp-server",
-  "install": "npx -y erpnext-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rakeshgangwar/erpnext-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables direct uploading of web projects to yourware.so hosting platform without leaving your development environment",
   "source_repo": "ai-zerolab/yourware-mcp",
   "source_url": "https://github.com/ai-zerolab/yourware-mcp",
-  "install": "npx -y yourware-mcp"
+  "install": "# git clone --depth 1 https://github.com/ai-zerolab/yourware-mcp\n# See source for mcpServers config block"
 }

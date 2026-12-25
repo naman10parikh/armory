@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI assistants to create interactive visualizations, perform statistical analysis, run auto-EDA, and build dashboards using the HoloViz ecosystem with self-contained HTML output.",
   "source_repo": "ghostiee-11/holoviz-viz-mcp",
   "source_url": "https://github.com/ghostiee-11/holoviz-viz-mcp",
-  "install": "npx -y holoviz-viz-mcp"
+  "install": "# git clone --depth 1 https://github.com/ghostiee-11/holoviz-viz-mcp\n# See source for mcpServers config block"
 }

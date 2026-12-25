@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage Meetergo calendars by finding slots, booking, rescheduling, and canceling appointments.",
   "source_repo": "meetergo/meetergo-mcp-server",
   "source_url": "https://github.com/meetergo/meetergo-mcp-server",
-  "install": "npx -y meetergo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/meetergo/meetergo-mcp-server\n# See source for mcpServers config block"
 }

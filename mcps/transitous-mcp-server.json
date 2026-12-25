@@ -3,5 +3,5 @@
   "description": "Enables querying public transit data through the Transitous MOTIS API, including station search, journey routing, and generic API actions with caching and rate limiting.",
   "source_repo": "Movm/transitous-mcp",
   "source_url": "https://github.com/Movm/transitous-mcp",
-  "install": "npx -y transitous-mcp"
+  "install": "# git clone --depth 1 https://github.com/Movm/transitous-mcp\n# See source for mcpServers config block"
 }

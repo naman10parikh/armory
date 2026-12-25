@@ -3,5 +3,5 @@
   "description": "MCP server that searches, scores, and ranks GitHub developers for technical recruiting.",
   "source_repo": "carolinacherry/github-talent-mcp",
   "source_url": "https://github.com/carolinacherry/github-talent-mcp",
-  "install": "npx -y github-talent-mcp"
+  "install": "# git clone --depth 1 https://github.com/carolinacherry/github-talent-mcp\n# See source for mcpServers config block"
 }

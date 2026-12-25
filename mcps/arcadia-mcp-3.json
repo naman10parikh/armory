@@ -3,5 +3,5 @@
   "description": "MCP server for the Arcadia Arc utility data API, enabling retrieval of bill data, interval meter readings, and carbon calculations.",
   "source_repo": "soapboxbuild/arcadia-mcp",
   "source_url": "https://github.com/soapboxbuild/arcadia-mcp",
-  "install": "npx -y arcadia-mcp"
+  "install": "# git clone --depth 1 https://github.com/soapboxbuild/arcadia-mcp\n# See source for mcpServers config block"
 }

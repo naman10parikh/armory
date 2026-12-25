@@ -3,5 +3,5 @@
   "description": "Semantic search over Sankhya ERP documentation using local RAG with embedded vector index.",
   "source_repo": "mfnogueira/sankhya-mcp",
   "source_url": "https://github.com/mfnogueira/sankhya-mcp",
-  "install": "npx -y sankhya-mcp"
+  "install": "# git clone --depth 1 https://github.com/mfnogueira/sankhya-mcp\n# See source for mcpServers config block"
 }

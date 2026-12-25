@@ -3,5 +3,5 @@
   "description": "Persistent, searchable, versioned memory for AI agents backed by Valkey or Redis with tag-based search and version history.",
   "source_repo": "joshdougall/memory-mcp",
   "source_url": "https://github.com/joshdougall/memory-mcp",
-  "install": "npx -y memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/joshdougall/memory-mcp\n# See source for mcpServers config block"
 }

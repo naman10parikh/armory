@@ -3,5 +3,5 @@
   "description": "Connects AI assistants to Odoo 19.0, enabling full CRUD operations and method calls on any Odoo model via API key or username/password authentication.",
   "source_repo": "bemade/odoo-mcp",
   "source_url": "https://github.com/bemade/odoo-mcp",
-  "install": "npx -y odoo-mcp"
+  "install": "# git clone --depth 1 https://github.com/bemade/odoo-mcp\n# See source for mcpServers config block"
 }

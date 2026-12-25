@@ -3,5 +3,5 @@
   "description": "An MCP server for stock research with 52 tools across FMP and Qualtrim backends, providing raw financial data plus derived analytics, DCF, AI commentary, and portfolio management. It handles caching, API budgeting, and credential management.",
   "source_repo": "GlacianNex/stockdata-mcp",
   "source_url": "https://github.com/GlacianNex/stockdata-mcp",
-  "install": "npx -y stockdata-mcp"
+  "install": "# git clone --depth 1 https://github.com/GlacianNex/stockdata-mcp\n# See source for mcpServers config block"
 }

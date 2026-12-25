@@ -3,5 +3,5 @@
   "description": "MCP server for searching and reading notes captured with the Compy Chrome extension, allowing AI agents to access local highlights and tasks on demand.",
   "source_repo": "alameddinc/compy-mcp",
   "source_url": "https://github.com/alameddinc/compy-mcp",
-  "install": "npx -y compy-mcp"
+  "install": "# git clone --depth 1 https://github.com/alameddinc/compy-mcp\n# See source for mcpServers config block"
 }

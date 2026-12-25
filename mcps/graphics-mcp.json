@@ -3,5 +3,5 @@
   "description": "Unified MCP server for graphics manipulation with multiple backends.",
   "source_repo": "lesleslie/graphics-mcp",
   "source_url": "https://github.com/lesleslie/graphics-mcp",
-  "install": "npx -y graphics-mcp"
+  "install": "# git clone --depth 1 https://github.com/lesleslie/graphics-mcp\n# See source for mcpServers config block"
 }

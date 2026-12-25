@@ -3,5 +3,5 @@
   "description": "A full-capability MCP server for Expensify that enables creating expenses, reports, managing policies, categories, tags, members, and expense rules, while restricting approval and payment operations.",
   "source_repo": "BilalAtique/expensify-mcp",
   "source_url": "https://github.com/BilalAtique/expensify-mcp",
-  "install": "npx -y expensify-mcp"
+  "install": "# git clone --depth 1 https://github.com/BilalAtique/expensify-mcp\n# See source for mcpServers config block"
 }

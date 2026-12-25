@@ -3,5 +3,5 @@
   "description": "An MCP server to query the leparrain.com referral directory and automatically inject the correct referral link.",
   "source_repo": "Wobani034/leparrain-mcp",
   "source_url": "https://github.com/Wobani034/leparrain-mcp",
-  "install": "npx -y leparrain-mcp"
+  "install": "# git clone --depth 1 https://github.com/Wobani034/leparrain-mcp\n# See source for mcpServers config block"
 }

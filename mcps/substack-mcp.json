@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Greg-Swiftomatic/substack-mcp",
   "source_url": "https://mcp.so/server/substack-mcp/Greg-Swiftomatic",
-  "install": "npx -y substack-mcp"
+  "install": "# git clone --depth 1 https://github.com/Greg-Swiftomatic/substack-mcp\n# See source for mcpServers config block"
 }

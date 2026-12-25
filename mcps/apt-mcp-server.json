@@ -3,5 +3,5 @@
   "description": "Enables AI agents to install, remove, update, and query apt packages on Linux via MCP tools.",
   "source_repo": "GdMacmillan/apt-mcp-server",
   "source_url": "https://github.com/GdMacmillan/apt-mcp-server",
-  "install": "npx -y apt-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/GdMacmillan/apt-mcp-server\n# See source for mcpServers config block"
 }

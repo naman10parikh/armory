@@ -3,5 +3,5 @@
   "description": "Provides AI agents with a temporal knowledge graph where knowledge relevance decays over time, enabling memory recall, reinforcement, and auto-archiving through MCP tools.",
   "source_repo": "jochemverheul/ebb-mcp",
   "source_url": "https://github.com/jochemverheul/ebb-mcp",
-  "install": "npx -y ebb-mcp"
+  "install": "# git clone --depth 1 https://github.com/jochemverheul/ebb-mcp\n# See source for mcpServers config block"
 }

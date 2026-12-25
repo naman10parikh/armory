@@ -3,5 +3,5 @@
   "description": "Enables video editing via YAML/JSON edit specs, with validation and rendering using Remotion.",
   "source_repo": "cocrates/video-edit-mcp",
   "source_url": "https://github.com/cocrates/video-edit-mcp",
-  "install": "npx -y video-edit-mcp"
+  "install": "# git clone --depth 1 https://github.com/cocrates/video-edit-mcp\n# See source for mcpServers config block"
 }

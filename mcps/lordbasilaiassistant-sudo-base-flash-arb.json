@@ -3,5 +3,5 @@
   "description": "Detects flash loan arbitrage opportunities across DEXes on Base.",
   "source_repo": "lordbasilaiassistant-sudo/base-flash-arb-mcp",
   "source_url": "https://github.com/lordbasilaiassistant-sudo/base-flash-arb-mcp",
-  "install": "npx -y base-flash-arb-mcp"
+  "install": "# git clone --depth 1 https://github.com/lordbasilaiassistant-sudo/base-flash-arb-mcp\n# See source for mcpServers config block"
 }

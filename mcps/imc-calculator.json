@@ -3,5 +3,5 @@
   "description": "Calculates Body Mass Index (BMI) based on weight and height, returning the value and classification.",
   "source_repo": "fernando2dias/first-mcp-server",
   "source_url": "https://github.com/fernando2dias/first-mcp-server",
-  "install": "npx -y first-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/fernando2dias/first-mcp-server\n# See source for mcpServers config block"
 }

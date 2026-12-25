@@ -3,5 +3,5 @@
   "description": "Enables reading, sending, and managing iMessage conversations on macOS through MCP.",
   "source_repo": "xthezealot/imessage-kit-mcp",
   "source_url": "https://github.com/xthezealot/imessage-kit-mcp",
-  "install": "npx -y imessage-kit-mcp"
+  "install": "# git clone --depth 1 https://github.com/xthezealot/imessage-kit-mcp\n# See source for mcpServers config block"
 }

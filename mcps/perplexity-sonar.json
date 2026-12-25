@@ -3,5 +3,5 @@
   "description": "Integrates with Perplexity's Sonar API to provide three-tiered web search and reasoning capabilities, from quick factual queries to deep research analysis with citations.",
   "source_repo": "rohit-seelam/perplexity_mcp",
   "source_url": "https://github.com/rohit-seelam/perplexity_mcp",
-  "install": "npx -y perplexity_mcp"
+  "install": "# git clone --depth 1 https://github.com/rohit-seelam/perplexity_mcp\n# See source for mcpServers config block"
 }

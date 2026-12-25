@@ -3,5 +3,5 @@
   "description": "Enhances LLM capabilities with location-based services and geospatial data from OpenStreetMap.",
   "source_repo": "jagan-shanmugam/open-streetmap-mcp",
   "source_url": "https://github.com/jagan-shanmugam/open-streetmap-mcp",
-  "install": "npx -y open-streetmap-mcp"
+  "install": "# git clone --depth 1 https://github.com/jagan-shanmugam/open-streetmap-mcp\n# See source for mcpServers config block"
 }

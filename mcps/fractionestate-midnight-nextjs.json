@@ -3,5 +3,5 @@
   "description": "Provides tools for Midnight blockchain smart contract development and Next.js dApp building.",
   "source_repo": "dajo-code/midnight-nextjs-mcp",
   "source_url": "https://github.com/dajo-code/midnight-nextjs-mcp",
-  "install": "npx -y midnight-nextjs-mcp"
+  "install": "# git clone --depth 1 https://github.com/dajo-code/midnight-nextjs-mcp\n# See source for mcpServers config block"
 }

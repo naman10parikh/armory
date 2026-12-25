@@ -3,5 +3,5 @@
   "description": "Search and read 140+ articles on nonprofit governance, compliance, HR policies, and fiscal sponsorship from the AntiEntropy Resource Portal.",
   "source_repo": "alejoacelas/antientropy-mcp",
   "source_url": "https://github.com/alejoacelas/antientropy-mcp",
-  "install": "npx -y antientropy-mcp"
+  "install": "# git clone --depth 1 https://github.com/alejoacelas/antientropy-mcp\n# See source for mcpServers config block"
 }

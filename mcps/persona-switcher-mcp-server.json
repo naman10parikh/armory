@@ -3,5 +3,5 @@
   "description": "Dynamic AI persona management for Claude with file-based storage. Switch between different AI personas mid-conversation or start conversations with pre-configured personas.",
   "source_repo": "Risedial/persona-switcher-mcp",
   "source_url": "https://github.com/Risedial/persona-switcher-mcp",
-  "install": "npx -y persona-switcher-mcp"
+  "install": "# git clone --depth 1 https://github.com/Risedial/persona-switcher-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Self-hosted MCP server that aggregates personal health data from Google Health, Oura, and Withings into a single, provider-attributed interface with configurable source of truth preferences.",
   "source_repo": "adamconde/personal-health-mcp",
   "source_url": "https://github.com/adamconde/personal-health-mcp",
-  "install": "npx -y personal-health-mcp"
+  "install": "# git clone --depth 1 https://github.com/adamconde/personal-health-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Local multi-version RAG MCP server for Keysight ADS help documentation, enabling search, AEL function lookup, and version comparison via natural language.",
   "source_repo": "why250/ads-help-mcp",
   "source_url": "https://github.com/why250/ads-help-mcp",
-  "install": "npx -y ads-help-mcp"
+  "install": "# git clone --depth 1 https://github.com/why250/ads-help-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Local YouTube MCP server for turning public video, channel, and playlist URLs into structured context, with bounded comment retrieval, timestamped captions, and owned-playlist management using your own Google Cloud credentials.",
   "source_repo": "EthanDM/youtube-mcp",
   "source_url": "https://github.com/EthanDM/youtube-mcp",
-  "install": "npx -y youtube-mcp"
+  "install": "# git clone --depth 1 https://github.com/EthanDM/youtube-mcp\n# See source for mcpServers config block"
 }

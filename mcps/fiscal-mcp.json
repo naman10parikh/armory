@@ -3,5 +3,5 @@
   "description": "MCP server to validate Brazilian fiscal documents (NF-e and NFS-e) locally before transmission, offering actionable feedback without requiring certificates or sending data anywhere.",
   "source_repo": "JoseTorquato/fiscal-mcp",
   "source_url": "https://github.com/JoseTorquato/fiscal-mcp",
-  "install": "npx -y fiscal-mcp"
+  "install": "# git clone --depth 1 https://github.com/JoseTorquato/fiscal-mcp\n# See source for mcpServers config block"
 }

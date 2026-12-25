@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "yunusemredilber/express-mcp-sse-server",
   "source_url": "https://mcp.so/server/express-mcp-sse-server/yunusemredilber",
-  "install": "# git clone --depth 1 https://mcp.so/server/express-mcp-sse-server/yunusemredilber\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/yunusemredilber/express-mcp-sse-server\n# See source for mcpServers config block"
 }

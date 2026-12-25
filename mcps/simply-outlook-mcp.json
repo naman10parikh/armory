@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage Outlook calendars and emails through the Microsoft Graph API, supporting calendar events, email operations, and selective tool control.",
   "source_repo": "hmmroger/simply-outlook-mcp",
   "source_url": "https://github.com/hmmroger/simply-outlook-mcp",
-  "install": "npx -y simply-outlook-mcp"
+  "install": "# git clone --depth 1 https://github.com/hmmroger/simply-outlook-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying Polish air-quality data from GIOŚ stations by providing tools to list stations, get sensor readings, and retrieve the composite air-quality index.",
   "source_repo": "bartosz-kuc/gios-air-mcp",
   "source_url": "https://github.com/bartosz-kuc/gios-air-mcp",
-  "install": "npx -y gios-air-mcp"
+  "install": "# git clone --depth 1 https://github.com/bartosz-kuc/gios-air-mcp\n# See source for mcpServers config block"
 }

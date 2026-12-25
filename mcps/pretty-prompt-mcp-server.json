@@ -3,5 +3,5 @@
   "description": "Exposes tools to list and save prompts from the Pretty Prompt library, enabling integration with AI editors like Cursor and Claude Desktop.",
   "source_repo": "charliemday/pretty-mcp",
   "source_url": "https://github.com/charliemday/pretty-mcp",
-  "install": "npx -y pretty-mcp"
+  "install": "# git clone --depth 1 https://github.com/charliemday/pretty-mcp\n# See source for mcpServers config block"
 }

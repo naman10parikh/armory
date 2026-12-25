@@ -3,5 +3,5 @@
   "description": "Schedules and delivers time-based reminders with support for delays, exact times, and pre-event notifications.",
   "source_repo": "pokkerolli/reminder-mcp-server",
   "source_url": "https://github.com/pokkerolli/reminder-mcp-server",
-  "install": "npx -y reminder-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/pokkerolli/reminder-mcp-server\n# See source for mcpServers config block"
 }

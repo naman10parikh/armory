@@ -3,5 +3,5 @@
   "description": "Exposes an AI labs registry as MCP tools, enabling listing labs, retrieving lab details, and searching enterprise decisions.",
   "source_repo": "sudeeplalka-hash/labs-catalog-mcp",
   "source_url": "https://github.com/sudeeplalka-hash/labs-catalog-mcp",
-  "install": "npx -y labs-catalog-mcp"
+  "install": "# git clone --depth 1 https://github.com/sudeeplalka-hash/labs-catalog-mcp\n# See source for mcpServers config block"
 }

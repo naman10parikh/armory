@@ -3,5 +3,5 @@
   "description": "Extracts and validates JSON from LLM text output with structured retry feedback generation.",
   "source_repo": "mukundakatta/agentcast-mcp",
   "source_url": "https://github.com/mukundakatta/agentcast-mcp",
-  "install": "npx -y agentcast-mcp"
+  "install": "# git clone --depth 1 https://github.com/mukundakatta/agentcast-mcp\n# See source for mcpServers config block"
 }

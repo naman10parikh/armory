@@ -3,5 +3,5 @@
   "description": "Retirement planning for Canada and the US with CPP, OAS, Social Security, and Monte Carlo simulations.",
   "source_repo": "cinderfi/cinderfi-mcp",
   "source_url": "https://github.com/cinderfi/cinderfi-mcp",
-  "install": "npx -y cinderfi-mcp"
+  "install": "# git clone --depth 1 https://github.com/cinderfi/cinderfi-mcp\n# See source for mcpServers config block"
 }

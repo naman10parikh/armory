@@ -3,5 +3,5 @@
   "description": "Enables scheduling and triggering reminders delivered via Slack or Telegram through natural language, using an external cron service to ensure delivery even when the server is offline.",
   "source_repo": "arifszn/reminder-mcp",
   "source_url": "https://github.com/arifszn/reminder-mcp",
-  "install": "npx -y reminder-mcp"
+  "install": "# git clone --depth 1 https://github.com/arifszn/reminder-mcp\n# See source for mcpServers config block"
 }

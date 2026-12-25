@@ -3,5 +3,5 @@
   "description": "A FastMCP server that provides current weather, forecasts, and rule-based umbrella/jacket recommendations via Open-Meteo, deployable to Databricks Agent Bricks.",
   "source_repo": "bidhan017/weather-mcp",
   "source_url": "https://github.com/bidhan017/weather-mcp",
-  "install": "npx -y weather-mcp"
+  "install": "# git clone --depth 1 https://github.com/bidhan017/weather-mcp\n# See source for mcpServers config block"
 }

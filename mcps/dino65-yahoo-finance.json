@@ -3,5 +3,5 @@
   "description": "Integrates with Yahoo Finance's APIs and databases to enable market data retrieval, portfolio management, transaction processing, and financial analysis for investment and trading strategies.",
   "source_repo": "dino65-dev/finance_mcp-server",
   "source_url": "https://github.com/dino65-dev/finance_mcp-server",
-  "install": "npx -y finance_mcp-server"
+  "install": "# git clone --depth 1 https://github.com/dino65-dev/finance_mcp-server\n# See source for mcpServers config block"
 }

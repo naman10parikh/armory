@@ -3,5 +3,5 @@
   "description": "Enables users to access curated official Korean pregnancy and childbirth sources and find hospitals using HIRA directory facts.",
   "source_repo": "gongpyung/samsin-halmi-mcp",
   "source_url": "https://github.com/gongpyung/samsin-halmi-mcp",
-  "install": "npx -y samsin-halmi-mcp"
+  "install": "# git clone --depth 1 https://github.com/gongpyung/samsin-halmi-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables interaction with the Symbol blockchain for querying account information, transaction data, and block details through automatically generated tools from the Symbol OpenAPI specification.",
   "source_repo": "husqvaluna/symbol-blockchain-mcp-server",
   "source_url": "https://github.com/husqvaluna/symbol-blockchain-mcp-server",
-  "install": "npx -y symbol-blockchain-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/husqvaluna/symbol-blockchain-mcp-server\n# See source for mcpServers config block"
 }

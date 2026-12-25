@@ -3,5 +3,5 @@
   "description": "MCP server providing live Wikipedia recent changes feed, page summaries, trending pages, and Wikidata entity lookup.",
   "source_repo": "guptaprakhariitr/wikipedia-recent-changes-mcp",
   "source_url": "https://github.com/guptaprakhariitr/wikipedia-recent-changes-mcp",
-  "install": "npx -y wikipedia-recent-changes-mcp"
+  "install": "# git clone --depth 1 https://github.com/guptaprakhariitr/wikipedia-recent-changes-mcp\n# See source for mcpServers config block"
 }

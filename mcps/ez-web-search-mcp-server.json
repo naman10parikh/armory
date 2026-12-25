@@ -3,5 +3,5 @@
   "description": "A simple MCP server that provides web search functionality via DuckDuckGo, returning titles, URLs, and descriptions for results. Configurable result limit.",
   "source_repo": "Gnarus-G/ez-web-search-mcp",
   "source_url": "https://github.com/Gnarus-G/ez-web-search-mcp",
-  "install": "npx -y ez-web-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/Gnarus-G/ez-web-search-mcp\n# See source for mcpServers config block"
 }

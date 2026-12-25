@@ -3,5 +3,5 @@
   "description": "An MCP server that intelligently splits large pull requests into multiple smaller ones for improved code review and KPI tracking, integrating seamlessly with coding-flow.",
   "source_repo": "Polly2014/PR-Splitter-MCP",
   "source_url": "https://github.com/Polly2014/PR-Splitter-MCP",
-  "install": "npx -y PR-Splitter-MCP"
+  "install": "# git clone --depth 1 https://github.com/Polly2014/PR-Splitter-MCP\n# See source for mcpServers config block"
 }

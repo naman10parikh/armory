@@ -3,5 +3,5 @@
   "description": "Enables access to USDA NASS agricultural statistics data through natural language queries, supporting full dataset retrieval, record counts, and parameter discovery.",
   "source_repo": "kin5/nass-mcp-server",
   "source_url": "https://github.com/kin5/nass-mcp-server",
-  "install": "npx -y nass-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kin5/nass-mcp-server\n# See source for mcpServers config block"
 }

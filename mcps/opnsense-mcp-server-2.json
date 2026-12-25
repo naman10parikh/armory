@@ -3,5 +3,5 @@
   "description": "Enables AI clients to manage OPNsense firewall, interfaces, DHCP, DNS, routes, and services via natural language through 42 MCP tools.",
   "source_repo": "tazendor/opnsense-mcp-server",
   "source_url": "https://github.com/tazendor/opnsense-mcp-server",
-  "install": "npx -y opnsense-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tazendor/opnsense-mcp-server\n# See source for mcpServers config block"
 }

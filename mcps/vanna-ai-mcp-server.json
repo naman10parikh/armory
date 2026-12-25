@@ -3,5 +3,5 @@
   "description": "An MCP server that uses Vanna AI and Azure OpenAI to translate natural language questions into SQL queries and execute them against a SQLite financial database, with detailed logging and cost tracking.",
   "source_repo": "AmanBhattShorthillsAI/Vanna-MCP-Server",
   "source_url": "https://github.com/AmanBhattShorthillsAI/Vanna-MCP-Server",
-  "install": "npx -y Vanna-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/AmanBhattShorthillsAI/Vanna-MCP-Server\n# See source for mcpServers config block"
 }

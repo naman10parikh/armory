@@ -3,5 +3,5 @@
   "description": "MCP server to query official CVM (Brazilian Securities Commission) judged sanctioning processes, read-only, with a single tool for consulting sanctioned cases.",
   "source_repo": "mcp-dir/cvm_sancionadores-mcp",
   "source_url": "https://github.com/mcp-dir/cvm_sancionadores-mcp",
-  "install": "npx -y cvm_sancionadores-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/cvm_sancionadores-mcp\n# See source for mcpServers config block"
 }

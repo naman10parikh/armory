@@ -3,5 +3,5 @@
   "description": "Enables querying official data from Brazil's Transparency Portal for the Child Labor Eradication Program (PETI) via a read-only, pay-per-use MCP tool compatible with any MCP client.",
   "source_repo": "mcp-dir/portal_transparencia_peti-mcp",
   "source_url": "https://github.com/mcp-dir/portal_transparencia_peti-mcp",
-  "install": "npx -y portal_transparencia_peti-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/portal_transparencia_peti-mcp\n# See source for mcpServers config block"
 }

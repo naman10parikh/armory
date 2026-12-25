@@ -3,5 +3,5 @@
   "description": "Convert PDF, DOCX, XLSX, images, and 20+ formats to Markdown using markdown.new API.",
   "source_repo": "takltc/markdown-new-mcp",
   "source_url": "https://github.com/takltc/markdown-new-mcp",
-  "install": "npx -y markdown-new-mcp"
+  "install": "# git clone --depth 1 https://github.com/takltc/markdown-new-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A humorous MCP server that catalogs martial-arts factions and narrates sparring matches between them.",
   "source_repo": "davidcai/kungfu-mcp",
   "source_url": "https://github.com/davidcai/kungfu-mcp",
-  "install": "npx -y kungfu-mcp"
+  "install": "# git clone --depth 1 https://github.com/davidcai/kungfu-mcp\n# See source for mcpServers config block"
 }

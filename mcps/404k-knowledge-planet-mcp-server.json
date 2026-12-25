@@ -3,5 +3,5 @@
   "description": "Enables MCP clients like Claude Desktop to browse, search, and retrieve archived topics from a private knowledge planet via a secure API.",
   "source_repo": "wlhtea/zsxq-mcp-server",
   "source_url": "https://github.com/wlhtea/zsxq-mcp-server",
-  "install": "npx -y zsxq-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/wlhtea/zsxq-mcp-server\n# See source for mcpServers config block"
 }

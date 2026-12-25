@@ -3,5 +3,5 @@
   "description": "Manages SSH environments, diagnoses connection issues, and enables remote operations including git, deployments, and server access.",
   "source_repo": "yawlabs/ssh-mcp",
   "source_url": "https://github.com/yawlabs/ssh-mcp",
-  "install": "npx -y ssh-mcp"
+  "install": "# git clone --depth 1 https://github.com/yawlabs/ssh-mcp\n# See source for mcpServers config block"
 }

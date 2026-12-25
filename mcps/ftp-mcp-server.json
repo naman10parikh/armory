@@ -3,5 +3,5 @@
   "description": "Enables managing files across multiple FTP servers through a single MCP interface, supporting upload, listing, deletion, and public URL generation.",
   "source_repo": "nao9net/ftp-mcp",
   "source_url": "https://github.com/nao9net/ftp-mcp",
-  "install": "npx -y ftp-mcp"
+  "install": "# git clone --depth 1 https://github.com/nao9net/ftp-mcp\n# See source for mcpServers config block"
 }

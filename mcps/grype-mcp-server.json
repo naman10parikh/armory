@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to perform vulnerability scanning using Grype, supporting scans of directories, container images, and packages via the Model Context Protocol.",
   "source_repo": "anchore/grype-mcp",
   "source_url": "https://github.com/anchore/grype-mcp",
-  "install": "npx -y grype-mcp"
+  "install": "# git clone --depth 1 https://github.com/anchore/grype-mcp\n# See source for mcpServers config block"
 }

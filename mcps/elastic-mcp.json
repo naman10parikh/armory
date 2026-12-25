@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server for Elasticsearch, enabling search, index inspection, and cluster information tools with optional write tools.",
   "source_repo": "csimi/elastic-mcp",
   "source_url": "https://github.com/csimi/elastic-mcp",
-  "install": "npx -y elastic-mcp"
+  "install": "# git clone --depth 1 https://github.com/csimi/elastic-mcp\n# See source for mcpServers config block"
 }

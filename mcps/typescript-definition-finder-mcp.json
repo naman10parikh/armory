@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "runninghare/typescript-definition-finder-mcp",
   "source_url": "https://mcp.so/server/typescript-definition-finder-mcp/runninghare",
-  "install": "npx -y typescript-definition-finder-mcp"
+  "install": "# git clone --depth 1 https://github.com/runninghare/typescript-definition-finder-mcp\n# See source for mcpServers config block"
 }

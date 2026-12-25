@@ -3,5 +3,5 @@
   "description": "Suite of 10 servers for analyzing stock and options data exported from Unusual Whales.",
   "source_repo": "ewanlimr25/unusual-whales-mcp",
   "source_url": "https://github.com/ewanlimr25/unusual-whales-mcp",
-  "install": "npx -y unusual-whales-mcp"
+  "install": "# git clone --depth 1 https://github.com/ewanlimr25/unusual-whales-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A MCP server for interacting with [Bruno API Client](https://www.usebruno.com/).",
   "source_repo": "hungthai1401/bruno-mcp",
   "source_url": "https://github.com/hungthai1401/bruno-mcp",
-  "install": "npx -y bruno-mcp"
+  "install": "# git clone --depth 1 https://github.com/hungthai1401/bruno-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI coding agents to debug .NET applications with breakpoints, stepping, variable inspection, and GUI automation for WPF, WinForms, and Avalonia apps.",
   "source_repo": "thebtf/netcoredbg-mcp",
   "source_url": "https://github.com/thebtf/netcoredbg-mcp",
-  "install": "npx -y netcoredbg-mcp"
+  "install": "# git clone --depth 1 https://github.com/thebtf/netcoredbg-mcp\n# See source for mcpServers config block"
 }

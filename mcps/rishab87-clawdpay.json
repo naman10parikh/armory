@@ -3,5 +3,5 @@
   "description": "Enables secure autonomous purchasing by creating single-use Privacy.com virtual cards with spending limits and automatically filling payment forms across websites using intelligent browser automation.",
   "source_repo": "rishab87/clawdpay-mcp",
   "source_url": "https://github.com/rishab87/clawdpay-mcp",
-  "install": "npx -y clawdpay-mcp"
+  "install": "# git clone --depth 1 https://github.com/rishab87/clawdpay-mcp\n# See source for mcpServers config block"
 }

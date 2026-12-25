@@ -3,5 +3,5 @@
   "description": "Real-time crypto momentum signals, 24h BTC forecasts, and market regime data for AI agents. 5 tools: get_signal, get_all_signals, get_forecast, get_market_context, ping. CoinGecko live fallback, optional x402 micropayments.",
   "source_repo": "nyrarolon/nyra-crypto-mcp",
   "source_url": "https://github.com/nyrarolon/nyra-crypto-mcp",
-  "install": "npx -y nyra-crypto-mcp"
+  "install": "# git clone --depth 1 https://github.com/nyrarolon/nyra-crypto-mcp\n# See source for mcpServers config block"
 }

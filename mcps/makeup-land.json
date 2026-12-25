@@ -3,5 +3,5 @@
   "description": "Israeli cosmetics retailer offering shade matching, cart, orders, and gift cards via MCP.",
   "source_repo": "",
   "source_url": "https://makeup.land",
-  "install": "# git clone --depth 1 https://makeup.land\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://makeup.land"
 }

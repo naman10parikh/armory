@@ -3,5 +3,5 @@
   "description": "Enables Claude Desktop to search and retrieve jurisprudence from the Tribunal de Justiça de Rondônia (TJRO), including full texts of court decisions.",
   "source_repo": "robertogecia/tjro-jurisprudencia-mcp",
   "source_url": "https://github.com/robertogecia/tjro-jurisprudencia-mcp",
-  "install": "npx -y tjro-jurisprudencia-mcp"
+  "install": "# git clone --depth 1 https://github.com/robertogecia/tjro-jurisprudencia-mcp\n# See source for mcpServers config block"
 }

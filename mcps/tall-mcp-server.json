@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with local access to Filament, Laravel, Livewire, and Pest documentation, enabling offline reference and search.",
   "source_repo": "ale-santos/tall-mcp",
   "source_url": "https://github.com/ale-santos/tall-mcp",
-  "install": "npx -y tall-mcp"
+  "install": "# git clone --depth 1 https://github.com/ale-santos/tall-mcp\n# See source for mcpServers config block"
 }

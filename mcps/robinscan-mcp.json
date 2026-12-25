@@ -3,5 +3,5 @@
   "description": "MCP server for querying Robinhood Chain blockchain data, including network stats, transactions, token transfers, and stock prices.",
   "source_repo": "robinscan/robinscan-mcp",
   "source_url": "https://github.com/robinscan/robinscan-mcp",
-  "install": "npx -y robinscan-mcp"
+  "install": "# git clone --depth 1 https://github.com/robinscan/robinscan-mcp\n# See source for mcpServers config block"
 }

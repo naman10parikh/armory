@@ -3,5 +3,5 @@
   "description": "Runs local coding CLIs (Claude Code / OpenAI Codex) asynchronously on Windows, enabling agents to spawn tasks, poll status, and retrieve results including git diffs, while preventing commits and pushes.",
   "source_repo": "Dev-CUE/coder-mcp",
   "source_url": "https://github.com/Dev-CUE/coder-mcp",
-  "install": "npx -y coder-mcp"
+  "install": "# git clone --depth 1 https://github.com/Dev-CUE/coder-mcp\n# See source for mcpServers config block"
 }

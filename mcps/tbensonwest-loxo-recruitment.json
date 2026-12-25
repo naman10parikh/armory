@@ -3,5 +3,5 @@
   "description": "Integrates with Loxo's recruitment platform API to streamline hiring processes through automated candidate tracking, job matching, and task management.",
   "source_repo": "tbensonwest/loxo-mcp-server",
   "source_url": "https://github.com/tbensonwest/loxo-mcp-server",
-  "install": "npx -y loxo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tbensonwest/loxo-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server to access [Intruder](https://www.intruder.io/), helping you identify, understand, and fix security vulnerabilities in your infrastructure.",
   "source_repo": "intruder-io/intruder-mcp",
   "source_url": "https://github.com/intruder-io/intruder-mcp",
-  "install": "npx -y intruder-mcp"
+  "install": "# git clone --depth 1 https://github.com/intruder-io/intruder-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "AI-powered organization for Google Photos and Drive with auto-organize, duplicate detection, and album creation.",
   "source_repo": "expertvagabond/photo-organizer-mcp",
   "source_url": "https://github.com/expertvagabond/photo-organizer-mcp",
-  "install": "npx -y photo-organizer-mcp"
+  "install": "# git clone --depth 1 https://github.com/expertvagabond/photo-organizer-mcp\n# See source for mcpServers config block"
 }

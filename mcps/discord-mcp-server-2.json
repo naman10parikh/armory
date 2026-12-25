@@ -3,5 +3,5 @@
   "description": "Enables LLMs to read messages, discover channels, send messages, and monitor Discord communities using web scraping without requiring bot permissions or API tokens.",
   "source_repo": "elyxlz/discord-mcp",
   "source_url": "https://github.com/elyxlz/discord-mcp",
-  "install": "npx -y discord-mcp"
+  "install": "# git clone --depth 1 https://github.com/elyxlz/discord-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An offline MCP server for translating movie subtitles, providing persistent translation sessions, a glossary, and modular format adapters so LLM agents can translate while timing is never altered.",
   "source_repo": "Majrooo/subtitle-translation-mcp",
   "source_url": "https://github.com/Majrooo/subtitle-translation-mcp",
-  "install": "npx -y subtitle-translation-mcp"
+  "install": "# git clone --depth 1 https://github.com/Majrooo/subtitle-translation-mcp\n# See source for mcpServers config block"
 }

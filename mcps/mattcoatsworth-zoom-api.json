@@ -3,5 +3,5 @@
   "description": "Integrates with Zoom's API to enable scheduling meetings, managing participants, retrieving recordings, and automating administrative tasks through OAuth 2.0 authentication and structured tools.",
   "source_repo": "mattcoatsworth/zoom-mcp-server",
   "source_url": "https://github.com/mattcoatsworth/zoom-mcp-server",
-  "install": "npx -y zoom-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mattcoatsworth/zoom-mcp-server\n# See source for mcpServers config block"
 }

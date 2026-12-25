@@ -3,5 +3,5 @@
   "description": "An MCP server that exposes real US flood insurance claims data from FEMA's OpenFEMA API, providing tools for claim lookup, filtered search, aggregate stats, and flood event summaries.",
   "source_repo": "pgang002/nfip-mcp-server",
   "source_url": "https://github.com/pgang002/nfip-mcp-server",
-  "install": "npx -y nfip-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/pgang002/nfip-mcp-server\n# See source for mcpServers config block"
 }

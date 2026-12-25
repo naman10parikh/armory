@@ -3,5 +3,5 @@
   "description": "MCP server for MySQL database interaction with 10 tools and SQL injection detection, published on npm as @kyruntime/mysql-mcp.",
   "source_repo": "kyruntime/mysql-mcp",
   "source_url": "https://github.com/kyruntime/mysql-mcp",
-  "install": "npx -y mysql-mcp"
+  "install": "# git clone --depth 1 https://github.com/kyruntime/mysql-mcp\n# See source for mcpServers config block"
 }

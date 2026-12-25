@@ -3,5 +3,5 @@
   "description": "Provides real-time financial data from Yahoo Finance through specialized tools for retrieving stock information, market trends, and news for investment research and analysis.",
   "source_repo": "narumiruna/yfinance-mcp",
   "source_url": "https://github.com/narumiruna/yfinance-mcp",
-  "install": "npx -y yfinance-mcp"
+  "install": "# git clone --depth 1 https://github.com/narumiruna/yfinance-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Connects Strava training data to Claude for training load analysis, weekly plans, and activity insights.",
   "source_repo": "arjanlig/strava-mcp",
   "source_url": "https://github.com/arjanlig/strava-mcp",
-  "install": "npx -y strava-mcp"
+  "install": "# git clone --depth 1 https://github.com/arjanlig/strava-mcp\n# See source for mcpServers config block"
 }

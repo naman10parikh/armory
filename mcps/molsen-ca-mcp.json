@@ -3,5 +3,5 @@
   "description": "Enables LLMs to access Mike Olsen's essays on AI governance, professional accountability, and the future of technical work via the Model Context Protocol.",
   "source_repo": "oogaboogah272727/molsen.ca-mcp",
   "source_url": "https://github.com/oogaboogah272727/molsen.ca-mcp",
-  "install": "npx -y molsen.ca-mcp"
+  "install": "# git clone --depth 1 https://github.com/oogaboogah272727/molsen.ca-mcp\n# See source for mcpServers config block"
 }

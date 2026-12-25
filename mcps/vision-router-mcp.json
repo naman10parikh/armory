@@ -3,5 +3,5 @@
   "description": "Enables AI agents to analyze images via user-configured cloud vision APIs (Gemini or OpenAI-compatible), returning structured results such as summaries, OCR text, and objects.",
   "source_repo": "wotonger/vision-router-mcp",
   "source_url": "https://github.com/wotonger/vision-router-mcp",
-  "install": "npx -y vision-router-mcp"
+  "install": "# git clone --depth 1 https://github.com/wotonger/vision-router-mcp\n# See source for mcpServers config block"
 }

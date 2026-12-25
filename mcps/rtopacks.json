@@ -3,5 +3,5 @@
   "description": "Access Australia's VET National Register for qualifications, units, skill sets, and AQF pathways.",
   "source_repo": "",
   "source_url": "https://rtopacks.com.au",
-  "install": "# git clone --depth 1 https://rtopacks.com.au\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://rtopacks.com.au"
 }

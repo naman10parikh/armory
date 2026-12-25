@@ -3,5 +3,5 @@
   "description": "Provides a bridge to Nmap network scanning tool for performing reconnaissance, port scanning, and service identification with customizable options and proper security handling.",
   "source_repo": "christopherwoodall/nmap-mcp",
   "source_url": "https://github.com/christopherwoodall/nmap-mcp",
-  "install": "npx -y nmap-mcp"
+  "install": "# git clone --depth 1 https://github.com/christopherwoodall/nmap-mcp\n# See source for mcpServers config block"
 }

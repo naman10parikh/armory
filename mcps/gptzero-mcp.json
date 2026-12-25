@@ -3,5 +3,5 @@
   "description": "Enables AI content detection with sentence-level and paragraph-level AI probability scoring to identify and fix AI-generated text.",
   "source_repo": "cphoskins/gptzero-mcp",
   "source_url": "https://github.com/cphoskins/gptzero-mcp",
-  "install": "npx -y gptzero-mcp"
+  "install": "# git clone --depth 1 https://github.com/cphoskins/gptzero-mcp\n# See source for mcpServers config block"
 }

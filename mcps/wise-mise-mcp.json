@@ -3,5 +3,5 @@
   "description": "AI-powered MCP server that analyzes project structures to create optimized task architectures for mise, enabling intelligent task management, dependency mapping, and automated task suggestions.",
   "source_repo": "delorenj/wise-mise-mcp",
   "source_url": "https://github.com/delorenj/wise-mise-mcp",
-  "install": "npx -y wise-mise-mcp"
+  "install": "# git clone --depth 1 https://github.com/delorenj/wise-mise-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for querying Brazil's official registry of suspended and barred companies (CEIS) from the Portal da Transparência, enabling read-only consultations through natural language in any MCP-compatible client.",
   "source_repo": "mcp-dir/portal_transparencia_ceis-mcp",
   "source_url": "https://github.com/mcp-dir/portal_transparencia_ceis-mcp",
-  "install": "npx -y portal_transparencia_ceis-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/portal_transparencia_ceis-mcp\n# See source for mcpServers config block"
 }

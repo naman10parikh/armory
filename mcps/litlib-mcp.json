@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for managing academic literature acquisition workflows at Jilin University, providing precise access to Zotero metadata, PDF paths, paginated full text, and task status while enforcing legal OA and institutional access boundaries.",
   "source_repo": "ganpingzhu904-dev/jlu-literature-agent-mcp",
   "source_url": "https://github.com/ganpingzhu904-dev/jlu-literature-agent-mcp",
-  "install": "npx -y jlu-literature-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/ganpingzhu904-dev/jlu-literature-agent-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Lets AI agents accept payments in Romania via Stripe hosted checkout.",
   "source_repo": "junter1989k-ai/romania-payments-mcp",
   "source_url": "https://github.com/junter1989k-ai/romania-payments-mcp",
-  "install": "npx -y romania-payments-mcp"
+  "install": "# git clone --depth 1 https://github.com/junter1989k-ai/romania-payments-mcp\n# See source for mcpServers config block"
 }

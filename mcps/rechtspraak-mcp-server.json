@@ -3,5 +3,5 @@
   "description": "MCP server for searching and analyzing Dutch case law with advanced search, faceted filtering, and citation analysis.",
   "source_repo": "axyr/rechtspraak-solr-mcp-server",
   "source_url": "https://github.com/axyr/rechtspraak-solr-mcp-server",
-  "install": "npx -y rechtspraak-solr-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/axyr/rechtspraak-solr-mcp-server\n# See source for mcpServers config block"
 }

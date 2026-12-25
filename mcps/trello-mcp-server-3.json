@@ -3,5 +3,5 @@
   "description": "Integrates Trello with Claude Code for advanced project planning and task management, featuring intelligent task analysis, automatic board setup, and natural language due dates.",
   "source_repo": "MagnusNilsson/trello-mcp-server",
   "source_url": "https://github.com/MagnusNilsson/trello-mcp-server",
-  "install": "npx -y trello-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/MagnusNilsson/trello-mcp-server\n# See source for mcpServers config block"
 }

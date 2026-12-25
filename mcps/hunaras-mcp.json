@@ -3,5 +3,5 @@
   "description": "MCP server for Hunaras, an AI-native recruiting platform that enables candidates and employers to manage jobs, applications, assessments, and talent sourcing through natural language.",
   "source_repo": "shaxbozaka/hunaras-mcp",
   "source_url": "https://github.com/shaxbozaka/hunaras-mcp",
-  "install": "npx -y hunaras-mcp"
+  "install": "# git clone --depth 1 https://github.com/shaxbozaka/hunaras-mcp\n# See source for mcpServers config block"
 }

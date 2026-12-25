@@ -3,5 +3,5 @@
   "description": "Enables AI agents to issue and query Paraguay SIFEN e-Kuatia electronic invoices through FacturaSend, handling IVA math and stateless forwarding.",
   "source_repo": "junter1989k-ai/paraguay-invoice-mcp",
   "source_url": "https://github.com/junter1989k-ai/paraguay-invoice-mcp",
-  "install": "npx -y paraguay-invoice-mcp"
+  "install": "# git clone --depth 1 https://github.com/junter1989k-ai/paraguay-invoice-mcp\n# See source for mcpServers config block"
 }

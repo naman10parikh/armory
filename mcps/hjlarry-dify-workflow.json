@@ -3,5 +3,5 @@
   "description": "Transforms Dify workflow applications into function-enabled endpoints, allowing AI tools to interact with custom functions through a simple setup process that bridges Dify's capabilities with external systems.",
   "source_repo": "hjlarry/dify-plugin-mcp_server",
   "source_url": "https://github.com/hjlarry/dify-plugin-mcp_server",
-  "install": "npx -y dify-plugin-mcp_server"
+  "install": "# git clone --depth 1 https://github.com/hjlarry/dify-plugin-mcp_server\n# See source for mcpServers config block"
 }

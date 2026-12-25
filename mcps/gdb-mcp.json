@@ -3,5 +3,5 @@
   "description": "MCP server that wraps gdb to enable LLMs to drive live debugging sessions, including starting sessions on binaries, attaching to processes, and running commands.",
   "source_repo": "datobena/gdb-mcp",
   "source_url": "https://github.com/datobena/gdb-mcp",
-  "install": "npx -y gdb-mcp"
+  "install": "# git clone --depth 1 https://github.com/datobena/gdb-mcp\n# See source for mcpServers config block"
 }

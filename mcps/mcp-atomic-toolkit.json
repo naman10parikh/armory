@@ -3,5 +3,5 @@
   "description": "A FastMCP server for atomistic modeling workflows that enables building structures, running geometry optimization and molecular dynamics, and analyzing results with downloadable artifacts.",
   "source_repo": "qfoldit/Atomic-MCP",
   "source_url": "https://github.com/qfoldit/Atomic-MCP",
-  "install": "npx -y Atomic-MCP"
+  "install": "# git clone --depth 1 https://github.com/qfoldit/Atomic-MCP\n# See source for mcpServers config block"
 }

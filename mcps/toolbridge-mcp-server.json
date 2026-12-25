@@ -3,5 +3,5 @@
   "description": "MCP server that bridges AI agents with external tools, APIs, databases, and services, enabling standardized tool execution and resource access.",
   "source_repo": "LeelaissakAttota/toolbridge-mcp-server",
   "source_url": "https://github.com/LeelaissakAttota/toolbridge-mcp-server",
-  "install": "npx -y toolbridge-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/LeelaissakAttota/toolbridge-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "PostgreSQL-backed MCP server for deep Bible study, integrating 140+ translations, Greek/Hebrew lexicons, cross-references, and semantic search.",
   "source_repo": "PrattyT85/theosis-mcp",
   "source_url": "https://github.com/PrattyT85/theosis-mcp",
-  "install": "npx -y theosis-mcp"
+  "install": "# git clone --depth 1 https://github.com/PrattyT85/theosis-mcp\n# See source for mcpServers config block"
 }

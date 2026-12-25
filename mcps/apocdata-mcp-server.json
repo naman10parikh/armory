@@ -3,5 +3,5 @@
   "description": "Provides 46 no-authentication A-share (Chinese stock market) data tools covering quotes, financials, capital flows, sectors, announcements, macro data, and more, callable from any MCP client without API keys.",
   "source_repo": "ApocData/ApocData-mcp-server",
   "source_url": "https://github.com/ApocData/ApocData-mcp-server",
-  "install": "npx -y ApocData-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ApocData/ApocData-mcp-server\n# See source for mcpServers config block"
 }

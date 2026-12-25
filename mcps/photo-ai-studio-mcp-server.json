@@ -3,5 +3,5 @@
   "description": "Enables AI photo generation, editing, and video creation from MCP-compatible clients like Claude Desktop, Cursor, and Windsurf.",
   "source_repo": "photo-ai-studio/photo-ai-studio-mcp",
   "source_url": "https://github.com/photo-ai-studio/photo-ai-studio-mcp",
-  "install": "npx -y photo-ai-studio-mcp"
+  "install": "# git clone --depth 1 https://github.com/photo-ai-studio/photo-ai-studio-mcp\n# See source for mcpServers config block"
 }

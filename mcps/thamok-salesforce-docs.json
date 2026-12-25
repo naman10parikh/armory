@@ -3,5 +3,5 @@
   "description": "MCP server for semantic search over Salesforce documentation.",
   "source_repo": "thamok/sf-docs-mcp",
   "source_url": "https://github.com/thamok/sf-docs-mcp",
-  "install": "npx -y sf-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/thamok/sf-docs-mcp\n# See source for mcpServers config block"
 }

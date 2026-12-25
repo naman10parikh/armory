@@ -3,5 +3,5 @@
   "description": "Enables a host AI agent to trigger a multi-agent debate, running N-rounds where agents critique each other's answers, then synthesizes a consensus recommendation with ranked options.",
   "source_repo": "ponthepmk/Ai-discuss-mcp",
   "source_url": "https://github.com/ponthepmk/Ai-discuss-mcp",
-  "install": "npx -y Ai-discuss-mcp"
+  "install": "# git clone --depth 1 https://github.com/ponthepmk/Ai-discuss-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for Unitrends Backup — appliances, jobs, recovery points, replication, alerts",
   "source_repo": "wyre-technology/unitrends-mcp",
   "source_url": "https://github.com/wyre-technology/unitrends-mcp",
-  "install": "npx -y unitrends-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/unitrends-mcp\n# See source for mcpServers config block"
 }

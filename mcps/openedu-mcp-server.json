@@ -3,5 +3,5 @@
   "description": "MCP server that provides educational resources and curriculum planning by integrating Open Library, Wikipedia, Dictionary, and arXiv APIs with grade-level filtering and educational metadata.",
   "source_repo": "joohyukjung/openedu-mcp",
   "source_url": "https://github.com/joohyukjung/openedu-mcp",
-  "install": "npx -y openedu-mcp"
+  "install": "# git clone --depth 1 https://github.com/joohyukjung/openedu-mcp\n# See source for mcpServers config block"
 }

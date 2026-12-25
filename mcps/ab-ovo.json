@@ -3,5 +3,5 @@
   "description": "Publishes content to permanent public web pages by sending emails via SMTP.",
   "source_repo": "seanfenlon/abovo-mcp-server",
   "source_url": "https://github.com/seanfenlon/abovo-mcp-server",
-  "install": "npx -y abovo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/seanfenlon/abovo-mcp-server\n# See source for mcpServers config block"
 }

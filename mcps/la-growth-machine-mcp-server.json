@@ -3,5 +3,5 @@
   "description": "Enables interaction with La Growth Machine (LGM) workspace via MCP, providing 27 tools for managing members, identities, audiences, leads, campaigns, inbox webhooks, messaging, website visitors, and conversations.",
   "source_repo": "GigRadar/lgm-mcp-server",
   "source_url": "https://github.com/GigRadar/lgm-mcp-server",
-  "install": "npx -y lgm-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/GigRadar/lgm-mcp-server\n# See source for mcpServers config block"
 }

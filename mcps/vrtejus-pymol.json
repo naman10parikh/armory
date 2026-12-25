@@ -3,5 +3,5 @@
   "description": "Enables direct interaction with PyMOL molecular visualization software for executing commands, manipulating structures, and analyzing molecular data through a socket connection that translates natural language to PyMOL-compatible Python code.",
   "source_repo": "vrtejus/pymol-mcp",
   "source_url": "https://github.com/vrtejus/pymol-mcp",
-  "install": "npx -y pymol-mcp"
+  "install": "# git clone --depth 1 https://github.com/vrtejus/pymol-mcp\n# See source for mcpServers config block"
 }

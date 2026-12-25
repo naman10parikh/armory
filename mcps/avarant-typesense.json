@@ -3,5 +3,5 @@
   "description": "Provides a bridge between Typesense search engine and external tools, enabling collection management, document indexing, and both keyword and vector similarity search operations",
   "source_repo": "avarant/typesense-mcp-server",
   "source_url": "https://github.com/avarant/typesense-mcp-server",
-  "install": "npx -y typesense-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/avarant/typesense-mcp-server\n# See source for mcpServers config block"
 }

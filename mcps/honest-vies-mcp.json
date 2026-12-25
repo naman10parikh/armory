@@ -3,5 +3,5 @@
   "description": "Local MCP server for validating EU VAT numbers using the official VIES API. Enables AI to check VAT validity and optionally retrieve consultation numbers for legal proof.",
   "source_repo": "bartosz-kuc/honest-vies-mcp",
   "source_url": "https://github.com/bartosz-kuc/honest-vies-mcp",
-  "install": "npx -y honest-vies-mcp"
+  "install": "# git clone --depth 1 https://github.com/bartosz-kuc/honest-vies-mcp\n# See source for mcpServers config block"
 }

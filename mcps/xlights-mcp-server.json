@@ -3,5 +3,5 @@
   "description": "Analyzes music and generates xLights light show sequences, compatible with any MCP-compatible AI tool.",
   "source_repo": "JohnBreault/xlights-mcp-server",
   "source_url": "https://github.com/JohnBreault/xlights-mcp-server",
-  "install": "npx -y xlights-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/JohnBreault/xlights-mcp-server\n# See source for mcpServers config block"
 }

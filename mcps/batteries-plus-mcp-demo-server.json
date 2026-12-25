@@ -3,5 +3,5 @@
   "description": "Enables Salesforce Agentforce agents to find compatible replacement batteries, check store inventory, and create store visit summaries for battery service handoffs.",
   "source_repo": "sinisterace/batteries-plus-mcp",
   "source_url": "https://github.com/sinisterace/batteries-plus-mcp",
-  "install": "npx -y batteries-plus-mcp"
+  "install": "# git clone --depth 1 https://github.com/sinisterace/batteries-plus-mcp\n# See source for mcpServers config block"
 }

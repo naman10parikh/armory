@@ -3,5 +3,5 @@
   "description": "Verifies death records for Brazilian CPF numbers against official databases via MCP, with prepaid credits and no credentials required.",
   "source_repo": "mcp-dir/obito-mcp",
   "source_url": "https://github.com/mcp-dir/obito-mcp",
-  "install": "npx -y obito-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/obito-mcp\n# See source for mcpServers config block"
 }

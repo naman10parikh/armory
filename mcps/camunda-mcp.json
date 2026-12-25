@@ -3,5 +3,5 @@
   "description": "MCP server for modeling Camunda 7 BPMN diagrams programmatically, including elements, flows, and Camunda extensions.",
   "source_repo": "fssou/camunda-mcp",
   "source_url": "https://github.com/fssou/camunda-mcp",
-  "install": "npx -y camunda-mcp"
+  "install": "# git clone --depth 1 https://github.com/fssou/camunda-mcp\n# See source for mcpServers config block"
 }

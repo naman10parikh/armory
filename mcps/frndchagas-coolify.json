@@ -3,5 +3,5 @@
   "description": "Integrates with Coolify self-hosting platform for managing applications, databases, deployments, environment variables, and monitoring infrastructure health.",
   "source_repo": "frndchagas/coolify-mcp",
   "source_url": "https://github.com/frndchagas/coolify-mcp",
-  "install": "npx -y coolify-mcp"
+  "install": "# git clone --depth 1 https://github.com/frndchagas/coolify-mcp\n# See source for mcpServers config block"
 }

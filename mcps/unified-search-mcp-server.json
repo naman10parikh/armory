@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform multi-platform searches (Douyin, Xiaohongshu, Zhihu, CSDN) and reverse-engineer arbitrary websites using browser automation and CDP.",
   "source_repo": "cn-hash/unified-search-MCP-Server",
   "source_url": "https://github.com/cn-hash/unified-search-MCP-Server",
-  "install": "npx -y unified-search-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/cn-hash/unified-search-MCP-Server\n# See source for mcpServers config block"
 }

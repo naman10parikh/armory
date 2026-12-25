@@ -3,5 +3,5 @@
   "description": "Enforces consistent, governed asset selection for Claude by providing tools for search, retrieval, transformation, and governance of icons and brand assets.",
   "source_repo": "ibrahimalabri89/creative-assets-mcp",
   "source_url": "https://github.com/ibrahimalabri89/creative-assets-mcp",
-  "install": "npx -y creative-assets-mcp"
+  "install": "# git clone --depth 1 https://github.com/ibrahimalabri89/creative-assets-mcp\n# See source for mcpServers config block"
 }

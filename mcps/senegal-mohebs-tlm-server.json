@@ -3,5 +3,5 @@
   "description": "A shared memory MCP server for the Senegalese MOHEBS teaching and learning materials pipeline that ensures AI-generated documents remain consistent in characters, terminology, and concept coverage while varying example domains, operating across grade and subject via Firebase storage.",
   "source_repo": "IDinsight/senegal-mohebs-tlm-mcp",
   "source_url": "https://github.com/IDinsight/senegal-mohebs-tlm-mcp",
-  "install": "npx -y senegal-mohebs-tlm-mcp"
+  "install": "# git clone --depth 1 https://github.com/IDinsight/senegal-mohebs-tlm-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides web development tools including taking screenshots and listing screens via MCP.",
   "source_repo": "anh7/webdev-mcp",
   "source_url": "https://github.com/anh7/webdev-mcp",
-  "install": "npx -y webdev-mcp"
+  "install": "# git clone --depth 1 https://github.com/anh7/webdev-mcp\n# See source for mcpServers config block"
 }

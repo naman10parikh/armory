@@ -3,5 +3,5 @@
   "description": "MCP server for Gmail, Google Drive, and Google Calendar — search, read, send, and manage threads, files, and events.",
   "source_repo": "yentsun/gmail-mcp",
   "source_url": "https://github.com/yentsun/gmail-mcp",
-  "install": "npx -y gmail-mcp"
+  "install": "# git clone --depth 1 https://github.com/yentsun/gmail-mcp\n# See source for mcpServers config block"
 }

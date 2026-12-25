@@ -3,5 +3,5 @@
   "description": "Provides access to AgentOps observability and tracing data for debugging agent runs, enabling retrieval of project information, trace details, span metrics, and complete execution traces through authenticated API access.",
   "source_repo": "agentops-ai/agentops-mcp",
   "source_url": "https://github.com/agentops-ai/agentops-mcp",
-  "install": "npx -y agentops-mcp"
+  "install": "# git clone --depth 1 https://github.com/agentops-ai/agentops-mcp\n# See source for mcpServers config block"
 }

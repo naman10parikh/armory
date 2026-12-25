@@ -3,5 +3,5 @@
   "description": "MCP server for NovelAI image generation, supporting V4.5 models with multi-character prompts and multiple transport modes (Stdio, HTTP, SSE) for flexible deployment.",
   "source_repo": "2332239652/NovelAI_MCP",
   "source_url": "https://github.com/2332239652/NovelAI_MCP",
-  "install": "npx -y NovelAI_MCP"
+  "install": "# git clone --depth 1 https://github.com/2332239652/NovelAI_MCP\n# See source for mcpServers config block"
 }

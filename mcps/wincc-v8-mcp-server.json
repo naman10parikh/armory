@@ -3,5 +3,5 @@
   "description": "MCP server providing access to Siemens WinCC V8 SCADA systems via REST API, enabling tag management, alarm logging, and archive operations.",
   "source_repo": "vogler75/winccv8-mcp-server",
   "source_url": "https://github.com/vogler75/winccv8-mcp-server",
-  "install": "npx -y winccv8-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/vogler75/winccv8-mcp-server\n# See source for mcpServers config block"
 }

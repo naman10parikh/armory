@@ -3,5 +3,5 @@
   "description": "AI-powered accounting tools for financial data processing and analysis.",
   "source_repo": "csoai-org/accounting-ai-mcp",
   "source_url": "https://github.com/csoai-org/accounting-ai-mcp",
-  "install": "npx -y accounting-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/accounting-ai-mcp\n# See source for mcpServers config block"
 }

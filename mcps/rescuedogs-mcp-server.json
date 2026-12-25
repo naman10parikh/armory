@@ -3,5 +3,5 @@
   "description": "MCP server for discovering rescue dogs from European and UK organizations. Search, filter, and get detailed profiles of dogs available for adoption.",
   "source_repo": "ssatama/rescuedogs-mcp-server",
   "source_url": "https://github.com/ssatama/rescuedogs-mcp-server",
-  "install": "npx -y rescuedogs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ssatama/rescuedogs-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Conecta sua conta BTGPactual a assistentes de IA via Open Finance Brasil, permitindo consultas de saldos, extratos, faturas de cartão e investimentos em linguagem natural (somente leitura).",
   "source_repo": "mcp-dir/btg-mcp",
   "source_url": "https://github.com/mcp-dir/btg-mcp",
-  "install": "npx -y btg-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/btg-mcp\n# See source for mcpServers config block"
 }

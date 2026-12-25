@@ -3,5 +3,5 @@
   "description": "MCP server for Jira Cloud enabling issue tracking, comments, transitions, and attachments management through natural language.",
   "source_repo": "nikitatsym/jira-mcp",
   "source_url": "https://github.com/nikitatsym/jira-mcp",
-  "install": "npx -y jira-mcp"
+  "install": "# git clone --depth 1 https://github.com/nikitatsym/jira-mcp\n# See source for mcpServers config block"
 }

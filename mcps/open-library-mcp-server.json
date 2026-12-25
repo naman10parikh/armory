@@ -3,5 +3,5 @@
   "description": "Connects AI assistants to the Open Library API for searching books and authors, retrieving metadata, and comparing works.",
   "source_repo": "jay1234624/open-library-mcp",
   "source_url": "https://github.com/jay1234624/open-library-mcp",
-  "install": "npx -y open-library-mcp"
+  "install": "# git clone --depth 1 https://github.com/jay1234624/open-library-mcp\n# See source for mcpServers config block"
 }

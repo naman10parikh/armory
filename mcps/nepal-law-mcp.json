@@ -3,5 +3,5 @@
   "description": "Provides search and retrieval of Nepali statutes from the law commission database, enabling users to search across 328 acts and their provisions, view section details, and check act status via natural language.",
   "source_repo": "lngiri/nepal-law-mcp",
   "source_url": "https://github.com/lngiri/nepal-law-mcp",
-  "install": "npx -y nepal-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/lngiri/nepal-law-mcp\n# See source for mcpServers config block"
 }

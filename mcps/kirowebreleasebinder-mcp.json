@@ -3,5 +3,5 @@
   "description": "Kiro release readiness binder with evidence compilation, signoff tracking, and CI approval receipts.",
   "source_repo": "clauxel/kiro-web-release-binder-mcp",
   "source_url": "https://github.com/clauxel/kiro-web-release-binder-mcp",
-  "install": "npx -y kiro-web-release-binder-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/kiro-web-release-binder-mcp\n# See source for mcpServers config block"
 }

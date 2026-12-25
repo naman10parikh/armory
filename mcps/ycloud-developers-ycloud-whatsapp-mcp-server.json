@@ -3,5 +3,5 @@
   "description": "MCP server for WhatsApp Business Platform by YCloud.",
   "source_repo": "YCloud-Developers/ycloud-whatsapp-mcp-server",
   "source_url": "https://github.com/YCloud-Developers/ycloud-whatsapp-mcp-server",
-  "install": "npx -y ycloud-whatsapp-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/YCloud-Developers/ycloud-whatsapp-mcp-server\n# See source for mcpServers config block"
 }

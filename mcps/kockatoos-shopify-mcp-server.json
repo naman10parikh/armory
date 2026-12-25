@@ -3,5 +3,5 @@
   "description": "An MCP server providing AI agents with full access to the Shopify Admin API via 136 tools for managing products, orders, customers, collections, and more.",
   "source_repo": "untitled-developers/shopify-mcp",
   "source_url": "https://github.com/untitled-developers/shopify-mcp",
-  "install": "npx -y shopify-mcp"
+  "install": "# git clone --depth 1 https://github.com/untitled-developers/shopify-mcp\n# See source for mcpServers config block"
 }

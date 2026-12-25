@@ -3,5 +3,5 @@
   "description": "Enables AI agents to safely decode and inspect JWT tokens and Base64 payloads in real-time.",
   "source_repo": "vinkius-labs/jwt-base64-decoder-mcp",
   "source_url": "https://github.com/vinkius-labs/jwt-base64-decoder-mcp",
-  "install": "npx -y jwt-base64-decoder-mcp"
+  "install": "# git clone --depth 1 https://github.com/vinkius-labs/jwt-base64-decoder-mcp\n# See source for mcpServers config block"
 }

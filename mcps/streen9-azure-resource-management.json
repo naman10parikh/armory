@@ -3,5 +3,5 @@
   "description": "Integrates with Azure services to enable cloud resource management, including provisioning virtual machines, configuring networks, and monitoring subscriptions.",
   "source_repo": "kalivaraprasad-gonapa/azure-mcp",
   "source_url": "https://github.com/kalivaraprasad-gonapa/azure-mcp",
-  "install": "npx -y azure-mcp"
+  "install": "# git clone --depth 1 https://github.com/kalivaraprasad-gonapa/azure-mcp\n# See source for mcpServers config block"
 }

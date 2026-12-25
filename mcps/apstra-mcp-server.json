@@ -3,5 +3,5 @@
   "description": "Enables natural language management of Juniper Apstra datacenter networks, including blueprints, virtual networks, connectivity templates, and deployment.",
   "source_repo": "vignitin/apstra-mcp-server",
   "source_url": "https://github.com/vignitin/apstra-mcp-server",
-  "install": "npx -y apstra-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/vignitin/apstra-mcp-server\n# See source for mcpServers config block"
 }

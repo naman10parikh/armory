@@ -3,5 +3,5 @@
   "description": "A comprehensive Model Context Protocol server for Jira Cloud integration, offering tools for board, issue, user, project, and time tracking management with enhanced features like AI-powered workflows and rate limiting.",
   "source_repo": "exmuzzy/exmuzzy-mcp",
   "source_url": "https://github.com/exmuzzy/exmuzzy-mcp",
-  "install": "npx -y exmuzzy-mcp"
+  "install": "# git clone --depth 1 https://github.com/exmuzzy/exmuzzy-mcp\n# See source for mcpServers config block"
 }

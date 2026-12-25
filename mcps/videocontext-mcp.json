@@ -3,5 +3,5 @@
   "description": "Turns a YouTube video or allowlisted local video into a timestamped transcript, chronological timeline, and retrievable image resources for transparent media preprocessing.",
   "source_repo": "sakshamjain2301/videocontext-mcp",
   "source_url": "https://github.com/sakshamjain2301/videocontext-mcp",
-  "install": "npx -y videocontext-mcp"
+  "install": "# git clone --depth 1 https://github.com/sakshamjain2301/videocontext-mcp\n# See source for mcpServers config block"
 }

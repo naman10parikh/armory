@@ -3,5 +3,5 @@
   "description": "Enables analyzing LinkedIn developer profiles for optimization and generating high-engagement LinkedIn posts.",
   "source_repo": "isaquefl/linkedin-mcp-server",
   "source_url": "https://github.com/isaquefl/linkedin-mcp-server",
-  "install": "npx -y linkedin-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/isaquefl/linkedin-mcp-server\n# See source for mcpServers config block"
 }

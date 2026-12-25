@@ -3,5 +3,5 @@
   "description": "Helps AI agents search the public web and fetch content with anti-bot measures, returning clean markdown outputs suitable for citation.",
   "source_repo": "theobjectivedad/powersearch-mcp",
   "source_url": "https://github.com/theobjectivedad/powersearch-mcp",
-  "install": "npx -y powersearch-mcp"
+  "install": "# git clone --depth 1 https://github.com/theobjectivedad/powersearch-mcp\n# See source for mcpServers config block"
 }

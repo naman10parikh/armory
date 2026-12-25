@@ -3,5 +3,5 @@
   "description": "A deterministic video rendering engine that enables AI agents to create programmable, reproducible videos via MCP protocol.",
   "source_repo": "trtian/flash-cast-mcp",
   "source_url": "https://github.com/trtian/flash-cast-mcp",
-  "install": "npx -y flash-cast-mcp"
+  "install": "# git clone --depth 1 https://github.com/trtian/flash-cast-mcp\n# See source for mcpServers config block"
 }

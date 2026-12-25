@@ -3,5 +3,5 @@
   "description": "Publish reliable, duplicate-free Telegram posts from ChatGPT — manually or as part of a scheduled workflow.",
   "source_repo": "d8rt8v/ChatGPT-to-Telegram-MCP",
   "source_url": "https://github.com/d8rt8v/ChatGPT-to-Telegram-MCP",
-  "install": "npx -y ChatGPT-to-Telegram-MCP"
+  "install": "# git clone --depth 1 https://github.com/d8rt8v/ChatGPT-to-Telegram-MCP\n# See source for mcpServers config block"
 }

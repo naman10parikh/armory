@@ -3,11 +3,11 @@ name: openai-codex-plugin-cc
 type: clis-tools
 source_repo: openai/codex-plugin-cc
 source_url: https://github.com/openai/codex-plugin-cc
-license: unknown
+license: Apache-2.0
 ---
 # openai-codex-plugin-cc
 
-Use Codex from Claude Code to review code or delegate tasks.
+Use when you want Codex to review Claude Code's work, or to hand Codex a task, without leaving Claude Code.
 
 **Source:** https://github.com/openai/codex-plugin-cc
 

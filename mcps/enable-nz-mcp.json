@@ -3,5 +3,5 @@
   "description": "Enables full-text search and retrieval of public content from enable.co.nz via MCP tools.",
   "source_repo": "liam-edmunds/enable-nz-mcp",
   "source_url": "https://github.com/liam-edmunds/enable-nz-mcp",
-  "install": "npx -y enable-nz-mcp"
+  "install": "# git clone --depth 1 https://github.com/liam-edmunds/enable-nz-mcp\n# See source for mcpServers config block"
 }

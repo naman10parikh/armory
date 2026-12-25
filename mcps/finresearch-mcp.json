@@ -3,5 +3,5 @@
   "description": "Enables SEC EDGAR financial research, analysis, valuation, and chart data generation through natural language.",
   "source_repo": "ritam003-roy/finance-research-mcp",
   "source_url": "https://github.com/ritam003-roy/finance-research-mcp",
-  "install": "npx -y finance-research-mcp"
+  "install": "# git clone --depth 1 https://github.com/ritam003-roy/finance-research-mcp\n# See source for mcpServers config block"
 }

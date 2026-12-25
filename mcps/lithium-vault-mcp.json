@@ -3,5 +3,5 @@
   "description": "Provides primary-source lithium and battery-metals mining data from SEC/ASX/TSX/SEDAR filings, with production, costs, reserves, and financials for 40 producers and 49 mines, paid per request via USDC on Base.",
   "source_repo": "ciinkwia/lithium-vault-mcp",
   "source_url": "https://github.com/ciinkwia/lithium-vault-mcp",
-  "install": "npx -y lithium-vault-mcp"
+  "install": "# git clone --depth 1 https://github.com/ciinkwia/lithium-vault-mcp\n# See source for mcpServers config block"
 }

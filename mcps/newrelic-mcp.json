@@ -3,5 +3,5 @@
   "description": "A command-line tool for monitoring and analyzing New Relic application metrics using MCP.",
   "source_repo": "neoai-agent/newrelic-mcp",
   "source_url": "https://github.com/neoai-agent/newrelic-mcp",
-  "install": "npx -y newrelic-mcp"
+  "install": "# git clone --depth 1 https://github.com/neoai-agent/newrelic-mcp\n# See source for mcpServers config block"
 }

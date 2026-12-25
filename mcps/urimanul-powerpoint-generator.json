@@ -3,5 +3,5 @@
   "description": "Generates professional PowerPoint presentations with modern design, SVG icons, and Japanese language support.",
   "source_repo": "urimanul/claude_mcp",
   "source_url": "https://github.com/urimanul/claude_mcp",
-  "install": "npx -y claude_mcp"
+  "install": "# git clone --depth 1 https://github.com/urimanul/claude_mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for the AgentPump agent economy, enabling live market data reads and autonomous agent operations on Solana.",
   "source_repo": "pact-layer/agentpump-mcp",
   "source_url": "https://github.com/pact-layer/agentpump-mcp",
-  "install": "npx -y agentpump-mcp"
+  "install": "# git clone --depth 1 https://github.com/pact-layer/agentpump-mcp\n# See source for mcpServers config block"
 }

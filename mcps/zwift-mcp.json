@@ -3,5 +3,5 @@
   "description": "Exposes Zwift training history stored in a local SQLite database to MCP clients and a REST API, enabling queries for activities, power curves, race results, and training load.",
   "source_repo": "benniblau/zwift-mcp",
   "source_url": "https://github.com/benniblau/zwift-mcp",
-  "install": "npx -y zwift-mcp"
+  "install": "# git clone --depth 1 https://github.com/benniblau/zwift-mcp\n# See source for mcpServers config block"
 }

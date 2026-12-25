@@ -3,5 +3,5 @@
   "description": "Enables interaction with Google Maps through a dedicated browser session, supporting searches, directions, map views, and Street View without requiring the Google Maps Platform API.",
   "source_repo": "git-ksk/maps-browser-mcp",
   "source_url": "https://github.com/git-ksk/maps-browser-mcp",
-  "install": "npx -y maps-browser-mcp"
+  "install": "# git clone --depth 1 https://github.com/git-ksk/maps-browser-mcp\n# See source for mcpServers config block"
 }

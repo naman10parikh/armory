@@ -3,5 +3,5 @@
   "description": "MCP server that provides Semantic Scholar academic search capabilities, including paper search, detail query, citation analysis, author search, and intelligent recommendations.",
   "source_repo": "xbghc/semanticscholar-mcp",
   "source_url": "https://github.com/xbghc/semanticscholar-mcp",
-  "install": "npx -y semanticscholar-mcp"
+  "install": "# git clone --depth 1 https://github.com/xbghc/semanticscholar-mcp\n# See source for mcpServers config block"
 }

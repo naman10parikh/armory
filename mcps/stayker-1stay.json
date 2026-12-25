@@ -3,5 +3,5 @@
   "description": "Search and book hotels across 100k+ properties with real reservation capabilities.",
   "source_repo": "stayker-com/1stay-mcp",
   "source_url": "https://github.com/stayker-com/1stay-mcp",
-  "install": "npx -y 1stay-mcp"
+  "install": "# git clone --depth 1 https://github.com/stayker-com/1stay-mcp\n# See source for mcpServers config block"
 }

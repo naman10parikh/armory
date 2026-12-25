@@ -3,5 +3,5 @@
   "description": "Windows-first MCP bridge for Kimi Code CLI, exposing code analysis, editing, sessions, and diagnostics as tools for AI agents.",
   "source_repo": "Arhimage/ladder-mcp",
   "source_url": "https://github.com/Arhimage/ladder-mcp",
-  "install": "npx -y ladder-mcp"
+  "install": "# git clone --depth 1 https://github.com/Arhimage/ladder-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for ProxyKit — drive a local HTTP(S) debugging proxy from Claude, Cursor, and any MCP host.",
   "source_repo": "getproxykit/proxykit-mcp",
   "source_url": "https://github.com/getproxykit/proxykit-mcp",
-  "install": "npx -y proxykit-mcp"
+  "install": "# git clone --depth 1 https://github.com/getproxykit/proxykit-mcp\n# See source for mcpServers config block"
 }

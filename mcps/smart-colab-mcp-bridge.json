@@ -3,5 +3,5 @@
   "description": "Connects Claude Desktop to a Google Colab runtime via ngrok for remote Python execution, enabling GPU/CPU code execution with smart timeouts and file management.",
   "source_repo": "G-karthick0501/Smart-colab-MCP",
   "source_url": "https://github.com/G-karthick0501/Smart-colab-MCP",
-  "install": "npx -y Smart-colab-MCP"
+  "install": "# git clone --depth 1 https://github.com/G-karthick0501/Smart-colab-MCP\n# See source for mcpServers config block"
 }

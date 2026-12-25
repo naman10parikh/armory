@@ -3,5 +3,5 @@
   "description": "Provides dedicated email inboxes for AI agents to send, receive, and query messages",
   "source_repo": "agentmail-to/agentmail-mcp",
   "source_url": "https://github.com/agentmail-to/agentmail-mcp",
-  "install": "npx -y agentmail-mcp"
+  "install": "# git clone --depth 1 https://github.com/agentmail-to/agentmail-mcp\n# See source for mcpServers config block"
 }

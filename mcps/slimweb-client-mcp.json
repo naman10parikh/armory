@@ -3,5 +3,5 @@
   "description": "Consumer-side MCP server for Webless storefront operations, enabling catalog browsing, product search, and order lookup via tools.",
   "source_repo": "ericchen1972/SlimWeb-Client-MCP",
   "source_url": "https://github.com/ericchen1972/SlimWeb-Client-MCP",
-  "install": "npx -y SlimWeb-Client-MCP"
+  "install": "# git clone --depth 1 https://github.com/ericchen1972/SlimWeb-Client-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides access to Hong Kong climate and weather data from the Hong Kong Observatory, including current conditions, forecasts, warnings, tides, and more.",
   "source_repo": "hkopenai/hk-climate-mcp-server",
   "source_url": "https://github.com/hkopenai/hk-climate-mcp-server",
-  "install": "npx -y hk-climate-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/hkopenai/hk-climate-mcp-server\n# See source for mcpServers config block"
 }

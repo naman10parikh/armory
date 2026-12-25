@@ -3,5 +3,5 @@
   "description": "Intelligent framework-aware context layer for AI-powered WordPress plugin development with WPZylos + WooCommerce support, offering 55 tools, 12 resources, and 9 prompts.",
   "source_repo": "WPDiggerStudio/wpzylos-mcp",
   "source_url": "https://github.com/WPDiggerStudio/wpzylos-mcp",
-  "install": "npx -y wpzylos-mcp"
+  "install": "# git clone --depth 1 https://github.com/WPDiggerStudio/wpzylos-mcp\n# See source for mcpServers config block"
 }

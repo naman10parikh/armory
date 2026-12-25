@@ -3,5 +3,5 @@
   "description": "MCP server that connects AI assistants like Claude to your Nestr workspace, enabling task, project, role management, and organizational insights through natural language.",
   "source_repo": "nestr-dev/nestr-mcp",
   "source_url": "https://github.com/nestr-dev/nestr-mcp",
-  "install": "npx -y nestr-mcp"
+  "install": "# git clone --depth 1 https://github.com/nestr-dev/nestr-mcp\n# See source for mcpServers config block"
 }

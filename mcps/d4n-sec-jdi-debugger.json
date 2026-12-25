@@ -3,5 +3,5 @@
   "description": "Connects to running Java applications via JDWP for real-time debugging with breakpoint management, variable inspection, step execution control, and stack trace analysis.",
   "source_repo": "d4n-sec/jdb-mcp",
   "source_url": "https://github.com/d4n-sec/jdb-mcp",
-  "install": "npx -y jdb-mcp"
+  "install": "# git clone --depth 1 https://github.com/d4n-sec/jdb-mcp\n# See source for mcpServers config block"
 }

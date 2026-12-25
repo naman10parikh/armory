@@ -3,5 +3,5 @@
   "description": "Connects Claude with Dify Workflow to expose workflow capabilities as tools, enabling structured automation through dynamic parameter retrieval and multi-workflow support.",
   "source_repo": "tomokiishimine/dify-mcp-server",
   "source_url": "https://github.com/tomokiishimine/dify-mcp-server",
-  "install": "npx -y dify-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tomokiishimine/dify-mcp-server\n# See source for mcpServers config block"
 }

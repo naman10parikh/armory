@@ -3,5 +3,5 @@
   "description": "Official MCP server for Wiro AI that provides access to hundreds of AI models for generation, editing, and analysis from any MCP-compatible assistant.",
   "source_repo": "wiroai/Wiro-MCP",
   "source_url": "https://github.com/wiroai/Wiro-MCP",
-  "install": "npx -y Wiro-MCP"
+  "install": "# git clone --depth 1 https://github.com/wiroai/Wiro-MCP\n# See source for mcpServers config block"
 }

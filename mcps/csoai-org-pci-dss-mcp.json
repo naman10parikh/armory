@@ -3,5 +3,5 @@
   "description": "Python MCP server for PCI DSS compliance guidance and payment security analysis.",
   "source_repo": "csoai-org/pci-dss-mcp",
   "source_url": "https://github.com/csoai-org/pci-dss-mcp",
-  "install": "npx -y pci-dss-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/pci-dss-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI-readable access to over 5,000 Maltese statutes and 56,000 provisions from legislation.mt, enabling natural language search and cross-referencing of Maltese law.",
   "source_repo": "Ansvar-Systems/Maltese-law-mcp",
   "source_url": "https://github.com/Ansvar-Systems/Maltese-law-mcp",
-  "install": "npx -y Maltese-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ansvar-Systems/Maltese-law-mcp\n# See source for mcpServers config block"
 }

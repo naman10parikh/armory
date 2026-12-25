@@ -3,5 +3,5 @@
   "description": "Read-only MCP server that connects to an InvoiceFlash MySQL database, exposing clients, invoices, and quotes as tools for natural language querying via Claude Desktop or Claude Code.",
   "source_repo": "InvoiceFlash/InvoiceFlash-mcp",
   "source_url": "https://github.com/InvoiceFlash/InvoiceFlash-mcp",
-  "install": "npx -y InvoiceFlash-mcp"
+  "install": "# git clone --depth 1 https://github.com/InvoiceFlash/InvoiceFlash-mcp\n# See source for mcpServers config block"
 }

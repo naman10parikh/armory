@@ -3,5 +3,5 @@
   "description": "Search, read, send, and manage email via macOS Mail.app across all configured accounts.",
   "source_repo": "p-l-ta/mail-mcp",
   "source_url": "https://github.com/p-l-ta/mail-mcp",
-  "install": "npx -y mail-mcp"
+  "install": "# git clone --depth 1 https://github.com/p-l-ta/mail-mcp\n# See source for mcpServers config block"
 }

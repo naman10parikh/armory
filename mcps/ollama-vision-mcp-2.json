@@ -3,5 +3,5 @@
   "description": "A minimal local vision bridge for text-only VS Code Copilot, enabling it to see images by sending them to a local Ollama vision model and returning text descriptions. It provides MCP tools for image description, listing, OCR, and status checks.",
   "source_repo": "masterLazy/ollama-vision-mcp",
   "source_url": "https://github.com/masterLazy/ollama-vision-mcp",
-  "install": "npx -y ollama-vision-mcp"
+  "install": "# git clone --depth 1 https://github.com/masterLazy/ollama-vision-mcp\n# See source for mcpServers config block"
 }

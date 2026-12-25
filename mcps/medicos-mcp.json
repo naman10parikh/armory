@@ -3,5 +3,5 @@
   "description": "MCP server backend for a hospital medicine reminder app, offering tools for Firebase integration, OCR/parsing, medical intelligence, scheduling, notifications, adherence tracking, and governance with ArmorIQ intent enforcement.",
   "source_repo": "Unemployed-Nerds/medicos-mcp",
   "source_url": "https://github.com/Unemployed-Nerds/medicos-mcp",
-  "install": "npx -y medicos-mcp"
+  "install": "# git clone --depth 1 https://github.com/Unemployed-Nerds/medicos-mcp\n# See source for mcpServers config block"
 }

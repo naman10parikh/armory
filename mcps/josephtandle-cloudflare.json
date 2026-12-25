@@ -3,5 +3,5 @@
   "description": "MCP server enabling AI assistants to manage Cloudflare infrastructure including DNS records, cache purging, Workers, SSL, and analytics.",
   "source_repo": "josephtandle/cloudflare-mcp-mcp",
   "source_url": "https://github.com/josephtandle/cloudflare-mcp-mcp",
-  "install": "npx -y cloudflare-mcp-mcp"
+  "install": "# git clone --depth 1 https://github.com/josephtandle/cloudflare-mcp-mcp\n# See source for mcpServers config block"
 }

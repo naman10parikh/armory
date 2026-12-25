@@ -3,5 +3,5 @@
   "description": "Enables managing Hugo static site content via the MCP protocol, including schema and record CRUD, markdown generation, build, and publish.",
   "source_repo": "klauri/hugo-mcp-server",
   "source_url": "https://github.com/klauri/hugo-mcp-server",
-  "install": "npx -y hugo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/klauri/hugo-mcp-server\n# See source for mcpServers config block"
 }

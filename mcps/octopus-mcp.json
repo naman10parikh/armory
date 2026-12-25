@@ -3,5 +3,5 @@
   "description": "Lets Claude analyse your Octopus Energy account: usage, costs, tariff comparisons, Saving Sessions, Octoplus rewards.",
   "source_repo": "DanielChicot/octopus-mcp",
   "source_url": "https://github.com/DanielChicot/octopus-mcp",
-  "install": "npx -y octopus-mcp"
+  "install": "# git clone --depth 1 https://github.com/DanielChicot/octopus-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Hosted proxy for Aave lending protocol APIs with 6 auto-generated tools for DeFi analytics.",
   "source_repo": "junct-bot/aave-mcp",
   "source_url": "https://github.com/junct-bot/aave-mcp",
-  "install": "npx -y aave-mcp"
+  "install": "# git clone --depth 1 https://github.com/junct-bot/aave-mcp\n# See source for mcpServers config block"
 }

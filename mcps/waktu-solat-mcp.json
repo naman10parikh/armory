@@ -3,5 +3,5 @@
   "description": "MCP server for Malaysian prayer times, providing tools to get daily and monthly prayer schedules, next prayer times, and zone listings via the api.waktusolat.app.",
   "source_repo": "khrnchn/waktu-solat-mcp",
   "source_url": "https://github.com/khrnchn/waktu-solat-mcp",
-  "install": "npx -y waktu-solat-mcp"
+  "install": "# git clone --depth 1 https://github.com/khrnchn/waktu-solat-mcp\n# See source for mcpServers config block"
 }

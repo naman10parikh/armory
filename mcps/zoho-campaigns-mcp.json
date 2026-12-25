@@ -3,5 +3,5 @@
   "description": "Enables to interact with Zoho Campaigns API v1.1, supporting OAuth2 authentication, contact and campaign management, bounced contact queries, and more, through natural language.",
   "source_repo": "Noche-Creativa/zoho-campaigns-mcp",
   "source_url": "https://github.com/Noche-Creativa/zoho-campaigns-mcp",
-  "install": "npx -y zoho-campaigns-mcp"
+  "install": "# git clone --depth 1 https://github.com/Noche-Creativa/zoho-campaigns-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Providing real-time access to Chainlink's decentralized on-chain price feeds.",
   "source_repo": "kukapay/chainlink-feeds-mcp",
   "source_url": "https://github.com/kukapay/chainlink-feeds-mcp",
-  "install": "npx -y chainlink-feeds-mcp"
+  "install": "# git clone --depth 1 https://github.com/kukapay/chainlink-feeds-mcp\n# See source for mcpServers config block"
 }

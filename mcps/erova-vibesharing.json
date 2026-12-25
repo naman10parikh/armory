@@ -3,5 +3,5 @@
   "description": "Deploys prototypes and collects structured team feedback directly from AI coding assistants.",
   "source_repo": "erova/vibesharing-mcp",
   "source_url": "https://github.com/erova/vibesharing-mcp",
-  "install": "npx -y vibesharing-mcp"
+  "install": "# git clone --depth 1 https://github.com/erova/vibesharing-mcp\n# See source for mcpServers config block"
 }

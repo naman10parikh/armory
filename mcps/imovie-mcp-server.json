@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI-powered video editing with iMovie on macOS.",
   "source_repo": "aspectrr/imovie-mcp-server",
   "source_url": "https://github.com/aspectrr/imovie-mcp-server",
-  "install": "npx -y imovie-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/aspectrr/imovie-mcp-server\n# See source for mcpServers config block"
 }

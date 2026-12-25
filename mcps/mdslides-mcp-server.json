@@ -3,5 +3,5 @@
   "description": "An MCP server for generating HTML presentation slides from Markdown content using the mkslides library, enabling integration with tools like Claude in VSCode to create and manage presentations.",
   "source_repo": "bsmnyk/mdslides-mcp-server",
   "source_url": "https://github.com/bsmnyk/mdslides-mcp-server",
-  "install": "npx -y mdslides-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/bsmnyk/mdslides-mcp-server\n# See source for mcpServers config block"
 }

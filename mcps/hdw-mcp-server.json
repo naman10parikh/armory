@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "horizondatawave/hdw-mcp-server",
   "source_url": "https://mcp.so/server/hdw-mcp-server/horizondatawave",
-  "install": "npx -y hdw-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/horizondatawave/hdw-mcp-server\n# See source for mcpServers config block"
 }

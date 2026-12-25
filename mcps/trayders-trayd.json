@@ -3,5 +3,5 @@
   "description": "Trade Robinhood stocks through natural language conversation.",
   "source_repo": "trayders/trayd-mcp",
   "source_url": "https://github.com/trayders/trayd-mcp",
-  "install": "npx -y trayd-mcp"
+  "install": "# git clone --depth 1 https://github.com/trayders/trayd-mcp\n# See source for mcpServers config block"
 }

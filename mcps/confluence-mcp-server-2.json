@@ -3,5 +3,5 @@
   "description": "Enables GitHub Copilot to read, write, search, and manage Confluence pages, spaces, attachments, and diagrams through MCP tools.",
   "source_repo": "dutta-Piyush/custom-confluence-mcp",
   "source_url": "https://github.com/dutta-Piyush/custom-confluence-mcp",
-  "install": "npx -y custom-confluence-mcp"
+  "install": "# git clone --depth 1 https://github.com/dutta-Piyush/custom-confluence-mcp\n# See source for mcpServers config block"
 }

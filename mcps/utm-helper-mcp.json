@@ -3,5 +3,5 @@
   "description": "MCP server for generating consistent UTM-tagged links based on an authoritative, version-controlled UTM specification.",
   "source_repo": "ArcadeAI/utm-helper-mcp",
   "source_url": "https://github.com/ArcadeAI/utm-helper-mcp",
-  "install": "npx -y utm-helper-mcp"
+  "install": "# git clone --depth 1 https://github.com/ArcadeAI/utm-helper-mcp\n# See source for mcpServers config block"
 }

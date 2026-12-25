@@ -3,5 +3,5 @@
   "description": "Generates professional device mockups and app store visuals from raw screenshots using AI, supporting iOS, Android, and cross-platform export formats.",
   "source_repo": "",
   "source_url": "https://mockupper.damdafa.com",
-  "install": "# git clone --depth 1 https://mockupper.damdafa.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://mockupper.damdafa.com"
 }

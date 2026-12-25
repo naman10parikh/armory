@@ -3,5 +3,5 @@
   "description": "Integrates with Ergs full-text search system to enable searching and browsing across personal datasources like GitHub repositories and RSS feeds with FTS5 query syntax, pagination, and date filtering.",
   "source_repo": "rubiojr/ergs-mcp",
   "source_url": "https://github.com/rubiojr/ergs-mcp",
-  "install": "npx -y ergs-mcp"
+  "install": "# git clone --depth 1 https://github.com/rubiojr/ergs-mcp\n# See source for mcpServers config block"
 }

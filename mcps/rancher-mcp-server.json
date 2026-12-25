@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that exposes the Rancher Manager v2.x API to LLM clients.",
   "source_repo": "LokiMCPUniverse/rancher-mcp-server",
   "source_url": "https://github.com/LokiMCPUniverse/rancher-mcp-server",
-  "install": "npx -y rancher-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/LokiMCPUniverse/rancher-mcp-server\n# See source for mcpServers config block"
 }

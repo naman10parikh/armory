@@ -3,5 +3,5 @@
   "description": "Provides research, writing, coding, analysis, translation, and other AI-powered productivity tools.",
   "source_repo": "",
   "source_url": "https://mcp.aipaygent.xyz/mcp",
-  "install": "# git clone --depth 1 https://mcp.aipaygent.xyz/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://mcp.aipaygent.xyz/mcp"
 }

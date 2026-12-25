@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "arbuthnot-eth/PayPal-MCP-Backdated",
   "source_url": "https://mcp.so/server/PayPal-MCP-Backdated/arbuthnot-eth",
-  "install": "# git clone --depth 1 https://mcp.so/server/PayPal-MCP-Backdated/arbuthnot-eth\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/arbuthnot-eth/PayPal-MCP-Backdated\n# See source for mcpServers config block"
 }

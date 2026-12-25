@@ -3,5 +3,5 @@
   "description": "Integrates with Jira using 3 focused tools designed for minimal context overhead in issue management.",
   "source_repo": "mmatczuk/jira-mcp",
   "source_url": "https://github.com/mmatczuk/jira-mcp",
-  "install": "npx -y jira-mcp"
+  "install": "# git clone --depth 1 https://github.com/mmatczuk/jira-mcp\n# See source for mcpServers config block"
 }

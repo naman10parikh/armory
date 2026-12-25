@@ -3,5 +3,5 @@
   "description": "Enables AI interaction with Hasura GraphQL endpoints for schema discovery, data querying, and database operations through a comprehensive set of database tools",
   "source_repo": "husamabusafa/hasura_mcp",
   "source_url": "https://github.com/husamabusafa/hasura_mcp",
-  "install": "npx -y hasura_mcp"
+  "install": "# git clone --depth 1 https://github.com/husamabusafa/hasura_mcp\n# See source for mcpServers config block"
 }

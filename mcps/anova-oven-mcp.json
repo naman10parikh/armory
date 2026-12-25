@@ -3,5 +3,5 @@
   "description": "Enables controlling an Anova Precision Oven through MCP, including reading temperatures, starting and managing cooks, and capturing camera frames.",
   "source_repo": "ampdot-io/anova-oven-mcp",
   "source_url": "https://github.com/ampdot-io/anova-oven-mcp",
-  "install": "npx -y anova-oven-mcp"
+  "install": "# git clone --depth 1 https://github.com/ampdot-io/anova-oven-mcp\n# See source for mcpServers config block"
 }

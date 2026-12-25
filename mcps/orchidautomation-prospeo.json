@@ -3,5 +3,5 @@
   "description": "Searches and enriches contacts and companies from Prospeo's 200M+ contact database.",
   "source_repo": "orchidautomation/prospeo-mcp",
   "source_url": "https://github.com/orchidautomation/prospeo-mcp",
-  "install": "npx -y prospeo-mcp"
+  "install": "# git clone --depth 1 https://github.com/orchidautomation/prospeo-mcp\n# See source for mcpServers config block"
 }

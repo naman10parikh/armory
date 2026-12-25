@@ -3,5 +3,5 @@
   "description": "MCP server for querying official Brazilian Federal Revenue payment receipts, read-only, pay-per-use, compatible with any MCP client.",
   "source_repo": "mcp-dir/receita_federal_comprovante-mcp",
   "source_url": "https://github.com/mcp-dir/receita_federal_comprovante-mcp",
-  "install": "npx -y receita_federal_comprovante-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/receita_federal_comprovante-mcp\n# See source for mcpServers config block"
 }

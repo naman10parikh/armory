@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with access to ShopSavvy's comprehensive product data, pricing information, and historical price tracking, enabling product lookup by barcode or ASIN, current offers, price history, and scheduling for automatic monitoring.",
   "source_repo": "shopsavvy/shopsavvy-mcp-server",
   "source_url": "https://github.com/shopsavvy/shopsavvy-mcp-server",
-  "install": "npx -y shopsavvy-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/shopsavvy/shopsavvy-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for mobile growth & user acquisition, connecting LLMs to a curated knowledge base of ad optimization insights and analytical skills for subscription apps.",
   "source_repo": "kubachour/mobile-growth-mcp",
   "source_url": "https://github.com/kubachour/mobile-growth-mcp",
-  "install": "npx -y mobile-growth-mcp"
+  "install": "# git clone --depth 1 https://github.com/kubachour/mobile-growth-mcp\n# See source for mcpServers config block"
 }

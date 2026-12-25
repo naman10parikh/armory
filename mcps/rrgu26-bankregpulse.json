@@ -3,5 +3,5 @@
   "description": "Banking regulation tracking and compliance intelligence for financial institutions.",
   "source_repo": "rrgu26/bankregpulse-mcp-server",
   "source_url": "https://github.com/rrgu26/bankregpulse-mcp-server",
-  "install": "npx -y bankregpulse-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rrgu26/bankregpulse-mcp-server\n# See source for mcpServers config block"
 }

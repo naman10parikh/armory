@@ -3,5 +3,5 @@
   "description": "MCP server to remotely control Siglent SDM3000 series digital multimeters via TCP/IP SCPI protocol, enabling measurement, configuration, and data acquisition.",
   "source_repo": "lxkang00/sdm-mcp",
   "source_url": "https://github.com/lxkang00/sdm-mcp",
-  "install": "npx -y sdm-mcp"
+  "install": "# git clone --depth 1 https://github.com/lxkang00/sdm-mcp\n# See source for mcpServers config block"
 }

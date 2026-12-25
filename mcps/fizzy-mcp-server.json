@@ -3,5 +3,5 @@
   "description": "Integrates Fizzy with MCP clients for automated ticket resolution, card management, commenting, and task tracking.",
   "source_repo": "eq-kuldeep/fizzy-mcp",
   "source_url": "https://github.com/eq-kuldeep/fizzy-mcp",
-  "install": "npx -y fizzy-mcp"
+  "install": "# git clone --depth 1 https://github.com/eq-kuldeep/fizzy-mcp\n# See source for mcpServers config block"
 }

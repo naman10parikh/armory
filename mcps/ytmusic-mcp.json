@@ -3,5 +3,5 @@
   "description": "Enables searching YouTube Music and managing playlists: create/delete playlists, add/remove/reorder tracks, and more via natural language.",
   "source_repo": "imesh-madushan/ytmusic-mcp",
   "source_url": "https://github.com/imesh-madushan/ytmusic-mcp",
-  "install": "npx -y ytmusic-mcp"
+  "install": "# git clone --depth 1 https://github.com/imesh-madushan/ytmusic-mcp\n# See source for mcpServers config block"
 }

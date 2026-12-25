@@ -3,5 +3,5 @@
   "description": "Scan MCP servers for prompt injection, tool poisoning, and supply-chain vulnerabilities using 30+ detection rules across five severity tiers.",
   "source_repo": "csoai-org/meok-mcp-injection-scan-mcp",
   "source_url": "https://github.com/csoai-org/meok-mcp-injection-scan-mcp",
-  "install": "npx -y meok-mcp-injection-scan-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/meok-mcp-injection-scan-mcp\n# See source for mcpServers config block"
 }

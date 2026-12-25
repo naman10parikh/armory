@@ -3,5 +3,5 @@
   "description": "Connects to the Huly project management platform for task and issue tracking.",
   "source_repo": "dearlordylord/huly-mcp",
   "source_url": "https://github.com/dearlordylord/huly-mcp",
-  "install": "npx -y huly-mcp"
+  "install": "# git clone --depth 1 https://github.com/dearlordylord/huly-mcp\n# See source for mcpServers config block"
 }

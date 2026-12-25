@@ -3,5 +3,5 @@
   "description": "Enables AI agents to create, inspect, validate, and export SVG designs using Inkscape CLI through MCP tools.",
   "source_repo": "ws-buntu/inkscape-mcp-server",
   "source_url": "https://github.com/ws-buntu/inkscape-mcp-server",
-  "install": "npx -y inkscape-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ws-buntu/inkscape-mcp-server\n# See source for mcpServers config block"
 }

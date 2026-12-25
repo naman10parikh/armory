@@ -3,5 +3,5 @@
   "description": "Provides access to public GST Cranes resources including company records, Crane Wiki, marketplace, and developer APIs without authentication.",
   "source_repo": "gkmex75/gstcranes-mcp-server",
   "source_url": "https://github.com/gkmex75/gstcranes-mcp-server",
-  "install": "npx -y gstcranes-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/gkmex75/gstcranes-mcp-server\n# See source for mcpServers config block"
 }

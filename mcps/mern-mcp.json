@@ -3,5 +3,5 @@
   "description": "Enables scaffolding full-stack MERN CRUD resources including models, routes, controllers, and React components with preview and apply modes.",
   "source_repo": "IrtezaAsadRizvi/mern-mcp",
   "source_url": "https://github.com/IrtezaAsadRizvi/mern-mcp",
-  "install": "npx -y mern-mcp"
+  "install": "# git clone --depth 1 https://github.com/IrtezaAsadRizvi/mern-mcp\n# See source for mcpServers config block"
 }

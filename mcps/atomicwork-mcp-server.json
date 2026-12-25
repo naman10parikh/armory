@@ -3,5 +3,5 @@
   "description": "Enables AI assistants like Claude to interact with Atomicwork tickets, requests, and workflows through natural language, providing tools for listing, searching, and managing tickets.",
   "source_repo": "keller-a16z/public-atomicwork-mcp",
   "source_url": "https://github.com/keller-a16z/public-atomicwork-mcp",
-  "install": "npx -y public-atomicwork-mcp"
+  "install": "# git clone --depth 1 https://github.com/keller-a16z/public-atomicwork-mcp\n# See source for mcpServers config block"
 }

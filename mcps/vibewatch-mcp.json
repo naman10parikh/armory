@@ -3,5 +3,5 @@
   "description": "MCP server that connects to Vibewatch community-sentiment data, providing read-only tools for sentiment overview, message search, daily insights, weekly reports, market context, and organization details.",
   "source_repo": "Vibewatch-io/vibewatch-mcp",
   "source_url": "https://github.com/Vibewatch-io/vibewatch-mcp",
-  "install": "npx -y vibewatch-mcp"
+  "install": "# git clone --depth 1 https://github.com/Vibewatch-io/vibewatch-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server exposing all 21 Celery Flower REST API endpoints for monitoring workers, tasks, and queues.",
   "source_repo": "darius1223/celery-flower-mcp",
   "source_url": "https://github.com/darius1223/celery-flower-mcp",
-  "install": "npx -y celery-flower-mcp"
+  "install": "# git clone --depth 1 https://github.com/darius1223/celery-flower-mcp\n# See source for mcpServers config block"
 }

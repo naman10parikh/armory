@@ -3,5 +3,5 @@
   "description": "Control WeMo smart home devices with discovery, toggle, brightness, and HomeKit codes.",
   "source_repo": "apiarya/wemo-mcp-server",
   "source_url": "https://github.com/apiarya/wemo-mcp-server",
-  "install": "npx -y wemo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/apiarya/wemo-mcp-server\n# See source for mcpServers config block"
 }

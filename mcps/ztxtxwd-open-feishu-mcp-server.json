@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server with built-in Feishu OAuth authentication, supporting remote connections and providing comprehensive Feishu document management tools including block creation, content updates, and advanced features.",
   "source_repo": "ztxtxwd/open-feishu-mcp-server",
   "source_url": "https://github.com/ztxtxwd/open-feishu-mcp-server",
-  "install": "npx -y open-feishu-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ztxtxwd/open-feishu-mcp-server\n# See source for mcpServers config block"
 }

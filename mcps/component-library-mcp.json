@@ -3,5 +3,5 @@
   "description": "An MCP server that scans React and Vue projects, extracts component metadata (props, slots, events, imports, usage), and exposes it to AI coding agents via structured tools.",
   "source_repo": "vasyl-bilous/component-library-mcp",
   "source_url": "https://github.com/vasyl-bilous/component-library-mcp",
-  "install": "npx -y component-library-mcp"
+  "install": "# git clone --depth 1 https://github.com/vasyl-bilous/component-library-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage ClickUp tasks, spaces, lists, and folders through natural language, supporting CRUD operations and workspace navigation.",
   "source_repo": "mikepsinn/clickup-mcp-server",
   "source_url": "https://github.com/mikepsinn/clickup-mcp-server",
-  "install": "npx -y clickup-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mikepsinn/clickup-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides tools to explore and analyze Yerevan land-use classifications across 2015, 2020, and 2024 using H3 hexagons, including class composition, transitions, and spatial queries. Enables users to retrieve hex details, compute change summaries, and export GeoJSON through natural language.",
   "source_repo": "hovogrig/yerevan-landuse-mcp",
   "source_url": "https://github.com/hovogrig/yerevan-landuse-mcp",
-  "install": "npx -y yerevan-landuse-mcp"
+  "install": "# git clone --depth 1 https://github.com/hovogrig/yerevan-landuse-mcp\n# See source for mcpServers config block"
 }

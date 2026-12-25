@@ -3,5 +3,5 @@
   "description": "MCP server for Aussie Broadband NBN diagnostics, enabling AI assistants to run connection tests, check outages, speed tests, and fault tickets via the MyAussie API.",
   "source_repo": "snickery/aussiebb-mcp",
   "source_url": "https://github.com/snickery/aussiebb-mcp",
-  "install": "npx -y aussiebb-mcp"
+  "install": "# git clone --depth 1 https://github.com/snickery/aussiebb-mcp\n# See source for mcpServers config block"
 }

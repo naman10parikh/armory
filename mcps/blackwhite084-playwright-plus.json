@@ -3,5 +3,5 @@
   "description": "Integrates Playwright with MCP to enable web browser automation for tasks like scraping, testing, and content generation/submission.",
   "source_repo": "blackwhite084/playwright-plus-python-mcp",
   "source_url": "https://github.com/blackwhite084/playwright-plus-python-mcp",
-  "install": "npx -y playwright-plus-python-mcp"
+  "install": "# git clone --depth 1 https://github.com/blackwhite084/playwright-plus-python-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides a dummy SMTP server for catching emails during development, with MCP tools to list, retrieve, and manage received messages.",
   "source_repo": "fclef819/localSMTP-mcp",
   "source_url": "https://github.com/fclef819/localSMTP-mcp",
-  "install": "npx -y localSMTP-mcp"
+  "install": "# git clone --depth 1 https://github.com/fclef819/localSMTP-mcp\n# See source for mcpServers config block"
 }

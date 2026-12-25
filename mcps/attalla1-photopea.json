@@ -3,5 +3,5 @@
   "description": "Enables AI-driven image editing through Photopea's browser-based design application with 34 specialized tools.",
   "source_repo": "attalla1/photopea-mcp-server",
   "source_url": "https://github.com/attalla1/photopea-mcp-server",
-  "install": "npx -y photopea-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/attalla1/photopea-mcp-server\n# See source for mcpServers config block"
 }

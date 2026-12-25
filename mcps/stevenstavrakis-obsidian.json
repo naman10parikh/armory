@@ -3,5 +3,5 @@
   "description": "Integrates with Obsidian to enable natural language-based note creation, editing, and management within vaults.",
   "source_repo": "stevenstavrakis/obsidian-mcp",
   "source_url": "https://github.com/stevenstavrakis/obsidian-mcp",
-  "install": "npx -y obsidian-mcp"
+  "install": "# git clone --depth 1 https://github.com/stevenstavrakis/obsidian-mcp\n# See source for mcpServers config block"
 }

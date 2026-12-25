@@ -3,5 +3,5 @@
   "description": "Extracts and processes web page content into clean, readable markdown format for research and information gathering",
   "source_repo": "yutakobayashidev/webforai-mcp-server",
   "source_url": "https://github.com/yutakobayashidev/webforai-mcp-server",
-  "install": "npx -y webforai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yutakobayashidev/webforai-mcp-server\n# See source for mcpServers config block"
 }

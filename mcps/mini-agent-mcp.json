@@ -3,5 +3,5 @@
   "description": "An MCP server that integrates a ReAct agent with built-in tools (calculator, text, unit conversion, etc.) and the AnySearch search service, enabling autonomous multi-step task execution.",
   "source_repo": "Microbiosis/mini-agent-mcp",
   "source_url": "https://github.com/Microbiosis/mini-agent-mcp",
-  "install": "npx -y mini-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/Microbiosis/mini-agent-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "BigUncle/Fast-Whisper-MCP-Server",
   "source_url": "https://mcp.so/server/Fast-Whisper-MCP-Server/BigUncle",
-  "install": "npx -y Fast-Whisper-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/BigUncle/Fast-Whisper-MCP-Server\n# See source for mcpServers config block"
 }

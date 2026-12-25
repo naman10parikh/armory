@@ -3,5 +3,5 @@
   "description": "Headless IDA Pro automation enabling AI agents to autonomously open, analyze, and query multiple binary files without manual GUI interaction.",
   "source_repo": "mufeng05/ida-auto-mcp",
   "source_url": "https://github.com/mufeng05/ida-auto-mcp",
-  "install": "npx -y ida-auto-mcp"
+  "install": "# git clone --depth 1 https://github.com/mufeng05/ida-auto-mcp\n# See source for mcpServers config block"
 }

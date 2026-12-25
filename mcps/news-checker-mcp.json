@@ -3,5 +3,5 @@
   "description": "MCP server for fetching latest news from global sources across categories like world, tech, business, science, sports, entertainment, and Japan, without requiring an API key.",
   "source_repo": "n40yuk1/news-checker-mcp",
   "source_url": "https://github.com/n40yuk1/news-checker-mcp",
-  "install": "npx -y news-checker-mcp"
+  "install": "# git clone --depth 1 https://github.com/n40yuk1/news-checker-mcp\n# See source for mcpServers config block"
 }

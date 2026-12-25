@@ -3,5 +3,5 @@
   "description": "Official Airtable database operations and record management for AI agents.",
   "source_repo": "",
   "source_url": "https://mcp.airtable.com/mcp",
-  "install": "# git clone --depth 1 https://mcp.airtable.com/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://mcp.airtable.com/mcp"
 }

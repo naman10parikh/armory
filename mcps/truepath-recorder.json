@@ -3,5 +3,5 @@
   "description": "A local MCP server that lets Claude, Cursor, or Codex drive TruePath Recorder — start/stop recordings, list capture sources, and get the saved file path back. Local bridge over 127.0.0.1 + per-launch token; recordings never leave your Mac.",
   "source_repo": "JoyTruepath/truepath-recorder-mcp",
   "source_url": "https://github.com/JoyTruepath/truepath-recorder-mcp",
-  "install": "npx -y truepath-recorder-mcp"
+  "install": "# git clone --depth 1 https://github.com/JoyTruepath/truepath-recorder-mcp\n# See source for mcpServers config block"
 }

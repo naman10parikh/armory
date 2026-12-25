@@ -3,5 +3,5 @@
   "description": "A local MCP server that captures coding context, tracks developer sessions, and powers daily insights.",
   "source_repo": "My-Outcasts/codepet-mcp-server",
   "source_url": "https://github.com/My-Outcasts/codepet-mcp-server",
-  "install": "npx -y codepet-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/My-Outcasts/codepet-mcp-server\n# See source for mcpServers config block"
 }

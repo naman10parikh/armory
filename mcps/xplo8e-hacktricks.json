@@ -3,5 +3,5 @@
   "description": "Search and query HackTricks pentesting documentation with quick lookup and section extraction.",
   "source_repo": "xplo8e/hacktricks-mcp-server",
   "source_url": "https://github.com/xplo8e/hacktricks-mcp-server",
-  "install": "npx -y hacktricks-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/xplo8e/hacktricks-mcp-server\n# See source for mcpServers config block"
 }

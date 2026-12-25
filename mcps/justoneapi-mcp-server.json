@@ -3,5 +3,5 @@
   "description": "Exposes JustOneAPI endpoints as MCP tools, returning raw upstream JSON without field parsing for maximum data fidelity.",
   "source_repo": "justoneapi/justoneapi-mcp",
   "source_url": "https://github.com/justoneapi/justoneapi-mcp",
-  "install": "npx -y justoneapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/justoneapi/justoneapi-mcp\n# See source for mcpServers config block"
 }

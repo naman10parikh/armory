@@ -3,5 +3,5 @@
   "description": "Generates mock 2D PNG assets for game prototypes, supporting gradients, patterns, text, spritesheets, and embedded metadata.",
   "source_repo": "crony-io/2d-assets-mcp",
   "source_url": "https://github.com/crony-io/2d-assets-mcp",
-  "install": "npx -y 2d-assets-mcp"
+  "install": "# git clone --depth 1 https://github.com/crony-io/2d-assets-mcp\n# See source for mcpServers config block"
 }

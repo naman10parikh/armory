@@ -3,5 +3,5 @@
   "description": "Provides email sending capabilities through SMTP and AWS SES integration with unified interface for notifications, reports, and automated communications.",
   "source_repo": "caijianying/email-mcp",
   "source_url": "https://github.com/caijianying/email-mcp",
-  "install": "npx -y email-mcp"
+  "install": "# git clone --depth 1 https://github.com/caijianying/email-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server for controlling a Dr. Dabber Switch 2 vaporizer over Bluetooth LE.",
   "source_repo": "nidamen/drdabber-switch2-mcp",
   "source_url": "https://github.com/nidamen/drdabber-switch2-mcp",
-  "install": "npx -y drdabber-switch2-mcp"
+  "install": "# git clone --depth 1 https://github.com/nidamen/drdabber-switch2-mcp\n# See source for mcpServers config block"
 }

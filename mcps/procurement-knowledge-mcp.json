@@ -3,5 +3,5 @@
   "description": "MCP server for querying procurement and inventory documents (invoices, purchase orders, etc.) via structured lookups, precomputed comparisons, and full-text search.",
   "source_repo": "trussler-leveragepointdata/procurement-knowledge-mcp",
   "source_url": "https://github.com/trussler-leveragepointdata/procurement-knowledge-mcp",
-  "install": "npx -y procurement-knowledge-mcp"
+  "install": "# git clone --depth 1 https://github.com/trussler-leveragepointdata/procurement-knowledge-mcp\n# See source for mcpServers config block"
 }

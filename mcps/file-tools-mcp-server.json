@@ -3,5 +3,5 @@
   "description": "An MCP server that provides file and directory tools for LLMs, including project structure analysis, file reading, and project context resources, with support for .gitignore patterns.",
   "source_repo": "BumpyClock/file-tools-mcp",
   "source_url": "https://github.com/BumpyClock/file-tools-mcp",
-  "install": "npx -y file-tools-mcp"
+  "install": "# git clone --depth 1 https://github.com/BumpyClock/file-tools-mcp\n# See source for mcpServers config block"
 }

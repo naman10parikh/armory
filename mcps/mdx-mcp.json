@@ -3,5 +3,5 @@
   "description": "Enables natural language querying of OLAP/SSAS cubes with verified MDX generation, self-consistency checks, and honest abstention when queries are ambiguous.",
   "source_repo": "tghanchidnx/mdx-mcp",
   "source_url": "https://github.com/tghanchidnx/mdx-mcp",
-  "install": "npx -y mdx-mcp"
+  "install": "# git clone --depth 1 https://github.com/tghanchidnx/mdx-mcp\n# See source for mcpServers config block"
 }

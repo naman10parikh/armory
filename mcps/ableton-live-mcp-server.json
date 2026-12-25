@@ -3,5 +3,5 @@
   "description": "Enables LLMs to control Ableton Live via OSC and the Model Context Protocol, supporting commands like setting up tracks and routing.",
   "source_repo": "mrmos/ableton-live-mcp-server",
   "source_url": "https://github.com/mrmos/ableton-live-mcp-server",
-  "install": "npx -y ableton-live-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mrmos/ableton-live-mcp-server\n# See source for mcpServers config block"
 }

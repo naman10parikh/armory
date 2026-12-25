@@ -3,5 +3,5 @@
   "description": "An MCP server for local testing that enables file management operations, requiring authentication via Microsoft identity platform credentials.",
   "source_repo": "SimformSolutionsPvtLtd/files-mcp-server",
   "source_url": "https://github.com/SimformSolutionsPvtLtd/files-mcp-server",
-  "install": "npx -y files-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/SimformSolutionsPvtLtd/files-mcp-server\n# See source for mcpServers config block"
 }

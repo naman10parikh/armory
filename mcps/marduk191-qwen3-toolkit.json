@@ -3,5 +3,5 @@
   "description": "Comprehensive toolkit providing 80+ tools across file operations, command execution, git management, web search, memory persistence, planning, and skills management with extensible GitHub-based instruction packages and specialized ComfyUI workflow support.",
   "source_repo": "marduk191/qwen3_mcp",
   "source_url": "https://github.com/marduk191/qwen3_mcp",
-  "install": "npx -y qwen3_mcp"
+  "install": "# git clone --depth 1 https://github.com/marduk191/qwen3_mcp\n# See source for mcpServers config block"
 }

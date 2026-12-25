@@ -3,5 +3,5 @@
   "description": "MCP server for querying cryptocurrency portfolio data, transaction history, net worth, and historical snapshots across 20+ blockchains via the Octav API.",
   "source_repo": "Octav-Labs/octav-api-mcp",
   "source_url": "https://github.com/Octav-Labs/octav-api-mcp",
-  "install": "npx -y octav-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/Octav-Labs/octav-api-mcp\n# See source for mcpServers config block"
 }

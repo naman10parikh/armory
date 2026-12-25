@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage ConnectWise Manage tickets, companies, contacts, projects, time entries, and configurations.",
   "source_repo": "wyre-technology/connectwise-manage-mcp",
   "source_url": "https://github.com/wyre-technology/connectwise-manage-mcp",
-  "install": "npx -y connectwise-manage-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/connectwise-manage-mcp\n# See source for mcpServers config block"
 }

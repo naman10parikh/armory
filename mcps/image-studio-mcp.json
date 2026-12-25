@@ -3,5 +3,5 @@
   "description": "Enables image generation using Google Gemini models (flash/pro) with support for multiple sizes, reference images, and access control via Google OAuth and email allow-lists.",
   "source_repo": "FloLey/image-mcp",
   "source_url": "https://github.com/FloLey/image-mcp",
-  "install": "npx -y image-mcp"
+  "install": "# git clone --depth 1 https://github.com/FloLey/image-mcp\n# See source for mcpServers config block"
 }

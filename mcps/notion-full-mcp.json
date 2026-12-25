@@ -3,5 +3,5 @@
   "description": "Full-featured Notion MCP server enabling deep page reading, block editing, snapshot/restore, file uploads, table manipulation, page restore, and destructive page copying.",
   "source_repo": "cphoskins/notion-full-mcp",
   "source_url": "https://github.com/cphoskins/notion-full-mcp",
-  "install": "npx -y notion-full-mcp"
+  "install": "# git clone --depth 1 https://github.com/cphoskins/notion-full-mcp\n# See source for mcpServers config block"
 }

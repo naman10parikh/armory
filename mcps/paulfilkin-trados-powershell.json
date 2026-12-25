@@ -3,5 +3,5 @@
   "description": "Manages Trados Studio, GroupShare, and Language Cloud translation projects through PowerShell toolkits.",
   "source_repo": "paulfilkin/trados-powershell-mcp",
   "source_url": "https://github.com/paulfilkin/trados-powershell-mcp",
-  "install": "npx -y trados-powershell-mcp"
+  "install": "# git clone --depth 1 https://github.com/paulfilkin/trados-powershell-mcp\n# See source for mcpServers config block"
 }

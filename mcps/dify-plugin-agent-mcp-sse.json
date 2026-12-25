@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "junjiem/dify-plugin-agent-mcp_sse",
   "source_url": "https://mcp.so/server/dify-plugin-agent-mcp_sse/junjiem",
-  "install": "# git clone --depth 1 https://mcp.so/server/dify-plugin-agent-mcp_sse/junjiem\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/junjiem/dify-plugin-agent-mcp_sse\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for accessing Whoop biometric data including recovery, sleep, and workout metrics.",
   "source_repo": "nchemb/whoop-mcp",
   "source_url": "https://github.com/nchemb/whoop-mcp",
-  "install": "npx -y whoop-mcp"
+  "install": "# git clone --depth 1 https://github.com/nchemb/whoop-mcp\n# See source for mcpServers config block"
 }

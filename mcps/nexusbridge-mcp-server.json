@@ -3,5 +3,5 @@
   "description": "Provides AI agents access to over 200 AI models and 10 service categories via a unified, metered API with transparent per-call pricing.",
   "source_repo": "guhank/nexusbridge-mcp-server",
   "source_url": "https://github.com/guhank/nexusbridge-mcp-server",
-  "install": "npx -y nexusbridge-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/guhank/nexusbridge-mcp-server\n# See source for mcpServers config block"
 }

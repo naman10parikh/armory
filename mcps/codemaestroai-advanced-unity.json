@@ -3,5 +3,5 @@
   "description": "Unity Editor package that enables direct integration between Unity development environments and external tools for game development workflows including scripting, scene management, and asset organization.",
   "source_repo": "codemaestroai/advanced-unity-mcp",
   "source_url": "https://github.com/codemaestroai/advanced-unity-mcp",
-  "install": "npx -y advanced-unity-mcp"
+  "install": "# git clone --depth 1 https://github.com/codemaestroai/advanced-unity-mcp\n# See source for mcpServers config block"
 }

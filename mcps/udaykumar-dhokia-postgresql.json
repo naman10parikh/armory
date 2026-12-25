@@ -3,5 +3,5 @@
   "description": "Provides direct PostgreSQL database interaction with table creation, schema inspection, and SQL query execution through API key authentication.",
   "source_repo": "udaykumar-dhokia/postgresql-mcp",
   "source_url": "https://github.com/udaykumar-dhokia/postgresql-mcp",
-  "install": "npx -y postgresql-mcp"
+  "install": "# git clone --depth 1 https://github.com/udaykumar-dhokia/postgresql-mcp\n# See source for mcpServers config block"
 }

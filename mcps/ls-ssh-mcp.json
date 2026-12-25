@@ -3,5 +3,5 @@
   "description": "An MCP server for SSH session management with browser-based terminal monitoring, supporting persistent connections, command execution, SFTP file operations, and multi-session management.",
   "source_repo": "kkoshix/ls-ssh-mcp",
   "source_url": "https://github.com/kkoshix/ls-ssh-mcp",
-  "install": "npx -y ls-ssh-mcp"
+  "install": "# git clone --depth 1 https://github.com/kkoshix/ls-ssh-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Make HTTP requests to any URL using curl-like interface.",
   "source_repo": "mcp-get/community-servers",
   "source_url": "https://github.com/mcp-get/community-servers/tree/HEAD/src/server-curl",
-  "install": "# git clone --depth 1 https://github.com/mcp-get/community-servers/tree/HEAD/src/server-curl\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/mcp-get/community-servers\n# See source for mcpServers config block"
 }

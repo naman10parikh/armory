@@ -3,5 +3,5 @@
   "description": "Provides AI-powered research capabilities through Perplexity's web interface, enabling web search, deep research, chat, and documentation retrieval without API keys.",
   "source_repo": "AldereteSergio/Pepe-MCP-Server",
   "source_url": "https://github.com/AldereteSergio/Pepe-MCP-Server",
-  "install": "npx -y Pepe-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/AldereteSergio/Pepe-MCP-Server\n# See source for mcpServers config block"
 }

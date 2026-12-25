@@ -3,5 +3,5 @@
   "description": "Provides governed MCP tools for a controlled, AI-assisted asset-change pipeline, featuring natural-language requests, mandatory approvals, execution-time revalidation, and complete audit.",
   "source_repo": "nicol-777/Salesforce-to-Glider-via-MCP",
   "source_url": "https://github.com/nicol-777/Salesforce-to-Glider-via-MCP",
-  "install": "npx -y Salesforce-to-Glider-via-MCP"
+  "install": "# git clone --depth 1 https://github.com/nicol-777/Salesforce-to-Glider-via-MCP\n# See source for mcpServers config block"
 }

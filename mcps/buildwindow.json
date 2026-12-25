@@ -3,5 +3,5 @@
   "description": "Enables scheduling of construction works against weather forecasts, using deterministic tools to check weather suitability, estimate curing times, and place dependent tasks into the earliest non-prohibited time windows.",
   "source_repo": "borovkov-d/buildwindow-mcp",
   "source_url": "https://github.com/borovkov-d/buildwindow-mcp",
-  "install": "npx -y buildwindow-mcp"
+  "install": "# git clone --depth 1 https://github.com/borovkov-d/buildwindow-mcp\n# See source for mcpServers config block"
 }

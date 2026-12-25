@@ -3,5 +3,5 @@
   "description": "MCP server that connects AI assistants to the Conexa business management system, enabling CRUD operations on sales, customers, plans, contracts, charges, and more via 83 tools.",
   "source_repo": "Expert-Integrado/conexa-mcp",
   "source_url": "https://github.com/Expert-Integrado/conexa-mcp",
-  "install": "npx -y conexa-mcp"
+  "install": "# git clone --depth 1 https://github.com/Expert-Integrado/conexa-mcp\n# See source for mcpServers config block"
 }

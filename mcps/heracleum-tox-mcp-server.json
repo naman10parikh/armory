@@ -3,5 +3,5 @@
   "description": "Reproduces the in-silico toxicological profile of Heracleum sosnowskyi metabolites from Rassabina & Fedorov (2025) using open-source models for LD50 prediction, toxicity classification, chemical space clustering, and synthesis cost estimation.",
   "source_repo": "chemagents/heracleum-tox-mcp-server",
   "source_url": "https://github.com/chemagents/heracleum-tox-mcp-server",
-  "install": "npx -y heracleum-tox-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/chemagents/heracleum-tox-mcp-server\n# See source for mcpServers config block"
 }

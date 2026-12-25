@@ -3,5 +3,5 @@
   "description": "DeFi data and analytics platform providing token security, yield recommendations, DEX quotes, and wallet analysis via x402 micropayments.",
   "source_repo": "hyperd-ai/hyperd-mcp",
   "source_url": "https://github.com/hyperd-ai/hyperd-mcp",
-  "install": "npx -y hyperd-mcp"
+  "install": "# git clone --depth 1 https://github.com/hyperd-ai/hyperd-mcp\n# See source for mcpServers config block"
 }

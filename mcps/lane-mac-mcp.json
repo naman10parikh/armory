@@ -3,5 +3,5 @@
   "description": "A read-only iMessage MCP server for macOS that lets you list conversations, read chats, and search message history through Claude or a CLI. It is auditable, dependency-light, and deliberately has no send capability.",
   "source_repo": "lanemiles/lane-mac-mcp",
   "source_url": "https://github.com/lanemiles/lane-mac-mcp",
-  "install": "npx -y lane-mac-mcp"
+  "install": "# git clone --depth 1 https://github.com/lanemiles/lane-mac-mcp\n# See source for mcpServers config block"
 }

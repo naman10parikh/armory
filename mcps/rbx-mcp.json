@@ -3,5 +3,5 @@
   "description": "An MCP server that bridges any MCP-capable AI host to Roblox Studio. The AI executes Lua live in Studio, reads output/errors, and iterates.",
   "source_repo": "lolofuk123/rbx-mcp",
   "source_url": "https://github.com/lolofuk123/rbx-mcp",
-  "install": "npx -y rbx-mcp"
+  "install": "# git clone --depth 1 https://github.com/lolofuk123/rbx-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables local LLMs to search the web and fetch clean content from URLs without API keys, using SearxNG and Mozilla Readability.",
   "source_repo": "manooll/webfetch-mcp",
   "source_url": "https://github.com/manooll/webfetch-mcp",
-  "install": "npx -y webfetch-mcp"
+  "install": "# git clone --depth 1 https://github.com/manooll/webfetch-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables real-time web research, information gathering, and report generation with tools for conducting deep research, quick searches, and comprehensive source tracking.",
   "source_repo": "assafelovic/gptr-mcp",
   "source_url": "https://github.com/assafelovic/gptr-mcp",
-  "install": "npx -y gptr-mcp"
+  "install": "# git clone --depth 1 https://github.com/assafelovic/gptr-mcp\n# See source for mcpServers config block"
 }

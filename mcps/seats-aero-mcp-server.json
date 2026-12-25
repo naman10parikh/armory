@@ -3,5 +3,5 @@
   "description": "Enables natural language interaction with the seats.aero API for searching flight availability, routes, and bulk availability using your seats.aero Pro API key.",
   "source_repo": "gavgrego/seats.aero-mcp-server",
   "source_url": "https://github.com/gavgrego/seats.aero-mcp-server",
-  "install": "npx -y seats.aero-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/gavgrego/seats.aero-mcp-server\n# See source for mcpServers config block"
 }

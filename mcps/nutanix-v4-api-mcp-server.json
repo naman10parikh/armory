@@ -3,5 +3,5 @@
   "description": "Expose Nutanix V4 APIs as tools callable by AI assistants — Claude, Cursor, and any MCP-compatible client.",
   "source_repo": "nutanix/ntnx-api-mcp-server",
   "source_url": "https://github.com/nutanix/ntnx-api-mcp-server",
-  "install": "npx -y ntnx-api-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nutanix/ntnx-api-mcp-server\n# See source for mcpServers config block"
 }

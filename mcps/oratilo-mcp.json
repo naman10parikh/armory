@@ -3,5 +3,5 @@
   "description": "Enables agents to check and retrieve concept-structured YouTube video summaries from the oratilo library via lookup and full-text search tools, avoiding redundant summarization work.",
   "source_repo": "oratilo/oratilo-mcp",
   "source_url": "https://github.com/oratilo/oratilo-mcp",
-  "install": "npx -y oratilo-mcp"
+  "install": "# git clone --depth 1 https://github.com/oratilo/oratilo-mcp\n# See source for mcpServers config block"
 }

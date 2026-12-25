@@ -3,5 +3,5 @@
   "description": "MCP server to consult official DETRAN Ceará negative debt certificates by vehicle plate, read-only, paid per use.",
   "source_repo": "mcp-dir/detran_ce_certidao_debitos-mcp",
   "source_url": "https://github.com/mcp-dir/detran_ce_certidao_debitos-mcp",
-  "install": "npx -y detran_ce_certidao_debitos-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/detran_ce_certidao_debitos-mcp\n# See source for mcpServers config block"
 }

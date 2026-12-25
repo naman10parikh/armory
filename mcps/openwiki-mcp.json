@@ -3,5 +3,5 @@
   "description": "Enables MCP hosts to generate and update repository wikis using OpenWiki's documentation generation tools.",
   "source_repo": "Blanceone/openwiki-mcp",
   "source_url": "https://github.com/Blanceone/openwiki-mcp",
-  "install": "npx -y openwiki-mcp"
+  "install": "# git clone --depth 1 https://github.com/Blanceone/openwiki-mcp\n# See source for mcpServers config block"
 }

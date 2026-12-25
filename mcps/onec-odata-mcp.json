@@ -3,5 +3,5 @@
   "description": "Bridges AI agents to 1C:Enterprise via OData, enabling natural language queries of business entities like counterparties and invoices with read-only access.",
   "source_repo": "pyrfor/onec-odata-mcp",
   "source_url": "https://github.com/pyrfor/onec-odata-mcp",
-  "install": "npx -y onec-odata-mcp"
+  "install": "# git clone --depth 1 https://github.com/pyrfor/onec-odata-mcp\n# See source for mcpServers config block"
 }

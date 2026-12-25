@@ -3,5 +3,5 @@
   "description": "Enables deep web research and report generation through an MCP interface, providing tools for comprehensive research, quick search, and source management.",
   "source_repo": "deepresearch329-debug/gptr-mcp",
   "source_url": "https://github.com/deepresearch329-debug/gptr-mcp",
-  "install": "npx -y gptr-mcp"
+  "install": "# git clone --depth 1 https://github.com/deepresearch329-debug/gptr-mcp\n# See source for mcpServers config block"
 }

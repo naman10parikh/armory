@@ -3,5 +3,5 @@
   "description": "Enterprise-grade Jenkins CI/CD integration with multi-tier caching, pipeline monitoring, artifact management, and batch operations. Features 21 MCP tools for job management, build status tracking, and queue management with CSRF protection and 2FA support.",
   "source_repo": "avisangle/jenkins-mcp-server",
   "source_url": "https://github.com/avisangle/jenkins-mcp-server",
-  "install": "npx -y jenkins-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/avisangle/jenkins-mcp-server\n# See source for mcpServers config block"
 }

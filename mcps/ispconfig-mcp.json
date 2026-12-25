@@ -3,5 +3,5 @@
   "description": "MCP server for managing ISPConfig 3 hosting platform - enables DNS, mail, websites, databases, FTP, cron jobs, and client management through AI assistants. Supports server migration with export/import of configurations.",
   "source_repo": "DayZAnder/ispconfig-mcp",
   "source_url": "https://github.com/DayZAnder/ispconfig-mcp",
-  "install": "npx -y ispconfig-mcp"
+  "install": "# git clone --depth 1 https://github.com/DayZAnder/ispconfig-mcp\n# See source for mcpServers config block"
 }

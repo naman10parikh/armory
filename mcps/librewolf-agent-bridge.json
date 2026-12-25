@@ -3,5 +3,5 @@
   "description": "Local-first browser automation for LibreWolf, enabling controlled profile browsing with status, navigation, screenshots, console/network inspection, and more through MCP.",
   "source_repo": "Hokondrak/librewolf-mcp",
   "source_url": "https://github.com/Hokondrak/librewolf-mcp",
-  "install": "npx -y librewolf-mcp"
+  "install": "# git clone --depth 1 https://github.com/Hokondrak/librewolf-mcp\n# See source for mcpServers config block"
 }

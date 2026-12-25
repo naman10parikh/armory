@@ -3,5 +3,5 @@
   "description": "A task management system for LLM-based agents that stores all tasks in a single tree, available immediately after the server starts.",
   "source_repo": "feodal01/task-tracker-mcp",
   "source_url": "https://github.com/feodal01/task-tracker-mcp",
-  "install": "npx -y task-tracker-mcp"
+  "install": "# git clone --depth 1 https://github.com/feodal01/task-tracker-mcp\n# See source for mcpServers config block"
 }

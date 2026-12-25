@@ -3,5 +3,5 @@
   "description": "Integrates with Baidu Search to enable web searches, result retrieval, and information extraction from China's largest search engine, providing access to Chinese language content and resources behind the Great Firewall.",
   "source_repo": "appleinmusic/baidu-search-mcp",
   "source_url": "https://github.com/appleinmusic/baidu-search-mcp",
-  "install": "npx -y baidu-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/appleinmusic/baidu-search-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides live Helldivers 2 galactic war data including war status, major orders, planet details, dispatches, Steam news, and DSS status to LLMs.",
   "source_repo": "xerno42/helldivers2-mcp",
   "source_url": "https://github.com/xerno42/helldivers2-mcp",
-  "install": "npx -y helldivers2-mcp"
+  "install": "# git clone --depth 1 https://github.com/xerno42/helldivers2-mcp\n# See source for mcpServers config block"
 }

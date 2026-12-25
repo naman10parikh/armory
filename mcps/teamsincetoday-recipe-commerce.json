@@ -3,5 +3,5 @@
   "description": "Extracts recipes, ingredients, and affiliate product links from food content.",
   "source_repo": "teamsincetoday/recipe-commerce-mcp",
   "source_url": "https://github.com/teamsincetoday/recipe-commerce-mcp",
-  "install": "npx -y recipe-commerce-mcp"
+  "install": "# git clone --depth 1 https://github.com/teamsincetoday/recipe-commerce-mcp\n# See source for mcpServers config block"
 }

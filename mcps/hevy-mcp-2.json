@@ -3,5 +3,5 @@
   "description": "Exposes the Hevy workout API to Claude, enabling users to manage workouts, routines, exercise templates, body measurements, and user info via natural language.",
   "source_repo": "isaacfink/hevy-mcp",
   "source_url": "https://github.com/isaacfink/hevy-mcp",
-  "install": "npx -y hevy-mcp"
+  "install": "# git clone --depth 1 https://github.com/isaacfink/hevy-mcp\n# See source for mcpServers config block"
 }

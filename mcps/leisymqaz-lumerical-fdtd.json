@@ -3,5 +3,5 @@
   "description": "Bridges Ansys Lumerical FDTD photonic simulation software with MCP clients for AI-assisted photonic design.",
   "source_repo": "leisymqaz/lumerical-fdtd-mcp",
   "source_url": "https://github.com/leisymqaz/lumerical-fdtd-mcp",
-  "install": "npx -y lumerical-fdtd-mcp"
+  "install": "# git clone --depth 1 https://github.com/leisymqaz/lumerical-fdtd-mcp\n# See source for mcpServers config block"
 }

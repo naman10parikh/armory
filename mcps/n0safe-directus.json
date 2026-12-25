@@ -3,5 +3,5 @@
   "description": "Integrates with Directus CMS to enable CRUD operations on collections through the REST API, allowing seamless interaction with structured data in a headless content management system.",
   "source_repo": "n0safe/directus-mcp",
   "source_url": "https://github.com/n0safe/directus-mcp",
-  "install": "npx -y directus-mcp"
+  "install": "# git clone --depth 1 https://github.com/n0safe/directus-mcp\n# See source for mcpServers config block"
 }

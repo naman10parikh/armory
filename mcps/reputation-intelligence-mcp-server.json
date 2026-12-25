@@ -3,5 +3,5 @@
   "description": "Analyzes and compares product reputation using data from Reddit, Hacker News, and YouTube, providing sentiment and dimensional scores.",
   "source_repo": "andichen0420/reputation-mcp-server",
   "source_url": "https://github.com/andichen0420/reputation-mcp-server",
-  "install": "npx -y reputation-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/andichen0420/reputation-mcp-server\n# See source for mcpServers config block"
 }

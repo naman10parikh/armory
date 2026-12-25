@@ -3,5 +3,5 @@
   "description": "Append-only log server for persisting and querying timestamped JSON entries from agents.",
   "source_repo": "bobbyhouse/append-log-mcp",
   "source_url": "https://github.com/bobbyhouse/append-log-mcp",
-  "install": "npx -y append-log-mcp"
+  "install": "# git clone --depth 1 https://github.com/bobbyhouse/append-log-mcp\n# See source for mcpServers config block"
 }

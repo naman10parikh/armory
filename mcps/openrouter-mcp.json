@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to consult other AI models via OpenRouter for help with coding tasks.",
   "source_repo": "minovap/openrouter-mcp",
   "source_url": "https://github.com/minovap/openrouter-mcp",
-  "install": "npx -y openrouter-mcp"
+  "install": "# git clone --depth 1 https://github.com/minovap/openrouter-mcp\n# See source for mcpServers config block"
 }

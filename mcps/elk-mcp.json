@@ -3,5 +3,5 @@
   "description": "A graph layout server that computes node coordinates and edge paths from structure using elkjs, enabling agents to offload layout calculations without rendering.",
   "source_repo": "cocrates/elk-mcp",
   "source_url": "https://github.com/cocrates/elk-mcp",
-  "install": "npx -y elk-mcp"
+  "install": "# git clone --depth 1 https://github.com/cocrates/elk-mcp\n# See source for mcpServers config block"
 }

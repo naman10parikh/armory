@@ -3,5 +3,5 @@
   "description": "Privacy-first website analytics platform with tools for traffic analytics, SEO insights, goal tracking, and agent-deployable dashboards.",
   "source_repo": "",
   "source_url": "https://go.ezstats.io/mcp/sse",
-  "install": "# git clone --depth 1 https://go.ezstats.io/mcp/sse\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://go.ezstats.io/mcp/sse"
 }

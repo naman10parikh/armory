@@ -3,5 +3,5 @@
   "description": "Semantic code search for AI coding assistants.",
   "source_repo": "ibazylchuk/paparats-mcp",
   "source_url": "https://github.com/ibazylchuk/paparats-mcp/tree/HEAD/packages/server",
-  "install": "npx -y paparats-mcp"
+  "install": "# git clone --depth 1 https://github.com/ibazylchuk/paparats-mcp\n# See source for mcpServers config block"
 }

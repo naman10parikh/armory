@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with access to PurelyMail's email management API, enabling user, domain, routing, and billing management through natural language.",
   "source_repo": "gui-wf/purelymail-mcp-server",
   "source_url": "https://github.com/gui-wf/purelymail-mcp-server",
-  "install": "npx -y purelymail-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/gui-wf/purelymail-mcp-server\n# See source for mcpServers config block"
 }

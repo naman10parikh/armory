@@ -3,5 +3,5 @@
   "description": "Enables searching any MyST Markdown or Jupyter Book documentation site that publishes a search index, without crawling or embeddings.",
   "source_repo": "eresearchqut/myst-mcp",
   "source_url": "https://github.com/eresearchqut/myst-mcp",
-  "install": "npx -y myst-mcp"
+  "install": "# git clone --depth 1 https://github.com/eresearchqut/myst-mcp\n# See source for mcpServers config block"
 }

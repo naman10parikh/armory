@@ -3,5 +3,5 @@
   "description": "Verifies claims with verdicts (supported/disputed/unverifiable), confidence scores, and cited sources by cross-referencing FoundryNet Data Network and web search.",
   "source_repo": "FoundryNet/fact-check-mcp",
   "source_url": "https://github.com/FoundryNet/fact-check-mcp",
-  "install": "npx -y fact-check-mcp"
+  "install": "# git clone --depth 1 https://github.com/FoundryNet/fact-check-mcp\n# See source for mcpServers config block"
 }

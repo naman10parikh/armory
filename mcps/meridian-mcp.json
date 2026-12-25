@@ -3,5 +3,5 @@
   "description": "A timezone-aware MCP server that converts times, looks up current local times, and finds overlapping working-hour slots for distributed teams.",
   "source_repo": "marcusicaro/meridian-mcp",
   "source_url": "https://github.com/marcusicaro/meridian-mcp",
-  "install": "npx -y meridian-mcp"
+  "install": "# git clone --depth 1 https://github.com/marcusicaro/meridian-mcp\n# See source for mcpServers config block"
 }

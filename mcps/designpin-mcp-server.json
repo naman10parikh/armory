@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to push HTML prototypes to DesignPin for team review and retrieve reviewer feedback.",
   "source_repo": "opjhabuilds/designpin-mcp-server",
   "source_url": "https://github.com/opjhabuilds/designpin-mcp-server",
-  "install": "npx -y designpin-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/opjhabuilds/designpin-mcp-server\n# See source for mcpServers config block"
 }

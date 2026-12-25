@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "pixeltable/pixeltable-mcp-server",
   "source_url": "https://mcp.so/server/pixeltable-mcp-server/pixeltable",
-  "install": "npx -y pixeltable-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/pixeltable/pixeltable-mcp-server\n# See source for mcpServers config block"
 }

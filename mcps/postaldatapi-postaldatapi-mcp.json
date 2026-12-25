@@ -3,5 +3,5 @@
   "description": "Global postal code lookups, validation, and city search for 240+ countries with timezone, admin region, and elevation metadata. Sub-10ms responses at $0.000028/query with 1,000 free queries on signup.",
   "source_repo": "PostalDataPI/postaldatapi-mcp",
   "source_url": "https://github.com/PostalDataPI/postaldatapi-mcp",
-  "install": "npx -y postaldatapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/PostalDataPI/postaldatapi-mcp\n# See source for mcpServers config block"
 }

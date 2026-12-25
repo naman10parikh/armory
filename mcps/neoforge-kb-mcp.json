@@ -3,5 +3,5 @@
   "description": "MCP server that provides RAG-based access to Neoforge Mod API documentation, enabling LLMs to query the latest Neoforge modding knowledge.",
   "source_repo": "spudmashmedia/neoforge-kb-mcp",
   "source_url": "https://github.com/spudmashmedia/neoforge-kb-mcp",
-  "install": "npx -y neoforge-kb-mcp"
+  "install": "# git clone --depth 1 https://github.com/spudmashmedia/neoforge-kb-mcp\n# See source for mcpServers config block"
 }

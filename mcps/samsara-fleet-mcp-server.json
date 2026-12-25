@@ -3,5 +3,5 @@
   "description": "Exposes live Samsara fleet data via MCP tools for searching assets and retrieving GPS locations.",
   "source_repo": "ssu851009/samsara-mcp",
   "source_url": "https://github.com/ssu851009/samsara-mcp",
-  "install": "npx -y samsara-mcp"
+  "install": "# git clone --depth 1 https://github.com/ssu851009/samsara-mcp\n# See source for mcpServers config block"
 }

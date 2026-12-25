@@ -3,5 +3,5 @@
   "description": "Manage LemonSqueezy stores, products, subscriptions, and customers through 61 tools with built-in guardrails for safe agentic use.",
   "source_repo": "yawlabs/lemonsqueezy-mcp",
   "source_url": "https://github.com/yawlabs/lemonsqueezy-mcp",
-  "install": "npx -y lemonsqueezy-mcp"
+  "install": "# git clone --depth 1 https://github.com/yawlabs/lemonsqueezy-mcp\n# See source for mcpServers config block"
 }

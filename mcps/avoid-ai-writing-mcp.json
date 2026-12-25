@@ -3,5 +3,5 @@
   "description": "Provides local, deterministic scoring and detailed auditing of text for AI-writing patterns via two read-only tools, with no network calls or language models.",
   "source_repo": "conorbronsdon/avoid-ai-writing-mcp",
   "source_url": "https://github.com/conorbronsdon/avoid-ai-writing-mcp",
-  "install": "npx -y avoid-ai-writing-mcp"
+  "install": "# git clone --depth 1 https://github.com/conorbronsdon/avoid-ai-writing-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server that exposes a generate_image tool to generate images via Replicate models such as FLUX Schnell, accepting a prompt and aspect ratio and returning an image URL.",
   "source_repo": "itshideline-svg/replicate-mcp-server",
   "source_url": "https://github.com/itshideline-svg/replicate-mcp-server",
-  "install": "npx -y replicate-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/itshideline-svg/replicate-mcp-server\n# See source for mcpServers config block"
 }

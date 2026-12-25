@@ -3,5 +3,5 @@
   "description": "Integrates with Doubao (ByteDance's AI platform) to generate images from text prompts, create videos from descriptions, and check video generation status.",
   "source_repo": "156554395/doubao-image-video-mcp",
   "source_url": "https://github.com/156554395/doubao-image-video-mcp",
-  "install": "npx -y doubao-image-video-mcp"
+  "install": "# git clone --depth 1 https://github.com/156554395/doubao-image-video-mcp\n# See source for mcpServers config block"
 }

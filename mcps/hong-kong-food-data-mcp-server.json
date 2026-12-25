@@ -3,5 +3,5 @@
   "description": "Provides access to Hong Kong food data, including wholesale food prices, through a FastMCP interface.",
   "source_repo": "hkopenai/hk-food-mcp-server",
   "source_url": "https://github.com/hkopenai/hk-food-mcp-server",
-  "install": "npx -y hk-food-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/hkopenai/hk-food-mcp-server\n# See source for mcpServers config block"
 }

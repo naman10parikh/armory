@@ -3,5 +3,5 @@
   "description": "Email, phone, and address validation services for 240+ countries",
   "source_repo": "byteplant-dev/byteplant-mcp",
   "source_url": "https://github.com/byteplant-dev/byteplant-mcp",
-  "install": "npx -y byteplant-mcp"
+  "install": "# git clone --depth 1 https://github.com/byteplant-dev/byteplant-mcp\n# See source for mcpServers config block"
 }

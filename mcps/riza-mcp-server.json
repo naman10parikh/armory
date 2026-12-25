@@ -3,5 +3,5 @@
   "description": "Enables LLMs to securely execute code and manage reusable tools using Riza's isolated code interpreter API.",
   "source_repo": "ampcome-mcps/riza-mcp",
   "source_url": "https://github.com/ampcome-mcps/riza-mcp",
-  "install": "npx -y riza-mcp"
+  "install": "# git clone --depth 1 https://github.com/ampcome-mcps/riza-mcp\n# See source for mcpServers config block"
 }

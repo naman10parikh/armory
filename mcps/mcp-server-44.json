@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "pulipulichen/MCP-Server",
   "source_url": "https://mcp.so/server/MCP-Server/pulipulichen",
-  "install": "# git clone --depth 1 https://mcp.so/server/MCP-Server/pulipulichen\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/pulipulichen/MCP-Server\n# See source for mcpServers config block"
 }

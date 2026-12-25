@@ -3,5 +3,5 @@
   "description": "A stdio MCP server that bridges the camofox-browser anti-detection browser automation API as MCP tools, with built-in SSRF and prompt injection protections.",
   "source_repo": "tonjun/camofox-mcp",
   "source_url": "https://github.com/tonjun/camofox-mcp",
-  "install": "npx -y camofox-mcp"
+  "install": "# git clone --depth 1 https://github.com/tonjun/camofox-mcp\n# See source for mcpServers config block"
 }

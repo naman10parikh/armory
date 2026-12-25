@@ -3,5 +3,5 @@
   "description": "A small, authenticated remote MCP server that lets an AI app safely read and write one GitHub repository, built for a second-brain / Obsidian vault stored on GitHub.",
   "source_repo": "manuelblinkert/second-brain-github-mcp",
   "source_url": "https://github.com/manuelblinkert/second-brain-github-mcp",
-  "install": "npx -y second-brain-github-mcp"
+  "install": "# git clone --depth 1 https://github.com/manuelblinkert/second-brain-github-mcp\n# See source for mcpServers config block"
 }

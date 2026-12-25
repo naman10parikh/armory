@@ -3,5 +3,5 @@
   "description": "An advanced MCP server that provides an agentic interface to Google's Gemini 3.1 models via Vertex AI, combining real-time Google Search, URL analysis, and Python code execution to solve complex multi-step research and data tasks.",
   "source_repo": "cybaea/google-search-mcp",
   "source_url": "https://github.com/cybaea/google-search-mcp",
-  "install": "npx -y google-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/cybaea/google-search-mcp\n# See source for mcpServers config block"
 }

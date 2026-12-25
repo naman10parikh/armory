@@ -3,5 +3,5 @@
   "description": "This MCP server enables automated captcha solving for Cloudflare challenges and provides a comprehensive JSVMP offline replay pipeline for signature recovery and analysis.",
   "source_repo": "usernamexiaozhang/camoufox-versatile-mcp",
   "source_url": "https://github.com/usernamexiaozhang/camoufox-versatile-mcp",
-  "install": "npx -y camoufox-versatile-mcp"
+  "install": "# git clone --depth 1 https://github.com/usernamexiaozhang/camoufox-versatile-mcp\n# See source for mcpServers config block"
 }

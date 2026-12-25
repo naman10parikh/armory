@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "cohnen/googleAdsServer",
   "source_url": "https://mcp.so/server/googleAdsServer/cohnen",
-  "install": "# git clone --depth 1 https://mcp.so/server/googleAdsServer/cohnen\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/cohnen/googleAdsServer\n# See source for mcpServers config block"
 }

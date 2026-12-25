@@ -3,5 +3,5 @@
   "description": "Integrates with Railway's platform and CLI to enable deployment, service management, environment configuration, and infrastructure monitoring through conversational workflows.",
   "source_repo": "railwayapp/railway-mcp-server",
   "source_url": "https://github.com/railwayapp/railway-mcp-server",
-  "install": "npx -y railway-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/railwayapp/railway-mcp-server\n# See source for mcpServers config block"
 }

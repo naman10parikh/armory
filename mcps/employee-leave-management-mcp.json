@@ -3,5 +3,5 @@
   "description": "Enables managing employee leave records through natural language, including adding employees, listing employees, adding/deleting leave entries, and viewing leave history.",
   "source_repo": "svijayingle/employee-leave-management-mcp",
   "source_url": "https://github.com/svijayingle/employee-leave-management-mcp",
-  "install": "npx -y employee-leave-management-mcp"
+  "install": "# git clone --depth 1 https://github.com/svijayingle/employee-leave-management-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that lets an AI agent read your portfolio, place paper trades, and check the leaderboard on your ChartObserver account.",
   "source_repo": "bbusche/chartobserver-mcp",
   "source_url": "https://github.com/bbusche/chartobserver-mcp",
-  "install": "npx -y chartobserver-mcp"
+  "install": "# git clone --depth 1 https://github.com/bbusche/chartobserver-mcp\n# See source for mcpServers config block"
 }

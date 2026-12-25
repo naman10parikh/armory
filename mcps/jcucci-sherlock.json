@@ -3,5 +3,5 @@
   "description": ".NET assembly introspection and reflection analysis",
   "source_repo": "jcucci/dotnet-sherlock-mcp",
   "source_url": "https://github.com/jcucci/dotnet-sherlock-mcp",
-  "install": "npx -y dotnet-sherlock-mcp"
+  "install": "# git clone --depth 1 https://github.com/jcucci/dotnet-sherlock-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Shumi is a mechanical trading intelligence platform designed for the crypto market. It combines market trends, funding data, user sentiment, and contract resolution into a single research workflow.",
   "source_repo": "mayrsascha/shumi-mcp",
   "source_url": "https://github.com/mayrsascha/shumi-mcp",
-  "install": "npx -y shumi-mcp"
+  "install": "# git clone --depth 1 https://github.com/mayrsascha/shumi-mcp\n# See source for mcpServers config block"
 }

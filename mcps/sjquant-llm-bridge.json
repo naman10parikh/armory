@@ -3,5 +3,5 @@
   "description": "Provides a unified interface to multiple large language model providers (OpenAI, Anthropic, Google, DeepSeek) through a containerized server with customizable parameters for seamless model switching within applications.",
   "source_repo": "sjquant/llm-bridge-mcp",
   "source_url": "https://github.com/sjquant/llm-bridge-mcp",
-  "install": "npx -y llm-bridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/sjquant/llm-bridge-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Model Context Protocol server exposing the bankstatementparser library as first-class agent tools for reading bank statements.",
   "source_repo": "sebastienrousseau/bankstatementparser-mcp",
   "source_url": "https://github.com/sebastienrousseau/bankstatementparser-mcp",
-  "install": "npx -y bankstatementparser-mcp"
+  "install": "# git clone --depth 1 https://github.com/sebastienrousseau/bankstatementparser-mcp\n# See source for mcpServers config block"
 }

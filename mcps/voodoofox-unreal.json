@@ -3,5 +3,5 @@
   "description": "Controls Unreal Engine from AI assistants via a Python FastMCP server and C++ Unreal plugin with 100+ tools across 11 categories.",
   "source_repo": "voodoofox/unreal-mcp",
   "source_url": "https://github.com/voodoofox/unreal-mcp",
-  "install": "npx -y unreal-mcp"
+  "install": "# git clone --depth 1 https://github.com/voodoofox/unreal-mcp\n# See source for mcpServers config block"
 }

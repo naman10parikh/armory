@@ -3,5 +3,5 @@
   "description": "A local MCP server that gives AI coding assistants retrieval access to your personal knowledge base of books, standards, and docs, grounding their answers in sources you trust.",
   "source_repo": "michaelalber/grounded-code-mcp",
   "source_url": "https://github.com/michaelalber/grounded-code-mcp",
-  "install": "npx -y grounded-code-mcp"
+  "install": "# git clone --depth 1 https://github.com/michaelalber/grounded-code-mcp\n# See source for mcpServers config block"
 }

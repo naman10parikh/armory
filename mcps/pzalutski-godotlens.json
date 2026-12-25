@@ -3,5 +3,5 @@
   "description": "15 semantic GDScript analysis tools via Godot's built-in LSP for navigation and references.",
   "source_repo": "pzalutski-pixel/godotlens-mcp",
   "source_url": "https://github.com/pzalutski-pixel/godotlens-mcp",
-  "install": "npx -y godotlens-mcp"
+  "install": "# git clone --depth 1 https://github.com/pzalutski-pixel/godotlens-mcp\n# See source for mcpServers config block"
 }

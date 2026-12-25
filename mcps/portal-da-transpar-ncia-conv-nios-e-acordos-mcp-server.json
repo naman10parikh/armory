@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for querying official Brazilian government data on agreements (convênios) from Portal da Transparência, with pay-per-use pricing and no platform credentials required.",
   "source_repo": "mcp-dir/portal_transparencia_convenios-mcp",
   "source_url": "https://github.com/mcp-dir/portal_transparencia_convenios-mcp",
-  "install": "npx -y portal_transparencia_convenios-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/portal_transparencia_convenios-mcp\n# See source for mcpServers config block"
 }

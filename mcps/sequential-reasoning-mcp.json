@@ -3,5 +3,5 @@
   "description": "Enables MCP clients to offload sub-problems to fresh, isolated contexts via sampling, offering plan, think_aside, and run_plan tools for sequential reasoning without cluttering the main conversation with verbose intermediate steps.",
   "source_repo": "devLlama/sequential-reasoning-mcp",
   "source_url": "https://github.com/devLlama/sequential-reasoning-mcp",
-  "install": "npx -y sequential-reasoning-mcp"
+  "install": "# git clone --depth 1 https://github.com/devLlama/sequential-reasoning-mcp\n# See source for mcpServers config block"
 }

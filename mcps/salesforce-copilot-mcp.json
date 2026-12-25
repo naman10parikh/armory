@@ -3,5 +3,5 @@
   "description": "Enables Microsoft 365 Copilot to interact with Salesforce through REST APIs, supporting queries, object descriptions, pipeline summaries, and anomaly detection.",
   "source_repo": "AethereusRiyaAgrawal/salesforce-copilot-mcp",
   "source_url": "https://github.com/AethereusRiyaAgrawal/salesforce-copilot-mcp",
-  "install": "npx -y salesforce-copilot-mcp"
+  "install": "# git clone --depth 1 https://github.com/AethereusRiyaAgrawal/salesforce-copilot-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Search, analyze, and trade Kalshi prediction markets with portfolio tracking and order management.",
   "source_repo": "yakub268/kalshi-mcp",
   "source_url": "https://github.com/yakub268/kalshi-mcp",
-  "install": "npx -y kalshi-mcp"
+  "install": "# git clone --depth 1 https://github.com/yakub268/kalshi-mcp\n# See source for mcpServers config block"
 }

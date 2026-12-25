@@ -3,5 +3,5 @@
   "description": "Provides structured access to Claude Code agent log files, allowing agents to query assistant lines and tool calls without reading raw JSONL data.",
   "source_repo": "chrisliebaer/claude-subagent-mcp",
   "source_url": "https://github.com/chrisliebaer/claude-subagent-mcp",
-  "install": "npx -y claude-subagent-mcp"
+  "install": "# git clone --depth 1 https://github.com/chrisliebaer/claude-subagent-mcp\n# See source for mcpServers config block"
 }

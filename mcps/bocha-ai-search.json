@@ -3,5 +3,5 @@
   "description": "Enables web search on Chinese internet content using Bocha AI, returning results as Markdown or JSON with configurable freshness and summary options.",
   "source_repo": "yoko19191/bocha-ai-mcp-server",
   "source_url": "https://github.com/yoko19191/bocha-ai-mcp-server",
-  "install": "npx -y bocha-ai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yoko19191/bocha-ai-mcp-server\n# See source for mcpServers config block"
 }

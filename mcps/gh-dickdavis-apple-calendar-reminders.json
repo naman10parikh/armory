@@ -3,5 +3,5 @@
   "description": "Read Apple Calendar events and Reminders on macOS via EventKit.",
   "source_repo": "dickdavis/apple-bridge-mcp",
   "source_url": "https://github.com/dickdavis/apple-bridge-mcp",
-  "install": "npx -y apple-bridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/dickdavis/apple-bridge-mcp\n# See source for mcpServers config block"
 }

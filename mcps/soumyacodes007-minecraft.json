@@ -3,5 +3,5 @@
   "description": "Controls Minecraft bots via 30+ MCP tools for movement, building, inventory, crafting, and schematic-based construction.",
   "source_repo": "soumyacodes007/minecraft-mcp",
   "source_url": "https://github.com/soumyacodes007/minecraft-mcp",
-  "install": "npx -y minecraft-mcp"
+  "install": "# git clone --depth 1 https://github.com/soumyacodes007/minecraft-mcp\n# See source for mcpServers config block"
 }

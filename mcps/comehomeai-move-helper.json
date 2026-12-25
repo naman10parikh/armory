@@ -3,5 +3,5 @@
   "description": "Estimates move size, inventory, and quotes for house or office relocations.",
   "source_repo": "",
   "source_url": "https://mcp.prd.comehome.ai/mcp",
-  "install": "# git clone --depth 1 https://mcp.prd.comehome.ai/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://mcp.prd.comehome.ai/mcp"
 }

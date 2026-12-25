@@ -3,5 +3,5 @@
   "description": "Enables users to query vehicle debts from the official SEFAZ RS system, offering a single read-only tool to fetch debt information for vehicles registered in Rio Grande do Sul.",
   "source_repo": "mcp-dir/sefaz_rs_debitos-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_rs_debitos-mcp",
-  "install": "npx -y sefaz_rs_debitos-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_rs_debitos-mcp\n# See source for mcpServers config block"
 }

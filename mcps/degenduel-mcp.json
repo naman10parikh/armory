@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "BranchManager69/degenduel-mcp",
   "source_url": "https://mcp.so/server/degenduel-mcp/BranchManager69",
-  "install": "npx -y degenduel-mcp"
+  "install": "# git clone --depth 1 https://github.com/BranchManager69/degenduel-mcp\n# See source for mcpServers config block"
 }

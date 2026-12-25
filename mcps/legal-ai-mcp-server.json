@@ -3,5 +3,5 @@
   "description": "Provides AI-powered legal tools including contract review, drafting, legal research, document summarization, and compliance checks via OpenRouter.",
   "source_repo": "bharatlt727/legal-ai-mcp",
   "source_url": "https://github.com/bharatlt727/legal-ai-mcp",
-  "install": "npx -y legal-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/bharatlt727/legal-ai-mcp\n# See source for mcpServers config block"
 }

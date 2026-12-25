@@ -3,5 +3,5 @@
   "description": "Professional integration with Google's Gemini AI models featuring Google Search grounding and deep research capabilities",
   "source_repo": "houtini-ai/gemini-mcp",
   "source_url": "https://github.com/houtini-ai/gemini-mcp",
-  "install": "npx -y gemini-mcp"
+  "install": "# git clone --depth 1 https://github.com/houtini-ai/gemini-mcp\n# See source for mcpServers config block"
 }

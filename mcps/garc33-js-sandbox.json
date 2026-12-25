@@ -3,5 +3,5 @@
   "description": "Provides a secure JavaScript sandbox for executing code with configurable time and memory limits, enabling safe testing and evaluation of algorithms.",
   "source_repo": "garc33/js-sandbox-mcp-server",
   "source_url": "https://github.com/garc33/js-sandbox-mcp-server",
-  "install": "npx -y js-sandbox-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/garc33/js-sandbox-mcp-server\n# See source for mcpServers config block"
 }

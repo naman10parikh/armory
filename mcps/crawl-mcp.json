@@ -3,5 +3,5 @@
   "description": "MCP server for web crawling, searching, and AI-powered content extraction, supporting single-page, batch, and full-site crawling along with text, news, image, book, and video search.",
   "source_repo": "gqy20/crawl-mcp",
   "source_url": "https://github.com/gqy20/crawl-mcp",
-  "install": "npx -y crawl-mcp"
+  "install": "# git clone --depth 1 https://github.com/gqy20/crawl-mcp\n# See source for mcpServers config block"
 }

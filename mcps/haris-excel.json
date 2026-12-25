@@ -3,5 +3,5 @@
   "description": "Enables Excel file manipulation capabilities including workbook creation, data manipulation, formatting, charts, and pivot tables without requiring Microsoft Excel installation.",
   "source_repo": "fish0710/excel-mcp",
   "source_url": "https://github.com/fish0710/excel-mcp",
-  "install": "npx -y excel-mcp"
+  "install": "# git clone --depth 1 https://github.com/fish0710/excel-mcp\n# See source for mcpServers config block"
 }

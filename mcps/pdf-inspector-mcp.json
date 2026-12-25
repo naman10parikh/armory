@@ -3,5 +3,5 @@
   "description": "Enables AI agents to process and inspect PDFs by detecting document type, extracting text, and generating Markdown with layout information.",
   "source_repo": "jayluxferro/pdf-inspector-mcp",
   "source_url": "https://github.com/jayluxferro/pdf-inspector-mcp",
-  "install": "npx -y pdf-inspector-mcp"
+  "install": "# git clone --depth 1 https://github.com/jayluxferro/pdf-inspector-mcp\n# See source for mcpServers config block"
 }

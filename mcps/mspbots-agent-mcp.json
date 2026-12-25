@@ -3,5 +3,5 @@
   "description": "Exposes MSPbots Agent Platform connector inventory to MCP clients, listing connectors with installation and connection status. Supports per-request header authentication over Streamable HTTP/SSE.",
   "source_repo": "MSPbotsAI/mspbots-agent-mcp",
   "source_url": "https://github.com/MSPbotsAI/mspbots-agent-mcp",
-  "install": "npx -y mspbots-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/MSPbotsAI/mspbots-agent-mcp\n# See source for mcpServers config block"
 }

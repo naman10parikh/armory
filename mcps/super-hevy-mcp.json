@@ -3,5 +3,5 @@
   "description": "MCP server for the Hevy workout tracker that enables users to query training history, log workouts, and manage routines via natural language.",
   "source_repo": "stonelasley/hevy-mcp",
   "source_url": "https://github.com/stonelasley/hevy-mcp",
-  "install": "npx -y hevy-mcp"
+  "install": "# git clone --depth 1 https://github.com/stonelasley/hevy-mcp\n# See source for mcpServers config block"
 }

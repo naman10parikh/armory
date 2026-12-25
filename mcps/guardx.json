@@ -3,5 +3,5 @@
   "description": "A keyless, defensive code-security auditor that scans codebases for hardcoded secrets, audits dependencies for known CVEs, and checks passwords against breach data using k-anonymity.",
   "source_repo": "harshzagade/Guardx-mcp",
   "source_url": "https://github.com/harshzagade/Guardx-mcp",
-  "install": "npx -y Guardx-mcp"
+  "install": "# git clone --depth 1 https://github.com/harshzagade/Guardx-mcp\n# See source for mcpServers config block"
 }

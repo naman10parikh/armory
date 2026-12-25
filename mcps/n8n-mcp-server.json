@@ -3,5 +3,5 @@
   "description": "Allows AI clients to list, inspect, and manage n8n workflows.",
   "source_repo": "sAndreotti/n8n-MCP",
   "source_url": "https://github.com/sAndreotti/n8n-MCP",
-  "install": "npx -y n8n-MCP"
+  "install": "# git clone --depth 1 https://github.com/sAndreotti/n8n-MCP\n# See source for mcpServers config block"
 }

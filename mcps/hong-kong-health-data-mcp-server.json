@@ -3,5 +3,5 @@
   "description": "Enables querying of current A\\&E waiting times, specialist outpatient waiting times, and general outpatient clinic quotas in Hong Kong using natural language through MCP.",
   "source_repo": "hkopenai/hk-health-mcp-server",
   "source_url": "https://github.com/hkopenai/hk-health-mcp-server",
-  "install": "npx -y hk-health-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/hkopenai/hk-health-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP-based conversational HR agent that handles time tracking queries, policy lookups, adjustment approvals with human confirmation, and BigQuery analytics via natural language.",
   "source_repo": "cydgxbriel/hr-agent-mcp",
   "source_url": "https://github.com/cydgxbriel/hr-agent-mcp",
-  "install": "npx -y hr-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/cydgxbriel/hr-agent-mcp\n# See source for mcpServers config block"
 }

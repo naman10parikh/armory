@@ -3,5 +3,5 @@
   "description": "An MCP server that stages Angel vs Devil inner conflict debates with deterministic relationship, memory, and turn management, letting client LLMs perform the dialogue.",
   "source_repo": "rkny6/brain-fight-mcp",
   "source_url": "https://github.com/rkny6/brain-fight-mcp",
-  "install": "npx -y brain-fight-mcp"
+  "install": "# git clone --depth 1 https://github.com/rkny6/brain-fight-mcp\n# See source for mcpServers config block"
 }

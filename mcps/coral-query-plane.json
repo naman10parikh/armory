@@ -3,5 +3,5 @@
   "description": "Paid remote MCP endpoint for AI SDK data queries, offering structured JSON tools, token-based access, usage receipts, and audit-ready workflow evidence.",
   "source_repo": "clauxel/coral-query-plane-mcp",
   "source_url": "https://github.com/clauxel/coral-query-plane-mcp",
-  "install": "npx -y coral-query-plane-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/coral-query-plane-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "AI-powered scheduling assistant that checks calendars, finds mutual availability, and books meetings via natural language commands.",
   "source_repo": "ShaunakInamdar/claude-meet-mcp",
   "source_url": "https://github.com/ShaunakInamdar/claude-meet-mcp",
-  "install": "npx -y claude-meet-mcp"
+  "install": "# git clone --depth 1 https://github.com/ShaunakInamdar/claude-meet-mcp\n# See source for mcpServers config block"
 }

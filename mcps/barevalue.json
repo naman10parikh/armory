@@ -3,5 +3,5 @@
   "description": "Podcast order submission, status tracking, and webhook management via the Barevalue API.",
   "source_repo": "quietnotion/barevalue-mcp",
   "source_url": "https://github.com/quietnotion/barevalue-mcp",
-  "install": "npx -y barevalue-mcp"
+  "install": "# git clone --depth 1 https://github.com/quietnotion/barevalue-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Public read-only MCP server for FoxTrove Voice, enabling LLMs to query call logs, customer records, assistant stats, and analytics via secure OAuth.",
   "source_repo": "FoxTrove/foxtrove-voice-mcp",
   "source_url": "https://github.com/FoxTrove/foxtrove-voice-mcp",
-  "install": "npx -y foxtrove-voice-mcp"
+  "install": "# git clone --depth 1 https://github.com/FoxTrove/foxtrove-voice-mcp\n# See source for mcpServers config block"
 }

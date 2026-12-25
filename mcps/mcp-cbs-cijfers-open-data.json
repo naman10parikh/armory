@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "dstotijn/mcp-cbs-cijfers-open-data",
   "source_url": "https://mcp.so/server/mcp-cbs-cijfers-open-data/dstotijn",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-cbs-cijfers-open-data/dstotijn\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/dstotijn/mcp-cbs-cijfers-open-data\n# See source for mcpServers config block"
 }

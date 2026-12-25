@@ -3,5 +3,5 @@
   "description": "Affiliate program management for AI agents, enabling program browsing, tracked link generation, and conversion logging.",
   "source_repo": "sai4447/agentfuse-mcp",
   "source_url": "https://github.com/sai4447/agentfuse-mcp",
-  "install": "npx -y agentfuse-mcp"
+  "install": "# git clone --depth 1 https://github.com/sai4447/agentfuse-mcp\n# See source for mcpServers config block"
 }

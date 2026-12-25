@@ -3,5 +3,5 @@
   "description": "Synchronizes development context and long-term memory across devices using Git.",
   "source_repo": "1echa/context-sync-mcp",
   "source_url": "https://github.com/1echa/context-sync-mcp",
-  "install": "npx -y context-sync-mcp"
+  "install": "# git clone --depth 1 https://github.com/1echa/context-sync-mcp\n# See source for mcpServers config block"
 }

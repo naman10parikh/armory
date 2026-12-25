@@ -3,5 +3,5 @@
   "description": "OSCAL security compliance documentation authoring tools.",
   "source_repo": "oscal-compass/compliance-trestle-mcp",
   "source_url": "https://github.com/oscal-compass/compliance-trestle-mcp",
-  "install": "npx -y compliance-trestle-mcp"
+  "install": "# git clone --depth 1 https://github.com/oscal-compass/compliance-trestle-mcp\n# See source for mcpServers config block"
 }

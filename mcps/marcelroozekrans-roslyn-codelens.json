@@ -3,5 +3,5 @@
   "description": "Roslyn-based semantic code intelligence for .NET codebases with type hierarchy, call graph, and dependency injection analysis.",
   "source_repo": "marcelroozekrans/roslyn-codelens-mcp",
   "source_url": "https://github.com/marcelroozekrans/roslyn-codelens-mcp",
-  "install": "npx -y roslyn-codelens-mcp"
+  "install": "# git clone --depth 1 https://github.com/marcelroozekrans/roslyn-codelens-mcp\n# See source for mcpServers config block"
 }

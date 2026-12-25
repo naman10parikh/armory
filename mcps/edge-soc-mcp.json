@@ -3,5 +3,5 @@
   "description": "A Cloudflare Workers MCP server that puts a SOC analyst's enrichment, investigation, and detection-context workflow behind a single endpoint. It aggregates over 20 threat-intel sources into 18 MCP tools for IP, domain, URL, hash, and CVE lookups.",
   "source_repo": "ashwnn/edge-soc-mcp",
   "source_url": "https://github.com/ashwnn/edge-soc-mcp",
-  "install": "npx -y edge-soc-mcp"
+  "install": "# git clone --depth 1 https://github.com/ashwnn/edge-soc-mcp\n# See source for mcpServers config block"
 }

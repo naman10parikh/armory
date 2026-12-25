@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to understand and interact with OpenAPI specifications, providing deep insight into API structures for faster and more accurate API integration.",
   "source_repo": "DeanWard/janus-mcp",
   "source_url": "https://github.com/DeanWard/janus-mcp",
-  "install": "npx -y janus-mcp"
+  "install": "# git clone --depth 1 https://github.com/DeanWard/janus-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides a comprehensive interface to the Robinhood Crypto API for account management, market data retrieval, and trading operations via REST and WebSocket.",
   "source_repo": "rohitsingh-iitd/robinhood-mcp-server",
   "source_url": "https://github.com/rohitsingh-iitd/robinhood-mcp-server",
-  "install": "npx -y robinhood-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rohitsingh-iitd/robinhood-mcp-server\n# See source for mcpServers config block"
 }

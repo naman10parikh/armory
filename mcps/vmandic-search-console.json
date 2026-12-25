@@ -3,5 +3,5 @@
   "description": "Read-only access to Google Search Console analytics and URL inspection tools.",
   "source_repo": "vmandic/searchconsole-mcp",
   "source_url": "https://github.com/vmandic/searchconsole-mcp",
-  "install": "npx -y searchconsole-mcp"
+  "install": "# git clone --depth 1 https://github.com/vmandic/searchconsole-mcp\n# See source for mcpServers config block"
 }

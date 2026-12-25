@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Shrau1711/Spotify-MCP-Server",
   "source_url": "https://mcp.so/server/Spotify-MCP-Server/Shrau1711",
-  "install": "npx -y Spotify-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Shrau1711/Spotify-MCP-Server\n# See source for mcpServers config block"
 }

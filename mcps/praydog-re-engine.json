@@ -3,5 +3,5 @@
   "description": "Provides live access to RE Engine game data for inspection, modification, and scripting of game objects and memory in real time.",
   "source_repo": "praydog/re-engine-mcp",
   "source_url": "https://github.com/praydog/re-engine-mcp",
-  "install": "npx -y re-engine-mcp"
+  "install": "# git clone --depth 1 https://github.com/praydog/re-engine-mcp\n# See source for mcpServers config block"
 }

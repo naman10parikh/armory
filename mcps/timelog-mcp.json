@@ -3,5 +3,5 @@
   "description": "A localhost server that enables Claude to administer a firm's TimeLog account via the TimeLog REST API, allowing natural language project management and resource planning.",
   "source_repo": "Ingholt-Consult/timelog-mcp",
   "source_url": "https://github.com/Ingholt-Consult/timelog-mcp",
-  "install": "npx -y timelog-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ingholt-Consult/timelog-mcp\n# See source for mcpServers config block"
 }

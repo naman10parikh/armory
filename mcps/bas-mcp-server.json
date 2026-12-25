@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with 1С:Enterprise and BAS ERP systems through REST and HTTP services, providing tools for searching catalogs, creating documents, and querying stock balances.",
   "source_repo": "qkiomat/bas-mcp",
   "source_url": "https://github.com/qkiomat/bas-mcp",
-  "install": "npx -y bas-mcp"
+  "install": "# git clone --depth 1 https://github.com/qkiomat/bas-mcp\n# See source for mcpServers config block"
 }

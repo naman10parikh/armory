@@ -3,5 +3,5 @@
   "description": "Enables generation of chemical structures, reactions, spectra, titration curves, 3D models, and more from natural language or SMILES, using RDKit for offline rendering and supporting formats like PNG, SVG, CDXML, and Anki decks.",
   "source_repo": "jurimaxam-dotcom/chemdraw-mcp",
   "source_url": "https://github.com/jurimaxam-dotcom/chemdraw-mcp",
-  "install": "npx -y chemdraw-mcp"
+  "install": "# git clone --depth 1 https://github.com/jurimaxam-dotcom/chemdraw-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables Claude to control WeChat MiniProgram development environments through HTTP requests for navigation, element interaction, and JavaScript evaluation.",
   "source_repo": "roy2an/minium-mcp-server",
   "source_url": "https://github.com/roy2an/minium-mcp-server",
-  "install": "npx -y minium-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/roy2an/minium-mcp-server\n# See source for mcpServers config block"
 }

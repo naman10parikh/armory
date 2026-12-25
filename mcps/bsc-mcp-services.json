@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "ArcReactor9/BSC_MCP_SERVICES",
   "source_url": "https://mcp.so/server/BSC_MCP_SERVICES/ArcReactor9",
-  "install": "# git clone --depth 1 https://mcp.so/server/BSC_MCP_SERVICES/ArcReactor9\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/ArcReactor9/BSC_MCP_SERVICES\n# See source for mcpServers config block"
 }

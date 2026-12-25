@@ -3,5 +3,5 @@
   "description": "Remote MCP server that exposes CreationLoop's canonical company information and allows submitting design-partner applications on behalf of a user.",
   "source_repo": "marino129/creationloop-mcp",
   "source_url": "https://github.com/marino129/creationloop-mcp",
-  "install": "npx -y creationloop-mcp"
+  "install": "# git clone --depth 1 https://github.com/marino129/creationloop-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Orchestrates LoRA, IC-LoRA, and full fine-tuning of the Lightricks LTX-2.3 video generation model from any MCP-compatible AI agent.",
   "source_repo": "hoodtronik/ltx-trainer-mcp",
   "source_url": "https://github.com/hoodtronik/ltx-trainer-mcp",
-  "install": "npx -y ltx-trainer-mcp"
+  "install": "# git clone --depth 1 https://github.com/hoodtronik/ltx-trainer-mcp\n# See source for mcpServers config block"
 }

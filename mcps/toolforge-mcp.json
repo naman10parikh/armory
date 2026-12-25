@@ -3,5 +3,5 @@
   "description": "A governed registry of reusable Python tools for AI agents, enabling search by intent, execution with JSON input, draft registration, and lifecycle management.",
   "source_repo": "ThisIsCKM-org/toolforge-mcp",
   "source_url": "https://github.com/ThisIsCKM-org/toolforge-mcp",
-  "install": "npx -y toolforge-mcp"
+  "install": "# git clone --depth 1 https://github.com/ThisIsCKM-org/toolforge-mcp\n# See source for mcpServers config block"
 }

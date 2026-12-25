@@ -3,5 +3,5 @@
   "description": "An MCP server for Brazilian company and public procurement data, enabling CNPJ lookup, company search, tender resolution, and more via paid USDC-based API calls.",
   "source_repo": "thomenz/brdata-mcp",
   "source_url": "https://github.com/thomenz/brdata-mcp",
-  "install": "npx -y brdata-mcp"
+  "install": "# git clone --depth 1 https://github.com/thomenz/brdata-mcp\n# See source for mcpServers config block"
 }

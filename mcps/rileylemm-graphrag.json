@@ -3,5 +3,5 @@
   "description": "Combines Neo4j graph database and Qdrant vector database for powerful document search with semantic relevance and structural context expansion through relationship following",
   "source_repo": "rileylemm/graphrag_mcp",
   "source_url": "https://github.com/rileylemm/graphrag_mcp",
-  "install": "npx -y graphrag_mcp"
+  "install": "# git clone --depth 1 https://github.com/rileylemm/graphrag_mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with Ratta Supernote e-ink tablets over Wi-Fi, allowing live screen capture, reading and rendering of handwriting notes, and file upload.",
   "source_repo": "ridget/supernote-mcp",
   "source_url": "https://github.com/ridget/supernote-mcp",
-  "install": "npx -y supernote-mcp"
+  "install": "# git clone --depth 1 https://github.com/ridget/supernote-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Statically analyze React and Next.js components to extract state, hooks, effects, API calls, and cross-file dependencies without running the app.",
   "source_repo": "philau2512/traceui-mcp",
   "source_url": "https://github.com/philau2512/traceui-mcp",
-  "install": "npx -y traceui-mcp"
+  "install": "# git clone --depth 1 https://github.com/philau2512/traceui-mcp\n# See source for mcpServers config block"
 }

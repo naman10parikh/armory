@@ -3,5 +3,5 @@
   "description": "Search 700+ DeFi vaults, compare risk scores, and analyze protocols across Morpho, Aave, Yearn, Beefy, and Spark.",
   "source_repo": "philidor-labs/philidor-mcp",
   "source_url": "https://github.com/philidor-labs/philidor-mcp",
-  "install": "npx -y philidor-mcp"
+  "install": "# git clone --depth 1 https://github.com/philidor-labs/philidor-mcp\n# See source for mcpServers config block"
 }

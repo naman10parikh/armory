@@ -3,5 +3,5 @@
   "description": "Facilitate seamless interaction between LLMs and the Heroku Platform.",
   "source_repo": "heroku/heroku-mcp-server",
   "source_url": "https://github.com/heroku/heroku-mcp-server",
-  "install": "npx -y heroku-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/heroku/heroku-mcp-server\n# See source for mcpServers config block"
 }

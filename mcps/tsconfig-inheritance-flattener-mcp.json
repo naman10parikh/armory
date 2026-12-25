@@ -3,5 +3,5 @@
   "description": "Resolves TypeScript config inheritance chains to reveal effective compiler options, resolves path aliases to physical files, and validates project references for AI agents.",
   "source_repo": "vola-trebla/tsconfig-inheritance-flattener-mcp",
   "source_url": "https://github.com/vola-trebla/tsconfig-inheritance-flattener-mcp",
-  "install": "npx -y tsconfig-inheritance-flattener-mcp"
+  "install": "# git clone --depth 1 https://github.com/vola-trebla/tsconfig-inheritance-flattener-mcp\n# See source for mcpServers config block"
 }

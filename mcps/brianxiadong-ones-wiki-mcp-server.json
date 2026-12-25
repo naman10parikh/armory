@@ -3,5 +3,5 @@
   "description": "/🏠 - A Spring AI MCP-based service for retrieving ONES Waiki content and converting it to AI-friendly text format.",
   "source_repo": "brianxiadong/ones-wiki-mcp-server",
   "source_url": "https://github.com/brianxiadong/ones-wiki-mcp-server",
-  "install": "npx -y ones-wiki-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/brianxiadong/ones-wiki-mcp-server\n# See source for mcpServers config block"
 }

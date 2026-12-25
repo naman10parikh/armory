@@ -3,5 +3,5 @@
   "description": "MCP server that enables AI agents to build and deploy Ethereum applications using Scaffold-ETH.",
   "source_repo": "austintgriffith/eth-mcp",
   "source_url": "https://github.com/austintgriffith/eth-mcp",
-  "install": "npx -y eth-mcp"
+  "install": "# git clone --depth 1 https://github.com/austintgriffith/eth-mcp\n# See source for mcpServers config block"
 }

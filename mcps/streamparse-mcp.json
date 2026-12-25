@@ -3,5 +3,5 @@
   "description": "MCP server that gives AI assistants the ability to parse partial, messy, or truncated JSON.",
   "source_repo": "MukundaKatta/streamparse-mcp",
   "source_url": "https://github.com/MukundaKatta/streamparse-mcp",
-  "install": "npx -y streamparse-mcp"
+  "install": "# git clone --depth 1 https://github.com/MukundaKatta/streamparse-mcp\n# See source for mcpServers config block"
 }

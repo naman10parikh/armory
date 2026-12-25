@@ -3,5 +3,5 @@
   "description": "A list of MCP servers so you can ask your client which servers you can use to improve your daily workflow.",
   "source_repo": "glenngillen/mcpmcp-server",
   "source_url": "https://github.com/glenngillen/mcpmcp-server",
-  "install": "npx -y mcpmcp-server"
+  "install": "# git clone --depth 1 https://github.com/glenngillen/mcpmcp-server\n# See source for mcpServers config block"
 }

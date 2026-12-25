@@ -3,5 +3,5 @@
   "description": "Integrates with Microsoft PowerPlatform/Dataverse to enable intelligent access to entity metadata, attributes, relationships, and records with support for OData queries and context-rich prompts for data modeling and exploration.",
   "source_repo": "michsob/powerplatform-mcp",
   "source_url": "https://github.com/michsob/powerplatform-mcp",
-  "install": "npx -y powerplatform-mcp"
+  "install": "# git clone --depth 1 https://github.com/michsob/powerplatform-mcp\n# See source for mcpServers config block"
 }

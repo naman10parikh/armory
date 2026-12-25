@@ -3,5 +3,5 @@
   "description": "Search, discover, and register AI agents in the public registry at agentlookup.dev.",
   "source_repo": "peureka/agentlookup-mcp",
   "source_url": "https://github.com/peureka/agentlookup-mcp",
-  "install": "npx -y agentlookup-mcp"
+  "install": "# git clone --depth 1 https://github.com/peureka/agentlookup-mcp\n# See source for mcpServers config block"
 }

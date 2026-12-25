@@ -3,5 +3,5 @@
   "description": "Token-budget-aware code indexing MCP server that retrieves relevant code by walking dependency graphs within specified token limits for 155 programming languages.",
   "source_repo": "doorman11991/budget-aware-mcp",
   "source_url": "https://github.com/doorman11991/budget-aware-mcp",
-  "install": "npx -y budget-aware-mcp"
+  "install": "# git clone --depth 1 https://github.com/doorman11991/budget-aware-mcp\n# See source for mcpServers config block"
 }

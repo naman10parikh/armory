@@ -3,5 +3,5 @@
   "description": "Provides comprehensive access to user management, wallet operations, and blockchain interactions through the Privy.io Web3 wallet infrastructure.",
   "source_repo": "incentivai-io/privy-mcp-server",
   "source_url": "https://github.com/incentivai-io/privy-mcp-server",
-  "install": "npx -y privy-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/incentivai-io/privy-mcp-server\n# See source for mcpServers config block"
 }

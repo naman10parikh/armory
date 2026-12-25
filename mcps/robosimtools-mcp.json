@@ -3,5 +3,5 @@
   "description": "Exposes 12 robotics/simulation tools from robosimtools.com as MCP tools, enabling AI agents to perform conversions (quaternion, URDF, MJCF), validation, and CAD imports locally.",
   "source_repo": "RahulRajelli/robosimtools-mcp",
   "source_url": "https://github.com/RahulRajelli/robosimtools-mcp",
-  "install": "npx -y robosimtools-mcp"
+  "install": "# git clone --depth 1 https://github.com/RahulRajelli/robosimtools-mcp\n# See source for mcpServers config block"
 }

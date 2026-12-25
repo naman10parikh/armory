@@ -3,5 +3,5 @@
   "description": "A custom MCP server that connects your investment portfolio to Poke via Plaid, enabling queries about portfolio value, holdings, and transactions.",
   "source_repo": "zayedu/poke-plaid-mcp",
   "source_url": "https://github.com/zayedu/poke-plaid-mcp",
-  "install": "npx -y poke-plaid-mcp"
+  "install": "# git clone --depth 1 https://github.com/zayedu/poke-plaid-mcp\n# See source for mcpServers config block"
 }

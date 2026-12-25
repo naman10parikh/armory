@@ -3,5 +3,5 @@
   "description": "Enables middleware management, information checking, backups, and node-level operations for the MegaCloud API.",
   "source_repo": "megaease/megacloud-mcp",
   "source_url": "https://github.com/megaease/megacloud-mcp",
-  "install": "npx -y megacloud-mcp"
+  "install": "# git clone --depth 1 https://github.com/megaease/megacloud-mcp\n# See source for mcpServers config block"
 }

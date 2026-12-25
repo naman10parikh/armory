@@ -3,5 +3,5 @@
   "description": "Enables querying Eurostat data using natural language, powered by DuckDB for optimized performance.",
   "source_repo": "dar4datascience/duckdb-eurostat-mcp",
   "source_url": "https://github.com/dar4datascience/duckdb-eurostat-mcp",
-  "install": "npx -y duckdb-eurostat-mcp"
+  "install": "# git clone --depth 1 https://github.com/dar4datascience/duckdb-eurostat-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides akai doctor diagnostics, manifest and artifact management, feature queries, and runtime inspection.",
   "source_repo": "aurekai/aurekai-mcp",
   "source_url": "https://github.com/aurekai/aurekai-mcp",
-  "install": "npx -y aurekai-mcp"
+  "install": "# git clone --depth 1 https://github.com/aurekai/aurekai-mcp\n# See source for mcpServers config block"
 }

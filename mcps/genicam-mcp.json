@@ -3,5 +3,5 @@
   "description": "Enumerates, connects, configures, and captures from industrial cameras via the GenICam GenTL standard, exposing the full feature tree without vendor SDK dependency.",
   "source_repo": "finnhyun12/genicam-mcp",
   "source_url": "https://github.com/finnhyun12/genicam-mcp",
-  "install": "npx -y genicam-mcp"
+  "install": "# git clone --depth 1 https://github.com/finnhyun12/genicam-mcp\n# See source for mcpServers config block"
 }

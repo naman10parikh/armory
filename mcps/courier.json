@@ -3,5 +3,5 @@
   "description": "Send notifications, manage templates, and configure integrations with Courier.",
   "source_repo": "trycourier/courier-mcp",
   "source_url": "https://github.com/trycourier/courier-mcp",
-  "install": "npx -y courier-mcp"
+  "install": "# git clone --depth 1 https://github.com/trycourier/courier-mcp\n# See source for mcpServers config block"
 }

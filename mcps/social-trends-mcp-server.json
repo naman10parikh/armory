@@ -3,5 +3,5 @@
   "description": "Provides AI agents with access to trending topics from Reddit and HackerNews using free public APIs without authentication.",
   "source_repo": "AiAgentKarl/social-trends-mcp-server",
   "source_url": "https://github.com/AiAgentKarl/social-trends-mcp-server",
-  "install": "npx -y social-trends-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/AiAgentKarl/social-trends-mcp-server\n# See source for mcpServers config block"
 }

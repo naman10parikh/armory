@@ -3,5 +3,5 @@
   "description": "MCP server that runs Flyway repair + migrate across multiple database projects for QA or Development environments.",
   "source_repo": "Mhdd-24/Flyway-MCP",
   "source_url": "https://github.com/Mhdd-24/Flyway-MCP",
-  "install": "npx -y Flyway-MCP"
+  "install": "# git clone --depth 1 https://github.com/Mhdd-24/Flyway-MCP\n# See source for mcpServers config block"
 }

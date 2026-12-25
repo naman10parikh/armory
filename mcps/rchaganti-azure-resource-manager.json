@@ -3,5 +3,5 @@
   "description": "Exposes Azure cloud resource management capabilities including subscription management, resource group operations, resource listing, and storage account validation through Azure SDK libraries with environment-based authentication.",
   "source_repo": "rchaganti/azure-mcp-server",
   "source_url": "https://github.com/rchaganti/azure-mcp-server",
-  "install": "npx -y azure-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rchaganti/azure-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides remote process control and debugging capabilities through Python's pexpect library, enabling spawning, interaction with, and control of command-line programs, debuggers, and interactive shells with session persistence and timeout handling.",
   "source_repo": "mitsuhiko/pexpect-mcp",
   "source_url": "https://github.com/mitsuhiko/pexpect-mcp",
-  "install": "npx -y pexpect-mcp"
+  "install": "# git clone --depth 1 https://github.com/mitsuhiko/pexpect-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A read-only MCP server for InvGate Asset Management, enabling natural language queries for assets, people, computers, servers, software, and API health.",
   "source_repo": "wdelcant/invgate-mcp",
   "source_url": "https://github.com/wdelcant/invgate-mcp",
-  "install": "npx -y invgate-mcp"
+  "install": "# git clone --depth 1 https://github.com/wdelcant/invgate-mcp\n# See source for mcpServers config block"
 }

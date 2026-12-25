@@ -3,5 +3,5 @@
   "description": "Provides AI-powered image and video analysis using Google Gemini and Vertex AI models through the Model Context Protocol.",
   "source_repo": "tan-yong-sheng/ai-vision-mcp",
   "source_url": "https://github.com/tan-yong-sheng/ai-vision-mcp",
-  "install": "npx -y ai-vision-mcp"
+  "install": "# git clone --depth 1 https://github.com/tan-yong-sheng/ai-vision-mcp\n# See source for mcpServers config block"
 }

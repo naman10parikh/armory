@@ -3,5 +3,5 @@
   "description": "The definitive MCP server for voidtools Everything - lightning-fast file search for AI agents.",
   "source_repo": "elis132/everything-mcp",
   "source_url": "https://github.com/elis132/everything-mcp",
-  "install": "npx -y everything-mcp"
+  "install": "# git clone --depth 1 https://github.com/elis132/everything-mcp\n# See source for mcpServers config block"
 }

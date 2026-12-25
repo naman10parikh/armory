@@ -3,5 +3,5 @@
   "description": "Generates videos using bytedance/seedance-2 models on Polza.ai, supporting text-to-video and image-to-video with polling for completion.",
   "source_repo": "ivanantigravity-lgtm/seedance-polza-mcp-server",
   "source_url": "https://github.com/ivanantigravity-lgtm/seedance-polza-mcp-server",
-  "install": "npx -y seedance-polza-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ivanantigravity-lgtm/seedance-polza-mcp-server\n# See source for mcpServers config block"
 }

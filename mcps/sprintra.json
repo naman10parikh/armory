@@ -3,5 +3,5 @@
   "description": "AI-native project management providing persistent memory for coding agents across sessions with 17 MCP tools.",
   "source_repo": "sprintra-io/sprintra-mcp",
   "source_url": "https://github.com/sprintra-io/sprintra-mcp",
-  "install": "npx -y sprintra-mcp"
+  "install": "# git clone --depth 1 https://github.com/sprintra-io/sprintra-mcp\n# See source for mcpServers config block"
 }

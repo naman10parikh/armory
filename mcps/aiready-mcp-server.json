@@ -3,5 +3,5 @@
   "description": "Provides AI-readiness assessment and improvement tools for AI agents, including code scanning, issue remediation, and contextual data via MCP.",
   "source_repo": "getaiready/aiready-mcp-server",
   "source_url": "https://github.com/getaiready/aiready-mcp-server",
-  "install": "npx -y aiready-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/getaiready/aiready-mcp-server\n# See source for mcpServers config block"
 }

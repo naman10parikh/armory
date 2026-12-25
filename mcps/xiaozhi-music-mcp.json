@@ -3,5 +3,5 @@
   "description": "Provides music search, playback control, volume adjustment, and playlist management for Xiaozhi AI speakers via MCP.",
   "source_repo": "bangjiong925-commits/xiaozhi-music-mcp",
   "source_url": "https://github.com/bangjiong925-commits/xiaozhi-music-mcp",
-  "install": "npx -y xiaozhi-music-mcp"
+  "install": "# git clone --depth 1 https://github.com/bangjiong925-commits/xiaozhi-music-mcp\n# See source for mcpServers config block"
 }

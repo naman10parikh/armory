@@ -3,5 +3,5 @@
   "description": "AI tools for generating synthetic test data, fake names, addresses, and mock content.",
   "source_repo": "csoai-org/faker-ai-mcp",
   "source_url": "https://github.com/csoai-org/faker-ai-mcp",
-  "install": "npx -y faker-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/faker-ai-mcp\n# See source for mcpServers config block"
 }

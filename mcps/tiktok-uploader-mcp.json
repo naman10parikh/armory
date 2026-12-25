@@ -3,5 +3,5 @@
   "description": "MCP server to prepare photo carousel uploads for TikTok by bundling images, caption, and manifest for easy manual upload via mobile app.",
   "source_repo": "leanhduy-iuh/tiktok-uploader-mcp",
   "source_url": "https://github.com/leanhduy-iuh/tiktok-uploader-mcp",
-  "install": "npx -y tiktok-uploader-mcp"
+  "install": "# git clone --depth 1 https://github.com/leanhduy-iuh/tiktok-uploader-mcp\n# See source for mcpServers config block"
 }

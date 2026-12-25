@@ -3,5 +3,5 @@
   "description": "Generates beautiful code snippet images with syntax highlighting and customizable themes for sharing on social media.",
   "source_repo": "suhaibkhan/code-snippet-image-mcp",
   "source_url": "https://github.com/suhaibkhan/code-snippet-image-mcp",
-  "install": "npx -y code-snippet-image-mcp"
+  "install": "# git clone --depth 1 https://github.com/suhaibkhan/code-snippet-image-mcp\n# See source for mcpServers config block"
 }

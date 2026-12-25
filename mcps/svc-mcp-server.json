@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to interact with IBM SVC storage systems, checking system status and executing arbitrary SVC CLI commands via SSH.",
   "source_repo": "cu0001/svc-mcp-server",
   "source_url": "https://github.com/cu0001/svc-mcp-server",
-  "install": "npx -y svc-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cu0001/svc-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Manage Datto BCDR appliances, agents, recovery points, and alerts via MCP.",
   "source_repo": "wyre-technology/datto-bcdr-mcp",
   "source_url": "https://github.com/wyre-technology/datto-bcdr-mcp",
-  "install": "npx -y datto-bcdr-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/datto-bcdr-mcp\n# See source for mcpServers config block"
 }

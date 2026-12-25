@@ -3,5 +3,5 @@
   "description": "A high-performance local and public webhook inspector for testing SSRF, APIs, and out-of-band interactions with Cloudflare Quick Tunnel, dynamic mocks, and callback polling for AI agents.",
   "source_repo": "elsba3ei/elsba3ei-webhook-mcp",
   "source_url": "https://github.com/elsba3ei/elsba3ei-webhook-mcp",
-  "install": "npx -y elsba3ei-webhook-mcp"
+  "install": "# git clone --depth 1 https://github.com/elsba3ei/elsba3ei-webhook-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A read-only MCP server for the Logitech Sync Cloud API, providing tools to inspect rooms, desks, devices, health, occupancy, coverage, environmental readings, and network information.",
   "source_repo": "bouchecousue/logitech-sync-mcp",
   "source_url": "https://github.com/bouchecousue/logitech-sync-mcp",
-  "install": "npx -y logitech-sync-mcp"
+  "install": "# git clone --depth 1 https://github.com/bouchecousue/logitech-sync-mcp\n# See source for mcpServers config block"
 }

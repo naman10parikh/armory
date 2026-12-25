@@ -3,5 +3,5 @@
   "description": "Exposes tools for weekly fitness summaries and acute:chronic workload ratio from Apple Watch data via Health Auto Export, plus a web dashboard for filtering and comparison.",
   "source_repo": "adelinepscr-collab/apple-forme-mcp",
   "source_url": "https://github.com/adelinepscr-collab/apple-forme-mcp",
-  "install": "npx -y apple-forme-mcp"
+  "install": "# git clone --depth 1 https://github.com/adelinepscr-collab/apple-forme-mcp\n# See source for mcpServers config block"
 }

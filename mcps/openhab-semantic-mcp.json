@@ -3,5 +3,5 @@
   "description": "Enables semantic control and monitoring of openHAB smart home items through natural language, supporting commands, queries, and time-based monitoring tasks.",
   "source_repo": "DrRSatzteil/openhab-semantic-mcp",
   "source_url": "https://github.com/DrRSatzteil/openhab-semantic-mcp",
-  "install": "npx -y openhab-semantic-mcp"
+  "install": "# git clone --depth 1 https://github.com/DrRSatzteil/openhab-semantic-mcp\n# See source for mcpServers config block"
 }

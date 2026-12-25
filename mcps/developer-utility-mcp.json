@@ -3,5 +3,5 @@
   "description": "Provides developer utilities like UUID generation, hashing, JSON formatting, environment information, and reusable prompts via the Model Context Protocol.",
   "source_repo": "Pradyumna-cyber/dev-utility-mcp",
   "source_url": "https://github.com/Pradyumna-cyber/dev-utility-mcp",
-  "install": "npx -y dev-utility-mcp"
+  "install": "# git clone --depth 1 https://github.com/Pradyumna-cyber/dev-utility-mcp\n# See source for mcpServers config block"
 }

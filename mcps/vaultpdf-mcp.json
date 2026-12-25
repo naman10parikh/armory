@@ -3,5 +3,5 @@
   "description": "A local PDF manipulation server for AI agents that provides tools for merging, splitting, extracting info, and converting images to PDF, all without uploading files.",
   "source_repo": "AlexeySamosadov/vaultpdf-mcp",
   "source_url": "https://github.com/AlexeySamosadov/vaultpdf-mcp",
-  "install": "npx -y vaultpdf-mcp"
+  "install": "# git clone --depth 1 https://github.com/AlexeySamosadov/vaultpdf-mcp\n# See source for mcpServers config block"
 }

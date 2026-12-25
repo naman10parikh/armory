@@ -3,5 +3,5 @@
   "description": "MCP server for OfflineCreator Studio that enables image and video generation, including model listing, credit management, generation tasks, and output downloads.",
   "source_repo": "OfflineCreatorStudio/offlinecreator-mcp",
   "source_url": "https://github.com/OfflineCreatorStudio/offlinecreator-mcp",
-  "install": "npx -y offlinecreator-mcp"
+  "install": "# git clone --depth 1 https://github.com/OfflineCreatorStudio/offlinecreator-mcp\n# See source for mcpServers config block"
 }

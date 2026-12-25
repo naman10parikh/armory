@@ -3,5 +3,5 @@
   "description": "MCP server for Myers Park High School athletics, providing public access to schedules, teams, rosters, coaches, news, and game broadcast links.",
   "source_repo": "chrischall/myersparkathleticzone-mcp",
   "source_url": "https://github.com/chrischall/myersparkathleticzone-mcp",
-  "install": "npx -y myersparkathleticzone-mcp"
+  "install": "# git clone --depth 1 https://github.com/chrischall/myersparkathleticzone-mcp\n# See source for mcpServers config block"
 }

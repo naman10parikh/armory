@@ -3,5 +3,5 @@
   "description": "Provides diamond education tools for AI assistants, including grading report verification, face-up size estimation, and market price index, all backed by sourced and dated facts.",
   "source_repo": "JacobiusMakes/diamond-mcp",
   "source_url": "https://github.com/JacobiusMakes/diamond-mcp",
-  "install": "npx -y diamond-mcp"
+  "install": "# git clone --depth 1 https://github.com/JacobiusMakes/diamond-mcp\n# See source for mcpServers config block"
 }

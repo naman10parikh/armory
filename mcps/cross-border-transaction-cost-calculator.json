@@ -3,5 +3,5 @@
   "description": "Calculates total landed cost of international payments including FX spread, transfer fees, and settlement time across multiple payment methods, and provides free currency conversion and ECB exchange rates.",
   "source_repo": "FoundryNet/currency-intel-mcp",
   "source_url": "https://github.com/FoundryNet/currency-intel-mcp",
-  "install": "npx -y currency-intel-mcp"
+  "install": "# git clone --depth 1 https://github.com/FoundryNet/currency-intel-mcp\n# See source for mcpServers config block"
 }

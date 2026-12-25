@@ -3,7 +3,7 @@ name: vercel-labs-json-render
 type: clis-tools
 source_repo: vercel-labs/json-render
 source_url: https://github.com/vercel-labs/json-render
-license: unknown
+license: Apache-2.0
 ---
 # vercel-labs-json-render
 

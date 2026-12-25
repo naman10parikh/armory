@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that exposes Telegram lead conversations to Claude for sales analysis, enabling lead summary, intent, stage, and follow-up insights.",
   "source_repo": "zeropennyads/Telegram-MCP",
   "source_url": "https://github.com/zeropennyads/Telegram-MCP",
-  "install": "npx -y Telegram-MCP"
+  "install": "# git clone --depth 1 https://github.com/zeropennyads/Telegram-MCP\n# See source for mcpServers config block"
 }

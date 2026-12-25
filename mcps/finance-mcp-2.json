@@ -3,5 +3,5 @@
   "description": "Personal finance MCP server providing loan simulation, budgeting, investment comparison, retirement planning, French tax optimization, and inflation calculation through natural language.",
   "source_repo": "joohyukjung/finance-mcp",
   "source_url": "https://github.com/joohyukjung/finance-mcp",
-  "install": "npx -y finance-mcp"
+  "install": "# git clone --depth 1 https://github.com/joohyukjung/finance-mcp\n# See source for mcpServers config block"
 }

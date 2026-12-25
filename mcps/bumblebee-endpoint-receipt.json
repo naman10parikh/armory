@@ -3,5 +3,5 @@
   "description": "Paid remote MCP for scanning developer endpoints, providing tools for exposure scanning, package hit explanation, receipt issuance, and scan history.",
   "source_repo": "clauxel/bumblebee-endpoint-receipt-mcp",
   "source_url": "https://github.com/clauxel/bumblebee-endpoint-receipt-mcp",
-  "install": "npx -y bumblebee-endpoint-receipt-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/bumblebee-endpoint-receipt-mcp\n# See source for mcpServers config block"
 }

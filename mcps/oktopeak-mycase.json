@@ -3,5 +3,5 @@
   "description": "Connect to MyCase for case management, document storage, billing, contacts, calendar, and time entry data.",
   "source_repo": "oktopeak/mycase-mcp",
   "source_url": "https://github.com/oktopeak/mycase-mcp",
-  "install": "npx -y mycase-mcp"
+  "install": "# git clone --depth 1 https://github.com/oktopeak/mycase-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server for interacting with Salesforce Commerce Cloud (SFCC) APIs.",
   "source_repo": "ZaUtre/sfcc-mcp-server",
   "source_url": "https://github.com/ZaUtre/sfcc-mcp-server",
-  "install": "npx -y sfcc-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ZaUtre/sfcc-mcp-server\n# See source for mcpServers config block"
 }

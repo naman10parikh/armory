@@ -3,5 +3,5 @@
   "description": "Provides an MCP server and local provider to access Hyperagent models Fable 5 and GPT-5.6 Sol via a browser session cookie.",
   "source_repo": "PandaNePanda/hyperagent_mcp",
   "source_url": "https://github.com/PandaNePanda/hyperagent_mcp",
-  "install": "npx -y hyperagent_mcp"
+  "install": "# git clone --depth 1 https://github.com/PandaNePanda/hyperagent_mcp\n# See source for mcpServers config block"
 }

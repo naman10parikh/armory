@@ -3,5 +3,5 @@
   "description": "Enables AI agents to create, execute, and analyze workflows on a Conductor instance through natural language.",
   "source_repo": "conductor-oss/conductor-mcp",
   "source_url": "https://github.com/conductor-oss/conductor-mcp",
-  "install": "npx -y conductor-mcp"
+  "install": "# git clone --depth 1 https://github.com/conductor-oss/conductor-mcp\n# See source for mcpServers config block"
 }

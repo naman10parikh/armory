@@ -3,5 +3,5 @@
   "description": "Searches your local Claude Code conversation history to recall and resume past solutions.",
   "source_repo": "emretheus/claude-remind-mcp",
   "source_url": "https://github.com/emretheus/claude-remind-mcp",
-  "install": "npx -y claude-remind-mcp"
+  "install": "# git clone --depth 1 https://github.com/emretheus/claude-remind-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Accesses WHOOP fitness device data including recovery scores, sleep analysis, and workout history.",
   "source_repo": "shashankswe2020-ux/whoop-mcp",
   "source_url": "https://github.com/shashankswe2020-ux/whoop-mcp",
-  "install": "npx -y whoop-mcp"
+  "install": "# git clone --depth 1 https://github.com/shashankswe2020-ux/whoop-mcp\n# See source for mcpServers config block"
 }

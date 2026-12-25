@@ -3,5 +3,5 @@
   "description": "Hallucination and fabrication detection for LLM outputs across 30+ models.",
   "source_repo": "arkheiaai/arkheia-mcp",
   "source_url": "https://github.com/arkheiaai/arkheia-mcp",
-  "install": "npx -y arkheia-mcp"
+  "install": "# git clone --depth 1 https://github.com/arkheiaai/arkheia-mcp\n# See source for mcpServers config block"
 }

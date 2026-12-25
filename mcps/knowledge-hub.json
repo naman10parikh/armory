@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with unified access to organizational knowledge across Guru, Notion, and local docs, enabling intelligent document creation, retrieval, and management.",
   "source_repo": "LaserFocused-ee/ai-docs-mcp",
   "source_url": "https://github.com/LaserFocused-ee/ai-docs-mcp",
-  "install": "npx -y ai-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/LaserFocused-ee/ai-docs-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI assistants to autonomously manage live events, including volunteer reassignment, vendor management, SMS communication via Twilio, and Google Sheets synchronization.",
   "source_repo": "guth01/EventsOrg-MCP",
   "source_url": "https://github.com/guth01/EventsOrg-MCP",
-  "install": "npx -y EventsOrg-MCP"
+  "install": "# git clone --depth 1 https://github.com/guth01/EventsOrg-MCP\n# See source for mcpServers config block"
 }

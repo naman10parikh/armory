@@ -3,5 +3,5 @@
   "description": "Integrates with Plane project management to enable direct creation, updating, and management of projects and issues without switching contexts.",
   "source_repo": "deus-h/claudeus-plane-mcp",
   "source_url": "https://github.com/deus-h/claudeus-plane-mcp",
-  "install": "npx -y claudeus-plane-mcp"
+  "install": "# git clone --depth 1 https://github.com/deus-h/claudeus-plane-mcp\n# See source for mcpServers config block"
 }

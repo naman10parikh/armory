@@ -3,5 +3,5 @@
   "description": "Controls LeCroy oscilloscopes via SCPI commands for channel configuration, measurements, waveform capture, and FFT operations.",
   "source_repo": "lucasgerads/lecroy-mcp",
   "source_url": "https://github.com/lucasgerads/lecroy-mcp",
-  "install": "npx -y lecroy-mcp"
+  "install": "# git clone --depth 1 https://github.com/lucasgerads/lecroy-mcp\n# See source for mcpServers config block"
 }

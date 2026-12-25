@@ -3,5 +3,5 @@
   "description": "A semantic code search MCP server that enables natural language queries against your codebase, supporting features like related file discovery and context expansion, all running locally.",
   "source_repo": "kkuppula/code-rag-mcp",
   "source_url": "https://github.com/kkuppula/code-rag-mcp",
-  "install": "npx -y code-rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/kkuppula/code-rag-mcp\n# See source for mcpServers config block"
 }

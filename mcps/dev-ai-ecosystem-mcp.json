@@ -3,5 +3,5 @@
   "description": "Provides AI agents with 6 tools for searching Hugging Face models, GitHub trending repos, analyzing GitHub repositories, fetching dev.to articles, Show HN launches, and Product Hunt daily launches. Built for dev tooling research and AI ecosystem analysis.",
   "source_repo": "emily397/dev-ai-ecosystem-mcp",
   "source_url": "https://github.com/emily397/dev-ai-ecosystem-mcp",
-  "install": "npx -y dev-ai-ecosystem-mcp"
+  "install": "# git clone --depth 1 https://github.com/emily397/dev-ai-ecosystem-mcp\n# See source for mcpServers config block"
 }

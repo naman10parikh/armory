@@ -3,5 +3,5 @@
   "description": "MCP server that integrates with the Cumulus Linux OS via NVUE API to read network configuration, interfaces, bridges, VRFs, BGP, and other network information.",
   "source_repo": "JohnAlexiades/nvidia-cumulus-mcp",
   "source_url": "https://github.com/JohnAlexiades/nvidia-cumulus-mcp",
-  "install": "npx -y nvidia-cumulus-mcp"
+  "install": "# git clone --depth 1 https://github.com/JohnAlexiades/nvidia-cumulus-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with comprehensive China inbound travel capabilities, including hotel and flight search, attraction discovery, itinerary planning, and travel tips.",
   "source_repo": "mako202605/china-travel-mcp",
   "source_url": "https://github.com/mako202605/china-travel-mcp",
-  "install": "npx -y china-travel-mcp"
+  "install": "# git clone --depth 1 https://github.com/mako202605/china-travel-mcp\n# See source for mcpServers config block"
 }

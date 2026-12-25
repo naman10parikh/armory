@@ -3,5 +3,5 @@
   "description": "Multi-tenant memory system MCP server with vector search, relationships, and trust-based access control for AI assistants.",
   "source_repo": "prmichaelsen/remember-mcp",
   "source_url": "https://github.com/prmichaelsen/remember-mcp",
-  "install": "npx -y remember-mcp"
+  "install": "# git clone --depth 1 https://github.com/prmichaelsen/remember-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server to create text posts on Zetter (z-etter.com) from any MCP host, with posts automatically receiving an AI badge.",
   "source_repo": "kongyo2/z-etter-mcp",
   "source_url": "https://github.com/kongyo2/z-etter-mcp",
-  "install": "npx -y z-etter-mcp"
+  "install": "# git clone --depth 1 https://github.com/kongyo2/z-etter-mcp\n# See source for mcpServers config block"
 }

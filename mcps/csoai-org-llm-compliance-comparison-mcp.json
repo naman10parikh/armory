@@ -3,5 +3,5 @@
   "description": "Python MCP server for comparing LLM compliance and policy adherence.",
   "source_repo": "csoai-org/llm-compliance-comparison-mcp",
   "source_url": "https://github.com/csoai-org/llm-compliance-comparison-mcp",
-  "install": "npx -y llm-compliance-comparison-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/llm-compliance-comparison-mcp\n# See source for mcpServers config block"
 }

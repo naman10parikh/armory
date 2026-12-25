@@ -3,5 +3,5 @@
   "description": "Enables access to the CSMAR financial database via MCP, providing tools for querying financial data, stock data, company info, and more through natural language in compatible clients like Codex and Claude Code.",
   "source_repo": "luckyxpw/CSMAR-MCP-server",
   "source_url": "https://github.com/luckyxpw/CSMAR-MCP-server",
-  "install": "npx -y CSMAR-MCP-server"
+  "install": "# git clone --depth 1 https://github.com/luckyxpw/CSMAR-MCP-server\n# See source for mcpServers config block"
 }

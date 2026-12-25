@@ -3,5 +3,5 @@
   "description": "Turns any source material into a guided learning experience with learning maps, notes, four-phase study loop, spaced repetition flashcards, and grounded Q\\&A.",
   "source_repo": "arashbehmand/learners-mcp",
   "source_url": "https://github.com/arashbehmand/learners-mcp",
-  "install": "npx -y learners-mcp"
+  "install": "# git clone --depth 1 https://github.com/arashbehmand/learners-mcp\n# See source for mcpServers config block"
 }

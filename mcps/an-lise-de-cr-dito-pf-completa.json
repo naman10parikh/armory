@@ -3,5 +3,5 @@
   "description": "Enables complete credit analysis of Brazilian individuals from CPF, retrieving registration data, credit score, debts, and payment history. It is a hosted, read-only MCP server with prepaid per-query pricing.",
   "source_repo": "mcp-dir/credito_pf_completo-mcp",
   "source_url": "https://github.com/mcp-dir/credito_pf_completo-mcp",
-  "install": "npx -y credito_pf_completo-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/credito_pf_completo-mcp\n# See source for mcpServers config block"
 }

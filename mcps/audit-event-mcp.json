@@ -3,5 +3,5 @@
   "description": "Hash-chained audit log for AI agents — MCP-native, Cloudflare Durable Objects + SQLite",
   "source_repo": "mightbesaad/audit-event-mcp",
   "source_url": "https://github.com/mightbesaad/audit-event-mcp",
-  "install": "npx -y audit-event-mcp"
+  "install": "# git clone --depth 1 https://github.com/mightbesaad/audit-event-mcp\n# See source for mcpServers config block"
 }

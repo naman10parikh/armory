@@ -3,5 +3,5 @@
   "description": "A comprehensive MCP server that exposes multiple OSINT tools to AI assistants like Claude, enabling sophisticated reconnaissance and information gathering tasks using industry-standard OSINT tools.",
   "source_repo": "frishtik/osint-tools-mcp-server",
   "source_url": "https://github.com/frishtik/osint-tools-mcp-server",
-  "install": "npx -y osint-tools-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/frishtik/osint-tools-mcp-server\n# See source for mcpServers config block"
 }

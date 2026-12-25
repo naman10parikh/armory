@@ -3,5 +3,5 @@
   "description": "Enables full control of macOS by executing AppleScript commands through an MCP server, allowing automation of tasks, application control, and system management.",
   "source_repo": "Hassanali4/applescript-mcp",
   "source_url": "https://github.com/Hassanali4/applescript-mcp",
-  "install": "npx -y applescript-mcp"
+  "install": "# git clone --depth 1 https://github.com/Hassanali4/applescript-mcp\n# See source for mcpServers config block"
 }

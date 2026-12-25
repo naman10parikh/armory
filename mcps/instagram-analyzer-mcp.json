@@ -3,5 +3,5 @@
   "description": "Analyzes public Instagram post URLs, returning captions and photos as image content for multimodal models like Claude, without requiring paid vision APIs.",
   "source_repo": "SsangG77/instagram-analyzer-mcp",
   "source_url": "https://github.com/SsangG77/instagram-analyzer-mcp",
-  "install": "npx -y instagram-analyzer-mcp"
+  "install": "# git clone --depth 1 https://github.com/SsangG77/instagram-analyzer-mcp\n# See source for mcpServers config block"
 }

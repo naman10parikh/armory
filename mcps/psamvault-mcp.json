@@ -3,5 +3,5 @@
   "description": "MCP server for psamvault — lets AI agents use your stored credentials without ever seeing their plaintext values.",
   "source_repo": "psam-717/psamvault-mcp",
   "source_url": "https://github.com/psam-717/psamvault-mcp",
-  "install": "npx -y psamvault-mcp"
+  "install": "# git clone --depth 1 https://github.com/psam-717/psamvault-mcp\n# See source for mcpServers config block"
 }

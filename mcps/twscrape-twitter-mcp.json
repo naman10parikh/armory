@@ -3,5 +3,5 @@
   "description": "MCP server to read X (Twitter) posts, threads, replies, quotes, and search using your own logged-in session, no API key required.",
   "source_repo": "jsilets/twscrape-twitter-mcp",
   "source_url": "https://github.com/jsilets/twscrape-twitter-mcp",
-  "install": "npx -y twscrape-twitter-mcp"
+  "install": "# git clone --depth 1 https://github.com/jsilets/twscrape-twitter-mcp\n# See source for mcpServers config block"
 }

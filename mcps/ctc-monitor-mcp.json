@@ -3,5 +3,5 @@
   "description": "Provides AI agents with global tech news from 500+ sources across regions, with translated titles, scoring, and clustering tools for real-time intelligence.",
   "source_repo": "danielctc/ctc-monitor-mcp",
   "source_url": "https://github.com/danielctc/ctc-monitor-mcp",
-  "install": "npx -y ctc-monitor-mcp"
+  "install": "# git clone --depth 1 https://github.com/danielctc/ctc-monitor-mcp\n# See source for mcpServers config block"
 }

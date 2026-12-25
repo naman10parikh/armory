@@ -3,5 +3,5 @@
   "description": "Explore incwo CRM data, documents, and email workflows via a secure MCP integration.",
   "source_repo": "",
   "source_url": "https://www.incwo.com",
-  "install": "# git clone --depth 1 https://www.incwo.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://www.incwo.com"
 }

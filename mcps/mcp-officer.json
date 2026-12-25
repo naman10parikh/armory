@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "ziyacivan/mcp-officer",
   "source_url": "https://mcp.so/server/mcp-officer/ziyacivan",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-officer/ziyacivan\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/ziyacivan/mcp-officer\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Hosted, SSRF-safe, cached screenshots and Open Graph images for AI agents - no headless Chrome to run.",
   "source_repo": "podop29/shotpipe-mcp",
   "source_url": "https://github.com/podop29/shotpipe-mcp",
-  "install": "npx -y shotpipe-mcp"
+  "install": "# git clone --depth 1 https://github.com/podop29/shotpipe-mcp\n# See source for mcpServers config block"
 }

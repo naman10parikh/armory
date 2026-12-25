@@ -3,5 +3,5 @@
   "description": "Image and video de-identification service for face, body, and license plate masking with async processing.",
   "source_repo": "mhncity/noonai-dis-mcp-server",
   "source_url": "https://github.com/mhncity/noonai-dis-mcp-server",
-  "install": "npx -y noonai-dis-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mhncity/noonai-dis-mcp-server\n# See source for mcpServers config block"
 }

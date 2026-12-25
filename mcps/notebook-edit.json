@@ -3,5 +3,5 @@
   "description": "MCP server for structural editing of Jupyter notebook cells (list, read, insert, edit, patch, delete, move) without kernel execution.",
   "source_repo": "tmlksu/nbedit-mcp",
   "source_url": "https://github.com/tmlksu/nbedit-mcp",
-  "install": "npx -y nbedit-mcp"
+  "install": "# git clone --depth 1 https://github.com/tmlksu/nbedit-mcp\n# See source for mcpServers config block"
 }

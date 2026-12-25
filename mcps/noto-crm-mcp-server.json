@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with structured, read-only information about Noto CRM, including pricing, features, AI agent capabilities, competitor comparisons, and use cases, with bilingual French/English responses and no external dependencies.",
   "source_repo": "migmediamarketing-ai/Noto-CRM-MCP-Server",
   "source_url": "https://github.com/migmediamarketing-ai/Noto-CRM-MCP-Server",
-  "install": "npx -y Noto-CRM-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/migmediamarketing-ai/Noto-CRM-MCP-Server\n# See source for mcpServers config block"
 }

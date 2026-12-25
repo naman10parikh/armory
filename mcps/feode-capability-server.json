@@ -3,5 +3,5 @@
   "description": "Offshore oilfield services: query FEODE's well plug & abandonment, subsea wellhead (BV+CCS classed), continuous circulation drilling, and a NOV Grant Prideco drill-string spec reference.",
   "source_repo": "FarEastAI/feode-mcp",
   "source_url": "https://github.com/FarEastAI/feode-mcp",
-  "install": "npx -y feode-mcp"
+  "install": "# git clone --depth 1 https://github.com/FarEastAI/feode-mcp\n# See source for mcpServers config block"
 }

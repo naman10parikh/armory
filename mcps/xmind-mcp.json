@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to read and write XMind mind map files, allowing generation, editing, and analysis of mind maps directly in XMind.",
   "source_repo": "Erlichooo/xmind-mcp",
   "source_url": "https://github.com/Erlichooo/xmind-mcp",
-  "install": "npx -y xmind-mcp"
+  "install": "# git clone --depth 1 https://github.com/Erlichooo/xmind-mcp\n# See source for mcpServers config block"
 }

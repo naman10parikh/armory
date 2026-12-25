@@ -3,5 +3,5 @@
   "description": "MCP server for local, verifiable PDF redaction. Enables AI agents to find sensitive regions, locate text, redact PDFs on-device, verify redaction and tamper-evidence seals, and generate PDFs—without uploading confidential documents.",
   "source_repo": "omitly/omitly-mcp",
   "source_url": "https://github.com/omitly/omitly-mcp",
-  "install": "npx -y omitly-mcp"
+  "install": "# git clone --depth 1 https://github.com/omitly/omitly-mcp\n# See source for mcpServers config block"
 }

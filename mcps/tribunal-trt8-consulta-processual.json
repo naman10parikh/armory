@@ -3,5 +3,5 @@
   "description": "Provides read-only consultation of legal proceedings from the Brazilian TRT8 labor court through an official source, enabling users to inquire about process details using natural language with any MCP-compatible client.",
   "source_repo": "mcp-dir/tribunal_trt8_processo-mcp",
   "source_url": "https://github.com/mcp-dir/tribunal_trt8_processo-mcp",
-  "install": "npx -y tribunal_trt8_processo-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/tribunal_trt8_processo-mcp\n# See source for mcpServers config block"
 }

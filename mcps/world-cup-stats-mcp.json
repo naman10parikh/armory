@@ -3,5 +3,5 @@
   "description": "Enables querying FIFA World Cup player and team statistics for 2010, 2014, 2018, and 2022 through natural language, providing tools for top scorers, player comparisons, team summaries, and more via a Claude-powered CLI.",
   "source_repo": "devvdpatel/worldcup-stats-mcp",
   "source_url": "https://github.com/devvdpatel/worldcup-stats-mcp",
-  "install": "npx -y worldcup-stats-mcp"
+  "install": "# git clone --depth 1 https://github.com/devvdpatel/worldcup-stats-mcp\n# See source for mcpServers config block"
 }

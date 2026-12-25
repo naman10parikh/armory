@@ -3,5 +3,5 @@
   "description": "Connects LLM agents to Binance Spot API for safe market data access and testnet trading with built-in risk controls.",
   "source_repo": "Axmetov999/binance-trading-agent-mcp",
   "source_url": "https://github.com/Axmetov999/binance-trading-agent-mcp",
-  "install": "npx -y binance-trading-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/Axmetov999/binance-trading-agent-mcp\n# See source for mcpServers config block"
 }

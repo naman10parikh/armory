@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "bizprat/model-context-provider-server",
   "source_url": "https://mcp.so/server/model-context-provider-server/bizprat",
-  "install": "# git clone --depth 1 https://mcp.so/server/model-context-provider-server/bizprat\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/bizprat/model-context-provider-server\n# See source for mcpServers config block"
 }

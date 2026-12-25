@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "edom18/MCP-SSE-Server-Sample",
   "source_url": "https://mcp.so/server/MCP-SSE-Server-Sample/edom18",
-  "install": "# git clone --depth 1 https://mcp.so/server/MCP-SSE-Server-Sample/edom18\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/edom18/MCP-SSE-Server-Sample\n# See source for mcpServers config block"
 }

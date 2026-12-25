@@ -3,5 +3,5 @@
   "description": "Enables querying French legal codes (e.g., Code civil) to retrieve specific articles via the Légifrance API.",
   "source_repo": "System09192/legifrance-mcp-server",
   "source_url": "https://github.com/System09192/legifrance-mcp-server",
-  "install": "npx -y legifrance-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/System09192/legifrance-mcp-server\n# See source for mcpServers config block"
 }

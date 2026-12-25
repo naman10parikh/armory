@@ -3,5 +3,5 @@
   "description": "Connect Printify to Claude to create, update, and publish print-on-demand products directly from chat.",
   "source_repo": "mattglitcher12/printify-mcp",
   "source_url": "https://github.com/mattglitcher12/printify-mcp",
-  "install": "npx -y printify-mcp"
+  "install": "# git clone --depth 1 https://github.com/mattglitcher12/printify-mcp\n# See source for mcpServers config block"
 }

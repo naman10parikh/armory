@@ -3,5 +3,5 @@
   "description": "Provides a Model Context Protocol server for WhatsApp, enabling session management, webhook normalization, and tenant-based message operations through a public API and private control plane.",
   "source_repo": "cuevaio/whatsapp-mcp",
   "source_url": "https://github.com/cuevaio/whatsapp-mcp",
-  "install": "npx -y whatsapp-mcp"
+  "install": "# git clone --depth 1 https://github.com/cuevaio/whatsapp-mcp\n# See source for mcpServers config block"
 }

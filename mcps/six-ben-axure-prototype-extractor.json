@@ -3,5 +3,5 @@
   "description": "Extracts visible text and images from public Axure share pages with multi-page crawling and OCR fallback.",
   "source_repo": "six-ben/axure-mcp-server",
   "source_url": "https://github.com/six-ben/axure-mcp-server",
-  "install": "npx -y axure-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/six-ben/axure-mcp-server\n# See source for mcpServers config block"
 }

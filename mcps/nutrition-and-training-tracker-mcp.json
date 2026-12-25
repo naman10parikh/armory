@@ -3,5 +3,5 @@
   "description": "MCP server for tracking nutrition meals and workouts, integrating with claude.ai to manage food logs, macros, exercise catalogs, and generate daily/weekly summaries.",
   "source_repo": "felipemarcon-TTI/tracker-nutricao-mcp",
   "source_url": "https://github.com/felipemarcon-TTI/tracker-nutricao-mcp",
-  "install": "npx -y tracker-nutricao-mcp"
+  "install": "# git clone --depth 1 https://github.com/felipemarcon-TTI/tracker-nutricao-mcp\n# See source for mcpServers config block"
 }

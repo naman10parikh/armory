@@ -3,5 +3,5 @@
   "description": "Enables interaction with PostgreSQL databases through MCP, supporting queries, DDL, DML, and schema inspection.",
   "source_repo": "twn39/pgsql-mcp-server",
   "source_url": "https://github.com/twn39/pgsql-mcp-server",
-  "install": "npx -y pgsql-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/twn39/pgsql-mcp-server\n# See source for mcpServers config block"
 }

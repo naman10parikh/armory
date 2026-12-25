@@ -3,5 +3,5 @@
   "description": "Provides dual-perspective analysis through alternating actor and critic viewpoints for evaluating creative works, strategic decisions, and complex scenarios requiring both empathetic understanding and objective assessment.",
   "source_repo": "aquarius-wing/actor-critic-thinking-mcp",
   "source_url": "https://github.com/aquarius-wing/actor-critic-thinking-mcp",
-  "install": "npx -y actor-critic-thinking-mcp"
+  "install": "# git clone --depth 1 https://github.com/aquarius-wing/actor-critic-thinking-mcp\n# See source for mcpServers config block"
 }

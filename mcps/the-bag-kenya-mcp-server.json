@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to browse, search, and purchase limited-edition fashion from Kenya, with tools for product details, stock checks, styling advice, and cart link generation.",
   "source_repo": "atthedanieljuma/thebag-mcp",
   "source_url": "https://github.com/atthedanieljuma/thebag-mcp",
-  "install": "npx -y thebag-mcp"
+  "install": "# git clone --depth 1 https://github.com/atthedanieljuma/thebag-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Thin MCP wrapper over the hosted UploadCheck API to quality check videos, podcasts, and clips before upload.",
   "source_repo": "ajantoniou/uploadcheck-mcp",
   "source_url": "https://github.com/ajantoniou/uploadcheck-mcp",
-  "install": "npx -y uploadcheck-mcp"
+  "install": "# git clone --depth 1 https://github.com/ajantoniou/uploadcheck-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables testing and validation of APIs for AI agent compatibility, providing scores, grades, and actionable recommendations.",
   "source_repo": "AiAgentKarl/agent-validator-mcp-server",
   "source_url": "https://github.com/AiAgentKarl/agent-validator-mcp-server",
-  "install": "npx -y agent-validator-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/AiAgentKarl/agent-validator-mcp-server\n# See source for mcpServers config block"
 }

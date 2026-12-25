@@ -3,5 +3,5 @@
   "description": "MCP server exposing 43 financial data tools for A-share, HK, US stocks, crypto, and market news via open-stock-data.",
   "source_repo": "openstockdata/stock-data-mcp",
   "source_url": "https://github.com/openstockdata/stock-data-mcp",
-  "install": "npx -y stock-data-mcp"
+  "install": "# git clone --depth 1 https://github.com/openstockdata/stock-data-mcp\n# See source for mcpServers config block"
 }

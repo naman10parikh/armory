@@ -3,5 +3,5 @@
   "description": "TSOA-based Model Context Protocol implementation",
   "source_repo": "BitHighlander/tsoa-mcp",
   "source_url": "https://github.com/BitHighlander/tsoa-mcp",
-  "install": "npx -y tsoa-mcp"
+  "install": "# git clone --depth 1 https://github.com/BitHighlander/tsoa-mcp\n# See source for mcpServers config block"
 }

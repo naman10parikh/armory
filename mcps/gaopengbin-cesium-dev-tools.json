@@ -3,5 +3,5 @@
   "description": "CesiumJS API documentation lookup, code snippet generation, and Entity configuration building for IDE AI assistants.",
   "source_repo": "gaopengbin/cesium-mcp",
   "source_url": "https://github.com/gaopengbin/cesium-mcp/tree/HEAD/packages/cesium-mcp-dev",
-  "install": "npx -y cesium-mcp"
+  "install": "# git clone --depth 1 https://github.com/gaopengbin/cesium-mcp\n# See source for mcpServers config block"
 }

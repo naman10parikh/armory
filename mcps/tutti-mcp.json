@@ -3,5 +3,5 @@
   "description": "MCP server to search tutti.ch Swiss classifieds anonymously with tools for listings, categories, and localities. Supports both MCP clients and a JSON CLI.",
   "source_repo": "domwoe/tutti-mcp",
   "source_url": "https://github.com/domwoe/tutti-mcp",
-  "install": "npx -y tutti-mcp"
+  "install": "# git clone --depth 1 https://github.com/domwoe/tutti-mcp\n# See source for mcpServers config block"
 }

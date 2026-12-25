@@ -3,5 +3,5 @@
   "description": "Provides real-time safety ratings, internet speeds, budget tiers, top sights, and trip cost estimates for Asian travel destinations to LLM agents via MCP tools.",
   "source_repo": "developeron29/asianexpats-mcp-server",
   "source_url": "https://github.com/developeron29/asianexpats-mcp-server",
-  "install": "npx -y asianexpats-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/developeron29/asianexpats-mcp-server\n# See source for mcpServers config block"
 }

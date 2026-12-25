@@ -3,5 +3,5 @@
   "description": "MCP server that lets AI agents operate a user-owned wallet on the Bitcoin-IPC testnet, enabling BTC deposits, cross-subnet wBTC payments, and anchored payment receipts, with local key signing and spend caps.",
   "source_repo": "bitcoinscalinglabs/bsl-agent-mcp",
   "source_url": "https://github.com/bitcoinscalinglabs/bsl-agent-mcp",
-  "install": "npx -y bsl-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/bitcoinscalinglabs/bsl-agent-mcp\n# See source for mcpServers config block"
 }

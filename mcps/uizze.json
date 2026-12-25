@@ -3,5 +3,5 @@
   "description": "STOP UI SLOP. Gives coding agents searchable evidence from 800,000+ real web and iOS screens, design contracts, and a hard UI finish gate.",
   "source_repo": "uizze/uizze-mcp",
   "source_url": "https://github.com/uizze/uizze-mcp",
-  "install": "npx -y uizze-mcp"
+  "install": "# git clone --depth 1 https://github.com/uizze/uizze-mcp\n# See source for mcpServers config block"
 }

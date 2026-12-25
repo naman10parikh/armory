@@ -3,5 +3,5 @@
   "description": "Provides a bridge to Xano databases for exploring and managing database structures, schemas, and indexes through natural language interaction",
   "source_repo": "roboulos/simple-xano-mcp",
   "source_url": "https://github.com/roboulos/simple-xano-mcp",
-  "install": "npx -y simple-xano-mcp"
+  "install": "# git clone --depth 1 https://github.com/roboulos/simple-xano-mcp\n# See source for mcpServers config block"
 }

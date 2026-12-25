@@ -3,5 +3,5 @@
   "description": "Enables LLMs to interact with the AT Protocol ecosystem, including Bluesky, through natural language. Supports public data access without authentication and full write operations with authentication.",
   "source_repo": "cameronrye/atproto-mcp",
   "source_url": "https://github.com/cameronrye/atproto-mcp",
-  "install": "npx -y atproto-mcp"
+  "install": "# git clone --depth 1 https://github.com/cameronrye/atproto-mcp\n# See source for mcpServers config block"
 }

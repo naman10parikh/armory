@@ -3,5 +3,5 @@
   "description": "WHOIS domain lookups",
   "source_repo": "bharathvaj-ganesan/whois-mcp",
   "source_url": "https://github.com/bharathvaj-ganesan/whois-mcp",
-  "install": "npx -y whois-mcp"
+  "install": "# git clone --depth 1 https://github.com/bharathvaj-ganesan/whois-mcp\n# See source for mcpServers config block"
 }

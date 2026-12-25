@@ -3,5 +3,5 @@
   "description": "An unofficial MCP server that enables adding content to daily notes, creating notes, saving links, and scheduling reminders in Reflect from Claude Desktop.",
   "source_repo": "moisescabello/moi-reflect-mcp",
   "source_url": "https://github.com/moisescabello/moi-reflect-mcp",
-  "install": "npx -y moi-reflect-mcp"
+  "install": "# git clone --depth 1 https://github.com/moisescabello/moi-reflect-mcp\n# See source for mcpServers config block"
 }

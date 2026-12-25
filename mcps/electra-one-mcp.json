@@ -3,5 +3,5 @@
   "description": "Develop Electra One MK2/Mini widgets and presets from Claude Code.",
   "source_repo": "roomi-fields/electra-one-mcp",
   "source_url": "https://github.com/roomi-fields/electra-one-mcp",
-  "install": "npx -y electra-one-mcp"
+  "install": "# git clone --depth 1 https://github.com/roomi-fields/electra-one-mcp\n# See source for mcpServers config block"
 }

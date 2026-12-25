@@ -3,5 +3,5 @@
   "description": "Python MCP server for insurance verification and eligibility checking.",
   "source_repo": "csoai-org/insurance-verification-mcp",
   "source_url": "https://github.com/csoai-org/insurance-verification-mcp",
-  "install": "npx -y insurance-verification-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/insurance-verification-mcp\n# See source for mcpServers config block"
 }

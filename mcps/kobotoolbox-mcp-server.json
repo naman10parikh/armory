@@ -3,5 +3,5 @@
   "description": "Enables MCP clients to query and export KoboToolbox field data using natural language, allowing users to ask questions about submissions and export data without manual logins.",
   "source_repo": "drannakurasova/kobotoolbox-mcp-server",
   "source_url": "https://github.com/drannakurasova/kobotoolbox-mcp-server",
-  "install": "npx -y kobotoolbox-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/drannakurasova/kobotoolbox-mcp-server\n# See source for mcpServers config block"
 }

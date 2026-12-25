@@ -3,5 +3,5 @@
   "description": "Delegates heavy, repetitive, and verifiable tasks like PDF extraction, code analysis, and log processing to a local LLM to reduce token consumption for frontier AI models, while keeping decision-making with the main AI.",
   "source_repo": "CaioAllgayer/Local-Worker-MCP",
   "source_url": "https://github.com/CaioAllgayer/Local-Worker-MCP",
-  "install": "npx -y Local-Worker-MCP"
+  "install": "# git clone --depth 1 https://github.com/CaioAllgayer/Local-Worker-MCP\n# See source for mcpServers config block"
 }

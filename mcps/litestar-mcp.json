@@ -3,5 +3,5 @@
   "description": "A Litestar plugin that automatically exposes marked routes as MCP tools and resources over Streamable HTTP.",
   "source_repo": "cofin/litestar-mcp",
   "source_url": "https://github.com/cofin/litestar-mcp",
-  "install": "npx -y litestar-mcp"
+  "install": "# git clone --depth 1 https://github.com/cofin/litestar-mcp\n# See source for mcpServers config block"
 }

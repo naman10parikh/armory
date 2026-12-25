@@ -3,5 +3,5 @@
   "description": "Enables querying optimal control values (angle for blowers, control for pumps) to minimize power given a required flow rate, using machine learning models trained on pump/fan operation data.",
   "source_repo": "CodeNinja1126/KETI_FLOW_MCP",
   "source_url": "https://github.com/CodeNinja1126/KETI_FLOW_MCP",
-  "install": "npx -y KETI_FLOW_MCP"
+  "install": "# git clone --depth 1 https://github.com/CodeNinja1126/KETI_FLOW_MCP\n# See source for mcpServers config block"
 }

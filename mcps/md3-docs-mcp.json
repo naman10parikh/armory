@@ -3,5 +3,5 @@
   "description": "Provides AI assistants access to live Material Design 3 documentation including Foundations, Styles, and Components, returning official content as Markdown.",
   "source_repo": "ChouChiu/MD3-Docs-MCP",
   "source_url": "https://github.com/ChouChiu/MD3-Docs-MCP",
-  "install": "npx -y MD3-Docs-MCP"
+  "install": "# git clone --depth 1 https://github.com/ChouChiu/MD3-Docs-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with the Invoicetronic API for Italian electronic invoicing through the SDI system.",
   "source_repo": "fgasparetto/invoicetronic-mcp",
   "source_url": "https://github.com/fgasparetto/invoicetronic-mcp",
-  "install": "npx -y invoicetronic-mcp"
+  "install": "# git clone --depth 1 https://github.com/fgasparetto/invoicetronic-mcp\n# See source for mcpServers config block"
 }

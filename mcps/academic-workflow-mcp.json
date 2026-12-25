@@ -3,5 +3,5 @@
   "description": "Connects Zotero and Obsidian for an AI-assisted academic reading workflow, enabling paper fetching, structured note creation, highlight syncing, and review management.",
   "source_repo": "wuruiqi/academic-workflow-mcp",
   "source_url": "https://github.com/wuruiqi/academic-workflow-mcp",
-  "install": "npx -y academic-workflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/wuruiqi/academic-workflow-mcp\n# See source for mcpServers config block"
 }

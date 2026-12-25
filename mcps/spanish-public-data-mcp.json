@@ -3,5 +3,5 @@
   "description": "MCP server for querying Spanish government open data APIs including grants, legislation, company registry, statistics, and open data catalog. Enables LLMs to access Spanish public information on-the-fly.",
   "source_repo": "mjgmario/spanish-public-info-radar-mcp",
   "source_url": "https://github.com/mjgmario/spanish-public-info-radar-mcp",
-  "install": "npx -y spanish-public-info-radar-mcp"
+  "install": "# git clone --depth 1 https://github.com/mjgmario/spanish-public-info-radar-mcp\n# See source for mcpServers config block"
 }

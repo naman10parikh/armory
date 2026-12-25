@@ -3,5 +3,5 @@
   "description": "Query UK food hygiene ratings via MCP. Enables searching establishments by name, location, or rating.",
   "source_repo": "w4sspr/food-hygiene-mcp",
   "source_url": "https://github.com/w4sspr/food-hygiene-mcp",
-  "install": "npx -y food-hygiene-mcp"
+  "install": "# git clone --depth 1 https://github.com/w4sspr/food-hygiene-mcp\n# See source for mcpServers config block"
 }

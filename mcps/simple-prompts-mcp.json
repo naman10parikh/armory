@@ -3,5 +3,5 @@
   "description": "A simple MCP server for utilizing prompts defined in YAML files.",
   "source_repo": "sinofseven/simple-prompts-mcp",
   "source_url": "https://github.com/sinofseven/simple-prompts-mcp",
-  "install": "npx -y simple-prompts-mcp"
+  "install": "# git clone --depth 1 https://github.com/sinofseven/simple-prompts-mcp\n# See source for mcpServers config block"
 }

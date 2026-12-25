@@ -3,5 +3,5 @@
   "description": "MCP server for querying Google Analytics accounts, properties, reports, and realtime data using the Data API and Admin API.",
   "source_repo": "adtechnacity/ga-mcp",
   "source_url": "https://github.com/adtechnacity/ga-mcp",
-  "install": "npx -y ga-mcp"
+  "install": "# git clone --depth 1 https://github.com/adtechnacity/ga-mcp\n# See source for mcpServers config block"
 }

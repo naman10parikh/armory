@@ -3,5 +3,5 @@
   "description": "Read-only MCP for retrieving daily Spira incident digests and filter options using the Inflectra Spira API.",
   "source_repo": "sonisatish/Spira-MCP",
   "source_url": "https://github.com/sonisatish/Spira-MCP",
-  "install": "npx -y Spira-MCP"
+  "install": "# git clone --depth 1 https://github.com/sonisatish/Spira-MCP\n# See source for mcpServers config block"
 }

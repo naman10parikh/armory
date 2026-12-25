@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage Flow Relay projects, generate handoffs and insights, and interact with integrations like Discord through natural language.",
   "source_repo": "atrisorb/flowrelay-mcp-server",
   "source_url": "https://github.com/atrisorb/flowrelay-mcp-server",
-  "install": "npx -y flowrelay-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/atrisorb/flowrelay-mcp-server\n# See source for mcpServers config block"
 }

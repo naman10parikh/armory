@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "u3588064/EntityIdentification",
   "source_url": "https://mcp.so/server/EntityIdentification/u3588064",
-  "install": "# git clone --depth 1 https://mcp.so/server/EntityIdentification/u3588064\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/u3588064/EntityIdentification\n# See source for mcpServers config block"
 }

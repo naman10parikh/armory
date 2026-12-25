@@ -3,5 +3,5 @@
   "description": "Unofficial WHOOP integration for AI health, sleep, recovery, and performance data access.",
   "source_repo": "davidmosiah/whoop-mcp",
   "source_url": "https://github.com/davidmosiah/whoop-mcp",
-  "install": "npx -y whoop-mcp"
+  "install": "# git clone --depth 1 https://github.com/davidmosiah/whoop-mcp\n# See source for mcpServers config block"
 }

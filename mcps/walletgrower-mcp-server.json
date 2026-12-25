@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search, compare, and get personalized recommendations for financial products like savings accounts, credit cards, loans, budgeting apps, and earning platforms using curated data from WalletGrower.",
   "source_repo": "fiatgrowthorg/walletgrower-mcp",
   "source_url": "https://github.com/fiatgrowthorg/walletgrower-mcp",
-  "install": "npx -y walletgrower-mcp"
+  "install": "# git clone --depth 1 https://github.com/fiatgrowthorg/walletgrower-mcp\n# See source for mcpServers config block"
 }

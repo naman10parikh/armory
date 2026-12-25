@@ -3,5 +3,5 @@
   "description": "An MCP server that provides live astronomical ephemeris data (moon phases, zodiac transits, Mercury retrogrades, sabbats, and more) via the Moon Ritual Library API, enabling Claude and other agents to answer cosmic-weather questions with accurate, server-computed calculations.",
   "source_repo": "ncreighton/astro-cosmic-weather-mcp",
   "source_url": "https://github.com/ncreighton/astro-cosmic-weather-mcp",
-  "install": "npx -y astro-cosmic-weather-mcp"
+  "install": "# git clone --depth 1 https://github.com/ncreighton/astro-cosmic-weather-mcp\n# See source for mcpServers config block"
 }

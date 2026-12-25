@@ -3,5 +3,5 @@
   "description": "Enables Claude to search Twitter with natural language queries, filtering by keywords, users, dates, and engagement metrics with formatted markdown results.",
   "source_repo": "0xgval/twitter-x-mcp-server",
   "source_url": "https://github.com/0xgval/twitter-x-mcp-server",
-  "install": "npx -y twitter-x-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/0xgval/twitter-x-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server for Apidog that enables listing projects, inspecting API trees, creating modules and folders, and adding or updating requests without manual configuration.",
   "source_repo": "ixlammm/apidog-mcp",
   "source_url": "https://github.com/ixlammm/apidog-mcp",
-  "install": "npx -y apidog-mcp"
+  "install": "# git clone --depth 1 https://github.com/ixlammm/apidog-mcp\n# See source for mcpServers config block"
 }

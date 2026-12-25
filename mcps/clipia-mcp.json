@@ -3,5 +3,5 @@
   "description": "Generate AI images, video, speech, and music from Claude, ChatGPT, Cursor, and other MCP clients through the Clipia API.",
   "source_repo": "clipia-ai/clipia-mcp",
   "source_url": "https://github.com/clipia-ai/clipia-mcp",
-  "install": "npx -y clipia-mcp"
+  "install": "# git clone --depth 1 https://github.com/clipia-ai/clipia-mcp\n# See source for mcpServers config block"
 }

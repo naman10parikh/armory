@@ -3,5 +3,5 @@
   "description": "MCP server for controlling Sonos speakers. Currently early scaffolding with a temporary discover tool.",
   "source_repo": "bgrgicak/sonos-mcp",
   "source_url": "https://github.com/bgrgicak/sonos-mcp",
-  "install": "npx -y sonos-mcp"
+  "install": "# git clone --depth 1 https://github.com/bgrgicak/sonos-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables Codex CLI to delegate tasks to file-based specialized agents with isolated execution, auditability, and CI-friendly validation.",
   "source_repo": "leonardsellem/codex-subagents-mcp",
   "source_url": "https://github.com/leonardsellem/codex-subagents-mcp",
-  "install": "npx -y codex-subagents-mcp"
+  "install": "# git clone --depth 1 https://github.com/leonardsellem/codex-subagents-mcp\n# See source for mcpServers config block"
 }

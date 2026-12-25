@@ -3,5 +3,5 @@
   "description": "Provides a persistent knowledge graph system for maintaining structured memory across conversations, enabling creation, querying, and management of entities and relationships through specialized graph operation tools.",
   "source_repo": "okooo5km/memory-mcp-server",
   "source_url": "https://github.com/okooo5km/memory-mcp-server",
-  "install": "npx -y memory-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/okooo5km/memory-mcp-server\n# See source for mcpServers config block"
 }

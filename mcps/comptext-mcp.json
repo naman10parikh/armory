@@ -3,5 +3,5 @@
   "description": "Pip-installable MCP bridge for OpenCode that provides safe tools to call the CompText Rust CLI for context packing, replay digests, and deterministic context packs, with read-only defaults.",
   "source_repo": "ProfRandom92/comptext-mcp",
   "source_url": "https://github.com/ProfRandom92/comptext-mcp",
-  "install": "npx -y comptext-mcp"
+  "install": "# git clone --depth 1 https://github.com/ProfRandom92/comptext-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides MCP tools to query the phishunt.io phishing feed, enabling domain checks, brand-specific phishing lists, delta syncs, and phishing-signal analysis.",
   "source_repo": "0xDanielLopez/phishunt-mcp",
   "source_url": "https://github.com/0xDanielLopez/phishunt-mcp",
-  "install": "npx -y phishunt-mcp"
+  "install": "# git clone --depth 1 https://github.com/0xDanielLopez/phishunt-mcp\n# See source for mcpServers config block"
 }

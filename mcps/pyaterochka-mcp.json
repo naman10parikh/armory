@@ -3,5 +3,5 @@
   "description": "An unofficial MCP server for interacting with Pyaterochka (5ka.ru) grocery store, enabling product search, cart management, and order delivery.",
   "source_repo": "shishliannikov/pyaterochka-mcp",
   "source_url": "https://github.com/shishliannikov/pyaterochka-mcp",
-  "install": "npx -y pyaterochka-mcp"
+  "install": "# git clone --depth 1 https://github.com/shishliannikov/pyaterochka-mcp\n# See source for mcpServers config block"
 }

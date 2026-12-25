@@ -3,5 +3,5 @@
   "description": "Connects Google Search Console to your page content and ranks SEO opportunities by estimated revenue, helping content creators prioritize fixes that pay most.",
   "source_repo": "Yoshyaes/creator-seo-mcp",
   "source_url": "https://github.com/Yoshyaes/creator-seo-mcp",
-  "install": "npx -y creator-seo-mcp"
+  "install": "# git clone --depth 1 https://github.com/Yoshyaes/creator-seo-mcp\n# See source for mcpServers config block"
 }

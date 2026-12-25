@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with Rustici LRS via xAPI, enabling statement retrieval, analytics, and aggregation operations.",
   "source_repo": "jeffreyteoh78/rustici-mcp-server",
   "source_url": "https://github.com/jeffreyteoh78/rustici-mcp-server",
-  "install": "npx -y rustici-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jeffreyteoh78/rustici-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Chrome DevTools-based server for debugging and interacting with HTMX-powered web applications.",
   "source_repo": "madeonawave/htmx-mcp",
   "source_url": "https://github.com/madeonawave/htmx-mcp",
-  "install": "npx -y htmx-mcp"
+  "install": "# git clone --depth 1 https://github.com/madeonawave/htmx-mcp\n# See source for mcpServers config block"
 }

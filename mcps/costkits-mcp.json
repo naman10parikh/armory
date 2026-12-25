@@ -3,5 +3,5 @@
   "description": "Provides live US healthcare cost data including procedure cost estimates, provider pricing, insurance coverage rules, and medical bill analysis using real hospital transparency and CMS data.",
   "source_repo": "costkits/costkits-mcp",
   "source_url": "https://github.com/costkits/costkits-mcp",
-  "install": "npx -y costkits-mcp"
+  "install": "# git clone --depth 1 https://github.com/costkits/costkits-mcp\n# See source for mcpServers config block"
 }

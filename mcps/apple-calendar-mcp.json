@@ -3,5 +3,5 @@
   "description": "MCP server for Apple Calendar via native EventKit API with proper recurring event support.",
   "source_repo": "EgorKurito/apple-calendar-mcp",
   "source_url": "https://github.com/EgorKurito/apple-calendar-mcp",
-  "install": "npx -y apple-calendar-mcp"
+  "install": "# git clone --depth 1 https://github.com/EgorKurito/apple-calendar-mcp\n# See source for mcpServers config block"
 }

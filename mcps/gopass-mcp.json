@@ -3,5 +3,5 @@
   "description": "Enables AI agents to securely access and manage passwords from a gopass store via four tools: list, retrieve, search, and generate passwords.",
   "source_repo": "inavhq/gopass-mcp",
   "source_url": "https://github.com/inavhq/gopass-mcp",
-  "install": "npx -y gopass-mcp"
+  "install": "# git clone --depth 1 https://github.com/inavhq/gopass-mcp\n# See source for mcpServers config block"
 }

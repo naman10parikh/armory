@@ -3,5 +3,5 @@
   "description": "Search and discover AI agents, MCP servers, CLI tools, and agent skills from the A2ASearch directory.",
   "source_repo": "tadas-github/a2asearch-mcp",
   "source_url": "https://github.com/tadas-github/a2asearch-mcp",
-  "install": "npx -y a2asearch-mcp"
+  "install": "# git clone --depth 1 https://github.com/tadas-github/a2asearch-mcp\n# See source for mcpServers config block"
 }

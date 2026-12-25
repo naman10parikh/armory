@@ -3,5 +3,5 @@
   "description": "Provides flight search and details for Spanish AENA airports, combining public and authenticated APIs into one interface.",
   "source_repo": "MrGo2/aena-mcp",
   "source_url": "https://github.com/MrGo2/aena-mcp",
-  "install": "npx -y aena-mcp"
+  "install": "# git clone --depth 1 https://github.com/MrGo2/aena-mcp\n# See source for mcpServers config block"
 }

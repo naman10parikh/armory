@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with Gong's sales engagement platform, enabling access to call recordings, analytics, and CRM data.",
   "source_repo": "MicaelJarniac/gong-mcp",
   "source_url": "https://github.com/MicaelJarniac/gong-mcp",
-  "install": "npx -y gong-mcp"
+  "install": "# git clone --depth 1 https://github.com/MicaelJarniac/gong-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables LLM clients to read and search your own WhatsApp messages stored in a local SQLite database, captured live via a linked device.",
   "source_repo": "cascodigital/whatsapp-mcp-server",
   "source_url": "https://github.com/cascodigital/whatsapp-mcp-server",
-  "install": "npx -y whatsapp-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cascodigital/whatsapp-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server and CLI for detecting, redacting, and auditing PHI in medical text before it is sent to AI agents, with tools for scan, redact, audit, and validate operations.",
   "source_repo": "dcl632/phi-guard-mcp",
   "source_url": "https://github.com/dcl632/phi-guard-mcp",
-  "install": "npx -y phi-guard-mcp"
+  "install": "# git clone --depth 1 https://github.com/dcl632/phi-guard-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Searches Google Flights, labels results as in-policy or out-of-policy based on a travel policy file, and ranks them by preferences like nonstop, alliance, or price.",
   "source_repo": "tarun101/google-flights-policy-mcp",
   "source_url": "https://github.com/tarun101/google-flights-policy-mcp",
-  "install": "npx -y google-flights-policy-mcp"
+  "install": "# git clone --depth 1 https://github.com/tarun101/google-flights-policy-mcp\n# See source for mcpServers config block"
 }

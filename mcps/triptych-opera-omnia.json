@@ -3,5 +3,5 @@
   "description": "Provides access to a rich collection of creative content datasets for games, storytelling, and applications, enabling quick retrieval of character concepts, equipment descriptions, and RPG elements through a clean TypeScript API.",
   "source_repo": "triptych/opera-omnia-mcp",
   "source_url": "https://github.com/triptych/opera-omnia-mcp",
-  "install": "npx -y opera-omnia-mcp"
+  "install": "# git clone --depth 1 https://github.com/triptych/opera-omnia-mcp\n# See source for mcpServers config block"
 }

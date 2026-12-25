@@ -3,5 +3,5 @@
   "description": "Enables coding agents to interact with the Reactome pathway database, including search, lookup, hierarchy traversal, SBML/SBGN export, and gene-set enrichment analysis.",
   "source_repo": "tc2fh/reactome-mcp",
   "source_url": "https://github.com/tc2fh/reactome-mcp",
-  "install": "npx -y reactome-mcp"
+  "install": "# git clone --depth 1 https://github.com/tc2fh/reactome-mcp\n# See source for mcpServers config block"
 }

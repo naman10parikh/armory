@@ -3,5 +3,5 @@
   "description": "Provides additional context to coding agents by indexing extra documentation and codebases that coding agents can't.",
   "source_repo": "",
   "source_url": "https://docs.trynia.ai/integrations/nia-mcp",
-  "install": "# git clone --depth 1 https://docs.trynia.ai/integrations/nia-mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://docs.trynia.ai/integrations/nia-mcp"
 }

@@ -3,5 +3,5 @@
   "description": "Provides a bridge to the Linode cloud infrastructure API, enabling developers to query and manage cloud resources through conversational interactions with external tools.",
   "source_repo": "komer3/linode-mcp",
   "source_url": "https://github.com/komer3/linode-mcp",
-  "install": "npx -y linode-mcp"
+  "install": "# git clone --depth 1 https://github.com/komer3/linode-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Semantic search over IMAGIN.studio API documentation including CDN configuration, integration guides, and data point references.",
   "source_repo": "imagin-studio/api-docs-mcp",
   "source_url": "https://github.com/imagin-studio/api-docs-mcp",
-  "install": "npx -y api-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/imagin-studio/api-docs-mcp\n# See source for mcpServers config block"
 }

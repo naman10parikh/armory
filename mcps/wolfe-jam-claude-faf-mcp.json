@@ -3,5 +3,5 @@
   "description": "First & only persistent project context MCP. Provides .faf (Foundational AI-context Format) Project DNA with 33+ tools, Podium scoring (0-100%), and format-driven architecture. Official Anthropic Registry. 10k+ npm downloads.",
   "source_repo": "Wolfe-Jam/claude-faf-mcp",
   "source_url": "https://github.com/Wolfe-Jam/claude-faf-mcp",
-  "install": "npx -y claude-faf-mcp"
+  "install": "# git clone --depth 1 https://github.com/Wolfe-Jam/claude-faf-mcp\n# See source for mcpServers config block"
 }

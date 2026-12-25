@@ -3,5 +3,5 @@
   "description": "Generates architectural diagrams from text descriptions or GitHub repositories using Mermaid syntax, supporting flowcharts, class diagrams, sequence diagrams, and repository evolution tracking.",
   "source_repo": "phxdev1/archy-mcp",
   "source_url": "https://github.com/phxdev1/archy-mcp",
-  "install": "npx -y archy-mcp"
+  "install": "# git clone --depth 1 https://github.com/phxdev1/archy-mcp\n# See source for mcpServers config block"
 }

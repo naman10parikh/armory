@@ -3,5 +3,5 @@
   "description": "Interact with Moodle LMS through natural language to browse courses, track deadlines, and manage assignments.",
   "source_repo": "ghaithalhallak8/moodler-mcp",
   "source_url": "https://github.com/ghaithalhallak8/moodler-mcp",
-  "install": "npx -y moodler-mcp"
+  "install": "# git clone --depth 1 https://github.com/ghaithalhallak8/moodler-mcp\n# See source for mcpServers config block"
 }

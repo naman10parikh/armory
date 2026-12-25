@@ -3,5 +3,5 @@
   "description": "Hosted MCP server providing read-only access to US public company fundamentals, segment breakdowns, peer comparisons, and earnings data sourced directly from SEC filings.",
   "source_repo": "markets-ai/opencapital-mcp",
   "source_url": "https://github.com/markets-ai/opencapital-mcp",
-  "install": "npx -y opencapital-mcp"
+  "install": "# git clone --depth 1 https://github.com/markets-ai/opencapital-mcp\n# See source for mcpServers config block"
 }

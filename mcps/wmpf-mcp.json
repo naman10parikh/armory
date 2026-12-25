@@ -3,5 +3,5 @@
   "description": "Connects to WMPFDebugger's CDP WebSocket to enable AI-assisted debugging of Windows WeChat Mini Programs, providing tools for JavaScript evaluation, script inspection, breakpoints, debugger control, and network inspection.",
   "source_repo": "852764/wmpf-mcp",
   "source_url": "https://github.com/852764/wmpf-mcp",
-  "install": "npx -y wmpf-mcp"
+  "install": "# git clone --depth 1 https://github.com/852764/wmpf-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Analyzes React application performance, identifying slow renders and optimization opportunities.",
   "source_repo": "cma0232/react-perf-mcp",
   "source_url": "https://github.com/cma0232/react-perf-mcp",
-  "install": "npx -y react-perf-mcp"
+  "install": "# git clone --depth 1 https://github.com/cma0232/react-perf-mcp\n# See source for mcpServers config block"
 }

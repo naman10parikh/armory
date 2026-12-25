@@ -3,5 +3,5 @@
   "description": "Enables interaction with Tecton clusters through MCP, allowing management of feature stores, execution of Tecton CLI commands, and retrieval of feature store configurations via natural language.",
   "source_repo": "slavovthinks/tecton-mcp",
   "source_url": "https://github.com/slavovthinks/tecton-mcp",
-  "install": "npx -y tecton-mcp"
+  "install": "# git clone --depth 1 https://github.com/slavovthinks/tecton-mcp\n# See source for mcpServers config block"
 }

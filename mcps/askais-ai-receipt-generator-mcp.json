@@ -3,5 +3,5 @@
   "description": "Lets MCP clients create professional receipt PDFs, return structured receipt data, and check prepaid API credit through a remote endpoint.",
   "source_repo": "MiniCodeTeam/askais-mcp",
   "source_url": "https://github.com/MiniCodeTeam/askais-mcp",
-  "install": "npx -y askais-mcp"
+  "install": "# git clone --depth 1 https://github.com/MiniCodeTeam/askais-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for the Viator Partner API that enables searching tours, activities, and attractions with structured filters or free text, retrieving product details and availability schedules.",
   "source_repo": "chrischall/viator-mcp",
   "source_url": "https://github.com/chrischall/viator-mcp",
-  "install": "npx -y viator-mcp"
+  "install": "# git clone --depth 1 https://github.com/chrischall/viator-mcp\n# See source for mcpServers config block"
 }

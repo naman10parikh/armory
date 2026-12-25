@@ -3,5 +3,5 @@
   "description": "Enables AI agents to generate structured intelligence reports for electronic chemical sales, including competitor analysis, visit logging, and insight extraction.",
   "source_repo": "daizehua-wq/Specq-mcp",
   "source_url": "https://github.com/daizehua-wq/Specq-mcp",
-  "install": "npx -y Specq-mcp"
+  "install": "# git clone --depth 1 https://github.com/daizehua-wq/Specq-mcp\n# See source for mcpServers config block"
 }

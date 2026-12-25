@@ -3,5 +3,5 @@
   "description": "Search train schedules, find stations, and check disruptions across European rail networks.",
   "source_repo": "oliver-virt/european-trains-mcp",
   "source_url": "https://github.com/oliver-virt/european-trains-mcp",
-  "install": "npx -y european-trains-mcp"
+  "install": "# git clone --depth 1 https://github.com/oliver-virt/european-trains-mcp\n# See source for mcpServers config block"
 }

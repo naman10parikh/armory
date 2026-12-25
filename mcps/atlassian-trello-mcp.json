@@ -3,5 +3,5 @@
   "description": "MCP server for Trello that enables comprehensive management of boards, cards, lists, labels, checklists, attachments, members, custom fields, and search through natural language.",
   "source_repo": "DerLegatLabienus/Trello-Desktop-MCP",
   "source_url": "https://github.com/DerLegatLabienus/Trello-Desktop-MCP",
-  "install": "npx -y Trello-Desktop-MCP"
+  "install": "# git clone --depth 1 https://github.com/DerLegatLabienus/Trello-Desktop-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes read-only local markdown envelopes through MCP tools for health, context, and recall queries.",
   "source_repo": "jeremyknows/memory-seam-mcp",
   "source_url": "https://github.com/jeremyknows/memory-seam-mcp",
-  "install": "npx -y memory-seam-mcp"
+  "install": "# git clone --depth 1 https://github.com/jeremyknows/memory-seam-mcp\n# See source for mcpServers config block"
 }

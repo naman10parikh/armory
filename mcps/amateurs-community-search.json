@@ -3,5 +3,5 @@
   "description": "Provides AI tools for searching and querying community posts from a MySQL database with paginated searches, keyword filtering across titles, content, and tags, and support for various post types including QNA, projects, gatherings, and marketplace items.",
   "source_repo": "prgrms-aibe-devcourse/aibe1-finalproject-team01-mcp-server",
   "source_url": "https://github.com/prgrms-aibe-devcourse/aibe1-finalproject-team01-mcp-server",
-  "install": "npx -y aibe1-finalproject-team01-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/prgrms-aibe-devcourse/aibe1-finalproject-team01-mcp-server\n# See source for mcpServers config block"
 }

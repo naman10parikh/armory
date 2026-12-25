@@ -3,5 +3,5 @@
   "description": "Extracts transcripts from YouTube videos using various URL formats, enabling automated content analysis and summarization.",
   "source_repo": "highlight-ing/highlight-youtube-mcp",
   "source_url": "https://github.com/highlight-ing/highlight-youtube-mcp",
-  "install": "npx -y highlight-youtube-mcp"
+  "install": "# git clone --depth 1 https://github.com/highlight-ing/highlight-youtube-mcp\n# See source for mcpServers config block"
 }

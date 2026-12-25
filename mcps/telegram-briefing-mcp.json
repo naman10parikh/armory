@@ -3,5 +3,5 @@
   "description": "A read-only Telegram MCP server that retrieves messages from your DMs, groups, and channels, enabling Claude to generate executive briefings from Telegram conversations.",
   "source_repo": "zainbacchus/telegram-briefing-mcp",
   "source_url": "https://github.com/zainbacchus/telegram-briefing-mcp",
-  "install": "npx -y telegram-briefing-mcp"
+  "install": "# git clone --depth 1 https://github.com/zainbacchus/telegram-briefing-mcp\n# See source for mcpServers config block"
 }

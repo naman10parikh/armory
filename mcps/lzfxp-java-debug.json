@@ -3,5 +3,5 @@
   "description": "Enables AI agents to debug Java applications via JVM with breakpoints, variable monitoring, stepping, and thread inspection.",
   "source_repo": "lzfxp/java-debug-mcp-server",
   "source_url": "https://github.com/lzfxp/java-debug-mcp-server",
-  "install": "npx -y java-debug-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/lzfxp/java-debug-mcp-server\n# See source for mcpServers config block"
 }

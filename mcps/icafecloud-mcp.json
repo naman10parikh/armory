@@ -3,5 +3,5 @@
   "description": "Enables managing an internet cafe through natural language by wrapping the iCafeCloud API, allowing actions like listing PCs, checking status, sending commands, and viewing revenue reports.",
   "source_repo": "yuldashboev/icafecloud-mcp",
   "source_url": "https://github.com/yuldashboev/icafecloud-mcp",
-  "install": "npx -y icafecloud-mcp"
+  "install": "# git clone --depth 1 https://github.com/yuldashboev/icafecloud-mcp\n# See source for mcpServers config block"
 }

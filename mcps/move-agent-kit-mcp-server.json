@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Nishu0/move-agent-kit-mcp-server",
   "source_url": "https://mcp.so/server/move-agent-kit-mcp-server/Nishu0",
-  "install": "npx -y move-agent-kit-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Nishu0/move-agent-kit-mcp-server\n# See source for mcpServers config block"
 }

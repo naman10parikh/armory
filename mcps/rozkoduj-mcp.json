@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with market screening, analysis, and scoring across stocks, crypto, and forex, enabling natural language queries for trading insights.",
   "source_repo": "rozkoduj/rozkoduj-mcp",
   "source_url": "https://github.com/rozkoduj/rozkoduj-mcp",
-  "install": "npx -y rozkoduj-mcp"
+  "install": "# git clone --depth 1 https://github.com/rozkoduj/rozkoduj-mcp\n# See source for mcpServers config block"
 }

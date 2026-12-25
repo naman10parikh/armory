@@ -3,5 +3,5 @@
   "description": "A governance-layer MCP server that gates AI writes to systems of record, requiring human signatures and providing a tamper-evident audit trail. It offers read, propose, approve, commit, and audit tools, with demo and Xero backends.",
   "source_repo": "IUMvuyo/conduit-mcp",
   "source_url": "https://github.com/IUMvuyo/conduit-mcp",
-  "install": "npx -y conduit-mcp"
+  "install": "# git clone --depth 1 https://github.com/IUMvuyo/conduit-mcp\n# See source for mcpServers config block"
 }

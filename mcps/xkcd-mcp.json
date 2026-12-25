@@ -3,5 +3,5 @@
   "description": "MCP server to fetch xkcd comics (latest, random, by number, search) and display them with rich in-chat previews via the official JSON API and explainxkcd semantic search.",
   "source_repo": "sandraschi/xkcd-mcp",
   "source_url": "https://github.com/sandraschi/xkcd-mcp",
-  "install": "npx -y xkcd-mcp"
+  "install": "# git clone --depth 1 https://github.com/sandraschi/xkcd-mcp\n# See source for mcpServers config block"
 }

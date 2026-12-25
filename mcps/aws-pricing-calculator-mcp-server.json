@@ -3,5 +3,5 @@
   "description": "MCP server that provides tools for automating AWS Pricing Calculator estimate generation.",
   "source_repo": "elchanio-76/aws-pricing-calculator-mcp",
   "source_url": "https://github.com/elchanio-76/aws-pricing-calculator-mcp",
-  "install": "npx -y aws-pricing-calculator-mcp"
+  "install": "# git clone --depth 1 https://github.com/elchanio-76/aws-pricing-calculator-mcp\n# See source for mcpServers config block"
 }

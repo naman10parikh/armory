@@ -3,5 +3,5 @@
   "description": "Integrates Loopy's AI agent loop library with MCP-compatible clients like LM Studio, enabling discovery, analysis, crafting, and execution of bounded agent workflows.",
   "source_repo": "hotkid61/Loopy-MCP-Server",
   "source_url": "https://github.com/hotkid61/Loopy-MCP-Server",
-  "install": "npx -y Loopy-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/hotkid61/Loopy-MCP-Server\n# See source for mcpServers config block"
 }

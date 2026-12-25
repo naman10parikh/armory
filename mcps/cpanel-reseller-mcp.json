@@ -3,5 +3,5 @@
   "description": "Enables secure management of a cPanel reseller account, including account operations, diagnostics, and governance with RBAC and audit trails.",
   "source_repo": "Semeion-Tech/cpanel-reseller-mcp",
   "source_url": "https://github.com/Semeion-Tech/cpanel-reseller-mcp",
-  "install": "npx -y cpanel-reseller-mcp"
+  "install": "# git clone --depth 1 https://github.com/Semeion-Tech/cpanel-reseller-mcp\n# See source for mcpServers config block"
 }

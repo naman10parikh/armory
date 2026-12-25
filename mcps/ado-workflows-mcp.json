@@ -3,5 +3,5 @@
   "description": "Enables AI agents to discover Azure DevOps repositories, manage pull requests, and interact with PR comments and reviews via the Model Context Protocol.",
   "source_repo": "grimlor/ado-workflows-mcp",
   "source_url": "https://github.com/grimlor/ado-workflows-mcp",
-  "install": "npx -y ado-workflows-mcp"
+  "install": "# git clone --depth 1 https://github.com/grimlor/ado-workflows-mcp\n# See source for mcpServers config block"
 }

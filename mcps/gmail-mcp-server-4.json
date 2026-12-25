@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search, read, and download attachments from Gmail using natural language, with read-only access.",
   "source_repo": "Maheidem/gmail-mcp",
   "source_url": "https://github.com/Maheidem/gmail-mcp",
-  "install": "npx -y gmail-mcp"
+  "install": "# git clone --depth 1 https://github.com/Maheidem/gmail-mcp\n# See source for mcpServers config block"
 }

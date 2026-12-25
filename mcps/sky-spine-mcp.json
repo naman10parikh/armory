@@ -3,5 +3,5 @@
   "description": "Automates Spine asset pipeline tasks such as export, texture packing, resource validation, and file summarization through the Spine CLI.",
   "source_repo": "claudeskydream-hash/sky-spine-mcp",
   "source_url": "https://github.com/claudeskydream-hash/sky-spine-mcp",
-  "install": "npx -y sky-spine-mcp"
+  "install": "# git clone --depth 1 https://github.com/claudeskydream-hash/sky-spine-mcp\n# See source for mcpServers config block"
 }

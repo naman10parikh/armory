@@ -3,5 +3,5 @@
   "description": "Use multiple Cerebras models from Claude Desktop & Claude Code with automatic model selection.",
   "source_repo": "khansabassem/cerebras-multi-mcp",
   "source_url": "https://github.com/khansabassem/cerebras-multi-mcp",
-  "install": "npx -y cerebras-multi-mcp"
+  "install": "# git clone --depth 1 https://github.com/khansabassem/cerebras-multi-mcp\n# See source for mcpServers config block"
 }

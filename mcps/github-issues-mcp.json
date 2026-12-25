@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to list, search, and inspect issues on any public GitHub repository via natural language.",
   "source_repo": "nukathotipoojitha/github-issues-mcp",
   "source_url": "https://github.com/nukathotipoojitha/github-issues-mcp",
-  "install": "npx -y github-issues-mcp"
+  "install": "# git clone --depth 1 https://github.com/nukathotipoojitha/github-issues-mcp\n# See source for mcpServers config block"
 }

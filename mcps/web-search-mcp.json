@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "memohib/Web_Search_MCP",
   "source_url": "https://mcp.so/server/Web_Search_MCP/memohib",
-  "install": "npx -y Web_Search_MCP"
+  "install": "# git clone --depth 1 https://github.com/memohib/Web_Search_MCP\n# See source for mcpServers config block"
 }

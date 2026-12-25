@@ -3,5 +3,5 @@
   "description": "Python integration for Ghostfolio portfolio management, supporting account queries, transaction imports, and market data access.",
   "source_repo": "mhajder/ghostfolio-mcp",
   "source_url": "https://github.com/mhajder/ghostfolio-mcp",
-  "install": "npx -y ghostfolio-mcp"
+  "install": "# git clone --depth 1 https://github.com/mhajder/ghostfolio-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying MITRE ATLAS adversarial AI threat intelligence, including techniques, tactics, and case studies, through natural language.",
   "source_repo": "CSOAI-ORG/mitre-atlas-mcp",
   "source_url": "https://github.com/CSOAI-ORG/mitre-atlas-mcp",
-  "install": "npx -y mitre-atlas-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/mitre-atlas-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI agents with compiler-backed, read-only context for Verilog and SystemVerilog projects using pyslang.",
   "source_repo": "ariklapid/pyslang-mcp",
   "source_url": "https://github.com/ariklapid/pyslang-mcp",
-  "install": "npx -y pyslang-mcp"
+  "install": "# git clone --depth 1 https://github.com/ariklapid/pyslang-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Domain name lookup service, first via [RDAP](https://en.wikipedia.org/wiki/Registration_Data_Access_Protocol) and then as a fallback via [WHOIS](https://en.wikipedia.org/wiki/WHOIS)",
   "source_repo": "dotemacs/domain-lookup-mcp",
   "source_url": "https://github.com/dotemacs/domain-lookup-mcp",
-  "install": "npx -y domain-lookup-mcp"
+  "install": "# git clone --depth 1 https://github.com/dotemacs/domain-lookup-mcp\n# See source for mcpServers config block"
 }

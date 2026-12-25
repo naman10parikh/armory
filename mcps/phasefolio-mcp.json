@@ -3,5 +3,5 @@
   "description": "Provides AI agents with access to PhaseFolio's biotech rNPV and probability-of-success engine for asset valuation, supporting public queries and authenticated project management.",
   "source_repo": "TamalAdebisi/phasefolio-mcp",
   "source_url": "https://github.com/TamalAdebisi/phasefolio-mcp",
-  "install": "npx -y phasefolio-mcp"
+  "install": "# git clone --depth 1 https://github.com/TamalAdebisi/phasefolio-mcp\n# See source for mcpServers config block"
 }

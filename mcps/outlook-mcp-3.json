@@ -3,5 +3,5 @@
   "description": "MCP server for Outlook — enables AI assistants to access email, contacts, and calendars via Windows COM interface.",
   "source_repo": "lihaokun/outlook-mcp",
   "source_url": "https://github.com/lihaokun/outlook-mcp",
-  "install": "npx -y outlook-mcp"
+  "install": "# git clone --depth 1 https://github.com/lihaokun/outlook-mcp\n# See source for mcpServers config block"
 }

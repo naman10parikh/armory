@@ -3,5 +3,5 @@
   "description": "Provides URL parsing and analysis tools, including component parsing, deterministic hash generation, heuristic safety checks, and metadata extraction, all without external HTTP requests.",
   "source_repo": "CSOAI-ORG/url-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/url-ai-mcp",
-  "install": "npx -y url-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/url-ai-mcp\n# See source for mcpServers config block"
 }

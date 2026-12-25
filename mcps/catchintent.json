@@ -3,5 +3,5 @@
   "description": "AI-native social listening for monitoring buying signals and running GTM workflows.",
   "source_repo": "",
   "source_url": "https://catchintent.com",
-  "install": "# git clone --depth 1 https://catchintent.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://catchintent.com"
 }

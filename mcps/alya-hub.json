@@ -3,5 +3,5 @@
   "description": "Bridges AI coding tools to Alya's autonomous agent platform for web search, image generation, and market data.",
   "source_repo": "rupert1987/alya-mcp",
   "source_url": "https://github.com/rupert1987/alya-mcp",
-  "install": "npx -y alya-mcp"
+  "install": "# git clone --depth 1 https://github.com/rupert1987/alya-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Read-only MCP server exposing Producer AI's music generation workflows, pricing, documentation, FAQ, and official links. Enables AI clients to retrieve product knowledge without requiring API keys.",
   "source_repo": "rocnubie/producerai-mcp",
   "source_url": "https://github.com/rocnubie/producerai-mcp",
-  "install": "npx -y producerai-mcp"
+  "install": "# git clone --depth 1 https://github.com/rocnubie/producerai-mcp\n# See source for mcpServers config block"
 }

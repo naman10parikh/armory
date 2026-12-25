@@ -3,5 +3,5 @@
   "description": "Manages product feedback, feature requests, and roadmap items via the Featurebase API.",
   "source_repo": "verticka/featurebase-mcp",
   "source_url": "https://github.com/verticka/featurebase-mcp",
-  "install": "npx -y featurebase-mcp"
+  "install": "# git clone --depth 1 https://github.com/verticka/featurebase-mcp\n# See source for mcpServers config block"
 }

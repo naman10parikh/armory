@@ -3,5 +3,5 @@
   "description": "Enables querying England & Wales baby names data from ONS birth registrations, including top names, popularity trends, geographic breakdowns, and similar names.",
   "source_repo": "henryjameslau/ons-baby-names-api-mcp",
   "source_url": "https://github.com/henryjameslau/ons-baby-names-api-mcp",
-  "install": "npx -y ons-baby-names-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/henryjameslau/ons-baby-names-api-mcp\n# See source for mcpServers config block"
 }

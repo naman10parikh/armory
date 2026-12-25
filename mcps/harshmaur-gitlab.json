@@ -3,5 +3,5 @@
   "description": "Integrates with GitLab to enable repository management, file operations, issue tracking, and merge request handling using a TypeScript implementation configured with a personal access token.",
   "source_repo": "harshmaur/gitlab-mcp",
   "source_url": "https://github.com/harshmaur/gitlab-mcp",
-  "install": "npx -y gitlab-mcp"
+  "install": "# git clone --depth 1 https://github.com/harshmaur/gitlab-mcp\n# See source for mcpServers config block"
 }

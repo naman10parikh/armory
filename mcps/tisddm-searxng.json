@@ -3,5 +3,5 @@
   "description": "Connects AI systems to SearXNG metasearch engine, enabling privacy-respecting web searches with customizable parameters for language, time range, and category filtering.",
   "source_repo": "tisddm/searxng-mcp",
   "source_url": "https://github.com/tisddm/searxng-mcp",
-  "install": "npx -y searxng-mcp"
+  "install": "# git clone --depth 1 https://github.com/tisddm/searxng-mcp\n# See source for mcpServers config block"
 }

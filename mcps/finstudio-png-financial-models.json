@@ -3,5 +3,5 @@
   "description": "Provides financial modeling and analysis tools for AI-assisted workflows.",
   "source_repo": "finstudio-png/finstudio-mcp",
   "source_url": "https://github.com/finstudio-png/finstudio-mcp",
-  "install": "npx -y finstudio-mcp"
+  "install": "# git clone --depth 1 https://github.com/finstudio-png/finstudio-mcp\n# See source for mcpServers config block"
 }

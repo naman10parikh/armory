@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "a1740942002/minimum-mcp-server",
   "source_url": "https://mcp.so/server/minimum-mcp-server/a1740942002",
-  "install": "npx -y minimum-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/a1740942002/minimum-mcp-server\n# See source for mcpServers config block"
 }

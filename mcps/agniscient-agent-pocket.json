@@ -3,5 +3,5 @@
   "description": "Human-in-the-loop approval bridge for AI coding agents with dashboard notifications.",
   "source_repo": "agniscient/agent-pocket-mcp",
   "source_url": "https://github.com/agniscient/agent-pocket-mcp",
-  "install": "npx -y agent-pocket-mcp"
+  "install": "# git clone --depth 1 https://github.com/agniscient/agent-pocket-mcp\n# See source for mcpServers config block"
 }

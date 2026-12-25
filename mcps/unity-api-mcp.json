@@ -3,5 +3,5 @@
   "description": "MCP server providing accurate Unity API documentation to prevent AI agents from hallucinating signatures, namespaces, and deprecated usage.",
   "source_repo": "Codeturion/unity-api-mcp",
   "source_url": "https://github.com/Codeturion/unity-api-mcp",
-  "install": "npx -y unity-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/Codeturion/unity-api-mcp\n# See source for mcpServers config block"
 }

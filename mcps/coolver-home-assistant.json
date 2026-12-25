@@ -3,5 +3,5 @@
   "description": "IDE-integrated development environment for creating and managing Home Assistant automations, dashboards, themes, and configurations through natural language",
   "source_repo": "coolver/home-assistant-mcp",
   "source_url": "https://github.com/coolver/home-assistant-mcp",
-  "install": "npx -y home-assistant-mcp"
+  "install": "# git clone --depth 1 https://github.com/coolver/home-assistant-mcp\n# See source for mcpServers config block"
 }

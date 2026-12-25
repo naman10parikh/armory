@@ -3,5 +3,5 @@
   "description": "Enables interaction with Appfolio Property Manager through the Reporting API, allowing property management tasks and data retrieval via natural language commands.",
   "source_repo": "CryptoCultCurt/appfolio-mcp-server",
   "source_url": "https://github.com/CryptoCultCurt/appfolio-mcp-server",
-  "install": "npx -y appfolio-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/CryptoCultCurt/appfolio-mcp-server\n# See source for mcpServers config block"
 }

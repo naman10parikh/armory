@@ -3,5 +3,5 @@
   "description": "Exposes infocepo.com infrastructure (LLM, ChromaDB, S3, Docker registry, service discovery) as MCP tools for AI agents.",
   "source_repo": "ynotopec/infocepo-infra-mcp",
   "source_url": "https://github.com/ynotopec/infocepo-infra-mcp",
-  "install": "npx -y infocepo-infra-mcp"
+  "install": "# git clone --depth 1 https://github.com/ynotopec/infocepo-infra-mcp\n# See source for mcpServers config block"
 }

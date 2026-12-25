@@ -3,5 +3,5 @@
   "description": "Enables agents to inspect machine status and sensor anomalies, search maintenance guidance, and create maintenance tickets through controlled MCP tools.",
   "source_repo": "deodatta1234/machine-maintenance-mcp",
   "source_url": "https://github.com/deodatta1234/machine-maintenance-mcp",
-  "install": "npx -y machine-maintenance-mcp"
+  "install": "# git clone --depth 1 https://github.com/deodatta1234/machine-maintenance-mcp\n# See source for mcpServers config block"
 }

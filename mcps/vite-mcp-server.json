@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "ESnark/vite-mcp-server",
   "source_url": "https://mcp.so/server/vite-mcp-server/ESnark",
-  "install": "npx -y vite-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ESnark/vite-mcp-server\n# See source for mcpServers config block"
 }

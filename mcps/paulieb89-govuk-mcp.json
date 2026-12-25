@@ -3,5 +3,5 @@
   "description": "Search GOV.UK content, retrieve full government pages, look up organisations, and resolve UK postcodes to local authorities. 5 read-only tools, no API keys required.",
   "source_repo": "paulieb89/govuk-mcp",
   "source_url": "https://github.com/paulieb89/govuk-mcp",
-  "install": "npx -y govuk-mcp"
+  "install": "# git clone --depth 1 https://github.com/paulieb89/govuk-mcp\n# See source for mcpServers config block"
 }

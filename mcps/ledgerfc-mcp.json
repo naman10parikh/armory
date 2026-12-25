@@ -3,5 +3,5 @@
   "description": "Provides AI agents with live, grounded sports data including model probabilities, track records, and European soccer and tennis arbitrage opportunities, so they answer from real numbers instead of stale guesses.",
   "source_repo": "yaotsakpo/ledgerfc-mcp",
   "source_url": "https://github.com/yaotsakpo/ledgerfc-mcp",
-  "install": "npx -y ledgerfc-mcp"
+  "install": "# git clone --depth 1 https://github.com/yaotsakpo/ledgerfc-mcp\n# See source for mcpServers config block"
 }

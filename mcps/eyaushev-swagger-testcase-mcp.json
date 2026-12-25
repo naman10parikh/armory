@@ -3,5 +3,5 @@
   "description": "MCP server for API test case generation from Swagger/OpenAPI specs. Parses Swagger 2.0 and OpenAPI 3.x, generates test cases across 8 categories (happy path, validation, auth, error handling, boundary, security injection, idempotency, pagination/concurrency) with export to Markdown, Gherkin, Postman, k6, pytest, Allure, and TestRail.",
   "source_repo": "eyaushev/swagger-testcase-mcp",
   "source_url": "https://github.com/eyaushev/swagger-testcase-mcp",
-  "install": "npx -y swagger-testcase-mcp"
+  "install": "# git clone --depth 1 https://github.com/eyaushev/swagger-testcase-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for e-invoice platforms. Enables natural language querying of invoices, partners, company data, and financial reports.",
   "source_repo": "docnova-ai/docnova-mcp",
   "source_url": "https://github.com/docnova-ai/docnova-mcp",
-  "install": "npx -y docnova-mcp"
+  "install": "# git clone --depth 1 https://github.com/docnova-ai/docnova-mcp\n# See source for mcpServers config block"
 }

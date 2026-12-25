@@ -3,5 +3,5 @@
   "description": "Provides AI assistants direct access to Looker through a standard MCP interface, enabling querying the semantic model, managing content, editing LookML, and administering users.",
   "source_repo": "Ultrathink-Solutions/looker-mcp-server",
   "source_url": "https://github.com/Ultrathink-Solutions/looker-mcp-server",
-  "install": "npx -y looker-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Ultrathink-Solutions/looker-mcp-server\n# See source for mcpServers config block"
 }

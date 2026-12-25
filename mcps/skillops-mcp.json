@@ -3,5 +3,5 @@
   "description": "An AI-powered MCP server for EdTech teams that automates support triage, re-engagement outreach, feedback analysis, progress reporting, and course design using Gemini.",
   "source_repo": "Ultr0nX/skillops-mcp-server",
   "source_url": "https://github.com/Ultr0nX/skillops-mcp-server",
-  "install": "npx -y skillops-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Ultr0nX/skillops-mcp-server\n# See source for mcpServers config block"
 }

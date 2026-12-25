@@ -3,5 +3,5 @@
   "description": "An MCP server for automating browser tasks using the Browser Use API. Provides tools to run, monitor, and manage browser automation tasks.",
   "source_repo": "hadiazarabad/browser-use-mcp",
   "source_url": "https://github.com/hadiazarabad/browser-use-mcp",
-  "install": "npx -y browser-use-mcp"
+  "install": "# git clone --depth 1 https://github.com/hadiazarabad/browser-use-mcp\n# See source for mcpServers config block"
 }

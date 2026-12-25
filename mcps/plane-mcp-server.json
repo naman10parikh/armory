@@ -3,5 +3,5 @@
   "description": "Enables interaction with Plane.so project management API through natural language, allowing users to manage issues, cycles, and projects.",
   "source_repo": "Novalya-Labs/plane-mcp-server",
   "source_url": "https://github.com/Novalya-Labs/plane-mcp-server",
-  "install": "npx -y plane-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Novalya-Labs/plane-mcp-server\n# See source for mcpServers config block"
 }

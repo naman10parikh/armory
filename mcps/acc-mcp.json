@@ -3,5 +3,5 @@
   "description": "Autodesk Construction Cloud integration via APS — Manage projects, issues, RFIs, documents, and submittals.",
   "source_repo": "ScanBIM-Labs/acc-mcp",
   "source_url": "https://github.com/ScanBIM-Labs/acc-mcp",
-  "install": "npx -y acc-mcp"
+  "install": "# git clone --depth 1 https://github.com/ScanBIM-Labs/acc-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides 14 MCP tools for AI agent infrastructure, enabling knowledge base queries, skill search, handoffs, blueprint validation, trust scoring, identity verification, SLA validation, and compliance checks.",
   "source_repo": "vystartasv/wwa-mcp",
   "source_url": "https://github.com/vystartasv/wwa-mcp",
-  "install": "npx -y wwa-mcp"
+  "install": "# git clone --depth 1 https://github.com/vystartasv/wwa-mcp\n# See source for mcpServers config block"
 }

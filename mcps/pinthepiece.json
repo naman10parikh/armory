@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "psaboia/PinThePiece",
   "source_url": "https://mcp.so/server/PinThePiece/psaboia",
-  "install": "# git clone --depth 1 https://mcp.so/server/PinThePiece/psaboia\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/psaboia/PinThePiece\n# See source for mcpServers config block"
 }

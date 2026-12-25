@@ -3,5 +3,5 @@
   "description": "Access Xendit payment APIs for invoices, disbursements, and balance management.",
   "source_repo": "mrslbt/xendit-mcp",
   "source_url": "https://github.com/mrslbt/xendit-mcp",
-  "install": "npx -y xendit-mcp"
+  "install": "# git clone --depth 1 https://github.com/mrslbt/xendit-mcp\n# See source for mcpServers config block"
 }

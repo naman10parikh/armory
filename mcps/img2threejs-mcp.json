@@ -3,5 +3,5 @@
   "description": "Reconstructs a reference image as procedural 3D geometry through a staged pipeline, generating a Three.js model, preview, comparison, and glTF export.",
   "source_repo": "Melbar666/img2threejs-mcp",
   "source_url": "https://github.com/Melbar666/img2threejs-mcp",
-  "install": "npx -y img2threejs-mcp"
+  "install": "# git clone --depth 1 https://github.com/Melbar666/img2threejs-mcp\n# See source for mcpServers config block"
 }

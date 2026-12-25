@@ -3,5 +3,5 @@
   "description": "Hosted MCP server for YaniFend, a WordPress feedback widget. Manage your questionary (list/create/update/delete questions and options) and read collected answers via natural language.",
   "source_repo": "skippedaga/yanifend-mcp",
   "source_url": "https://github.com/skippedaga/yanifend-mcp",
-  "install": "npx -y yanifend-mcp"
+  "install": "# git clone --depth 1 https://github.com/skippedaga/yanifend-mcp\n# See source for mcpServers config block"
 }

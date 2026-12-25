@@ -3,5 +3,5 @@
   "description": "Provides tools to interact with the PostEx Merchant API for order creation, tracking, and management.",
   "source_repo": "faizan45640/PostEx-MCP-Server",
   "source_url": "https://github.com/faizan45640/PostEx-MCP-Server",
-  "install": "npx -y PostEx-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/faizan45640/PostEx-MCP-Server\n# See source for mcpServers config block"
 }

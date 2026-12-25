@@ -3,5 +3,5 @@
   "description": "Transform data structure definitions into queryable MCP servers, enabling natural language queries about field meanings, data lineage, and structure.",
   "source_repo": "LaurEars/struct-mcp",
   "source_url": "https://github.com/LaurEars/struct-mcp",
-  "install": "npx -y struct-mcp"
+  "install": "# git clone --depth 1 https://github.com/LaurEars/struct-mcp\n# See source for mcpServers config block"
 }

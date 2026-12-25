@@ -3,5 +3,5 @@
   "description": "Integrates with OWASP ZAP to enable web application vulnerability scanning through Docker container management and 14 MCP tools for active scanning, passive analysis, spidering, and alert retrieval.",
   "source_repo": "pierre3/dotnet-zap-mcp",
   "source_url": "https://github.com/pierre3/dotnet-zap-mcp",
-  "install": "npx -y dotnet-zap-mcp"
+  "install": "# git clone --depth 1 https://github.com/pierre3/dotnet-zap-mcp\n# See source for mcpServers config block"
 }

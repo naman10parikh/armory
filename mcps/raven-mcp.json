@@ -3,5 +3,5 @@
   "description": "Design intelligence for AI-generated UI — principles, patterns, brand voice, design tokens, and accessibility guidelines.",
   "source_repo": "rhinocap/raven-mcp",
   "source_url": "https://github.com/rhinocap/raven-mcp",
-  "install": "npx -y raven-mcp"
+  "install": "# git clone --depth 1 https://github.com/rhinocap/raven-mcp\n# See source for mcpServers config block"
 }

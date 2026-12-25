@@ -3,5 +3,5 @@
   "description": "An interactive desktop companion with a Live2D model that can be controlled via MCP protocol, featuring TTS, music playback, alarms, and more.",
   "source_repo": "nukkerman2000/live2d-mcp",
   "source_url": "https://github.com/nukkerman2000/live2d-mcp",
-  "install": "npx -y live2d-mcp"
+  "install": "# git clone --depth 1 https://github.com/nukkerman2000/live2d-mcp\n# See source for mcpServers config block"
 }

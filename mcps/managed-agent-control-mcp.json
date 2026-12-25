@@ -3,5 +3,5 @@
   "description": "Start, observe, and interact with Claude Managed Agents from any MCP client — launch an agent, watch its events, reply, approve the tools it wants to run, and stop it. Runs over stdio, HTTP, or AWS Lambda with pluggable auth.",
   "source_repo": "modus-agendi/managed-agent-control-mcp",
   "source_url": "https://github.com/modus-agendi/managed-agent-control-mcp",
-  "install": "npx -y managed-agent-control-mcp"
+  "install": "# git clone --depth 1 https://github.com/modus-agendi/managed-agent-control-mcp\n# See source for mcpServers config block"
 }

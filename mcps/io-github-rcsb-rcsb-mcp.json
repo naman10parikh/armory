@@ -3,5 +3,5 @@
   "description": "Enables discovery, inspection, and cross-referencing of Protein Data Bank structures through three RCSB APIs: search, data, and sequence coordinates.",
   "source_repo": "rcsb/rcsb-mcp",
   "source_url": "https://github.com/rcsb/rcsb-mcp",
-  "install": "npx -y rcsb-mcp"
+  "install": "# git clone --depth 1 https://github.com/rcsb/rcsb-mcp\n# See source for mcpServers config block"
 }

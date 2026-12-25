@@ -3,5 +3,5 @@
   "description": "Enables Claude to create, read, update, and search notes in a local Obsidian vault, with automatic YAML frontmatter and folder management.",
   "source_repo": "chs2147/obsidian-local-mcp",
   "source_url": "https://github.com/chs2147/obsidian-local-mcp",
-  "install": "npx -y obsidian-local-mcp"
+  "install": "# git clone --depth 1 https://github.com/chs2147/obsidian-local-mcp\n# See source for mcpServers config block"
 }

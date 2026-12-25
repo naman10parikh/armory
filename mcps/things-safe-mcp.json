@@ -3,5 +3,5 @@
   "description": "Enables safe read and edit operations on Things 3 tasks, projects, and checklists using only documented AppleScript and URL scheme APIs, without accessing private databases.",
   "source_repo": "jasongibby/things-safe-mcp",
   "source_url": "https://github.com/jasongibby/things-safe-mcp",
-  "install": "npx -y things-safe-mcp"
+  "install": "# git clone --depth 1 https://github.com/jasongibby/things-safe-mcp\n# See source for mcpServers config block"
 }

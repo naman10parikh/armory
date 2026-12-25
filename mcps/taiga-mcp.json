@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "talhaorak/Taiga-MCP",
   "source_url": "https://mcp.so/server/Taiga-MCP/talhaorak",
-  "install": "npx -y Taiga-MCP"
+  "install": "# git clone --depth 1 https://github.com/talhaorak/Taiga-MCP\n# See source for mcpServers config block"
 }

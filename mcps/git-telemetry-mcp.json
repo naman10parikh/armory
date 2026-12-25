@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with a Development Time Machine by analyzing git reflogs, commit history, working directory deltas, and shell history for temporal context, including safe git operations and smart commit generation.",
   "source_repo": "rootbid/git-telemetry-mcp",
   "source_url": "https://github.com/rootbid/git-telemetry-mcp",
-  "install": "npx -y git-telemetry-mcp"
+  "install": "# git clone --depth 1 https://github.com/rootbid/git-telemetry-mcp\n# See source for mcpServers config block"
 }

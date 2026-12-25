@@ -3,5 +3,5 @@
   "description": "MCP server for Domotz network monitoring and management. Enables AI assistants to query network devices, alerts, and topology via the Domotz API.",
   "source_repo": "wyre-technology/domotz-mcp",
   "source_url": "https://github.com/wyre-technology/domotz-mcp",
-  "install": "npx -y domotz-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/domotz-mcp\n# See source for mcpServers config block"
 }

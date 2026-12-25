@@ -3,5 +3,5 @@
   "description": "Enables advanced search of companies in JUCESP by corporate name, object, capital, address, and other filters, returning the NIRE. Works with any MCP client via HTTP.",
   "source_repo": "mcp-dir/jucesp_nire-mcp",
   "source_url": "https://github.com/mcp-dir/jucesp_nire-mcp",
-  "install": "npx -y jucesp_nire-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/jucesp_nire-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Bridges ConnectWise PSA and TD Synnex StreamOne distributor into composite sales workflows via MCP, providing tools for customer profiles, upsell suggestions, price comparison, quote building, renewal radar, and opportunity enrichment.",
   "source_repo": "jaceryan5150/composite-mcp",
   "source_url": "https://github.com/jaceryan5150/composite-mcp",
-  "install": "npx -y composite-mcp"
+  "install": "# git clone --depth 1 https://github.com/jaceryan5150/composite-mcp\n# See source for mcpServers config block"
 }

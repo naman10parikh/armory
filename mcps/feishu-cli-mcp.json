@@ -3,5 +3,5 @@
   "description": "Exposes the official lark-cli as an MCP server, enabling agents to execute arbitrary CLI commands, query API schemas, and manage authentication.",
   "source_repo": "axunrun/feishu-cli-mcp",
   "source_url": "https://github.com/axunrun/feishu-cli-mcp",
-  "install": "npx -y feishu-cli-mcp"
+  "install": "# git clone --depth 1 https://github.com/axunrun/feishu-cli-mcp\n# See source for mcpServers config block"
 }

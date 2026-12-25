@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to create, edit, and view GDS layout files using KLayout, with tools for basic shapes and scripting.",
   "source_repo": "geniuskey/klayout-draw-mcp",
   "source_url": "https://github.com/geniuskey/klayout-draw-mcp",
-  "install": "npx -y klayout-draw-mcp"
+  "install": "# git clone --depth 1 https://github.com/geniuskey/klayout-draw-mcp\n# See source for mcpServers config block"
 }

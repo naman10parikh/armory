@@ -3,5 +3,5 @@
   "description": "An MCP server that optimizes Apache Spark code using Claude AI, providing intelligent code optimization suggestions and performance analysis.",
   "source_repo": "vgiri2015/ai-spark-mcp-server",
   "source_url": "https://github.com/vgiri2015/ai-spark-mcp-server",
-  "install": "npx -y ai-spark-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/vgiri2015/ai-spark-mcp-server\n# See source for mcpServers config block"
 }

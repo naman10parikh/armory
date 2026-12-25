@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform security audits on pull request diffs by detecting secrets, dangerous code patterns, and new dependencies, outputting structured JSON for generating PR review comments.",
   "source_repo": "x-asd/pr-guard-mcp",
   "source_url": "https://github.com/x-asd/pr-guard-mcp",
-  "install": "npx -y pr-guard-mcp"
+  "install": "# git clone --depth 1 https://github.com/x-asd/pr-guard-mcp\n# See source for mcpServers config block"
 }

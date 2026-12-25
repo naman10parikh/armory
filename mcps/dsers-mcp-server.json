@@ -3,5 +3,5 @@
   "description": "Official DSers MCP Server enabling AI-powered dropshipping automation, including product search, import, optimization, and supplier replacement.",
   "source_repo": "dsers/dsers-mcp-server",
   "source_url": "https://github.com/dsers/dsers-mcp-server",
-  "install": "npx -y dsers-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/dsers/dsers-mcp-server\n# See source for mcpServers config block"
 }

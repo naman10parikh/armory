@@ -3,5 +3,5 @@
   "description": "Look up Pokémon, moves, abilities, items, natures, and type matchups from PokéAPI v2 via MCP. Supports STDIO or Streamable HTTP.",
   "source_repo": "cyanheads/pokeapi-mcp-server",
   "source_url": "https://github.com/cyanheads/pokeapi-mcp-server",
-  "install": "npx -y pokeapi-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/pokeapi-mcp-server\n# See source for mcpServers config block"
 }

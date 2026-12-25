@@ -3,5 +3,5 @@
   "description": "AI travel concierge with flights, hotels, 116M+ points of interest, visa requirements, live flight tracking, and trip management.",
   "source_repo": "nowah-xyz/nowah-mcp-server",
   "source_url": "https://github.com/nowah-xyz/nowah-mcp-server",
-  "install": "npx -y nowah-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nowah-xyz/nowah-mcp-server\n# See source for mcpServers config block"
 }

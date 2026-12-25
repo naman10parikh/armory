@@ -3,5 +3,5 @@
   "description": "Enables local employee onboarding, leave tracking, meeting coordination, and workplace requests through any MCP-compatible client, with optional SMTP notifications.",
   "source_repo": "sarthak-here/hr-assistant-mcp",
   "source_url": "https://github.com/sarthak-here/hr-assistant-mcp",
-  "install": "npx -y hr-assistant-mcp"
+  "install": "# git clone --depth 1 https://github.com/sarthak-here/hr-assistant-mcp\n# See source for mcpServers config block"
 }

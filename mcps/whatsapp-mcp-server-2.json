@@ -3,5 +3,5 @@
   "description": "Connects WhatsApp group chats to Claude, enabling reading, searching, exporting, replying, and AI-powered intelligence processing of conversations.",
   "source_repo": "ericporres/whatsapp-mcp-server",
   "source_url": "https://github.com/ericporres/whatsapp-mcp-server",
-  "install": "npx -y whatsapp-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ericporres/whatsapp-mcp-server\n# See source for mcpServers config block"
 }

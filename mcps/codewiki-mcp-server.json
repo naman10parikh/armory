@@ -3,5 +3,5 @@
   "description": "Enables querying any GitHub, GitLab, or Bitbucket repository and getting AI-generated answers about the codebase, powered by Gemini.",
   "source_repo": "Cloudmeru/CodeWiki-MCP",
   "source_url": "https://github.com/Cloudmeru/CodeWiki-MCP",
-  "install": "npx -y CodeWiki-MCP"
+  "install": "# git clone --depth 1 https://github.com/Cloudmeru/CodeWiki-MCP\n# See source for mcpServers config block"
 }

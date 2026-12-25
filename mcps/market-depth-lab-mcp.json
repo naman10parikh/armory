@@ -3,5 +3,5 @@
   "description": "Read-only Hyperliquid and cross-exchange market research for AI agents, providing structured tools for live market data without requiring authentication.",
   "source_repo": "derkcc/market-depth-lab-mcp",
   "source_url": "https://github.com/derkcc/market-depth-lab-mcp",
-  "install": "npx -y market-depth-lab-mcp"
+  "install": "# git clone --depth 1 https://github.com/derkcc/market-depth-lab-mcp\n# See source for mcpServers config block"
 }

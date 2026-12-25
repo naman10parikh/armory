@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that provides information about Mistral's Le Chat AI, including models, pricing, FAQ, and official links, without requiring API keys.",
   "source_repo": "rocnubie/lechatai-mcp",
   "source_url": "https://github.com/rocnubie/lechatai-mcp",
-  "install": "npx -y lechatai-mcp"
+  "install": "# git clone --depth 1 https://github.com/rocnubie/lechatai-mcp\n# See source for mcpServers config block"
 }

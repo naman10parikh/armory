@@ -3,5 +3,5 @@
   "description": "Remote MCP server for Leporis WhatsApp Business platform, enabling AI agents to send and read WhatsApp messages through exposed REST API tools.",
   "source_repo": "admin-rstechie/leporis-mcp",
   "source_url": "https://github.com/admin-rstechie/leporis-mcp",
-  "install": "npx -y leporis-mcp"
+  "install": "# git clone --depth 1 https://github.com/admin-rstechie/leporis-mcp\n# See source for mcpServers config block"
 }

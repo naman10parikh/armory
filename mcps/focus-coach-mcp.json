@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server providing tools for focus assessment, study and deep work planning, digital detox, and comparison of focus methods to improve productivity and reduce distraction.",
   "source_repo": "JeefQueiroz/focus-coach-mcp",
   "source_url": "https://github.com/JeefQueiroz/focus-coach-mcp",
-  "install": "npx -y focus-coach-mcp"
+  "install": "# git clone --depth 1 https://github.com/JeefQueiroz/focus-coach-mcp\n# See source for mcpServers config block"
 }

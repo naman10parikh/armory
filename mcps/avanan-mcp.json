@@ -3,5 +3,5 @@
   "description": "MCP server for Checkpoint Harmony Email & Collaboration (Avanan). Enables AI assistants to manage email security, anti-phishing, anti-malware, and threat detection via the Avanan API.",
   "source_repo": "wyre-technology/avanan-mcp",
   "source_url": "https://github.com/wyre-technology/avanan-mcp",
-  "install": "npx -y avanan-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/avanan-mcp\n# See source for mcpServers config block"
 }

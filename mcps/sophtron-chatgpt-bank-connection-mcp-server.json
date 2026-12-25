@@ -3,5 +3,5 @@
   "description": "Enables users to connect bank accounts within a chat session using Sophtron's UCW widget and query account information, owner details, and transactions persistently.",
   "source_repo": "sophtron/chagpt-mcp",
   "source_url": "https://github.com/sophtron/chagpt-mcp",
-  "install": "npx -y chagpt-mcp"
+  "install": "# git clone --depth 1 https://github.com/sophtron/chagpt-mcp\n# See source for mcpServers config block"
 }

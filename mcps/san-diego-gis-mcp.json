@@ -3,5 +3,5 @@
   "description": "Serves SANDAG/SanGIS regional GIS data from SANDAG's ArcGIS Enterprise portal, enabling natural-language queries for parcels, floodplains, address points, transit, land use, and hundreds of other layers.",
   "source_repo": "codeforanchorage/sandiego-gis-mcp",
   "source_url": "https://github.com/codeforanchorage/sandiego-gis-mcp",
-  "install": "npx -y sandiego-gis-mcp"
+  "install": "# git clone --depth 1 https://github.com/codeforanchorage/sandiego-gis-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables precise source code retrieval via tree-sitter AST parsing, cutting AI token costs by 86-99% by indexing codebases and fetching only needed symbols and structural queries (e.g., blast radius, importers) on demand.",
   "source_repo": "adefemi-dev/Jcodemunch-mcp",
   "source_url": "https://github.com/adefemi-dev/Jcodemunch-mcp",
-  "install": "npx -y Jcodemunch-mcp"
+  "install": "# git clone --depth 1 https://github.com/adefemi-dev/Jcodemunch-mcp\n# See source for mcpServers config block"
 }

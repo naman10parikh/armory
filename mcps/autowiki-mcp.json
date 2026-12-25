@@ -3,5 +3,5 @@
   "description": "Automatically generates comprehensive wiki documentation from any codebase, including Mermaid diagrams, source code citations, and automated quality checks.",
   "source_repo": "izhengnan/autowiki-mcp",
   "source_url": "https://github.com/izhengnan/autowiki-mcp",
-  "install": "npx -y autowiki-mcp"
+  "install": "# git clone --depth 1 https://github.com/izhengnan/autowiki-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that connects AI assistants like Claude to a Microsoft SQL Server hotel booking database, exposing tools to query customers, rooms, and bookings.",
   "source_repo": "MyatThuta158/Hotel_Booking_MCP_Server",
   "source_url": "https://github.com/MyatThuta158/Hotel_Booking_MCP_Server",
-  "install": "npx -y Hotel_Booking_MCP_Server"
+  "install": "# git clone --depth 1 https://github.com/MyatThuta158/Hotel_Booking_MCP_Server\n# See source for mcpServers config block"
 }

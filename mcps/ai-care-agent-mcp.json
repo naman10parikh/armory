@@ -3,5 +3,5 @@
   "description": "MCP server for headless care coordination, providing tools for case-aware provider search powered by ai-carematch.",
   "source_repo": "caresolace/ai-care-agent-mcp",
   "source_url": "https://github.com/caresolace/ai-care-agent-mcp",
-  "install": "npx -y ai-care-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/caresolace/ai-care-agent-mcp\n# See source for mcpServers config block"
 }

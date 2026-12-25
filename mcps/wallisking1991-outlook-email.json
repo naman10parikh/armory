@@ -3,5 +3,5 @@
   "description": "Enables direct access to Microsoft Outlook email functionality for reading, searching, composing, and managing emails without leaving the conversation context.",
   "source_repo": "wallisking1991/outlook-mcp-server",
   "source_url": "https://github.com/wallisking1991/outlook-mcp-server",
-  "install": "npx -y outlook-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/wallisking1991/outlook-mcp-server\n# See source for mcpServers config block"
 }

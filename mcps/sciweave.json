@@ -3,5 +3,5 @@
   "description": "AI research grounded in 300M scientific works — every citation a verifiable DOI.",
   "source_repo": "desci-labs/sciweave-mcp",
   "source_url": "https://github.com/desci-labs/sciweave-mcp",
-  "install": "npx -y sciweave-mcp"
+  "install": "# git clone --depth 1 https://github.com/desci-labs/sciweave-mcp\n# See source for mcpServers config block"
 }

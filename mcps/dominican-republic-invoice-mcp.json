@@ -3,5 +3,5 @@
   "description": "Lets AI agents authenticate and submit Dominican Republic electronic invoices (e-CF) to the DGII national gateway using certificate-based authentication.",
   "source_repo": "junter1989k-ai/dominican-republic-invoice-mcp",
   "source_url": "https://github.com/junter1989k-ai/dominican-republic-invoice-mcp",
-  "install": "npx -y dominican-republic-invoice-mcp"
+  "install": "# git clone --depth 1 https://github.com/junter1989k-ai/dominican-republic-invoice-mcp\n# See source for mcpServers config block"
 }

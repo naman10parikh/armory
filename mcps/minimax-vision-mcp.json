@@ -3,5 +3,5 @@
   "description": "Provides image understanding capabilities by analyzing single or multiple images (local files, URLs, or base64) via MiniMax VL API, complementing text-only models.",
   "source_repo": "wenjiaqi8255/minimax-vision-mcp",
   "source_url": "https://github.com/wenjiaqi8255/minimax-vision-mcp",
-  "install": "npx -y minimax-vision-mcp"
+  "install": "# git clone --depth 1 https://github.com/wenjiaqi8255/minimax-vision-mcp\n# See source for mcpServers config block"
 }

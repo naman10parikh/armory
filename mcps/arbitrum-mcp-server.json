@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "0xRecruiter/arbitrum_mcp_server",
   "source_url": "https://mcp.so/server/arbitrum_mcp_server/0xRecruiter",
-  "install": "npx -y arbitrum_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/0xRecruiter/arbitrum_mcp_server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to query domain expiration data from domain-monitor.io, with tools for listing domains, checking expiry, and adding new domains.",
   "source_repo": "jasoncbraatz/domain-monitor-mcp",
   "source_url": "https://github.com/jasoncbraatz/domain-monitor-mcp",
-  "install": "npx -y domain-monitor-mcp"
+  "install": "# git clone --depth 1 https://github.com/jasoncbraatz/domain-monitor-mcp\n# See source for mcpServers config block"
 }

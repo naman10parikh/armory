@@ -3,5 +3,5 @@
   "description": "MCP server for reading and writing .docx files. Exposes four paginated tools so agents can batch-read document content and styles, write content, and union style definitions.",
   "source_repo": "gossipauthorxpm/docs-mcp",
   "source_url": "https://github.com/gossipauthorxpm/docs-mcp",
-  "install": "npx -y docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/gossipauthorxpm/docs-mcp\n# See source for mcpServers config block"
 }

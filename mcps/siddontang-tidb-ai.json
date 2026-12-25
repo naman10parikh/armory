@@ -3,5 +3,5 @@
   "description": "Integrates with TiDB AI to enable direct querying and response streaming within code editors through a lightweight Go-based bridge.",
   "source_repo": "siddontang/tidb-ai-mcp",
   "source_url": "https://github.com/siddontang/tidb-ai-mcp",
-  "install": "npx -y tidb-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/siddontang/tidb-ai-mcp\n# See source for mcpServers config block"
 }

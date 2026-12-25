@@ -3,5 +3,5 @@
   "description": "Cache-first MCP server for Romanian job search with Jooble integration, enabling local job search, quota management, and structured detail extraction.",
   "source_repo": "Ispas-Catalin/ro-job-search-mcp",
   "source_url": "https://github.com/Ispas-Catalin/ro-job-search-mcp",
-  "install": "npx -y ro-job-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ispas-Catalin/ro-job-search-mcp\n# See source for mcpServers config block"
 }

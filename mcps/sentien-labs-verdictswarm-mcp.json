@@ -3,5 +3,5 @@
   "description": "Multi-AI crypto token scanner. 6 AI agents independently analyze and debate token risk on Solana, Base, and Ethereum. Detects rug pulls, honeypots, holder concentration, and wash trading through adversarial consensus.",
   "source_repo": "sentien-labs/verdictswarm-mcp",
   "source_url": "https://github.com/sentien-labs/verdictswarm-mcp",
-  "install": "npx -y verdictswarm-mcp"
+  "install": "# git clone --depth 1 https://github.com/sentien-labs/verdictswarm-mcp\n# See source for mcpServers config block"
 }

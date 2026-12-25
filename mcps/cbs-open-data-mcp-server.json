@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server for the CBS Open Data OData API, enabling AI assistants to query, filter, and explore CBS statistics.",
   "source_repo": "Tdh25/cbs-open-data_mcp",
   "source_url": "https://github.com/Tdh25/cbs-open-data_mcp",
-  "install": "npx -y cbs-open-data_mcp"
+  "install": "# git clone --depth 1 https://github.com/Tdh25/cbs-open-data_mcp\n# See source for mcpServers config block"
 }

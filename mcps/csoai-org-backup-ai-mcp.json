@@ -3,5 +3,5 @@
   "description": "AI-assisted backup strategy and data recovery coordination tools.",
   "source_repo": "csoai-org/backup-ai-mcp",
   "source_url": "https://github.com/csoai-org/backup-ai-mcp",
-  "install": "npx -y backup-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/backup-ai-mcp\n# See source for mcpServers config block"
 }

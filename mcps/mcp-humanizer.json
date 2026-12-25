@@ -3,5 +3,5 @@
   "description": "Provides psycholinguistic, lexical, structural, and discourse-level rules to help writing sound human-authored. Includes reference readers and a compliance checker.",
   "source_repo": "nicojan/humanizer-mcp",
   "source_url": "https://github.com/nicojan/humanizer-mcp",
-  "install": "npx -y humanizer-mcp"
+  "install": "# git clone --depth 1 https://github.com/nicojan/humanizer-mcp\n# See source for mcpServers config block"
 }

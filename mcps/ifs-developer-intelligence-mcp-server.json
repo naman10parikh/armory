@@ -3,5 +3,5 @@
   "description": "An enterprise MCP server that transforms IFS Cloud documentation, local code, and Oracle error knowledge into AI-powered development intelligence, offering 60+ tools for code generation, review, error diagnosis, and deployment.",
   "source_repo": "devansh-tntra/ifs-developer-intelligence-mcp",
   "source_url": "https://github.com/devansh-tntra/ifs-developer-intelligence-mcp",
-  "install": "npx -y ifs-developer-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/devansh-tntra/ifs-developer-intelligence-mcp\n# See source for mcpServers config block"
 }

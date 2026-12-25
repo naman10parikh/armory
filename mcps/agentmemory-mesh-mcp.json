@@ -3,5 +3,5 @@
   "description": "A paid remote MCP server offering memory management tools (smart search, save observation, session summary, graph query) with structured receipts and audit trails for agent and CI workflows.",
   "source_repo": "clauxel/agentmemory-mesh-mcp",
   "source_url": "https://github.com/clauxel/agentmemory-mesh-mcp",
-  "install": "npx -y agentmemory-mesh-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/agentmemory-mesh-mcp\n# See source for mcpServers config block"
 }

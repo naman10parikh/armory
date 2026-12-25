@@ -3,5 +3,5 @@
   "description": "An MCP server for safely previewing, creating, validating, editing and rolling back AI-managed Home Assistant automations.",
   "source_repo": "paulcakeface/ha-admin-mcp",
   "source_url": "https://github.com/paulcakeface/ha-admin-mcp",
-  "install": "npx -y ha-admin-mcp"
+  "install": "# git clone --depth 1 https://github.com/paulcakeface/ha-admin-mcp\n# See source for mcpServers config block"
 }

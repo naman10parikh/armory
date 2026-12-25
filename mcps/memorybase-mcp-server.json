@@ -3,5 +3,5 @@
   "description": "MCP server that logs insights from Claude sessions and sends them via HTTP to a server for Telegram notification and storage in memoryBase.",
   "source_repo": "veryCoolTimo/memorybase-mcp",
   "source_url": "https://github.com/veryCoolTimo/memorybase-mcp",
-  "install": "npx -y memorybase-mcp"
+  "install": "# git clone --depth 1 https://github.com/veryCoolTimo/memorybase-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that bypasses Claude's context by routing file processing to local or cloud AI, saving token costs. It reads files from disk and returns distilled results without Claude seeing the raw content.",
   "source_repo": "SuarezPM/claude-gemini-compactor-mcp",
   "source_url": "https://github.com/SuarezPM/claude-gemini-compactor-mcp",
-  "install": "npx -y claude-gemini-compactor-mcp"
+  "install": "# git clone --depth 1 https://github.com/SuarezPM/claude-gemini-compactor-mcp\n# See source for mcpServers config block"
 }

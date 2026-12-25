@@ -3,5 +3,5 @@
   "description": "Gives AI agents read-only analytical access to an e-commerce SQLite database (customers, orders, order_items, products) via SQL queries, table listing, and schema inspection.",
   "source_repo": "bulychauPI/shop-db-mcp",
   "source_url": "https://github.com/bulychauPI/shop-db-mcp",
-  "install": "npx -y shop-db-mcp"
+  "install": "# git clone --depth 1 https://github.com/bulychauPI/shop-db-mcp\n# See source for mcpServers config block"
 }

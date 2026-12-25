@@ -3,5 +3,5 @@
   "description": "MCP server for Modbus RTU/TCP instrument control, enabling query and write operations on Modbus registers through a standardized interface, supporting both standalone use and integration with lab-executor.",
   "source_repo": "TECTOS-JP/lab-modbus-mcp",
   "source_url": "https://github.com/TECTOS-JP/lab-modbus-mcp",
-  "install": "npx -y lab-modbus-mcp"
+  "install": "# git clone --depth 1 https://github.com/TECTOS-JP/lab-modbus-mcp\n# See source for mcpServers config block"
 }

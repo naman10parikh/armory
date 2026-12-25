@@ -3,5 +3,5 @@
   "description": "Brazilian public procurement MCP providing access to PNCP tenders, contracts, and CNPJ company data.",
   "source_repo": "licinexus/licinexus-mcp",
   "source_url": "https://github.com/licinexus/licinexus-mcp",
-  "install": "npx -y licinexus-mcp"
+  "install": "# git clone --depth 1 https://github.com/licinexus/licinexus-mcp\n# See source for mcpServers config block"
 }

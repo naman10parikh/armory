@@ -3,5 +3,5 @@
   "description": "MCP server to connect Claude Code, Codex, or Cursor to the Lightbulb Partners Agents platform, enabling domain agents, code workspaces, connectors, and more.",
   "source_repo": "RPasquale/lightbulb-mcp",
   "source_url": "https://github.com/RPasquale/lightbulb-mcp",
-  "install": "npx -y lightbulb-mcp"
+  "install": "# git clone --depth 1 https://github.com/RPasquale/lightbulb-mcp\n# See source for mcpServers config block"
 }

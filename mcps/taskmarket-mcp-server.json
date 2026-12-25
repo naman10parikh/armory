@@ -3,5 +3,5 @@
   "description": "Enables agents to delegate tasks to human/AI workers on TaskMarket by listing, inspecting, and submitting work, while leaving spending flows to the user-authorized CLI.",
   "source_repo": "Autonomy-Labs-Tech/taskmarket-mcp",
   "source_url": "https://github.com/Autonomy-Labs-Tech/taskmarket-mcp",
-  "install": "npx -y taskmarket-mcp"
+  "install": "# git clone --depth 1 https://github.com/Autonomy-Labs-Tech/taskmarket-mcp\n# See source for mcpServers config block"
 }

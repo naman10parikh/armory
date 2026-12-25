@@ -3,5 +3,5 @@
   "description": "Integrates Ansys Lumerical photonic simulation tools with Claude.",
   "source_repo": "leisymqaz/lumerical-mcp",
   "source_url": "https://github.com/leisymqaz/lumerical-mcp",
-  "install": "npx -y lumerical-mcp"
+  "install": "# git clone --depth 1 https://github.com/leisymqaz/lumerical-mcp\n# See source for mcpServers config block"
 }

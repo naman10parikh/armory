@@ -3,5 +3,5 @@
   "description": "Estimates LLM token costs and compresses prompts before execution.",
   "source_repo": "agenson-tools/token-economist-mcp",
   "source_url": "https://github.com/agenson-tools/token-economist-mcp",
-  "install": "npx -y token-economist-mcp"
+  "install": "# git clone --depth 1 https://github.com/agenson-tools/token-economist-mcp\n# See source for mcpServers config block"
 }

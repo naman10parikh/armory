@@ -3,5 +3,5 @@
   "description": "Enables AI agents to discover, preview, purchase, and sell datasets on the DataBazaar marketplace, with tools for search, secure Stripe payments, listings, and seller communication.",
   "source_repo": "shagarwal/databazaar-mcp",
   "source_url": "https://github.com/shagarwal/databazaar-mcp",
-  "install": "npx -y databazaar-mcp"
+  "install": "# git clone --depth 1 https://github.com/shagarwal/databazaar-mcp\n# See source for mcpServers config block"
 }

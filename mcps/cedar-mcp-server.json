@@ -3,5 +3,5 @@
   "description": "Enables interaction with the CEDAR metadata repository, including fetching templates, searching BioPortal ontology terms, and managing template instances.",
   "source_repo": "musen-lab/cedar-mcp",
   "source_url": "https://github.com/musen-lab/cedar-mcp",
-  "install": "npx -y cedar-mcp"
+  "install": "# git clone --depth 1 https://github.com/musen-lab/cedar-mcp\n# See source for mcpServers config block"
 }

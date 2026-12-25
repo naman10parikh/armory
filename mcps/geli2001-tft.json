@@ -3,5 +3,5 @@
   "description": "Integration for Team Fight Tactics (TFT) that provides access to TFT game data through various tools.",
   "source_repo": "geli2001/tft-mcp-server",
   "source_url": "https://github.com/geli2001/tft-mcp-server",
-  "install": "npx -y tft-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/geli2001/tft-mcp-server\n# See source for mcpServers config block"
 }

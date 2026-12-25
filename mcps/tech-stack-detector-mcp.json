@@ -3,5 +3,5 @@
   "description": "Detects what technologies (CMS, frameworks, analytics, etc.) a website uses by fingerprinting its HTTP response and markup, returning confidence-scored results for single or bulk URL queries.",
   "source_repo": "apifymcpfactory-droid/tech-stack-detector-mcp",
   "source_url": "https://github.com/apifymcpfactory-droid/tech-stack-detector-mcp",
-  "install": "npx -y tech-stack-detector-mcp"
+  "install": "# git clone --depth 1 https://github.com/apifymcpfactory-droid/tech-stack-detector-mcp\n# See source for mcpServers config block"
 }

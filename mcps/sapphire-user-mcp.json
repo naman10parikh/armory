@@ -3,5 +3,5 @@
   "description": "Exposes user profile data from the Sapphire Wellness App to AI assistants via MCP, providing tools for fetching health alerts, personalized recommendations, and partner service subscriptions.",
   "source_repo": "avd-fde-labs/sapphire-user-mcp",
   "source_url": "https://github.com/avd-fde-labs/sapphire-user-mcp",
-  "install": "npx -y sapphire-user-mcp"
+  "install": "# git clone --depth 1 https://github.com/avd-fde-labs/sapphire-user-mcp\n# See source for mcpServers config block"
 }

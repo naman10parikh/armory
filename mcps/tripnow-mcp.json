@@ -3,5 +3,5 @@
   "description": "Enables real-time flight and train ticket queries, dynamic trip tracking, and knowledge-based Q&A about rail and aviation policies.",
   "source_repo": "huoliAgi/tripnow-mcp",
   "source_url": "https://github.com/huoliAgi/tripnow-mcp",
-  "install": "npx -y tripnow-mcp"
+  "install": "# git clone --depth 1 https://github.com/huoliAgi/tripnow-mcp\n# See source for mcpServers config block"
 }

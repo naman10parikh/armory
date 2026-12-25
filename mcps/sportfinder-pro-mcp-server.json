@@ -3,5 +3,5 @@
   "description": "Enables searching for sports stores with intelligent ranking, filtering, and availability checks across multiple languages.",
   "source_repo": "FARAONRAMSES333/sportfinder-pro-mcp",
   "source_url": "https://github.com/FARAONRAMSES333/sportfinder-pro-mcp",
-  "install": "npx -y sportfinder-pro-mcp"
+  "install": "# git clone --depth 1 https://github.com/FARAONRAMSES333/sportfinder-pro-mcp\n# See source for mcpServers config block"
 }

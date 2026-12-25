@@ -3,5 +3,5 @@
   "description": "Source-code intelligence for agents, powered by OpenGrok and Go.",
   "source_repo": "rokasklive/opengrok-go-mcp",
   "source_url": "https://github.com/rokasklive/opengrok-go-mcp",
-  "install": "npx -y opengrok-go-mcp"
+  "install": "# git clone --depth 1 https://github.com/rokasklive/opengrok-go-mcp\n# See source for mcpServers config block"
 }

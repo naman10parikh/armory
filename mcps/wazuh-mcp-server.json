@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "unmuktoai/Wazuh-MCP-Server",
   "source_url": "https://mcp.so/server/Wazuh-MCP-Server/unmuktoai",
-  "install": "npx -y Wazuh-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/unmuktoai/Wazuh-MCP-Server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI-powered access to major biological databases for GWAS and bioinformatics research. Enables natural language queries for protein, gene, variant, pathway, and drug discovery analysis.",
   "source_repo": "muslus/gwas-mcp",
   "source_url": "https://github.com/muslus/gwas-mcp",
-  "install": "npx -y gwas-mcp"
+  "install": "# git clone --depth 1 https://github.com/muslus/gwas-mcp\n# See source for mcpServers config block"
 }

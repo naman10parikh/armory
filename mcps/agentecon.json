@@ -3,5 +3,5 @@
   "description": "Real-time U.S. economic data for AI agents. CPI inflation, unemployment, GDP, Fed rates, Treasury yields, and energy prices from BLS, FRED, and EIA.",
   "source_repo": "",
   "source_url": "https://econ.memoryapi.org/mcp",
-  "install": "# git clone --depth 1 https://econ.memoryapi.org/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://econ.memoryapi.org/mcp"
 }

@@ -3,5 +3,5 @@
   "description": "Multi-agent pipeline combining A2A protocol, Google ADK, and MCP for secure database query processing with PII masking.",
   "source_repo": "hamzafarooq/a2a-adk-mcp",
   "source_url": "https://github.com/hamzafarooq/a2a-adk-mcp",
-  "install": "npx -y a2a-adk-mcp"
+  "install": "# git clone --depth 1 https://github.com/hamzafarooq/a2a-adk-mcp\n# See source for mcpServers config block"
 }

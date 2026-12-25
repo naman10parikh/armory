@@ -3,5 +3,5 @@
   "description": "Enables AI agents to capture, batch, compare, and audit web pages using ScreenshotInk's hosted Chromium fleet, with tools for screenshotting, pixel-diff comparison, Lighthouse audits, and sitemap capture.",
   "source_repo": "bikker/screenshotink-mcp",
   "source_url": "https://github.com/bikker/screenshotink-mcp",
-  "install": "npx -y screenshotink-mcp"
+  "install": "# git clone --depth 1 https://github.com/bikker/screenshotink-mcp\n# See source for mcpServers config block"
 }

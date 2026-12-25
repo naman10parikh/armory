@@ -3,5 +3,5 @@
   "description": "Provides access to Danish laws, bills, parliamentary cases, actors, and legislative history through the Retsinformation API.",
   "source_repo": "onecodeaps/retsinformation-api-mcp",
   "source_url": "https://github.com/onecodeaps/retsinformation-api-mcp",
-  "install": "npx -y retsinformation-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/onecodeaps/retsinformation-api-mcp\n# See source for mcpServers config block"
 }

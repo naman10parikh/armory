@@ -3,5 +3,5 @@
   "description": "This MCP server provides access to Jina Reader, Embeddings, and Reranker APIs, enabling URL-to-markdown extraction, web and image search, and embeddings/reranking tools.",
   "source_repo": "stanfolaco-glitch/jina-mcp",
   "source_url": "https://github.com/stanfolaco-glitch/jina-mcp",
-  "install": "npx -y jina-mcp"
+  "install": "# git clone --depth 1 https://github.com/stanfolaco-glitch/jina-mcp\n# See source for mcpServers config block"
 }

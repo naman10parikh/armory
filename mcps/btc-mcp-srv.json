@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI agents to send and receive Bitcoin over the Lightning Network using NWC or LND backends.",
   "source_repo": "lightphon/BTC-LND-NWC-MCP-server",
   "source_url": "https://github.com/lightphon/BTC-LND-NWC-MCP-server",
-  "install": "npx -y BTC-LND-NWC-MCP-server"
+  "install": "# git clone --depth 1 https://github.com/lightphon/BTC-LND-NWC-MCP-server\n# See source for mcpServers config block"
 }

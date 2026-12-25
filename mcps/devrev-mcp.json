@@ -3,5 +3,5 @@
   "description": "An unofficial MCP server for DevRev integration, enabling AI assistants to search, manage works, explore product hierarchies, and retrieve object details seamlessly.",
   "source_repo": "KalshuCodes/devrev-mcp-server",
   "source_url": "https://github.com/KalshuCodes/devrev-mcp-server",
-  "install": "npx -y devrev-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/KalshuCodes/devrev-mcp-server\n# See source for mcpServers config block"
 }

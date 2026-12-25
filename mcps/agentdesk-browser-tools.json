@@ -3,5 +3,5 @@
   "description": "Provides browser debugging and analysis capabilities through Chrome extension integration and headless automation, capturing console logs, network requests, and DOM elements while generating Lighthouse-powered performance, accessibility, and SEO audit reports.",
   "source_repo": "driverseliteanlk/browser-tools-mcp",
   "source_url": "https://github.com/driverseliteanlk/browser-tools-mcp",
-  "install": "npx -y browser-tools-mcp"
+  "install": "# git clone --depth 1 https://github.com/driverseliteanlk/browser-tools-mcp\n# See source for mcpServers config block"
 }

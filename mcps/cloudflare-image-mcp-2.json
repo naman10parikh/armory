@@ -3,5 +3,5 @@
   "description": "An MCP server for image generation and editing using Cloudflare Workers AI, providing OpenAI-compatible APIs and support for multiple models.",
   "source_repo": "StrawberCar/cloudflare-image-mcp",
   "source_url": "https://github.com/StrawberCar/cloudflare-image-mcp",
-  "install": "npx -y cloudflare-image-mcp"
+  "install": "# git clone --depth 1 https://github.com/StrawberCar/cloudflare-image-mcp\n# See source for mcpServers config block"
 }

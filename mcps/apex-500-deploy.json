@@ -3,5 +3,5 @@
   "description": "Deploy websites and apps to Vercel and Netlify from AI agents.",
   "source_repo": "apex-500/deploy-mcp-server",
   "source_url": "https://github.com/apex-500/deploy-mcp-server",
-  "install": "npx -y deploy-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/apex-500/deploy-mcp-server\n# See source for mcpServers config block"
 }

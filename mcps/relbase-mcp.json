@@ -3,5 +3,5 @@
   "description": "Enables MCP clients like Cursor to manage RelBase diagrams and projects through the RelBase REST API, including listing, retrieving, creating, updating, and deleting diagrams.",
   "source_repo": "evgeny-tc/relbase-mcp",
   "source_url": "https://github.com/evgeny-tc/relbase-mcp",
-  "install": "npx -y relbase-mcp"
+  "install": "# git clone --depth 1 https://github.com/evgeny-tc/relbase-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Plays customizable audio notifications when code generation completes in the Cursor editor, eliminating the need to visually monitor for completions.",
   "source_repo": "bcharleson/sound-mcp",
   "source_url": "https://github.com/bcharleson/sound-mcp",
-  "install": "npx -y sound-mcp"
+  "install": "# git clone --depth 1 https://github.com/bcharleson/sound-mcp\n# See source for mcpServers config block"
 }

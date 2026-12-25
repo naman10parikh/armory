@@ -3,5 +3,5 @@
   "description": "Enables transforming raw bug notes into structured defect reports (Summary, Steps, Expected vs Actual, Priority) via a prompt template.",
   "source_repo": "proGabby/bugforge-mcp-server",
   "source_url": "https://github.com/proGabby/bugforge-mcp-server",
-  "install": "npx -y bugforge-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/proGabby/bugforge-mcp-server\n# See source for mcpServers config block"
 }

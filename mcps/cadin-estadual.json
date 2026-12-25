@@ -3,5 +3,5 @@
   "description": "MCP server to query Brazilian state CADIN registry for CPF/CNPJ, providing debt situation across state finance departments. Read-only and works with any MCP client.",
   "source_repo": "mcp-dir/cadin_estadual-mcp",
   "source_url": "https://github.com/mcp-dir/cadin_estadual-mcp",
-  "install": "npx -y cadin_estadual-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/cadin_estadual-mcp\n# See source for mcpServers config block"
 }

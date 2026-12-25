@@ -3,5 +3,5 @@
   "description": "MCP server for maintaining specific Wikidata items (person, company, publications) with read tools and a two-step write workflow that enforces sourced, human-approved batch edits.",
   "source_repo": "srjordan6/srj-wikidata-mcp",
   "source_url": "https://github.com/srjordan6/srj-wikidata-mcp",
-  "install": "npx -y srj-wikidata-mcp"
+  "install": "# git clone --depth 1 https://github.com/srjordan6/srj-wikidata-mcp\n# See source for mcpServers config block"
 }

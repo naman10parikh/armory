@@ -3,5 +3,5 @@
   "description": "Give your AI persistent, structured memory and let humans see it too. It stores project knowledge as Markdown files in a hierarchical tree, accessible via MCP tools and a built-in Web UI.",
   "source_repo": "teamstove/organized-context-datastore-mcp",
   "source_url": "https://github.com/teamstove/organized-context-datastore-mcp",
-  "install": "npx -y organized-context-datastore-mcp"
+  "install": "# git clone --depth 1 https://github.com/teamstove/organized-context-datastore-mcp\n# See source for mcpServers config block"
 }

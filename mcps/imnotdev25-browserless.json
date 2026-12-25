@@ -3,5 +3,5 @@
   "description": "Browser automation via Browserless.io for PDF generation, screenshots, content extraction, scraping, performance audits, and bot detection bypass.",
   "source_repo": "imnotdev25/browserless-mcp",
   "source_url": "https://github.com/imnotdev25/browserless-mcp",
-  "install": "npx -y browserless-mcp"
+  "install": "# git clone --depth 1 https://github.com/imnotdev25/browserless-mcp\n# See source for mcpServers config block"
 }

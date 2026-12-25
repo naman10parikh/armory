@@ -3,5 +3,5 @@
   "description": "Enables searching, comparing, and inspecting AI models by pricing, context window, and capabilities via the models.dev catalog.",
   "source_repo": "QAInsights/models-mcp",
   "source_url": "https://github.com/QAInsights/models-mcp",
-  "install": "npx -y models-mcp"
+  "install": "# git clone --depth 1 https://github.com/QAInsights/models-mcp\n# See source for mcpServers config block"
 }

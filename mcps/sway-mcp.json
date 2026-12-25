@@ -3,5 +3,5 @@
   "description": "Exposes Sway window manager commands as native tools for Claude Code, enabling window management, workspace navigation, and display configuration through natural language.",
   "source_repo": "kefimoto/sway-mcp",
   "source_url": "https://github.com/kefimoto/sway-mcp",
-  "install": "npx -y sway-mcp"
+  "install": "# git clone --depth 1 https://github.com/kefimoto/sway-mcp\n# See source for mcpServers config block"
 }

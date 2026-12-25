@@ -3,5 +3,5 @@
   "description": "A comprehensive MCP server that provides AI assistants with natural language access to Apple Calendar, enabling reading, searching, creating, and managing calendar events.",
   "source_repo": "andrewbergsma/apple-calendar-mcp",
   "source_url": "https://github.com/andrewbergsma/apple-calendar-mcp",
-  "install": "npx -y apple-calendar-mcp"
+  "install": "# git clone --depth 1 https://github.com/andrewbergsma/apple-calendar-mcp\n# See source for mcpServers config block"
 }

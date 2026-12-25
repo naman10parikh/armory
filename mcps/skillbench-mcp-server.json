@@ -3,5 +3,5 @@
   "description": "Runs coding tasks with and without a skill file, reports behavior deltas and variance, and generates JSON or Markdown readiness reports.",
   "source_repo": "redkoai/skillbench-mcp-server",
   "source_url": "https://github.com/redkoai/skillbench-mcp-server",
-  "install": "npx -y skillbench-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/redkoai/skillbench-mcp-server\n# See source for mcpServers config block"
 }

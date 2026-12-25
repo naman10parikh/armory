@@ -3,5 +3,5 @@
   "description": "Enables AI agents to purchase Telegram Stars, Premium, and TON top-ups by building unsigned transactions for the agent's TON wallet to sign.",
   "source_repo": "hotonlabs/hoton-mcp",
   "source_url": "https://github.com/hotonlabs/hoton-mcp",
-  "install": "npx -y hoton-mcp"
+  "install": "# git clone --depth 1 https://github.com/hotonlabs/hoton-mcp\n# See source for mcpServers config block"
 }

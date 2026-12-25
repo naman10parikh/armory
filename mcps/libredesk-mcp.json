@@ -3,5 +3,5 @@
   "description": "MCP server that exposes the complete Libredesk REST API (54 endpoints) as tools, enabling natural language management of conversations, contacts, agents, teams, and more for the open-source customer support desk.",
   "source_repo": "metanmai/libredesk-mcp",
   "source_url": "https://github.com/metanmai/libredesk-mcp",
-  "install": "npx -y libredesk-mcp"
+  "install": "# git clone --depth 1 https://github.com/metanmai/libredesk-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for managing Homebox inventory via AI assistants, enabling item management, location organization, and label categorization.",
   "source_repo": "oangelo/homebox-mcp",
   "source_url": "https://github.com/oangelo/homebox-mcp",
-  "install": "npx -y homebox-mcp"
+  "install": "# git clone --depth 1 https://github.com/oangelo/homebox-mcp\n# See source for mcpServers config block"
 }

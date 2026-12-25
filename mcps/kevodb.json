@@ -3,5 +3,5 @@
   "description": "Provides a standardized key-value database interface for persistent storage with transaction support, enabling read, write, and query operations on structured data",
   "source_repo": "kevodb/kevo-mcp",
   "source_url": "https://github.com/kevodb/kevo-mcp",
-  "install": "npx -y kevo-mcp"
+  "install": "# git clone --depth 1 https://github.com/kevodb/kevo-mcp\n# See source for mcpServers config block"
 }

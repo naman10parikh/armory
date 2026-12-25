@@ -3,5 +3,5 @@
   "description": "Turns Cursor into a full software factory with 10 specialist agents (PM, Architect, Backend, Frontend, etc.) as a local MCP server, keeping code on your machine.",
   "source_repo": "TresorAlad/Software-Factory-MCP",
   "source_url": "https://github.com/TresorAlad/Software-Factory-MCP",
-  "install": "npx -y Software-Factory-MCP"
+  "install": "# git clone --depth 1 https://github.com/TresorAlad/Software-Factory-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Lightweight server that captures and manages stdout logs from multiple processes through a named pipe system, maintaining a 100-entry log history and providing robust querying and filtering capabilities for debugging and real-time monitoring.",
   "source_repo": "amitdeshmukh/stdout-mcp-server",
   "source_url": "https://github.com/amitdeshmukh/stdout-mcp-server",
-  "install": "npx -y stdout-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/amitdeshmukh/stdout-mcp-server\n# See source for mcpServers config block"
 }

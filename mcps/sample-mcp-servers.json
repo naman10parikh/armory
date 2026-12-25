@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "xiehust/sample-mcp-servers",
   "source_url": "https://mcp.so/server/sample-mcp-servers/xiehust",
-  "install": "# git clone --depth 1 https://mcp.so/server/sample-mcp-servers/xiehust\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/xiehust/sample-mcp-servers\n# See source for mcpServers config block"
 }

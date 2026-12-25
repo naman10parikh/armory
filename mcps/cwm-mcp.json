@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "jasondsmith72/CWM-MCP",
   "source_url": "https://mcp.so/server/CWM-MCP/jasondsmith72",
-  "install": "npx -y CWM-MCP"
+  "install": "# git clone --depth 1 https://github.com/jasondsmith72/CWM-MCP\n# See source for mcpServers config block"
 }

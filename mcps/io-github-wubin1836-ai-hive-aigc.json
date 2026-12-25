@@ -3,5 +3,5 @@
   "description": "AI Hive AIGC MCP server enables commercial image and video generation for e-commerce, marketing, and advertising, with model discovery, media upload, generation tasks, and polling.",
   "source_repo": "wubin1836/ai-hive-mcp-server",
   "source_url": "https://github.com/wubin1836/ai-hive-mcp-server",
-  "install": "npx -y ai-hive-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/wubin1836/ai-hive-mcp-server\n# See source for mcpServers config block"
 }

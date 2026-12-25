@@ -3,5 +3,5 @@
   "description": "Connects MCP-compatible AI tools to ScrumDo boards, enabling card, task, comment, and search operations without manual copy-pasting.",
   "source_repo": "ScrumDoLLC/scrumdo-mcp",
   "source_url": "https://github.com/ScrumDoLLC/scrumdo-mcp",
-  "install": "npx -y scrumdo-mcp"
+  "install": "# git clone --depth 1 https://github.com/ScrumDoLLC/scrumdo-mcp\n# See source for mcpServers config block"
 }

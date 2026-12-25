@@ -3,5 +3,5 @@
   "description": "Provides a bridge between Marketo's REST API and form management operations, enabling marketing teams to retrieve, approve, and clone forms without writing API code or switching context.",
   "source_repo": "alexleventer/marketo-mcp",
   "source_url": "https://github.com/alexleventer/marketo-mcp",
-  "install": "npx -y marketo-mcp"
+  "install": "# git clone --depth 1 https://github.com/alexleventer/marketo-mcp\n# See source for mcpServers config block"
 }

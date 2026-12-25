@@ -3,5 +3,5 @@
   "description": "Stores journal entries locally with semantic search using multilingual embeddings, and optionally syncs to a Git remote.",
   "source_repo": "baleen37/private-journal-mcp",
   "source_url": "https://github.com/baleen37/private-journal-mcp",
-  "install": "npx -y private-journal-mcp"
+  "install": "# git clone --depth 1 https://github.com/baleen37/private-journal-mcp\n# See source for mcpServers config block"
 }

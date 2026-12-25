@@ -3,5 +3,5 @@
   "description": "Enables UI debugging on physical iOS devices by bridging to an in-app DebugBridge HTTP service, supporting UI inspection, element interaction, log retrieval, and runtime validation.",
   "source_repo": "Immmmmmortal1/UI-dbugbridge-mcp",
   "source_url": "https://github.com/Immmmmmortal1/UI-dbugbridge-mcp",
-  "install": "npx -y UI-dbugbridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/Immmmmmortal1/UI-dbugbridge-mcp\n# See source for mcpServers config block"
 }

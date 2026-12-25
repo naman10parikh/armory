@@ -3,5 +3,5 @@
   "description": "Enables Claude and other MCP clients to interact with Plutio's business platform resources including CRM, projects, invoicing, and more through structured tools.",
   "source_repo": "thecreativelabs/plutio-mcp",
   "source_url": "https://github.com/thecreativelabs/plutio-mcp",
-  "install": "npx -y plutio-mcp"
+  "install": "# git clone --depth 1 https://github.com/thecreativelabs/plutio-mcp\n# See source for mcpServers config block"
 }

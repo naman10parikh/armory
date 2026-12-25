@@ -3,5 +3,5 @@
   "description": "A Django MCP server that exposes tools and resources to AI agents using simple decorators, with auto-discovery, type safety, and custom authentication.",
   "source_repo": "99rig/django-mcp-server",
   "source_url": "https://github.com/99rig/django-mcp-server",
-  "install": "npx -y django-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/99rig/django-mcp-server\n# See source for mcpServers config block"
 }

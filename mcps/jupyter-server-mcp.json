@@ -3,5 +3,5 @@
   "description": "A configurable MCP server extension for Jupyter Server that enables dynamic registration of Python functions as tools accessible to MCP clients from a running Jupyter Server.",
   "source_repo": "jupyter-ai-contrib/jupyter-server-mcp",
   "source_url": "https://github.com/jupyter-ai-contrib/jupyter-server-mcp",
-  "install": "npx -y jupyter-server-mcp"
+  "install": "# git clone --depth 1 https://github.com/jupyter-ai-contrib/jupyter-server-mcp\n# See source for mcpServers config block"
 }

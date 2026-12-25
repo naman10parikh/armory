@@ -3,5 +3,5 @@
   "description": "Zero-knowledge encrypted vault providing persistent, encrypted storage for AI agents.",
   "source_repo": "stephenballot-ai/legacy-shield",
   "source_url": "https://github.com/stephenballot-ai/legacy-shield/tree/HEAD/packages/mcp-server",
-  "install": "# git clone --depth 1 https://github.com/stephenballot-ai/legacy-shield/tree/HEAD/packages/mcp-server\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/stephenballot-ai/legacy-shield\n# See source for mcpServers config block"
 }

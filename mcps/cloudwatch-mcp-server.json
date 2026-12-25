@@ -3,5 +3,5 @@
   "description": "Enables an AI assistant to read and query Amazon CloudWatch metrics, logs, and alarms through read-only MCP tools.",
   "source_repo": "tahanadeem125/cloudwatch-mcp-server",
   "source_url": "https://github.com/tahanadeem125/cloudwatch-mcp-server",
-  "install": "npx -y cloudwatch-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tahanadeem125/cloudwatch-mcp-server\n# See source for mcpServers config block"
 }

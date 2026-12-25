@@ -3,5 +3,5 @@
   "description": "Provide AI agents with contextual knowledge using Pinecone Assistant.",
   "source_repo": "pinecone-io/assistant-mcp",
   "source_url": "https://github.com/pinecone-io/assistant-mcp",
-  "install": "npx -y assistant-mcp"
+  "install": "# git clone --depth 1 https://github.com/pinecone-io/assistant-mcp\n# See source for mcpServers config block"
 }

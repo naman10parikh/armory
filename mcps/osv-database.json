@@ -3,5 +3,5 @@
   "description": "Integrates with the OSV Database API to query for security vulnerabilities in software packages, retrieve CVE information, and identify affected and fixed versions.",
   "source_repo": "edenyavin/osv-mcp",
   "source_url": "https://github.com/edenyavin/osv-mcp",
-  "install": "npx -y osv-mcp"
+  "install": "# git clone --depth 1 https://github.com/edenyavin/osv-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides LLM-based access to IETF documents such as RFCs, Internet-Drafts, STD/BCP/FYI series, and errata through a Model Context Protocol server.",
   "source_repo": "acquo/ietf-rfc-mcp",
   "source_url": "https://github.com/acquo/ietf-rfc-mcp",
-  "install": "npx -y ietf-rfc-mcp"
+  "install": "# git clone --depth 1 https://github.com/acquo/ietf-rfc-mcp\n# See source for mcpServers config block"
 }

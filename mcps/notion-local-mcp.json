@@ -3,5 +3,5 @@
   "description": "Reads the local SQLite cache of the Notion desktop app to enable fast, offline search and retrieval of Notion pages from Claude.",
   "source_repo": "lu1ee/notion-local-mcp",
   "source_url": "https://github.com/lu1ee/notion-local-mcp",
-  "install": "npx -y notion-local-mcp"
+  "install": "# git clone --depth 1 https://github.com/lu1ee/notion-local-mcp\n# See source for mcpServers config block"
 }

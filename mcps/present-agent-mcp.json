@@ -3,5 +3,5 @@
   "description": "Find 5 explainable, personalized gift recommendations from inside any MCP client by reasoning about relationship, occasion, and context.",
   "source_repo": "GuillaumeRacine/present-agent-mcp",
   "source_url": "https://github.com/GuillaumeRacine/present-agent-mcp",
-  "install": "npx -y present-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/GuillaumeRacine/present-agent-mcp\n# See source for mcpServers config block"
 }

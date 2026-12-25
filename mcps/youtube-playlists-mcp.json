@@ -3,5 +3,5 @@
   "description": "A simple MCP server to manage YouTube playlists built in TypeScript.",
   "source_repo": "jeromeberg/youtube-playlists-mcp",
   "source_url": "https://github.com/jeromeberg/youtube-playlists-mcp",
-  "install": "npx -y youtube-playlists-mcp"
+  "install": "# git clone --depth 1 https://github.com/jeromeberg/youtube-playlists-mcp\n# See source for mcpServers config block"
 }

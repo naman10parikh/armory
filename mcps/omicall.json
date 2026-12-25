@@ -3,5 +3,5 @@
   "description": "Call center and multi-channel platform providing 80+ tools for telephony, ticketing, Zalo, Facebook, Telegram, and LiveTalk.",
   "source_repo": "vihatteam/omicall-mcp",
   "source_url": "https://github.com/vihatteam/omicall-mcp",
-  "install": "npx -y omicall-mcp"
+  "install": "# git clone --depth 1 https://github.com/vihatteam/omicall-mcp\n# See source for mcpServers config block"
 }

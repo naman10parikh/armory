@@ -3,5 +3,5 @@
   "description": "AI agent governance MCP server with policy enforcement, quantum-safe audit trails (ML-DSA), multi-party authorization, and compliance reporting. Check policies, sign actions, and verify signatures through MCP tools.",
   "source_repo": "jagmarques/asqav-mcp",
   "source_url": "https://github.com/jagmarques/asqav-mcp",
-  "install": "npx -y asqav-mcp"
+  "install": "# git clone --depth 1 https://github.com/jagmarques/asqav-mcp\n# See source for mcpServers config block"
 }

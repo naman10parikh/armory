@@ -3,5 +3,5 @@
   "description": "rivalsearch",
   "source_repo": "",
   "source_url": "https://smithery.ai/servers/rashforddamion/rivalsearch",
-  "install": "# git clone --depth 1 https://smithery.ai/servers/rashforddamion/rivalsearch\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://smithery.ai/servers/rashforddamion/rivalsearch"
 }

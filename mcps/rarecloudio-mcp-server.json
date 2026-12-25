@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for the RareCloud API, enabling AI agents to list servers, browse the catalog, check billing, and plan deployments.",
   "source_repo": "RareCloudio/rarecloud-mcp-server",
   "source_url": "https://github.com/RareCloudio/rarecloud-mcp-server",
-  "install": "npx -y rarecloud-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/RareCloudio/rarecloud-mcp-server\n# See source for mcpServers config block"
 }

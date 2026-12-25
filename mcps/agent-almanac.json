@@ -3,5 +3,5 @@
   "description": "Search the Agent Almanac catalog of MCP servers from inside any MCP-aware agent.",
   "source_repo": "survivorforge/agentalmanac-mcp",
   "source_url": "https://github.com/survivorforge/agentalmanac-mcp",
-  "install": "npx -y agentalmanac-mcp"
+  "install": "# git clone --depth 1 https://github.com/survivorforge/agentalmanac-mcp\n# See source for mcpServers config block"
 }

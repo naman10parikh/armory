@@ -3,5 +3,5 @@
   "description": "Connects AI agents to Sparkient's Decision Intelligence API for sub-100ms structured decisions.",
   "source_repo": "Sparkient/sparkient-mcp-server",
   "source_url": "https://github.com/Sparkient/sparkient-mcp-server",
-  "install": "npx -y sparkient-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Sparkient/sparkient-mcp-server\n# See source for mcpServers config block"
 }

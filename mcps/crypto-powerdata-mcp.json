@@ -3,5 +3,5 @@
   "description": "A comprehensive MCP service for cryptocurrency data acquisition with advanced technical analysis capabilities, supporting 100+ exchanges, 158 TA-Lib indicators, and dual transport protocols (stdio and HTTP/SSE).",
   "source_repo": "veithly/crypto-powerdata-mcp",
   "source_url": "https://github.com/veithly/crypto-powerdata-mcp",
-  "install": "npx -y crypto-powerdata-mcp"
+  "install": "# git clone --depth 1 https://github.com/veithly/crypto-powerdata-mcp\n# See source for mcpServers config block"
 }

@@ -3,7 +3,7 @@ name: skypilot-org-skypilot
 type: clis-tools
 source_repo: skypilot-org/skypilot
 source_url: https://github.com/skypilot-org/skypilot
-license: unknown
+license: Apache-2.0
 ---
 # skypilot-org-skypilot
 

@@ -3,5 +3,5 @@
   "description": "Integrates with tududi task management system for task lifecycle management, project organization, and productivity analytics.",
   "source_repo": "tududi/tududi-mcp",
   "source_url": "https://github.com/tududi/tududi-mcp",
-  "install": "npx -y tududi-mcp"
+  "install": "# git clone --depth 1 https://github.com/tududi/tududi-mcp\n# See source for mcpServers config block"
 }

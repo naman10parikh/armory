@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform identity verification, KYC/KYB, PEP & sanctions screening, bank statement analysis, and workflow automation via the Model Context Protocol.",
   "source_repo": "Deep-Identity-Inc/deepidv-mcp-server",
   "source_url": "https://github.com/Deep-Identity-Inc/deepidv-mcp-server",
-  "install": "npx -y deepidv-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Deep-Identity-Inc/deepidv-mcp-server\n# See source for mcpServers config block"
 }

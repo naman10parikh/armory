@@ -3,5 +3,5 @@
   "description": "MCP server for Scribefy — extract YouTube transcripts from Claude Desktop, Cursor, Windsurf, ChatGPT custom GPTs, or any other MCP-compatible client.",
   "source_repo": "MKirovBG/scribefy-mcp",
   "source_url": "https://github.com/MKirovBG/scribefy-mcp",
-  "install": "npx -y scribefy-mcp"
+  "install": "# git clone --depth 1 https://github.com/MKirovBG/scribefy-mcp\n# See source for mcpServers config block"
 }

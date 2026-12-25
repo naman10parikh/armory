@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "modelcontextprotocol/aws-kb-retrieval-server",
   "source_url": "https://mcp.so/server/aws-kb-retrieval-server/modelcontextprotocol",
-  "install": "# git clone --depth 1 https://mcp.so/server/aws-kb-retrieval-server/modelcontextprotocol\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/modelcontextprotocol/aws-kb-retrieval-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Semantic search over Lenny Rachitsky's podcast transcripts using ChromaDB and BGE embeddings for product strategy insights.",
   "source_repo": "mpnikhil/lenny-rag-mcp",
   "source_url": "https://github.com/mpnikhil/lenny-rag-mcp",
-  "install": "npx -y lenny-rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/mpnikhil/lenny-rag-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with Readwise to access and manipulate reading data, enabling document search, highlight retrieval, and filtering by categories, tags, or date ranges for research and knowledge management workflows.",
   "source_repo": "kiseki-technologies/kiseki-labs-readwise-mcp",
   "source_url": "https://github.com/kiseki-technologies/kiseki-labs-readwise-mcp",
-  "install": "npx -y kiseki-labs-readwise-mcp"
+  "install": "# git clone --depth 1 https://github.com/kiseki-technologies/kiseki-labs-readwise-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables reading subreddit posts, comments, user profiles, searching Reddit, and submitting posts, comments, or votes via natural language commands.",
   "source_repo": "tonyzorin/reddit-mcp",
   "source_url": "https://github.com/tonyzorin/reddit-mcp",
-  "install": "npx -y reddit-mcp"
+  "install": "# git clone --depth 1 https://github.com/tonyzorin/reddit-mcp\n# See source for mcpServers config block"
 }

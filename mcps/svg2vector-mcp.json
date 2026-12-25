@@ -3,5 +3,5 @@
   "description": "MCP server for converting SVG files to Android Vector Drawable XML, enabling seamless integration with Figma MCP for Android development.",
   "source_repo": "SuLG-ik/svg2vector-mcp",
   "source_url": "https://github.com/SuLG-ik/svg2vector-mcp",
-  "install": "npx -y svg2vector-mcp"
+  "install": "# git clone --depth 1 https://github.com/SuLG-ik/svg2vector-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Validates Mermaid diagram syntax and renders diagrams as SVG images with detailed error reporting.",
   "source_repo": "lf112/mermaid-validator-mcp",
   "source_url": "https://github.com/lf112/mermaid-validator-mcp",
-  "install": "npx -y mermaid-validator-mcp"
+  "install": "# git clone --depth 1 https://github.com/lf112/mermaid-validator-mcp\n# See source for mcpServers config block"
 }

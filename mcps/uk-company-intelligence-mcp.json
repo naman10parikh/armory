@@ -3,5 +3,5 @@
   "description": "Provides instant access to verified, enriched business intelligence for any UK company, including legal identity, financial health, web presence, and hiring activity in a single call.",
   "source_repo": "QuantaMind-git/uk-company-intelligence-mcp",
   "source_url": "https://github.com/QuantaMind-git/uk-company-intelligence-mcp",
-  "install": "npx -y uk-company-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/QuantaMind-git/uk-company-intelligence-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Reach for andrealufino/aapl-ads-mcp when you need the MCP server it provides.",
   "source_repo": "andrealufino/aapl-ads-mcp",
   "source_url": "https://github.com/andrealufino/aapl-ads-mcp",
-  "install": "npx -y aapl-ads-mcp"
+  "install": "# git clone --depth 1 https://github.com/andrealufino/aapl-ads-mcp\n# See source for mcpServers config block"
 }

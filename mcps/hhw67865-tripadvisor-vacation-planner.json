@@ -3,5 +3,5 @@
   "description": "Integrates with TripAdvisor's API to enable vacation planning, destination exploration, and informed decision-making about accommodations and activities through location searches, nearby discovery, and interactive itinerary creation.",
   "source_repo": "hhw67865/tripadvisor-mcp-server",
   "source_url": "https://github.com/hhw67865/tripadvisor-mcp-server",
-  "install": "npx -y tripadvisor-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/hhw67865/tripadvisor-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Local MCP server for building an agent-facing integration around DreamSourceLab DSView. Enables native logic capture, protocol decode, and analysis with artifact management for I2C, SPI, and UART.",
   "source_repo": "modelclixxo/DSView-mcp",
   "source_url": "https://github.com/modelclixxo/DSView-mcp",
-  "install": "npx -y DSView-mcp"
+  "install": "# git clone --depth 1 https://github.com/modelclixxo/DSView-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Automatically extracts subtitles, captures screenshots at specified timestamps, and generates structured Obsidian markdown notes from YouTube videos using Claude AI.",
   "source_repo": "mohsinkhadim59/youtube-obsidian-mcp",
   "source_url": "https://github.com/mohsinkhadim59/youtube-obsidian-mcp",
-  "install": "npx -y youtube-obsidian-mcp"
+  "install": "# git clone --depth 1 https://github.com/mohsinkhadim59/youtube-obsidian-mcp\n# See source for mcpServers config block"
 }

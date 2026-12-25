@@ -3,5 +3,5 @@
   "description": "Enables AI agents to stake tokens for skill acquisition and verify staking verdicts via the Elyan Staking SDK.",
   "source_repo": "nkar123412-hub/elyan-mcp-server",
   "source_url": "https://github.com/nkar123412-hub/elyan-mcp-server",
-  "install": "npx -y elyan-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nkar123412-hub/elyan-mcp-server\n# See source for mcpServers config block"
 }

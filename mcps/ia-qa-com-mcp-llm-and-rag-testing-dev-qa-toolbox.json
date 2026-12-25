@@ -3,5 +3,5 @@
   "description": "IA-QA as an MCP Server Use IA-QA's developer tools to test your llm agents RAG ai tools, directly from Cursor, Claude Desktop, Windsurf, or any AI agent without leaving your IDE. Many classical testing tools too ! Enjoy ! No API key. No signup. Free.",
   "source_repo": "",
   "source_url": "https://www.ia-qa.com/mcp-server",
-  "install": "# git clone --depth 1 https://www.ia-qa.com/mcp-server\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://www.ia-qa.com/mcp-server"
 }

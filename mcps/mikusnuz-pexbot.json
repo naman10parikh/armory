@@ -3,5 +3,5 @@
   "description": "Simulated crypto trading with real-time Upbit prices and autonomous trading modes.",
   "source_repo": "mikusnuz/pexbot-mcp",
   "source_url": "https://github.com/mikusnuz/pexbot-mcp",
-  "install": "npx -y pexbot-mcp"
+  "install": "# git clone --depth 1 https://github.com/mikusnuz/pexbot-mcp\n# See source for mcpServers config block"
 }

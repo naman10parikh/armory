@@ -3,5 +3,5 @@
   "description": "Integrates with Postman's API management platform to enable automated API testing, documentation, and workflow management for developers and QA engineers.",
   "source_repo": "delano/postman-mcp-server",
   "source_url": "https://github.com/delano/postman-mcp-server",
-  "install": "npx -y postman-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/delano/postman-mcp-server\n# See source for mcpServers config block"
 }

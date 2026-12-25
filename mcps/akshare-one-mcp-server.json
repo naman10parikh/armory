@@ -3,5 +3,5 @@
   "description": "Provide access to Chinese stock market data including historical prices, real-time data, news, and financial statements. Retrieve comprehensive financial information for stocks with flexible parameters. Enhance your financial analysis and decision-making with up-to-date market insights.",
   "source_repo": "zwldarren/akshare-one-mcp",
   "source_url": "https://github.com/zwldarren/akshare-one-mcp",
-  "install": "npx -y akshare-one-mcp"
+  "install": "# git clone --depth 1 https://github.com/zwldarren/akshare-one-mcp\n# See source for mcpServers config block"
 }

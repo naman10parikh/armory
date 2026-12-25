@@ -3,5 +3,5 @@
   "description": "Provides Korean Standard Dictionary lookup from the National Institute of the Korean Language via SQLite-backed search.",
   "source_repo": "dahlia/ko-stdict-mcp",
   "source_url": "https://github.com/dahlia/ko-stdict-mcp",
-  "install": "npx -y ko-stdict-mcp"
+  "install": "# git clone --depth 1 https://github.com/dahlia/ko-stdict-mcp\n# See source for mcpServers config block"
 }

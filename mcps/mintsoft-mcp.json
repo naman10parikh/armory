@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server for the Mintsoft warehouse management system, enabling LLM clients to look up orders, products, stock, inbound, returns, and reports, with guarded write capabilities.",
   "source_repo": "AhamadFalah/mintsoft-mcp",
   "source_url": "https://github.com/AhamadFalah/mintsoft-mcp",
-  "install": "npx -y mintsoft-mcp"
+  "install": "# git clone --depth 1 https://github.com/AhamadFalah/mintsoft-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Tihi321/ts-mcp-server",
   "source_url": "https://mcp.so/server/ts-mcp-server/Tihi321",
-  "install": "npx -y ts-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Tihi321/ts-mcp-server\n# See source for mcpServers config block"
 }

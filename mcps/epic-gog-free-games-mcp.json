@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that reports free games on Epic Games Store and GOG.com using public endpoints, without requiring any account or credentials.",
   "source_repo": "OnTarget600/epic-gog-free-games-mcp",
   "source_url": "https://github.com/OnTarget600/epic-gog-free-games-mcp",
-  "install": "npx -y epic-gog-free-games-mcp"
+  "install": "# git clone --depth 1 https://github.com/OnTarget600/epic-gog-free-games-mcp\n# See source for mcpServers config block"
 }

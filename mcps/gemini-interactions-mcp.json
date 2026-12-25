@@ -3,5 +3,5 @@
   "description": "A FastMCP server for stateful Gemini conversations with automatic Google Search grounding.",
   "source_repo": "DigiBugCat/gemini-interactions-mcp",
   "source_url": "https://github.com/DigiBugCat/gemini-interactions-mcp",
-  "install": "npx -y gemini-interactions-mcp"
+  "install": "# git clone --depth 1 https://github.com/DigiBugCat/gemini-interactions-mcp\n# See source for mcpServers config block"
 }

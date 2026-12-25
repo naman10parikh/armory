@@ -3,5 +3,5 @@
   "description": "Integrates with the Congress.gov API to retrieve US legislative data including bills, amendments, voting records, committee information, member details, and congressional communications for political research and policy analysis workflows.",
   "source_repo": "ashwinsundar/congress_gov_mcp",
   "source_url": "https://github.com/ashwinsundar/congress_gov_mcp",
-  "install": "npx -y congress_gov_mcp"
+  "install": "# git clone --depth 1 https://github.com/ashwinsundar/congress_gov_mcp\n# See source for mcpServers config block"
 }

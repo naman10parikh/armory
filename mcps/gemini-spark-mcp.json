@@ -3,5 +3,5 @@
   "description": "Deployable MCP server for GitHub and Vercel integration. Enables creating repos, pushing multiple files in a single commit, deploying projects to Vercel, managing environment variables, and combined deploy workflows via natural language.",
   "source_repo": "AditechIO7x/gemini-spark-mcp",
   "source_url": "https://github.com/AditechIO7x/gemini-spark-mcp",
-  "install": "npx -y gemini-spark-mcp"
+  "install": "# git clone --depth 1 https://github.com/AditechIO7x/gemini-spark-mcp\n# See source for mcpServers config block"
 }

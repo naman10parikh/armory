@@ -3,5 +3,5 @@
   "description": "MCP server to ask research questions about real-world datasets and get actual database records back, with auto-registration and trial credit.",
   "source_repo": "microqueryhq/microquery-mcp",
   "source_url": "https://github.com/microqueryhq/microquery-mcp",
-  "install": "npx -y microquery-mcp"
+  "install": "# git clone --depth 1 https://github.com/microqueryhq/microquery-mcp\n# See source for mcpServers config block"
 }

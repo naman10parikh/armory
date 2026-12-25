@@ -3,5 +3,5 @@
   "description": "Persistent personal context layer that loads your identity, projects, and decisions into any MCP-compatible AI tool automatically.",
   "source_repo": "july-blue-sky-llc/cachetank-mcp",
   "source_url": "https://github.com/july-blue-sky-llc/cachetank-mcp",
-  "install": "npx -y cachetank-mcp"
+  "install": "# git clone --depth 1 https://github.com/july-blue-sky-llc/cachetank-mcp\n# See source for mcpServers config block"
 }

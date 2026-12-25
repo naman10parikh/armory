@@ -3,5 +3,5 @@
   "description": "Live LinkedIn data for AI agents: 44 tools for profiles, companies, jobs, posts, people search, job-change signals and email finding. Hosted remote server (streamable HTTP) - your agent never touches your own LinkedIn account. 300 free credits on signup, no card. Dockerfile in repo bridges stdio cli",
   "source_repo": "baldiga/zooq-mcp",
   "source_url": "https://github.com/baldiga/zooq-mcp",
-  "install": "npx -y zooq-mcp"
+  "install": "# git clone --depth 1 https://github.com/baldiga/zooq-mcp\n# See source for mcpServers config block"
 }

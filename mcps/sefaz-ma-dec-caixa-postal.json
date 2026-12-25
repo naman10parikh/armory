@@ -3,5 +3,5 @@
   "description": "MCP server that enables querying SEFAZ MA DEC Caixa Postal information from the official source through a single tool. Works with any MCP client and uses prepaid credits, with no platform credentials required.",
   "source_repo": "mcp-dir/sefaz_ma_dec_caixa_postal-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_ma_dec_caixa_postal-mcp",
-  "install": "npx -y sefaz_ma_dec_caixa_postal-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_ma_dec_caixa_postal-mcp\n# See source for mcpServers config block"
 }

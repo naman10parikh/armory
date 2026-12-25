@@ -3,5 +3,5 @@
   "description": "Enables building MCP servers using TypeSpec, with tools for learning, scaffolding projects, and compiling TypeSpec to generate server assets.",
   "source_repo": "bterlson/typespec-mcp",
   "source_url": "https://github.com/bterlson/typespec-mcp",
-  "install": "npx -y typespec-mcp"
+  "install": "# git clone --depth 1 https://github.com/bterlson/typespec-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables MCP-compatible clients to delegate senior software engineering tasks like code generation, review, Jira management, and architecture recommendations to a model with a senior engineer persona.",
   "source_repo": "ThakurAnketPratapSingh/codeforge-mcp",
   "source_url": "https://github.com/ThakurAnketPratapSingh/codeforge-mcp",
-  "install": "npx -y codeforge-mcp"
+  "install": "# git clone --depth 1 https://github.com/ThakurAnketPratapSingh/codeforge-mcp\n# See source for mcpServers config block"
 }

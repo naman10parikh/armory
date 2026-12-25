@@ -3,5 +3,5 @@
   "description": "Enables personalized book recommendations by managing reading profiles and preferences, with tools to add genres, authors, and track books, then get AI-powered suggestions.",
   "source_repo": "dinasaur404/BestReads-MCP-Server",
   "source_url": "https://github.com/dinasaur404/BestReads-MCP-Server",
-  "install": "npx -y BestReads-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/dinasaur404/BestReads-MCP-Server\n# See source for mcpServers config block"
 }

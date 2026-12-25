@@ -3,5 +3,5 @@
   "description": "Persistent brain, memory, loop controller, and reminder engine for AI coding agents.",
   "source_repo": "neuralnexustech/cortex-mcp",
   "source_url": "https://github.com/neuralnexustech/cortex-mcp",
-  "install": "npx -y cortex-mcp"
+  "install": "# git clone --depth 1 https://github.com/neuralnexustech/cortex-mcp\n# See source for mcpServers config block"
 }

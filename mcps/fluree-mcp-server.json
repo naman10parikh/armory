@@ -3,5 +3,5 @@
   "description": "A Node.js gateway that exposes FlureeDB functionality through MCP, enabling LLM clients to query, mutate, and manage Fluree ledgers interactively.",
   "source_repo": "UDAIBHAT/Fluree_MCP_Server",
   "source_url": "https://github.com/UDAIBHAT/Fluree_MCP_Server",
-  "install": "npx -y Fluree_MCP_Server"
+  "install": "# git clone --depth 1 https://github.com/UDAIBHAT/Fluree_MCP_Server\n# See source for mcpServers config block"
 }

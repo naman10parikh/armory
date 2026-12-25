@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage Backlog projects, issues, wikis, and pull requests via natural language, with multi-space support and secure OAuth authentication.",
   "source_repo": "midnight480/backlog-remote-mcp-server",
   "source_url": "https://github.com/midnight480/backlog-remote-mcp-server",
-  "install": "npx -y backlog-remote-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/midnight480/backlog-remote-mcp-server\n# See source for mcpServers config block"
 }

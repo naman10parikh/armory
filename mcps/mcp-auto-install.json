@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "MyPrototypeWhat/mcp-auto-install",
   "source_url": "https://mcp.so/server/mcp-auto-install/MyPrototypeWhat",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-auto-install/MyPrototypeWhat\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/MyPrototypeWhat/mcp-auto-install\n# See source for mcpServers config block"
 }

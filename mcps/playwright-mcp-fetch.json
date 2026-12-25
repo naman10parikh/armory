@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "kevinwatt/playwright-mcp-fetch",
   "source_url": "https://mcp.so/server/playwright-mcp-fetch/kevinwatt",
-  "install": "# git clone --depth 1 https://mcp.so/server/playwright-mcp-fetch/kevinwatt\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/kevinwatt/playwright-mcp-fetch\n# See source for mcpServers config block"
 }

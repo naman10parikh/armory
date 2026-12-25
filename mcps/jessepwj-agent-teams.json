@@ -3,5 +3,5 @@
   "description": "Enables Claude Code to coordinate AI worker agents as a team lead, spawning and managing Claude, Codex, and Gemini CLI subprocesses with push-based message routing.",
   "source_repo": "jessepwj/agent-teams-mcp",
   "source_url": "https://github.com/jessepwj/agent-teams-mcp",
-  "install": "npx -y agent-teams-mcp"
+  "install": "# git clone --depth 1 https://github.com/jessepwj/agent-teams-mcp\n# See source for mcpServers config block"
 }

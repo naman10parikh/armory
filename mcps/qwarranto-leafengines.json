@@ -3,5 +3,5 @@
   "description": "Agricultural AI for soil analysis, crop recommendations, and weather forecasts.",
   "source_repo": "qwarranto/leafengines-claude-mcp",
   "source_url": "https://github.com/qwarranto/leafengines-claude-mcp",
-  "install": "npx -y leafengines-claude-mcp"
+  "install": "# git clone --depth 1 https://github.com/qwarranto/leafengines-claude-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that provides AI-powered search and querying capabilities for the Vercel AI SDK documentation.",
   "source_repo": "IvanAmador/vercel-ai-docs-mcp",
   "source_url": "https://github.com/IvanAmador/vercel-ai-docs-mcp",
-  "install": "npx -y vercel-ai-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/IvanAmador/vercel-ai-docs-mcp\n# See source for mcpServers config block"
 }

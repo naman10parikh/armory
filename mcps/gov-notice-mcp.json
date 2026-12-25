@@ -3,5 +3,5 @@
   "description": "Enables searching, summarizing, and recommending government and public institution notices based on a user profile, with tools for collection and analysis.",
   "source_repo": "openit-mykim/gov-notice-mcp",
   "source_url": "https://github.com/openit-mykim/gov-notice-mcp",
-  "install": "npx -y gov-notice-mcp"
+  "install": "# git clone --depth 1 https://github.com/openit-mykim/gov-notice-mcp\n# See source for mcpServers config block"
 }

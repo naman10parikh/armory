@@ -3,5 +3,5 @@
   "description": "Forwards messages to the Designsystemet assistant endpoint, enabling access through MCP-compatible clients.",
   "source_repo": "simon-archer/designsystemet-mcp",
   "source_url": "https://github.com/simon-archer/designsystemet-mcp",
-  "install": "npx -y designsystemet-mcp"
+  "install": "# git clone --depth 1 https://github.com/simon-archer/designsystemet-mcp\n# See source for mcpServers config block"
 }

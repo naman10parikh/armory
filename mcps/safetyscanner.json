@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that detects scam indicators in transaction and part-time job postings, returning a risk score and evidence.",
   "source_repo": "sammkong/safetyscanner-mcp",
   "source_url": "https://github.com/sammkong/safetyscanner-mcp",
-  "install": "npx -y safetyscanner-mcp"
+  "install": "# git clone --depth 1 https://github.com/sammkong/safetyscanner-mcp\n# See source for mcpServers config block"
 }

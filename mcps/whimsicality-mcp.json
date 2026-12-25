@@ -3,5 +3,5 @@
   "description": "Provides persistent memory for AI agents, including context storage, facts, plans, RAG search, code snippets, and conversation compaction, enabling state to survive across sessions and processes.",
   "source_repo": "WhimsicalityLabs/Whimsicality-MCP",
   "source_url": "https://github.com/WhimsicalityLabs/Whimsicality-MCP",
-  "install": "npx -y Whimsicality-MCP"
+  "install": "# git clone --depth 1 https://github.com/WhimsicalityLabs/Whimsicality-MCP\n# See source for mcpServers config block"
 }

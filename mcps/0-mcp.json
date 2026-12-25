@@ -3,5 +3,5 @@
   "description": "Turns Django models into MCP tools and a REST API from a single class, and can generate a Django project from a MySQL or Postgres schema.",
   "source_repo": "ssjunior/0-mcp",
   "source_url": "https://github.com/ssjunior/0-mcp",
-  "install": "npx -y 0-mcp"
+  "install": "# git clone --depth 1 https://github.com/ssjunior/0-mcp\n# See source for mcpServers config block"
 }

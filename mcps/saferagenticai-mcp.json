@@ -3,5 +3,5 @@
   "description": "MCP server exposing the Safer Agentic AI safety framework: 238 patterns + 14 operational heuristics via 12 read-only stdio tools.",
   "source_repo": "NellInc/saferagenticai-mcp",
   "source_url": "https://github.com/NellInc/saferagenticai-mcp",
-  "install": "npx -y saferagenticai-mcp"
+  "install": "# git clone --depth 1 https://github.com/NellInc/saferagenticai-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with Holaspirit's API to provide access to organizational data for tasks like structure analysis, role management, and policy review.",
   "source_repo": "syucream/holaspirit-mcp-server",
   "source_url": "https://github.com/syucream/holaspirit-mcp-server",
-  "install": "npx -y holaspirit-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/syucream/holaspirit-mcp-server\n# See source for mcpServers config block"
 }

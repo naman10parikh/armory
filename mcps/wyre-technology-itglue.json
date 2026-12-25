@@ -3,5 +3,5 @@
   "description": "Provides AI access to IT Glue for managing organizations, configurations, passwords, and documentation assets.",
   "source_repo": "wyre-technology/itglue-mcp",
   "source_url": "https://github.com/wyre-technology/itglue-mcp",
-  "install": "npx -y itglue-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/itglue-mcp\n# See source for mcpServers config block"
 }

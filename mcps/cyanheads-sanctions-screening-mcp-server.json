@@ -3,5 +3,5 @@
   "description": "Screen names against consolidated OFAC, EU, UK, and UN sanctions lists and resolve legal entities via GLEIF, with offline fuzzy matching.",
   "source_repo": "cyanheads/sanctions-screening-mcp-server",
   "source_url": "https://github.com/cyanheads/sanctions-screening-mcp-server",
-  "install": "npx -y sanctions-screening-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/sanctions-screening-mcp-server\n# See source for mcpServers config block"
 }

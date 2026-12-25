@@ -3,5 +3,5 @@
   "description": "Integrates with Maven Central Repository to verify and retrieve dependency versions for automated project management and updates.",
   "source_repo": "bigsy/maven-mcp-server",
   "source_url": "https://github.com/bigsy/maven-mcp-server",
-  "install": "npx -y maven-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/bigsy/maven-mcp-server\n# See source for mcpServers config block"
 }

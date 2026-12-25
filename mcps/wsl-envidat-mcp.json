@@ -3,5 +3,5 @@
   "description": "MCP server for querying Swiss environmental research data from WSL/EnviDat, including forest, snow, avalanche, and biodiversity datasets. No API key required.",
   "source_repo": "malkreide/wsl-envidat-mcp",
   "source_url": "https://github.com/malkreide/wsl-envidat-mcp",
-  "install": "npx -y wsl-envidat-mcp"
+  "install": "# git clone --depth 1 https://github.com/malkreide/wsl-envidat-mcp\n# See source for mcpServers config block"
 }

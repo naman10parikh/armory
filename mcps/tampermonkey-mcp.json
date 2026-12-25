@@ -3,5 +3,5 @@
   "description": "MCP server that enables AI assistants to manage Tampermonkey userscripts via the Tampermonkey Editors browser extension, including listing, reading, creating, updating, and deleting scripts.",
   "source_repo": "Tampermonkey/tampermonkey-mcp",
   "source_url": "https://github.com/Tampermonkey/tampermonkey-mcp",
-  "install": "npx -y tampermonkey-mcp"
+  "install": "# git clone --depth 1 https://github.com/Tampermonkey/tampermonkey-mcp\n# See source for mcpServers config block"
 }

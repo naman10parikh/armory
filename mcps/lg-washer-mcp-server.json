@@ -3,5 +3,5 @@
   "description": "Enables an AI assistant to monitor and control an LG ThinQ washing machine, including retrieving live status, profiles, and sending start/stop commands via LG's ThinQ Connect API.",
   "source_repo": "madhukeshm/lg-washer-mcp",
   "source_url": "https://github.com/madhukeshm/lg-washer-mcp",
-  "install": "npx -y lg-washer-mcp"
+  "install": "# git clone --depth 1 https://github.com/madhukeshm/lg-washer-mcp\n# See source for mcpServers config block"
 }

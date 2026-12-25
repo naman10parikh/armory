@@ -3,5 +3,5 @@
   "description": "A configurable MCP server that intelligently routes natural language queries to the appropriate microservice endpoint based on user-defined service configurations.",
   "source_repo": "navjeet4real/context-aware-mcp",
   "source_url": "https://github.com/navjeet4real/context-aware-mcp",
-  "install": "npx -y context-aware-mcp"
+  "install": "# git clone --depth 1 https://github.com/navjeet4real/context-aware-mcp\n# See source for mcpServers config block"
 }

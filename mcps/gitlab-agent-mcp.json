@@ -3,5 +3,5 @@
   "description": "MCP server enabling AI assistants to understand GitLab repositories through on-demand source code analysis using specialized AI agents.",
   "source_repo": "telkomdev/gitlab-agent-mcp",
   "source_url": "https://github.com/telkomdev/gitlab-agent-mcp",
-  "install": "npx -y gitlab-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/telkomdev/gitlab-agent-mcp\n# See source for mcpServers config block"
 }

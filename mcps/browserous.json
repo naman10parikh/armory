@@ -3,5 +3,5 @@
   "description": "Cloud browsers for web automation and agent tasks",
   "source_repo": "",
   "source_url": "https://browserous.com/",
-  "install": "# git clone --depth 1 https://browserous.com/\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://browserous.com/"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI agents with Midjourney API access for image and video generation, task polling, and pricing checks through a focused MCP server.",
   "source_repo": "runapi-ai/midjourney-mcp",
   "source_url": "https://github.com/runapi-ai/midjourney-mcp",
-  "install": "npx -y midjourney-mcp"
+  "install": "# git clone --depth 1 https://github.com/runapi-ai/midjourney-mcp\n# See source for mcpServers config block"
 }

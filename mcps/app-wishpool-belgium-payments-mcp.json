@@ -3,5 +3,5 @@
   "description": "Enables AI agents to create payment links and check payment status for Belgian payments (Bancontact, cards, etc.) via Mollie's hosted checkout.",
   "source_repo": "junter1989k-ai/belgium-payments-mcp",
   "source_url": "https://github.com/junter1989k-ai/belgium-payments-mcp",
-  "install": "npx -y belgium-payments-mcp"
+  "install": "# git clone --depth 1 https://github.com/junter1989k-ai/belgium-payments-mcp\n# See source for mcpServers config block"
 }

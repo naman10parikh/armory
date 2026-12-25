@@ -3,5 +3,5 @@
   "description": "MCP server for the CultivarIA platform, enabling AI assistants to query real-time and historical telemetry from cultivation modules, analyze plant health, and control actuators like irrigation and climate systems via standardized tools and resources.",
   "source_repo": "Saigorio/cultivaria-mcp-server",
   "source_url": "https://github.com/Saigorio/cultivaria-mcp-server",
-  "install": "npx -y cultivaria-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Saigorio/cultivaria-mcp-server\n# See source for mcpServers config block"
 }

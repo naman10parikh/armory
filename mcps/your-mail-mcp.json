@@ -3,5 +3,5 @@
   "description": "Enables read-only search and retrieval of your email across multiple IMAP accounts through a local notmuch index, served over authenticated HTTP for MCP clients like Claude or Codex.",
   "source_repo": "wildsurfer/your-mail-mcp",
   "source_url": "https://github.com/wildsurfer/your-mail-mcp",
-  "install": "npx -y your-mail-mcp"
+  "install": "# git clone --depth 1 https://github.com/wildsurfer/your-mail-mcp\n# See source for mcpServers config block"
 }

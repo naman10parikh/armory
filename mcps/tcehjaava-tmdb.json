@@ -3,5 +3,5 @@
   "description": "Integrates with The Movie Database API for movie, TV show, and entertainment industry data",
   "source_repo": "tcehjaava/tmdb-mcp-server",
   "source_url": "https://github.com/tcehjaava/tmdb-mcp-server",
-  "install": "npx -y tmdb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tcehjaava/tmdb-mcp-server\n# See source for mcpServers config block"
 }

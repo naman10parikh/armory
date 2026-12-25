@@ -3,5 +3,5 @@
   "description": "Remote MCP server for code graph analysis, offering tools for repo queries, symbol impact paths, branch context packing, and dependency hotspot reporting.",
   "source_repo": "clauxel/codegraph-context-mcp",
   "source_url": "https://github.com/clauxel/codegraph-context-mcp",
-  "install": "npx -y codegraph-context-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/codegraph-context-mcp\n# See source for mcpServers config block"
 }

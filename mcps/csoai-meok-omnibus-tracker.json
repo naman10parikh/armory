@@ -3,5 +3,5 @@
   "description": "Track EU AI Act, GDPR, and DORA regulatory deadlines following Digital Omnibus 2026 amendments with signed compliance attestations.",
   "source_repo": "csoai-org/meok-omnibus-tracker-mcp",
   "source_url": "https://github.com/csoai-org/meok-omnibus-tracker-mcp",
-  "install": "npx -y meok-omnibus-tracker-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/meok-omnibus-tracker-mcp\n# See source for mcpServers config block"
 }

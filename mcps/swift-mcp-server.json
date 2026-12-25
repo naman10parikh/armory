@@ -3,5 +3,5 @@
   "description": "An MCP server that provides Swift and SwiftUI best practices, acting as a senior iOS/macOS developer expert.",
   "source_repo": "onmyway133/swift-mcp",
   "source_url": "https://github.com/onmyway133/swift-mcp",
-  "install": "npx -y swift-mcp"
+  "install": "# git clone --depth 1 https://github.com/onmyway133/swift-mcp\n# See source for mcpServers config block"
 }

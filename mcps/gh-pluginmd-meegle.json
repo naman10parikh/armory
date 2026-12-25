@@ -3,5 +3,5 @@
   "description": "Connects AI agents to Meegle (Feishu Project) for project management via 102 tools covering work items, workflows, subtasks, comments, and attachments.",
   "source_repo": "pluginmd/meegle-mcp",
   "source_url": "https://github.com/pluginmd/meegle-mcp",
-  "install": "npx -y meegle-mcp"
+  "install": "# git clone --depth 1 https://github.com/pluginmd/meegle-mcp\n# See source for mcpServers config block"
 }

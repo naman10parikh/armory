@@ -3,5 +3,5 @@
   "description": "Enables AI clients to create and manage tasks via a local REST API by converting natural language into HTTP requests through the Model Context Protocol.",
   "source_repo": "yunosuke-github/task-api-mcp",
   "source_url": "https://github.com/yunosuke-github/task-api-mcp",
-  "install": "npx -y task-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/yunosuke-github/task-api-mcp\n# See source for mcpServers config block"
 }

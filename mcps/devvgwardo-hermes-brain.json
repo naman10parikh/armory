@@ -3,5 +3,5 @@
   "description": "Multi-agent orchestration MCP server with 30+ tools across 9 categories and shared SQLite database for agent coordination.",
   "source_repo": "devvgwardo/brain-mcp",
   "source_url": "https://github.com/devvgwardo/brain-mcp",
-  "install": "npx -y brain-mcp"
+  "install": "# git clone --depth 1 https://github.com/devvgwardo/brain-mcp\n# See source for mcpServers config block"
 }

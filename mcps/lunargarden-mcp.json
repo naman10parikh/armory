@@ -3,5 +3,5 @@
   "description": "Provides astrology-aware garden care planning by combining lunar phase, Vedic panchang, weather, and soil forecasts into structured care plans with rationales and confidence scores.",
   "source_repo": "aymaratedesko-hue/lunargarden-mcp",
   "source_url": "https://github.com/aymaratedesko-hue/lunargarden-mcp",
-  "install": "npx -y lunargarden-mcp"
+  "install": "# git clone --depth 1 https://github.com/aymaratedesko-hue/lunargarden-mcp\n# See source for mcpServers config block"
 }

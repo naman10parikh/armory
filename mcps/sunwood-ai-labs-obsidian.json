@@ -3,5 +3,5 @@
   "description": "Integrates with Obsidian vaults to enable querying, creating, and modifying notes for enhanced personal knowledge management workflows.",
   "source_repo": "sunwood-ai-labs/obsidian-mcp",
   "source_url": "https://github.com/sunwood-ai-labs/obsidian-mcp",
-  "install": "npx -y obsidian-mcp"
+  "install": "# git clone --depth 1 https://github.com/sunwood-ai-labs/obsidian-mcp\n# See source for mcpServers config block"
 }

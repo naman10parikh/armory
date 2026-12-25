@@ -3,5 +3,5 @@
   "description": "Deployable stateless remote MCP server on Cloudflare Workers without auth, with support for registering custom tools and connecting to MCP clients.",
   "source_repo": "pritam-patil/nse-mcp",
   "source_url": "https://github.com/pritam-patil/nse-mcp",
-  "install": "npx -y nse-mcp"
+  "install": "# git clone --depth 1 https://github.com/pritam-patil/nse-mcp\n# See source for mcpServers config block"
 }

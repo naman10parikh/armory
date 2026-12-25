@@ -3,5 +3,5 @@
   "description": "MCP server providing CRUD operations for timesheet management via REST API endpoints, enabling creation, reading, updating, and deletion of timesheet entries along with project management.",
   "source_repo": "cruzleedan/personal-timesheet-mcp",
   "source_url": "https://github.com/cruzleedan/personal-timesheet-mcp",
-  "install": "npx -y personal-timesheet-mcp"
+  "install": "# git clone --depth 1 https://github.com/cruzleedan/personal-timesheet-mcp\n# See source for mcpServers config block"
 }

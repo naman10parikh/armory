@@ -3,5 +3,5 @@
   "description": "MCP server for logging daily tasks, retrieving tasks by date, and generating standup reports.",
   "source_repo": "rominap22/standup-journal-mcp",
   "source_url": "https://github.com/rominap22/standup-journal-mcp",
-  "install": "npx -y standup-journal-mcp"
+  "install": "# git clone --depth 1 https://github.com/rominap22/standup-journal-mcp\n# See source for mcpServers config block"
 }

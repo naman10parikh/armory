@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with Google NotebookLM through browser automation, supporting notebook management, source addition, question answering, and audio overview generation.",
   "source_repo": "kkaminsk/NotebookLM-MCP",
   "source_url": "https://github.com/kkaminsk/NotebookLM-MCP",
-  "install": "npx -y NotebookLM-MCP"
+  "install": "# git clone --depth 1 https://github.com/kkaminsk/NotebookLM-MCP\n# See source for mcpServers config block"
 }

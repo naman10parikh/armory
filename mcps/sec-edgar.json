@@ -3,5 +3,5 @@
   "description": "Provides access to SEC EDGAR financial data through tools for retrieving company submissions, financial concepts, standardized facts, and XBRL frames for investment research and regulatory compliance.",
   "source_repo": "stefanoamorelli/sec-edgar-mcp",
   "source_url": "https://github.com/stefanoamorelli/sec-edgar-mcp",
-  "install": "npx -y sec-edgar-mcp"
+  "install": "# git clone --depth 1 https://github.com/stefanoamorelli/sec-edgar-mcp\n# See source for mcpServers config block"
 }

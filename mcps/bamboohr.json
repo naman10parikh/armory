@@ -3,5 +3,5 @@
   "description": "Full BambooHR API coverage for employees, time off, hiring, benefits, training, goals, reports, webhooks, and file management.",
   "source_repo": "acalder-techpm/bamboohr-mcp",
   "source_url": "https://github.com/acalder-techpm/bamboohr-mcp",
-  "install": "npx -y bamboohr-mcp"
+  "install": "# git clone --depth 1 https://github.com/acalder-techpm/bamboohr-mcp\n# See source for mcpServers config block"
 }

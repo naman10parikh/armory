@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "faheema15/github-mcp-server",
   "source_url": "https://mcp.so/server/github-mcp-server/faheema15",
-  "install": "npx -y github-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/faheema15/github-mcp-server\n# See source for mcpServers config block"
 }

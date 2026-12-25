@@ -3,5 +3,5 @@
   "description": "Integrates with Google Sheets API to provide spreadsheet automation through 25 specialized tools for sheet management, table operations, CRUD functionality, column type management, sorting, and cell manipulation with structured data validation and batch processing capabilities.",
   "source_repo": "henilcalagiya/google-sheets-mcp",
   "source_url": "https://github.com/henilcalagiya/google-sheets-mcp",
-  "install": "npx -y google-sheets-mcp"
+  "install": "# git clone --depth 1 https://github.com/henilcalagiya/google-sheets-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables managing Nokia SR OS devices via NETCONF from Claude Desktop, supporting MD-CLI commands, configuration retrieval and editing, candidate workflow with commit/rollback, and multi-device sessions.",
   "source_repo": "coolexer/netconf-mcp-server",
   "source_url": "https://github.com/coolexer/netconf-mcp-server",
-  "install": "npx -y netconf-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/coolexer/netconf-mcp-server\n# See source for mcpServers config block"
 }

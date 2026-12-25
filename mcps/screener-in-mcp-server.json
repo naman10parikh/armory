@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "minhaj3/screener.in-MCP-server",
   "source_url": "https://mcp.so/server/screener.in-MCP-server/minhaj3",
-  "install": "npx -y screener.in-MCP-server"
+  "install": "# git clone --depth 1 https://github.com/minhaj3/screener.in-MCP-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI agents with comprehensive access to Israel's complete pharmaceutical database from the Ministry of Health, enabling drug information search, therapeutic comparisons, and safety assessments.",
   "source_repo": "DavidOsherdiagnostica/israel-drugs-mcp-server",
   "source_url": "https://github.com/DavidOsherdiagnostica/israel-drugs-mcp-server",
-  "install": "npx -y israel-drugs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/DavidOsherdiagnostica/israel-drugs-mcp-server\n# See source for mcpServers config block"
 }

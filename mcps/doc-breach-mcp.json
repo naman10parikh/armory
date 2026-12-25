@@ -3,5 +3,5 @@
   "description": "A local MCP server that extracts clean Markdown from any developer portal using military-grade heuristics, bypassing WAFs, SPAs, and PDFs with zero SaaS dependencies or API keys.",
   "source_repo": "vinkius-labs/doc-breach-mcp",
   "source_url": "https://github.com/vinkius-labs/doc-breach-mcp",
-  "install": "npx -y doc-breach-mcp"
+  "install": "# git clone --depth 1 https://github.com/vinkius-labs/doc-breach-mcp\n# See source for mcpServers config block"
 }

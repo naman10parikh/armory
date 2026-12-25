@@ -3,5 +3,5 @@
   "description": "An HTTP MCP gateway that wraps the mempalace Python CLI, enabling per-user memory palaces for storing and retrieving personal data.",
   "source_repo": "thehaseebahmed/mempalace-mcp",
   "source_url": "https://github.com/thehaseebahmed/mempalace-mcp",
-  "install": "npx -y mempalace-mcp"
+  "install": "# git clone --depth 1 https://github.com/thehaseebahmed/mempalace-mcp\n# See source for mcpServers config block"
 }

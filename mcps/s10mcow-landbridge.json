@@ -3,5 +3,5 @@
   "description": "Land investment CRM integration for managing leads, properties, campaigns, and deal analytics.",
   "source_repo": "s10mcow/landbridge-mcp",
   "source_url": "https://github.com/s10mcow/landbridge-mcp",
-  "install": "npx -y landbridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/s10mcow/landbridge-mcp\n# See source for mcpServers config block"
 }

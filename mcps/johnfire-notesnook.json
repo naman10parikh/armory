@@ -3,5 +3,5 @@
   "description": "Bidirectional note sync with the Notesnook note-taking app via filesystem-based export and import.",
   "source_repo": "johnfire/openclaw-notesnook-mcp",
   "source_url": "https://github.com/johnfire/openclaw-notesnook-mcp",
-  "install": "npx -y openclaw-notesnook-mcp"
+  "install": "# git clone --depth 1 https://github.com/johnfire/openclaw-notesnook-mcp\n# See source for mcpServers config block"
 }

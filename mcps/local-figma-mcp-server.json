@@ -3,5 +3,5 @@
   "description": "Bridges MCP clients to Figma, enabling live canvas manipulation via a plugin WebSocket and file metadata access through the Figma REST API.",
   "source_repo": "NiveditaAryaK/Local-Figma-MCP-server",
   "source_url": "https://github.com/NiveditaAryaK/Local-Figma-MCP-server",
-  "install": "npx -y Local-Figma-MCP-server"
+  "install": "# git clone --depth 1 https://github.com/NiveditaAryaK/Local-Figma-MCP-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for managing Tailor Platform resources via tools like create, update, destroy, and search resources, as well as GraphQL queries.",
   "source_repo": "tailor-platform/tailor-mcp",
   "source_url": "https://github.com/tailor-platform/tailor-mcp",
-  "install": "npx -y tailor-mcp"
+  "install": "# git clone --depth 1 https://github.com/tailor-platform/tailor-mcp\n# See source for mcpServers config block"
 }

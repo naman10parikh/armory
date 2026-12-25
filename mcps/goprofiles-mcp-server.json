@@ -3,5 +3,5 @@
   "description": "Exposes GoProfiles as tools for AI assistants, allowing users to interact with GoProfiles via natural language.",
   "source_repo": "GoLinks/goprofiles-mcp",
   "source_url": "https://github.com/GoLinks/goprofiles-mcp",
-  "install": "npx -y goprofiles-mcp"
+  "install": "# git clone --depth 1 https://github.com/GoLinks/goprofiles-mcp\n# See source for mcpServers config block"
 }

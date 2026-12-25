@@ -3,5 +3,5 @@
   "description": "Web search with multiple search engines and browser automation",
   "source_repo": "bytedance/ui-tars-desktop",
   "source_url": "https://github.com/bytedance/ui-tars-desktop/tree/HEAD/packages/agent-infra/mcp-servers/search",
-  "install": "# git clone --depth 1 https://github.com/bytedance/ui-tars-desktop/tree/HEAD/packages/agent-infra/mcp-servers/search\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/bytedance/ui-tars-desktop\n# See source for mcpServers config block"
 }

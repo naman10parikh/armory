@@ -3,5 +3,5 @@
   "description": "Coordinates Codex and Antigravity CLI for a structured software development workflow with workspace authorization, Git-based verification, and acceptance criteria.",
   "source_repo": "Pushplayhero/superpower-codex-mcp",
   "source_url": "https://github.com/Pushplayhero/superpower-codex-mcp",
-  "install": "npx -y superpower-codex-mcp"
+  "install": "# git clone --depth 1 https://github.com/Pushplayhero/superpower-codex-mcp\n# See source for mcpServers config block"
 }

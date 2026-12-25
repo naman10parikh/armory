@@ -3,5 +3,5 @@
   "description": "A unified MCP server providing tools for web search, GitHub analysis, document parsing, browser automation, secure code execution, and forum parsing, enabling LLMs to perform a wide range of external tasks through a single backend.",
   "source_repo": "PanPersil/MegaAgent-MCP",
   "source_url": "https://github.com/PanPersil/MegaAgent-MCP",
-  "install": "npx -y MegaAgent-MCP"
+  "install": "# git clone --depth 1 https://github.com/PanPersil/MegaAgent-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Secure web access with prompt injection detection, PII redaction, and token-efficient content extraction.",
   "source_repo": "visus-mcp/visus-mcp",
   "source_url": "https://github.com/visus-mcp/visus-mcp",
-  "install": "npx -y visus-mcp"
+  "install": "# git clone --depth 1 https://github.com/visus-mcp/visus-mcp\n# See source for mcpServers config block"
 }

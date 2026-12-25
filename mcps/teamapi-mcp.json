@@ -3,5 +3,5 @@
   "description": "Manages API documentation via Markdown files and exposes it as MCP tools for querying, searching, and updating interface specs, with an admin web UI and REST API.",
   "source_repo": "wx971025/TeamAPI-MCP",
   "source_url": "https://github.com/wx971025/TeamAPI-MCP",
-  "install": "npx -y TeamAPI-MCP"
+  "install": "# git clone --depth 1 https://github.com/wx971025/TeamAPI-MCP\n# See source for mcpServers config block"
 }

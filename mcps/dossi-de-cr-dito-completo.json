@@ -3,5 +3,5 @@
   "description": "Provides complete credit dossiers for individuals or companies, including registration data, risk score, and pending issues, via a hosted MCP server with a single read-only tool.",
   "source_repo": "mcp-dir/credito_dossie-mcp",
   "source_url": "https://github.com/mcp-dir/credito_dossie-mcp",
-  "install": "npx -y credito_dossie-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/credito_dossie-mcp\n# See source for mcpServers config block"
 }

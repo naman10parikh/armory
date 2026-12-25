@@ -3,5 +3,5 @@
   "description": "Enables URL shortening, click tracking, and analytics for AI agents via the picoli.site API.",
   "source_repo": "amaterous/picoli-mcp",
   "source_url": "https://github.com/amaterous/picoli-mcp",
-  "install": "npx -y picoli-mcp"
+  "install": "# git clone --depth 1 https://github.com/amaterous/picoli-mcp\n# See source for mcpServers config block"
 }

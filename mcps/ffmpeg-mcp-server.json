@@ -3,5 +3,5 @@
   "description": "Enables video processing tasks such as resizing, audio extraction, and metadata inspection using FFmpeg, with base64 input/output for stateless and portable operation.",
   "source_repo": "windsornguyen/ffmpeg-mcp",
   "source_url": "https://github.com/windsornguyen/ffmpeg-mcp",
-  "install": "npx -y ffmpeg-mcp"
+  "install": "# git clone --depth 1 https://github.com/windsornguyen/ffmpeg-mcp\n# See source for mcpServers config block"
 }

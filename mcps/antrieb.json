@@ -3,5 +3,5 @@
   "description": "Validates AI-generated infrastructure code by executing it on real VMs with self-correction.",
   "source_repo": "jade-pico/antrieb-mcp-server",
   "source_url": "https://github.com/jade-pico/antrieb-mcp-server",
-  "install": "npx -y antrieb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jade-pico/antrieb-mcp-server\n# See source for mcpServers config block"
 }

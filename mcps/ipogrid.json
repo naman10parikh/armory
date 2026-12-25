@@ -3,5 +3,5 @@
   "description": "IPO calendar, SEC filings, deal terms, and IPO news research.",
   "source_repo": "",
   "source_url": "https://ipogrid.com",
-  "install": "# git clone --depth 1 https://ipogrid.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://ipogrid.com"
 }

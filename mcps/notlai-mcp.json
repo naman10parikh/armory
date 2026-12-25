@@ -3,5 +3,5 @@
   "description": "Enables access to Notlai notes from Claude Desktop via the Model Context Protocol, supporting login, authentication management, and note operations.",
   "source_repo": "lzientek/notlai-mcp",
   "source_url": "https://github.com/lzientek/notlai-mcp",
-  "install": "npx -y notlai-mcp"
+  "install": "# git clone --depth 1 https://github.com/lzientek/notlai-mcp\n# See source for mcpServers config block"
 }

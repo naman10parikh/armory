@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server for interacting with Gen3 data commons, with GraphQL query validation to reduce hallucinations.",
   "source_repo": "delocalizer/gen3-mcp",
   "source_url": "https://github.com/delocalizer/gen3-mcp",
-  "install": "npx -y gen3-mcp"
+  "install": "# git clone --depth 1 https://github.com/delocalizer/gen3-mcp\n# See source for mcpServers config block"
 }

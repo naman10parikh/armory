@@ -3,5 +3,5 @@
   "description": "Local, free MCP server for brand logo search and shadcn/ui component search & source lookup, requiring no API keys or login.",
   "source_repo": "anomal3/ui-toolkit-mcp",
   "source_url": "https://github.com/anomal3/ui-toolkit-mcp",
-  "install": "npx -y ui-toolkit-mcp"
+  "install": "# git clone --depth 1 https://github.com/anomal3/ui-toolkit-mcp\n# See source for mcpServers config block"
 }

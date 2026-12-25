@@ -3,5 +3,5 @@
   "description": "Browse published Bible verse collections from Remember Me, a free memorization app using spaced repetition.",
   "source_repo": "",
   "source_url": "https://remem.me",
-  "install": "# git clone --depth 1 https://remem.me\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://remem.me"
 }

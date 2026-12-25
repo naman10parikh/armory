@@ -3,7 +3,7 @@ name: stablyai-orca
 type: clis-tools
 source_repo: stablyai/orca
 source_url: https://github.com/stablyai/orca
-license: unknown
+license: MIT
 ---
 # stablyai-orca
 

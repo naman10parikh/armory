@@ -3,5 +3,5 @@
   "description": "Enables SSH interactive session management through MCP, supporting commands, menus, and session lifecycle operations.",
   "source_repo": "SC-ML-cmd/ssh-mcp",
   "source_url": "https://github.com/SC-ML-cmd/ssh-mcp",
-  "install": "npx -y ssh-mcp"
+  "install": "# git clone --depth 1 https://github.com/SC-ML-cmd/ssh-mcp\n# See source for mcpServers config block"
 }

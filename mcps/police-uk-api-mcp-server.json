@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "dwain-barnes/police-uk-api-mcp-server",
   "source_url": "https://mcp.so/server/police-uk-api-mcp-server/dwain-barnes",
-  "install": "npx -y police-uk-api-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/dwain-barnes/police-uk-api-mcp-server\n# See source for mcpServers config block"
 }

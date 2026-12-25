@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with the Colba API for managing workflow pipelines, processes, and approval requests.",
   "source_repo": "mysiteby/colba-mcp",
   "source_url": "https://github.com/mysiteby/colba-mcp",
-  "install": "npx -y colba-mcp"
+  "install": "# git clone --depth 1 https://github.com/mysiteby/colba-mcp\n# See source for mcpServers config block"
 }

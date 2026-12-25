@@ -3,5 +3,5 @@
   "description": "Enables AI agents to buy, track, and refund Australian shipping labels (Aramex, etc.) via the Shippo API, with automatic cheapest-rate selection and no carrier contract required.",
   "source_repo": "junter1989k-ai/australia-logistics-mcp",
   "source_url": "https://github.com/junter1989k-ai/australia-logistics-mcp",
-  "install": "npx -y australia-logistics-mcp"
+  "install": "# git clone --depth 1 https://github.com/junter1989k-ai/australia-logistics-mcp\n# See source for mcpServers config block"
 }

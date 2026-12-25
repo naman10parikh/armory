@@ -3,5 +3,5 @@
   "description": "Integrates with Twitter through browser session cookies to enable posting tweets, searching content, retrieving timelines, managing user interactions, and monitoring social media activity without requiring official API access.",
   "source_repo": "gkydev/twitter-mcp-server",
   "source_url": "https://github.com/gkydev/twitter-mcp-server",
-  "install": "npx -y twitter-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/gkydev/twitter-mcp-server\n# See source for mcpServers config block"
 }

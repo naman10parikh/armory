@@ -1,0 +1,7 @@
+{
+  "name": "openrouter",
+  "description": "OpenRouter's own hosted server. Use when an agent must compare models by live price, latency, data policy and benchmark score, or send a test call.",
+  "source_repo": "",
+  "source_url": "https://openrouter.ai/docs/mcp-server",
+  "install": "# No install command on file. See https://openrouter.ai/docs/mcp-server"
+}

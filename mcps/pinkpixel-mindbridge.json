@@ -3,5 +3,5 @@
   "description": "Bridges multiple LLM providers including OpenAI, Anthropic, Google, DeepSeek, OpenRouter, and Ollama through a unified interface, enabling comparison of responses and leveraging specialized reasoning capabilities across different models.",
   "source_repo": "pinkpixel-dev/mindbridge-mcp",
   "source_url": "https://github.com/pinkpixel-dev/mindbridge-mcp",
-  "install": "npx -y mindbridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/pinkpixel-dev/mindbridge-mcp\n# See source for mcpServers config block"
 }

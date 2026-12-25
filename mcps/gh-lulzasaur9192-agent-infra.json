@@ -3,5 +3,5 @@
   "description": "Agent infrastructure toolkit providing persistent memory, drift detection, and trust receipt management for AI agents.",
   "source_repo": "lulzasaur9192/agent-infra-mcp",
   "source_url": "https://github.com/lulzasaur9192/agent-infra-mcp",
-  "install": "npx -y agent-infra-mcp"
+  "install": "# git clone --depth 1 https://github.com/lulzasaur9192/agent-infra-mcp\n# See source for mcpServers config block"
 }

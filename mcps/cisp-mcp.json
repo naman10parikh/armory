@@ -3,5 +3,5 @@
   "description": "A MCP server that wraps CISP enterprise information APIs into MCP tools, enabling AI agents to query business data like company profiles, trademarks, patents, and more.",
   "source_repo": "fw-magic/cisp-mcp",
   "source_url": "https://github.com/fw-magic/cisp-mcp",
-  "install": "npx -y cisp-mcp"
+  "install": "# git clone --depth 1 https://github.com/fw-magic/cisp-mcp\n# See source for mcpServers config block"
 }

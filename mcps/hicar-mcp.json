@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with structured, authoritative knowledge of the HICAR atmospheric model, including namelist options, physics schemes, output variables, documentation, and source code.",
   "source_repo": "HICAR-Model/hicar-mcp",
   "source_url": "https://github.com/HICAR-Model/hicar-mcp",
-  "install": "npx -y hicar-mcp"
+  "install": "# git clone --depth 1 https://github.com/HICAR-Model/hicar-mcp\n# See source for mcpServers config block"
 }

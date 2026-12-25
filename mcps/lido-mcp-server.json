@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform Lido staking operations (stake, unstake, wrap, unwrap, check balances/rewards) via natural language.",
   "source_repo": "GeObts/lido-mcp",
   "source_url": "https://github.com/GeObts/lido-mcp",
-  "install": "npx -y lido-mcp"
+  "install": "# git clone --depth 1 https://github.com/GeObts/lido-mcp\n# See source for mcpServers config block"
 }

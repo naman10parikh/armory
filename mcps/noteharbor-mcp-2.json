@@ -3,5 +3,5 @@
   "description": "Connects Obsidian Markdown notes as searchable knowledge chunks via MCP tools, enabling semantic vector search and CRUD operations through a layered service architecture.",
   "source_repo": "kris-atelier/noteharbor-mcp",
   "source_url": "https://github.com/kris-atelier/noteharbor-mcp",
-  "install": "npx -y noteharbor-mcp"
+  "install": "# git clone --depth 1 https://github.com/kris-atelier/noteharbor-mcp\n# See source for mcpServers config block"
 }

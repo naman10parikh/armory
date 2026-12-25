@@ -3,5 +3,5 @@
   "description": "A music MCP server that enables searching and playing songs with controls like play, pause, stop, and resume.",
   "source_repo": "JXiuFen/music-mcp-server",
   "source_url": "https://github.com/JXiuFen/music-mcp-server",
-  "install": "npx -y music-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/JXiuFen/music-mcp-server\n# See source for mcpServers config block"
 }

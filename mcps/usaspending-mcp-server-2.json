@@ -3,5 +3,5 @@
   "description": "Access US federal award, recipient, agency, and spending analytics data from USAspending.gov.",
   "source_repo": "",
   "source_url": "https://usaspending.caseyjhand.com/mcp",
-  "install": "# git clone --depth 1 https://usaspending.caseyjhand.com/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://usaspending.caseyjhand.com/mcp"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes pr-agent CLI commands as MCP tools for automated PR review, description, and improvement with optional Gitea webhook integration.",
   "source_repo": "kkmeteor/pr-agent-mcp",
   "source_url": "https://github.com/kkmeteor/pr-agent-mcp",
-  "install": "npx -y pr-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/kkmeteor/pr-agent-mcp\n# See source for mcpServers config block"
 }

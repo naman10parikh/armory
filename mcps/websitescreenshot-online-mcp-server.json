@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to capture website screenshots and record videos of web pages by providing tools for taking screenshots, recording videos, and checking video status.",
   "source_repo": "Website-Screenshot-Online/websitescreenshot-mcp",
   "source_url": "https://github.com/Website-Screenshot-Online/websitescreenshot-mcp",
-  "install": "npx -y websitescreenshot-mcp"
+  "install": "# git clone --depth 1 https://github.com/Website-Screenshot-Online/websitescreenshot-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI assistants access to 991,000+ bar-verified U.S. attorney profiles for accurate lawyer search, verification, and referral without hallucination.",
   "source_repo": "risk-ai/lawai-mcp-server",
   "source_url": "https://github.com/risk-ai/lawai-mcp-server",
-  "install": "npx -y lawai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/risk-ai/lawai-mcp-server\n# See source for mcpServers config block"
 }

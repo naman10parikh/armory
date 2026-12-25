@@ -3,5 +3,5 @@
   "description": "Provides IDE-like code navigation and search for local repositories, enabling AI assistants to perform symbol search, trigram indexing, and semantic navigation.",
   "source_repo": "Superuser666-Sigil/SigilDERG-Custom-MCP",
   "source_url": "https://github.com/Superuser666-Sigil/SigilDERG-Custom-MCP",
-  "install": "npx -y SigilDERG-Custom-MCP"
+  "install": "# git clone --depth 1 https://github.com/Superuser666-Sigil/SigilDERG-Custom-MCP\n# See source for mcpServers config block"
 }

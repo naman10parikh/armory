@@ -3,5 +3,5 @@
   "description": "MCP server to automate Pull Request creation with AI. Analyzes Git branches, generates descriptions, titles, suggests reviewers, and performs code reviews.",
   "source_repo": "valentin-harrang/pr-mcp-server",
   "source_url": "https://github.com/valentin-harrang/pr-mcp-server",
-  "install": "npx -y pr-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/valentin-harrang/pr-mcp-server\n# See source for mcpServers config block"
 }

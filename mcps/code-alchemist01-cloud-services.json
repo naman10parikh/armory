@@ -3,5 +3,5 @@
   "description": "Provides unified access to AWS, Azure, and GCP resources through cloud-agnostic adapters for managing instances, storage, databases, and functions with cost analysis, monitoring, security scanning, and compliance checking capabilities.",
   "source_repo": "code-alchemist01/cloud-mcp_server",
   "source_url": "https://github.com/code-alchemist01/cloud-mcp_server",
-  "install": "npx -y cloud-mcp_server"
+  "install": "# git clone --depth 1 https://github.com/code-alchemist01/cloud-mcp_server\n# See source for mcpServers config block"
 }

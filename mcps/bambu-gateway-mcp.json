@@ -3,5 +3,5 @@
   "description": "Enables LLM agents to control Bambu Lab 3D printers via the bambu-gateway HTTP API, supporting printer listing, filament management, print session creation, and safe print initiation with user confirmation.",
   "source_repo": "leolobato/bambu-gateway-mcp",
   "source_url": "https://github.com/leolobato/bambu-gateway-mcp",
-  "install": "npx -y bambu-gateway-mcp"
+  "install": "# git clone --depth 1 https://github.com/leolobato/bambu-gateway-mcp\n# See source for mcpServers config block"
 }

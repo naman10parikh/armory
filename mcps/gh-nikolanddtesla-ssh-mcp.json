@@ -3,5 +3,5 @@
   "description": "SSH server management with zero-token SFTP transfers and multi-server connection pooling.",
   "source_repo": "nikolanddtesla/ssh-mcp-server",
   "source_url": "https://github.com/nikolanddtesla/ssh-mcp-server",
-  "install": "npx -y ssh-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nikolanddtesla/ssh-mcp-server\n# See source for mcpServers config block"
 }

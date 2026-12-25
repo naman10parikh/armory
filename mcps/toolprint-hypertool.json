@@ -3,5 +3,5 @@
   "description": "Proxy server that connects to multiple MCP servers as a client and exposes their tools through configurable toolsets that can be hot-swapped without restart, enabling dynamic toolset management and context switching for complex MCP server ecosystems.",
   "source_repo": "toolprint/hypertool-mcp",
   "source_url": "https://github.com/toolprint/hypertool-mcp",
-  "install": "npx -y hypertool-mcp"
+  "install": "# git clone --depth 1 https://github.com/toolprint/hypertool-mcp\n# See source for mcpServers config block"
 }

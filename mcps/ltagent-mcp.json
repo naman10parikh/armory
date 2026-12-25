@@ -3,5 +3,5 @@
   "description": "Generates, simulates, and inspects LTspice circuits via MCP tools and resources, providing structured JSON interfaces for AI agents.",
   "source_repo": "AbiyuLingga/LTSpice-MCP",
   "source_url": "https://github.com/AbiyuLingga/LTSpice-MCP",
-  "install": "npx -y LTSpice-MCP"
+  "install": "# git clone --depth 1 https://github.com/AbiyuLingga/LTSpice-MCP\n# See source for mcpServers config block"
 }

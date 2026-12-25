@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "ZahidGalea/windtools-mcp",
   "source_url": "https://mcp.so/server/windtools-mcp/ZahidGalea",
-  "install": "npx -y windtools-mcp"
+  "install": "# git clone --depth 1 https://github.com/ZahidGalea/windtools-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides local agent capabilities for LM Studio including file I/O, terminal execution, and web search.",
   "source_repo": "oemoem12/lmstudio-agent-mcp",
   "source_url": "https://github.com/oemoem12/lmstudio-agent-mcp",
-  "install": "npx -y lmstudio-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/oemoem12/lmstudio-agent-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for reading, filtering, and analyzing NVIDIA Nsight Graphics captures via ngfx-replay, exposing tools for capture inspection, GPU Trace profiling, and replay analysis.",
   "source_repo": "scarletfantasy/nsight-graphics-mcp",
   "source_url": "https://github.com/scarletfantasy/nsight-graphics-mcp",
-  "install": "npx -y nsight-graphics-mcp"
+  "install": "# git clone --depth 1 https://github.com/scarletfantasy/nsight-graphics-mcp\n# See source for mcpServers config block"
 }

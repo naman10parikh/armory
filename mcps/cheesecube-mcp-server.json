@@ -3,5 +3,5 @@
   "description": "Exposes the Cheesecube Agent API as MCP tools, enabling listing engines and templates, searching assets, and creating, previewing, and publishing cheese and templates. Designed for use with MCP clients like Claude Desktop and Cursor.",
   "source_repo": "dwellis/cheesecube-mcp",
   "source_url": "https://github.com/dwellis/cheesecube-mcp",
-  "install": "npx -y cheesecube-mcp"
+  "install": "# git clone --depth 1 https://github.com/dwellis/cheesecube-mcp\n# See source for mcpServers config block"
 }

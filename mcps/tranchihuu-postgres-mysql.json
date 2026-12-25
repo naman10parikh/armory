@@ -3,5 +3,5 @@
   "description": "Unified database connectivity for PostgreSQL and MySQL with connection pooling, parameterized queries, and schema introspection.",
   "source_repo": "tranchihuu/postgres-mysql-mcp-server",
   "source_url": "https://github.com/tranchihuu/postgres-mysql-mcp-server",
-  "install": "npx -y postgres-mysql-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tranchihuu/postgres-mysql-mcp-server\n# See source for mcpServers config block"
 }

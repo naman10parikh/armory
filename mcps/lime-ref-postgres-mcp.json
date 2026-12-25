@@ -3,5 +3,5 @@
   "description": "MCP server that provides secure PostgreSQL access with LIME agent identity verification, whitelist-based authorization, and audit events.",
   "source_repo": "Mawyxx/lime-ref-postgres-mcp",
   "source_url": "https://github.com/Mawyxx/lime-ref-postgres-mcp",
-  "install": "npx -y lime-ref-postgres-mcp"
+  "install": "# git clone --depth 1 https://github.com/Mawyxx/lime-ref-postgres-mcp\n# See source for mcpServers config block"
 }

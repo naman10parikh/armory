@@ -3,5 +3,5 @@
   "description": "Syncs and manages configurations for dev tools like Claude Code and Gemini CLI across workspaces with snapshot history and rollback capabilities.",
   "source_repo": "akurinnoy/config-sync-mcp",
   "source_url": "https://github.com/akurinnoy/config-sync-mcp",
-  "install": "npx -y config-sync-mcp"
+  "install": "# git clone --depth 1 https://github.com/akurinnoy/config-sync-mcp\n# See source for mcpServers config block"
 }

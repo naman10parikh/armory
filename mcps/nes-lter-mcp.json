@@ -3,5 +3,5 @@
   "description": "Enables natural language querying of oceanographic data from the NES-LTER API, including CTD profiles, cruise datasets, and station information.",
   "source_repo": "blongworth/nes-lter-mcp",
   "source_url": "https://github.com/blongworth/nes-lter-mcp",
-  "install": "npx -y nes-lter-mcp"
+  "install": "# git clone --depth 1 https://github.com/blongworth/nes-lter-mcp\n# See source for mcpServers config block"
 }

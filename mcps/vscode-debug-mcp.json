@@ -3,5 +3,5 @@
   "description": "Gives AI agents full control of VS Code's debugging engine — set breakpoints, launch/attach sessions, step through code, inspect call stacks and variables, and evaluate expressions in the paused frame.",
   "source_repo": "laststance/vscode-debug-mcp",
   "source_url": "https://github.com/laststance/vscode-debug-mcp",
-  "install": "npx -y vscode-debug-mcp"
+  "install": "# git clone --depth 1 https://github.com/laststance/vscode-debug-mcp\n# See source for mcpServers config block"
 }

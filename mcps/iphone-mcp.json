@@ -3,5 +3,5 @@
   "description": "Enables AI agents to control real iPhones and simulators on macOS, allowing for UI interaction, testing, and automation.",
   "source_repo": "blitzdotdev/iPhone-mcp",
   "source_url": "https://github.com/blitzdotdev/iPhone-mcp",
-  "install": "npx -y iPhone-mcp"
+  "install": "# git clone --depth 1 https://github.com/blitzdotdev/iPhone-mcp\n# See source for mcpServers config block"
 }

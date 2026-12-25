@@ -3,5 +3,5 @@
   "description": "Searches LinkedIn for job listings and cross-references DOL disclosure data to identify employers with H-1B, E-3, and green card sponsorship history.",
   "source_repo": "neosh11/visa-jobs-mcp",
   "source_url": "https://github.com/neosh11/visa-jobs-mcp",
-  "install": "npx -y visa-jobs-mcp"
+  "install": "# git clone --depth 1 https://github.com/neosh11/visa-jobs-mcp\n# See source for mcpServers config block"
 }

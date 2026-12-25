@@ -3,5 +3,5 @@
   "description": "Inspects local PDF files, extracting text, counting pages, and performing OCR on scanned PDFs using standard libraries.",
   "source_repo": "scrapinfo/pdf-inspector-mcp",
   "source_url": "https://github.com/scrapinfo/pdf-inspector-mcp",
-  "install": "npx -y pdf-inspector-mcp"
+  "install": "# git clone --depth 1 https://github.com/scrapinfo/pdf-inspector-mcp\n# See source for mcpServers config block"
 }

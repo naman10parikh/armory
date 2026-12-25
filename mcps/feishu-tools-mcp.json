@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Li-vien/feishu-tools-mcp",
   "source_url": "https://mcp.so/server/feishu-tools-mcp/Li-vien",
-  "install": "npx -y feishu-tools-mcp"
+  "install": "# git clone --depth 1 https://github.com/Li-vien/feishu-tools-mcp\n# See source for mcpServers config block"
 }

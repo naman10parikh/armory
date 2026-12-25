@@ -3,5 +3,5 @@
   "description": "A local-first MCP server that routes Littlebird daily context into structured Obsidian notes, connecting daily work to a durable knowledge base.",
   "source_repo": "dwightpeaster/littlebird-obsidian-mcp",
   "source_url": "https://github.com/dwightpeaster/littlebird-obsidian-mcp",
-  "install": "npx -y littlebird-obsidian-mcp"
+  "install": "# git clone --depth 1 https://github.com/dwightpeaster/littlebird-obsidian-mcp\n# See source for mcpServers config block"
 }

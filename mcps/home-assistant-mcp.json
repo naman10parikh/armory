@@ -3,5 +3,5 @@
   "description": "Integrates Claude AI with Home Assistant to control smart home devices via natural language.",
   "source_repo": "aniketbhondave/Home-Assistant-MCP",
   "source_url": "https://github.com/aniketbhondave/Home-Assistant-MCP",
-  "install": "npx -y Home-Assistant-MCP"
+  "install": "# git clone --depth 1 https://github.com/aniketbhondave/Home-Assistant-MCP\n# See source for mcpServers config block"
 }

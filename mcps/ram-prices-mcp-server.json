@@ -3,5 +3,5 @@
   "description": "Caches and serves DDR/DRAM weekly price series from memorys.com and historical memory technology data, with tools for refresh, validation, analytics, forecasting, and chart rendering.",
   "source_repo": "xeonvs/DDR-Price-MCP",
   "source_url": "https://github.com/xeonvs/DDR-Price-MCP",
-  "install": "npx -y DDR-Price-MCP"
+  "install": "# git clone --depth 1 https://github.com/xeonvs/DDR-Price-MCP\n# See source for mcpServers config block"
 }

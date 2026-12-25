@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that detects cryptographic algorithms, identifies obfuscation, reconstructs standalone implementations, generates SDKs, and bypasses anti-debugging.",
   "source_repo": "zyj999-abc/crypto-reverse-mcp",
   "source_url": "https://github.com/zyj999-abc/crypto-reverse-mcp",
-  "install": "npx -y crypto-reverse-mcp"
+  "install": "# git clone --depth 1 https://github.com/zyj999-abc/crypto-reverse-mcp\n# See source for mcpServers config block"
 }

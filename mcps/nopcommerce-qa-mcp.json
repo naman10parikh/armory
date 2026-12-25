@@ -3,5 +3,5 @@
   "description": "MCP server for nopCommerce QA automation using Playwright. Enables running tests, viewing reports, analyzing failures, and generating QA dashboards.",
   "source_repo": "Omar-Aljerbi/nopcommerce-qa-mcp",
   "source_url": "https://github.com/Omar-Aljerbi/nopcommerce-qa-mcp",
-  "install": "npx -y nopcommerce-qa-mcp"
+  "install": "# git clone --depth 1 https://github.com/Omar-Aljerbi/nopcommerce-qa-mcp\n# See source for mcpServers config block"
 }

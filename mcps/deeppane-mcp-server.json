@@ -3,5 +3,5 @@
   "description": "The official stdio MCP server for creating DeepPane focus spaces and reading user-authorized focus history summaries.",
   "source_repo": "AntMesh/deeppane-mcp-server",
   "source_url": "https://github.com/AntMesh/deeppane-mcp-server",
-  "install": "npx -y deeppane-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/AntMesh/deeppane-mcp-server\n# See source for mcpServers config block"
 }

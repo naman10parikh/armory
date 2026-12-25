@@ -3,5 +3,5 @@
   "description": "Displays animated Chinese character stroke order diagrams using the Hanzi Writer library in Claude Desktop.",
   "source_repo": "viliandyleonardo/hanzi-mcp",
   "source_url": "https://github.com/viliandyleonardo/hanzi-mcp",
-  "install": "npx -y hanzi-mcp"
+  "install": "# git clone --depth 1 https://github.com/viliandyleonardo/hanzi-mcp\n# See source for mcpServers config block"
 }

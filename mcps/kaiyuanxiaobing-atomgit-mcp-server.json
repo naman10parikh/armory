@@ -3,5 +3,5 @@
   "description": "Official AtomGit server for integration with repository management, PRs, issues, branches, labels, and more.",
   "source_repo": "kaiyuanxiaobing/atomgit-mcp-server",
   "source_url": "https://github.com/kaiyuanxiaobing/atomgit-mcp-server",
-  "install": "npx -y atomgit-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kaiyuanxiaobing/atomgit-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with CloudZero's v2 API to enable direct querying of cloud cost data, dimensions, budgets, and insights for financial teams analyzing spending patterns and optimization opportunities.",
   "source_repo": "burkestar/cloudzero-mcp",
   "source_url": "https://github.com/burkestar/cloudzero-mcp",
-  "install": "npx -y cloudzero-mcp"
+  "install": "# git clone --depth 1 https://github.com/burkestar/cloudzero-mcp\n# See source for mcpServers config block"
 }

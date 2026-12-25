@@ -3,5 +3,5 @@
   "description": "MCP server for connecting Claude Desktop to FHIRfly healthcare reference data APIs, enabling lookup of drugs, providers, clinical codes, and more.",
   "source_repo": "FHIRfly-io/fhirfly-mcp-server",
   "source_url": "https://github.com/FHIRfly-io/fhirfly-mcp-server",
-  "install": "npx -y fhirfly-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/FHIRfly-io/fhirfly-mcp-server\n# See source for mcpServers config block"
 }

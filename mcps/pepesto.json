@@ -3,5 +3,5 @@
   "description": "Converts recipes into matched shopping carts with live prices across 27 European supermarkets via AI agents.",
   "source_repo": "pepesto-solutions/pepesto-mcp",
   "source_url": "https://github.com/pepesto-solutions/pepesto-mcp",
-  "install": "npx -y pepesto-mcp"
+  "install": "# git clone --depth 1 https://github.com/pepesto-solutions/pepesto-mcp\n# See source for mcpServers config block"
 }

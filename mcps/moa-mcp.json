@@ -3,5 +3,5 @@
   "description": "A local stdio MCP server for running single-turn prompts across multiple model providers (OpenAI, Ollama, OpenRouter), allowing agents to fan out the same prompt to several models and combine the output.",
   "source_repo": "cvanes/moa-mcp",
   "source_url": "https://github.com/cvanes/moa-mcp",
-  "install": "npx -y moa-mcp"
+  "install": "# git clone --depth 1 https://github.com/cvanes/moa-mcp\n# See source for mcpServers config block"
 }

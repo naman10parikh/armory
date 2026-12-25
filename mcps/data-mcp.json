@@ -3,5 +3,5 @@
   "description": "MCP server generated from an OpenAPI Specification, exposing tools via HTTP. It allows clients to invoke API operations using JSON-RPC 2.0 requests.",
   "source_repo": "Tattzy25/data-mcp",
   "source_url": "https://github.com/Tattzy25/data-mcp",
-  "install": "npx -y data-mcp"
+  "install": "# git clone --depth 1 https://github.com/Tattzy25/data-mcp\n# See source for mcpServers config block"
 }

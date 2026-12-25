@@ -3,5 +3,5 @@
   "description": "A context preservation engine for AI agents that bundles project state into a markdown package and syncs it to clipboard or cloud, enabling zero knowledge loss across sessions.",
   "source_repo": "scream687/universal-context-mcp",
   "source_url": "https://github.com/scream687/universal-context-mcp",
-  "install": "npx -y universal-context-mcp"
+  "install": "# git clone --depth 1 https://github.com/scream687/universal-context-mcp\n# See source for mcpServers config block"
 }

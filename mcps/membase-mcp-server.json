@@ -3,5 +3,5 @@
   "description": "Enables AI agents to store and retrieve memory persistently on the Unibase DA network, ensuring continuity and personalization across sessions.",
   "source_repo": "unibaseio/membase-mcp",
   "source_url": "https://github.com/unibaseio/membase-mcp",
-  "install": "npx -y membase-mcp"
+  "install": "# git clone --depth 1 https://github.com/unibaseio/membase-mcp\n# See source for mcpServers config block"
 }

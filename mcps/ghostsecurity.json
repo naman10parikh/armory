@@ -3,5 +3,5 @@
   "description": "Provides programmatic access to Ghost Security's application security platform",
   "source_repo": "ghostsecurity/ghost-mcp-server",
   "source_url": "https://github.com/ghostsecurity/ghost-mcp-server",
-  "install": "npx -y ghost-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ghostsecurity/ghost-mcp-server\n# See source for mcpServers config block"
 }

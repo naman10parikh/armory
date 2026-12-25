@@ -3,5 +3,5 @@
   "description": "Escrow protection for agent payments on Base using USDC smart contracts.",
   "source_repo": "",
   "source_url": "https://paycrow-app.fly.dev/mcp",
-  "install": "# git clone --depth 1 https://paycrow-app.fly.dev/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://paycrow-app.fly.dev/mcp"
 }

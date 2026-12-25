@@ -3,5 +3,5 @@
   "description": "Bridges Apache Superset with TypeScript to enable direct interaction with data visualization dashboards, allowing querying, analysis, and visualization without context switching.",
   "source_repo": "liuscraft/superset-mcp-server",
   "source_url": "https://github.com/liuscraft/superset-mcp-server",
-  "install": "npx -y superset-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/liuscraft/superset-mcp-server\n# See source for mcpServers config block"
 }

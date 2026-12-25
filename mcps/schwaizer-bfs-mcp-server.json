@@ -3,5 +3,5 @@
   "description": "An unofficial MCP server for accessing Swiss Federal Statistical Office (BFS) data.",
   "source_repo": "ishumilin/schwaizer-bfs-mcp",
   "source_url": "https://github.com/ishumilin/schwaizer-bfs-mcp",
-  "install": "npx -y schwaizer-bfs-mcp"
+  "install": "# git clone --depth 1 https://github.com/ishumilin/schwaizer-bfs-mcp\n# See source for mcpServers config block"
 }

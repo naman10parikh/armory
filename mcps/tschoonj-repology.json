@@ -3,5 +3,5 @@
   "description": "Access package versions and metadata across 120+ package repositories",
   "source_repo": "tschoonj/repology-mcp-server",
   "source_url": "https://github.com/tschoonj/repology-mcp-server",
-  "install": "npx -y repology-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tschoonj/repology-mcp-server\n# See source for mcpServers config block"
 }

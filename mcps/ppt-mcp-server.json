@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "socamalo/PPT_MCP_Server",
   "source_url": "https://mcp.so/server/PPT_MCP_Server/socamalo",
-  "install": "npx -y PPT_MCP_Server"
+  "install": "# git clone --depth 1 https://github.com/socamalo/PPT_MCP_Server\n# See source for mcpServers config block"
 }

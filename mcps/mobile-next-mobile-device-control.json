@@ -3,5 +3,5 @@
   "description": "Enables remote control of Android and iOS devices through commands for screenshots, app management, screen interactions, and UI navigation, ideal for automated testing and demonstrations.",
   "source_repo": "mobile-next/mobile-mcp",
   "source_url": "https://github.com/mobile-next/mobile-mcp",
-  "install": "npx -y mobile-mcp"
+  "install": "# git clone --depth 1 https://github.com/mobile-next/mobile-mcp\n# See source for mcpServers config block"
 }

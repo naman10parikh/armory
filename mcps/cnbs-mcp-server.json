@@ -3,5 +3,5 @@
   "description": "Enables querying statistical data from China NBS, World Bank, IMF, OECD, BIS, census, and department statistics via MCP tools.",
   "source_repo": "Eliseowzy/cnbs-mcp-server",
   "source_url": "https://github.com/Eliseowzy/cnbs-mcp-server",
-  "install": "npx -y cnbs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Eliseowzy/cnbs-mcp-server\n# See source for mcpServers config block"
 }

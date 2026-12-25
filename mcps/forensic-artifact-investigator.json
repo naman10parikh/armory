@@ -3,5 +3,5 @@
   "description": "MCP server for read-only forensic analysis of evidence files using local utilities (file, ExifTool, strings, Volatility).",
   "source_repo": "guyoverclocked/forensic-analyzer-mcp",
   "source_url": "https://github.com/guyoverclocked/forensic-analyzer-mcp",
-  "install": "npx -y forensic-analyzer-mcp"
+  "install": "# git clone --depth 1 https://github.com/guyoverclocked/forensic-analyzer-mcp\n# See source for mcpServers config block"
 }

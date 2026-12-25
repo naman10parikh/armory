@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "kfischer-okarin/mcp-emacs-buffers",
   "source_url": "https://mcp.so/server/mcp-emacs-buffers/kfischer-okarin",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-emacs-buffers/kfischer-okarin\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/kfischer-okarin/mcp-emacs-buffers\n# See source for mcpServers config block"
 }

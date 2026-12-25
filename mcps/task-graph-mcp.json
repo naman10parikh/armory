@@ -3,5 +3,5 @@
   "description": "Provides structured workflows (phases, gates, coordination) for AI agents, enabling complex task execution with quality enforcement and multi-agent coordination via Model Context Protocol.",
   "source_repo": "Oortonaut/task-graph-mcp",
   "source_url": "https://github.com/Oortonaut/task-graph-mcp",
-  "install": "npx -y task-graph-mcp"
+  "install": "# git clone --depth 1 https://github.com/Oortonaut/task-graph-mcp\n# See source for mcpServers config block"
 }

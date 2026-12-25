@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for Greek supermarket product and price data from PosoKanei. Enables product search, barcode lookup, price comparison across retailers, and basket evaluation.",
   "source_repo": "charistas/posokanei-mcp",
   "source_url": "https://github.com/charistas/posokanei-mcp",
-  "install": "npx -y posokanei-mcp"
+  "install": "# git clone --depth 1 https://github.com/charistas/posokanei-mcp\n# See source for mcpServers config block"
 }

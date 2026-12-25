@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "PhelanShao/pubchem-mcp-server",
   "source_url": "https://mcp.so/server/pubchem-mcp-server/PhelanShao",
-  "install": "npx -y pubchem-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/PhelanShao/pubchem-mcp-server\n# See source for mcpServers config block"
 }

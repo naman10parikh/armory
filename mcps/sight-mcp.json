@@ -3,5 +3,5 @@
   "description": "A powerful MCP server that brings AI vision capabilities to Claude Desktop. Analyze images and videos using OpenAI GPT-4o, Claude, or any compatible vision API.",
   "source_repo": "nightwhite/sight-mcp",
   "source_url": "https://github.com/nightwhite/sight-mcp",
-  "install": "npx -y sight-mcp"
+  "install": "# git clone --depth 1 https://github.com/nightwhite/sight-mcp\n# See source for mcpServers config block"
 }

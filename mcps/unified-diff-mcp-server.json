@@ -3,5 +3,5 @@
   "description": "Transforms code diffs into beautiful visual comparisons with support for GitHub Gist sharing and local file output (HTML/PNG).",
   "source_repo": "gorosun/unified-diff-mcp",
   "source_url": "https://github.com/gorosun/unified-diff-mcp",
-  "install": "npx -y unified-diff-mcp"
+  "install": "# git clone --depth 1 https://github.com/gorosun/unified-diff-mcp\n# See source for mcpServers config block"
 }

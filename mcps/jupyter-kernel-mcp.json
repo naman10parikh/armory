@@ -3,5 +3,5 @@
   "description": "Enables AI agents to execute Python, TypeScript, and JavaScript code in persistent Jupyter kernels with stateful variables and imports across interactions.",
   "source_repo": "codewithcheese/jupyter-kernel-mcp",
   "source_url": "https://github.com/codewithcheese/jupyter-kernel-mcp",
-  "install": "npx -y jupyter-kernel-mcp"
+  "install": "# git clone --depth 1 https://github.com/codewithcheese/jupyter-kernel-mcp\n# See source for mcpServers config block"
 }

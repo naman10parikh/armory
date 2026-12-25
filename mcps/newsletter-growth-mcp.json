@@ -3,5 +3,5 @@
   "description": "Provides tools for newsletter growth loops, welcome sequences, subject line audits, list metric interpretation, and monetization readiness based on engagement.",
   "source_repo": "closermethod/newsletter-growth-mcp",
   "source_url": "https://github.com/closermethod/newsletter-growth-mcp",
-  "install": "npx -y newsletter-growth-mcp"
+  "install": "# git clone --depth 1 https://github.com/closermethod/newsletter-growth-mcp\n# See source for mcpServers config block"
 }

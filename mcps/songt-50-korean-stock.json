@@ -3,5 +3,5 @@
   "description": "Korean stock market data including prices, dividends, short selling, and financial disclosures via data.go.kr APIs.",
   "source_repo": "songt-50/korean-stock-mcp",
   "source_url": "https://github.com/songt-50/korean-stock-mcp",
-  "install": "npx -y korean-stock-mcp"
+  "install": "# git clone --depth 1 https://github.com/songt-50/korean-stock-mcp\n# See source for mcpServers config block"
 }

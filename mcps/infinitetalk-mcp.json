@@ -3,5 +3,5 @@
   "description": "MCP server for the InfiniteTalk model line, enabling audio-to-video task creation, status polling, and pricing checks via a RunAPI API key.",
   "source_repo": "runapi-ai/infinitetalk-mcp",
   "source_url": "https://github.com/runapi-ai/infinitetalk-mcp",
-  "install": "npx -y infinitetalk-mcp"
+  "install": "# git clone --depth 1 https://github.com/runapi-ai/infinitetalk-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to execute complex DeFi strategies safely and atomically with double-entry ledger accounting and atomic basket swaps.",
   "source_repo": "RedRobotKK/CavalRe_MCP",
   "source_url": "https://github.com/RedRobotKK/CavalRe_MCP",
-  "install": "npx -y CavalRe_MCP"
+  "install": "# git clone --depth 1 https://github.com/RedRobotKK/CavalRe_MCP\n# See source for mcpServers config block"
 }

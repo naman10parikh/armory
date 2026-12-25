@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "jignesh88/medium-mcp-api",
   "source_url": "https://mcp.so/server/medium-mcp-api/jignesh88",
-  "install": "# git clone --depth 1 https://mcp.so/server/medium-mcp-api/jignesh88\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/jignesh88/medium-mcp-api\n# See source for mcpServers config block"
 }

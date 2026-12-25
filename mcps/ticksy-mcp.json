@@ -3,5 +3,5 @@
   "description": "MCP server for the Ticksy support ticket API, enabling AI agents to read and write support tickets.",
   "source_repo": "artkrsk/ticksy-mcp",
   "source_url": "https://github.com/artkrsk/ticksy-mcp",
-  "install": "npx -y ticksy-mcp"
+  "install": "# git clone --depth 1 https://github.com/artkrsk/ticksy-mcp\n# See source for mcpServers config block"
 }

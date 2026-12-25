@@ -3,5 +3,5 @@
   "description": "MCP server for read-only LDAP directory operations, enabling search, entry retrieval, schema browsing, and comparison via natural language.",
   "source_repo": "major/ldap-mcp",
   "source_url": "https://github.com/major/ldap-mcp",
-  "install": "npx -y ldap-mcp"
+  "install": "# git clone --depth 1 https://github.com/major/ldap-mcp\n# See source for mcpServers config block"
 }

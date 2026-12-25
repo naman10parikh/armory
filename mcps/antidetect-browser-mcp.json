@@ -3,5 +3,5 @@
   "description": "MCP server for remotely controlling BitBrowser antidetect profiles via Playwright with built-in behavioral stealth, enabling automated browser tasks with anti-detection capabilities.",
   "source_repo": "slaid098/antidetect-browser-mcp",
   "source_url": "https://github.com/slaid098/antidetect-browser-mcp",
-  "install": "npx -y antidetect-browser-mcp"
+  "install": "# git clone --depth 1 https://github.com/slaid098/antidetect-browser-mcp\n# See source for mcpServers config block"
 }

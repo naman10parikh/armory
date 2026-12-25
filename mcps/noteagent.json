@@ -3,5 +3,5 @@
   "description": "Connects AI coding agents to Apple Notes, enabling note management, code snippet capture, and developer workflow logging directly from the terminal.",
   "source_repo": "jayprajapati/apple-notes-agent-mcp",
   "source_url": "https://github.com/jayprajapati/apple-notes-agent-mcp",
-  "install": "npx -y apple-notes-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/jayprajapati/apple-notes-agent-mcp\n# See source for mcpServers config block"
 }

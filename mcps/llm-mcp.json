@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Nkarnaud/LLM_MCP",
   "source_url": "https://mcp.so/server/LLM_MCP/Nkarnaud",
-  "install": "npx -y LLM_MCP"
+  "install": "# git clone --depth 1 https://github.com/Nkarnaud/LLM_MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Instant public HTTPS URLs via Cloudflare Tunnels for AI agents with optional permanent subdomains.",
   "source_repo": "isgudtek/mycrab-mcp",
   "source_url": "https://github.com/isgudtek/mycrab-mcp",
-  "install": "npx -y mycrab-mcp"
+  "install": "# git clone --depth 1 https://github.com/isgudtek/mycrab-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Generates signed .well-known MCP server cards (SEP-1649/1960/2127) to enable MCP server discovery and compliance.",
   "source_repo": "CSOAI-ORG/meok-mcp-cardgen-mcp",
   "source_url": "https://github.com/CSOAI-ORG/meok-mcp-cardgen-mcp",
-  "install": "npx -y meok-mcp-cardgen-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/meok-mcp-cardgen-mcp\n# See source for mcpServers config block"
 }

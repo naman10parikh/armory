@@ -3,5 +3,5 @@
   "description": "An MCP server that lets an AI assistant read your pre-installed macOS Apple Stocks app — its watchlist and its cached quotes — and open symbols in the app to add them.",
   "source_repo": "helderpgoncalves/apple-stocks-mcp",
   "source_url": "https://github.com/helderpgoncalves/apple-stocks-mcp",
-  "install": "npx -y apple-stocks-mcp"
+  "install": "# git clone --depth 1 https://github.com/helderpgoncalves/apple-stocks-mcp\n# See source for mcpServers config block"
 }

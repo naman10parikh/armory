@@ -3,5 +3,5 @@
   "description": "Routes tasks from AI agents to human workers via webhook providers with smart matching, fallback chains, and proof-of-completion tracking.",
   "source_repo": "zyntarasystems/human-dispatch-mcp",
   "source_url": "https://github.com/zyntarasystems/human-dispatch-mcp",
-  "install": "npx -y human-dispatch-mcp"
+  "install": "# git clone --depth 1 https://github.com/zyntarasystems/human-dispatch-mcp\n# See source for mcpServers config block"
 }

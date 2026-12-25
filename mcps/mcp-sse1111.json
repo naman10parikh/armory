@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "biswapm/MCP-SSE1111",
   "source_url": "https://mcp.so/server/MCP-SSE1111/biswapm",
-  "install": "# git clone --depth 1 https://mcp.so/server/MCP-SSE1111/biswapm\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/biswapm/MCP-SSE1111\n# See source for mcpServers config block"
 }

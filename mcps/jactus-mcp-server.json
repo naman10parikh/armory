@@ -3,5 +3,5 @@
   "description": "Enables AI assistants like Claude to discover, validate, and simulate all 18 ACTUS financial contract types using JACTUS, with tools for contract simulation, risk computation, and portfolio analysis.",
   "source_repo": "pedronahum/JACTUS-MCP",
   "source_url": "https://github.com/pedronahum/JACTUS-MCP",
-  "install": "npx -y JACTUS-MCP"
+  "install": "# git clone --depth 1 https://github.com/pedronahum/JACTUS-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Validates EU, UK, and Australian VAT numbers against official registries with fraud risk analysis.",
   "source_repo": "ojaskord/vat-validator-mcp",
   "source_url": "https://github.com/ojaskord/vat-validator-mcp",
-  "install": "npx -y vat-validator-mcp"
+  "install": "# git clone --depth 1 https://github.com/ojaskord/vat-validator-mcp\n# See source for mcpServers config block"
 }

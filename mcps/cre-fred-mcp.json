@@ -3,5 +3,5 @@
   "description": "Enables pulling live Federal Reserve economic data (SOFR, Treasury yields, Fed funds rate, mortgage rates, CPI, PCE) for CRE capital markets analysis through an MCP client.",
   "source_repo": "nik-mirando/cre-fred-mcp",
   "source_url": "https://github.com/nik-mirando/cre-fred-mcp",
-  "install": "npx -y cre-fred-mcp"
+  "install": "# git clone --depth 1 https://github.com/nik-mirando/cre-fred-mcp\n# See source for mcpServers config block"
 }

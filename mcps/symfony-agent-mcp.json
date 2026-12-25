@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to perform read-only introspection of Symfony applications, exposing routes, controllers, services, entities, database schema, migrations, logs, and more via MCP tools.",
   "source_repo": "shakaran/symfony-agent-mcp",
   "source_url": "https://github.com/shakaran/symfony-agent-mcp",
-  "install": "npx -y symfony-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/shakaran/symfony-agent-mcp\n# See source for mcpServers config block"
 }

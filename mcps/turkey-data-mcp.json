@@ -3,5 +3,5 @@
   "description": "MCP server for live Turkey data — gold & silver prices, official TCMB exchange rates, fuel pump prices, prayer times and the Kandilli earthquake feed.",
   "source_repo": "bodyegypt/turkey-data-mcp",
   "source_url": "https://github.com/bodyegypt/turkey-data-mcp",
-  "install": "npx -y turkey-data-mcp"
+  "install": "# git clone --depth 1 https://github.com/bodyegypt/turkey-data-mcp\n# See source for mcpServers config block"
 }

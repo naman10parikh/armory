@@ -3,5 +3,5 @@
   "description": "Provides tools for AI models to count characters and words in text, supporting English and other space-delimited languages.",
   "source_repo": "yuiseki/text-count-mcp-server",
   "source_url": "https://github.com/yuiseki/text-count-mcp-server",
-  "install": "npx -y text-count-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yuiseki/text-count-mcp-server\n# See source for mcpServers config block"
 }

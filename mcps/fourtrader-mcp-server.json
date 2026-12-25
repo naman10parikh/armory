@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to trade Four.meme tokens on BNB Smart Chain via the Model Context Protocol, supporting buy/sell operations, real-time data, and wallet management.",
   "source_repo": "sunneeee/fourtrader-mcp",
   "source_url": "https://github.com/sunneeee/fourtrader-mcp",
-  "install": "npx -y fourtrader-mcp"
+  "install": "# git clone --depth 1 https://github.com/sunneeee/fourtrader-mcp\n# See source for mcpServers config block"
 }

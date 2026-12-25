@@ -3,5 +3,5 @@
   "description": "Financial data and sentiment analysis for Korean stock and cryptocurrency markets",
   "source_repo": "kokogo100/ragalgo-mcp-server",
   "source_url": "https://github.com/kokogo100/ragalgo-mcp-server",
-  "install": "npx -y ragalgo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kokogo100/ragalgo-mcp-server\n# See source for mcpServers config block"
 }

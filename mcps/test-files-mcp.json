@@ -3,5 +3,5 @@
   "description": "Generates test files locally (images, PDFs, CSVs, corrupted files, etc.) from natural language prompts, with configurable sizes and safety limits.",
   "source_repo": "Zulelee/test-files-mcp",
   "source_url": "https://github.com/Zulelee/test-files-mcp",
-  "install": "npx -y test-files-mcp"
+  "install": "# git clone --depth 1 https://github.com/Zulelee/test-files-mcp\n# See source for mcpServers config block"
 }

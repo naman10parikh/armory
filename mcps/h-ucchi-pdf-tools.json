@@ -3,5 +3,5 @@
   "description": "PDF manipulation server for merging, splitting, extracting pages, and text extraction from documents",
   "source_repo": "h-ucchi/pdf-mcp-server",
   "source_url": "https://github.com/h-ucchi/pdf-mcp-server",
-  "install": "npx -y pdf-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/h-ucchi/pdf-mcp-server\n# See source for mcpServers config block"
 }

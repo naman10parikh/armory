@@ -3,5 +3,5 @@
   "description": "An MCP server that integrates with the Pylon API, providing 38 tools for user management, contacts, issues, tags, external issue linking, knowledge bases, teams, accounts, attachments, and more.",
   "source_repo": "mgmonteleone/pylon-mcp",
   "source_url": "https://github.com/mgmonteleone/pylon-mcp",
-  "install": "npx -y pylon-mcp"
+  "install": "# git clone --depth 1 https://github.com/mgmonteleone/pylon-mcp\n# See source for mcpServers config block"
 }

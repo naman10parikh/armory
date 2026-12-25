@@ -3,5 +3,5 @@
   "description": "Fetches and extracts web content using Playwright's headless browser capabilities, delivering clean, readable content from JavaScript-heavy websites in HTML or Markdown format for research and information gathering.",
   "source_repo": "jae-jae/fetcher-mcp",
   "source_url": "https://github.com/jae-jae/fetcher-mcp",
-  "install": "npx -y fetcher-mcp"
+  "install": "# git clone --depth 1 https://github.com/jae-jae/fetcher-mcp\n# See source for mcpServers config block"
 }

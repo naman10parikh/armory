@@ -3,5 +3,5 @@
   "description": "Searches Danbooru for anime/game characters and their associated tags, providing tools to retrieve character profiles, co-occurring tags, wiki descriptions, and tag implications.",
   "source_repo": "echo-xianyu/danbooru-MCP",
   "source_url": "https://github.com/echo-xianyu/danbooru-MCP",
-  "install": "npx -y danbooru-MCP"
+  "install": "# git clone --depth 1 https://github.com/echo-xianyu/danbooru-MCP\n# See source for mcpServers config block"
 }

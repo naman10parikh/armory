@@ -3,5 +3,5 @@
   "description": "Validates Magento 2 code against 83+ coding standard rules, 150+ discouraged functions, and theme-specific conventions for Hyva, Luma, Breeze, and Porto.",
   "source_repo": "midhun-edv/magento-coding-standard-mcp",
   "source_url": "https://github.com/midhun-edv/magento-coding-standard-mcp",
-  "install": "npx -y magento-coding-standard-mcp"
+  "install": "# git clone --depth 1 https://github.com/midhun-edv/magento-coding-standard-mcp\n# See source for mcpServers config block"
 }

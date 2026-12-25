@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to interact with Parse Server databases for schema management, CRUD operations, and migrations.",
   "source_repo": "lstarkgv/parse-server-mcp",
   "source_url": "https://github.com/lstarkgv/parse-server-mcp",
-  "install": "npx -y parse-server-mcp"
+  "install": "# git clone --depth 1 https://github.com/lstarkgv/parse-server-mcp\n# See source for mcpServers config block"
 }

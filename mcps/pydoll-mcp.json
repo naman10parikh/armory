@@ -3,5 +3,5 @@
   "description": "Enables browser automation with zero-webdriver, supporting tab management, element finding, navigation, and intelligent search via MCP, with captcha bypass and Windows compatibility.",
   "source_repo": "JinsongRoh/pydoll-mcp",
   "source_url": "https://github.com/JinsongRoh/pydoll-mcp",
-  "install": "npx -y pydoll-mcp"
+  "install": "# git clone --depth 1 https://github.com/JinsongRoh/pydoll-mcp\n# See source for mcpServers config block"
 }

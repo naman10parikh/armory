@@ -3,5 +3,5 @@
   "description": "Connects AI agents to Uber Conta by Digio via Open Finance Brazil, enabling read-only queries on balances, transactions, credit card bills, and investments.",
   "source_repo": "mcp-dir/ubercontabydigio-mcp",
   "source_url": "https://github.com/mcp-dir/ubercontabydigio-mcp",
-  "install": "npx -y ubercontabydigio-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/ubercontabydigio-mcp\n# See source for mcpServers config block"
 }

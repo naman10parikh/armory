@@ -3,5 +3,5 @@
   "description": "MCP server for translation and localization workflows. It exposes tools for glossary lookup, translation memory reuse, segment alignment, and demo multicloud translation.",
   "source_repo": "cesarreynab/agente-traduccion-mcp",
   "source_url": "https://github.com/cesarreynab/agente-traduccion-mcp",
-  "install": "npx -y agente-traduccion-mcp"
+  "install": "# git clone --depth 1 https://github.com/cesarreynab/agente-traduccion-mcp\n# See source for mcpServers config block"
 }

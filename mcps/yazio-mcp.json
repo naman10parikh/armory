@@ -3,5 +3,5 @@
   "description": "Enables querying Yazio food logs including meals, daily summaries, and nutrition totals through MCP tools.",
   "source_repo": "Psilolouben/yazio_mcp",
   "source_url": "https://github.com/Psilolouben/yazio_mcp",
-  "install": "npx -y yazio_mcp"
+  "install": "# git clone --depth 1 https://github.com/Psilolouben/yazio_mcp\n# See source for mcpServers config block"
 }

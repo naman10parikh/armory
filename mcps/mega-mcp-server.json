@@ -3,5 +3,5 @@
   "description": "MCP server for MEGA encrypted cloud storage providing file management, uploads, downloads, sharing, folder sync, and search.",
   "source_repo": "ExpertVagabond/mega-mcp-server",
   "source_url": "https://github.com/ExpertVagabond/mega-mcp-server",
-  "install": "npx -y mega-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ExpertVagabond/mega-mcp-server\n# See source for mcpServers config block"
 }

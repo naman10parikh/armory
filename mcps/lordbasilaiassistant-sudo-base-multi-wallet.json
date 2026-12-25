@@ -3,5 +3,5 @@
   "description": "Manages multiple wallets with coordinated trading and batch operations on Base.",
   "source_repo": "lordbasilaiassistant-sudo/base-multi-wallet-mcp",
   "source_url": "https://github.com/lordbasilaiassistant-sudo/base-multi-wallet-mcp",
-  "install": "npx -y base-multi-wallet-mcp"
+  "install": "# git clone --depth 1 https://github.com/lordbasilaiassistant-sudo/base-multi-wallet-mcp\n# See source for mcpServers config block"
 }

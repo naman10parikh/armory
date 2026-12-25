@@ -3,5 +3,5 @@
   "description": "Enables discovering channels and sending messages with optional title, content, action, and image via the FastAlert API.",
   "source_repo": "Webdev3-digi/fastalert-mcp",
   "source_url": "https://github.com/Webdev3-digi/fastalert-mcp",
-  "install": "npx -y fastalert-mcp"
+  "install": "# git clone --depth 1 https://github.com/Webdev3-digi/fastalert-mcp\n# See source for mcpServers config block"
 }

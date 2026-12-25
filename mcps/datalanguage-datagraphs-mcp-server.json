@@ -3,5 +3,5 @@
   "description": "MCP server that connects AI assistants to the Data Graphs knowledge graph platform, enabling natural language search, exploration, and querying of graph data.",
   "source_repo": "datalanguage/datagraphs-mcp-server",
   "source_url": "https://github.com/datalanguage/datagraphs-mcp-server",
-  "install": "npx -y datagraphs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/datalanguage/datagraphs-mcp-server\n# See source for mcpServers config block"
 }

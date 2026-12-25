@@ -3,5 +3,5 @@
   "description": "MCP server for VitaFlow. Connects ChatGPT to Shopify product data for product management, category cleanup, and tax setup.",
   "source_repo": "linearproductionwork/vitaflow-shopify-mcp",
   "source_url": "https://github.com/linearproductionwork/vitaflow-shopify-mcp",
-  "install": "npx -y vitaflow-shopify-mcp"
+  "install": "# git clone --depth 1 https://github.com/linearproductionwork/vitaflow-shopify-mcp\n# See source for mcpServers config block"
 }

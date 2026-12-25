@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "muxi1998/android-studio-mcp-server",
   "source_url": "https://mcp.so/server/android-studio-mcp-server/muxi1998",
-  "install": "npx -y android-studio-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/muxi1998/android-studio-mcp-server\n# See source for mcpServers config block"
 }

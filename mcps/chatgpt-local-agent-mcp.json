@@ -3,5 +3,5 @@
   "description": "This MCP server gives ChatGPT controlled access to your Windows PC, enabling it to inspect files, run commands, apply patches, and interact with the desktop under your supervision.",
   "source_repo": "XxYouDeaDPunKxX/chatgpt-local-agent-mcp",
   "source_url": "https://github.com/XxYouDeaDPunKxX/chatgpt-local-agent-mcp",
-  "install": "npx -y chatgpt-local-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/XxYouDeaDPunKxX/chatgpt-local-agent-mcp\n# See source for mcpServers config block"
 }

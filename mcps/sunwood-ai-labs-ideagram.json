@@ -3,5 +3,5 @@
   "description": "Integrates with the Ideogram API to enable image generation and manipulation based on textual descriptions or parameters",
   "source_repo": "sunwood-ai-labs/ideagram-mcp-server",
   "source_url": "https://github.com/sunwood-ai-labs/ideagram-mcp-server",
-  "install": "npx -y ideagram-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sunwood-ai-labs/ideagram-mcp-server\n# See source for mcpServers config block"
 }

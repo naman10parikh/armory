@@ -3,5 +3,5 @@
   "description": "Enables searching Official Vegan Shop products and managing your shopping cart through natural language, with secure local login.",
   "source_repo": "ncleton-petitmaker/ovs-mcp",
   "source_url": "https://github.com/ncleton-petitmaker/ovs-mcp",
-  "install": "npx -y ovs-mcp"
+  "install": "# git clone --depth 1 https://github.com/ncleton-petitmaker/ovs-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server wrapping yfinance to provide stock market data, financials, and analytics via 24 tools.",
   "source_repo": "monaron/yfinance-mcp",
   "source_url": "https://github.com/monaron/yfinance-mcp",
-  "install": "npx -y yfinance-mcp"
+  "install": "# git clone --depth 1 https://github.com/monaron/yfinance-mcp\n# See source for mcpServers config block"
 }

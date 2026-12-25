@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI assistants to call statistician's decision logic for recommending statistical tests, checking assumptions, interpreting results, and planning sample sizes.",
   "source_repo": "ganlin770/academic-stats-mcp",
   "source_url": "https://github.com/ganlin770/academic-stats-mcp",
-  "install": "npx -y academic-stats-mcp"
+  "install": "# git clone --depth 1 https://github.com/ganlin770/academic-stats-mcp\n# See source for mcpServers config block"
 }

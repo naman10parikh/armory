@@ -3,5 +3,5 @@
   "description": "Provides read-only access to curated, agent-readable knowledge bases from Agent Wikis, with tools for listing, searching, and reading documents, including a confidence flag for reliable information retrieval.",
   "source_repo": "tonbistudio/agentwikis-mcp",
   "source_url": "https://github.com/tonbistudio/agentwikis-mcp",
-  "install": "npx -y agentwikis-mcp"
+  "install": "# git clone --depth 1 https://github.com/tonbistudio/agentwikis-mcp\n# See source for mcpServers config block"
 }

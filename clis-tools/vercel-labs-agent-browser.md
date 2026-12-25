@@ -3,7 +3,7 @@ name: vercel-labs-agent-browser
 type: clis-tools
 source_repo: vercel-labs/agent-browser
 source_url: https://github.com/vercel-labs/agent-browser
-license: unknown
+license: Apache-2.0
 ---
 # vercel-labs-agent-browser
 

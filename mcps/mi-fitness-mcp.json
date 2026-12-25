@@ -3,5 +3,5 @@
   "description": "MCP server for Mi Fitness cloud data. Provides a local SQLite-backed server to sync and query daily activity, heart rate, and body measurements.",
   "source_repo": "kubulashvili/mi-fitness-mcp",
   "source_url": "https://github.com/kubulashvili/mi-fitness-mcp",
-  "install": "npx -y mi-fitness-mcp"
+  "install": "# git clone --depth 1 https://github.com/kubulashvili/mi-fitness-mcp\n# See source for mcpServers config block"
 }

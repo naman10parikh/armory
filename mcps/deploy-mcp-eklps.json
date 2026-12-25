@@ -3,5 +3,5 @@
   "description": "Allows AI assistants to deploy static frontend directories to Surge.sh via a single command, without requiring local Surge installation.",
   "source_repo": "Eklps/deploy-mcp-server",
   "source_url": "https://github.com/Eklps/deploy-mcp-server",
-  "install": "npx -y deploy-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Eklps/deploy-mcp-server\n# See source for mcpServers config block"
 }

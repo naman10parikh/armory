@@ -3,5 +3,5 @@
   "description": "Control Vectorworks CAD software through Claude via Unix socket communication to a C++ plugin.",
   "source_repo": "mako-357/vectorworks-mcp",
   "source_url": "https://github.com/mako-357/vectorworks-mcp",
-  "install": "npx -y vectorworks-mcp"
+  "install": "# git clone --depth 1 https://github.com/mako-357/vectorworks-mcp\n# See source for mcpServers config block"
 }

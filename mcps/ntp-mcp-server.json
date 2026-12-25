@@ -3,5 +3,5 @@
   "description": "Enables retrieval of accurate current time from NTP servers with timezone conversion and structured output, falling back to local time if NTP is unavailable.",
   "source_repo": "n3r0-b1n4ry/ntp-mcp-server",
   "source_url": "https://github.com/n3r0-b1n4ry/ntp-mcp-server",
-  "install": "npx -y ntp-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/n3r0-b1n4ry/ntp-mcp-server\n# See source for mcpServers config block"
 }

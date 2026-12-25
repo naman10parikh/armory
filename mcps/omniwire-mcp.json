@@ -3,5 +3,5 @@
   "description": "Enables AI models to fetch and aggregate news from RSS, Atom, JSON, and HTML feeds with fault-tolerant circuit breaker protection.",
   "source_repo": "furkankoykiran/OmniWire-MCP",
   "source_url": "https://github.com/furkankoykiran/OmniWire-MCP",
-  "install": "npx -y OmniWire-MCP"
+  "install": "# git clone --depth 1 https://github.com/furkankoykiran/OmniWire-MCP\n# See source for mcpServers config block"
 }

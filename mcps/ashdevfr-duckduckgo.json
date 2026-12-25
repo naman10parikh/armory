@@ -3,5 +3,5 @@
   "description": "Integrates with DuckDuckGo search engine to provide real-time web information retrieval for research, fact-checking, and current events updates.",
   "source_repo": "ashdevfr/duckduckgo-mcp-server",
   "source_url": "https://github.com/ashdevfr/duckduckgo-mcp-server",
-  "install": "npx -y duckduckgo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ashdevfr/duckduckgo-mcp-server\n# See source for mcpServers config block"
 }

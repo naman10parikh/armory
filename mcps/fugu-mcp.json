@@ -3,5 +3,5 @@
   "description": "An MCP server that exposes Sakana Fugu as on-demand tools inside Claude Code for second opinions and critiques.",
   "source_repo": "jamesaoyama/fugu-mcp",
   "source_url": "https://github.com/jamesaoyama/fugu-mcp",
-  "install": "npx -y fugu-mcp"
+  "install": "# git clone --depth 1 https://github.com/jamesaoyama/fugu-mcp\n# See source for mcpServers config block"
 }

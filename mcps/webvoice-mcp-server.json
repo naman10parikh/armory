@@ -3,5 +3,5 @@
   "description": "Exposes WebVoice REST API tools to MCP clients for voice, chat, translation, and image generation via natural language.",
   "source_repo": "supermarco74/webvoice-mcp",
   "source_url": "https://github.com/supermarco74/webvoice-mcp",
-  "install": "npx -y webvoice-mcp"
+  "install": "# git clone --depth 1 https://github.com/supermarco74/webvoice-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Wraps JIRA Cloud REST API for AI-driven agile project management, enabling sprint health monitoring, label syncing, risk flagging, and audit receipt writing.",
   "source_repo": "panitw/jira-mcp-server",
   "source_url": "https://github.com/panitw/jira-mcp-server",
-  "install": "npx -y jira-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/panitw/jira-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with real-time and historical Chinese stock, ETF, index, and futures data via Tushare Pro API, enabling natural language queries for financial analysis and market monitoring.",
   "source_repo": "YUHAI0/smart-financial-mcp",
   "source_url": "https://github.com/YUHAI0/smart-financial-mcp",
-  "install": "npx -y smart-financial-mcp"
+  "install": "# git clone --depth 1 https://github.com/YUHAI0/smart-financial-mcp\n# See source for mcpServers config block"
 }

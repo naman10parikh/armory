@@ -3,5 +3,5 @@
   "description": "MercadoLibre marketplace integration for AI agents. Search products, get item details, browse categories, track trends, and convert currencies across Latin America (Argentina, Brazil, Mexico, Chile, Colombia).",
   "source_repo": "dan1d/mercadolibre-mcp",
   "source_url": "https://github.com/dan1d/mercadolibre-mcp",
-  "install": "npx -y mercadolibre-mcp"
+  "install": "# git clone --depth 1 https://github.com/dan1d/mercadolibre-mcp\n# See source for mcpServers config block"
 }

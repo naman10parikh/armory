@@ -3,5 +3,5 @@
   "description": "MCP server for Google Docs integration with comprehensive document operations support, batch processing, and efficient content management.",
   "source_repo": "SolonaBot/google-docs-mcp",
   "source_url": "https://github.com/SolonaBot/google-docs-mcp",
-  "install": "npx -y google-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/SolonaBot/google-docs-mcp\n# See source for mcpServers config block"
 }

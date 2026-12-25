@@ -3,5 +3,5 @@
   "description": "Exposes KALEI's AI cognitive profiling tools, including leaderboards, model comparisons, dimensions, and BYOK model profiling, to MCP-compatible assistants.",
   "source_repo": "Venelin-Videnov/kalei-mcp-server",
   "source_url": "https://github.com/Venelin-Videnov/kalei-mcp-server",
-  "install": "npx -y kalei-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Venelin-Videnov/kalei-mcp-server\n# See source for mcpServers config block"
 }

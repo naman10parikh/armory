@@ -3,5 +3,5 @@
   "description": "Turns official pickleball scoring rules into callable tools for LLMs to track live matches accurately.",
   "source_repo": "WhitGai/courtvision-rules-mcp",
   "source_url": "https://github.com/WhitGai/courtvision-rules-mcp",
-  "install": "npx -y courtvision-rules-mcp"
+  "install": "# git clone --depth 1 https://github.com/WhitGai/courtvision-rules-mcp\n# See source for mcpServers config block"
 }

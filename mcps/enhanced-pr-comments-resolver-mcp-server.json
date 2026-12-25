@@ -3,5 +3,5 @@
   "description": "Fetches GitHub PR comments and intelligently applies fixes directly in workspace files, supporting automatic issue resolution with smart pattern recognition.",
   "source_repo": "abhinandanmishra1/pr-comments-resolver-mcp",
   "source_url": "https://github.com/abhinandanmishra1/pr-comments-resolver-mcp",
-  "install": "npx -y pr-comments-resolver-mcp"
+  "install": "# git clone --depth 1 https://github.com/abhinandanmishra1/pr-comments-resolver-mcp\n# See source for mcpServers config block"
 }

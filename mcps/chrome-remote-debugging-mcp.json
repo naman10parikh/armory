@@ -3,5 +3,5 @@
   "description": "Controls a running Chrome/Chromium browser via the Chrome DevTools Protocol, enabling navigation, JavaScript evaluation, tab management, and raw CDP commands through MCP tools.",
   "source_repo": "danilin-em/chrome-remote-debugging-mcp",
   "source_url": "https://github.com/danilin-em/chrome-remote-debugging-mcp",
-  "install": "npx -y chrome-remote-debugging-mcp"
+  "install": "# git clone --depth 1 https://github.com/danilin-em/chrome-remote-debugging-mcp\n# See source for mcpServers config block"
 }

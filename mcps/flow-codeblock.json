@@ -3,5 +3,5 @@
   "description": "Enables safe, remote execution and management of user JavaScript scripts through a Rust-based backend, with change preview and confirmation before applying updates.",
   "source_repo": "renoelis/flow-codeblock-mcp",
   "source_url": "https://github.com/renoelis/flow-codeblock-mcp",
-  "install": "npx -y flow-codeblock-mcp"
+  "install": "# git clone --depth 1 https://github.com/renoelis/flow-codeblock-mcp\n# See source for mcpServers config block"
 }

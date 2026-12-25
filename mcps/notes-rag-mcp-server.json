@@ -3,5 +3,5 @@
   "description": "Enables semantic search over personal markdown notes by indexing them into a vector database and exposing search, reindex, and status tools via MCP.",
   "source_repo": "spelech/notes-rag-mcp",
   "source_url": "https://github.com/spelech/notes-rag-mcp",
-  "install": "npx -y notes-rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/spelech/notes-rag-mcp\n# See source for mcpServers config block"
 }

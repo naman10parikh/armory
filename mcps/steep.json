@@ -3,5 +3,5 @@
   "description": "Analytics platform that connects marketing data sources with AI-powered insights and automated report generation.",
   "source_repo": "steephq/steep-mcp",
   "source_url": "https://github.com/steephq/steep-mcp",
-  "install": "npx -y steep-mcp"
+  "install": "# git clone --depth 1 https://github.com/steephq/steep-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Remote MCP server with built-in GitHub OAuth, deployed on Cloudflare Workers, enabling tools like addition, GitHub user info, and image generation with access control.",
   "source_repo": "vindataio/vindata-mcp",
   "source_url": "https://github.com/vindataio/vindata-mcp",
-  "install": "npx -y vindata-mcp"
+  "install": "# git clone --depth 1 https://github.com/vindataio/vindata-mcp\n# See source for mcpServers config block"
 }

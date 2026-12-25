@@ -3,5 +3,5 @@
   "description": "Enables parents to view and manage their child's school arrival and dismissal details, including calendar, pickup changes, drivers, and school information, using the SchoolPass REST API.",
   "source_repo": "chrischall/schoolpass-mcp",
   "source_url": "https://github.com/chrischall/schoolpass-mcp",
-  "install": "npx -y schoolpass-mcp"
+  "install": "# git clone --depth 1 https://github.com/chrischall/schoolpass-mcp\n# See source for mcpServers config block"
 }

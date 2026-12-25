@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that exposes local coding-agent session logs as three tools for introspection of recent work, debugging tool failures, and tracking token usage and estimated cost without parsing log files.",
   "source_repo": "patrickdaj/agent-activity-mcp-server",
   "source_url": "https://github.com/patrickdaj/agent-activity-mcp-server",
-  "install": "npx -y agent-activity-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/patrickdaj/agent-activity-mcp-server\n# See source for mcpServers config block"
 }

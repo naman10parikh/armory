@@ -3,5 +3,5 @@
   "description": "Collector-car auction history, live listings, bid trails, and market statistics for classic vehicles.",
   "source_repo": "pinecreeklabs/oldcarsdata-mcp",
   "source_url": "https://github.com/pinecreeklabs/oldcarsdata-mcp",
-  "install": "npx -y oldcarsdata-mcp"
+  "install": "# git clone --depth 1 https://github.com/pinecreeklabs/oldcarsdata-mcp\n# See source for mcpServers config block"
 }

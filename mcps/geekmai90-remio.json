@@ -3,5 +3,5 @@
   "description": "Manage Remio notes and knowledge base with 8 tools for search, content reading, creation, updates, and RAG queries.",
   "source_repo": "geekmai90/remio-mcp",
   "source_url": "https://github.com/geekmai90/remio-mcp",
-  "install": "npx -y remio-mcp"
+  "install": "# git clone --depth 1 https://github.com/geekmai90/remio-mcp\n# See source for mcpServers config block"
 }

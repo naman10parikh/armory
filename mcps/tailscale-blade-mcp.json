@@ -3,5 +3,5 @@
   "description": "Enables AI agents to securely interact with Tailscale tailnets for device inventory, ACL review, key hygiene, and more, with token-efficient output and write-gated mutations.",
   "source_repo": "Groupthink-dev/tailscale-blade-mcp",
   "source_url": "https://github.com/Groupthink-dev/tailscale-blade-mcp",
-  "install": "npx -y tailscale-blade-mcp"
+  "install": "# git clone --depth 1 https://github.com/Groupthink-dev/tailscale-blade-mcp\n# See source for mcpServers config block"
 }

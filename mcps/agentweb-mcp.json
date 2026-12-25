@@ -3,5 +3,5 @@
   "description": "Enables agents to search, retrieve, and contribute business data from a directory of 11M+ businesses across 195 countries, returning markdown prose by default.",
   "source_repo": "zerabic/agentweb-mcp",
   "source_url": "https://github.com/zerabic/agentweb-mcp",
-  "install": "npx -y agentweb-mcp"
+  "install": "# git clone --depth 1 https://github.com/zerabic/agentweb-mcp\n# See source for mcpServers config block"
 }

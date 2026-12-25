@@ -3,5 +3,5 @@
   "description": "MCP server for reading and responding to local macOS Messages from clients like Claude Desktop and Codex.",
   "source_repo": "raghavrat/messages-mcp",
   "source_url": "https://github.com/raghavrat/messages-mcp",
-  "install": "npx -y messages-mcp"
+  "install": "# git clone --depth 1 https://github.com/raghavrat/messages-mcp\n# See source for mcpServers config block"
 }

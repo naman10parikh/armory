@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "yosay-org/github-mcp-server-config",
   "source_url": "https://mcp.so/server/github-mcp-server-config/yosay-org",
-  "install": "# git clone --depth 1 https://mcp.so/server/github-mcp-server-config/yosay-org\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/yosay-org/github-mcp-server-config\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A lightweight MCP server that exposes read-only Cisco MDS NX-OS show commands as tools, allowing LLM clients to inspect SAN fabric in plain language.",
   "source_repo": "alecharn/mds-mcp",
   "source_url": "https://github.com/alecharn/mds-mcp",
-  "install": "npx -y mds-mcp"
+  "install": "# git clone --depth 1 https://github.com/alecharn/mds-mcp\n# See source for mcpServers config block"
 }

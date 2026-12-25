@@ -3,5 +3,5 @@
   "description": "MCP server for Tencent IMA OpenAPI, enabling notes and knowledge base management through tools like search, create, and list.",
   "source_repo": "amberpepper/ima-mcp",
   "source_url": "https://github.com/amberpepper/ima-mcp",
-  "install": "npx -y ima-mcp"
+  "install": "# git clone --depth 1 https://github.com/amberpepper/ima-mcp\n# See source for mcpServers config block"
 }

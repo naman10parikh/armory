@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "sou-lab/esa-mcp-server",
   "source_url": "https://mcp.so/server/esa-mcp-server/sou-lab",
-  "install": "npx -y esa-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sou-lab/esa-mcp-server\n# See source for mcpServers config block"
 }

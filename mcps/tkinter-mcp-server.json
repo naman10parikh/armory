@@ -3,5 +3,5 @@
   "description": "MCP server for launching, inspecting, and interacting with Tkinter GUI applications. Enables AI agents to automate Tkinter apps without code modifications.",
   "source_repo": "tctibbs/tkinter-mcp-server",
   "source_url": "https://github.com/tctibbs/tkinter-mcp-server",
-  "install": "npx -y tkinter-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tctibbs/tkinter-mcp-server\n# See source for mcpServers config block"
 }

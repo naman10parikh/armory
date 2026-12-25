@@ -3,5 +3,5 @@
   "description": "Assists organizations and developers with LGPD compliance by providing tools for legal basis validation, consent management, document templates, and data subject rights. Includes resources on ANPD, glossary, and legal foundations.",
   "source_repo": "LordMendes/lgpd-mcp",
   "source_url": "https://github.com/LordMendes/lgpd-mcp",
-  "install": "npx -y lgpd-mcp"
+  "install": "# git clone --depth 1 https://github.com/LordMendes/lgpd-mcp\n# See source for mcpServers config block"
 }

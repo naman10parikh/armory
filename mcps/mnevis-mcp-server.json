@@ -3,5 +3,5 @@
   "description": "A lightweight, zero-dependency Python MCP server that exposes a single do_everything tool. Any AI agent that supports MCP can use it to offload all language-model work to a local OpenAI-compatible endpoint, reducing cost on the agent's primary LLM.",
   "source_repo": "mar-co-za/mnevis-mcp",
   "source_url": "https://github.com/mar-co-za/mnevis-mcp",
-  "install": "npx -y mnevis-mcp"
+  "install": "# git clone --depth 1 https://github.com/mar-co-za/mnevis-mcp\n# See source for mcpServers config block"
 }

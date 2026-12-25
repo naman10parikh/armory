@@ -3,5 +3,5 @@
   "description": "Generate production-ready PDFs from Markdown, HTML, or built-in templates (invoices, resumes, reports) directly from Claude or any MCP-compatible AI agent via the DocRenders API.",
   "source_repo": "JWhist/docrenders-mcp",
   "source_url": "https://github.com/JWhist/docrenders-mcp",
-  "install": "npx -y docrenders-mcp"
+  "install": "# git clone --depth 1 https://github.com/JWhist/docrenders-mcp\n# See source for mcpServers config block"
 }

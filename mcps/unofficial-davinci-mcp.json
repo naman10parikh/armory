@@ -3,5 +3,5 @@
   "description": "Lets AI agents drive DaVinci Resolve for video editing, including beat-synced cuts, color matching, and loudness normalization, with both live Resolve Studio control and file-based interchange for the free edition.",
   "source_repo": "wassermanproductions/unofficial-davinci-mcp",
   "source_url": "https://github.com/wassermanproductions/unofficial-davinci-mcp",
-  "install": "npx -y unofficial-davinci-mcp"
+  "install": "# git clone --depth 1 https://github.com/wassermanproductions/unofficial-davinci-mcp\n# See source for mcpServers config block"
 }

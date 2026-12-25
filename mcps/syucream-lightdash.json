@@ -3,5 +3,5 @@
   "description": "Integrates with Lightdash to enable automated reporting, data exploration, and analytics-driven decision making.",
   "source_repo": "syucream/lightdash-mcp-server",
   "source_url": "https://github.com/syucream/lightdash-mcp-server",
-  "install": "npx -y lightdash-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/syucream/lightdash-mcp-server\n# See source for mcpServers config block"
 }

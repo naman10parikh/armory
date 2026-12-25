@@ -3,5 +3,5 @@
   "description": "Identity and trust layer for autonomous AI agents — cryptographic identity, permission management, audit trails, and behavioral trust scoring.",
   "source_repo": "Vorim-AI-Labs/vorim-mcp-server",
   "source_url": "https://github.com/Vorim-AI-Labs/vorim-mcp-server",
-  "install": "npx -y vorim-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Vorim-AI-Labs/vorim-mcp-server\n# See source for mcpServers config block"
 }

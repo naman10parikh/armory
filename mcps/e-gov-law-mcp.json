@@ -3,5 +3,5 @@
   "description": "MCP server wrapping the e-Gov law API v2 to search and retrieve Japanese law data, including law lists, revision histories, full text, attachments, and keyword search.",
   "source_repo": "kannkyo/e-gov-law-mcp",
   "source_url": "https://github.com/kannkyo/e-gov-law-mcp",
-  "install": "npx -y e-gov-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/kannkyo/e-gov-law-mcp\n# See source for mcpServers config block"
 }

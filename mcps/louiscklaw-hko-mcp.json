@@ -3,5 +3,5 @@
   "description": "MCP server with basic demonstration of getting weather from Hong Kong Observatory",
   "source_repo": "louiscklaw/hko-mcp",
   "source_url": "https://github.com/louiscklaw/hko-mcp",
-  "install": "npx -y hko-mcp"
+  "install": "# git clone --depth 1 https://github.com/louiscklaw/hko-mcp\n# See source for mcpServers config block"
 }

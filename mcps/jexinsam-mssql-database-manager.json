@@ -3,5 +3,5 @@
   "description": "Enables secure interactions with Microsoft SQL Server databases for automated data analysis, dynamic reporting, and intelligent database management.",
   "source_repo": "jexinsam/mssql_mcp_server",
   "source_url": "https://github.com/jexinsam/mssql_mcp_server",
-  "install": "npx -y mssql_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/jexinsam/mssql_mcp_server\n# See source for mcpServers config block"
 }

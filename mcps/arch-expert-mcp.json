@@ -3,5 +3,5 @@
   "description": "Automates project scaffolding for Domain-Driven Design and Clean Architecture, providing professional naming, structure verification, and bilingual documentation generation.",
   "source_repo": "jl681/arch-expert-mcp",
   "source_url": "https://github.com/jl681/arch-expert-mcp",
-  "install": "npx -y arch-expert-mcp"
+  "install": "# git clone --depth 1 https://github.com/jl681/arch-expert-mcp\n# See source for mcpServers config block"
 }

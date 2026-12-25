@@ -3,5 +3,5 @@
   "description": "Enables AI agents to control Mac monitors via DisplayBuddy – adjust brightness, contrast, volume, input source, apply presets, sync displays, and more.",
   "source_repo": "biocross/displaybuddy-mcp",
   "source_url": "https://github.com/biocross/displaybuddy-mcp",
-  "install": "npx -y displaybuddy-mcp"
+  "install": "# git clone --depth 1 https://github.com/biocross/displaybuddy-mcp\n# See source for mcpServers config block"
 }

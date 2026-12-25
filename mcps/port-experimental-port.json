@@ -3,5 +3,5 @@
   "description": "Integrates with Port.io's API to enable AI-assisted task management and workflow orchestration through authentication, prompt triggering, and response handling.",
   "source_repo": "port-labs/remote-mcp-server",
   "source_url": "https://github.com/port-labs/remote-mcp-server",
-  "install": "npx -y remote-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/port-labs/remote-mcp-server\n# See source for mcpServers config block"
 }

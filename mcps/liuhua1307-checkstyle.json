@@ -3,5 +3,5 @@
   "description": "Code linting and auto-fixing for Go, Java, and Lua projects.",
   "source_repo": "liuhua1307/checkstyle_mcp",
   "source_url": "https://github.com/liuhua1307/checkstyle_mcp",
-  "install": "npx -y checkstyle_mcp"
+  "install": "# git clone --depth 1 https://github.com/liuhua1307/checkstyle_mcp\n# See source for mcpServers config block"
 }

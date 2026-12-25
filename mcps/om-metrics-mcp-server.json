@@ -3,5 +3,5 @@
   "description": "Provides natural language querying of open-source community data, including health scores, PR/Issue statistics, contributor analysis, and CLA signings via Claude Desktop.",
   "source_repo": "zhongjun2/om-mcp",
   "source_url": "https://github.com/zhongjun2/om-mcp",
-  "install": "npx -y om-mcp"
+  "install": "# git clone --depth 1 https://github.com/zhongjun2/om-mcp\n# See source for mcpServers config block"
 }

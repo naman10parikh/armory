@@ -3,5 +3,5 @@
   "description": "An AI-powered MCP server that reviews code bluntly, without sugarcoating, citing line numbers and severity labels.",
   "source_repo": "frangelbarrera/code-review-agent-mcp",
   "source_url": "https://github.com/frangelbarrera/code-review-agent-mcp",
-  "install": "npx -y code-review-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/frangelbarrera/code-review-agent-mcp\n# See source for mcpServers config block"
 }

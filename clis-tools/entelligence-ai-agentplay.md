@@ -3,7 +3,7 @@ name: entelligence-ai-agentplay
 type: clis-tools
 source_repo: Entelligence-AI/agentplay
 source_url: https://github.com/Entelligence-AI/agentplay
-license: unknown
+license: Apache-2.0
 ---
 # entelligence-ai-agentplay
 

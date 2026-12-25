@@ -3,5 +3,5 @@
   "description": "An MCP server for querying Beancount ledgers using natural language, enabling financial analysis through Claude with tools for BQL queries and ledger validation.",
   "source_repo": "klinikal/beanie-mcp",
   "source_url": "https://github.com/klinikal/beanie-mcp",
-  "install": "npx -y beanie-mcp"
+  "install": "# git clone --depth 1 https://github.com/klinikal/beanie-mcp\n# See source for mcpServers config block"
 }

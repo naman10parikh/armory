@@ -3,5 +3,5 @@
   "description": "Python MCP server for scam detection and fraud analysis.",
   "source_repo": "csoai-org/scam-detector-mcp",
   "source_url": "https://github.com/csoai-org/scam-detector-mcp",
-  "install": "npx -y scam-detector-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/scam-detector-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Python MCP server for Pomodoro technique and time management tools.",
   "source_repo": "csoai-org/pomodoro-ai-mcp",
   "source_url": "https://github.com/csoai-org/pomodoro-ai-mcp",
-  "install": "npx -y pomodoro-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/pomodoro-ai-mcp\n# See source for mcpServers config block"
 }

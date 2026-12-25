@@ -3,5 +3,5 @@
   "description": "An MCP server for AI-powered image generation, editing, and video generation using Google Gemini and Veo models.",
   "source_repo": "seungmanchoi/nano-banana-mcp",
   "source_url": "https://github.com/seungmanchoi/nano-banana-mcp",
-  "install": "npx -y nano-banana-mcp"
+  "install": "# git clone --depth 1 https://github.com/seungmanchoi/nano-banana-mcp\n# See source for mcpServers config block"
 }

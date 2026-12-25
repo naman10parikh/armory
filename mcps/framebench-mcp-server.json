@@ -3,5 +3,5 @@
   "description": "Estimates FPS ranges for games on any GPU or Apple Silicon, identifies the limiting component, and provides settings levers to improve performance.",
   "source_repo": "aistripes/framebench-mcp",
   "source_url": "https://github.com/aistripes/framebench-mcp",
-  "install": "npx -y framebench-mcp"
+  "install": "# git clone --depth 1 https://github.com/aistripes/framebench-mcp\n# See source for mcpServers config block"
 }

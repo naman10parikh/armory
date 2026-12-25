@@ -3,5 +3,5 @@
   "description": "Generates ECharts visualizations as PNG images from JavaScript configuration objects, processing chart dimensions and configurations through server-side rendering to output image files for data visualization and report generation.",
   "source_repo": "w2xi/echarts-mcp",
   "source_url": "https://github.com/w2xi/echarts-mcp",
-  "install": "npx -y echarts-mcp"
+  "install": "# git clone --depth 1 https://github.com/w2xi/echarts-mcp\n# See source for mcpServers config block"
 }

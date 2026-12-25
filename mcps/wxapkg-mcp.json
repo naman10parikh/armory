@@ -3,5 +3,5 @@
   "description": "MCP server for local .wxapkg inspection, decryption, and extraction. Enables listing WeChat Mini Program packages and decrypting/extracting them.",
   "source_repo": "houxiang676/wxapkg-mcp",
   "source_url": "https://github.com/houxiang676/wxapkg-mcp",
-  "install": "npx -y wxapkg-mcp"
+  "install": "# git clone --depth 1 https://github.com/houxiang676/wxapkg-mcp\n# See source for mcpServers config block"
 }

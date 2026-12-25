@@ -3,5 +3,5 @@
   "description": "Enables access to Japanese labor and social insurance law data via e-Gov API and official notices from MHLW and JAISH, running as a local MCP server on Windows.",
   "source_repo": "BpointN/labor-law-mcp",
   "source_url": "https://github.com/BpointN/labor-law-mcp",
-  "install": "npx -y labor-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/BpointN/labor-law-mcp\n# See source for mcpServers config block"
 }

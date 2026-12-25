@@ -3,5 +3,5 @@
   "description": "Tools for generating and optimizing advertising copy with AI assistance.",
   "source_repo": "csoai-org/ad-copy-ai-mcp",
   "source_url": "https://github.com/csoai-org/ad-copy-ai-mcp",
-  "install": "npx -y ad-copy-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/ad-copy-ai-mcp\n# See source for mcpServers config block"
 }

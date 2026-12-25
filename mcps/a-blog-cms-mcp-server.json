@@ -3,5 +3,5 @@
   "description": "Enables searching and retrieving content, module information, and Twig template snippets from a-blog cms via its GET API.",
   "source_repo": "appleple/acms-mcp-server",
   "source_url": "https://github.com/appleple/acms-mcp-server",
-  "install": "npx -y acms-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/appleple/acms-mcp-server\n# See source for mcpServers config block"
 }

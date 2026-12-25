@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Ashwani00001/Air-Pollution",
   "source_url": "https://mcp.so/server/Air-Pollution/Ashwani00001",
-  "install": "# git clone --depth 1 https://mcp.so/server/Air-Pollution/Ashwani00001\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Ashwani00001/Air-Pollution\n# See source for mcpServers config block"
 }

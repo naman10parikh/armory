@@ -3,5 +3,5 @@
   "description": "WordPress content management with Yoast SEO support",
   "source_repo": "jahzlariosa/wordpress-mcp",
   "source_url": "https://github.com/jahzlariosa/wordpress-mcp",
-  "install": "npx -y wordpress-mcp"
+  "install": "# git clone --depth 1 https://github.com/jahzlariosa/wordpress-mcp\n# See source for mcpServers config block"
 }

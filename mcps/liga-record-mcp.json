@@ -3,5 +3,5 @@
   "description": "MCP server that exposes Liga Record fantasy football squad data, rules, and tools to Claude for validating lineups, simulating automatic substitutions, checking transfers, and searching the player market.",
   "source_repo": "manuelcralves/liga-record-mcp",
   "source_url": "https://github.com/manuelcralves/liga-record-mcp",
-  "install": "npx -y liga-record-mcp"
+  "install": "# git clone --depth 1 https://github.com/manuelcralves/liga-record-mcp\n# See source for mcpServers config block"
 }

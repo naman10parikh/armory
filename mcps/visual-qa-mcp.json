@@ -3,5 +3,5 @@
   "description": "Enables agents to verify educational, scientific, and engineering visuals by extracting structured evidence and running domain-specific checks against specs and theory.",
   "source_repo": "roan2008/visual-qa-mcp",
   "source_url": "https://github.com/roan2008/visual-qa-mcp",
-  "install": "npx -y visual-qa-mcp"
+  "install": "# git clone --depth 1 https://github.com/roan2008/visual-qa-mcp\n# See source for mcpServers config block"
 }

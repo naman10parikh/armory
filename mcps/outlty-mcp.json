@@ -3,5 +3,5 @@
   "description": "Exposes FastAPI API-key management and request-making routes as MCP tools, enabling users to manage and interact with their APIs via Claude.",
   "source_repo": "yasinfakhar/outly-mcp-server",
   "source_url": "https://github.com/yasinfakhar/outly-mcp-server",
-  "install": "npx -y outly-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yasinfakhar/outly-mcp-server\n# See source for mcpServers config block"
 }

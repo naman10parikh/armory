@@ -3,5 +3,5 @@
   "description": "Lateral thinking prompts to break through creative blocks",
   "source_repo": "",
   "source_url": "https://usesideways.com",
-  "install": "# git clone --depth 1 https://usesideways.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://usesideways.com"
 }

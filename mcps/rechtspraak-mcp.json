@@ -3,5 +3,5 @@
   "description": "Enables searching and retrieving Dutch case law (uitspraken) via the Rechtspraak Open Data API, including full text and citation graph exploration.",
   "source_repo": "Prudai/rechtspraak-mcp",
   "source_url": "https://github.com/Prudai/rechtspraak-mcp",
-  "install": "npx -y rechtspraak-mcp"
+  "install": "# git clone --depth 1 https://github.com/Prudai/rechtspraak-mcp\n# See source for mcpServers config block"
 }

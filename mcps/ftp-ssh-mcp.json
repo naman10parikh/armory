@@ -3,5 +3,5 @@
   "description": "MCP server for managing a remote host via FTP/FTPS/SFTP/SSH, offering file transfer, optional shell execution, and MySQL query tools.",
   "source_repo": "Chris221/ftp-ssh-mcp",
   "source_url": "https://github.com/Chris221/ftp-ssh-mcp",
-  "install": "npx -y ftp-ssh-mcp"
+  "install": "# git clone --depth 1 https://github.com/Chris221/ftp-ssh-mcp\n# See source for mcpServers config block"
 }

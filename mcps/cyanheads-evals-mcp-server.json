@@ -3,5 +3,5 @@
   "description": "Author verifiable eval records through a draft → review → revise → submit loop with server-enforced graders; compile to JSONL/CSV/Inspect/lm-eval via MCP.",
   "source_repo": "cyanheads/evals-mcp-server",
   "source_url": "https://github.com/cyanheads/evals-mcp-server",
-  "install": "npx -y evals-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/evals-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables searching arXiv and top AI conferences, finding related papers, generating research insights, and managing a personal library via MCP tools.",
   "source_repo": "arxivsub/arxivsub-mcp",
   "source_url": "https://github.com/arxivsub/arxivsub-mcp",
-  "install": "npx -y arxivsub-mcp"
+  "install": "# git clone --depth 1 https://github.com/arxivsub/arxivsub-mcp\n# See source for mcpServers config block"
 }

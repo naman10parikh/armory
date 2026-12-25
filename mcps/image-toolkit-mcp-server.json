@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Kira-Pgr/Image-Toolkit-MCP-Server",
   "source_url": "https://mcp.so/server/Image-Toolkit-MCP-Server/Kira-Pgr",
-  "install": "npx -y Image-Toolkit-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Kira-Pgr/Image-Toolkit-MCP-Server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Collection of research tools providing arXiv paper search and Feishu document upload capabilities.",
   "source_repo": "dreamupers/ai-research-skills-mcp",
   "source_url": "https://github.com/dreamupers/ai-research-skills-mcp",
-  "install": "npx -y ai-research-skills-mcp"
+  "install": "# git clone --depth 1 https://github.com/dreamupers/ai-research-skills-mcp\n# See source for mcpServers config block"
 }

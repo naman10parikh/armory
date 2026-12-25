@@ -3,5 +3,5 @@
   "description": "Enables querying official Brazilian insurance broker registry data from SUSEP through a read-only, hosted MCP server with pre-paid usage.",
   "source_repo": "mcp-dir/susep_corretores-mcp",
   "source_url": "https://github.com/mcp-dir/susep_corretores-mcp",
-  "install": "npx -y susep_corretores-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/susep_corretores-mcp\n# See source for mcpServers config block"
 }

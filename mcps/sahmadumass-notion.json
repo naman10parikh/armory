@@ -3,5 +3,5 @@
   "description": "Integrates with Notion to enable searching, retrieving, creating, and updating pages and databases for natural language-driven knowledge management and collaborative document creation.",
   "source_repo": "sahmadumass/notion-mcp-server",
   "source_url": "https://github.com/sahmadumass/notion-mcp-server",
-  "install": "npx -y notion-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sahmadumass/notion-mcp-server\n# See source for mcpServers config block"
 }

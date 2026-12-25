@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "jmanhype/MCPheonix",
   "source_url": "https://mcp.so/server/MCPheonix/jmanhype",
-  "install": "# git clone --depth 1 https://mcp.so/server/MCPheonix/jmanhype\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/jmanhype/MCPheonix\n# See source for mcpServers config block"
 }

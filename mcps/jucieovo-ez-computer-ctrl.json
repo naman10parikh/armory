@@ -3,5 +3,5 @@
   "description": "Vision-first MCP server for Windows desktop GUI automation using semantic object recognition instead of screen coordinates.",
   "source_repo": "jucieovo/ezcomputerctrl-mcp",
   "source_url": "https://github.com/jucieovo/ezcomputerctrl-mcp",
-  "install": "npx -y ezcomputerctrl-mcp"
+  "install": "# git clone --depth 1 https://github.com/jucieovo/ezcomputerctrl-mcp\n# See source for mcpServers config block"
 }

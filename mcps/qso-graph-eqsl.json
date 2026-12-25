@@ -3,5 +3,5 @@
   "description": "Download incoming eQSLs, verify QSOs, check AG status, and query upload history.",
   "source_repo": "qso-graph/eqsl-mcp",
   "source_url": "https://github.com/qso-graph/eqsl-mcp",
-  "install": "npx -y eqsl-mcp"
+  "install": "# git clone --depth 1 https://github.com/qso-graph/eqsl-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables compiling source code and exploring assembly outputs via the Godbolt Compiler Explorer API. Supports multiple languages, compilers, and optimization levels.",
   "source_repo": "Benestar/godbolt-mcp",
   "source_url": "https://github.com/Benestar/godbolt-mcp",
-  "install": "npx -y godbolt-mcp"
+  "install": "# git clone --depth 1 https://github.com/Benestar/godbolt-mcp\n# See source for mcpServers config block"
 }

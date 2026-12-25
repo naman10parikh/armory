@@ -3,5 +3,5 @@
   "description": "An MCP server that gives any MCP-compatible assistant access to your Zotero reference library, enabling search, citation, bibliography generation, and .docx processing while keeping Zotero as the ground truth for references.",
   "source_repo": "msantelli/zotero-grounded-mcp",
   "source_url": "https://github.com/msantelli/zotero-grounded-mcp",
-  "install": "npx -y zotero-grounded-mcp"
+  "install": "# git clone --depth 1 https://github.com/msantelli/zotero-grounded-mcp\n# See source for mcpServers config block"
 }

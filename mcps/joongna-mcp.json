@@ -3,5 +3,5 @@
   "description": "MCP server to search and view details of Joongna (Korean second-hand marketplace) listings, including market price summaries.",
   "source_repo": "iamkw0n/joongna-mcp",
   "source_url": "https://github.com/iamkw0n/joongna-mcp",
-  "install": "npx -y joongna-mcp"
+  "install": "# git clone --depth 1 https://github.com/iamkw0n/joongna-mcp\n# See source for mcpServers config block"
 }

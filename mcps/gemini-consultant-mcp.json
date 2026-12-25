@@ -3,5 +3,5 @@
   "description": "A TypeScript MCP server that enables agents to request focused, one-shot consultations with allowlisted Gemini models, with guaranteed model provenance and no silent model changes.",
   "source_repo": "amu3dev/gemini-consultant-mcp",
   "source_url": "https://github.com/amu3dev/gemini-consultant-mcp",
-  "install": "npx -y gemini-consultant-mcp"
+  "install": "# git clone --depth 1 https://github.com/amu3dev/gemini-consultant-mcp\n# See source for mcpServers config block"
 }

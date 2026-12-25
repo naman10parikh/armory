@@ -3,5 +3,5 @@
   "description": "Unofficial MCP server and CLI for controlling Carrefour Drive on carrefour.fr through a persistent Camoufox browser profile, enabling store/session checks, product search and inspection, cart reading, and cart additions without placing orders or making payments.",
   "source_repo": "ncleton-petitmaker/carrefour-drive-mcp",
   "source_url": "https://github.com/ncleton-petitmaker/carrefour-drive-mcp",
-  "install": "npx -y carrefour-drive-mcp"
+  "install": "# git clone --depth 1 https://github.com/ncleton-petitmaker/carrefour-drive-mcp\n# See source for mcpServers config block"
 }

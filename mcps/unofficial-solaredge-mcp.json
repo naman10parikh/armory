@@ -3,5 +3,5 @@
   "description": "A lean Model Context Protocol (MCP) server that gives AI assistants like Claude structured access to a SolarEdge PV installation via the official SolarEdge Monitoring API.",
   "source_repo": "holger1411/unofficial-solaredge-mcp",
   "source_url": "https://github.com/holger1411/unofficial-solaredge-mcp",
-  "install": "npx -y unofficial-solaredge-mcp"
+  "install": "# git clone --depth 1 https://github.com/holger1411/unofficial-solaredge-mcp\n# See source for mcpServers config block"
 }

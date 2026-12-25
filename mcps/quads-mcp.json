@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with QUADS infrastructure systems via API, enabling resource management and automation through LLM applications.",
   "source_repo": "grafuls/quads-mcp",
   "source_url": "https://github.com/grafuls/quads-mcp",
-  "install": "npx -y quads-mcp"
+  "install": "# git clone --depth 1 https://github.com/grafuls/quads-mcp\n# See source for mcpServers config block"
 }

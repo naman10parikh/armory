@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to generate fake Nigerian data including names, addresses, phone numbers, LGAs, and states for Yoruba, Igbo, and Hausa ethnic groups.",
   "source_repo": "kodegrenade/naija-faker-mcp",
   "source_url": "https://github.com/kodegrenade/naija-faker-mcp",
-  "install": "npx -y naija-faker-mcp"
+  "install": "# git clone --depth 1 https://github.com/kodegrenade/naija-faker-mcp\n# See source for mcpServers config block"
 }

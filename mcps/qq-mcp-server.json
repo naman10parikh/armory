@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "kirikoko1213/qq-mcp-server",
   "source_url": "https://mcp.so/server/qq-mcp-server/kirikoko1213",
-  "install": "npx -y qq-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kirikoko1213/qq-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI agents with direct access to KingsPlaybook's sports data including confirmed lineups, player projections, game lines, and pick history via native MCP tools.",
   "source_repo": "kingplaybookHQadmin1/kingsplaybook-mcp",
   "source_url": "https://github.com/kingplaybookHQadmin1/kingsplaybook-mcp",
-  "install": "npx -y kingsplaybook-mcp"
+  "install": "# git clone --depth 1 https://github.com/kingplaybookHQadmin1/kingsplaybook-mcp\n# See source for mcpServers config block"
 }

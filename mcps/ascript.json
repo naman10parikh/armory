@@ -3,5 +3,5 @@
   "description": "Android, iOS, and Windows device automation with 23 tools for screen capture, OCR, UI inspection, and project deployment via the AScript platform.",
   "source_repo": "ascript-cn/ascript-mcp",
   "source_url": "https://github.com/ascript-cn/ascript-mcp",
-  "install": "npx -y ascript-mcp"
+  "install": "# git clone --depth 1 https://github.com/ascript-cn/ascript-mcp\n# See source for mcpServers config block"
 }

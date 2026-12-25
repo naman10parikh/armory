@@ -3,5 +3,5 @@
   "description": "An MCP server that answers Guild Wars 2 questions by searching the official wiki and GW2 API, with citations.",
   "source_repo": "Guild-Wars-MCP/GW2_MCP",
   "source_url": "https://github.com/Guild-Wars-MCP/GW2_MCP",
-  "install": "npx -y GW2_MCP"
+  "install": "# git clone --depth 1 https://github.com/Guild-Wars-MCP/GW2_MCP\n# See source for mcpServers config block"
 }

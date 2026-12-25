@@ -3,5 +3,5 @@
   "description": "AI Assistant Instructor for use in Epic Workshop repos (from EpicReact.dev, EpicWeb.dev, and EpicAI.pro)",
   "source_repo": "epicweb-dev/epicshop",
   "source_url": "https://github.com/epicweb-dev/epicshop/tree/HEAD/packages/workshop-mcp",
-  "install": "# git clone --depth 1 https://github.com/epicweb-dev/epicshop/tree/HEAD/packages/workshop-mcp\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/epicweb-dev/epicshop\n# See source for mcpServers config block"
 }

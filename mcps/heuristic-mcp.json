@@ -3,5 +3,5 @@
   "description": "Enables smart code search in your editor using natural language queries, building an index of your workspace.",
   "source_repo": "softerist/heuristic-mcp",
   "source_url": "https://github.com/softerist/heuristic-mcp",
-  "install": "npx -y heuristic-mcp"
+  "install": "# git clone --depth 1 https://github.com/softerist/heuristic-mcp\n# See source for mcpServers config block"
 }

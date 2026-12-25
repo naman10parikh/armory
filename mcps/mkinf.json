@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "mkinf-io/mkinf",
   "source_url": "https://mcp.so/server/mkinf/mkinf-io",
-  "install": "# git clone --depth 1 https://mcp.so/server/mkinf/mkinf-io\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/mkinf-io/mkinf\n# See source for mcpServers config block"
 }

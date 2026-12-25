@@ -3,5 +3,5 @@
   "description": "Enables MCP clients to control a ChromiumFish browser for web automation, including page management, navigation, interaction, and content extraction.",
   "source_repo": "LowOrbitLab/chromiumfish_mcp",
   "source_url": "https://github.com/LowOrbitLab/chromiumfish_mcp",
-  "install": "npx -y chromiumfish_mcp"
+  "install": "# git clone --depth 1 https://github.com/LowOrbitLab/chromiumfish_mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that wraps the Tiingo financial data API, enabling access to stocks, forex, crypto, news, fundamentals, and corporate actions through natural language.",
   "source_repo": "major7apps/tiingo-mcp",
   "source_url": "https://github.com/major7apps/tiingo-mcp",
-  "install": "npx -y tiingo-mcp"
+  "install": "# git clone --depth 1 https://github.com/major7apps/tiingo-mcp\n# See source for mcpServers config block"
 }

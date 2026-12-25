@@ -3,7 +3,7 @@ name: goodnight000-api-anything
 type: clis-tools
 source_repo: goodnight000/api-anything
 source_url: https://github.com/goodnight000/api-anything
-license: unknown
+license: MIT
 ---
 # goodnight000-api-anything
 

@@ -3,5 +3,5 @@
   "description": "A universal MCP server that provides a single merchant interface for AI agents across multiple protocols, enabling catalog browsing, checkout creation, and transaction status queries.",
   "source_repo": "autopaylab/merchant-mcp",
   "source_url": "https://github.com/autopaylab/merchant-mcp",
-  "install": "npx -y merchant-mcp"
+  "install": "# git clone --depth 1 https://github.com/autopaylab/merchant-mcp\n# See source for mcpServers config block"
 }

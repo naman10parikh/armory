@@ -3,5 +3,5 @@
   "description": "A WD Tagger MCP server that generates image tags from base64 or URL inputs, returning general, character, rating tags and a prompt.",
   "source_repo": "Jeric-X/wd_tagger_mcp",
   "source_url": "https://github.com/Jeric-X/wd_tagger_mcp",
-  "install": "npx -y wd_tagger_mcp"
+  "install": "# git clone --depth 1 https://github.com/Jeric-X/wd_tagger_mcp\n# See source for mcpServers config block"
 }

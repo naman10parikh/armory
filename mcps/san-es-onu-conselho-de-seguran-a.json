@@ -3,5 +3,5 @@
   "description": "Verifica se um nome consta na lista consolidada de sanções do Conselho de Segurança da ONU, para diligência de compliance e AML.",
   "source_repo": "mcp-dir/sancoes_onu-mcp",
   "source_url": "https://github.com/mcp-dir/sancoes_onu-mcp",
-  "install": "npx -y sancoes_onu-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sancoes_onu-mcp\n# See source for mcpServers config block"
 }

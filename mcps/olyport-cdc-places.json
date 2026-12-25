@@ -3,5 +3,5 @@
   "description": "County and tract-level health outcomes, behaviors, and preventive services from CDC PLACES.",
   "source_repo": "",
   "source_url": "https://mcp.olyport.com/cdc-places/mcp",
-  "install": "# git clone --depth 1 https://mcp.olyport.com/cdc-places/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://mcp.olyport.com/cdc-places/mcp"
 }

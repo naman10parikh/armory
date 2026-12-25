@@ -3,5 +3,5 @@
   "description": "Provides 26 free OSINT tools as MCP tools for AI agents, enabling automated OSINT investigations directly from conversations.",
   "source_repo": "rjn32s/osint-mcp",
   "source_url": "https://github.com/rjn32s/osint-mcp",
-  "install": "npx -y osint-mcp"
+  "install": "# git clone --depth 1 https://github.com/rjn32s/osint-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables database governance for Drizzle ORM projects by inspecting schemas, linting migrations for unsafe operations, detecting schema drift, and explaining query plans with performance checks.",
   "source_repo": "akmalkhaniub/drizzle-sentinel-mcp",
   "source_url": "https://github.com/akmalkhaniub/drizzle-sentinel-mcp",
-  "install": "npx -y drizzle-sentinel-mcp"
+  "install": "# git clone --depth 1 https://github.com/akmalkhaniub/drizzle-sentinel-mcp\n# See source for mcpServers config block"
 }

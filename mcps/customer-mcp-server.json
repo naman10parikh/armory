@@ -3,5 +3,5 @@
   "description": "MCP server for securely connecting LLMs to customer data, providing customer profile retrieval, semantic search of interaction history, and exact financial summaries via SQL aggregation, with audit logging and prompt injection protection.",
   "source_repo": "Sukkamit/Customer-MCP-Server",
   "source_url": "https://github.com/Sukkamit/Customer-MCP-Server",
-  "install": "npx -y Customer-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Sukkamit/Customer-MCP-Server\n# See source for mcpServers config block"
 }

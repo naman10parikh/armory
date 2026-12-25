@@ -3,5 +3,5 @@
   "description": "Enables AI to interview users about their business and generate bilingual one-page websites for small businesses.",
   "source_repo": "julioMeif/template-vault-mcp",
   "source_url": "https://github.com/julioMeif/template-vault-mcp",
-  "install": "npx -y template-vault-mcp"
+  "install": "# git clone --depth 1 https://github.com/julioMeif/template-vault-mcp\n# See source for mcpServers config block"
 }

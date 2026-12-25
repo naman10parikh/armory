@@ -3,5 +3,5 @@
   "description": "MCP server for Godot Engine: 120+ tools for AI agents to control scenes, scripts, and game assets in a running Godot project.",
   "source_repo": "funplayai/funplay-godot-mcp",
   "source_url": "https://github.com/funplayai/funplay-godot-mcp",
-  "install": "npx -y funplay-godot-mcp"
+  "install": "# git clone --depth 1 https://github.com/funplayai/funplay-godot-mcp\n# See source for mcpServers config block"
 }

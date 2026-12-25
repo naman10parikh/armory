@@ -3,5 +3,5 @@
   "description": "Integrates with Kroger's grocery API to search products, find store locations, retrieve pricing and availability information, and manage shopping carts through OAuth2 authentication.",
   "source_repo": "ericlott/kroger-mcp",
   "source_url": "https://github.com/ericlott/kroger-mcp",
-  "install": "npx -y kroger-mcp"
+  "install": "# git clone --depth 1 https://github.com/ericlott/kroger-mcp\n# See source for mcpServers config block"
 }

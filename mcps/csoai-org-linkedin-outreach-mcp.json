@@ -3,5 +3,5 @@
   "description": "Python MCP server for LinkedIn outreach message generation.",
   "source_repo": "csoai-org/linkedin-outreach-mcp",
   "source_url": "https://github.com/csoai-org/linkedin-outreach-mcp",
-  "install": "npx -y linkedin-outreach-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/linkedin-outreach-mcp\n# See source for mcpServers config block"
 }

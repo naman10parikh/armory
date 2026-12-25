@@ -3,5 +3,5 @@
   "description": "Enables users to ask any question and receive expert-verified answers backed by Gemini. The tool is accessible via Claude Desktop, MCP SDK clients, and a web browser.",
   "source_repo": "deepakji1394/expert-answer-mcp",
   "source_url": "https://github.com/deepakji1394/expert-answer-mcp",
-  "install": "npx -y expert-answer-mcp"
+  "install": "# git clone --depth 1 https://github.com/deepakji1394/expert-answer-mcp\n# See source for mcpServers config block"
 }

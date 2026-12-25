@@ -3,5 +3,5 @@
   "description": "Enables Claude to intelligently organize files by scanning folders, detecting duplicates, suggesting meaningful names, and moving files into logical folders.",
   "source_repo": "le7-3609/organizer-mcp-server",
   "source_url": "https://github.com/le7-3609/organizer-mcp-server",
-  "install": "npx -y organizer-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/le7-3609/organizer-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server enabling AI assistants to connect to Kula recruiting API for managing jobs, candidates, applications, webhooks, and more.",
   "source_repo": "kula-ai/kula-mcp-server",
   "source_url": "https://github.com/kula-ai/kula-mcp-server",
-  "install": "npx -y kula-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kula-ai/kula-mcp-server\n# See source for mcpServers config block"
 }

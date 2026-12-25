@@ -3,5 +3,5 @@
   "description": "Local MCP server that provides a search_documents tool to query a RAG pipeline built with Ollama embeddings and ChromaDB, enabling Claude Desktop to retrieve relevant document chunks.",
   "source_repo": "andreeagheorghe/rag-mcp",
   "source_url": "https://github.com/andreeagheorghe/rag-mcp",
-  "install": "npx -y rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/andreeagheorghe/rag-mcp\n# See source for mcpServers config block"
 }

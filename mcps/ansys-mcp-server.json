@@ -3,5 +3,5 @@
   "description": "Enables natural language-driven ANSYS simulations (Fluent, Mechanical, Geometry) with automatic TUI script generation for reproducibility.",
   "source_repo": "Bettertoo2/ansys-mcp-server",
   "source_url": "https://github.com/Bettertoo2/ansys-mcp-server",
-  "install": "npx -y ansys-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Bettertoo2/ansys-mcp-server\n# See source for mcpServers config block"
 }

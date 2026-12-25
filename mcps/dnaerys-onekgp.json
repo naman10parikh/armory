@@ -3,5 +3,5 @@
   "description": "Natural language access to 1000 Genomes Project genomic data",
   "source_repo": "dnaerys/onekgpd-mcp",
   "source_url": "https://github.com/dnaerys/onekgpd-mcp",
-  "install": "npx -y onekgpd-mcp"
+  "install": "# git clone --depth 1 https://github.com/dnaerys/onekgpd-mcp\n# See source for mcpServers config block"
 }

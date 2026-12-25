@@ -3,5 +3,5 @@
   "description": "Enables AI agents to generate, inspect, and micro-tune OpenUtau .ustx project files and DiffSinger neural expression curves.",
   "source_repo": "turboegg1145/OpenUtau-MCP",
   "source_url": "https://github.com/turboegg1145/OpenUtau-MCP",
-  "install": "npx -y OpenUtau-MCP"
+  "install": "# git clone --depth 1 https://github.com/turboegg1145/OpenUtau-MCP\n# See source for mcpServers config block"
 }

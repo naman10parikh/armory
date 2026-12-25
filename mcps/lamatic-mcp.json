@@ -3,5 +3,5 @@
   "description": "Unified MCP server combining dev, graph, docs, and kit tools for Lamatic.ai. Enables managing orgs/projects/flows, executing flows, querying docs via RAG, and browsing AgentKit contributions.",
   "source_repo": "Lamatic/Lamatic-MCP",
   "source_url": "https://github.com/Lamatic/Lamatic-MCP",
-  "install": "npx -y Lamatic-MCP"
+  "install": "# git clone --depth 1 https://github.com/Lamatic/Lamatic-MCP\n# See source for mcpServers config block"
 }

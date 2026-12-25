@@ -3,5 +3,5 @@
   "description": "MCP server that emits the FGTS Regularity Certificate (CRF) for a Brazilian employer from a CNPJ, enabling read-only compliance queries.",
   "source_repo": "mcp-dir/fgts_regularidade-mcp",
   "source_url": "https://github.com/mcp-dir/fgts_regularidade-mcp",
-  "install": "npx -y fgts_regularidade-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/fgts_regularidade-mcp\n# See source for mcpServers config block"
 }

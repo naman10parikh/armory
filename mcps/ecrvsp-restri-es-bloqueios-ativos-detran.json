@@ -3,5 +3,5 @@
   "description": "Consulta restrições e bloqueios ativos DETRAN em fonte oficial via MCP. Servidor somente leitura, hospedado, com pagamento por uso via créditos pré-pagos.",
   "source_repo": "mcp-dir/ecrvsp_restricoes_detran-mcp",
   "source_url": "https://github.com/mcp-dir/ecrvsp_restricoes_detran-mcp",
-  "install": "npx -y ecrvsp_restricoes_detran-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/ecrvsp_restricoes_detran-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with full read/write access to AppFlowy Cloud, enabling management of workspaces, pages, databases, trash, and favorites, plus conversion of Markdown into formatted AppFlowy document blocks.",
   "source_repo": "ChaosChild/appflowy-mcp",
   "source_url": "https://github.com/ChaosChild/appflowy-mcp",
-  "install": "npx -y appflowy-mcp"
+  "install": "# git clone --depth 1 https://github.com/ChaosChild/appflowy-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides access to the Star Wars API for retrieving and paginating through planet information from the Star Wars universe.",
   "source_repo": "alexandrebagio/swapi-mcp",
   "source_url": "https://github.com/alexandrebagio/swapi-mcp",
-  "install": "npx -y swapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/alexandrebagio/swapi-mcp\n# See source for mcpServers config block"
 }

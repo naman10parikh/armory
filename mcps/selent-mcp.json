@@ -3,5 +3,5 @@
   "description": "Provides dynamic access to the entire Meraki Dashboard API plus advanced compliance and security auditing capabilities.",
   "source_repo": "selent-ai/selent-mcp",
   "source_url": "https://github.com/selent-ai/selent-mcp",
-  "install": "npx -y selent-mcp"
+  "install": "# git clone --depth 1 https://github.com/selent-ai/selent-mcp\n# See source for mcpServers config block"
 }

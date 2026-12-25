@@ -3,5 +3,5 @@
   "description": "Access SageMath's computer algebra system with 10 symbolic-math tools for LLMs.",
   "source_repo": "justice8096/sagemath-mcp-server",
   "source_url": "https://github.com/justice8096/sagemath-mcp-server",
-  "install": "npx -y sagemath-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/justice8096/sagemath-mcp-server\n# See source for mcpServers config block"
 }

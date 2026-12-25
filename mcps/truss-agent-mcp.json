@@ -3,5 +3,5 @@
   "description": "An MCP server that provides Truss threat intelligence capabilities, enabling natural language search, FilterQL filtering, and querying of threat data, along with STIX export and detection rule generation.",
   "source_repo": "truss-security/truss-agent-mcp",
   "source_url": "https://github.com/truss-security/truss-agent-mcp",
-  "install": "npx -y truss-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/truss-security/truss-agent-mcp\n# See source for mcpServers config block"
 }

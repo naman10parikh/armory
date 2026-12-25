@@ -3,5 +3,5 @@
   "description": "MCP server for Angi (Angie's List) that lets you search for home-service pros by trade and city, read ratings, profiles, and reviews, and manage your Angi projects using an existing browser session via fetchproxy.",
   "source_repo": "chrischall/angi-mcp",
   "source_url": "https://github.com/chrischall/angi-mcp",
-  "install": "npx -y angi-mcp"
+  "install": "# git clone --depth 1 https://github.com/chrischall/angi-mcp\n# See source for mcpServers config block"
 }

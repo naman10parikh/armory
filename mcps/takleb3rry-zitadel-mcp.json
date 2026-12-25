@@ -3,5 +3,5 @@
   "description": "MCP server for Zitadel identity management — manage users, projects, OIDC apps, roles, and service accounts through natural language.",
   "source_repo": "takleb3rry/zitadel-mcp",
   "source_url": "https://github.com/takleb3rry/zitadel-mcp",
-  "install": "npx -y zitadel-mcp"
+  "install": "# git clone --depth 1 https://github.com/takleb3rry/zitadel-mcp\n# See source for mcpServers config block"
 }

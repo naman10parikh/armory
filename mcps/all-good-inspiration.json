@@ -3,5 +3,5 @@
   "description": "Curated design references with real CSS values, typography specs, and color palettes.",
   "source_repo": "",
   "source_url": "https://allgoodinsp.com",
-  "install": "# git clone --depth 1 https://allgoodinsp.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://allgoodinsp.com"
 }

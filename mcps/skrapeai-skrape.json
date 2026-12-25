@@ -3,5 +3,5 @@
   "description": "Converts HTML pages into clean, structured Markdown for feeding web content into language models, enabling use cases like content analysis and information extraction.",
   "source_repo": "skrapeai/skrape-mcp",
   "source_url": "https://github.com/skrapeai/skrape-mcp",
-  "install": "npx -y skrape-mcp"
+  "install": "# git clone --depth 1 https://github.com/skrapeai/skrape-mcp\n# See source for mcpServers config block"
 }

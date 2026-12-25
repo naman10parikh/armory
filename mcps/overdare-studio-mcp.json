@@ -3,5 +3,5 @@
   "description": "Enables Claude to create, modify, and delete parts and scripts in OVERDARE Studio worlds via natural language, with automatic backup and rollback for safe operations.",
   "source_repo": "AS1HK/overdare-studio-mcp",
   "source_url": "https://github.com/AS1HK/overdare-studio-mcp",
-  "install": "npx -y overdare-studio-mcp"
+  "install": "# git clone --depth 1 https://github.com/AS1HK/overdare-studio-mcp\n# See source for mcpServers config block"
 }

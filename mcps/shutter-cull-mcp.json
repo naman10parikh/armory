@@ -3,5 +3,5 @@
   "description": "Enables AI agents to cull photo shoots by evaluating sharpness, eye-openness, and aesthetics, and writing reversible XMP sidecars for Lightroom, with strict safety gates to prevent unauthorized writes.",
   "source_repo": "keivanmalhani/shutter-cull-mcp",
   "source_url": "https://github.com/keivanmalhani/shutter-cull-mcp",
-  "install": "npx -y shutter-cull-mcp"
+  "install": "# git clone --depth 1 https://github.com/keivanmalhani/shutter-cull-mcp\n# See source for mcpServers config block"
 }

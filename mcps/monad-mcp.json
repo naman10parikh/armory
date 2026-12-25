@@ -3,5 +3,5 @@
   "description": "MCP server for the Monad blockchain. Provides tools for balances, transfers, swaps, and DeFi with Privy wallet signing.",
   "source_repo": "pareen/monad-mcp",
   "source_url": "https://github.com/pareen/monad-mcp",
-  "install": "npx -y monad-mcp"
+  "install": "# git clone --depth 1 https://github.com/pareen/monad-mcp\n# See source for mcpServers config block"
 }

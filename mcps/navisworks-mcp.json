@@ -3,5 +3,5 @@
   "description": "Enables Navisworks coordination and clash detection via APS, allowing upload of NWD files, extraction of clashes, report generation, and retrieval of viewpoints.",
   "source_repo": "ScanBIM-Labs/navisworks-mcp",
   "source_url": "https://github.com/ScanBIM-Labs/navisworks-mcp",
-  "install": "npx -y navisworks-mcp"
+  "install": "# git clone --depth 1 https://github.com/ScanBIM-Labs/navisworks-mcp\n# See source for mcpServers config block"
 }

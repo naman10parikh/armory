@@ -3,5 +3,5 @@
   "description": "Korean public-data MCP servers for AI agents, enabling natural language queries to KOSIS statistics and other Korean official data sources without requiring local accounts or API keys.",
   "source_repo": "jayjodev/vivory-mcp",
   "source_url": "https://github.com/jayjodev/vivory-mcp",
-  "install": "npx -y vivory-mcp"
+  "install": "# git clone --depth 1 https://github.com/jayjodev/vivory-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides a bridge between MongoDB databases and conversational interfaces, enabling comprehensive database operations, collection management, schema inspection, and Atlas cloud service interactions with authentication and telemetry support.",
   "source_repo": "mongodb-js/mongodb-mcp-server",
   "source_url": "https://github.com/mongodb-js/mongodb-mcp-server",
-  "install": "npx -y mongodb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mongodb-js/mongodb-mcp-server\n# See source for mcpServers config block"
 }

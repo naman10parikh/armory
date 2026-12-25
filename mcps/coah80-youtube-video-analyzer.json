@@ -3,5 +3,5 @@
   "description": "Analyzes YouTube videos by combining visual frame extraction with transcripts, offering six tools for scene overviews, frame retrieval, and token-efficient video descriptions.",
   "source_repo": "coah80/youtube-mcp",
   "source_url": "https://github.com/coah80/youtube-mcp",
-  "install": "npx -y youtube-mcp"
+  "install": "# git clone --depth 1 https://github.com/coah80/youtube-mcp\n# See source for mcpServers config block"
 }

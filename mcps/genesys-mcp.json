@@ -3,5 +3,5 @@
   "description": "MCP server for Genesys Cloud that enables AI assistants to build and manage queues, skills, users, wrap-up codes, and Architect flows, including a flow builder that renders diagrams and publishes via Genesys' validation pipeline.",
   "source_repo": "ryanshatz/genesys-mcp",
   "source_url": "https://github.com/ryanshatz/genesys-mcp",
-  "install": "npx -y genesys-mcp"
+  "install": "# git clone --depth 1 https://github.com/ryanshatz/genesys-mcp\n# See source for mcpServers config block"
 }

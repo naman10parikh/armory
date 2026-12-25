@@ -3,5 +3,5 @@
   "description": "Enables retrieving user balance in rubles from the Bedolaga Bot using Telegram ID.",
   "source_repo": "mitetenov/bedolaga-mcp",
   "source_url": "https://github.com/mitetenov/bedolaga-mcp",
-  "install": "npx -y bedolaga-mcp"
+  "install": "# git clone --depth 1 https://github.com/mitetenov/bedolaga-mcp\n# See source for mcpServers config block"
 }

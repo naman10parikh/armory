@@ -3,5 +3,5 @@
   "description": "Integrates with Alpha Vantage API to provide real-time financial market data for stock quotes, company information, cryptocurrency rates, and historical prices.",
   "source_repo": "berlinbra/alpha-vantage-mcp",
   "source_url": "https://github.com/berlinbra/alpha-vantage-mcp",
-  "install": "npx -y alpha-vantage-mcp"
+  "install": "# git clone --depth 1 https://github.com/berlinbra/alpha-vantage-mcp\n# See source for mcpServers config block"
 }

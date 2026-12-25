@@ -3,5 +3,5 @@
   "description": "An MCP server for managing multiple OpenShift Container Platform (OCP) clusters through AI assistants.",
   "source_repo": "badin017/ocp-mcp",
   "source_url": "https://github.com/badin017/ocp-mcp",
-  "install": "npx -y ocp-mcp"
+  "install": "# git clone --depth 1 https://github.com/badin017/ocp-mcp\n# See source for mcpServers config block"
 }

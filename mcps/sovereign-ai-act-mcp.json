@@ -3,5 +3,5 @@
   "description": "Official MCP server for the EU AI Act. Search and access Articles, Recitals, Annexes, timelines, obligations, prohibited practices, GPAI requirements, conformity assessments, and compliance information across all 24 official EU languages.",
   "source_repo": "saidbazyar/sovereign-ai-act-mcp",
   "source_url": "https://github.com/saidbazyar/sovereign-ai-act-mcp",
-  "install": "npx -y sovereign-ai-act-mcp"
+  "install": "# git clone --depth 1 https://github.com/saidbazyar/sovereign-ai-act-mcp\n# See source for mcpServers config block"
 }

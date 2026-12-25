@@ -3,5 +3,5 @@
   "description": "Local MCP adapter for public Stock Trends API resources, enabling credential-free access to public resources and a workflow cost estimation tool. It does not generate investment advice; it only translates published API responses for MCP clients.",
   "source_repo": "skotlander/stocktrends-mcp-server",
   "source_url": "https://github.com/skotlander/stocktrends-mcp-server",
-  "install": "npx -y stocktrends-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/skotlander/stocktrends-mcp-server\n# See source for mcpServers config block"
 }

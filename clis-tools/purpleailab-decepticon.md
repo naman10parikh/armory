@@ -3,7 +3,7 @@ name: purpleailab-decepticon
 type: clis-tools
 source_repo: PurpleAILAB/Decepticon
 source_url: https://github.com/PurpleAILAB/Decepticon
-license: unknown
+license: Apache-2.0
 ---
 # purpleailab-decepticon
 

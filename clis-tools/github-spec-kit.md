@@ -3,11 +3,11 @@ name: github-spec-kit
 type: clis-tools
 source_repo: github/spec-kit
 source_url: https://github.com/github/spec-kit
-license: unknown
+license: MIT
 ---
 # github-spec-kit
 
-💫 Toolkit to help you get started with SDD or any other process!
+GitHub's toolkit for spec-driven development: spec, plan and tasks before code.
 
 **Source:** https://github.com/github/spec-kit
 

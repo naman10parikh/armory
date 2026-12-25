@@ -3,5 +3,5 @@
   "description": "Enables an LLM to interact with a Gmail account via MCP, supporting email listing, sending, profile access, and PDF resource injection for context, with OAuth2 authentication and a Streamlit interface.",
   "source_repo": "davsdevelop/DAVS-gmail-mcp-server",
   "source_url": "https://github.com/davsdevelop/DAVS-gmail-mcp-server",
-  "install": "npx -y DAVS-gmail-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/davsdevelop/DAVS-gmail-mcp-server\n# See source for mcpServers config block"
 }

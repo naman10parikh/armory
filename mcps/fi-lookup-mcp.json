@@ -3,5 +3,5 @@
   "description": "Resolves messy financial institution records against canonical regulatory identifiers from FDIC, NCUA, and FFIEC public datasets.",
   "source_repo": "nlsnnvas/fi-lookup-mcp",
   "source_url": "https://github.com/nlsnnvas/fi-lookup-mcp",
-  "install": "npx -y fi-lookup-mcp"
+  "install": "# git clone --depth 1 https://github.com/nlsnnvas/fi-lookup-mcp\n# See source for mcpServers config block"
 }

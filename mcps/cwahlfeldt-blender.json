@@ -3,5 +3,5 @@
   "description": "Integrates with Blender's Python API to enable natural language-driven 3D modeling, scene generation, and animation scripting within the Blender environment.",
   "source_repo": "cwahlfeldt/blender-mcp",
   "source_url": "https://github.com/cwahlfeldt/blender-mcp",
-  "install": "npx -y blender-mcp"
+  "install": "# git clone --depth 1 https://github.com/cwahlfeldt/blender-mcp\n# See source for mcpServers config block"
 }

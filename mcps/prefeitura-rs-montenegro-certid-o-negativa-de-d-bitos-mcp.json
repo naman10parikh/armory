@@ -3,5 +3,5 @@
   "description": "Enables querying official negative debt certificates (Certidão Negativa de Débitos) from the Montenegro, RS city government through a single read-only MCP tool. Works with any MCP-compatible client over HTTP.",
   "source_repo": "mcp-dir/pref_rs_montenegro_cnd-mcp",
   "source_url": "https://github.com/mcp-dir/pref_rs_montenegro_cnd-mcp",
-  "install": "npx -y pref_rs_montenegro_cnd-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/pref_rs_montenegro_cnd-mcp\n# See source for mcpServers config block"
 }

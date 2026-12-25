@@ -3,5 +3,5 @@
   "description": "Provides persistent memory management and project automation capabilities through automated memory dumps with cron scheduling, comprehensive project state tracking, and n8n workflow integration for AI-assisted coding projects.",
   "source_repo": "jomynn/claude-code-agent-mcp-server",
   "source_url": "https://github.com/jomynn/claude-code-agent-mcp-server",
-  "install": "npx -y claude-code-agent-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jomynn/claude-code-agent-mcp-server\n# See source for mcpServers config block"
 }

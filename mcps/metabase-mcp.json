@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to interact with Metabase for querying databases, executing SQL, managing dashboards, and automating analytics workflows.",
   "source_repo": "hluaguo/metabase-mcp",
   "source_url": "https://github.com/hluaguo/metabase-mcp",
-  "install": "npx -y metabase-mcp"
+  "install": "# git clone --depth 1 https://github.com/hluaguo/metabase-mcp\n# See source for mcpServers config block"
 }

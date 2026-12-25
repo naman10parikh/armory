@@ -3,5 +3,5 @@
   "description": "Bridges Claude Code to Perception.cx reverse engineering tools via AngelScript WebSocket, providing 35+ tools for process manipulation, memory operations, disassembly, scanning, and more.",
   "source_repo": "verifizieren/perception-mcp",
   "source_url": "https://github.com/verifizieren/perception-mcp",
-  "install": "npx -y perception-mcp"
+  "install": "# git clone --depth 1 https://github.com/verifizieren/perception-mcp\n# See source for mcpServers config block"
 }

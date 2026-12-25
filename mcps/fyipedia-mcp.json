@@ -3,5 +3,5 @@
   "description": "Unified MCP server providing AI assistants with 53 tools from 10 developer tool packages, including color conversion, emoji metadata, symbol encoding, Unicode lookup, Google Fonts, distance calculation, timezone operations, Korean romanization, unit conversion, and holiday dates.",
   "source_repo": "fyipedia/fyipedia-mcp",
   "source_url": "https://github.com/fyipedia/fyipedia-mcp",
-  "install": "npx -y fyipedia-mcp"
+  "install": "# git clone --depth 1 https://github.com/fyipedia/fyipedia-mcp\n# See source for mcpServers config block"
 }

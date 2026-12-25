@@ -3,5 +3,5 @@
   "description": "Bridges GitHub Copilot CLI with Microsoft 365 Copilot for terminal-based M365 access.",
   "source_repo": "msartem/copilot_cowork_mcp",
   "source_url": "https://github.com/msartem/copilot_cowork_mcp",
-  "install": "npx -y copilot_cowork_mcp"
+  "install": "# git clone --depth 1 https://github.com/msartem/copilot_cowork_mcp\n# See source for mcpServers config block"
 }

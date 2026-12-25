@@ -3,5 +3,5 @@
   "description": "Enables querying negative debt certificates (Certidão Negativa de Débitos) from the Naviraí city government (Prefeitura MS Naviraí) through an official source, providing read-only consultation via natural language.",
   "source_repo": "mcp-dir/pref_ms_navirai_cnd-mcp",
   "source_url": "https://github.com/mcp-dir/pref_ms_navirai_cnd-mcp",
-  "install": "npx -y pref_ms_navirai_cnd-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/pref_ms_navirai_cnd-mcp\n# See source for mcpServers config block"
 }

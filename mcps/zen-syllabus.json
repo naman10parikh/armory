@@ -3,5 +3,5 @@
   "description": "Provides structured access to educational curriculum data, enabling subject exploration and detailed information retrieval based on grade level and keyword filters",
   "source_repo": "sifue/zen-syllabus-mcp",
   "source_url": "https://github.com/sifue/zen-syllabus-mcp",
-  "install": "npx -y zen-syllabus-mcp"
+  "install": "# git clone --depth 1 https://github.com/sifue/zen-syllabus-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides Claude with queryable knowledge of 300+ visual aesthetics from the Aesthetics Wiki and enables turning that knowledge into design tokens, Tailwind configs, and design briefs.",
   "source_repo": "InfiniteInsight/aesthetics-mcp",
   "source_url": "https://github.com/InfiniteInsight/aesthetics-mcp",
-  "install": "npx -y aesthetics-mcp"
+  "install": "# git clone --depth 1 https://github.com/InfiniteInsight/aesthetics-mcp\n# See source for mcpServers config block"
 }

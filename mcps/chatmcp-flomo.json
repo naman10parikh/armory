@@ -3,5 +3,5 @@
   "description": "Enables direct note-taking in Flomo by capturing Markdown content from conversations and posting it to your knowledge base via webhook integration",
   "source_repo": "chatmcp/flomo-mcp",
   "source_url": "https://github.com/chatmcp/flomo-mcp",
-  "install": "npx -y flomo-mcp"
+  "install": "# git clone --depth 1 https://github.com/chatmcp/flomo-mcp\n# See source for mcpServers config block"
 }

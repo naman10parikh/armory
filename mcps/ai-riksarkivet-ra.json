@@ -3,5 +3,5 @@
   "description": "Integrates with the Swedish National Archives (Riksarkivet) data platform to search transcribed historical documents, retrieve full page contexts with ALTO XML parsing, explore IIIF collections, and access OAI-PMH metadata records for document discovery and historical research.",
   "source_repo": "ai-riksarkivet/ra-mcp",
   "source_url": "https://github.com/ai-riksarkivet/ra-mcp",
-  "install": "npx -y ra-mcp"
+  "install": "# git clone --depth 1 https://github.com/ai-riksarkivet/ra-mcp\n# See source for mcpServers config block"
 }

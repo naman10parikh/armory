@@ -3,5 +3,5 @@
   "description": "MCP server for Trendyol Seller API providing tools to manage products, orders, claims, finances, invoices, customer questions, and webhooks.",
   "source_repo": "bevren/trendyol-market-mcp",
   "source_url": "https://github.com/bevren/trendyol-market-mcp",
-  "install": "npx -y trendyol-market-mcp"
+  "install": "# git clone --depth 1 https://github.com/bevren/trendyol-market-mcp\n# See source for mcpServers config block"
 }

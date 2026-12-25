@@ -3,5 +3,5 @@
   "description": "Python MCP server for extracting keywords from text content.",
   "source_repo": "csoai-org/keyword-extractor-ai-mcp",
   "source_url": "https://github.com/csoai-org/keyword-extractor-ai-mcp",
-  "install": "npx -y keyword-extractor-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/keyword-extractor-ai-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server exposing 40 best-practice product management skills plus workflows and lifecycle tools, instantly accessible to any AI via Model Context Protocol.",
   "source_repo": "product-on-purpose/pm-skills-mcp",
   "source_url": "https://github.com/product-on-purpose/pm-skills-mcp",
-  "install": "npx -y pm-skills-mcp"
+  "install": "# git clone --depth 1 https://github.com/product-on-purpose/pm-skills-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Searches Claude Code documentation via BM25 indexing, returning ranked snippets with category filtering. Enables fast, local search over official docs without full-document scans.",
   "source_repo": "jpsweeney97/claude-code-docs-mcp",
   "source_url": "https://github.com/jpsweeney97/claude-code-docs-mcp",
-  "install": "npx -y claude-code-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/jpsweeney97/claude-code-docs-mcp\n# See source for mcpServers config block"
 }

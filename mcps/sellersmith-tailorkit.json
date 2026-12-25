@@ -3,5 +3,5 @@
   "description": "Provides a bridge to the TailorKit API for managing customizable e-commerce product templates, enabling creation, retrieval, and manipulation of templates and their layers through natural language conversations.",
   "source_repo": "sellersmith/tailorkit-mcp",
   "source_url": "https://github.com/sellersmith/tailorkit-mcp",
-  "install": "npx -y tailorkit-mcp"
+  "install": "# git clone --depth 1 https://github.com/sellersmith/tailorkit-mcp\n# See source for mcpServers config block"
 }

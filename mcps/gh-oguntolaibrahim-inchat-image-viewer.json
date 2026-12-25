@@ -3,5 +3,5 @@
   "description": "View images inline in AI chat by providing a file path.",
   "source_repo": "oguntolaibrahim/inchat-image-viewer-mcp",
   "source_url": "https://github.com/oguntolaibrahim/inchat-image-viewer-mcp",
-  "install": "npx -y inchat-image-viewer-mcp"
+  "install": "# git clone --depth 1 https://github.com/oguntolaibrahim/inchat-image-viewer-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes VS Code's filesystem, editing capabilities, symbol search, diagnostics, and terminal access as tools for AI-assisted coding tasks directly within your existing VS Code environment.",
   "source_repo": "juehang/vscode-mcp-server",
   "source_url": "https://github.com/juehang/vscode-mcp-server",
-  "install": "npx -y vscode-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/juehang/vscode-mcp-server\n# See source for mcpServers config block"
 }

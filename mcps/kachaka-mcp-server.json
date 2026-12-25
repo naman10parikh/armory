@@ -3,5 +3,5 @@
   "description": "Enables AI models to monitor and control Kachaka robots via MCP, including navigation, shelf operations, and sensor data access.",
   "source_repo": "comoc/kachaka-mcp",
   "source_url": "https://github.com/comoc/kachaka-mcp",
-  "install": "npx -y kachaka-mcp"
+  "install": "# git clone --depth 1 https://github.com/comoc/kachaka-mcp\n# See source for mcpServers config block"
 }

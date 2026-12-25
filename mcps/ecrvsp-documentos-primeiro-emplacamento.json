@@ -3,5 +3,5 @@
   "description": "Consulta em fonte oficial para documentos ECRVSP de primeiro emplacamento, com ferramenta somente leitura.",
   "source_repo": "mcp-dir/ecrvsp_docs_emplacamento-mcp",
   "source_url": "https://github.com/mcp-dir/ecrvsp_docs_emplacamento-mcp",
-  "install": "npx -y ecrvsp_docs_emplacamento-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/ecrvsp_docs_emplacamento-mcp\n# See source for mcpServers config block"
 }

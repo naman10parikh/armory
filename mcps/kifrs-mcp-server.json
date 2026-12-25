@@ -3,5 +3,5 @@
   "description": "Enables querying K-IFRS and K-GAAP accounting standards from kifrs.com through Claude, providing tools for listing, retrieving standard details, and searching.",
   "source_repo": "sgj9802-hub/kifrs-mcp-server",
   "source_url": "https://github.com/sgj9802-hub/kifrs-mcp-server",
-  "install": "npx -y kifrs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sgj9802-hub/kifrs-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Validated project scheduling and earned value computations for AI agents, exposing CPM, PERT, schedule compression, and EVM tools.",
   "source_repo": "arikanatakan/pmcontrols-mcp",
   "source_url": "https://github.com/arikanatakan/pmcontrols-mcp",
-  "install": "npx -y pmcontrols-mcp"
+  "install": "# git clone --depth 1 https://github.com/arikanatakan/pmcontrols-mcp\n# See source for mcpServers config block"
 }

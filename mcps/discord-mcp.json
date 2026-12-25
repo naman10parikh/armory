@@ -3,5 +3,5 @@
   "description": "Enables LLMs to read and send Discord messages, list servers and channels, and monitor unread messages via a selfbot that uses a user token (violates Discord ToS).",
   "source_repo": "tensakulabs/discord-mcp",
   "source_url": "https://github.com/tensakulabs/discord-mcp",
-  "install": "npx -y discord-mcp"
+  "install": "# git clone --depth 1 https://github.com/tensakulabs/discord-mcp\n# See source for mcpServers config block"
 }

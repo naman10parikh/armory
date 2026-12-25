@@ -3,5 +3,5 @@
   "description": "Provides AI applications with real-time, evidence-backed context on creators, audiences, brands, trends, and sponsorships, including breakout topic search and browsing tools.",
   "source_repo": "upriver-ai/upriver-mcp",
   "source_url": "https://github.com/upriver-ai/upriver-mcp",
-  "install": "npx -y upriver-mcp"
+  "install": "# git clone --depth 1 https://github.com/upriver-ai/upriver-mcp\n# See source for mcpServers config block"
 }

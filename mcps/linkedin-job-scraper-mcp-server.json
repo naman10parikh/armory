@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search, filter, and extract job listings from LinkedIn using an automated headless browser with semantic AI filtering and deduplication.",
   "source_repo": "Anjani27/Linkedin-Job-Scraper-MCP-Server",
   "source_url": "https://github.com/Anjani27/Linkedin-Job-Scraper-MCP-Server",
-  "install": "npx -y Linkedin-Job-Scraper-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Anjani27/Linkedin-Job-Scraper-MCP-Server\n# See source for mcpServers config block"
 }

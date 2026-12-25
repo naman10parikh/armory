@@ -3,5 +3,5 @@
   "description": "MCP server enabling AI agents to explore SAP HANA schemas, execute SQL with guardrails, and access database metadata, monitoring, and business domain semantics.",
   "source_repo": "josecarlos3390/sap-hana-mcp-server",
   "source_url": "https://github.com/josecarlos3390/sap-hana-mcp-server",
-  "install": "npx -y sap-hana-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/josecarlos3390/sap-hana-mcp-server\n# See source for mcpServers config block"
 }

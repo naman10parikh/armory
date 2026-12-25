@@ -3,5 +3,5 @@
   "description": "Pre-execution governance for AI agents with 9-stage validation, drift detection, human approval queues, and circuit breakers.",
   "source_repo": "chrbailey/promptspeak-mcp-server",
   "source_url": "https://github.com/chrbailey/promptspeak-mcp-server",
-  "install": "npx -y promptspeak-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/chrbailey/promptspeak-mcp-server\n# See source for mcpServers config block"
 }

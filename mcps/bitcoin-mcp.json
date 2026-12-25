@@ -3,5 +3,5 @@
   "description": "Enables AI applications to interact with the Bitcoin Network, manage wallets, check balances, convert prices, and send transactions.",
   "source_repo": "tiero/bitcoin-mcp",
   "source_url": "https://github.com/tiero/bitcoin-mcp",
-  "install": "npx -y bitcoin-mcp"
+  "install": "# git clone --depth 1 https://github.com/tiero/bitcoin-mcp\n# See source for mcpServers config block"
 }

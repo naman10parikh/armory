@@ -3,5 +3,5 @@
   "description": "Integrates with Rivian's electric vehicle platform to monitor battery levels, track location, and control remote operations like door locks and climate systems.",
   "source_repo": "patrickheneise/rivian-mcp",
   "source_url": "https://github.com/patrickheneise/rivian-mcp",
-  "install": "npx -y rivian-mcp"
+  "install": "# git clone --depth 1 https://github.com/patrickheneise/rivian-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Read-only property management integration for Hostaway providing guest conversations, reservations, and listing queries.",
   "source_repo": "uncfreak1255-code/hostaway-mcp",
   "source_url": "https://github.com/uncfreak1255-code/hostaway-mcp",
-  "install": "npx -y hostaway-mcp"
+  "install": "# git clone --depth 1 https://github.com/uncfreak1255-code/hostaway-mcp\n# See source for mcpServers config block"
 }

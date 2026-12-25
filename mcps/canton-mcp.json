@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI agents to query the Canton Network for balances, rewards, classified transactions, CC prices, and directory information using natural language.",
   "source_repo": "Noves-Inc/canton-mcp",
   "source_url": "https://github.com/Noves-Inc/canton-mcp",
-  "install": "npx -y canton-mcp"
+  "install": "# git clone --depth 1 https://github.com/Noves-Inc/canton-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes live Indian stock market data from the National Stock Exchange (NSE) via 17 tools covering bulk/block deals, institutional flows, market data, corporate events, and short selling.",
   "source_repo": "icharshal/NSE-MCP",
   "source_url": "https://github.com/icharshal/NSE-MCP",
-  "install": "npx -y NSE-MCP"
+  "install": "# git clone --depth 1 https://github.com/icharshal/NSE-MCP\n# See source for mcpServers config block"
 }

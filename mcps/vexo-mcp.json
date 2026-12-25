@@ -3,5 +3,5 @@
   "description": "Unofficial MCP server for Vexo analytics. Enables querying event names, counts, timelines, sessions, and recent events from Vexo Export API through natural language.",
   "source_repo": "kishanssg/vexo-mcp",
   "source_url": "https://github.com/kishanssg/vexo-mcp",
-  "install": "npx -y vexo-mcp"
+  "install": "# git clone --depth 1 https://github.com/kishanssg/vexo-mcp\n# See source for mcpServers config block"
 }

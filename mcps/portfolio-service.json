@@ -3,5 +3,5 @@
   "description": "Integrates Interactive Brokers and TradeStation APIs for portfolio management, market data, and trading operations, with TradingView market scanning.",
   "source_repo": "TingyuJiang/itay1542_brokers-mcp",
   "source_url": "https://github.com/TingyuJiang/itay1542_brokers-mcp",
-  "install": "npx -y itay1542_brokers-mcp"
+  "install": "# git clone --depth 1 https://github.com/TingyuJiang/itay1542_brokers-mcp\n# See source for mcpServers config block"
 }

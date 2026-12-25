@@ -3,5 +3,5 @@
   "description": "Integrates with the Hex API to enable retrieval of project details, management of project runs, and execution of Hex workflows for automated data analysis and report generation.",
   "source_repo": "franccesco/hex-mcp",
   "source_url": "https://github.com/franccesco/hex-mcp",
-  "install": "npx -y hex-mcp"
+  "install": "# git clone --depth 1 https://github.com/franccesco/hex-mcp\n# See source for mcpServers config block"
 }

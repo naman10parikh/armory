@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that provides AI assistants with seamless access to IBM Master Data Management (MDM) services through standardized REST API interactions.",
   "source_repo": "IBM/mdm-mcp-server",
   "source_url": "https://github.com/IBM/mdm-mcp-server",
-  "install": "npx -y mdm-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/IBM/mdm-mcp-server\n# See source for mcpServers config block"
 }

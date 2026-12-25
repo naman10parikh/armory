@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "rakeshgangwar/strava-mcp-server",
   "source_url": "https://mcp.so/server/strava-mcp-server/rakeshgangwar",
-  "install": "npx -y strava-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rakeshgangwar/strava-mcp-server\n# See source for mcpServers config block"
 }

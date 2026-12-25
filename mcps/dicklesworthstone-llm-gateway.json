@@ -3,5 +3,5 @@
   "description": "Unified gateway for managing multiple LLM providers with automatic model selection, semantic caching, and cost optimization features for reliable production deployments",
   "source_repo": "dicklesworthstone/ultimate_mcp_server",
   "source_url": "https://github.com/dicklesworthstone/ultimate_mcp_server",
-  "install": "npx -y ultimate_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/dicklesworthstone/ultimate_mcp_server\n# See source for mcpServers config block"
 }

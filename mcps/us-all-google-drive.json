@@ -3,5 +3,5 @@
   "description": "Community MCP integration for Google Drive and Workspace, enabling AI agents to access Docs, Sheets, Slides, and Shared Drives.",
   "source_repo": "us-all/google-drive-mcp-server",
   "source_url": "https://github.com/us-all/google-drive-mcp-server",
-  "install": "npx -y google-drive-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/us-all/google-drive-mcp-server\n# See source for mcpServers config block"
 }

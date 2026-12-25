@@ -3,5 +3,5 @@
   "description": "Automatically transcribes Google Chat voice messages using Groq Whisper API, and also supports local audio file transcription.",
   "source_repo": "fgasparetto/voice-transcriber-mcp",
   "source_url": "https://github.com/fgasparetto/voice-transcriber-mcp",
-  "install": "npx -y voice-transcriber-mcp"
+  "install": "# git clone --depth 1 https://github.com/fgasparetto/voice-transcriber-mcp\n# See source for mcpServers config block"
 }

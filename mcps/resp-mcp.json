@@ -3,5 +3,5 @@
   "description": "SERP-free scholarly search MCP server that queries academic sources like arXiv, Semantic Scholar, and conference proceedings using official APIs and reverse-engineered endpoints, with no API keys required. It supports unified conference search and returns normalized paper metadata.",
   "source_repo": "monk1337/resp_mcp",
   "source_url": "https://github.com/monk1337/resp_mcp",
-  "install": "npx -y resp_mcp"
+  "install": "# git clone --depth 1 https://github.com/monk1337/resp_mcp\n# See source for mcpServers config block"
 }

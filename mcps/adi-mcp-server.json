@@ -3,5 +3,5 @@
   "description": "Enables LLMs to fetch real-time weather data for any city and perform basic arithmetic operations like addition.",
   "source_repo": "adityapatel143/GenAi_mcp",
   "source_url": "https://github.com/adityapatel143/GenAi_mcp",
-  "install": "npx -y GenAi_mcp"
+  "install": "# git clone --depth 1 https://github.com/adityapatel143/GenAi_mcp\n# See source for mcpServers config block"
 }

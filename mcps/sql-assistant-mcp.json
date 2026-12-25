@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server for SQL Server / Azure SQL that enables querying, monitoring, and analyzing databases directly from Claude.",
   "source_repo": "Benrishty/sql-assistant-mcp",
   "source_url": "https://github.com/Benrishty/sql-assistant-mcp",
-  "install": "npx -y sql-assistant-mcp"
+  "install": "# git clone --depth 1 https://github.com/Benrishty/sql-assistant-mcp\n# See source for mcpServers config block"
 }

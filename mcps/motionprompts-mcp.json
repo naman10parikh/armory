@@ -3,5 +3,5 @@
   "description": "Enables AI-assisted motion design with a catalog of 219 production-quality GSAP components, providing page planning, mechanics suggestions, integration contracts, and component prompts without requiring any API keys.",
   "source_repo": "VanguardiaAI/motionprompts-mcp",
   "source_url": "https://github.com/VanguardiaAI/motionprompts-mcp",
-  "install": "npx -y motionprompts-mcp"
+  "install": "# git clone --depth 1 https://github.com/VanguardiaAI/motionprompts-mcp\n# See source for mcpServers config block"
 }

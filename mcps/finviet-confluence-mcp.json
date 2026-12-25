@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI agents to read Confluence page content by URL, supporting self-hosted Confluence with basic auth.",
   "source_repo": "dobadevv/finviet-confluence-mcp",
   "source_url": "https://github.com/dobadevv/finviet-confluence-mcp",
-  "install": "npx -y finviet-confluence-mcp"
+  "install": "# git clone --depth 1 https://github.com/dobadevv/finviet-confluence-mcp\n# See source for mcpServers config block"
 }

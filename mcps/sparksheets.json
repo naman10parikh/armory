@@ -3,5 +3,5 @@
   "description": "Enables AI-powered document platform integration for Claude Code, Cursor, and Cline, providing session management, knowledge base, usage tracking, sheet operations, and Spark AI features.",
   "source_repo": "asicojp/sparksheets-mcp",
   "source_url": "https://github.com/asicojp/sparksheets-mcp",
-  "install": "npx -y sparksheets-mcp"
+  "install": "# git clone --depth 1 https://github.com/asicojp/sparksheets-mcp\n# See source for mcpServers config block"
 }

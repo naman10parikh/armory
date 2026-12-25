@@ -3,5 +3,5 @@
   "description": "Lets AI agents pack shipping containers using the Kubova calculator, with tools for container loading and API key verification.",
   "source_repo": "Kubova-com/kubova-mcp",
   "source_url": "https://github.com/Kubova-com/kubova-mcp",
-  "install": "npx -y kubova-mcp"
+  "install": "# git clone --depth 1 https://github.com/Kubova-com/kubova-mcp\n# See source for mcpServers config block"
 }

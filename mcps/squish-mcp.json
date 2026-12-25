@@ -3,5 +3,5 @@
   "description": "Enables AI agents to run and create Squish test scripts and test suites and analyze the results.",
   "source_repo": "TheQtCompanyRnD/squish-mcp",
   "source_url": "https://github.com/TheQtCompanyRnD/squish-mcp",
-  "install": "npx -y squish-mcp"
+  "install": "# git clone --depth 1 https://github.com/TheQtCompanyRnD/squish-mcp\n# See source for mcpServers config block"
 }

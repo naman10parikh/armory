@@ -3,5 +3,5 @@
   "description": "An autonomous task decomposition and execution agent that plans, executes, verifies, and commits code changes for engineering goals.",
   "source_repo": "yerramsettianish0427/task-agent-mcp",
   "source_url": "https://github.com/yerramsettianish0427/task-agent-mcp",
-  "install": "npx -y task-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/yerramsettianish0427/task-agent-mcp\n# See source for mcpServers config block"
 }

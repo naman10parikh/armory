@@ -3,5 +3,5 @@
   "description": "An AI-powered development assistant that enables LLMs to securely interact with local development tools including Git, filesystem, Docker, PostgreSQL, and GitHub via the Model Context Protocol.",
   "source_repo": "walianitin/Dev-Mcp",
   "source_url": "https://github.com/walianitin/Dev-Mcp",
-  "install": "npx -y Dev-Mcp"
+  "install": "# git clone --depth 1 https://github.com/walianitin/Dev-Mcp\n# See source for mcpServers config block"
 }

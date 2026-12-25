@@ -3,5 +3,5 @@
   "description": "MCP server for generating videos using OpenAI Sora model via api.tu-zi.com, enabling AI assistants to create videos from text prompts with customizable orientation and model quality.",
   "source_repo": "airsulG/sora-mcp",
   "source_url": "https://github.com/airsulG/sora-mcp",
-  "install": "npx -y sora-mcp"
+  "install": "# git clone --depth 1 https://github.com/airsulG/sora-mcp\n# See source for mcpServers config block"
 }

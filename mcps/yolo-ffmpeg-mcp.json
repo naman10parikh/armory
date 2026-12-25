@@ -3,5 +3,5 @@
   "description": "An AI-powered MCP server for intelligent video processing, enabling automated analysis, transition effects, and quality assurance with multi-agent orchestration.",
   "source_repo": "StigLau/yolo-ffmpeg-mcp",
   "source_url": "https://github.com/StigLau/yolo-ffmpeg-mcp",
-  "install": "npx -y yolo-ffmpeg-mcp"
+  "install": "# git clone --depth 1 https://github.com/StigLau/yolo-ffmpeg-mcp\n# See source for mcpServers config block"
 }

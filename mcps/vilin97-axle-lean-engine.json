@@ -3,5 +3,5 @@
   "description": "Wraps the AXLE (Axiom Lean Engine) CLI for Lean 4 proof checking, repair, simplification, counterexample finding, and code transformation.",
   "source_repo": "vilin97/axle-mcp",
   "source_url": "https://github.com/vilin97/axle-mcp",
-  "install": "npx -y axle-mcp"
+  "install": "# git clone --depth 1 https://github.com/vilin97/axle-mcp\n# See source for mcpServers config block"
 }

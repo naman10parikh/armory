@@ -3,5 +3,5 @@
   "description": "Enables macOS system notifications, banner alerts, and text-to-speech capabilities with customizable parameters like voice selection and speech rate.",
   "source_repo": "devizor/macos-notification-mcp",
   "source_url": "https://github.com/devizor/macos-notification-mcp",
-  "install": "npx -y macos-notification-mcp"
+  "install": "# git clone --depth 1 https://github.com/devizor/macos-notification-mcp\n# See source for mcpServers config block"
 }

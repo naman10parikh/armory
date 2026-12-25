@@ -3,5 +3,5 @@
   "description": "Enables exploration of manufacturing equipment data and analysis of failure risk, supporting monitoring, failure classification, and anomaly detection through natural language.",
   "source_repo": "johyeongseob/manufacturing-mcp",
   "source_url": "https://github.com/johyeongseob/manufacturing-mcp",
-  "install": "npx -y manufacturing-mcp"
+  "install": "# git clone --depth 1 https://github.com/johyeongseob/manufacturing-mcp\n# See source for mcpServers config block"
 }

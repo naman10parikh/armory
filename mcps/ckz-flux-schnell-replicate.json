@@ -3,5 +3,5 @@
   "description": "Bridges Claude with Replicate's flux-schnell image generation model, enabling direct image creation from text prompts within conversations through a single tool that communicates with the Replicate API.",
   "source_repo": "ckz/flux-schnell-mcp",
   "source_url": "https://github.com/ckz/flux-schnell-mcp",
-  "install": "npx -y flux-schnell-mcp"
+  "install": "# git clone --depth 1 https://github.com/ckz/flux-schnell-mcp\n# See source for mcpServers config block"
 }

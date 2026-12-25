@@ -3,5 +3,5 @@
   "description": "Enables Claude to read and query SAP SQL Anywhere databases using natural language, with read-only access and SQL query generation.",
   "source_repo": "TeoDreams/sqlanywhere-mcp-server",
   "source_url": "https://github.com/TeoDreams/sqlanywhere-mcp-server",
-  "install": "npx -y sqlanywhere-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/TeoDreams/sqlanywhere-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables searching and filtering X/Twitter tweets stored in x-engine, along with a health check tool.",
   "source_repo": "hinha/xeng-mcp",
   "source_url": "https://github.com/hinha/xeng-mcp",
-  "install": "npx -y xeng-mcp"
+  "install": "# git clone --depth 1 https://github.com/hinha/xeng-mcp\n# See source for mcpServers config block"
 }

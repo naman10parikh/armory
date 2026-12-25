@@ -3,5 +3,5 @@
   "description": "Sovereign, MIT-licensed MCP server wrapping the fallbond SDK for secure, offline-capable professional-service workflow management with Ed25519-signed transactions.",
   "source_repo": "sjgant80-hub/fallbond-mcp",
   "source_url": "https://github.com/sjgant80-hub/fallbond-mcp",
-  "install": "npx -y fallbond-mcp"
+  "install": "# git clone --depth 1 https://github.com/sjgant80-hub/fallbond-mcp\n# See source for mcpServers config block"
 }

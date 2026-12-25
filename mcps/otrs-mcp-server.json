@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to create, search, and manage OTRS tickets and configuration items via the OTRS API.",
   "source_repo": "theredbluepill/otrs-mcp-server",
   "source_url": "https://github.com/theredbluepill/otrs-mcp-server",
-  "install": "npx -y otrs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/theredbluepill/otrs-mcp-server\n# See source for mcpServers config block"
 }

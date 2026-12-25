@@ -3,5 +3,5 @@
   "description": "Safety-first Git MCP server: 22 read-only tools designed for agent context budgets; writes are proposals approved by a human in the FluxGit desktop app.",
   "source_repo": "fluxgit-hq/fluxgit-mcp-server",
   "source_url": "https://github.com/fluxgit-hq/fluxgit-mcp-server",
-  "install": "npx -y fluxgit-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/fluxgit-hq/fluxgit-mcp-server\n# See source for mcpServers config block"
 }

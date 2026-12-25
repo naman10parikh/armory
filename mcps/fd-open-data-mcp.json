@@ -3,5 +3,5 @@
   "description": "Provides a semantic concept layer over financial/economic data from multiple sources, enabling users to query data by concept and entity with automatic source selection and failover.",
   "source_repo": "FindDataTechnology/fd-open-data-mcp",
   "source_url": "https://github.com/FindDataTechnology/fd-open-data-mcp",
-  "install": "npx -y fd-open-data-mcp"
+  "install": "# git clone --depth 1 https://github.com/FindDataTechnology/fd-open-data-mcp\n# See source for mcpServers config block"
 }

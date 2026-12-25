@@ -3,5 +3,5 @@
   "description": "Read-only Model Context Protocol server for the US National Archives Catalog API, enabling search and retrieval of archival records, child records, extracted text, comments, and tags.",
   "source_repo": "GeorgeTownSabatical/nara-mcp-server",
   "source_url": "https://github.com/GeorgeTownSabatical/nara-mcp-server",
-  "install": "npx -y nara-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/GeorgeTownSabatical/nara-mcp-server\n# See source for mcpServers config block"
 }

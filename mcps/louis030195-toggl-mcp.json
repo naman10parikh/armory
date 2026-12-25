@@ -3,5 +3,5 @@
   "description": "Time tracking integration with Toggl Track. Start/stop timers, manage time entries, track project time, and get today's summary. Perfect for productivity tracking and billing workflows.",
   "source_repo": "louis030195/toggl-mcp",
   "source_url": "https://github.com/louis030195/toggl-mcp",
-  "install": "npx -y toggl-mcp"
+  "install": "# git clone --depth 1 https://github.com/louis030195/toggl-mcp\n# See source for mcpServers config block"
 }

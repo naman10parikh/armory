@@ -3,5 +3,5 @@
   "description": "Provides AI assistants access to international education data from UNESCO UIS (4,000+ indicators) and OECD Education at a Glance via SDMX, with no API keys required.",
   "source_repo": "malkreide/global-education-mcp",
   "source_url": "https://github.com/malkreide/global-education-mcp",
-  "install": "npx -y global-education-mcp"
+  "install": "# git clone --depth 1 https://github.com/malkreide/global-education-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Indexes local documents (PDF, Word, Markdown, text) into a SQLite database for AI agents to search and retrieve bounded, source-located passages. Runs fully locally with optional OCR, preserving privacy.",
   "source_repo": "ekelly95/document-index-mcp",
   "source_url": "https://github.com/ekelly95/document-index-mcp",
-  "install": "npx -y document-index-mcp"
+  "install": "# git clone --depth 1 https://github.com/ekelly95/document-index-mcp\n# See source for mcpServers config block"
 }

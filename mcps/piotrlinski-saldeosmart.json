@@ -3,5 +3,5 @@
   "description": "Integrates AI assistants with SaldeoSMART Polish accounting software via 43 typed tools for document and invoice management.",
   "source_repo": "piotrlinski/saldeosmart-mcp",
   "source_url": "https://github.com/piotrlinski/saldeosmart-mcp",
-  "install": "npx -y saldeosmart-mcp"
+  "install": "# git clone --depth 1 https://github.com/piotrlinski/saldeosmart-mcp\n# See source for mcpServers config block"
 }

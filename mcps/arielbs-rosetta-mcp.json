@@ -3,5 +3,5 @@
   "description": "Protein structure modeling via Rosetta/PyRosetta and Biotite for computational biology workflows.",
   "source_repo": "arielbs/rosetta-mcp-server",
   "source_url": "https://github.com/arielbs/rosetta-mcp-server",
-  "install": "npx -y rosetta-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/arielbs/rosetta-mcp-server\n# See source for mcpServers config block"
 }

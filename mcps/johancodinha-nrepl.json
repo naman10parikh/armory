@@ -3,5 +3,5 @@
   "description": "Integrates with Clojure nREPL instances to enable code evaluation, namespace listing, and public var inspection for AI-assisted Clojure development.",
   "source_repo": "johancodinha/nrepl-mcp-server",
   "source_url": "https://github.com/johancodinha/nrepl-mcp-server",
-  "install": "npx -y nrepl-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/johancodinha/nrepl-mcp-server\n# See source for mcpServers config block"
 }

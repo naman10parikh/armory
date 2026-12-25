@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "xiaozhch5/chatdata-mcp-server",
   "source_url": "https://mcp.so/server/chatdata-mcp-server/xiaozhch5",
-  "install": "npx -y chatdata-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/xiaozhch5/chatdata-mcp-server\n# See source for mcpServers config block"
 }

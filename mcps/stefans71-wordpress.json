@@ -3,5 +3,5 @@
   "description": "Integrates WordPress with AI systems to enable automated content creation, site management, and data analysis for WordPress-based websites.",
   "source_repo": "stefans71/wordpress-mcp-server",
   "source_url": "https://github.com/stefans71/wordpress-mcp-server",
-  "install": "npx -y wordpress-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/stefans71/wordpress-mcp-server\n# See source for mcpServers config block"
 }

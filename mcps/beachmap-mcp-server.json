@@ -3,5 +3,5 @@
   "description": "Enables querying a curated database of 478 European beaches with filters such as country, sand type, Blue Flag status, sea temperature, and best months for swimming.",
   "source_repo": "Flightmussy/beachmap-mcp",
   "source_url": "https://github.com/Flightmussy/beachmap-mcp",
-  "install": "npx -y beachmap-mcp"
+  "install": "# git clone --depth 1 https://github.com/Flightmussy/beachmap-mcp\n# See source for mcpServers config block"
 }

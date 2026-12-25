@@ -3,5 +3,5 @@
   "description": "MCP server exposing Indonesia Stock Exchange (IDX) market data as tools — fundamentals, broker flow, company profiles, and technical analysis via TA-Lib.",
   "source_repo": "ibpme/jv-idx-mcp",
   "source_url": "https://github.com/ibpme/jv-idx-mcp",
-  "install": "npx -y jv-idx-mcp"
+  "install": "# git clone --depth 1 https://github.com/ibpme/jv-idx-mcp\n# See source for mcpServers config block"
 }

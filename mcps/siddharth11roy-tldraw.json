@@ -3,5 +3,5 @@
   "description": "Draw shapes on a live tldraw canvas in real-time with four tools for creating, updating, and deleting elements.",
   "source_repo": "siddharth11roy/tldraw-claude-mcp",
   "source_url": "https://github.com/siddharth11roy/tldraw-claude-mcp",
-  "install": "npx -y tldraw-claude-mcp"
+  "install": "# git clone --depth 1 https://github.com/siddharth11roy/tldraw-claude-mcp\n# See source for mcpServers config block"
 }

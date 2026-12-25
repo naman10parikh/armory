@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI models to query the Bitcoin blockchain.",
   "source_repo": "JamesANZ/bitcoin-mcp",
   "source_url": "https://github.com/JamesANZ/bitcoin-mcp",
-  "install": "npx -y bitcoin-mcp"
+  "install": "# git clone --depth 1 https://github.com/JamesANZ/bitcoin-mcp\n# See source for mcpServers config block"
 }

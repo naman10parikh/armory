@@ -3,5 +3,5 @@
   "description": "Inspect and manage IONOS CLOUD infrastructure via MCP",
   "source_repo": "ionos-cloud/ionoscloud-mcp",
   "source_url": "https://github.com/ionos-cloud/ionoscloud-mcp",
-  "install": "npx -y ionoscloud-mcp"
+  "install": "# git clone --depth 1 https://github.com/ionos-cloud/ionoscloud-mcp\n# See source for mcpServers config block"
 }

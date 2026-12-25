@@ -3,5 +3,5 @@
   "description": "AI text humanization and rewriting tools powered by Ryter Pro API.",
   "source_repo": "apiihub33-cyber/ryterpro-mcp",
   "source_url": "https://github.com/apiihub33-cyber/ryterpro-mcp",
-  "install": "npx -y ryterpro-mcp"
+  "install": "# git clone --depth 1 https://github.com/apiihub33-cyber/ryterpro-mcp\n# See source for mcpServers config block"
 }

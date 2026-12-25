@@ -3,5 +3,5 @@
   "description": "A read-only bridge that lets ChatGPT inspect open Chrome tabs, exposing tools to list, read, and search tabs without accessing sensitive data.",
   "source_repo": "komaksym/chrome-browser-mcp",
   "source_url": "https://github.com/komaksym/chrome-browser-mcp",
-  "install": "npx -y chrome-browser-mcp"
+  "install": "# git clone --depth 1 https://github.com/komaksym/chrome-browser-mcp\n# See source for mcpServers config block"
 }

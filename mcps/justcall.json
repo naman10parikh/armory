@@ -3,5 +3,5 @@
   "description": "Integrates with JustCall's voice communication platform to retrieve and analyze call data with filtering options for date ranges, contact numbers, agent assignments, call directions, and coaching insights.",
   "source_repo": "saaslabsco/justcall-mcp-server",
   "source_url": "https://github.com/saaslabsco/justcall-mcp-server",
-  "install": "npx -y justcall-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/saaslabsco/justcall-mcp-server\n# See source for mcpServers config block"
 }

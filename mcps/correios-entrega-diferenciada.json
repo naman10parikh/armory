@@ -3,5 +3,5 @@
   "description": "Enables consulting Correios differentiated delivery restrictions from an official source, providing a read-only tool for checking delivery constraints via natural language in any MCP-compatible client.",
   "source_repo": "mcp-dir/correios_restricoes_entrega-mcp",
   "source_url": "https://github.com/mcp-dir/correios_restricoes_entrega-mcp",
-  "install": "npx -y correios_restricoes_entrega-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/correios_restricoes_entrega-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A service for calculating Islamic prayer times, Qiblah direction, and moon visibility using the islamic_times library.",
   "source_repo": "yusufk/salaah-mcp",
   "source_url": "https://github.com/yusufk/salaah-mcp",
-  "install": "npx -y salaah-mcp"
+  "install": "# git clone --depth 1 https://github.com/yusufk/salaah-mcp\n# See source for mcpServers config block"
 }

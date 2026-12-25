@@ -3,5 +3,5 @@
   "description": "Read-only AI analytics assistant for CleverTap via MCP, enabling querying of events, profiles, campaigns, and realtime data without write endpoints.",
   "source_repo": "YASH-YADAV-dynamo/clevertap-MCP",
   "source_url": "https://github.com/YASH-YADAV-dynamo/clevertap-MCP",
-  "install": "npx -y clevertap-MCP"
+  "install": "# git clone --depth 1 https://github.com/YASH-YADAV-dynamo/clevertap-MCP\n# See source for mcpServers config block"
 }

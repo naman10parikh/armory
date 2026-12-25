@@ -3,5 +3,5 @@
   "description": "封装了 Google Antigravity 的 Nano Banana 图像生成能力，使 AI 客户端可通过 MCP 调用生成或编辑图片。",
   "source_repo": "awei84/antibanana-mcp",
   "source_url": "https://github.com/awei84/antibanana-mcp",
-  "install": "npx -y antibanana-mcp"
+  "install": "# git clone --depth 1 https://github.com/awei84/antibanana-mcp\n# See source for mcpServers config block"
 }

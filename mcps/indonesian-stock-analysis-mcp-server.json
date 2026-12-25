@@ -3,5 +3,5 @@
   "description": "Provides Indonesian stock (IDX) analysis tools for Claude Code, enabling real-time stock data, technical and fundamental analysis, and buy/sell recommendations.",
   "source_repo": "giantrksa/stock_mcp",
   "source_url": "https://github.com/giantrksa/stock_mcp",
-  "install": "npx -y stock_mcp"
+  "install": "# git clone --depth 1 https://github.com/giantrksa/stock_mcp\n# See source for mcpServers config block"
 }

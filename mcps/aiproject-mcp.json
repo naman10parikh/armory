@@ -3,5 +3,5 @@
   "description": "MCP server for managing AIProject tasks and projects, providing CRUD operations for projects, tasks, and assignments with API key authentication.",
   "source_repo": "evrenonur/aiproject-mcp",
   "source_url": "https://github.com/evrenonur/aiproject-mcp",
-  "install": "npx -y aiproject-mcp"
+  "install": "# git clone --depth 1 https://github.com/evrenonur/aiproject-mcp\n# See source for mcpServers config block"
 }

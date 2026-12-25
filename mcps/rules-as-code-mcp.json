@@ -3,5 +3,5 @@
   "description": "Deterministic SNAP eligibility logic, exposed as auditable Model Context Protocol tools. An AI agent can read, reason, and orchestrate, but the eligibility determination itself is made by versioned, tested, cited code that a caseworker, an auditor, or a court can inspect.",
   "source_repo": "adamselzer/rules-as-code-mcp",
   "source_url": "https://github.com/adamselzer/rules-as-code-mcp",
-  "install": "npx -y rules-as-code-mcp"
+  "install": "# git clone --depth 1 https://github.com/adamselzer/rules-as-code-mcp\n# See source for mcpServers config block"
 }

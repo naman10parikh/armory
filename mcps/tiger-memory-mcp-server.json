@@ -3,5 +3,5 @@
   "description": "A simple memory system that allows LLMs to store and retrieve information via the Model Context Protocol.",
   "source_repo": "timescale/tiger-memory-mcp-server",
   "source_url": "https://github.com/timescale/tiger-memory-mcp-server",
-  "install": "npx -y tiger-memory-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/timescale/tiger-memory-mcp-server\n# See source for mcpServers config block"
 }

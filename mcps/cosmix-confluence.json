@@ -3,5 +3,5 @@
   "description": "Integrates with Atlassian Confluence to enable direct retrieval, searching, creation, and updating of wiki pages without switching contexts.",
   "source_repo": "cosmix/confluence-mcp",
   "source_url": "https://github.com/cosmix/confluence-mcp",
-  "install": "npx -y confluence-mcp"
+  "install": "# git clone --depth 1 https://github.com/cosmix/confluence-mcp\n# See source for mcpServers config block"
 }

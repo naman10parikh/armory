@@ -3,5 +3,5 @@
   "description": "Transforms unstructured natural language operational problems into rigorously formulated, validated, and solved Mixed-Integer Linear Programming (MILP) models via an autonomous multi-agent graph, bringing closed-loop Operations Research capabilities to LLM assistants and MCP clients.",
   "source_repo": "sharabhshukla/decisify-mcp",
   "source_url": "https://github.com/sharabhshukla/decisify-mcp",
-  "install": "npx -y decisify-mcp"
+  "install": "# git clone --depth 1 https://github.com/sharabhshukla/decisify-mcp\n# See source for mcpServers config block"
 }

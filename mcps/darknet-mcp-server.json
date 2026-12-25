@@ -3,5 +3,5 @@
   "description": "Dark web & threat intelligence for AI agents. HIBP, ThreatFox, ransomware tracking, Tor .onion access, blockchain intel, exploit search, stealer logs, malware analysis — unified into a single MCP server.",
   "source_repo": "badchars/darknet-mcp-server",
   "source_url": "https://github.com/badchars/darknet-mcp-server",
-  "install": "npx -y darknet-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/badchars/darknet-mcp-server\n# See source for mcpServers config block"
 }

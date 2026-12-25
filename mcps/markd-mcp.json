@@ -3,5 +3,5 @@
   "description": "A server that extracts clean Markdown from web pages using headless Chrome, reducing token usage by up to 90% for AI tools like Claude.",
   "source_repo": "mayankfulwariya/markd-mcp",
   "source_url": "https://github.com/mayankfulwariya/markd-mcp",
-  "install": "npx -y markd-mcp"
+  "install": "# git clone --depth 1 https://github.com/mayankfulwariya/markd-mcp\n# See source for mcpServers config block"
 }

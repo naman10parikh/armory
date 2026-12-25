@@ -3,5 +3,5 @@
   "description": "Exposes sales outreach and psychological profiling tools (psyche, research, DMs) plus resources (archetypes, methodologies) for Claude Code.",
   "source_repo": "sjgant80-hub/fallscout-mcp",
   "source_url": "https://github.com/sjgant80-hub/fallscout-mcp",
-  "install": "npx -y fallscout-mcp"
+  "install": "# git clone --depth 1 https://github.com/sjgant80-hub/fallscout-mcp\n# See source for mcpServers config block"
 }

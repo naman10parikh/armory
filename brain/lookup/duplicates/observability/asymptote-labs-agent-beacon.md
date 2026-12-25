@@ -13,6 +13,7 @@ eval_score: null
 verified_at: 2026-12-25
 related: []
 tags: [observability, agent-logs, telemetry, security]
+folded_into: memory/asymptote-labs-agent-beacon
 ---
 ## What it is
 A capture layer for agent activity. It collects sessions, prompts, tool calls, commands, file changes, approvals, MCP calls and token use as one event model.

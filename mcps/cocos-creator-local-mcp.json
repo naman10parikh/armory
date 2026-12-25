@@ -3,5 +3,5 @@
   "description": "An MCP server for local Cocos Creator 3.8 automation, enabling coding agents to create projects, edit scenes, and build WeChat Mini Games directly on a developer machine.",
   "source_repo": "lightblink/cocos-creator-local-mcp",
   "source_url": "https://github.com/lightblink/cocos-creator-local-mcp",
-  "install": "npx -y cocos-creator-local-mcp"
+  "install": "# git clone --depth 1 https://github.com/lightblink/cocos-creator-local-mcp\n# See source for mcpServers config block"
 }

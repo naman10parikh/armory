@@ -3,5 +3,5 @@
   "description": "Enables ticker-to-CIK resolution for SEC EDGAR, allowing users to query US stock tickers and retrieve their SEC Central Index Key.",
   "source_repo": "mmouradbahri/claude-edgar-mcp",
   "source_url": "https://github.com/mmouradbahri/claude-edgar-mcp",
-  "install": "npx -y claude-edgar-mcp"
+  "install": "# git clone --depth 1 https://github.com/mmouradbahri/claude-edgar-mcp\n# See source for mcpServers config block"
 }

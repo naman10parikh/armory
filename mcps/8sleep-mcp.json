@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "elizabethtrykin/8sleep-mcp",
   "source_url": "https://mcp.so/server/8sleep-mcp/elizabethtrykin",
-  "install": "npx -y 8sleep-mcp"
+  "install": "# git clone --depth 1 https://github.com/elizabethtrykin/8sleep-mcp\n# See source for mcpServers config block"
 }

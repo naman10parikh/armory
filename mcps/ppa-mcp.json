@@ -3,5 +3,5 @@
   "description": "Anti-procrastination MCP server using ClickUp for task management. Enables capture, planning, micro-steps, and reflection through tools and prompts.",
   "source_repo": "angelkurten/ppa-mcp",
   "source_url": "https://github.com/angelkurten/ppa-mcp",
-  "install": "npx -y ppa-mcp"
+  "install": "# git clone --depth 1 https://github.com/angelkurten/ppa-mcp\n# See source for mcpServers config block"
 }

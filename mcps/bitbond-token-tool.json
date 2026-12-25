@@ -3,5 +3,5 @@
   "description": "Deploy and manage compliant ERC-20 tokens across multiple blockchain networks.",
   "source_repo": "bitbond/token-tool-mcp",
   "source_url": "https://github.com/bitbond/token-tool-mcp",
-  "install": "npx -y token-tool-mcp"
+  "install": "# git clone --depth 1 https://github.com/bitbond/token-tool-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables creating high-performance MCP servers using Bun and Elysia, exposing resources, tools, and prompts to LLMs via SSE transport.",
   "source_repo": "keithagroves/Elysia-mcp",
   "source_url": "https://github.com/keithagroves/Elysia-mcp",
-  "install": "npx -y Elysia-mcp"
+  "install": "# git clone --depth 1 https://github.com/keithagroves/Elysia-mcp\n# See source for mcpServers config block"
 }

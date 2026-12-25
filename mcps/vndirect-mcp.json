@@ -3,5 +3,5 @@
   "description": "Provides Vietnamese stock market data and technical analysis tools via VNDIRECT's public API, including OHLC candles, fundamentals, chart rendering, MACD divergence detection, and market structure analysis. Enables MCP clients like Claude Code to fetch and analyze stock data without API keys.",
   "source_repo": "vinhndq/vndirect-mcp",
   "source_url": "https://github.com/vinhndq/vndirect-mcp",
-  "install": "npx -y vndirect-mcp"
+  "install": "# git clone --depth 1 https://github.com/vinhndq/vndirect-mcp\n# See source for mcpServers config block"
 }

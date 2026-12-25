@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for FP&A & management reporting — governed metrics, financial statements and drill-down over a SQL semantic layer. Your own financials on your own warehouse, not market data. Open core of Précis. (metric engine · ClickHouse · OIDC · Docker)",
   "source_repo": "precis-finance/precis-mcp",
   "source_url": "https://github.com/precis-finance/precis-mcp",
-  "install": "npx -y precis-mcp"
+  "install": "# git clone --depth 1 https://github.com/precis-finance/precis-mcp\n# See source for mcpServers config block"
 }

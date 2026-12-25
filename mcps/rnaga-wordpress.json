@@ -3,5 +3,5 @@
   "description": "Manage posts, users, comments, terms, metadata, and settings",
   "source_repo": "rnaga/wp-mcp",
   "source_url": "https://github.com/rnaga/wp-mcp",
-  "install": "npx -y wp-mcp"
+  "install": "# git clone --depth 1 https://github.com/rnaga/wp-mcp\n# See source for mcpServers config block"
 }

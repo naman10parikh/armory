@@ -3,5 +3,5 @@
   "description": "Enables AI tools to interact with the Fellow.ai API for managing action items, notes, recordings, webhooks, and user info with full CRUD operations.",
   "source_repo": "ccsi-sandbox/fellow-mcp-server",
   "source_url": "https://github.com/ccsi-sandbox/fellow-mcp-server",
-  "install": "npx -y fellow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ccsi-sandbox/fellow-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Read-only MCP server that serves curated daily Korean AI briefings (papers, releases, community, video, deepdive) via 7 tools, with no LLM calls per request.",
   "source_repo": "parkjongmin-ddam/aibrief-mcp",
   "source_url": "https://github.com/parkjongmin-ddam/aibrief-mcp",
-  "install": "npx -y aibrief-mcp"
+  "install": "# git clone --depth 1 https://github.com/parkjongmin-ddam/aibrief-mcp\n# See source for mcpServers config block"
 }

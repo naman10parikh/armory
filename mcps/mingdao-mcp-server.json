@@ -3,5 +3,5 @@
   "description": "MCP server for Mingdao Worksheet API. Enables listing worksheets, querying records, and performing CRUD operations on Mingdao (明道云) works through natural language.",
   "source_repo": "iceleaf916/mingdao-mcp-server",
   "source_url": "https://github.com/iceleaf916/mingdao-mcp-server",
-  "install": "npx -y mingdao-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/iceleaf916/mingdao-mcp-server\n# See source for mcpServers config block"
 }

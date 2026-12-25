@@ -3,5 +3,5 @@
   "description": "Normalizes agent-context files from different coding agents into a unified intermediate representation.",
   "source_repo": "mbeato/agentcontext-mcp",
   "source_url": "https://github.com/mbeato/agentcontext-mcp",
-  "install": "npx -y agentcontext-mcp"
+  "install": "# git clone --depth 1 https://github.com/mbeato/agentcontext-mcp\n# See source for mcpServers config block"
 }

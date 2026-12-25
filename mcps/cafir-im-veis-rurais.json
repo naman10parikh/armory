@@ -3,5 +3,5 @@
   "description": "MCP server to query Brazil's rural property registry (CAFIR) using the CIB code, providing read-only consultation of rural property data via a hosted API with prepaid credits.",
   "source_repo": "mcp-dir/cafir_imoveis_rurais-mcp",
   "source_url": "https://github.com/mcp-dir/cafir_imoveis_rurais-mcp",
-  "install": "npx -y cafir_imoveis_rurais-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/cafir_imoveis_rurais-mcp\n# See source for mcpServers config block"
 }

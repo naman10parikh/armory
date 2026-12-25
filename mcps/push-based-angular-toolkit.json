@@ -3,5 +3,5 @@
   "description": "Provides Angular development teams with component analysis, design system migration support, and automated refactoring workflows including deprecated CSS detection, component contract generation, and validation steps for modernizing legacy codebases.",
   "source_repo": "push-based/angular-toolkit-mcp",
   "source_url": "https://github.com/push-based/angular-toolkit-mcp",
-  "install": "npx -y angular-toolkit-mcp"
+  "install": "# git clone --depth 1 https://github.com/push-based/angular-toolkit-mcp\n# See source for mcpServers config block"
 }

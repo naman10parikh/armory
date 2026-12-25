@@ -3,5 +3,5 @@
   "description": "Enable a human-in-the-loop workflow in tools like Cline and Cursor.",
   "source_repo": "mrexodia/user-feedback-mcp",
   "source_url": "https://github.com/mrexodia/user-feedback-mcp",
-  "install": "npx -y user-feedback-mcp"
+  "install": "# git clone --depth 1 https://github.com/mrexodia/user-feedback-mcp\n# See source for mcpServers config block"
 }

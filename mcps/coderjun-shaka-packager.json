@@ -3,5 +3,5 @@
   "description": "Bridges AI with Google's Shaka Packager for video analysis, transcoding, and packaging operations, enabling media workflow automation and streaming content preparation without direct command-line interaction.",
   "source_repo": "coderjun/shaka-packager-mcp-server",
   "source_url": "https://github.com/coderjun/shaka-packager-mcp-server",
-  "install": "npx -y shaka-packager-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/coderjun/shaka-packager-mcp-server\n# See source for mcpServers config block"
 }

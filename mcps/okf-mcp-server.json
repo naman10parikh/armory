@@ -3,5 +3,5 @@
   "description": "Reusable, read-only MCP server that exposes a repo's knowledge files (backlog docs, decisions, design notes) as MCP resources over stdio.",
   "source_repo": "dddpaul/okf-mcp-server",
   "source_url": "https://github.com/dddpaul/okf-mcp-server",
-  "install": "npx -y okf-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/dddpaul/okf-mcp-server\n# See source for mcpServers config block"
 }

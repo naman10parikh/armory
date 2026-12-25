@@ -3,5 +3,5 @@
   "description": "Integrates with OKX cryptocurrency exchange to provide read-only access to account portfolios, trading positions, order history, and account summaries for portfolio management and trading analytics.",
   "source_repo": "mbarinov/okx-mcp",
   "source_url": "https://github.com/mbarinov/okx-mcp",
-  "install": "npx -y okx-mcp"
+  "install": "# git clone --depth 1 https://github.com/mbarinov/okx-mcp\n# See source for mcpServers config block"
 }

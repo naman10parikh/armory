@@ -3,5 +3,5 @@
   "description": "Provides codebase analysis through OpenRouter's API integration, offering code quality assessment, security vulnerability scanning with OWASP Top 10 mapping and CVE database integration, performance profiling, and automated fix suggestions for JavaScript/TypeScript projects.",
   "source_repo": "emmron/gemini-mcp",
   "source_url": "https://github.com/emmron/gemini-mcp",
-  "install": "npx -y gemini-mcp"
+  "install": "# git clone --depth 1 https://github.com/emmron/gemini-mcp\n# See source for mcpServers config block"
 }

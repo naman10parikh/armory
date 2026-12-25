@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to interact with Cisco Modeling Labs (CML) using natural language, allowing creation, management, and automation of network labs.",
   "source_repo": "xorrkaz/cml-mcp",
   "source_url": "https://github.com/xorrkaz/cml-mcp",
-  "install": "npx -y cml-mcp"
+  "install": "# git clone --depth 1 https://github.com/xorrkaz/cml-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "STARLOG is a documentation workflow MCP server for Claude Code that manages project rules, debug diaries with GitHub issue integration, and session tracking for context continuity.",
   "source_repo": "sancovp/starlog-mcp",
   "source_url": "https://github.com/sancovp/starlog-mcp",
-  "install": "npx -y starlog-mcp"
+  "install": "# git clone --depth 1 https://github.com/sancovp/starlog-mcp\n# See source for mcpServers config block"
 }

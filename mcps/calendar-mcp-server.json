@@ -3,5 +3,5 @@
   "description": "Enables MCP clients to manage Google Calendar events, including CRUD operations, recurring events, free/busy queries, and push notifications via webhooks.",
   "source_repo": "YDrogen/calendar-mcp",
   "source_url": "https://github.com/YDrogen/calendar-mcp",
-  "install": "npx -y calendar-mcp"
+  "install": "# git clone --depth 1 https://github.com/YDrogen/calendar-mcp\n# See source for mcpServers config block"
 }

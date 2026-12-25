@@ -3,5 +3,5 @@
   "description": "Connects AI assistants to the ADAS platform, enabling them to build, validate, and deploy multi-agent systems through natural language commands without manual configuration.",
   "source_repo": "ariekogan/ateam-mcp",
   "source_url": "https://github.com/ariekogan/ateam-mcp",
-  "install": "npx -y ateam-mcp"
+  "install": "# git clone --depth 1 https://github.com/ariekogan/ateam-mcp\n# See source for mcpServers config block"
 }

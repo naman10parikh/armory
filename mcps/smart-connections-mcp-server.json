@@ -3,5 +3,5 @@
   "description": "Provides semantic search and knowledge graph capabilities for Obsidian vaults using Smart Connections embeddings.",
   "source_repo": "bookbran/smart-connections-mcp",
   "source_url": "https://github.com/bookbran/smart-connections-mcp",
-  "install": "npx -y smart-connections-mcp"
+  "install": "# git clone --depth 1 https://github.com/bookbran/smart-connections-mcp\n# See source for mcpServers config block"
 }

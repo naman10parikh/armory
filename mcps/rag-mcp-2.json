@@ -3,5 +3,5 @@
   "description": "A local hybrid-search MCP server that enables coding agents to query files and folders using natural language, returning relevant code chunks with exact source paths. Everything runs on-device with no API keys or network calls.",
   "source_repo": "MasihMoafi/rag-mcp",
   "source_url": "https://github.com/MasihMoafi/rag-mcp",
-  "install": "npx -y rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/MasihMoafi/rag-mcp\n# See source for mcpServers config block"
 }

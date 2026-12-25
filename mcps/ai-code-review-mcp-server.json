@@ -3,5 +3,5 @@
   "description": "A code review tool server based on Model Context Protocol (MCP) providing multi-dimensional code review and scoring.",
   "source_repo": "hakityc/ai-codereview-mcp",
   "source_url": "https://github.com/hakityc/ai-codereview-mcp",
-  "install": "npx -y ai-codereview-mcp"
+  "install": "# git clone --depth 1 https://github.com/hakityc/ai-codereview-mcp\n# See source for mcpServers config block"
 }

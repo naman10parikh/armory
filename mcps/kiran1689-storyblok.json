@@ -3,5 +3,5 @@
   "description": "Enables your AI assistants to directly access and manage your Storyblok spaces, stories, components, assets, workflows, and more.",
   "source_repo": "kiran1689/storyblok-mcp-server",
   "source_url": "https://github.com/kiran1689/storyblok-mcp-server",
-  "install": "npx -y storyblok-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kiran1689/storyblok-mcp-server\n# See source for mcpServers config block"
 }

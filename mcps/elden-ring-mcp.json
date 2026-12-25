@@ -3,5 +3,5 @@
   "description": "MCP server exposing Elden Ring game data (weapons, spells, talismans, armour) with optional corpus ingestion for lore, tier rankings, and community notes.",
   "source_repo": "ianbaistowdavies-spec/elden-ring-mcp",
   "source_url": "https://github.com/ianbaistowdavies-spec/elden-ring-mcp",
-  "install": "npx -y elden-ring-mcp"
+  "install": "# git clone --depth 1 https://github.com/ianbaistowdavies-spec/elden-ring-mcp\n# See source for mcpServers config block"
 }

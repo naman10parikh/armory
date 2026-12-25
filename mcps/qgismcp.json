@@ -3,5 +3,5 @@
   "description": "QGISMCP connects QGIS to Claude AI through the Model Context Protocol (MCP), allowing Claude to directly interact with and control QGIS for project creation, layer loading, code execution, and more.",
   "source_repo": "fani-ko/qgis_mcp",
   "source_url": "https://github.com/fani-ko/qgis_mcp",
-  "install": "npx -y qgis_mcp"
+  "install": "# git clone --depth 1 https://github.com/fani-ko/qgis_mcp\n# See source for mcpServers config block"
 }

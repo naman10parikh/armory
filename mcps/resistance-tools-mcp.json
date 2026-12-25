@@ -3,5 +3,5 @@
   "description": "MCP server for managing TON blockchain sites, deployments, DNS, and storage via the Resistance Tools platform.",
   "source_repo": "TONresistor/resistance-tools-mcp",
   "source_url": "https://github.com/TONresistor/resistance-tools-mcp",
-  "install": "npx -y resistance-tools-mcp"
+  "install": "# git clone --depth 1 https://github.com/TONresistor/resistance-tools-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables testing real-time MCP notifications that appear as VS Code popups, demonstrating standalone log messages.",
   "source_repo": "arafatkatze/test-mcp",
   "source_url": "https://github.com/arafatkatze/test-mcp",
-  "install": "npx -y test-mcp"
+  "install": "# git clone --depth 1 https://github.com/arafatkatze/test-mcp\n# See source for mcpServers config block"
 }

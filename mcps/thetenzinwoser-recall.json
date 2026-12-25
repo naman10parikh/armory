@@ -3,5 +3,5 @@
   "description": "Local semantic search across markdown documents and Granola meeting transcripts.",
   "source_repo": "thetenzinwoser/recall-mcp",
   "source_url": "https://github.com/thetenzinwoser/recall-mcp",
-  "install": "npx -y recall-mcp"
+  "install": "# git clone --depth 1 https://github.com/thetenzinwoser/recall-mcp\n# See source for mcpServers config block"
 }

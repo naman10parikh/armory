@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-25T07:38:38.769Z",
+  "generated_at": "2026-12-25T09:56:11.533Z",
   "counts": {
-    "total": 62645,
+    "total": 62653,
     "by_type": {
-      "mcps": 58432,
-      "skills": 1166,
+      "mcps": 58435,
+      "skills": 1170,
       "hooks": 134,
       "subagents": 728,
       "identity": 37,
       "memory": 53,
       "claudemd-rules": 461,
-      "clis-tools": 734,
+      "clis-tools": 735,
       "evals": 91,
       "observability": 37,
       "infrastructure": 53,
@@ -14837,16 +14837,12 @@
     {
       "name": "anthropics-financial-services",
       "type": "clis-tools",
-      "description": "Claude for Financial Services: cited by 1 practitioner note in the Sentinel brain.",
+      "description": "Anthropic's Claude Code plugins for banking, private equity and fund work.",
       "source_repo": "anthropics/financial-services",
       "source_url": "https://github.com/anthropics/financial-services",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "opencode"
+        "claude"
       ],
       "maturity": "experimental",
       "stars": 42227,
@@ -14865,16 +14861,12 @@
     {
       "name": "anthropics-knowledge-work-plugins",
       "type": "clis-tools",
-      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "description": "Use when an agent does office work such as sales, marketing, customer support, finance or legal tasks.",
       "source_repo": "anthropics/knowledge-work-plugins",
       "source_url": "https://github.com/anthropics/knowledge-work-plugins",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "opencode"
+        "claude"
       ],
       "maturity": "experimental",
       "stars": 38599,
@@ -14886,7 +14878,10 @@
       "related": [],
       "tags": [
         "sentinel-feed",
-        "clis-tools"
+        "clis-tools",
+        "plugin",
+        "sales",
+        "marketing"
       ],
       "path": "components/clis-tools/anthropics-knowledge-work-plugins.md"
     },
@@ -18917,7 +18912,7 @@
       "description": "Autonomous experiment loop extension for pi",
       "source_repo": "davebcn87/pi-autoresearch",
       "source_url": "https://github.com/davebcn87/pi-autoresearch",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -19777,7 +19772,7 @@
       "description": "Replay your coding agent sessions as a map and a timeline",
       "source_repo": "Entelligence-AI/agentplay",
       "source_url": "https://github.com/Entelligence-AI/agentplay",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -19973,7 +19968,7 @@
       "description": "Open source alternative to Semrush and Ahrefs",
       "source_repo": "every-app/open-seo",
       "source_url": "https://github.com/every-app/open-seo",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -20793,10 +20788,10 @@
     {
       "name": "github-spec-kit",
       "type": "clis-tools",
-      "description": "💫 Toolkit to help you get started with SDD or any other process!",
+      "description": "GitHub's toolkit for spec-driven development: spec, plan and tasks before code.",
       "source_repo": "github/spec-kit",
       "source_url": "https://github.com/github/spec-kit",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -20880,7 +20875,7 @@
       "description": "Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.",
       "source_repo": "goodnight000/api-anything",
       "source_url": "https://github.com/goodnight000/api-anything",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -21128,15 +21123,12 @@
     {
       "name": "google-research-harness2",
       "type": "clis-tools",
-      "description": "Harness2: cited by 1 practitioner note in the Sentinel brain.",
+      "description": "Research code that refines an agent's harness for each task while the model weights stay fixed.",
       "source_repo": "google-research/harness2",
       "source_url": "https://github.com/google-research/harness2",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
-        "claude",
         "codex",
-        "cursor",
-        "gemini",
         "opencode"
       ],
       "maturity": "experimental",
@@ -21375,6 +21367,35 @@
         "clis-tools"
       ],
       "path": "components/clis-tools/guardrails-ai-guardrails.md"
+    },
+    {
+      "name": "gwscli",
+      "type": "clis-tools",
+      "description": "Use when an agent needs Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat or Contacts from the terminal through Google's supported Workspace CLI.",
+      "source_repo": "",
+      "source_url": "https://developers.google.com/workspace/guides/workspace-cli",
+      "license": "unknown",
+      "cli_compat": [
+        "claude",
+        "codex"
+      ],
+      "maturity": "stable",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [
+        "gws-shared"
+      ],
+      "tags": [
+        "google-workspace",
+        "gmail",
+        "google-drive",
+        "cli"
+      ],
+      "path": "components/clis-tools/gwscli.md"
     },
     {
       "name": "h4ckf0r0day-obscura",
@@ -21632,7 +21653,7 @@
       "description": "Benchmarking Intelligence Efficiency of LM Inference",
       "source_repo": "HazyResearch/intelligence-per-watt",
       "source_url": "https://github.com/HazyResearch/intelligence-per-watt",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -21828,7 +21849,7 @@
       "description": "Write HTML. Render video. Built for agents.",
       "source_repo": "heygen-com/hyperframes",
       "source_url": "https://github.com/heygen-com/hyperframes",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -22779,7 +22800,7 @@
       "description": "The open-source AI voice studio. Clone, dictate, create.",
       "source_repo": "jamiepine/voicebox",
       "source_url": "https://github.com/jamiepine/voicebox",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -24171,34 +24192,6 @@
       "path": "components/clis-tools/lightning-ai-litgpt.md"
     },
     {
-      "name": "lightpanda-io-browser",
-      "type": "clis-tools",
-      "description": "Lightpanda: the headless browser designed for AI and automation",
-      "source_repo": "lightpanda-io/browser",
-      "source_url": "https://github.com/lightpanda-io/browser",
-      "license": "unknown",
-      "cli_compat": [
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "opencode"
-      ],
-      "maturity": "experimental",
-      "stars": 43839,
-      "eval_score": null,
-      "mentions": 2,
-      "forks": 2252,
-      "pushed_at": "2026-12-25T00:52:03Z",
-      "verified_at": "2026-12-25",
-      "related": [],
-      "tags": [
-        "sentinel-feed",
-        "clis-tools"
-      ],
-      "path": "components/clis-tools/lightpanda-io-browser.md"
-    },
-    {
       "name": "lightricks-ltx-2",
       "type": "clis-tools",
       "description": "Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.",
@@ -25089,10 +25082,10 @@
     {
       "name": "microsoft-cuawright",
       "type": "clis-tools",
-      "description": "A simple SWE style browser+desktop agent framework that achieves SOTA results on long horizon web tasks.",
+      "description": "Turn a repeated browser task into a Playwright script. Formerly Webwright.",
       "source_repo": "microsoft/CUAWright",
       "source_url": "https://github.com/microsoft/CUAWright",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -25106,7 +25099,7 @@
       "mentions": 1,
       "forks": 391,
       "pushed_at": "2026-10-27T03:03:47Z",
-      "verified_at": "2026-10-10",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "sentinel-feed",
@@ -26324,7 +26317,7 @@
       "description": "NVIDIA Cluster Readiness Engine",
       "source_repo": "NVIDIA/cluster-readiness-engine",
       "source_url": "https://github.com/NVIDIA/cluster-readiness-engine",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -26464,14 +26457,8 @@
       "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
       "source_repo": "NVIDIA/NOCA",
       "source_url": "https://github.com/NVIDIA/NOCA",
-      "license": "unknown",
-      "cli_compat": [
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "opencode"
-      ],
+      "license": "Apache-2.0",
+      "cli_compat": [],
       "maturity": "experimental",
       "stars": 12589,
       "eval_score": null,
@@ -26823,16 +26810,12 @@
     {
       "name": "openai-codex-plugin-cc",
       "type": "clis-tools",
-      "description": "Use Codex from Claude Code to review code or delegate tasks.",
+      "description": "Use when you want Codex to review Claude Code's work, or to hand Codex a task, without leaving Claude Code.",
       "source_repo": "openai/codex-plugin-cc",
       "source_url": "https://github.com/openai/codex-plugin-cc",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "opencode"
+        "claude"
       ],
       "maturity": "experimental",
       "stars": 36166,
@@ -26844,7 +26827,9 @@
       "related": [],
       "tags": [
         "sentinel-feed",
-        "clis-tools"
+        "clis-tools",
+        "plugin",
+        "code-review"
       ],
       "path": "components/clis-tools/openai-codex-plugin-cc.md"
     },
@@ -27349,6 +27334,37 @@
         "clis-tools"
       ],
       "path": "components/clis-tools/openpipe-openpipe.md"
+    },
+    {
+      "name": "openscreen",
+      "type": "clis-tools",
+      "description": "Use when an agent or a person needs to record a product demo or walkthrough, add zooms, and export the video.",
+      "source_repo": "getopenscreen/openscreen",
+      "source_url": "https://github.com/getopenscreen/openscreen",
+      "license": "MIT",
+      "cli_compat": [
+        "claude",
+        "codex",
+        "cursor"
+      ],
+      "maturity": "beta",
+      "stars": 10000,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [
+        "playwright-cli"
+      ],
+      "tags": [
+        "screen-recording",
+        "demo",
+        "video",
+        "mcp",
+        "skill"
+      ],
+      "path": "components/clis-tools/openscreen.md"
     },
     {
       "name": "opentelemetry",
@@ -28518,7 +28534,7 @@
       "description": "Autonomous Hacking Agent for Red Team",
       "source_repo": "PurpleAILAB/Decepticon",
       "source_url": "https://github.com/PurpleAILAB/Decepticon",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -28533,7 +28549,9 @@
       "forks": 4038,
       "pushed_at": "2026-12-25T06:59:25Z",
       "verified_at": "2026-12-25",
-      "related": [],
+      "related": [
+        "usestrix-strix"
+      ],
       "tags": [
         "sentinel-feed",
         "clis-tools"
@@ -29134,7 +29152,7 @@
       "description": "🎥 Make videos programmatically with React",
       "source_repo": "remotion-dev/remotion",
       "source_url": "https://github.com/remotion-dev/remotion",
-      "license": "unknown",
+      "license": "custom",
       "cli_compat": [
         "claude",
         "codex",
@@ -29516,7 +29534,7 @@
       "description": "Official Runpod plugin for AI coding agents. Skills plus the hosted Runpod MCP server for managing pods, serverless endpoints, templates and volumes. Works with Claude Code, Codex and Gemini CLI.",
       "source_repo": "runpod/runpod-plugins-official",
       "source_url": "https://github.com/runpod/runpod-plugins-official",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -30190,7 +30208,7 @@
       "description": "The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.",
       "source_repo": "skypilot-org/skypilot",
       "source_url": "https://github.com/skypilot-org/skypilot",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -30358,7 +30376,7 @@
       "description": "Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and VPS.",
       "source_repo": "stablyai/orca",
       "source_url": "https://github.com/stablyai/orca",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -30736,7 +30754,7 @@
     {
       "name": "superdesigndev-treg",
       "type": "clis-tools",
-      "description": "OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn",
+      "description": "Use when an agent needs paid data tools on one account, billed per call.",
       "source_repo": "superdesigndev/treg",
       "source_url": "https://github.com/superdesigndev/treg",
       "license": "unknown",
@@ -31781,15 +31799,13 @@
     {
       "name": "uditgoenka-autoresearch",
       "type": "clis-tools",
-      "description": "Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat forever.",
+      "description": "Claude Autoresearch Skill — Autonomous goal-directed iteration for Claude Code. Inspired by Karpathy's autoresearch. Modify → Verify → Keep/Discard → Repeat (25 rounds by default).",
       "source_repo": "uditgoenka/autoresearch",
       "source_url": "https://github.com/uditgoenka/autoresearch",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
-        "cursor",
-        "gemini",
         "opencode"
       ],
       "maturity": "experimental",
@@ -32091,7 +32107,7 @@
       "description": "Browser automation CLI for AI agents",
       "source_repo": "vercel-labs/agent-browser",
       "source_url": "https://github.com/vercel-labs/agent-browser",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -32105,7 +32121,7 @@
       "mentions": 6,
       "forks": 3906,
       "pushed_at": "2026-12-22T04:42:00Z",
-      "verified_at": "2026-09-02",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "sentinel-feed"
@@ -32202,14 +32218,8 @@
       "description": "The Generative UI framework",
       "source_repo": "vercel-labs/json-render",
       "source_url": "https://github.com/vercel-labs/json-render",
-      "license": "unknown",
-      "cli_compat": [
-        "claude",
-        "codex",
-        "cursor",
-        "gemini",
-        "opencode"
-      ],
+      "license": "Apache-2.0",
+      "cli_compat": [],
       "maturity": "experimental",
       "stars": 20210,
       "eval_score": null,
@@ -37594,12 +37604,15 @@
     {
       "name": "plannotator",
       "type": "hooks",
-      "description": "Interactive plan review UI that intercepts ExitPlanMode via hooks, letting users visually annotate plans with comments, deletions, and replacements before approving or denying with detailed feedback.",
+      "description": "Local review screen for coding agents. A hook opens each plan for you to annotate, then approve or deny. It also reviews diffs and pull requests, and its Inbox collects agent questions.",
       "source_repo": "backnotprop/plannotator",
       "source_url": "https://github.com/backnotprop/plannotator",
       "license": "Apache-2.0",
       "cli_compat": [
-        "claude"
+        "claude",
+        "codex",
+        "opencode",
+        "gemini"
       ],
       "maturity": "beta",
       "stars": 17777,
@@ -37607,7 +37620,7 @@
       "mentions": 1,
       "forks": 1336,
       "pushed_at": "2026-12-25T07:33:14Z",
-      "verified_at": "2026-05-26",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "hook"
@@ -40928,7 +40941,7 @@
       "mentions": 3,
       "forks": 1892,
       "pushed_at": "2026-12-23T21:04:38Z",
-      "verified_at": "2026-05-26",
+      "verified_at": "2026-12-25",
       "related": [
         "e2b-sandbox",
         "firecrawl-mcp",
@@ -41145,7 +41158,7 @@
     {
       "name": "daytona",
       "type": "infrastructure",
-      "description": "Secure and elastic sandboxes for running AI-generated code. The public repository stopped updating in June 2026, when development moved to a private codebase.",
+      "description": "Secure and elastic sandboxes for running AI-generated code. The public repository was archived on 3 October 2026 and gets no fixes; development moved to a private codebase in June 2026.",
       "source_repo": "daytonaio/daytona",
       "source_url": "https://github.com/daytonaio/daytona",
       "license": "AGPL-3.0",
@@ -41162,7 +41175,7 @@
       "mentions": 9,
       "forks": 5655,
       "pushed_at": "2026-07-24T07:12:07Z",
-      "verified_at": "2026-05-27",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "infrastructure",
@@ -41483,9 +41496,9 @@
     {
       "name": "lightpanda",
       "type": "infrastructure",
-      "description": "Ultra-fast headless browser written in Zig specifically for AI and automation workloads. It runs JavaScript natively, uses 9x less memory than Chrome headless, and targets sub-100ms page execution.",
-      "source_repo": "lightpanda-io/lightpanda",
-      "source_url": "https://github.com/lightpanda-io/lightpanda",
+      "description": "Ultra-fast headless browser written in Zig for AI and automation workloads. It runs JavaScript natively. Its README reports 16x less memory and 9x faster runs than headless Chrome.",
+      "source_repo": "lightpanda-io/browser",
+      "source_url": "https://github.com/lightpanda-io/browser",
       "license": "AGPL-3.0",
       "cli_compat": [
         "claude",
@@ -41495,12 +41508,12 @@
         "gemini"
       ],
       "maturity": "beta",
-      "stars": null,
+      "stars": 43839,
       "eval_score": null,
-      "mentions": null,
-      "forks": null,
+      "mentions": 2,
+      "forks": 2252,
       "pushed_at": "",
-      "verified_at": "2026-05-28",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "browser",
@@ -41511,7 +41524,7 @@
     {
       "name": "mcp-tunnels-cloudflared",
       "type": "infrastructure",
-      "description": "Use to let a hosted agent reach a private-data MCP server behind your firewall (an outbound tunnel plus a proxy, with per-server OAuth) so internal tools are usable without exposing them to the public internet.",
+      "description": "Use to let a hosted agent reach a private-data MCP server behind your firewall (an outbound tunnel plus a proxy, with per-server OAuth) so internal tools are usable without exposing them to the public internet. Also shares a local app with named people.",
       "source_repo": "cloudflare/cloudflared",
       "source_url": "https://github.com/cloudflare/cloudflared",
       "license": "Apache-2.0",
@@ -274278,7 +274291,7 @@
       "description": "Integrates with Chroma vector database to enable collection management, document operations, and vector search capabilities for knowledge bases and context-aware conversations.",
       "source_repo": "chroma-core/chroma-mcp",
       "source_url": "https://github.com/chroma-core/chroma-mcp",
-      "license": "unknown",
+      "license": "Apache-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -274292,7 +274305,7 @@
       "mentions": null,
       "forks": 127,
       "pushed_at": "2025-09-17T20:20:13Z",
-      "verified_at": "2026-05-26",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "mcp",
@@ -536708,6 +536721,36 @@
       "path": "components/mcps/fradser-mcp-server-apple-reminders.md"
     },
     {
+      "name": "frame-io",
+      "type": "mcps",
+      "description": "Official hosted Frame.io server. Search and manage video assets, versions and shares, and read or write review comments.",
+      "source_repo": "",
+      "source_url": "https://developer.frame.io/platform/docs/mcp/frame-io-mcp",
+      "license": "unknown",
+      "cli_compat": [
+        "claude"
+      ],
+      "maturity": "beta",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [
+        "frame-io-mcp",
+        "frame-io-agent"
+      ],
+      "tags": [
+        "mcp",
+        "video",
+        "review",
+        "official",
+        "remote"
+      ],
+      "path": "components/mcps/frame-io.md"
+    },
+    {
       "name": "frame-io-agent",
       "type": "mcps",
       "description": "Enables coding agents to read and write to Frame.io (projects, assets, reviews, comments, and more) with confirmation-gated mutations.",
@@ -536986,6 +537029,35 @@
         "mcp"
       ],
       "path": "components/mcps/framegrab-mcp-server.md"
+    },
+    {
+      "name": "framejam",
+      "type": "mcps",
+      "description": "Local review page for agent-made video. Click a frame, say what to change, and your coding agent gets the note over MCP.",
+      "source_repo": "moritzkremb/framejam",
+      "source_url": "https://github.com/moritzkremb/framejam",
+      "license": "MIT",
+      "cli_compat": [
+        "claude",
+        "cursor",
+        "codex"
+      ],
+      "maturity": "experimental",
+      "stars": 92,
+      "eval_score": null,
+      "mentions": null,
+      "forks": 11,
+      "pushed_at": "2026-12-14T08:08:41Z",
+      "verified_at": "2026-12-25",
+      "related": [
+        "frame-io"
+      ],
+      "tags": [
+        "mcp",
+        "video",
+        "review"
+      ],
+      "path": "components/mcps/framejam.md"
     },
     {
       "name": "framer-mcp",
@@ -1030662,7 +1030734,7 @@
       "description": "Reduces context consumption by 98% through sandboxed code execution and SQLite-based session continuity with FTS5 search.",
       "source_repo": "mksglu/context-mode",
       "source_url": "https://github.com/mksglu/context-mode",
-      "license": "unknown",
+      "license": "Elastic-2.0",
       "cli_compat": [
         "claude",
         "codex",
@@ -1137686,6 +1137758,39 @@
       "path": "components/mcps/openroute-mcp.md"
     },
     {
+      "name": "openrouter",
+      "type": "mcps",
+      "description": "OpenRouter's own hosted server. Use when an agent must compare models by live price, latency, data policy and benchmark score, or send a test call.",
+      "source_repo": "",
+      "source_url": "https://openrouter.ai/docs/mcp-server",
+      "license": "unknown",
+      "cli_compat": [
+        "claude",
+        "codex",
+        "cursor",
+        "opencode"
+      ],
+      "maturity": "stable",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [
+        "openrouter-mcp",
+        "openrouter-model-selector-mcp"
+      ],
+      "tags": [
+        "openrouter",
+        "model-selection",
+        "pricing",
+        "benchmarks",
+        "remote"
+      ],
+      "path": "components/mcps/openrouter.md"
+    },
+    {
       "name": "openrouter-admin-mcp",
       "type": "mcps",
       "description": "MCP server for OpenRouter's management API, enabling programmatic control of credits, inference keys, guardrails, and usage analytics from MCP-compatible clients.",
@@ -1162665,7 +1162770,7 @@
     {
       "name": "parallel-web-search",
       "type": "mcps",
-      "description": "Highest accuracy web search for AIs",
+      "description": "Hosted web search and page fetch for agents",
       "source_repo": [],
       "source_url": "https://parallel.ai",
       "license": "unknown",
@@ -1162682,7 +1162787,7 @@
       "mentions": null,
       "forks": null,
       "pushed_at": "",
-      "verified_at": "2026-05-27",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "smithery",
@@ -1681170,10 +1681275,10 @@
     {
       "name": "addyosmani-agent-skills",
       "type": "skills",
-      "description": "Production-grade engineering skills for AI coding agents.",
+      "description": "Use when a coding agent skips steps or calls work done without proof.",
       "source_repo": "addyosmani/agent-skills",
       "source_url": "https://github.com/addyosmani/agent-skills",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -1682773,6 +1682878,35 @@
         "skills"
       ],
       "path": "components/skills/audiocraft-audio-generation.md"
+    },
+    {
+      "name": "autobrowse",
+      "type": "skills",
+      "description": "Use when an agent will repeat the same web task on the same site and you want the working path saved as a skill. Not for one-off tasks or bulk extraction.",
+      "source_repo": "browserbase/skills",
+      "source_url": "https://github.com/browserbase/skills/tree/main/skills/autobrowse",
+      "license": "MIT",
+      "cli_compat": [
+        "claude"
+      ],
+      "maturity": "beta",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [
+        "browser-automation"
+      ],
+      "tags": [
+        "browser",
+        "automation",
+        "web",
+        "self-improving",
+        "skills"
+      ],
+      "path": "components/skills/autobrowse.md"
     },
     {
       "name": "autogpt-agents",
@@ -1684482,6 +1684616,34 @@
       "path": "components/skills/cc-skill-strategic-compact.md"
     },
     {
+      "name": "ce-proof",
+      "type": "skills",
+      "description": "Use when a person needs to comment on or suggest edits to a markdown draft an agent wrote, and the agent must read those marks back and resolve them.",
+      "source_repo": "EveryInc/compound-engineering-plugin",
+      "source_url": "https://github.com/EveryInc/compound-engineering-plugin/blob/main/skills/ce-proof/SKILL.md",
+      "license": "MIT",
+      "cli_compat": [
+        "claude"
+      ],
+      "maturity": "beta",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [
+        "compound-engineering-plugin"
+      ],
+      "tags": [
+        "markdown",
+        "review",
+        "comments",
+        "collaboration"
+      ],
+      "path": "components/skills/ce-proof.md"
+    },
+    {
       "name": "cellxgene-census",
       "type": "skills",
       "description": "Query CZ CELLxGENE Census (61M+ cells). Filter by cell type/tissue/disease, retrieve expression data, integrate with scanpy/PyTorch, for population-scale single-cell analysis.",
@@ -1685387,15 +1685549,13 @@
     {
       "name": "cloudflare-security-audit-skill",
       "type": "skills",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "description": "Use when you want a full security audit of code you own, with each finding checked by an agent that did not find it.",
       "source_repo": "cloudflare/security-audit-skill",
       "source_url": "https://github.com/cloudflare/security-audit-skill",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
-        "cursor",
-        "gemini",
         "opencode"
       ],
       "maturity": "experimental",
@@ -1685408,7 +1685568,9 @@
       "related": [],
       "tags": [
         "sentinel-feed",
-        "skills"
+        "skills",
+        "security",
+        "audit"
       ],
       "path": "components/skills/cloudflare-security-audit-skill.md"
     },
@@ -1685459,6 +1685621,33 @@
         "skills"
       ],
       "path": "components/skills/cocoindex.md"
+    },
+    {
+      "name": "code-modernization",
+      "type": "skills",
+      "description": "Use when you rewrite or upgrade legacy code and need proof that the new code behaves like the old code.",
+      "source_repo": "anthropics/claude-plugins-official",
+      "source_url": "https://github.com/anthropics/claude-plugins-official/tree/main/plugins/code-modernization",
+      "license": "Apache-2.0",
+      "cli_compat": [
+        "claude"
+      ],
+      "maturity": "beta",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [],
+      "tags": [
+        "plugin",
+        "legacy-code",
+        "migration",
+        "testing",
+        "verification"
+      ],
+      "path": "components/skills/code-modernization.md"
     },
     {
       "name": "code-review-2",
@@ -1687025,6 +1687214,36 @@
         "skills"
       ],
       "path": "components/skills/cto-advisor.md"
+    },
+    {
+      "name": "cursor-pstack",
+      "type": "skills",
+      "description": "Use when an agent must follow a set engineering playbook and prove its work on the running app before it says done.",
+      "source_repo": "cursor/plugins",
+      "source_url": "https://github.com/cursor/plugins/tree/main/pstack",
+      "license": "MIT",
+      "cli_compat": [
+        "claude",
+        "cursor"
+      ],
+      "maturity": "experimental",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-25",
+      "related": [
+        "backnotprop-pstack",
+        "mattpocock-skills"
+      ],
+      "tags": [
+        "skills",
+        "verification",
+        "testing",
+        "playbooks"
+      ],
+      "path": "components/skills/cursor-pstack.md"
     },
     {
       "name": "customer-billing-ops",
@@ -1696194,7 +1696413,7 @@
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "source_repo": "MengTo/Skills",
       "source_url": "https://github.com/MengTo/Skills",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -1696988,7 +1697207,7 @@
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
       "source_repo": "mvanhorn/last30days-skill",
       "source_url": "https://github.com/mvanhorn/last30days-skill",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",
@@ -1702776,9 +1702995,9 @@
       "name": "remotion-best-practices",
       "type": "skills",
       "description": "Best practices for Remotion - Video creation in React",
-      "source_repo": "davila7/claude-code-templates",
-      "source_url": "https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/skills/creative-design/remotion-best-practices/SKILL.md",
-      "license": "MIT",
+      "source_repo": "remotion-dev/skills",
+      "source_url": "https://github.com/remotion-dev/skills/tree/main/skills/remotion-best-practices",
+      "license": "unknown",
       "cli_compat": [
         "claude"
       ],
@@ -1702788,7 +1703007,7 @@
       "mentions": null,
       "forks": null,
       "pushed_at": "",
-      "verified_at": "2026-05-27",
+      "verified_at": "2026-12-25",
       "related": [],
       "tags": [
         "remotion-best-practices",
@@ -1706628,7 +1706847,7 @@
       "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
       "source_repo": "sybil-solutions/inference-optimisation-skill",
       "source_url": "https://github.com/sybil-solutions/inference-optimisation-skill",
-      "license": "unknown",
+      "license": "MIT",
       "cli_compat": [
         "claude",
         "codex",

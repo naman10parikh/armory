@@ -3,5 +3,5 @@
   "description": "An MCP server and CLI tool that allow LLMs to interact with CERN ROOT files.",
   "source_repo": "MohamedElashri/root-mcp",
   "source_url": "https://github.com/MohamedElashri/root-mcp",
-  "install": "npx -y root-mcp"
+  "install": "# git clone --depth 1 https://github.com/MohamedElashri/root-mcp\n# See source for mcpServers config block"
 }

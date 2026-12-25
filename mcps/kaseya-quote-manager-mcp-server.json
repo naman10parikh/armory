@@ -3,5 +3,5 @@
   "description": "Read-only MCP server providing AI assistants with access to Kaseya Quote Manager entities including quotes, sales orders, procurement, catalog, and CRM data via 39 tools.",
   "source_repo": "wyre-technology/kaseya-quote-manager-mcp",
   "source_url": "https://github.com/wyre-technology/kaseya-quote-manager-mcp",
-  "install": "npx -y kaseya-quote-manager-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/kaseya-quote-manager-mcp\n# See source for mcpServers config block"
 }

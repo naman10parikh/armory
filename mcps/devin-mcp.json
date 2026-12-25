@@ -3,5 +3,5 @@
   "description": "MCP server for creating, monitoring, and managing Devin AI sessions.",
   "source_repo": "desertaxle/devin-mcp",
   "source_url": "https://github.com/desertaxle/devin-mcp",
-  "install": "npx -y devin-mcp"
+  "install": "# git clone --depth 1 https://github.com/desertaxle/devin-mcp\n# See source for mcpServers config block"
 }

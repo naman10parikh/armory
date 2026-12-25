@@ -3,5 +3,5 @@
   "description": "Fetches conversations from PostgreSQL and renders them as beautifully formatted, human-readable terminal output.",
   "source_repo": "rreinold/convo-history-mcp",
   "source_url": "https://github.com/rreinold/convo-history-mcp",
-  "install": "npx -y convo-history-mcp"
+  "install": "# git clone --depth 1 https://github.com/rreinold/convo-history-mcp\n# See source for mcpServers config block"
 }

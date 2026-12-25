@@ -3,5 +3,5 @@
   "description": "Enables searching and retrieving course details, schedules, prerequisites, and instructor information from the CMU course catalog via the ScottyLabs API.",
   "source_repo": "shivendoo123/scottylabs_MCP",
   "source_url": "https://github.com/shivendoo123/scottylabs_MCP",
-  "install": "npx -y scottylabs_MCP"
+  "install": "# git clone --depth 1 https://github.com/shivendoo123/scottylabs_MCP\n# See source for mcpServers config block"
 }

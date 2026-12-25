@@ -3,5 +3,5 @@
   "description": "Generates valid, accessible Adaptive Cards for Teams, Outlook, and Copilot.",
   "source_repo": "vikrantsingh01/adaptive-cards-mcp",
   "source_url": "https://github.com/vikrantsingh01/adaptive-cards-mcp",
-  "install": "npx -y adaptive-cards-mcp"
+  "install": "# git clone --depth 1 https://github.com/vikrantsingh01/adaptive-cards-mcp\n# See source for mcpServers config block"
 }

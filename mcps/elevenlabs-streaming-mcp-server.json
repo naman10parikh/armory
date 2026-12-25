@@ -3,5 +3,5 @@
   "description": "Enables streaming text-to-speech generation using ElevenLabs with real-time audio playback and voice listing.",
   "source_repo": "CodingButter/elevenlabs-streaming-mcp-server",
   "source_url": "https://github.com/CodingButter/elevenlabs-streaming-mcp-server",
-  "install": "npx -y elevenlabs-streaming-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/CodingButter/elevenlabs-streaming-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server for interacting with the Nimiq blockchain.",
   "source_repo": "onmax/nimiq-mcp",
   "source_url": "https://github.com/onmax/nimiq-mcp",
-  "install": "npx -y nimiq-mcp"
+  "install": "# git clone --depth 1 https://github.com/onmax/nimiq-mcp\n# See source for mcpServers config block"
 }

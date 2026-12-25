@@ -3,5 +3,5 @@
   "description": "An AI-powered MCP server that converts guitar audio recordings into high-quality fingerstyle tablature.",
   "source_repo": "blooper20/fingerstyle-tab-mcp",
   "source_url": "https://github.com/blooper20/fingerstyle-tab-mcp",
-  "install": "npx -y fingerstyle-tab-mcp"
+  "install": "# git clone --depth 1 https://github.com/blooper20/fingerstyle-tab-mcp\n# See source for mcpServers config block"
 }

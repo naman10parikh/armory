@@ -3,5 +3,5 @@
   "description": "An MCP server enabling AI agents to drive a real browser through residential proxies with per-task geo (country/city) and sticky identity, all chosen at call time.",
   "source_repo": "aethynio/aethyn-browser-mcp",
   "source_url": "https://github.com/aethynio/aethyn-browser-mcp",
-  "install": "npx -y aethyn-browser-mcp"
+  "install": "# git clone --depth 1 https://github.com/aethynio/aethyn-browser-mcp\n# See source for mcpServers config block"
 }

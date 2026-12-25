@@ -3,5 +3,5 @@
   "description": "Provides geolocation, routing, and navigation tools including geocoding, place search, distance matrix, and turn-by-turn directions via NextBillion.ai APIs.",
   "source_repo": "nextbillion-ai/nbai-mcp",
   "source_url": "https://github.com/nextbillion-ai/nbai-mcp",
-  "install": "npx -y nbai-mcp"
+  "install": "# git clone --depth 1 https://github.com/nextbillion-ai/nbai-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server that integrates Apache Ranger authorization with RAG, enforcing Ranger policies to control access to knowledge bases before forwarding queries to RAG Studio.",
   "source_repo": "WarinChi/ranger-rag-mcp",
   "source_url": "https://github.com/WarinChi/ranger-rag-mcp",
-  "install": "npx -y ranger-rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/WarinChi/ranger-rag-mcp\n# See source for mcpServers config block"
 }

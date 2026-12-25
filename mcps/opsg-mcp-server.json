@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage transactions, initiate payments, and integrate with the OPSG/iPay88 payment gateway using local merchant credentials.",
   "source_repo": "fredericktvf/opsg-mcp-server",
   "source_url": "https://github.com/fredericktvf/opsg-mcp-server",
-  "install": "npx -y opsg-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/fredericktvf/opsg-mcp-server\n# See source for mcpServers config block"
 }

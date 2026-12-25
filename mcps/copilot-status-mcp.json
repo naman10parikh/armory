@@ -3,5 +3,5 @@
   "description": "MCP server to check GitHub Copilot quota, rate-limit status, and reset times from any MCP client.",
   "source_repo": "DrSmile444/copilot-status-mcp",
   "source_url": "https://github.com/DrSmile444/copilot-status-mcp",
-  "install": "npx -y copilot-status-mcp"
+  "install": "# git clone --depth 1 https://github.com/DrSmile444/copilot-status-mcp\n# See source for mcpServers config block"
 }

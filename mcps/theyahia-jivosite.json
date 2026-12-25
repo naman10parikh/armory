@@ -3,5 +3,5 @@
   "description": "Integrates with JivoSite customer communication platform for accessing chats, agents, and visitor data.",
   "source_repo": "theyahia/jivosite-mcp",
   "source_url": "https://github.com/theyahia/jivosite-mcp",
-  "install": "npx -y jivosite-mcp"
+  "install": "# git clone --depth 1 https://github.com/theyahia/jivosite-mcp\n# See source for mcpServers config block"
 }

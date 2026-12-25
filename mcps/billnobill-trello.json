@@ -3,5 +3,5 @@
   "description": "Manage Trello boards, lists, and cards through 20+ MCP tools.",
   "source_repo": "billnobill/trello-mcp-server",
   "source_url": "https://github.com/billnobill/trello-mcp-server",
-  "install": "npx -y trello-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/billnobill/trello-mcp-server\n# See source for mcpServers config block"
 }

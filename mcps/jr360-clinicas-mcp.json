@@ -3,5 +3,5 @@
   "description": "MCP server for demonstrating and selling clinic operational management systems with 6 local tools for generating demo data, classifying WhatsApp messages, calculating revenue loss, and answering objections.",
   "source_repo": "jimmyjrengifom-glitch/jr360-clinicas-mcp",
   "source_url": "https://github.com/jimmyjrengifom-glitch/jr360-clinicas-mcp",
-  "install": "npx -y jr360-clinicas-mcp"
+  "install": "# git clone --depth 1 https://github.com/jimmyjrengifom-glitch/jr360-clinicas-mcp\n# See source for mcpServers config block"
 }

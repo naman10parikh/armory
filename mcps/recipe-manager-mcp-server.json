@@ -3,5 +3,5 @@
   "description": "Enables managing recipes via a web UI and MCP tools, allowing retrieval and saving of recipe data through natural language.",
   "source_repo": "magico13/recipe-mcp",
   "source_url": "https://github.com/magico13/recipe-mcp",
-  "install": "npx -y recipe-mcp"
+  "install": "# git clone --depth 1 https://github.com/magico13/recipe-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides asset management capabilities for uploading, searching, transforming, and organizing media assets in Cloudinary.",
   "source_repo": "cloudinary/asset-management-mcp",
   "source_url": "https://github.com/cloudinary/asset-management-mcp",
-  "install": "npx -y asset-management-mcp"
+  "install": "# git clone --depth 1 https://github.com/cloudinary/asset-management-mcp\n# See source for mcpServers config block"
 }

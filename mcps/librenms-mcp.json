@@ -3,5 +3,5 @@
   "description": "LibreNMS MCP Server is a Python-based Model Context Protocol (MCP) server designed to provide advanced, programmable access to LibreNMS network monitoring data and management features, enabling querying devices, ports, alerts, inventory, and more.",
   "source_repo": "mhajder/librenms-mcp",
   "source_url": "https://github.com/mhajder/librenms-mcp",
-  "install": "npx -y librenms-mcp"
+  "install": "# git clone --depth 1 https://github.com/mhajder/librenms-mcp\n# See source for mcpServers config block"
 }

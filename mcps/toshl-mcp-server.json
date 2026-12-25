@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "hktari/toshl-mcp-server",
   "source_url": "https://mcp.so/server/toshl-mcp-server/hktari",
-  "install": "npx -y toshl-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/hktari/toshl-mcp-server\n# See source for mcpServers config block"
 }

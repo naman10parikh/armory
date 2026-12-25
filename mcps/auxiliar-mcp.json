@@ -3,5 +3,5 @@
   "description": "Eval-backed web-access tool discovery for AI agents.",
   "source_repo": "auxiliar-ai/auxiliar-mcp",
   "source_url": "https://github.com/auxiliar-ai/auxiliar-mcp",
-  "install": "npx -y auxiliar-mcp"
+  "install": "# git clone --depth 1 https://github.com/auxiliar-ai/auxiliar-mcp\n# See source for mcpServers config block"
 }

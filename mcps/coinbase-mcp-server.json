@@ -3,5 +3,5 @@
   "description": "Provides tools for interacting with the Coinbase Advanced Trading API, enabling autonomous crypto trading via a Claude skill.",
   "source_repo": "visusnet/coinbase-mcp-server",
   "source_url": "https://github.com/visusnet/coinbase-mcp-server",
-  "install": "npx -y coinbase-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/visusnet/coinbase-mcp-server\n# See source for mcpServers config block"
 }

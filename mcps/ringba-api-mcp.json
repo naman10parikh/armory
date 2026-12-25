@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to query Ringba call analytics, including running EHG insights reports and listing available metrics and dimensions.",
   "source_repo": "wahajnintyeight/ringba-api-mcp",
   "source_url": "https://github.com/wahajnintyeight/ringba-api-mcp",
-  "install": "npx -y ringba-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/wahajnintyeight/ringba-api-mcp\n# See source for mcpServers config block"
 }

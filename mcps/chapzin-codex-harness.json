@@ -3,5 +3,5 @@
   "description": "Creates a structured control plane for Codex CLI managing execution contracts, persistent project knowledge, verification records, and evaluation frameworks.",
   "source_repo": "chapzin/codex-harness-mcp",
   "source_url": "https://github.com/chapzin/codex-harness-mcp",
-  "install": "npx -y codex-harness-mcp"
+  "install": "# git clone --depth 1 https://github.com/chapzin/codex-harness-mcp\n# See source for mcpServers config block"
 }

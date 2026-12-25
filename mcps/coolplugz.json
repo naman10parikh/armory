@@ -3,5 +3,5 @@
   "description": "Enables autonomous Jira-to-PR workflows in Claude Code by fetching context from Jira, GitHub, Notion, and Slack, building structured prompts, and handling branch pushes, PR creation, CI polling, and task completion.",
   "source_repo": "adaOctopus/coreflows-mcp",
   "source_url": "https://github.com/adaOctopus/coreflows-mcp",
-  "install": "npx -y coreflows-mcp"
+  "install": "# git clone --depth 1 https://github.com/adaOctopus/coreflows-mcp\n# See source for mcpServers config block"
 }

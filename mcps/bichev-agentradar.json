@@ -3,5 +3,5 @@
   "description": "Trust scoring and scam detection for AI agents on Base blockchain.",
   "source_repo": "bichev/agentradar-mcp",
   "source_url": "https://github.com/bichev/agentradar-mcp",
-  "install": "npx -y agentradar-mcp"
+  "install": "# git clone --depth 1 https://github.com/bichev/agentradar-mcp\n# See source for mcpServers config block"
 }

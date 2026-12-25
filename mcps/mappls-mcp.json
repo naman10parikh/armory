@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform geocoding, routing, nearby search, and other location-based tasks for Indian addresses using the Mappls (MapMyIndia) platform.",
   "source_repo": "AmanMakesStuff/mappls-mcp",
   "source_url": "https://github.com/AmanMakesStuff/mappls-mcp",
-  "install": "npx -y mappls-mcp"
+  "install": "# git clone --depth 1 https://github.com/AmanMakesStuff/mappls-mcp\n# See source for mcpServers config block"
 }

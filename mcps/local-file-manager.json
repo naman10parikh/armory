@@ -3,5 +3,5 @@
   "description": "Enables AI clients to manage and manipulate text files in a secure local directory via the Model Context Protocol.",
   "source_repo": "emanuelmoraes/my-first-mcp-server",
   "source_url": "https://github.com/emanuelmoraes/my-first-mcp-server",
-  "install": "npx -y my-first-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/emanuelmoraes/my-first-mcp-server\n# See source for mcpServers config block"
 }

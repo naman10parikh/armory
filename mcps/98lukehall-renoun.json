@@ -3,5 +3,5 @@
   "description": "Structural risk telemetry for crypto markets, classifying regimes as bounded, active, or unstable with stability half-life predictions.",
   "source_repo": "98lukehall/renoun-mcp",
   "source_url": "https://github.com/98lukehall/renoun-mcp",
-  "install": "npx -y renoun-mcp"
+  "install": "# git clone --depth 1 https://github.com/98lukehall/renoun-mcp\n# See source for mcpServers config block"
 }

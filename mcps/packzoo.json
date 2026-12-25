@@ -3,5 +3,5 @@
   "description": "Compare parcel and letter delivery prices across 60+ carriers in 27 European countries.",
   "source_repo": "IAfanasov/packzoo-mcp",
   "source_url": "https://github.com/IAfanasov/packzoo-mcp",
-  "install": "npx -y packzoo-mcp"
+  "install": "# git clone --depth 1 https://github.com/IAfanasov/packzoo-mcp\n# See source for mcpServers config block"
 }

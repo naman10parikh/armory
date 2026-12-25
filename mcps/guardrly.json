@@ -3,5 +3,5 @@
   "description": "Non-invasive monitoring and audit layer that intercepts and logs AI agent tool calls.",
   "source_repo": "fishcoco-code/guardrly-mcp",
   "source_url": "https://github.com/fishcoco-code/guardrly-mcp",
-  "install": "npx -y guardrly-mcp"
+  "install": "# git clone --depth 1 https://github.com/fishcoco-code/guardrly-mcp\n# See source for mcpServers config block"
 }

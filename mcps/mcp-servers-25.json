@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "LuckyTiger66/MCP-Servers",
   "source_url": "https://mcp.so/server/MCP-Servers/LuckyTiger66",
-  "install": "# git clone --depth 1 https://mcp.so/server/MCP-Servers/LuckyTiger66\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/LuckyTiger66/MCP-Servers\n# See source for mcpServers config block"
 }

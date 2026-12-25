@@ -3,5 +3,5 @@
   "description": "Enables querying and invoking BlazeMeter's public API v4 explorer operations, including vault settings, session management, and static asset routes.",
   "source_repo": "aminamos/blazemeter-explorer-mcp",
   "source_url": "https://github.com/aminamos/blazemeter-explorer-mcp",
-  "install": "npx -y blazemeter-explorer-mcp"
+  "install": "# git clone --depth 1 https://github.com/aminamos/blazemeter-explorer-mcp\n# See source for mcpServers config block"
 }

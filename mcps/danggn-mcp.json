@@ -3,5 +3,5 @@
   "description": "Enables searching Daangn listings, viewing details, and summarizing market prices via the Model Context Protocol.",
   "source_repo": "iamkw0n/danggn-mcp",
   "source_url": "https://github.com/iamkw0n/danggn-mcp",
-  "install": "npx -y danggn-mcp"
+  "install": "# git clone --depth 1 https://github.com/iamkw0n/danggn-mcp\n# See source for mcpServers config block"
 }

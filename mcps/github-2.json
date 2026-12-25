@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "aitiwari/github",
   "source_url": "https://mcp.so/server/github/aitiwari",
-  "install": "# git clone --depth 1 https://mcp.so/server/github/aitiwari\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/aitiwari/github\n# See source for mcpServers config block"
 }

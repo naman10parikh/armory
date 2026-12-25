@@ -3,5 +3,5 @@
   "description": "Enables secure, read-only access to personal European bank accounts through Enable Banking and Cloudflare Workers, allowing MCP clients to list accounts, retrieve balances, search transactions, and summarize cash flow.",
   "source_repo": "cver-me/EU-Open-Banking-MCP",
   "source_url": "https://github.com/cver-me/EU-Open-Banking-MCP",
-  "install": "npx -y EU-Open-Banking-MCP"
+  "install": "# git clone --depth 1 https://github.com/cver-me/EU-Open-Banking-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to generate fake user profiles and companies using the Random Profiles API with automatic API key handling.",
   "source_repo": "gusdeboer/random-profiles-mcp",
   "source_url": "https://github.com/gusdeboer/random-profiles-mcp",
-  "install": "npx -y random-profiles-mcp"
+  "install": "# git clone --depth 1 https://github.com/gusdeboer/random-profiles-mcp\n# See source for mcpServers config block"
 }

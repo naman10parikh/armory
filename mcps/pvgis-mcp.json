@@ -3,5 +3,5 @@
   "description": "MCP server that estimates photovoltaic production using the European Commission's PVGIS API, deployed on Cloudflare Workers for serverless, free-tier operation.",
   "source_repo": "maxturazzini/pvgis-mcp",
   "source_url": "https://github.com/maxturazzini/pvgis-mcp",
-  "install": "npx -y pvgis-mcp"
+  "install": "# git clone --depth 1 https://github.com/maxturazzini/pvgis-mcp\n# See source for mcpServers config block"
 }

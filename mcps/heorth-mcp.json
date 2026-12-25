@@ -3,5 +3,5 @@
   "description": "Single MCP server that translates tool calls into requests against the Heorth and KithLedger REST APIs, exposing 50 household and relationship management tools while holding no credentials of its own.",
   "source_repo": "Wyrhta-Labs/heorth-mcp",
   "source_url": "https://github.com/Wyrhta-Labs/heorth-mcp",
-  "install": "npx -y heorth-mcp"
+  "install": "# git clone --depth 1 https://github.com/Wyrhta-Labs/heorth-mcp\n# See source for mcpServers config block"
 }

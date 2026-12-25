@@ -3,5 +3,5 @@
   "description": "Analyzes Telerik Fiddler SAZ session archives, enabling AI assistants to inspect, search, and filter HTTP sessions, plus performance and security auditing.",
   "source_repo": "hqzzzz/fiddler-mcp",
   "source_url": "https://github.com/hqzzzz/fiddler-mcp",
-  "install": "npx -y fiddler-mcp"
+  "install": "# git clone --depth 1 https://github.com/hqzzzz/fiddler-mcp\n# See source for mcpServers config block"
 }

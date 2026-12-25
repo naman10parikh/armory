@@ -3,5 +3,5 @@
   "description": "MCP server for the Tenable Identity Exposure API, providing 131 tools for complete API coverage with multi-tenant support and granular security controls.",
   "source_repo": "taherkaraki/tie-mcp-server",
   "source_url": "https://github.com/taherkaraki/tie-mcp-server",
-  "install": "npx -y tie-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/taherkaraki/tie-mcp-server\n# See source for mcpServers config block"
 }

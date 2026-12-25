@@ -3,5 +3,5 @@
   "description": "Enables listing and updating clients, projects, and tickets from your editor via Gyst's API.",
   "source_repo": "NathanHartkopf/gyst-mcp",
   "source_url": "https://github.com/NathanHartkopf/gyst-mcp",
-  "install": "npx -y gyst-mcp"
+  "install": "# git clone --depth 1 https://github.com/NathanHartkopf/gyst-mcp\n# See source for mcpServers config block"
 }

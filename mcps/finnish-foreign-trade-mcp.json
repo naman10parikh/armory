@@ -3,5 +3,5 @@
   "description": "https://github.com/NectiaAutomation/finnish-trade-mcp-server",
   "source_repo": "NectiaAutomation/finnish-trade-mcp-server",
   "source_url": "https://github.com/NectiaAutomation/finnish-trade-mcp-server",
-  "install": "npx -y finnish-trade-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/NectiaAutomation/finnish-trade-mcp-server\n# See source for mcpServers config block"
 }

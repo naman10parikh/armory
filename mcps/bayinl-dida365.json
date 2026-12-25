@@ -3,5 +3,5 @@
   "description": "Integrates with Dida365 (TickTick China) task management platform to create, read, update, and delete tasks and projects with OAuth 2.0 authentication.",
   "source_repo": "bayinl/dida-mcp",
   "source_url": "https://github.com/bayinl/dida-mcp",
-  "install": "npx -y dida-mcp"
+  "install": "# git clone --depth 1 https://github.com/bayinl/dida-mcp\n# See source for mcpServers config block"
 }

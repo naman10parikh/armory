@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to create, read, search, and update notes on Tilnote, plus manage books.",
   "source_repo": "wisdomcrane/tilnote-mcp-server",
   "source_url": "https://github.com/wisdomcrane/tilnote-mcp-server",
-  "install": "npx -y tilnote-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/wisdomcrane/tilnote-mcp-server\n# See source for mcpServers config block"
 }

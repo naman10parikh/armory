@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage and monitor Eclipse Kura IoT gateways through their REST APIs, supporting device configuration, deployment, and cloud connectivity.",
   "source_repo": "MMaiero/kura-mcp-server",
   "source_url": "https://github.com/MMaiero/kura-mcp-server",
-  "install": "npx -y kura-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/MMaiero/kura-mcp-server\n# See source for mcpServers config block"
 }

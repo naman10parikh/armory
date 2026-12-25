@@ -3,5 +3,5 @@
   "description": "An MCP server that gives AI assistants deep understanding of your local Git repositories, providing instant repo overviews, change summaries, blame analysis, changelogs, branch health checks, and history search.",
   "source_repo": "yifanyifan897645/git-summary-mcp",
   "source_url": "https://github.com/yifanyifan897645/git-summary-mcp",
-  "install": "npx -y git-summary-mcp"
+  "install": "# git clone --depth 1 https://github.com/yifanyifan897645/git-summary-mcp\n# See source for mcpServers config block"
 }

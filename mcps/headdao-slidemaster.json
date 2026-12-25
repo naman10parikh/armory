@@ -3,5 +3,5 @@
   "description": "Create AI-powered presentation videos with slides, narration, and export from a simple topic.",
   "source_repo": "headdao/slidemaster-mcp",
   "source_url": "https://github.com/headdao/slidemaster-mcp",
-  "install": "npx -y slidemaster-mcp"
+  "install": "# git clone --depth 1 https://github.com/headdao/slidemaster-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "The official hosted MCP server for muro.chat, enabling AI agents to manage customer support conversations, send replies, triage tickets, and configure the live chat widget.",
   "source_repo": "Muro-chat/muro-mcp",
   "source_url": "https://github.com/Muro-chat/muro-mcp",
-  "install": "npx -y muro-mcp"
+  "install": "# git clone --depth 1 https://github.com/Muro-chat/muro-mcp\n# See source for mcpServers config block"
 }

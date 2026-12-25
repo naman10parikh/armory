@@ -3,5 +3,5 @@
   "description": "A production-style MCP server exposing six business tools (web search, database, CRM, email, calendar, analytics) to AI clients via a secure, authenticated interface, with mock mode and a reference agent client.",
   "source_repo": "sohaggain/ai-business-mcp-server",
   "source_url": "https://github.com/sohaggain/ai-business-mcp-server",
-  "install": "npx -y ai-business-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sohaggain/ai-business-mcp-server\n# See source for mcpServers config block"
 }

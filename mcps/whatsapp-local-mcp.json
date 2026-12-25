@@ -3,5 +3,5 @@
   "description": "Enables Claude to read and search WhatsApp messages, transcribe voice notes, and analyze images locally through a read-only bridge.",
   "source_repo": "AIBE13/whatsapp-local-mcp",
   "source_url": "https://github.com/AIBE13/whatsapp-local-mcp",
-  "install": "npx -y whatsapp-local-mcp"
+  "install": "# git clone --depth 1 https://github.com/AIBE13/whatsapp-local-mcp\n# See source for mcpServers config block"
 }

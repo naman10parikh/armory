@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for Gryps venue state, enabling Claude to query live markets, fee schedules, funding parameters, and open interest.",
   "source_repo": "gryps-finance/gryps-agent-mcp",
   "source_url": "https://github.com/gryps-finance/gryps-agent-mcp",
-  "install": "npx -y gryps-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/gryps-finance/gryps-agent-mcp\n# See source for mcpServers config block"
 }

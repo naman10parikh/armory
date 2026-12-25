@@ -3,5 +3,5 @@
   "description": "Connects to Deutsche Bahn timetable API for retrieving real-time railway information, planned schedules, recent changes, and station searches across Germany's rail network.",
   "source_repo": "jorekai/db-timetable-mcp",
   "source_url": "https://github.com/jorekai/db-timetable-mcp",
-  "install": "npx -y db-timetable-mcp"
+  "install": "# git clone --depth 1 https://github.com/jorekai/db-timetable-mcp\n# See source for mcpServers config block"
 }

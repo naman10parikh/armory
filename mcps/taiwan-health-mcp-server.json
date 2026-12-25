@@ -3,5 +3,5 @@
   "description": "Integrates Taiwan health data and international medical standards, providing 28 MCP tools for diagnostics, drugs, lab tests, and clinical guidelines via FHIR R4.",
   "source_repo": "healthymind-tech/Taiwan-Health-MCP",
   "source_url": "https://github.com/healthymind-tech/Taiwan-Health-MCP",
-  "install": "npx -y Taiwan-Health-MCP"
+  "install": "# git clone --depth 1 https://github.com/healthymind-tech/Taiwan-Health-MCP\n# See source for mcpServers config block"
 }

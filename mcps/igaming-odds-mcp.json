@@ -3,5 +3,5 @@
   "description": "MCP server providing deterministic betting odds tools including conversions, margin, parlay pricing, settlement, and Kelly staking.",
   "source_repo": "artemsoldatov/igaming-odds-mcp",
   "source_url": "https://github.com/artemsoldatov/igaming-odds-mcp",
-  "install": "npx -y igaming-odds-mcp"
+  "install": "# git clone --depth 1 https://github.com/artemsoldatov/igaming-odds-mcp\n# See source for mcpServers config block"
 }

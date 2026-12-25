@@ -3,5 +3,5 @@
   "description": "Memory bank integration for the Morsa.io platform.",
   "source_repo": "morsa-dev/mb-mcp",
   "source_url": "https://github.com/morsa-dev/mb-mcp",
-  "install": "npx -y mb-mcp"
+  "install": "# git clone --depth 1 https://github.com/morsa-dev/mb-mcp\n# See source for mcpServers config block"
 }

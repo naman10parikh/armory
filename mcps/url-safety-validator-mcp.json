@@ -3,5 +3,5 @@
   "description": "Enables AI agents to check URL safety before fetching content, using Google Web Risk, URLhaus, PhishTank, and AI analysis to return SAFE/SUSPICIOUS/DANGEROUS verdicts.",
   "source_repo": "OjasKord/url-safety-validator-mcp",
   "source_url": "https://github.com/OjasKord/url-safety-validator-mcp",
-  "install": "npx -y url-safety-validator-mcp"
+  "install": "# git clone --depth 1 https://github.com/OjasKord/url-safety-validator-mcp\n# See source for mcpServers config block"
 }

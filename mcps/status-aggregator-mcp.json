@@ -3,5 +3,5 @@
   "description": "Aggregates status of multiple SaaS providers into a single MCP server, enabling AI agents to check service health and incidents via tools like list_services, get_status, and check_all.",
   "source_repo": "weiseer/status-aggregator-mcp",
   "source_url": "https://github.com/weiseer/status-aggregator-mcp",
-  "install": "npx -y status-aggregator-mcp"
+  "install": "# git clone --depth 1 https://github.com/weiseer/status-aggregator-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Manages and orchestrates AI agents built on the AnroAgents platform.",
   "source_repo": "anrotech/anroagents-mcp",
   "source_url": "https://github.com/anrotech/anroagents-mcp",
-  "install": "npx -y anroagents-mcp"
+  "install": "# git clone --depth 1 https://github.com/anrotech/anroagents-mcp\n# See source for mcpServers config block"
 }

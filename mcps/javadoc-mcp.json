@@ -3,5 +3,5 @@
   "description": "Enables browsing JavaDoc documentation of Java libraries via Maven coordinates, with tools to list packages, classes, methods, and search.",
   "source_repo": "loong95/javadoc-mcp",
   "source_url": "https://github.com/loong95/javadoc-mcp",
-  "install": "npx -y javadoc-mcp"
+  "install": "# git clone --depth 1 https://github.com/loong95/javadoc-mcp\n# See source for mcpServers config block"
 }

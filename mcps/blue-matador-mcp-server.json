@@ -3,5 +3,5 @@
   "description": "Enables natural language management of Bluematador monitoring, including cloud integrations, alerts, notifications, and team management.",
   "source_repo": "bluematador/blue-matador-mcp-server",
   "source_url": "https://github.com/bluematador/blue-matador-mcp-server",
-  "install": "npx -y blue-matador-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/bluematador/blue-matador-mcp-server\n# See source for mcpServers config block"
 }

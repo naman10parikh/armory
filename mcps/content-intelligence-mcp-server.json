@@ -3,5 +3,5 @@
   "description": "Provides content intelligence tools for AI agents, including extraction, analysis, research, comparison, monitoring, and briefing, powered by free LLMs with pay-per-call or subscription pricing.",
   "source_repo": "ruvendors5-ops/content-intelligence-mcp",
   "source_url": "https://github.com/ruvendors5-ops/content-intelligence-mcp",
-  "install": "npx -y content-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/ruvendors5-ops/content-intelligence-mcp\n# See source for mcpServers config block"
 }

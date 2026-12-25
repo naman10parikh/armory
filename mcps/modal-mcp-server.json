@@ -3,5 +3,5 @@
   "description": "Connects AI agents to Modal.com infrastructure, allowing management of deployments, apps, containers, volumes, secrets, and environments via MCP tools.",
   "source_repo": "Braullynn/modal-MCP",
   "source_url": "https://github.com/Braullynn/modal-MCP",
-  "install": "npx -y modal-MCP"
+  "install": "# git clone --depth 1 https://github.com/Braullynn/modal-MCP\n# See source for mcpServers config block"
 }

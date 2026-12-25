@@ -3,5 +3,5 @@
   "description": "MCP server for AI agents to create and manage P2P escrow deals on Base (ETH or ERC-20).",
   "source_repo": "lordbasilaiassistant-sudo/base-escrow-mcp",
   "source_url": "https://github.com/lordbasilaiassistant-sudo/base-escrow-mcp",
-  "install": "npx -y base-escrow-mcp"
+  "install": "# git clone --depth 1 https://github.com/lordbasilaiassistant-sudo/base-escrow-mcp\n# See source for mcpServers config block"
 }

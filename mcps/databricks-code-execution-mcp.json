@@ -3,5 +3,5 @@
   "description": "Enables AI-assisted development by running and testing code directly on Databricks clusters via natural language, then deploying Databricks Asset Bundles.",
   "source_repo": "databricks-solutions/databricks-exec-code-mcp",
   "source_url": "https://github.com/databricks-solutions/databricks-exec-code-mcp",
-  "install": "npx -y databricks-exec-code-mcp"
+  "install": "# git clone --depth 1 https://github.com/databricks-solutions/databricks-exec-code-mcp\n# See source for mcpServers config block"
 }

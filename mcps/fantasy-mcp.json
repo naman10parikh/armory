@@ -3,5 +3,5 @@
   "description": "Multi-agent parlay optimization system using CrewAI to analyze games, evaluate props, and construct optimal parlay combinations.",
   "source_repo": "mattarm/fantasy_mcp",
   "source_url": "https://github.com/mattarm/fantasy_mcp",
-  "install": "npx -y fantasy_mcp"
+  "install": "# git clone --depth 1 https://github.com/mattarm/fantasy_mcp\n# See source for mcpServers config block"
 }

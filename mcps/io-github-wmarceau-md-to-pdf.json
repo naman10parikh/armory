@@ -3,5 +3,5 @@
   "description": "Converts markdown files into professional PDF documents with automatic table of contents and interactive navigation.",
   "source_repo": "MarceauSolutions/md-to-pdf-mcp",
   "source_url": "https://github.com/MarceauSolutions/md-to-pdf-mcp",
-  "install": "npx -y md-to-pdf-mcp"
+  "install": "# git clone --depth 1 https://github.com/MarceauSolutions/md-to-pdf-mcp\n# See source for mcpServers config block"
 }

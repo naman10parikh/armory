@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to interact with Limitless AI Pendant recordings, search, retrieve, and analyze lifelogs via the Model Context Protocol.",
   "source_repo": "ericbuess/limitless-ai-mcp-server",
   "source_url": "https://github.com/ericbuess/limitless-ai-mcp-server",
-  "install": "npx -y limitless-ai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ericbuess/limitless-ai-mcp-server\n# See source for mcpServers config block"
 }

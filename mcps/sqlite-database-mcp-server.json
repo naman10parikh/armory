@@ -3,5 +3,5 @@
   "description": "Enables AI agents to connect to and query an SQLite database through the Model Context Protocol, allowing natural language interaction with database tables and data.",
   "source_repo": "getinclub/template-build-mcp-server",
   "source_url": "https://github.com/getinclub/template-build-mcp-server",
-  "install": "npx -y template-build-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/getinclub/template-build-mcp-server\n# See source for mcpServers config block"
 }

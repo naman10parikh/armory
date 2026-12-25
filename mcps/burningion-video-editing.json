@@ -3,5 +3,5 @@
   "description": "Integrates with Video Jungle API to enable AI-powered video editing and content searching through natural language queries and automated clip generation.",
   "source_repo": "burningion/video-editing-mcp",
   "source_url": "https://github.com/burningion/video-editing-mcp",
-  "install": "npx -y video-editing-mcp"
+  "install": "# git clone --depth 1 https://github.com/burningion/video-editing-mcp\n# See source for mcpServers config block"
 }

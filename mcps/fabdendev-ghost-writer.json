@@ -3,5 +3,5 @@
   "description": "Scans Git repositories for engineering activity and generates confidentiality-sanitised LinkedIn post drafts.",
   "source_repo": "fabdendev/ghost-writer-mcp",
   "source_url": "https://github.com/fabdendev/ghost-writer-mcp",
-  "install": "npx -y ghost-writer-mcp"
+  "install": "# git clone --depth 1 https://github.com/fabdendev/ghost-writer-mcp\n# See source for mcpServers config block"
 }

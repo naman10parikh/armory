@@ -3,5 +3,5 @@
   "description": "Enables calendar management with iCloud through CalDAV, allowing users to list, create, update, and delete events via a standardized API.",
   "source_repo": "thefredlab/icloud-mcp",
   "source_url": "https://github.com/thefredlab/icloud-mcp",
-  "install": "npx -y icloud-mcp"
+  "install": "# git clone --depth 1 https://github.com/thefredlab/icloud-mcp\n# See source for mcpServers config block"
 }

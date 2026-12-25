@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Trae-AI/Trae",
   "source_url": "https://mcp.so/server/Trae/Trae-AI",
-  "install": "# git clone --depth 1 https://mcp.so/server/Trae/Trae-AI\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Trae-AI/Trae\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes capman capability manifests as typed, governed MCP tools for use with Claude Desktop or any MCP-compatible client, with approval, privacy, and risk filtering.",
   "source_repo": "Hobbydefiningdoctory/capman-mcp",
   "source_url": "https://github.com/Hobbydefiningdoctory/capman-mcp",
-  "install": "npx -y capman-mcp"
+  "install": "# git clone --depth 1 https://github.com/Hobbydefiningdoctory/capman-mcp\n# See source for mcpServers config block"
 }

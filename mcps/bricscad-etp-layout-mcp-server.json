@@ -3,5 +3,5 @@
   "description": "Enables Claude to control a running BricsCAD session via COM automation. Users can create and modify Effluent Treatment Plant (ETP) layouts through natural language, including tank sizing and drawing.",
   "source_repo": "sathish136/bricscad-mcp",
   "source_url": "https://github.com/sathish136/bricscad-mcp",
-  "install": "npx -y bricscad-mcp"
+  "install": "# git clone --depth 1 https://github.com/sathish136/bricscad-mcp\n# See source for mcpServers config block"
 }

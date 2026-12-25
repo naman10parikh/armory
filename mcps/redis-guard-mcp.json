@@ -3,5 +3,5 @@
   "description": "Enables safe, read-only interaction with Redis databases via cursor-based tools for retrieving keys, hashes, lists, sets, and sorted sets, backed by ACL DRYRUN-verified privilege checks.",
   "source_repo": "BerkantACUN/redis-guard-mcp",
   "source_url": "https://github.com/BerkantACUN/redis-guard-mcp",
-  "install": "npx -y redis-guard-mcp"
+  "install": "# git clone --depth 1 https://github.com/BerkantACUN/redis-guard-mcp\n# See source for mcpServers config block"
 }

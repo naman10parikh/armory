@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for the HIT ticket management system that lists queues, searches/fetches ticket details, and lists ticket templates.",
   "source_repo": "DevpeakAB/hit-mcp",
   "source_url": "https://github.com/DevpeakAB/hit-mcp",
-  "install": "npx -y hit-mcp"
+  "install": "# git clone --depth 1 https://github.com/DevpeakAB/hit-mcp\n# See source for mcpServers config block"
 }

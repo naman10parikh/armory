@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with Charles Proxy for HTTP traffic analysis, supporting incremental harvest, checkpoint timelines, and rich filtering tools.",
   "source_repo": "tianhetonghua/Charles-mcp-server",
   "source_url": "https://github.com/tianhetonghua/Charles-mcp-server",
-  "install": "npx -y Charles-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tianhetonghua/Charles-mcp-server\n# See source for mcpServers config block"
 }

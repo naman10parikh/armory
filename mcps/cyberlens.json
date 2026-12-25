@@ -3,5 +3,5 @@
   "description": "Security scanning for websites, public repositories, and Open CLAW skills.",
   "source_repo": "shadoprizm/cyberlens-mcp-server",
   "source_url": "https://github.com/shadoprizm/cyberlens-mcp-server",
-  "install": "npx -y cyberlens-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/shadoprizm/cyberlens-mcp-server\n# See source for mcpServers config block"
 }

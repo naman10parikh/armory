@@ -3,5 +3,5 @@
   "description": "Analyzes VCD and FST waveform files from digital circuit simulations for hardware verification",
   "source_repo": "jiegec/waveform-mcp",
   "source_url": "https://github.com/jiegec/waveform-mcp",
-  "install": "npx -y waveform-mcp"
+  "install": "# git clone --depth 1 https://github.com/jiegec/waveform-mcp\n# See source for mcpServers config block"
 }

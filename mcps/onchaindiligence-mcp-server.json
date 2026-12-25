@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform on-chain compliance checks such as sanctions screening and UK company verification, with autonomous payment via USDC using the x402 protocol.",
   "source_repo": "Qazza1/onchaindiligence-mcp",
   "source_url": "https://github.com/Qazza1/onchaindiligence-mcp",
-  "install": "npx -y onchaindiligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/Qazza1/onchaindiligence-mcp\n# See source for mcpServers config block"
 }

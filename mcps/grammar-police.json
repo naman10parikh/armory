@@ -3,5 +3,5 @@
   "description": "Provides automated grammar checking by intercepting user input and returning correction instructions for MCP-compatible clients like Claude Desktop and Claude Code.",
   "source_repo": "acforu/grammar-police-mcp",
   "source_url": "https://github.com/acforu/grammar-police-mcp",
-  "install": "npx -y grammar-police-mcp"
+  "install": "# git clone --depth 1 https://github.com/acforu/grammar-police-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Graded trading signals and market analysis for FX, crypto, sports, and prediction markets, with a public machine-graded track record. Free track-record and quote tools; paid tools via API key or per-call x402 USDC",
   "source_repo": "GTCC777/signalpulse-mcp",
   "source_url": "https://github.com/GTCC777/signalpulse-mcp",
-  "install": "npx -y signalpulse-mcp"
+  "install": "# git clone --depth 1 https://github.com/GTCC777/signalpulse-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Fetches recent AI news from curated RSS feeds, summarizes them with OpenAI, and caches results in AWS DynamoDB for efficient access.",
   "source_repo": "sp716/news-mcp",
   "source_url": "https://github.com/sp716/news-mcp",
-  "install": "npx -y news-mcp"
+  "install": "# git clone --depth 1 https://github.com/sp716/news-mcp\n# See source for mcpServers config block"
 }

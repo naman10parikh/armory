@@ -3,5 +3,5 @@
   "description": "Development toolkit for Frappe/ERPNext with DocType generation, bench commands, and app management",
   "source_repo": "sajmustafake/frappe-dev-mcp-server",
   "source_url": "https://github.com/sajmustafake/frappe-dev-mcp-server",
-  "install": "npx -y frappe-dev-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sajmustafake/frappe-dev-mcp-server\n# See source for mcpServers config block"
 }
