@@ -3,7 +3,7 @@ name: opentelemetry
 type: clis-tools
 source_repo: https://github.com/open-telemetry/opentelemetry-js
 source_url: https://github.com/open-telemetry/opentelemetry-js
-license: unknown
+license: Apache-2.0
 ---
 # opentelemetry
 

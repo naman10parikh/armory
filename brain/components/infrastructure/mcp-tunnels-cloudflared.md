@@ -33,7 +33,9 @@ Run the tunnel agent on its dedicated outbound port, deploy it via your containe
 setup, and set the MCP-client beta header so the agent reaches the servers with per-server OAuth.
 
 Share a local app (2026.9.3 or later): `cloudflared tunnel --url http://localhost:8000 --allowed-mail a@example.com`.
-Without the flag, anyone with the link can open it.
+Without the flag, anyone with the link can open it. With it, webhooks and scripts cannot get in: sign-in needs a browser.
+[Quick tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/) change address on every start
+and do not carry Server-Sent Events (streamed replies). Do not use one for a hosted agent's MCP server.
 
 ## Notes
 Outbound-only is the security win. Scope each MCP server's OAuth

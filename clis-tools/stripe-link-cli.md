@@ -3,7 +3,7 @@ name: stripe-link-cli
 type: clis-tools
 source_repo: https://github.com/stripe/link-cli
 source_url: https://github.com/stripe/link-cli
-license: unknown
+license: MIT
 ---
 # stripe-link-cli
 

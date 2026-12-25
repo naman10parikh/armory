@@ -35,6 +35,7 @@ import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 import { slugify, toMarkdown } from "../ingest/crawl.mjs";
 import { parseFrontmatter, TYPES } from "../ingest/catalog.mjs";
+import { STAMPED } from "../ingest/surface.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = join(HERE, "..");
@@ -225,8 +226,17 @@ function openPr(staged, summaryLines) {
     console.warn("      a maintainer can run: node ingest/promote.mjs --from incoming/crawl-feed --to brain/components --apply");
     return;
   }
+  // The commit below takes all of brain/components and whatever is already staged, so other work in the tree
+  // would be pushed with it. catalog.json is left out of the check: every rebuild rewrites it.
+  const other = execFileSync("git", ["status", "--porcelain", "--", ".", ":(exclude)catalog.json"], { cwd: ROOT, encoding: "utf8" });
+  if (other.trim()) {
+    console.error(`\n--pr: the working tree has uncommitted work, which the pull request would carry. Commit or stash it, then re-run:\n${other.trimEnd()}`);
+    process.exit(1);
+  }
   const date = new Date().toISOString().slice(0, 10);
-  const branch = `crawl-feed/${date}`;
+  let branch = `crawl-feed/${date}`; // a second run on one day takes -2, -3, ...
+  const taken = (b) => execFileSync("git", ["for-each-ref", `refs/heads/${b}`, `refs/remotes/origin/${b}`], { cwd: ROOT, encoding: "utf8" }).trim() !== "";
+  for (let n = 2; taken(branch); n++) branch = `crawl-feed/${date}-${n}`;
   console.log(`\n--pr: running the existing verify+promote flow, then opening PR on branch ${branch}\n`);
   // 1. Hamel gate on ONLY the freshly-staged stubs (functional + behavioral). A failure blocks promotion.
   run("node", ["ingest/test-gate.mjs", `incoming/${FEED_SOURCE}`]);
@@ -241,10 +251,12 @@ function openPr(staged, summaryLines) {
     console.warn("--pr: promote produced no net-new catalog rows (all dups) — nothing to PR.");
     return;
   }
-  // 5. Branch, commit the catalog diff, push, and open the PR.
+  // 5. Rebuild the browse folders, whose READMEs must state the new generated_at (scripts/lint-catalog.mjs), then
+  //    branch, commit the catalog diff, push, and open the PR. No [skip ci]: the pull request's checks must run.
+  run("node", ["ingest/surface.mjs", "--apply"]);
   run("git", ["checkout", "-b", branch]);
-  run("git", ["add", "brain/components", "catalog.json"]);
-  run("git", ["commit", "-m", `feat(catalog): crawl-feed adds ${staged.length} discovered component(s) [skip ci]`]);
+  run("git", ["add", "brain/components", "catalog.json", ...STAMPED.map((p) => (p.includes("/") ? dirname(p) : p))]);
+  run("git", ["commit", "-m", `feat(catalog): crawl-feed adds ${staged.length} discovered component(s)`]);
   run("git", ["push", "-u", "origin", branch]);
   const body = [
     "## Crawl-feed: newly-discovered harness components",

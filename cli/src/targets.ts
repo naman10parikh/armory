@@ -66,7 +66,7 @@ export const LAYOUTS: Record<Cli, CliLayout> = {
     base: ".codex",
     mcp: { file: ".codex/config.toml", key: "mcp_servers", format: "toml" },
     skills: { dir: ".codex/skills", ext: "" },
-    subagents: { dir: ".codex/agents", ext: ".md" },
+    subagents: null, // .codex/agents takes TOML files only, and a component is Markdown
     "claudemd-rules": { dir: ".codex/rules", ext: ".md" },
     workflows: { dir: ".codex/prompts", ext: ".md" },
     hooks: { dir: ".codex/hooks", ext: "" },
@@ -86,7 +86,7 @@ export const LAYOUTS: Record<Cli, CliLayout> = {
     skills: { dir: ".gemini/skills", ext: "" },
     subagents: { dir: ".gemini/agents", ext: ".md" },
     "claudemd-rules": { dir: ".gemini/rules", ext: ".md" },
-    workflows: { dir: ".gemini/commands", ext: ".md" },
+    workflows: null, // .gemini/commands takes TOML files only, and a component is Markdown
     hooks: { dir: ".gemini/hooks", ext: "" },
   },
 };
@@ -139,6 +139,11 @@ function serverToToml(name: string, key: string, entry: McpServerEntry): string 
   return `${lines.join("\n")}\n`;
 }
 
+// A table header in its plain spelling: `[ mcp_servers."x" ]` and `[mcp_servers.x]` name the same table.
+// A quoted name with a dot or a space keeps its quotes: `"x.y"` is another server, not a sub-table of x.
+const tomlHead = (line: string): string =>
+  line.trim().replace(/(["'])([\w-]+)\1/g, "$2").replace(/\s*([[\].])\s*/g, "$1");
+
 // Drop one TOML table and its sub-tables, keeping every other line, comments included.
 function withoutTomlTable(text: string, table: string): string {
   let inside = false;
@@ -146,7 +151,7 @@ function withoutTomlTable(text: string, table: string): string {
     .split("\n")
     .filter((line) => {
       const t = line.trim();
-      if (t.startsWith("[")) inside = t.startsWith(`[${table}]`) || t.startsWith(`[${table}.`);
+      if (t.startsWith("[")) inside = tomlHead(t).startsWith(`[${table}]`) || tomlHead(t).startsWith(`[${table}.`);
       return !inside || t === "" || t.startsWith("#");
     })
     .join("\n");
@@ -168,7 +173,7 @@ export function mergeMcpServer(
 
   if (spec.format === "toml") {
     const existing = created ? "" : readFileSync(filePath, "utf8");
-    const tablePresent = new RegExp(`(^|\\n)\\[${spec.key}\\.${name}\\]`).test(existing);
+    const tablePresent = existing.split("\n").some((line) => tomlHead(line).startsWith(`[${spec.key}.${name}]`));
     if (tablePresent && !force) {
       return { file: filePath, created: false, alreadyPresent: true };
     }

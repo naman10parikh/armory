@@ -27,6 +27,8 @@ lookup() { # print the value of $1 from the first source file that defines it (n
   local name="$1" f
   for f in "${SRC[@]}"; do
     [ -f "$f" ] || continue
+    # Sentinel's file is a source for the Gemini key only: its mail and phone keys are Sentinel's own.
+    [ "$f" = "$HOME/sentinel/.env" ] && [ "$name" != GEMINI_API_KEY ] && continue
     local v
     v=$(grep -E "^${name}=" "$f" | head -1 | cut -d= -f2- | sed -e 's/^"//' -e 's/"$//' -e "s/^'//" -e "s/'$//")
     if [ -n "$v" ]; then printf '%s' "$v"; return 0; fi

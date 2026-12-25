@@ -111,6 +111,8 @@ for (const { kind, repo, rows } of duplicateGroups(cat)) {
     if (!existsSync(from)) continue;
     const { dir, to } = destination(o.type, o.name);
     mkdirSync(dir, { recursive: true });
+    // Added first, as in demote-renamed.mjs: git will not move a note a crawl has just written, and would stop the whole fold.
+    execFileSync("git", ["-C", ROOT, "add", "--", from]);
     execFileSync("git", ["-C", ROOT, "mv", from, to]);
     writeFileSync(to, setField(readFileSync(to, "utf-8"), "folded_into", `${keep.type}/${keep.name}`));
     moved++;

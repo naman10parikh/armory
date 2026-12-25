@@ -5,13 +5,13 @@ description: "Finds the CLI hidden inside any API and generates it."
   connectors tool
 source_repo: https://github.com/mvanhorn/cli-printing-press
 source_url: https://github.com/mvanhorn/cli-printing-press
-license: unknown
+license: MIT
 cli_compat: []
 maturity: stable
 stars: 4900
 eval_score: 1
 mentions: null
-verified_at: 
+verified_at: 2026-12-25
 related: []
 tags: [connectors]
 forks: 533

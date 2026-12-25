@@ -1,9 +1,9 @@
 // `armory init` — wire the Armory MCP server into a coding harness in one line, so the agent inside it
 // can search and pull from the registry at runtime. Reuses the type×CLI matrix and the MCP merge from
 // targets.ts; nothing here knows how a config file is shaped.
-import { execFileSync } from "node:child_process";
 import { existsSync } from "node:fs";
 import { delimiter, join } from "node:path";
+import { checkPackage } from "./fetch.js";
 import { CLIS, LAYOUTS, detectCli, isCli, mergeMcpServer, resolveMcpPath, type Cli, type McpMergeResult } from "./targets.js";
 
 export interface McpEntry {
@@ -19,13 +19,9 @@ export const ARMORY_MCP_LOCAL: McpEntry = { command: "armory-mcp", args: [] };
 const onPath = (bin: string): boolean =>
   (process.env.PATH ?? "").split(delimiter).some((dir) => dir !== "" && existsSync(join(dir, bin)));
 
+// On npm and published from Armory's own repository: the name alone could belong to anyone (fetch.ts checkPackage).
 function onNpm(pkg: string): boolean {
-  try {
-    execFileSync("npm", ["view", pkg, "version"], { stdio: "ignore", timeout: 20_000 });
-    return true;
-  } catch {
-    return false;
-  }
+  return checkPackage({ registry: "npm", name: pkg }, "naman10parikh/armory").ok;
 }
 
 /**

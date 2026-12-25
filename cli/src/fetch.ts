@@ -25,14 +25,15 @@ export function parseGitHubUrl(sourceUrl: string, repoFallback: string): RepoRef
   let path = "";
   let isFile = false;
 
-  const m = sourceUrl.match(/github\.com\/([^/]+)\/([^/]+)(\/(blob|tree)\/([^/]+)\/(.+))?/i);
+  // `repo#readme`, `repo?tab=readme` and `repo/tree/<ref>` all name the repository itself (lib/rank.mjs repoRootUrl).
+  const m = sourceUrl.match(/github\.com\/([^/?#]+)\/([^/?#]+)(\/(blob|tree)\/([^/?#]+)(?:\/(.*))?)?/i);
   if (m) {
     owner = m[1];
     repo = m[2].replace(/\.git$/, "");
     if (m[4]) {
       ref = m[5];
-      path = m[6].replace(/[#?].*$/, "");
-      isFile = m[4].toLowerCase() === "blob";
+      path = (m[6] ?? "").replace(/[#?].*$/, "");
+      isFile = m[4].toLowerCase() === "blob" && path !== "";
     }
   } else if (repoFallback.includes("/")) {
     const [o, r] = repoFallback.split("/");
@@ -53,6 +54,7 @@ function gh(args: string[]): string {
 function curl(url: string): string {
   return execFileSync("curl", ["-sL", "--fail", url], {
     encoding: "utf8",
+    timeout: 20_000,
     maxBuffer: 16 * 1024 * 1024,
   });
 }
@@ -76,6 +78,25 @@ export function fetchBytes(ref: RepoRef, filePath: string): Buffer {
   return execFileSync("curl", ["-sL", "--fail", url], { maxBuffer: 16 * 1024 * 1024 });
 }
 
+// The commit a branch, a tag or HEAD points at now, or null when GitHub cannot say. A clean skill can turn hostile
+// hours after a review, so the installer fetches every file from this one commit and prints it.
+export function commitOf(ref: RepoRef): string | null {
+  const path = `repos/${ref.owner}/${ref.repo}/commits/${ref.ref}`;
+  const asks = [
+    () => gh(["api", path, "--jq", ".sha"]).trim(),
+    () => (JSON.parse(curl(`https://api.github.com/${path}`)) as { sha?: string }).sha ?? "",
+  ];
+  for (const ask of asks) {
+    try {
+      const sha = ask();
+      if (/^[0-9a-f]{40}$/.test(sha)) return sha;
+    } catch {
+      // try the next way
+    }
+  }
+  return null;
+}
+
 export interface DirEntry {
   name: string;
   type: "file" | "dir";
@@ -97,7 +118,13 @@ export function listDir(ref: RepoRef, dirPath: string): DirEntry[] {
       .filter((l) => l.trim().length > 0)
       .map((l) => JSON.parse(l) as DirEntry);
   } catch {
-    return [];
+    // No gh, or not signed in: the same listing from the public API.
+    try {
+      const all = JSON.parse(curl(`https://api.github.com/repos/${ref.owner}/${ref.repo}/contents/${dirPath}?ref=${ref.ref}`)) as unknown;
+      return Array.isArray(all) ? (all as DirEntry[]).map(({ name, type, path }) => ({ name, type, path })) : [];
+    } catch {
+      return [];
+    }
   }
 }
 
@@ -150,6 +177,8 @@ export function parseRunCommand(text: string): RunCommand | null {
     const args = slice.slice(1).filter((a) => a.length > 0 && !a.includes("&&"));
     // A bare launcher with no package isn't useful.
     if (args.length === 0 && command !== "docker") continue;
+    // Fetching or building an image starts no server; the line that runs it comes later, if at all.
+    if (command === "docker" && ["pull", "build"].includes(args[0])) continue;
     return { command, args };
   }
   return null;
@@ -243,7 +272,13 @@ export function checkPackage(pkg: PackageRef, repo: string): { ok: boolean; why:
 
 // The command in its plain form, so prose that followed it in a note never reaches a config.
 export function plainRun(run: RunCommand, pkg: PackageRef): RunCommand {
-  if (pkg.registry === "npm") return { command: "npx", args: ["-y", pkg.name] };
-  if (pkg.registry === "pypi") return { command: "uvx", args: [pkg.name] };
+  // `uvx --from <package> <program>` and `npx -p <package> <program>`: the program is part of the command, not prose.
+  const flags = pkg.registry === "npm" ? ["-p", "--package"] : ["--from"];
+  const at = run.args.findIndex((a) => !a.startsWith("-") || flags.includes(a.split("=")[0]));
+  const named = run.args[at] ?? "";
+  const next = flags.includes(named) ? run.args[at + 2] : named.startsWith("-") ? run.args[at + 1] : undefined;
+  const program = next && /^[a-z0-9][\w.-]*$/i.test(next) ? next : null;
+  if (pkg.registry === "npm") return { command: "npx", args: program ? ["-y", "-p", pkg.name, program] : ["-y", pkg.name] };
+  if (pkg.registry === "pypi") return { command: "uvx", args: program ? ["--from", pkg.name, program] : [pkg.name] };
   return { command: run.command, args: run.args.slice(0, run.args.indexOf(pkg.name) + 1) };
 }

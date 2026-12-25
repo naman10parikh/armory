@@ -3,7 +3,7 @@ name: duckdb
 type: clis-tools
 source_repo: https://github.com/duckdb/duckdb
 source_url: https://github.com/duckdb/duckdb
-license: unknown
+license: MIT
 ---
 # duckdb
 

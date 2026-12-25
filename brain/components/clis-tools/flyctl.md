@@ -5,13 +5,13 @@ description: "Command line tools for fly.io services"
   deploy-infra tool
 source_repo: https://github.com/superfly/flyctl
 source_url: https://github.com/superfly/flyctl
-license: unknown
+license: Apache-2.0
 cli_compat: []
 maturity: stable
 stars: 1732
 eval_score: 1
 mentions: null
-verified_at: 
+verified_at: 2026-12-25
 related: []
 tags: [deploy-infra]
 forks: 353

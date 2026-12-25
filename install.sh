@@ -51,10 +51,10 @@ ${BOLD}Usage:${NC}
 
 ${BOLD}Supported harnesses:${NC}
   claude    Claude Code  (writes to .mcp.json + prints plugin install command)
-  codex     OpenAI Codex (writes to .codex/mcp.json + codex plugin marketplace add)
+  codex     OpenAI Codex (writes to .codex/config.toml + codex plugin marketplace add)
   opencode  OpenCode     (writes to opencode.json)
   gemini    Gemini CLI   (writes to .gemini/settings.json)
-  hermes    Hermes       (writes to .hermes/config.json)
+  hermes    Hermes       (prints the block to add to ~/.hermes/config.yaml)
 
 ${BOLD}What you get after install:${NC}
   • armory-mcp running as an MCP server (search + install across 60,000+ components)
@@ -78,6 +78,8 @@ EOF
 
 # ── MCP server snippet ─────────────────────────────────────────────────────────
 ARMORY_MCP_SNIPPET='"armory": { "command": "npx", "args": ["-y", "armory-mcp"] }'
+# OpenCode takes a typed entry with the command and its args in one array (same as cli/src/targets.ts).
+ARMORY_OPENCODE_SNIPPET='"armory": { "type": "local", "command": ["npx", "-y", "armory-mcp"] }'
 
 # ── JSON merge helper (pure bash, no jq required) ─────────────────────────────
 # Injects the armory MCP entry into an existing or new JSON config file.
@@ -86,9 +88,10 @@ ARMORY_MCP_SNIPPET='"armory": { "command": "npx", "args": ["-y", "armory-mcp"] }
 inject_mcp_entry() {
   local target="$1"
   local key="$2"
+  local snippet="${3:-$ARMORY_MCP_SNIPPET}"
 
   if [ ! -f "$target" ]; then
-    printf '{ "%s": { %s } }\n' "$key" "$ARMORY_MCP_SNIPPET" > "$target"
+    printf '{ "%s": { %s } }\n' "$key" "$snippet" > "$target"
     ok "Created $target with armory MCP entry"
     return
   fi
@@ -103,7 +106,7 @@ inject_mcp_entry() {
   # This is a best-effort approach without jq. If the file is non-trivial,
   # we warn and ask the user to merge manually.
   if command -v node >/dev/null 2>&1; then
-    node - "$target" "$key" "$ARMORY_MCP_SNIPPET" <<'NODE'
+    node - "$target" "$key" "$snippet" <<'NODE'
 const fs = require('fs');
 const [,, file, key, snippet] = process.argv;
 const raw = fs.readFileSync(file, 'utf8');
@@ -117,7 +120,7 @@ NODE
     ok "Merged armory MCP entry into $target"
   else
     warn "Cannot auto-merge $target (node not found). Add this manually:"
-    printf '  "%s": { %s }\n' "$key" "$ARMORY_MCP_SNIPPET"
+    printf '  "%s": { %s }\n' "$key" "$snippet"
   fi
 }
 
@@ -154,8 +157,13 @@ install_claude() {
 install_codex() {
   header "Installing Armory for Codex"
   mkdir -p ".codex"
-  info "Wiring armory-mcp into .codex/mcp.json"
-  inject_mcp_entry ".codex/mcp.json" "mcpServers"
+  info "Wiring armory-mcp into .codex/config.toml (Codex reads it once you trust the project)"
+  if grep -qE '^[[:space:]]*\[mcp_servers\.armory\]' ".codex/config.toml" 2>/dev/null; then
+    warn "armory entry already present in .codex/config.toml — skipping"
+  else
+    printf '\n[mcp_servers.armory]\ncommand = "npx"\nargs = ["-y", "armory-mcp"]\n' >> ".codex/config.toml"
+    ok "Added armory MCP entry to .codex/config.toml"
+  fi
   printf "\n${BOLD}Run this to add the marketplace:${NC}\n"
   printf "  codex plugin marketplace add naman10parikh/armory\n\n"
   ok "MCP wired. Add the marketplace to complete install."
@@ -164,7 +172,7 @@ install_codex() {
 install_opencode() {
   header "Installing Armory for OpenCode"
   info "Merging armory-mcp into opencode.json"
-  inject_mcp_entry "opencode.json" "mcp"
+  inject_mcp_entry "opencode.json" "mcp" "$ARMORY_OPENCODE_SNIPPET"
   ok "Done. OpenCode auto-discovers opencode.json from the project root."
   printf "\n${BOLD}Next steps:${NC}\n"
   printf "  Restart OpenCode — armory-mcp will appear in your MCP list.\n\n"
@@ -182,12 +190,17 @@ install_gemini() {
 
 install_hermes() {
   header "Installing Armory for Hermes"
-  mkdir -p ".hermes"
-  info "Merging armory-mcp into .hermes/config.json"
-  inject_mcp_entry ".hermes/config.json" "mcpServers"
+  # Hermes reads one YAML file in the home folder. This script cannot merge YAML, so it checks the file and shows the block.
+  if awk '/^[^[:space:]#]/ { on = ($0 ~ /^mcp_servers:/) } on && /^[[:space:]]+armory:/ { found = 1 } END { exit(found ? 0 : 1) }' "${HOME:-}/.hermes/config.yaml" 2>/dev/null; then
+    ok "armory is already in ~/.hermes/config.yaml. Restart Hermes to activate."
+    return
+  fi
+  info "Hermes reads MCP servers from ~/.hermes/config.yaml, which this script does not edit"
+  printf "\n${BOLD}Add this to ~/.hermes/config.yaml (if mcp_servers is already there, add only the armory part under it):${NC}\n\n"
+  printf 'mcp_servers:\n  armory:\n    command: npx\n    args: ["-y", "armory-mcp"]\n'
   printf "\n${BOLD}Optional: add via marketplace if supported:${NC}\n"
   printf "  hermes plugin add naman10parikh/armory\n\n"
-  ok "MCP wired. Restart Hermes to activate."
+  die "Not wired yet: add the block above to ~/.hermes/config.yaml, then restart Hermes."
 }
 
 install_unknown() {

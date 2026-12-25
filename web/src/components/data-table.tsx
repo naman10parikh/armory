@@ -53,7 +53,8 @@ export function DataTable({
   fixed?: boolean;
 }) {
   return (
-    <div className="w-full overflow-x-auto">
+    // A scroll box also traps the sticky heads. From xl up every table fits its column, so the box is released.
+    <div className="w-full overflow-x-auto xl:overflow-visible">
       <table
         aria-label={label}
         className={`w-full ${minWidthClass} ${fixed ? "table-fixed" : ""} border-collapse text-[13px] leading-tight tabular-nums ${className}`}

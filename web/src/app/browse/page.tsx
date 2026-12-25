@@ -165,6 +165,7 @@ export default async function BrowsePage({ searchParams }: { searchParams: Promi
                     key={`${c.type}/${c.name}`}
                     component={c}
                     score={row ? { universal: row.universal, evidence: row.evidence, signals: row.signals } : null}
+                    installable={row?.installable}
                   />
                 );
               })}

@@ -121,7 +121,9 @@ const ruledOut = []; // passed a trial, but the model check does not call it an 
 // A new row must point at a GitHub repo: that is where its stars/forks come from, and a row that can
 // never earn a signal is a permanent husk (platform.openai.com, kimi.com, a marketing site). Rows with
 // only a product URL stay in Sentinel's unresolved pile for the resolver to find the repo.
-const githubUrl = (r) => (r.urls || []).find((u) => repoKey(u)) || "";
+// A link to a folder or file names its repository: a row that pointed at the folder would hold no stars and take no
+// later mention, because both belong to a repository's root row (ingest/credit.mjs).
+const githubUrl = (r) => { const k = (r.urls || []).map(repoKey).find(Boolean); return k ? `https://github.com/${k}` : ""; };
 // Unknown stars are not a pass: fetch them (one aliased GraphQL request for the whole feed) so the
 // floor is applied to every candidate, not only the ones the resolver happened to score.
 // The same request also brings the repo's own one-liner: "goose — cited by 4 notes" is provenance,

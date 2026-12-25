@@ -37,12 +37,31 @@ test("parseFrontmatter extracts the contract fields", () => {
   assert.ok(String(fm.description).length > 12, "description parsed");
 });
 
+test("a field left blank is empty, not a list, and the catalog row gets its default", async () => {
+  const { componentOf } = await import("./catalog.mjs");
+  const fm = parseFrontmatter("---\nname: acme\nsource_url: \nsource_repo: \ntags:\nrelated:\n  - other\n---\n");
+  assert.equal(fm.source_url, null, "validate and promote report null as missing");
+  assert.deepEqual(fm.related, ["other"], "a real block list is still a list");
+  const row = componentOf(fm, "mcps", "acme.md");
+  assert.equal(row.source_url, "");
+  assert.equal(row.source_repo, "");
+  assert.deepEqual(row.tags, []);
+});
+
 // ── L1 unit: TYPES is the 12 canonical types ─────────────────────────────────
 test("TYPES is the 12 canonical component types", () => {
   assert.ok(Array.isArray(TYPES));
   assert.equal(TYPES.length, 12, "exactly 12 types");
   for (const t of ["mcps", "skills", "subagents", "hooks", "claudemd-rules", "workflows"]) {
     assert.ok(TYPES.includes(t), `TYPES includes ${t}`);
+  }
+});
+
+test("parseFrontmatter reads a folded block after >-, |- and a comment, as the CONTRIBUTING template writes it", () => {
+  for (const marker of [">", ">-", "|-", ">      # REQUIRED. one sentence, folded (>)."]) {
+    const fm = parseFrontmatter(`---\nname: acme\ndescription: ${marker}\n  Drive a real browser\n  from an agent.\nlicense: MIT\n---\n`);
+    assert.equal(fm.description, "Drive a real browser from an agent.", marker);
+    assert.equal(fm.license, "MIT");
   }
 });
 
@@ -69,6 +88,13 @@ test("gradeComponent (L2) flags a husk (thin description)", () => {
   const husk = GOOD.replace(/description: >[\s\S]*?\n(?=\w)/, "description: x\n");
   const { l2 } = gradeComponent(husk);
   assert.ok(l2.length > 0, "flags behavioral drift / husk");
+});
+
+test("parseFrontmatter keeps every list item as text, so a tag of digits does not break the CLI's ranking", () => {
+  const fm = parseFrontmatter('---\nname: acme\nstars: 12\ntags: [benchmark, 2024, "3.0", true]\nrelated:\n  - 12306\n  - "other"\n---\n');
+  assert.deepEqual(fm.tags, ["benchmark", "2024", "3.0", "true"]);
+  assert.deepEqual(fm.related, ["12306", "other"]);
+  assert.equal(fm.stars, 12, "a number field is still a number");
 });
 
 // ── Chaos: garbage input must not throw ──────────────────────────────────────
@@ -382,6 +408,22 @@ test("the Ask interpreter offers only components that have rows, so /ask never s
   for (const c of offered) assert.ok(withRows.has(c), `${c} has rows, so its chip matches something`);
 });
 
+test("vertical: define is not DeFi and drag is not RAG, while DeFi, DefiLlama and RAG still count", () => {
+  const row = (name, description) => ({ name, type: "mcps", description, source_url: `https://github.com/a/${name}` });
+  const [schemas, board, yields, llama, docs] = computeRows([
+    row("schema-kit", "Define JSON schemas and validate user-defined types"),
+    row("board-kit", "Drag and drop cards on a board"),
+    row("yields", "DeFi yields and token swaps"),
+    row("tvl", "Protocol data from DefiLlama"),
+    row("docs-answers", "RAG over your own documents"),
+  ]);
+  assert.equal(schemas.vertical, null, "\"define\" names no industry");
+  assert.equal(board.vertical, null, "\"drag\" is not RAG");
+  assert.equal(yields.vertical, "finance");
+  assert.equal(llama.vertical, "finance");
+  assert.equal(docs.vertical, "ai-infra");
+});
+
 // ── robots.txt and sitemap.xml (static files in web/src/app, served at the site root) ─
 test("sitemap.xml lists every fixed page and every shelf, and robots.txt points to it", () => {
   const SITE = "https://armory-murex.vercel.app";
@@ -405,6 +447,26 @@ test("sitemap.xml lists every fixed page and every shelf, and robots.txt points 
   assert.match(robots, /^User-agent: \*$/m);
   assert.match(robots, new RegExp(`^Sitemap: ${SITE}/sitemap\\.xml$`, "m"));
   assert.doesNotMatch(robots, /^Disallow: \/\s*$/m, "crawlers may read the whole site");
+});
+
+test("domain: a restaurant is not REST and a logo is not a log, while REST, RESTful and logs still count", () => {
+  const row = (name, description) => ({ name, type: "mcps", description, source_url: `https://github.com/a/${name}` });
+  const [tables, undo, brand, freight, rest, restful, logs] = computeRows([
+    row("table-finder", "Find restaurants nearby and read their menus"),
+    row("undo-kit", "Restores deleted files"),
+    row("brand-kit", "Draw a logo in the style you pick"),
+    row("freight", "Logistics quotes for freight carriers"),
+    row("pets", "Calls any REST route"),
+    row("pets-two", "Calls RESTful routes"),
+    row("tail-kit", "Tail your logs"),
+  ]);
+  assert.equal(tables.domain, "other", "a restaurant is not REST");
+  assert.equal(undo.domain, "other", "restoring a file is not REST");
+  assert.equal(brand.domain, "other", "a logo is not a log");
+  assert.equal(freight.domain, "other", "logistics are not logs");
+  assert.equal(rest.domain, "back-end");
+  assert.equal(restful.domain, "back-end");
+  assert.equal(logs.domain, "observability");
 });
 
 // ── /stack guard: a pick below its shelf's top row must say why ───────────────

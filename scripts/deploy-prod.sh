@@ -13,6 +13,11 @@
 # sit behind Vercel's login, its pages are checked through `vercel curl`.
 #
 set -euo pipefail
+# Anything but no option or --no-alias stops here: a mistyped --no-alias would otherwise ship to production.
+case "$#:${1:-}" in
+  0:|1:--no-alias) ;;
+  *) echo "usage: bash scripts/deploy-prod.sh [--no-alias]" >&2; exit 2 ;;
+esac
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 ALIAS="armory-murex.vercel.app"
 PAGES=(/ /leaderboard /ask /formula /pipeline /status /browse /c /c/memory /stack /e/mcps/github-mcp /llms.txt)
@@ -34,9 +39,11 @@ preview=0; prod="--prod"
 echo "▸ vercel deploy ${prod:-(preview)} (archive=tgz)"
 # CLI 59 streams the build log and prints the deployment URL among it, on either stream — take the
 # last deployment URL it mentions rather than trusting "the last line of stdout".
-(cd "$WT/web" && vercel deploy $prod --yes --archive=tgz > /tmp/armory-deploy.out 2>&1) || true
-url="$(grep -oE 'https://armory-[a-z0-9]+-darwain\.vercel\.app' /tmp/armory-deploy.out | tail -1 || true)"  # no link: the next line says why
-[[ "$url" == https://* ]] || { echo "deploy failed:"; tail -40 /tmp/armory-deploy.out; exit 1; }
+# The log is this run's own: in one shared file, two deploys at once read each other's link.
+log="$(dirname "$WT")/deploy.out"
+(cd "$WT/web" && vercel deploy $prod --yes --archive=tgz > "$log" 2>&1) || true
+url="$(grep -oE 'https://armory-[a-z0-9]+-darwain\.vercel\.app' "$log" | tail -1 || true)"  # no link: the next line says why
+[[ "$url" == https://* ]] || { echo "deploy failed:"; tail -40 "$log"; exit 1; }
 echo "  deployment: $url"
 
 echo "▸ waiting for READY"

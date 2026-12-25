@@ -69,9 +69,13 @@ function slotFor(slug: string, sp: Params): Slot {
   // The pick, then its runners-up in score order (CP138 T23).
   const picks = [...resolved.slice(0, 1), ...picksInScoreOrder(resolved.slice(1))];
   const pickNames = new Set(picks.map((p) => p.armoryName as string));
-  const alternates = rowsFor(slug)
-    .filter((r) => r.universal != null && !pickNames.has(r.name))
-    .slice(0, ALTERNATES);
+  const raw = sp[slug];
+  const asked = Array.isArray(raw) ? raw[0] : raw;
+  const others = rowsFor(slug).filter((r) => !pickNames.has(r.name));
+  const top = others.filter((r) => r.universal != null).slice(0, ALTERNATES);
+  // A row a share link names stays an option after a re-rank moves it below the top rows, so the link keeps its stack.
+  const linked = top.some((r) => r.name === asked) ? undefined : others.find((r) => r.name === asked);
+  const alternates = linked ? [...top, linked] : top;
   const score = (r: CanonRow | null) => (r?.universal != null ? ` · ${r.universal.toFixed(1)}` : "");
   const ours = (r: CanonRow | null) => (r?.ours ? " · ours" : "");
 
@@ -83,12 +87,14 @@ function slotFor(slug: string, sp: Params): Slot {
       label: `${p.row?.title || p.name}${score(p.row)}${ours(p.row)}`,
       group: i === 0 ? "The pick" : "Runners-up",
     })),
-    ...alternates.map((r) => ({ value: r.name, label: `${r.title || r.name}${score(r)}${ours(r)}`, group: "Top of the shelf" })),
+    ...alternates.map((r) => ({
+      value: r.name,
+      label: `${r.title || r.name}${score(r)}${ours(r)}`,
+      group: r === linked ? "In this link" : "Top of the shelf",
+    })),
     { value: NONE, label: "Leave this slot out", group: "" },
   ];
 
-  const raw = sp[slug];
-  const asked = Array.isArray(raw) ? raw[0] : raw;
   const defaultName = picks[0]?.armoryName ?? NONE;
   const chosen = asked && options.some((o) => o.value === asked) ? asked : defaultName;
 

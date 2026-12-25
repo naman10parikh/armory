@@ -7,7 +7,7 @@ license: MIT
 ---
 # every-app-open-seo
 
-Open source alternative to Semrush and Ahrefs
+Use when an agent needs live search data for a site, without a Semrush or Ahrefs seat. Covers keyword research, rank tracking, competitor and backlink research, and Google Search Console performance.
 
 **Source:** https://github.com/every-app/open-seo
 

@@ -62,6 +62,8 @@ interface Row {
   name: string;
   /** The catalog's title, when the slug alone would not do; the examples print `title || name`. */
   title?: string;
+  /** GitHub answered 0 stars. The engine reads 0 and "never answered" as the same missing signal. */
+  zeroStars?: boolean;
   desc: string;
   url: string | null;
   kind: string;
@@ -90,7 +92,8 @@ function load(): Row[] {
   const cat = JSON.parse(readCatalogText());
   const rows = computeRows(cat.components) as Row[];
   // The engine keeps the catalog's order (row i is component i) but not its `title`.
-  (cat.components as { title?: unknown }[]).forEach((c, i) => {
+  (cat.components as { title?: unknown; stars?: unknown }[]).forEach((c, i) => {
+    rows[i].zeroStars = c.stars === 0;
     const title = titleOf(c);
     if (title) rows[i].title = title;
   });
@@ -98,9 +101,10 @@ function load(): Row[] {
 }
 
 const n = (v: number) => v.toLocaleString();
-// Two decimals, trailing zeros dropped. The two halves are shown EXACT so they always add to the
+// Four decimals, as the engine keeps, trailing zeros dropped (two rounded 40.597 up to 40.6 beside the
+// score 40.5). The two halves are shown EXACT so they always add to the
 // score; only the final score is cut to one decimal, never rounded up, and §04 says so.
-const ex = (v: number) => String(+v.toFixed(2));
+const ex = (v: number) => String(+v.toFixed(4));
 
 /**
  * Turn a row into its visible arithmetic — the proof the formula is not a black box.
@@ -188,7 +192,8 @@ export default function FormulaPage() {
   // `kind` is the engine's own classifier (the same one that picks each signal's percentile pool),
   // so these buckets can never disagree with how a row was actually scored.
   const blank = rows.filter((r) => r.scores.universal == null);
-  const root = blank.filter((r) => r.kind === "github-root");
+  const root = blank.filter((r) => r.kind === "github-root" && r.zeroStars);
+  const unread = blank.filter((r) => r.kind === "github-root" && !r.zeroStars);
   const inside = blank.filter((r) => r.kind === "github-file");
   const elsewhere = blank.filter((r) => r.kind !== "github-root" && r.kind !== "github-file" && r.url);
   const nowhere = blank.filter((r) => !r.url);
@@ -269,7 +274,7 @@ export default function FormulaPage() {
       <Section
         n="05"
         title="Coverage"
-        lead={`${n(blank.length)} unranked rows across ${n(repos.size)} GitHub repositories, each checked on GitHub.`}
+        lead={`${n(blank.length)} unranked rows across ${n(repos.size)} GitHub repositories.`}
         info="A repository can appear in more than one row, so the counts below are rows. Most have nothing to measure yet."
       >
         <Coverage
@@ -277,6 +282,7 @@ export default function FormulaPage() {
           total={total}
           buckets={[
             { rows: root.length, label: "Repository with 0 stars", fix: "Needs a first star", fixable: false },
+            { rows: unread.length, label: "Repository with no star count on file", fix: "Needs a GitHub read", fixable: true },
             { rows: inside.length, label: "File inside a repository (the parent's stars are not counted)", fix: "Needs its own signal", fixable: true },
             { rows: elsewhere.length, label: "Registry listing with install counts", fix: "Pending registry fetch", fixable: true },
             { rows: nowhere.length, label: "No public source", fix: nowhere.length ? "Unrankable" : "None", fixable: false },

@@ -55,7 +55,10 @@ export function createServer(): McpServer {
       }),
     },
     async ({ name }) => {
-      const component = loadCatalog().components.find((e: Component) => e.name === name.trim());
+      // Two shelves can hold the name: take the one more people use, the row `armory get` and `armory install` take.
+      const component = loadCatalog()
+        .components.filter((e: Component) => e.name === name.trim())
+        .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))[0];
       if (!component) {
         return {
           isError: true,
@@ -128,8 +131,13 @@ export function createServer(): McpServer {
       }),
     },
     async ({ component, domain, sort, ascending, limit }) => {
-      const { leaderboard } = (await import(engineUrl())) as typeof import("../../lib/rank.mjs");
-      const lb = leaderboard({ component, domain, sort, dir: ascending ? "asc" : "desc", limit });
+      const { leaderboard, computeRows, rankRows } = (await import(engineUrl())) as typeof import("../../lib/rank.mjs") & {
+        computeRows: (c: unknown[]) => unknown[];
+        rankRows: (rows: unknown[], query: object) => unknown;
+      };
+      const query = { component, domain, sort, dir: ascending ? ("asc" as const) : ("desc" as const), limit };
+      // leaderboard reads (and caches) the catalog beside the engine; ARMORY_ROOT names another one.
+      const lb = process.env.ARMORY_ROOT ? rankRows(computeRows(loadCatalog().components), query) : leaderboard(query);
       return { content: [{ type: "text" as const, text: JSON.stringify(lb, null, 2) }] };
     }
   );

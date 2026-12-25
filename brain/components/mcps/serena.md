@@ -27,4 +27,6 @@ curl -sL https://raw.githubusercontent.com/davila7/claude-code-templates/main/cl
 ```
 
 ## Notes
+Security: use serena-agent 1.7.0 or later. In 1.6.1 and earlier, opening a hostile repository runs its code ([GHSA-pp25-4cg4-qcr9](https://about.gitlab.com/blog/critical-rce-in-serena/)). This config runs a local copy of Serena, so check that copy's version.
+
 Extracted from [`davila7/claude-code-templates`](https://github.com/davila7/claude-code-templates/blob/main/cli-tool/components/mcps/devtools/serena.json) — devtools category. Type: mcps. Pending verify -> promote.

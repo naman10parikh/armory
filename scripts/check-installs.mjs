@@ -39,6 +39,7 @@ function parseRunCommand(text) {
       .map((t) => t.replace(/^["'`]+/, "").replace(/["'`.,;)]+$/, ""));
     const args = slice.slice(1).filter((a) => a.length > 0 && !a.includes("&&"));
     if (args.length === 0 && slice[0] !== "docker") continue;
+    if (slice[0] === "docker" && ["pull", "build"].includes(args[0])) continue;
     return { command: slice[0], args };
   }
   return null;
@@ -50,7 +51,12 @@ function installSection(full) {
   const start = lines.findIndex((l) => /^#{1,6}\s+how to install/i.test(l));
   if (start === -1) return body.trim();
   const out = [];
-  for (let i = start + 1; i < lines.length && !/^#{1,6}\s+\S/.test(lines[i]); i += 1) out.push(lines[i]);
+  let fenced = false; // inside a code block a line that starts with # is a comment, not a heading
+  for (let i = start + 1; i < lines.length; i += 1) {
+    if (/^\s*(`{3,}[^`]*$|~~~)/.test(lines[i])) fenced = !fenced;
+    else if (!fenced && /^#{1,6}\s+\S/.test(lines[i])) break;
+    out.push(lines[i]);
+  }
   return out.join("\n").trim();
 }
 
@@ -184,7 +190,13 @@ for (const cmd of ["npx", "uvx", "docker"]) {
   if (of.length) console.log(`  ${cmd}: ${of.length} · published from the row's own repository ${of.filter((r) => r.match).length} · not ${of.filter((r) => !r.match).length}`);
 }
 console.log(`shown on the site: ${count((r) => r.match)} · hidden: ${count((r) => !r.match)}`);
-if (write) {
+// A registry that did not answer says nothing about a package, so it must not replace an earlier answer.
+const failed = all.filter((r) => r.why?.startsWith("lookup failed"));
+if (failed.length) {
+  console.error(`${failed.length} registry lookups failed (first: ${failed[0].package}, ${failed[0].why})${write ? "; nothing written, run it again" : ""}`);
+  process.exitCode = 1;
+}
+if (write && !failed.length) {
   writeFileSync(OUT, JSON.stringify({
     checked_at: new Date().toISOString(),
     rule: "An install command that downloads a package by name is shown only when the registry says that package is published from the component's own GitHub repository (for a ghcr.io image, its owner).",

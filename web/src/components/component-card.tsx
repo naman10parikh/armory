@@ -32,9 +32,12 @@ export interface ComponentScore {
 export function ComponentCard({
   component,
   score = null,
+  installable = isInstallable(component.type, component.name, component.source_url),
 }: {
   component: Component;
   score?: ComponentScore | null;
+  /** The board row's answer, which also knows when another row takes the name (src/lib/install-name.ts). */
+  installable?: boolean;
 }) {
   const href = `/e/${component.type}/${component.name}`;
   const contributedBy = contributorOf(component.tags);
@@ -117,7 +120,7 @@ export function ComponentCard({
             restored). */}
         <div className="relative z-10 mt-4 border-t border-line-subtle pt-3">
           <div className="flex items-center justify-between gap-2">
-            {isInstallable(component.type, component.name, component.source_url) ? (
+            {installable ? (
               <QuickInstall component={component} />
             ) : (
               <NoInstall source={component.source_url} />

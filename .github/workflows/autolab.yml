@@ -35,7 +35,11 @@ jobs:
     env:
       ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
     steps:
+      # The push login is not saved in the clone, because the discovery agent below reads the open web.
+      # The commit step at the end sets it.
       - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: "24"
@@ -65,6 +69,14 @@ jobs:
           else
             echo "claude -p discovery completed."
           fi
+
+      # 0b. ingest/daily-por.md lets the agent add new files and append to MASTER-TODO.md. Every other tracked
+      #     file goes back to the commit this run started from, before a later step runs it with a token.
+      - name: Undo discovery edits to existing files
+        if: ${{ env.ANTHROPIC_API_KEY != '' }}
+        run: |
+          git reset -q "$GITHUB_SHA"
+          git checkout -q "$GITHUB_SHA" -- . ':(exclude)MASTER-TODO.md'
 
       # 1. DETERMINISTIC crawl of the refreshable live-API registries (fault-isolated).
       - name: Crawl refreshable API sources
@@ -160,6 +172,8 @@ jobs:
 
       # 5. Commit + push only if something changed. Append one audit line.
       - name: Commit growth if changed
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if git diff --quiet && git diff --cached --quiet; then
             echo "autolab: no net-new components this run."
@@ -172,5 +186,6 @@ jobs:
           git add -A
           git commit -m "chore(autolab): nightly self-improve refresh → ${TOTAL} components [skip ci]"
           # A push to main during the run (it takes about 12 minutes) would reject this one; replay on top of it.
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
           git pull --rebase origin main
           git push

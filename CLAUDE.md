@@ -19,6 +19,8 @@ what is specific to Claude Code.
 
 ## Working here
 
+- Never delete a folder you did not make. Put scratch files in a new folder from `mktemp -d`, because other sessions
+  share `$TMPDIR`.
 - Never put a cataloged component in `.claude/`. Until 25 December 2026 it held 2,956 of them, and every chat here
   loaded 256 strangers' rules (about a million characters) and listed 804 sub-agents. A test now stops that.
 - Run `pnpm test && pnpm eval` before you say a change is done. For a catalog change, also run

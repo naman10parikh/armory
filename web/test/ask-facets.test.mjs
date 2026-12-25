@@ -22,6 +22,7 @@ for (const [from, to] of [
   ['"./catalog-file"', '"./catalog-file.mjs"'],
   ['"./installable"', '"./installable.mjs"'],
   ['"./format"', JSON.stringify(new URL("../src/lib/format.ts", import.meta.url).href)],
+  ['"./install-name"', JSON.stringify(new URL("../src/lib/install-name.ts", import.meta.url).href)],
   ['"../../lib/rank.mjs"', JSON.stringify(new URL("../../lib/rank.mjs", import.meta.url).href)],
 ]) {
   assert.ok(src.includes(from), `ask-core.ts imports ${from} as this test expects`);

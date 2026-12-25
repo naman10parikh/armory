@@ -26,5 +26,7 @@ To click through a web flow or drive an Electron app.
 ## How to install / invoke
 `npm install -g agent-browser`, then `agent-browser install` (gets Chrome). Guide: `agent-browser skills get core`.
 
+For an Electron app on macOS, quit it first: the port flag only works at launch. Then run `open -a "Slack" --args --remote-debugging-port=9222` and `agent-browser connect 9222` ([source](https://raw.githubusercontent.com/vercel-labs/agent-browser/main/skill-data/electron/SKILL.md)).
+
 ## Notes
 Surfaced by the Sentinel→Armory feed (practitioner mentions), 2026-09-02. Pending verify → promote.

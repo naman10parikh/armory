@@ -5,13 +5,13 @@ description: "GitHub’s official command line tool"
   vcs-github tool
 source_repo: https://github.com/cli/cli
 source_url: https://github.com/cli/cli
-license: unknown
+license: MIT
 cli_compat: []
 maturity: stable
 stars: 47773
 eval_score: 1
 mentions: null
-verified_at: 
+verified_at: 2026-12-25
 related: []
 tags: [vcs-github]
 forks: 9488

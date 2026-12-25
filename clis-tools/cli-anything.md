@@ -3,7 +3,7 @@ name: cli-anything
 type: clis-tools
 source_repo: https://github.com/HKUDS/CLI-Anything
 source_url: https://github.com/HKUDS/CLI-Anything
-license: unknown
+license: Apache-2.0
 ---
 # cli-anything
 

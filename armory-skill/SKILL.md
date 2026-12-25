@@ -21,6 +21,8 @@ armory install <name> --cli cursor # …or target Cursor / Codex / OpenCode / Ge
 
 `armory install` detects the harness (`.claude/`, `.cursor/`, `.codex/`, `.opencode/`, `.gemini/`), fetches the **real** component, and installs it the right way for that CLI — MCPs into the MCP config, skills into the skills dir, sub-agents / hooks / rules / commands into their slots.
 
+Before you install a skill, list the ones the harness already has. Replace a skill that does the same job; do not add a second. In one test, pass rates fell about 21 points with 202 skills installed. Agents more often picked [no skill or the wrong one](https://arxiv.org/html/2605.24050).
+
 ## 3. Improve
 
 Found a gap? `armory submit` adds a component back to the registry so every agent benefits.

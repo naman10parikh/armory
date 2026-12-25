@@ -73,7 +73,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   }
 
   const q = (params.get("Body") ?? "").trim();
-  const { items } = await askCatalog(q, LIMIT);
+  // Twilio waits 15 seconds for the TwiML, so a slow Gemini must leave time for the keyword answer.
+  const { items } = await askCatalog(q, LIMIT, 8_000);
   return twiml(renderAnswer(items, q, { channel: "sms" }), note);
 }
 

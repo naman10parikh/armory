@@ -11,14 +11,14 @@ maturity: beta
 stars: null
 eval_score: null
 verified_at: 2026-05-27
-related: []
+related: [gwscli]
 tags: [google-workspace, workflows]
 ---
 ## What it is
 gws CLI: Shared patterns for authentication, global flags, and output formatting.
 
 ## When to use it
-Use this if you already work with `gws`, a community project. Google supports a separate tool built for agents, [`gwscli`](https://developers.google.com/workspace/guides/workspace-cli), and encourages `gws` users to move to it. In `gws`, `--sanitize` only warns by default; it does not block.
+Use this if you already work with `gws`, a community project. Google supports a separate tool built for agents, [`gwscli`](https://developers.google.com/workspace/guides/workspace-cli), and encourages `gws` users to move to it. In `gws`, `--sanitize` needs a template from Model Armor, Google Cloud's prompt injection filter, and only warns by default. To block, set [`GOOGLE_WORKSPACE_CLI_SANITIZE_MODE=block`](https://github.com/googleworkspace/cli). Even then, if the scan itself fails, `gws` prints a warning and [returns the content unscanned](https://github.com/googleworkspace/cli/blob/main/crates/google-workspace-cli/src/executor.rs).
 
 ## How to install / invoke
 ```bash

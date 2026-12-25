@@ -3,7 +3,7 @@ name: zellij
 type: clis-tools
 source_repo: https://github.com/zellij-org/zellij
 source_url: https://github.com/zellij-org/zellij
-license: unknown
+license: MIT
 ---
 # zellij
 

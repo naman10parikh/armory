@@ -15,8 +15,8 @@
 //   node ingest/vendor.mjs --apply   # reset + copy everything
 
 import {
-  existsSync, mkdirSync, rmSync, readdirSync, statSync,
-  writeFileSync, readFileSync, copyFileSync,
+  existsSync, mkdirSync, rmSync, readdirSync, statSync, lstatSync,
+  writeFileSync, readFileSync, copyFileSync, renameSync,
 } from "node:fs";
 import { join, dirname, basename, extname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -36,12 +36,13 @@ function slugify(s) {
     .slice(0, 80) || "untitled";
 }
 
-function uniqueSlug(base, seen) {
+// Two files clash only with the same extension: a hook's guard.json runs the guard.py beside it by that name.
+function uniqueSlug(base, seen, ext = "") {
   let name = base;
-  if (!seen.has(name)) { seen.add(name); return name; }
+  if (!seen.has(name + ext)) { seen.add(name + ext); return name; }
   for (let n = 2; ; n++) {
     const cand = `${name}-${n}`;
-    if (!seen.has(cand)) { seen.add(cand); return cand; }
+    if (!seen.has(cand + ext)) { seen.add(cand + ext); return cand; }
   }
 }
 
@@ -63,12 +64,13 @@ function resetVendoredDir(p) {
   }
 }
 
+// Real files only. A link in a stranger's repository can point at any file on this computer.
 function walkFiles(dir, pred, acc = []) {
-  if (!existsSync(dir)) return acc;
+  if (!existsSync(dir) || lstatSync(dir).isSymbolicLink()) return acc;
   for (const e of readdirSync(dir, { withFileTypes: true })) {
     const full = join(dir, e.name);
     if (e.isDirectory()) walkFiles(full, pred, acc);
-    else if (pred(e.name, full)) acc.push(full);
+    else if (e.isFile() && pred(e.name, full)) acc.push(full);
   }
   return acc;
 }
@@ -77,14 +79,18 @@ function walkFiles(dir, pred, acc = []) {
 function clone(repo, name) {
   const dest = join(TMP, name);
   if (existsSync(dest)) return dest; // already present
+  // Cloned beside it and renamed when whole: a half clone must never count as a cached one on the next run.
+  const part = `${dest}.part-${process.pid}`;
   try {
     console.log(`  cloning ${repo} → ${dest} ...`);
     execSync(
-      `git clone --depth 1 --quiet https://github.com/${repo}.git "${dest}"`,
+      `git clone --depth 1 --quiet https://github.com/${repo}.git "${part}"`,
       { stdio: ["ignore", "ignore", "pipe"], timeout: 90_000 },
     );
+    renameSync(part, dest);
     return dest;
   } catch (e) {
+    rmSync(part, { recursive: true, force: true });
     const msg = e.stderr ? e.stderr.toString().trim() : String(e);
     console.warn(`  ⚠  SKIP ${repo}: ${msg.slice(0, 120)}`);
     return null;
@@ -123,7 +129,7 @@ function withProvenance(content, owner, repo, license, ext) {
 // Copy a single source file to destDir/<slug>.<ext> with provenance header.
 // Returns the slug used.
 function vendorFile(srcPath, destDir, slug, ext, owner, repo, license, seen) {
-  const finalSlug = uniqueSlug(slug, seen);
+  const finalSlug = uniqueSlug(slug, seen, ext);
   const destName = `${finalSlug}${ext}`;
   const destPath = join(destDir, destName);
   if (!DRY_RUN) {
@@ -140,18 +146,22 @@ function vendorSkillDir(skillDir, destDir, slug, owner, repo, license, seen) {
   const finalSlug = uniqueSlug(slug, seen);
   const destSkillDir = join(destDir, finalSlug);
   if (!DRY_RUN) {
-    ensureDir(destSkillDir);
-    const files = readdirSync(skillDir, { withFileTypes: true });
-    for (const f of files) {
-      if (!f.isFile()) continue;
-      const srcFile = join(skillDir, f.name);
-      const ext = extname(f.name);
-      // Only these can hold the comment. A PDF, a requirements.txt or a .js file breaks with one, so the rest is
-      // copied byte for byte; the SKILL.md beside it names the source.
-      if (![".md", ".py", ".sh"].includes(ext)) { copyFileSync(srcFile, join(destSkillDir, f.name)); continue; }
-      const content = withProvenance(readFileSync(srcFile, "utf8"), owner, repo, license, ext);
-      writeFileSync(join(destSkillDir, f.name), content, "utf8");
-    }
+    const copyDir = (from, to) => {
+      ensureDir(to);
+      for (const f of readdirSync(from, { withFileTypes: true })) {
+        const srcFile = join(from, f.name);
+        const destFile = join(to, f.name);
+        if (f.isDirectory()) { copyDir(srcFile, destFile); continue; } // scripts/, assets/: SKILL.md calls them by path
+        if (!f.isFile()) continue;
+        const ext = extname(f.name);
+        // Only these can hold the comment. A PDF, a requirements.txt or a .js file breaks with one, so the rest is
+        // copied byte for byte; the SKILL.md beside it names the source.
+        if (![".md", ".py", ".sh"].includes(ext)) { copyFileSync(srcFile, destFile); continue; }
+        const content = withProvenance(readFileSync(srcFile, "utf8"), owner, repo, license, ext);
+        writeFileSync(destFile, content, "utf8");
+      }
+    };
+    copyDir(skillDir, destSkillDir);
   }
   return finalSlug;
 }
@@ -434,7 +444,8 @@ async function main() {
   // anthropics/skills → skills
   if (cloneDirs.anthropicSkills) {
     console.log("anthropics/skills …");
-    processSkillsRepo(cloneDirs.anthropicSkills, "anthropics", "skills", "MIT", destSkills, seenS);
+    // Each skill there has its own licence (some Apache-2.0, some proprietary), so no single one is named.
+    processSkillsRepo(cloneDirs.anthropicSkills, "anthropics", "skills", "see upstream license", destSkills, seenS);
   }
 
   // obra/superpowers → skills

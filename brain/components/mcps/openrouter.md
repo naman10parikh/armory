@@ -32,5 +32,6 @@ The source page has the steps for other agents.
 ## Notes
 - `send-message`, `send-batch` and the image, speech and video tools can spend credits.
 - Sign-in creates a separate API key with a 10 dollar spend cap, which you can change on the approval screen. The key expires within 7 days, so sign in again then.
+- An agent that cannot sign in can [send an existing key](https://openrouter.ai/docs/cookbook/coding-agents/generate-images-in-claude-code.md): add `--header "Authorization: Bearer $OPENROUTER_API_KEY"` to the `mcp add` command. On a shared machine, other local processes may see that key, so give it a low spend cap.
 - Benchmark scores come from Artificial Analysis and Design Arena. They are not results on your task.
 - Listed from the official docs, not run.

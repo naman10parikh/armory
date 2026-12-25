@@ -26,6 +26,7 @@ import {
   fetchBytes,
   listDir,
   fetchNpmName,
+  commitOf,
   parseRunCommand,
   DOWNLOADING,
   packageOf,
@@ -207,7 +208,7 @@ function installSkill(report: InstallReport, ref: RepoRef, opts: InstallOptions)
   const skillDir = `${spec.dir}/${report.component.name}`;
   // Determine the source directory: a blob URL's parent, a tree URL's path, or
   // the repo root.
-  const sourceDir = ref.isFile ? ref.path.replace(/\/[^/]+$/, "") : ref.path;
+  const sourceDir = ref.isFile ? ref.path.replace(/\/?[^/]+$/, "") : ref.path;
   const entries = sourceDir ? listDir(ref, sourceDir) : [];
 
   if (entries.length > 0) {
@@ -232,6 +233,11 @@ function installSkill(report: InstallReport, ref: RepoRef, opts: InstallOptions)
     content = fetchFile(ref, skillFile);
   } catch {
     notInstalled(report, `has no ${skillFile} in ${ref.owner}/${ref.repo}; the repository is not one skill Armory can place`);
+    return;
+  }
+  // The file is there but its folder could not be listed: the skill may have more files, so do not claim it whole.
+  if (sourceDir) {
+    notInstalled(report, `sits in ${sourceDir} of ${ref.owner}/${ref.repo}, and GitHub did not list that folder, so its other files would be missing (try again after \`gh auth login\`)`);
     return;
   }
   report.steps.push(
@@ -343,7 +349,10 @@ export function runInstall(name: string, opts: InstallOptions): InstallReport {
     return report;
   }
   // A file-type row that points at a whole repository installs the file its note names, if it names one.
-  const target = FILE_TYPES.includes(type) && !ref.path ? namedArtifact(body, ref) ?? ref : ref;
+  const source = FILE_TYPES.includes(type) && !ref.path ? namedArtifact(body, ref) ?? ref : ref;
+  // Every file comes from one commit, so a push during the install cannot mix two versions.
+  const commit = FILE_TYPES.includes(type) ? commitOf(source) : null;
+  const target = commit ? { ...source, ref: commit } : source;
   switch (type) {
     case "mcps":
       installMcp(report, body, ref, opts);
@@ -365,6 +374,14 @@ export function runInstall(name: string, opts: InstallOptions): InstallReport {
       break;
     default:
       installPrintOnly(report);
+  }
+  // A skipped file is an older copy from an unknown commit, so name the commit only when every file was written.
+  const wroteAll = report.steps.some((s) => s.action === "wrote-file") && !report.steps.some((s) => s.action === "skipped");
+  if (commit && wroteAll) {
+    const repo = `${source.owner}/${source.repo}`;
+    report.followUp.push(
+      `Note the commit these files come from: ${commit} of ${repo}. Before you install a newer one, read what changed: https://github.com/${repo}/compare/${commit}...${source.ref}`,
+    );
   }
   // Claude Code keeps these names for its own commands and does not load a custom one that uses them. A steward
   // skill is left out: Claude Code reads that file as instructions, so it should keep its name.

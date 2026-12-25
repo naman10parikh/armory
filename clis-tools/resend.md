@@ -3,7 +3,7 @@ name: resend
 type: clis-tools
 source_repo: https://github.com/resend/resend-node
 source_url: https://github.com/resend/resend-node
-license: unknown
+license: MIT
 ---
 # resend
 
