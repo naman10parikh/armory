@@ -3,6 +3,9 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 
+// The commit `main` points at ("" when GitHub cannot say), and the ref of every file and folder asked for.
+const github = vi.hoisted(() => ({ commit: "", refs: [] as string[] }));
+
 // A stand-in for `gh api`: one skill folder with a text file, a binary file and a subfolder. No network.
 vi.mock("node:child_process", () => {
   const file = (path: string) => ({ name: path.split("/").pop(), type: "file", path });
@@ -16,6 +19,9 @@ vi.mock("node:child_process", () => {
     "skills/pdf/scripts/fill.py": Buffer.from("print('fill')\n"),
   };
   const execFileSync = (cmd: string, args: string[]): string => {
+    if (cmd === "gh" && github.commit && args[1] === "repos/acme/skills/commits/main") return `${github.commit}\n`;
+    const ref = /\?ref=(.+)$/.exec(args[1] ?? "")?.[1];
+    if (ref) github.refs.push(ref);
     const path = /\/contents\/([^?]+)/.exec(args[1] ?? "")?.[1] ?? "";
     if (cmd === "gh" && args[3] === ".content" && files[path]) return files[path].toString("base64");
     if (cmd === "gh" && args[3] !== ".content" && folders[path]) return folders[path].map((e) => JSON.stringify(e)).join("\n");
@@ -30,6 +36,8 @@ let root = "";
 let project = "";
 
 beforeEach(() => {
+  github.commit = "";
+  github.refs = [];
   root = mkdtempSync(join(tmpdir(), "armory-skill-root-"));
   project = mkdtempSync(join(tmpdir(), "armory-skill-project-"));
   mkdirSync(join(root, "brain"));
@@ -56,5 +64,20 @@ describe("armory install of a skill folder", () => {
     expect(readFileSync(join(skill, "SKILL.md"), "utf8")).toBe("# pdf\n");
     expect(existsSync(join(skill, "scripts", "fill.py"))).toBe(true);
     expect([...readFileSync(join(skill, "logo.png"))]).toEqual([0x89, 0x50, 0x4e, 0x47, 0xff, 0x00, 0xfe]);
+  });
+
+  it("fetches every file from one commit and names it, but not when it kept an older file", () => {
+    github.commit = "0123456789abcdef0123456789abcdef01234567";
+    const install = () => runInstall("pdf", { cli: "claude", to: project, force: false, dryRun: false });
+    const report = install();
+    expect(installedSomething(report)).toBe(true);
+    expect([...new Set(github.refs)]).toEqual([github.commit]);
+    expect(report.followUp.join()).toContain(`https://github.com/acme/skills/compare/${github.commit}...main`);
+
+    rmSync(join(project, ".claude", "skills", "pdf", "logo.png"));
+    github.commit = "89abcdef0123456789abcdef0123456789abcdef";
+    const again = install();
+    expect(again.steps.map((s) => s.action).sort()).toEqual(["skipped", "skipped", "wrote-file"]);
+    expect(again.followUp).toEqual([]);
   });
 });

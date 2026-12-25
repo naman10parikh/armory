@@ -44,6 +44,15 @@ function validate() {
       }
     }
   }
+  // A folder that is not a category: catalog.mjs never reads it, so a component in it would never be listed.
+  for (const entry of existsSync(COMPONENTS) ? readdirSync(COMPONENTS, { withFileTypes: true }) : []) {
+    if (!entry.isDirectory() || TYPES.includes(entry.name)) continue;
+    for (const file of readdirSync(join(COMPONENTS, entry.name))) {
+      if (!file.endsWith(".md") || /^(README|MOC|index)\.md$/i.test(file) || basename(file, ".md") === entry.name) continue;
+      checked += 1;
+      errors.push(`components/${entry.name}/${file}: folder "${entry.name}" is not one of the 12 valid categories`);
+    }
+  }
   return { checked, errors };
 }
 

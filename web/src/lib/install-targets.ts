@@ -145,6 +145,9 @@ const STARTS_LOCAL = /^--?\w|^(?:~|\.{1,2})?\/|\.(?:[cm]?[jt]s|pyz?)$/i;
 const startsLocal = (command: string, first: string): boolean =>
   STARTS_LOCAL.test(first) || (command === "uv" && (first === "run" || first === "tool"));
 
+// A line that prepares Python (`python -m pip install …`, `python3 -m venv .venv`) does not start the server.
+const SETS_UP = /^-m (?:pip|pipx|venv|virtualenv|ensurepip)(?: |$)/;
+
 // Scan free text (a description) for the first plausible MCP run-command, the
 // same heuristic the CLI uses. Many migrated MCP descriptions embed
 // `Install: \`npx -y <pkg>\``, so we can surface the real command client-side.
@@ -161,8 +164,13 @@ export function parseRunCommand(text: string): RunCommand | null {
     const command = slice[0];
     const args = slice.slice(1).filter((a) => a.length > 0 && !a.includes("&&"));
     if (args.length === 0 && command !== "docker") continue;
+    if (SETS_UP.test(args.join(" "))) continue;
     if (!DOWNLOADING.has(command) && !startsLocal(command, args[0])) continue;
-    return { command, args };
+    // Nothing trims a local command later, so when the note quotes it, only the quoted part counts, not the sentence.
+    const quoted = DOWNLOADING.has(command)
+      ? null
+      : [...raw.matchAll(/`([^`]+)`/g)].map((m) => parseRunCommand(m[1])).find((r) => r?.command === command);
+    return quoted ?? { command, args };
   }
   return null;
 }

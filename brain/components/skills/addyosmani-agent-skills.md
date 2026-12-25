@@ -24,7 +24,8 @@ pushed_at: "2026-12-23T22:32:00Z"
 An agent says work is done without showing proof.
 
 ## How to install / invoke
-Any agent: `npx skills add addyosmani/agent-skills`
+- Any agent, all 26 skills: `npx skills add addyosmani/agent-skills`
+- One skill only: add `--skill code-review-and-quality`, or another name from the [README](https://github.com/addyosmani/agent-skills#readme).
 
 ## Notes
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25. Install command not yet run.

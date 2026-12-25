@@ -76,15 +76,21 @@ function AskContent() {
 
   // The number of the newest request: an earlier query's late answer never replaces a later one's.
   const latest = useRef(0);
+  // The queries this page put in the URL itself, so a link or Back that changes `?q=` can be told apart.
+  const written = useRef<string[]>([]);
   const ask = useCallback(
     (query: string) => {
       const trimmed = query.trim();
+      written.current.push(trimmed);
       setQ(trimmed);
       router.replace(trimmed ? `${pathname}?q=${encodeURIComponent(trimmed)}` : pathname, {
         scroll: false,
       });
       if (!trimmed) {
+        latest.current++; // an answer still on its way belongs to no query now
         setData(null);
+        setErr("");
+        setLoading(false);
         return;
       }
       const turn = ++latest.current;
@@ -100,7 +106,9 @@ function AskContent() {
           if (turn === latest.current) setData(d);
         })
         .catch((e) => {
-          if (turn === latest.current) setErr(String(e));
+          if (turn !== latest.current) return;
+          setData(null); // an earlier query's answer never stands under the query that failed
+          setErr(String(e));
         })
         .finally(() => {
           if (turn === latest.current) setLoading(false);
@@ -117,12 +125,18 @@ function AskContent() {
     if (q) ask(q);
   }, [q, ask]);
 
-  const reset = useCallback(() => {
-    setQ("");
-    setData(null);
-    setErr("");
-    router.replace(pathname, { scroll: false });
-  }, [pathname, router]);
+  // Follow the URL when something else changes it: the nav's Ask link, or Back and Forward.
+  const urlQ = (searchParams.get("q") || "").trim();
+  const seenUrlQ = useRef(urlQ);
+  useEffect(() => {
+    if (seenUrlQ.current === urlQ) return;
+    seenUrlQ.current = urlQ;
+    const own = written.current.indexOf(urlQ);
+    written.current = own === -1 ? [] : written.current.slice(own + 1);
+    if (own === -1) ask(urlQ);
+  }, [urlQ, ask]);
+
+  const reset = useCallback(() => ask(""), [ask]);
 
   const degraded = data?.reason === "no_key" || data?.reason === "gemini_error";
   const items = data?.items ?? [];

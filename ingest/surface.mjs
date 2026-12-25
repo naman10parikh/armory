@@ -22,6 +22,7 @@ import {
 } from "node:fs";
 import { join, dirname, basename } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseFrontmatter } from "./catalog.mjs";
 
 const DRY_RUN = !process.argv.includes("--apply");
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
@@ -85,25 +86,8 @@ function resetDir(p) {
   mkdirSync(p, { recursive: true });
 }
 
-/** Parse YAML frontmatter from a markdown file. Returns an object. */
-function parseFrontmatter(content) {
-  const m = content.match(/^---\n([\s\S]*?)\n---/);
-  if (!m) return {};
-  const fm = {};
-  for (const line of m[1].split("\n")) {
-    const colon = line.indexOf(":");
-    if (colon < 0) continue;
-    const key = line.slice(0, colon).trim();
-    let val = line.slice(colon + 1).trim();
-    // strip inline YAML string quotes
-    if ((val.startsWith("'") && val.endsWith("'")) ||
-        (val.startsWith('"') && val.endsWith('"'))) {
-      val = val.slice(1, -1);
-    }
-    if (val) fm[key] = val;
-  }
-  return fm;
-}
+/** A frontmatter value (read by the catalog's own parser, so a card and its row agree) as text; null is "". */
+const asText = (v) => (v == null ? "" : Array.isArray(v) ? v.join(", ") : String(v));
 
 /** Read a brain component directory and return array of parsed entries. */
 function loadBrainType(type) {
@@ -115,20 +99,14 @@ function loadBrainType(type) {
     if (basename(name, ".md") === type) continue; // the shelf's hub note, not a component (catalog.mjs skips it too)
     const content = readFileSync(join(dir, name), "utf8");
     const fm = parseFrontmatter(content);
-    // Pull description from multiline block if value is just ">"
-    let desc = fm.description || "";
-    if (desc === ">") {
-      const m = content.match(/^description:\s*>\n\s+([\s\S]+?)(?=\n\S|\n---)/m);
-      if (m) desc = m[1].replace(/\n\s+/g, " ").trim();
-    }
     entries.push({
       slug: basename(name, ".md"),
-      name: fm.name || basename(name, ".md"),
-      type: fm.type || type,
-      description: desc,
-      source_repo: fm.source_repo || "",
-      source_url: fm.source_url || "",
-      license: fm.license || "unknown",
+      name: asText(fm.name) || basename(name, ".md"),
+      type: asText(fm.type) || type,
+      description: asText(fm.description),
+      source_repo: asText(fm.source_repo),
+      source_url: asText(fm.source_url),
+      license: asText(fm.license) || "unknown",
     });
   }
   return entries;

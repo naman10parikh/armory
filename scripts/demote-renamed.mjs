@@ -38,7 +38,13 @@ function canonical(repo) {
     let name = null;
     try {
       name = execFileSync("gh", ["api", `repos/${repo}`, "--jq", ".full_name"], { encoding: "utf-8" }).trim() || null;
-    } catch { /* gone or private: leave the group alone */ }
+    } catch (err) {
+      // Gone, private or refused for this one repository: leave the group alone. Any other failure (no gh, no login, the
+      // rate limit, which is also a 403) is not an answer about the repository, so it stops the run instead of reading
+      // as "not one repo".
+      const said = String(err?.stderr || err?.message || err).trim();
+      if (!/HTTP (?:400|403|404|451)/.test(said) || /rate limit/i.test(said)) throw new Error(`could not ask GitHub about ${repo}: ${said}`);
+    }
     canonCache.set(lc(repo), name);
   }
   return canonCache.get(lc(repo));

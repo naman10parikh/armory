@@ -35,10 +35,11 @@ const SOURCE_PRIORITY = [
   // official Anthropic
   "anthropic-official",
   "anthropic-skills",
-  // enriched registries (pulsemcp is the 16K superset; ecc-full is the deep ecc)
+  // enriched registries (pulsemcp is the 16K superset; community-skills-full is the deep ecc,
+  // written by crawl-community.mjs)
   "pulsemcp-full",
   "pulsemcp",
-  "ecc-full",
+  "community-skills-full",
   "ecc",
   // curated, hand-authored collections
   "cc-subagents",
@@ -64,7 +65,7 @@ const PROVENANCE_RANK = (() => {
     [/naman10parikh/, -1],                                   // TRUE Energy SEED
     [/anthropic-quickstarts|Official `anthropics/, idx("anthropic-official")],
     [/PulseMCP registry|pulsemcp\.com/, idx("pulsemcp-full")],
-    [/affaan-m\/ecc|Vendored from `affaan/, idx("ecc-full")],
+    [/affaan-m\/ecc|Vendored from `affaan/, idx("community-skills-full")],
     [/VoltAgent\/awesome-claude-code-subagents/, idx("cc-subagents")],
     [/decider\/claude-hooks|claude-hooks/, idx("cc-hooks")],
     [/awesome-cursorrules/, idx("cursor-rules")],
@@ -119,6 +120,7 @@ function validateStub(fm, filePath) {
   }
   if (fm.type !== undefined && !TYPES.includes(fm.type)) errs.push(`type "${fm.type}" not one of the 12 categories`);
   if (fm.name !== undefined && fm.name !== slug) errs.push(`name "${fm.name}" must equal filename "${slug}"`);
+  if (slug === fm.type) errs.push(`name "${slug}" is the category's hub note (${slug}/${slug}.md)`);
   return errs;
 }
 
@@ -126,7 +128,10 @@ function validateStub(fm, filePath) {
 // Keys are (name|type) AND (type|source_url): an older ingest answered a name collision by suffixing
 // (`a2a-ui-2`), which left 496 groups of identical rows in the catalog. The same URL under the same
 // type is the same component whatever it is called.
-const urlKey = (fm) => (fm.source_url ? `url:${fm.type}|${String(fm.source_url).toLowerCase().replace(/\/$/, "")}` : null);
+// A list file inside a repository names many components (hooks/hooks.json names 29 hooks), so its URL is no
+// identity (D-08, lib/same-component.mjs): those rows are told apart by name. Any other .json file is one component.
+const LIST_FILE = /^https?:\/\/(?:www\.)?github\.com\/[^/]+\/[^/]+\/blob\/(?:[^?#]+\/)?(?:hooks|\.mcp|mcp-servers)\.json(?:[?#].*)?$/i;
+const urlKey = (fm) => (fm.source_url && !LIST_FILE.test(fm.source_url) ? `url:${fm.type}|${String(fm.source_url).toLowerCase().replace(/\/$/, "")}` : null);
 // One GitHub repository root is one component on any shelf (CP143 T56, scripts/demote-same-repo.mjs): a
 // crawl that meets a repository already listed under another type, or as `repo#readme`, adds nothing.
 // An mcp.so page whose source_repo names a listed repository adds nothing either (lib/same-component.mjs).
@@ -327,7 +332,13 @@ export function promoteAll(incomingDir, toComponentsDir, sources, { dryRun = tru
       } else {
         // a duplicate of an already-claimed component
         stats.duplicatesCollapsed += 1;
-        if (beats(cand, cur)) {
+        // Same key, another repository: another product (CP147 D-03). It never replaces a note on disk, and a
+        // stub never lands on a file that a second note with this key already has.
+        const was = repositoryOf(cur.fm);
+        const landsOn = join(toComponentsDir, fm.type, `${fm.name}.md`);
+        const otherProduct = cur.existingPath && ((repo && was && repo !== was)
+          || (existsSync(landsOn) && resolvePath(landsOn) !== resolvePath(cur.existingPath)));
+        if (!otherProduct && beats(cand, cur)) {
           // candidate is better — it takes over; the previous winner becomes a loss.
           if (cur.fromExisting) {
             // We're displacing a component already on disk (a beatable prior
@@ -340,7 +351,6 @@ export function promoteAll(incomingDir, toComponentsDir, sources, { dryRun = tru
             if (cur.existingPath) cand.existingPath = cur.existingPath; // preserve chain
           }
           // The replaced row's repository no longer has a holder unless it is the same repository.
-          const was = repositoryOf(cur.fm);
           if (was && was !== repo && repos.get(was) === k) repos.delete(was);
           winners.set(k, cand);
           if (repo) repos.set(repo, k);
@@ -472,6 +482,7 @@ function normUrl(u) {
 function isMultiComponentUrl(u) {
   return /naman10parikh/.test(u)          // the Energy SEED monorepos
     || /\.json($|\?)/.test(u)             // a config file (.mcp.json, *.json)
+    || /^(?:www\.)?github\.com\/[^/]+\/[^/]+\/(?:tree|blob)\/[^/]+\/[^/]/.test(u) // a file or folder inside a repository: its entries (D-08)
     || /mcp-servers/.test(u);             // an aggregated server list
 }
 // Keep-preference within a same-url group: cleaner canonical name wins.

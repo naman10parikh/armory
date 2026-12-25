@@ -50,21 +50,22 @@ export function parseFrontmatter(raw) {
   let key = null, folded = false, foldBuf = [], listBuf = null;
   const flush = () => {
     if (folded && key) { out[key] = foldBuf.join(" ").trim(); foldBuf = []; folded = false; }
-    if (listBuf && key) { out[key] = listBuf; listBuf = null; }
+    // A key with no value and no items is empty (null), so the required-field checks catch it.
+    if (listBuf && key) { out[key] = listBuf.length ? listBuf : null; listBuf = null; }
   };
   for (const line of lines) {
     if (folded) { // collecting a folded (>) block until a non-indented line
       if (/^\s+\S/.test(line) || line.trim() === "") { foldBuf.push(line.trim()); continue; }
       flush();
     }
-    if (listBuf && /^\s*-\s+/.test(line)) { listBuf.push(coerce(line.replace(/^\s*-\s+/, "").trim())); continue; }
+    if (listBuf && /^\s*-\s+/.test(line)) { listBuf.push(unquote(line.replace(/^\s*-\s+/, "").trim())); continue; }
     if (listBuf) flush();
     const kv = line.match(/^([A-Za-z0-9_]+):\s*(.*)$/);
     if (!kv) continue;
     flush();
     key = kv[1];
     const val = kv[2].trim();
-    if (val === ">" || val === "|") { folded = true; foldBuf = []; }
+    if (/^[>|][-+0-9]*(\s+#.*)?$/.test(val)) { folded = true; foldBuf = []; } // also ">-" and "> # comment"
     else if (val === "") { listBuf = []; } // expect a block list (or stays empty)
     else if (val.startsWith("[")) { out[key] = parseInline(val); }
     else { out[key] = coerce(stripComment(val)); }
@@ -80,14 +81,18 @@ function stripComment(v) {
 function parseInline(v) {
   const inner = v.replace(/^\[/, "").replace(/\].*$/, "").trim();
   if (!inner) return [];
-  return inner.split(",").map((s) => coerce(s.trim())).filter((s) => s !== "");
+  return inner.split(",").map((s) => unquote(s.trim())).filter((s) => s !== "");
+}
+// Every list in the contract (tags, related, cli_compat) holds names, so an item stays text: 2024 is a tag.
+function unquote(v) {
+  return v.replace(/^["']/, "").replace(/["']$/, "");
 }
 function coerce(v) {
   if (v === "null" || v === "~" || v === "") return null;
   if (v === "true") return true;
   if (v === "false") return false;
   if (/^-?\d+(\.\d+)?$/.test(v)) return Number(v);
-  return v.replace(/^["']/, "").replace(/["']$/, "");
+  return unquote(v);
 }
 
 // One catalog row from a note's frontmatter. `title` is the name a person sees, carried only when a note sets
@@ -98,7 +103,7 @@ function coerce(v) {
 export function componentOf(fm, type, file) {
   const component = {};
   for (const [k, def] of Object.entries(FIELDS)) {
-    component[k] = fm[k] !== undefined ? fm[k] : def;
+    component[k] = fm[k] ?? def;
   }
   if (fm.title) component.title = fm.title;
   component.path = `components/${type}/${file}`;

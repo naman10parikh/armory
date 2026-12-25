@@ -46,7 +46,8 @@ function emailPick(item: AskItem, i: number): string {
 }
 
 function renderEmail(items: AskItem[], q: string): string {
-  const head = `Armory · ${q}`;
+  // q is the subject and the whole body of the mail: echo one short line of it, as the text reply does.
+  const head = `Armory · ${oneLine(q, 60)}`;
   const footer = `Ask · ${SITE}/ask`;
   if (items.length === 0) {
     return [head, "", "No Results · Broaden the query", "", footer].join("\n");

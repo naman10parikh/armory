@@ -1,17 +1,17 @@
 {
+  "$schema": "https://opencode.ai/config.json",
   "mcp": {
     "armory": {
-      "command": "npx",
-      "args": ["-y", "armory-mcp"]
+      "type": "local",
+      "command": ["npx", "-y", "armory-mcp"]
     }
   },
-  "components": "./",
-  "skills": [
-    "./skills/",
-    "./armory-skill/"
-  ],
-  "commands": [
-    "./workflows/"
-  ],
-  "notes": "Armory v0.2.0 — aggregator-of-aggregators. 60,000+ cataloged components via armory-mcp + 2,546 vendored at repo root. See PLUGIN.md for install instructions."
+  "skills": {
+    "paths": [
+      "./armory-skill/",
+      "./skills/armory-restock/",
+      "./skills/armory-submit/",
+      "./skills/armory-vet-component/"
+    ]
+  }
 }

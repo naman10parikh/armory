@@ -15,6 +15,7 @@ for (const [from, to] of [
   ['"../../lib/rank.mjs"', at("../../lib/rank.mjs")],
   ['"./catalog-file"', at("../src/lib/catalog-file.ts")],
   ['"./format"', at("../src/lib/format.ts")],
+  ['"./install-name"', at("../src/lib/install-name.ts")],
   ['import { isInstallable } from "./installable";', "const isInstallable = () => false;"],
 ]) {
   assert.ok(src.includes(from), `rows.ts holds ${from} as this test expects`);

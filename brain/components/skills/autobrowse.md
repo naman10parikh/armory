@@ -15,7 +15,7 @@ related: [browser-automation]
 tags: [browser, automation, web, self-improving, skills]
 ---
 ## What it is
-A skill that runs a browser task, reads the trace, edits its own `strategy.md` and tries again, five times by default. It then saves the path it found as a new skill.
+A skill that runs a browser task, reads the trace, edits its own `strategy.md` and tries again, five times by default. It then saves the path it found as a new skill, at `~/.claude/skills/<task>/SKILL.md`.
 
 ## When to use it
 For a site task you will run many times, where a plain page fetch comes back empty or gated.

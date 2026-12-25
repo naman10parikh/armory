@@ -81,6 +81,15 @@ test("duplicateGroups: a list file's entries stay apart when another branch or s
   assert.deepEqual(twice.map((g) => [g.kind, g.rows.length]), [["branchTwice", 2]]);
 });
 
+test("duplicateGroups: entries that link to their own heading or line in one list file stay apart", () => {
+  const list = "https://github.com/o/r/blob/main/HOOKS.md";
+  assert.deepEqual(duplicateGroups([row("hooks", "pre-compact", `${list}#pre-compact`), row("hooks", "session-start", `${list}#session-start`)]), [], "headings");
+  assert.deepEqual(duplicateGroups([row("hooks", "a", `${list}#L10`), row("hooks", "b", `${list}?plain=1#L20`)]), [], "lines");
+  // A folder written two ways is still one component listed twice.
+  const folder = "https://github.com/o/r/tree/main/src/everything";
+  assert.equal(duplicateGroups([row("mcps", "x", folder), row("mcps", "x-2", `${folder}#readme`)]).length, 1);
+});
+
 test("lint allowed-labels: a type, maturity, CLI, domain or vertical off its list fails", () => {
   const { input, lists } = fixture();
   const c = input.catalog.components;

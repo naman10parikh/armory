@@ -85,4 +85,4 @@ jobs:
       # never match two rows on their own type or component (CP138 PR G).
       # The tests import the TypeScript directly; Node 24 strips the types by default.
       - name: Site catalog step (node:test)
-        run: node --test web/test/normalize.test.mjs web/test/title.test.mjs web/test/alternatives.test.mjs web/test/note-body.test.mjs
+        run: node --test web/test/normalize.test.mjs web/test/title.test.mjs web/test/alternatives.test.mjs web/test/note-body.test.mjs web/test/ask-core.test.mjs

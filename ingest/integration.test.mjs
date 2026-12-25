@@ -163,6 +163,33 @@ test("integration: test-gate grades a component whose name starts with moc or in
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
+// ── the bulk path never replaces a note with another repository's product (CP147 D-03) ──
+test("integration: promoteAll never replaces or overwrites the note of a different repository", () => {
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const components = join(root, "components");
+    const incoming = join(root, "incoming");
+    mkdirSync(join(components, "mcps"), { recursive: true });
+    mkdirSync(join(incoming, "anthropic-official"), { recursive: true });
+    const imported = "Discovered via the PulseMCP registry.\n";
+    const notes = {
+      "apple-mcp": stubFor("apple-mcp", "https://github.com/aaronroef/apple-mcp") + imported,
+      "acme-mcp": validStub("acme-mcp") + imported,
+      acme: validStub("acme") + imported,
+    };
+    for (const [name, text] of Object.entries(notes)) writeFileSync(join(components, "mcps", `${name}.md`), text);
+    // The same name from another owner, and a stub for acme/acme-mcp under the name acme/acme already has.
+    writeFileSync(join(incoming, "anthropic-official", "apple-mcp.md"), stubFor("apple-mcp", "https://github.com/someone-else/apple-mcp"));
+    writeFileSync(join(incoming, "anthropic-official", "acme.md"), stubFor("acme", "https://github.com/acme/acme-mcp"));
+    promoteAll(incoming, components, ["anthropic-official", "anthropic-skills", "pulsemcp-full"], { dryRun: false, log: silent });
+    for (const [name, text] of Object.entries(notes)) {
+      const path = join(components, "mcps", `${name}.md`);
+      assert.ok(existsSync(path), `${name}.md is still there`);
+      assert.equal(readFileSync(path, "utf8"), text, `${name}.md is untouched`);
+    }
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
 // ── B5 chaos/monkey: garbage stubs must be rejected without crashing ──────────
 test("chaos: promote survives garbage/binary/huge stubs without throwing", () => {
   const { root, incoming, components } = freshSandbox();
@@ -176,6 +203,42 @@ test("chaos: promote survives garbage/binary/huge stubs without throwing", () =>
     assert.doesNotThrow(() => { res = promote(incoming, components, { dryRun: false, log: silent }); });
     assert.equal(res.promoted.length, 0, "no garbage stub is ever promoted");
     assert.ok(res.invalid.length >= 1, "garbage is classified as invalid");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a component named after its category never lands on the category's hub note ──
+test("integration: promote and promoteAll never overwrite a category hub note", () => {
+  const { root, incoming, components } = freshSandbox();
+  try {
+    mkdirSync(join(components, "skills"), { recursive: true });
+    const hub = join(components, "skills", "skills.md");
+    const text = "---\ntype: moc\ntitle: Skills hub\n---\n# skills\n";
+    writeFileSync(hub, text);
+    writeFileSync(join(incoming, "skills.md"), validStub("skills").replace("type: mcps", "type: skills"));
+    const { stats } = promoteAll(join(root, "incoming"), components, ["testsrc"], { dryRun: false, log: silent });
+    assert.equal(readFileSync(hub, "utf8"), text, "promoteAll leaves the hub note alone");
+    assert.equal(stats.invalid, 1);
+    const res = promote(incoming, components, { dryRun: false, log: silent });
+    assert.equal(readFileSync(hub, "utf8"), text, "promote leaves the hub note alone");
+    assert.equal(res.invalid.length, 1, "the stub is reported, not dropped in silence");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── the gate never passes a folder it did not read ──
+test("integration: test-gate reads an absolute folder and fails on a missing one", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { fileURLToPath } = await import("node:url");
+  const { root, incoming } = freshSandbox();
+  try {
+    writeFileSync(join(incoming, "husk-mcp.md"), "---\nname: husk-mcp\ntype: mcps\ndescription: x\n---\n");
+    const gate = fileURLToPath(new URL("./test-gate.mjs", import.meta.url));
+    const run = (dir) => spawnSync(process.execPath, [gate, dir], { encoding: "utf8" });
+    const absolute = run(incoming);
+    assert.match(absolute.stdout, /^test-gate: 1 components/);
+    assert.equal(absolute.status, 2, "the husk is over the drift tolerance");
+    const missing = run(join(root, "no-such-folder"));
+    assert.equal(missing.status, 1, "a missing folder is not a pass");
+    assert.match(missing.stderr, /does not exist/);
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -207,6 +270,71 @@ test("integration: crawl-aimemory writes one stub for a tool in two tables", asy
     const out = join(root, "incoming", "aimemory");
     assert.deepEqual(readdirSync(out), ["cognee.md"]);
     assert.match(readFileSync(join(out, "cognee.md"), "utf8"), /self-hosted knowledge graph/, "the row with a description wins");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── migrate-awesome: a list it cannot read never wipes the earlier stubs ──────
+test("integration: migrate-awesome keeps earlier stubs and fails when nothing parses", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["migrate-awesome.mjs", "crawl.mjs", "catalog.mjs"]) {
+      copyFileSync(new URL(`./${f}`, import.meta.url), join(root, "ingest", f));
+    }
+    const clone = join(root, "clone");
+    mkdirSync(clone);
+    writeFileSync(join(clone, "README.md"), "# The list has moved\n");
+    // Upstream's newer header: the link column is Link, not Primary Link.
+    writeFileSync(join(clone, "THE_RESOURCES_TABLE.csv"),
+      "ID,Display Name,Category,Link,Active\nx-1,Widget,Status Lines,https://github.com/acme/widget,TRUE\n");
+    for (const [flag, dir] of [["--amcp", "awesome-mcp-servers"], ["--acc", "awesome-claude-code-full"]]) {
+      const kept = join(root, "incoming", dir, "kept.md");
+      mkdirSync(join(root, "incoming", dir), { recursive: true });
+      writeFileSync(kept, "earlier stub");
+      const run = spawnSync(process.execPath, [join(root, "ingest", "migrate-awesome.mjs"), flag, clone], { encoding: "utf8" });
+      assert.ok(existsSync(kept), `${flag}: the earlier stub is still there`);
+      assert.equal(run.status, 1, `${flag}: the run fails`);
+      assert.match(run.stderr, /the earlier stubs are kept/);
+    }
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── the entries one file lists are not copies of each other (D-08) ────────────
+test("integration: dedupBySourceUrl keeps every entry of one file and still folds a repository listed twice", async () => {
+  const { dedupBySourceUrl } = await import("./promote.mjs");
+  const { root, components } = freshSandbox();
+  try {
+    mkdirSync(join(components, "hooks"), { recursive: true });
+    const put = (name, url) => writeFileSync(join(components, "hooks", `${name}.md`), stubFor(name, url).replace("type: mcps", "type: hooks"));
+    put("guard-files", "https://github.com/acme/kit/blob/main/hooks/README.md");
+    put("guard-shell", "https://github.com/acme/kit/blob/main/hooks/README.md");
+    put("kit", "https://github.com/acme/kit");
+    put("kit-2", "https://github.com/acme/kit");
+    const { removed } = dedupBySourceUrl(components, { apply: true, log: silent });
+    assert.deepEqual(readdirSync(join(components, "hooks")).sort(), ["guard-files.md", "guard-shell.md", "kit.md"]);
+    assert.equal(removed, 1, "only the second listing of the repository goes");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a component in a folder the catalog never reads fails validation ──
+test("integration: validate fails a component in a folder that is not a category", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["validate.mjs", "catalog.mjs"]) copyFileSync(new URL(`./${f}`, import.meta.url), join(root, "ingest", f));
+    const put = (folder, name, text) => {
+      mkdirSync(join(root, "brain", "components", folder), { recursive: true });
+      writeFileSync(join(root, "brain", "components", folder, `${name}.md`), text);
+    };
+    const run = () => spawnSync(process.execPath, [join(root, "ingest", "validate.mjs")], { encoding: "utf8" });
+    put("mcps", "acme-mcp", validStub("acme-mcp"));
+    assert.equal(run().status, 0, "a component in its category passes");
+    put("cli-tools", "acme-cli", validStub("acme-cli").replace("type: mcps", "type: clis-tools"));
+    const bad = run();
+    assert.equal(bad.status, 1, "the mistyped folder fails");
+    assert.match(bad.stderr, /components\/cli-tools\/acme-cli\.md: folder "cli-tools" is not one of/);
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -253,6 +381,30 @@ test("integration: vendor copies a skill's PDF, requirements and scripts byte fo
       assert.ok(readFileSync(join(root, "skills", "demo", name)).equals(bytes), `${name} is unchanged`);
     }
     assert.match(readFileSync(join(root, "skills", "demo", "SKILL.md"), "utf8"), /vendored by Armory/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a clone that stopped half way is not a cached clone on the next run ───────
+test("integration: vendor never takes a half-finished clone as a cached one", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    const kept = join(root, "skills", "demo", "SKILL.md");
+    mkdirSync(join(root, "skills", "demo"), { recursive: true });
+    writeFileSync(kept, "---\nname: demo\n---\n# Demo\n");
+    // A git that makes the folder, its last argument, and then fails, as a checkout on a full disk does.
+    mkdirSync(join(root, "bin"));
+    writeFileSync(join(root, "bin", "git"), "#!/bin/sh\nfor d; do :; done\nmkdir -p \"$d\"\nexit 128\n", { mode: 0o755 });
+    const env = { ...process.env, PATH: `${join(root, "bin")}:${process.env.PATH}` };
+    for (const n of [1, 2]) {
+      const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8", env });
+      assert.equal(run.status, 1, `run ${n} reports the failed clone`);
+      assert.ok(existsSync(kept), `run ${n} deletes nothing`);
+    }
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -345,6 +497,34 @@ test("integration: vendor keeps the gear on disk and fails when a clone fails", 
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
+// ── a link in an upstream repository never pulls in a file from this computer ──
+test("integration: vendor does not follow links out of a clone", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { symlinkSync } = await import("node:fs");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const clones = join(root, "clones", "armory-vendor");
+    for (const d of ["anthropic-skills", "obra-superpowers", "wshobson-agents", "wshobson-commands", "voltagent", "dl-ezo", "davila7", "patrickjs", "disler"]) {
+      mkdirSync(join(clones, `armory-${d}`), { recursive: true });
+    }
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    mkdirSync(join(root, "private"));
+    writeFileSync(join(root, "private", "notes.md"), "private text\n");
+    const plugin = join(clones, "armory-wshobson-agents", "plugins", "x");
+    mkdirSync(join(plugin, "agents"), { recursive: true });
+    writeFileSync(join(plugin, "agents", "reviewer.md"), "a real agent\n");
+    symlinkSync(join(root, "private", "notes.md"), join(plugin, "agents", "linked.md"));
+    symlinkSync(join(root, "private"), join(plugin, "commands"), "dir");
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    assert.deepEqual(readdirSync(join(root, "subagents")), ["reviewer.md"], "the linked file is not copied");
+    assert.deepEqual(readdirSync(join(root, "workflows")), [], "nor is a linked folder");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
 // ── two rows that share one PyPI package are each checked against their own repository ─
 test("integration: check-installs checks a shared PyPI package against each row's own repository", async () => {
   const { copyFileSync } = await import("node:fs");
@@ -368,6 +548,30 @@ test("integration: check-installs checks a shared PyPI package against each row'
     const { rows } = JSON.parse(readFileSync(join(root, "web", "src", "data", "install-check.json"), "utf8"));
     assert.equal(rows["mcps/old"].match, true);
     assert.equal(rows["mcps/new"].match, true, "the second row is not judged by the first row's repository");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a registry that does not answer never replaces the last good check ────────
+test("integration: check-installs --write keeps the last file and fails when a registry lookup fails", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { pathToFileURL } = await import("node:url");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    for (const d of ["scripts", "brain/components/mcps", "web/src/data"]) mkdirSync(join(root, d), { recursive: true });
+    const script = join(root, "scripts", "check-installs.mjs");
+    copyFileSync(new URL("../scripts/check-installs.mjs", import.meta.url), script);
+    const mock = join(root, "mock.mjs");
+    writeFileSync(mock, "globalThis.fetch = async () => new Response('', { status: 503 });\n");
+    writeFileSync(join(root, "brain", "components", "mcps", "widgets.md"), "## How to install / invoke\nnpx -y acme-widgets\n");
+    writeFileSync(join(root, "catalog.json"), JSON.stringify({ components: [
+      { name: "widgets", type: "mcps", source_url: "https://github.com/acme/widgets", path: "components/mcps/widgets.md" }] }));
+    const file = join(root, "web", "src", "data", "install-check.json");
+    const earlier = JSON.stringify({ rows: { "mcps/widgets": { command: "npx", package: "acme-widgets", match: true } } });
+    writeFileSync(file, earlier);
+    const run = spawnSync(process.execPath, ["--import", pathToFileURL(mock).href, script, "--write"], { encoding: "utf8" });
+    assert.equal(readFileSync(file, "utf8"), earlier, "the last good answers are still there");
+    assert.equal(run.status, 1, "the run reports the failure");
+    assert.match(run.stderr, /1 registry lookups failed/);
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -425,6 +629,89 @@ test("unit: crawl-anthropic reads a quoted description without its YAML quotes",
   }
 });
 
+// ── crawl-anthropic: a hidden HTML comment is not a server's description ──────
+test("unit: crawl-anthropic skips an HTML comment at the top of a README", async () => {
+  const { readmeWhen } = await import("./crawl-anthropic.mjs?readme-comment");
+  const readme = (comment) => `# Fetch MCP Server\n\n${comment}\n\nA server that fetches web pages for an agent.\n`;
+  for (const comment of ["<!-- mcp-name: io.github.modelcontextprotocol/server-fetch -->", "<!--\nmcp-name: io.github.modelcontextprotocol/server-fetch\n-->"]) {
+    assert.equal(readmeWhen(readme(comment), "fetch"), "A server that fetches web pages for an agent.");
+  }
+});
+
+// ── a browse card says what the catalog row says ──
+test("integration: surface reads a note with Windows line endings, a null and a comment as the catalog does", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    for (const d of ["ingest", "web/src/data", "brain/components/mcps", "brain/components/evals"]) mkdirSync(join(root, d), { recursive: true });
+    for (const f of ["surface.mjs", "catalog.mjs"]) copyFileSync(new URL(`./${f}`, import.meta.url), join(root, "ingest", f));
+    writeFileSync(join(root, "web", "src", "data", "install-check.json"), JSON.stringify({ rows: {} }));
+    writeFileSync(join(root, "catalog.json"), JSON.stringify({ generated_at: "2026-09-28T01:30:23.739Z", components: [] }));
+    writeFileSync(join(root, "README.md"), "# Armory\n\n![components](badge)\n");
+    writeFileSync(join(root, "brain", "components", "mcps", "acme-mcp.md"), validStub("acme-mcp").replaceAll("\n", "\r\n"));
+    writeFileSync(join(root, "brain", "components", "evals", "acme-eval.md"),
+      validStub("acme-eval").replace("type: mcps", "type: evals").replace("license: MIT", "source_repo: null\nlicense: MIT  # SPDX id"));
+    const run = spawnSync(process.execPath, [join(root, "ingest", "surface.mjs"), "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    const config = JSON.parse(readFileSync(join(root, "mcps", "acme-mcp.json"), "utf8"));
+    assert.equal(config.source_url, "https://github.com/acme/acme-mcp");
+    assert.match(config.description, /^acme-mcp exposes .* cursor pagination\.$/);
+    assert.match(config.install, /^# git clone --depth 1 https:\/\/github\.com\/acme\/acme-mcp\n/);
+    const card = readFileSync(join(root, "evals", "acme-eval.md"), "utf8");
+    assert.match(card, /^license: MIT$/m, "the comment is not part of the license");
+    assert.doesNotMatch(card, /null/, "an empty value is not the word null");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a vendored skill keeps the subfolders its SKILL.md calls ──────────────────
+test("integration: vendor copies the subfolders of a skill", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const clones = join(root, "clones", "armory-vendor");
+    for (const d of ["anthropic-skills", "obra-superpowers", "wshobson-agents", "wshobson-commands", "voltagent", "dl-ezo", "davila7", "patrickjs", "disler"]) {
+      mkdirSync(join(clones, `armory-${d}`), { recursive: true });
+    }
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    const skill = join(clones, "armory-anthropic-skills", "skills", "demo");
+    mkdirSync(join(skill, "scripts", "lib"), { recursive: true });
+    writeFileSync(join(skill, "SKILL.md"), "---\nname: demo\n---\nRun python scripts/run.py\n");
+    writeFileSync(join(skill, "scripts", "run.py"), "print(1)\n");
+    const bytes = Buffer.from([0x00, 0xff, 0xfe, 0x0a]);
+    writeFileSync(join(skill, "scripts", "lib", "data.bin"), bytes);
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    const out = join(root, "skills", "demo", "scripts");
+    assert.ok(existsSync(join(out, "run.py")), "the script SKILL.md calls is there");
+    assert.match(readFileSync(join(out, "run.py"), "utf8"), /print\(1\)/);
+    assert.ok(readFileSync(join(out, "lib", "data.bin")).equals(bytes), "a deeper file is unchanged");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a feed tool linked by a folder gets its repository's row ──────────────────
+test("integration: the contributor feed points a new row at the repository, not at a folder inside it", () => {
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    // A copy in a throw-away root, so --apply never writes to the real brain, catalog or incoming/.
+    for (const d of ["scripts", "ingest", "lib", "bin"]) mkdirSync(join(root, d));
+    for (const f of ["scripts/ingest-sentinel-feed.mjs", "ingest/crawl.mjs", "ingest/catalog.mjs", "ingest/tested.mjs", "ingest/shelf.mjs", "ingest/credit.mjs", "lib/rank.mjs"]) {
+      copyFileSync(new URL(`../${f}`, import.meta.url), join(root, f));
+    }
+    writeFileSync(join(root, "bin", "gh"), "#!/bin/sh\necho '{\"data\":{}}'\n", { mode: 0o755 }); // no network
+    writeFileSync(join(root, "catalog.json"), JSON.stringify({ components: [] }));
+    const feed = join(root, "feed.json");
+    writeFileSync(feed, JSON.stringify({ new: [{ name: "Kit", urls: ["https://github.com/acme/kit/tree/main/packages/core"], mentions: 4, stars: 500 }] }));
+    execFileSync(process.execPath, [join(root, "scripts", "ingest-sentinel-feed.mjs"), "--feed", feed, "--apply"],
+      { encoding: "utf8", env: { ...process.env, PATH: `${join(root, "bin")}:${process.env.PATH}` } });
+    const fm = parseFrontmatter(readFileSync(join(root, "incoming", "sentinel", "acme-kit.md"), "utf8"));
+    assert.equal(fm.source_repo, "acme/kit");
+    assert.equal(fm.source_url, "https://github.com/acme/kit");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
 // ── one mcp.so listing named with digits does not stop the crawl ──────────────
 test("integration: the mcpso crawler survives an all-digit slug and writes every server", async () => {
   const { spawnSync } = await import("node:child_process");
@@ -446,6 +733,30 @@ test("integration: the mcpso crawler survives an all-digit slug and writes every
       ["--import", pathToFileURL(mock).href, join(root, "ingest", "crawl-mcpso.mjs"), "--apply"], { encoding: "utf8" });
     assert.equal(run.status, 0, run.stderr);
     assert.deepEqual(readdirSync(join(root, "incoming", "mcpso")).sort(), ["mcp-12306.md", "redis.md", "time.md"]);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── the source comment never names a licence the skill does not have ───────────
+test("integration: vendor does not stamp a proprietary Anthropic skill as MIT", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const clones = join(root, "clones", "armory-vendor");
+    for (const d of ["anthropic-skills", "obra-superpowers", "wshobson-agents", "wshobson-commands", "voltagent", "dl-ezo", "davila7", "patrickjs", "disler"]) {
+      mkdirSync(join(clones, `armory-${d}`), { recursive: true });
+    }
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    const skill = join(clones, "armory-anthropic-skills", "skills", "pdf");
+    mkdirSync(skill, { recursive: true });
+    writeFileSync(join(skill, "SKILL.md"), "---\nname: pdf\nlicense: Proprietary. LICENSE.txt has complete terms\n---\n# PDF\n");
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    const written = readFileSync(join(root, "skills", "pdf", "SKILL.md"), "utf8");
+    assert.match(written, /source: anthropics\/skills .* vendored by Armory/);
+    assert.doesNotMatch(written, /\bMIT\b/);
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -493,6 +804,32 @@ test("integration: vendor keeps CRLF frontmatter at the top of a skill", async (
       assert.equal(parseFrontmatter(written).name, name, `${name}: the frontmatter is still first`);
       assert.match(written, /---\r?\n<!-- source: anthropics\/skills .* vendored by Armory -->\n# Demo/);
     }
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a hook's config and the script it runs keep one name ──────────────────────
+test("integration: vendor keeps a hook's script under the name its config runs", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const clones = join(root, "clones", "armory-vendor");
+    for (const d of ["anthropic-skills", "obra-superpowers", "wshobson-agents", "wshobson-commands", "voltagent", "dl-ezo", "davila7", "patrickjs", "disler"]) {
+      mkdirSync(join(clones, `armory-${d}`), { recursive: true });
+    }
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    const hooks = join(clones, "armory-davila7", "cli-tool", "components", "hooks");
+    for (const [dir, text] of [["a", "print(1)\n"], ["b", "print(2)\n"]]) {
+      mkdirSync(join(hooks, dir), { recursive: true });
+      writeFileSync(join(hooks, dir, "guard.py"), text);
+    }
+    writeFileSync(join(hooks, "a", "guard.json"), JSON.stringify({ command: "python3 .claude/hooks/guard.py" }));
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    assert.deepEqual(readdirSync(join(root, "hooks")).sort(), ["guard-2.py", "guard.json", "guard.py"],
+      "only a second guard.py takes the suffix");
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -655,6 +992,27 @@ Discovered via the PulseMCP registry (https://www.pulsemcp.com/servers/microsoft
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
+// ── promote --all reads the folder crawl-community writes ─────────────────────
+test("integration: promote --all picks up the stubs crawl-community wrote", () => {
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    const put = (path, text) => { mkdirSync(join(root, path, ".."), { recursive: true }); writeFileSync(join(root, path), text); };
+    for (const f of ["ingest/crawl-community.mjs", "ingest/crawl.mjs", "ingest/catalog.mjs", "ingest/promote.mjs", "lib/same-component.mjs", "lib/rank.mjs"]) {
+      put(f, readFileSync(new URL(`../${f}`, import.meta.url), "utf8"));
+    }
+    put("ecc/skills/tdd/SKILL.md", "---\nname: tdd\ndescription: Write the failing test first.\n---\n# TDD\n");
+    put("ecc/agents/planner.md", "---\nname: planner\ndescription: Plans a change before any code.\n---\n# Planner\n");
+    put("ecc/commands/ship.md", "---\ndescription: Ships the current branch.\n---\n# Ship\n");
+    put("ecc/rules/common/testing.md", "# Testing Requirements\n");
+    put("ecc/hooks/hooks.json", JSON.stringify({ hooks: { PreToolUse: [{ id: "pre:bash", matcher: "Bash", description: "Checks a command" }] } }));
+    put("ecc/.mcp.json", JSON.stringify({ mcpServers: { exa: { command: "npx" } } }));
+    const env = { ...process.env, ECC_SRC: join(root, "ecc") };
+    execFileSync(process.execPath, [join(root, "ingest", "crawl-community.mjs")], { encoding: "utf8", env });
+    const out = execFileSync(process.execPath, [join(root, "ingest", "promote.mjs"), "--all"], { encoding: "utf8" });
+    assert.match(out, /net-new promoted\s+: 6$/m, out);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
 // ── a hand-written note is never replaced through an import that shares its key ─
 test("integration: promoteAll keeps a hand-written note when an import beside it shares its normalized name", () => {
   const root = mkdtempSync(join(tmpdir(), "armory-it-"));
@@ -672,6 +1030,29 @@ test("integration: promoteAll keeps a hand-written note when an import beside it
     promoteAll(incoming, components, ["anthropic-official", "anthropic-skills", "pulsemcp-full"], { dryRun: false, log: silent });
     assert.equal(readFileSync(seedPath, "utf8"), seed, "the hand-written note is untouched");
     assert.ok(existsSync(importPath), "the import beside it is not deleted");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── one list file names many hooks: each is its own component (D-08) ──────────
+test("integration: promote enters every hook that one hooks.json lists", () => {
+  const { root, incoming, components } = freshSandbox();
+  try {
+    const hook = (name, path = "hooks/hooks.json") => writeFileSync(join(incoming, `${name}.md`), validStub(name)
+      .replace(/^type: mcps$/m, "type: hooks")
+      .replace(/^source_url:.*$/m, `source_url: https://github.com/acme/kit/blob/main/${path}`));
+    const run = () => promote(incoming, components, { dryRun: false, log: silent });
+    hook("pre-bash");
+    hook("post-edit");
+    assert.deepEqual(run().promoted.map((p) => p.key).sort(), ["post-edit|hooks", "pre-bash|hooks"]);
+    hook("session-start"); // added upstream later
+    hook("pre-bash"); // listed already
+    const again = run();
+    assert.deepEqual(again.promoted.map((p) => p.key), ["session-start|hooks"]);
+    assert.equal(again.skipped.length, 1, "the same hook is still a duplicate");
+    // A .json file that is one component is still one row, whatever it is called.
+    hook("run-lint", "templates/run-lint.json");
+    hook("run-lint-2", "templates/run-lint.json");
+    assert.equal(run().promoted.length, 1, "one file, one row");
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -780,4 +1161,75 @@ test("integration: no cataloged component sits where a harness would load it", (
   const plugin = JSON.parse(readFileSync(new URL(".claude-plugin/plugin.json", root), "utf8"));
   for (const path of plugin.skills) assert.match(path, /armory-/, "the plugin lists only Armory's own skills");
   assert.equal(plugin.commands, undefined);
+});
+
+// ── CP166: every tool gets the small set Claude Code gets, never the whole catalog folder ──
+test("integration: each tool's plugin file lists Armory's own skills only, and each is on disk", () => {
+  const root = new URL("../", import.meta.url);
+  const json = (path) => JSON.parse(readFileSync(new URL(path, root), "utf8"));
+  const claude = json(".claude-plugin/plugin.json");
+  const [entry] = json(".claude-plugin/marketplace.json").plugins;
+  const hermes = json(".hermes-plugin/plugin.json");
+  const opencode = json("opencode.json");
+  const lists = {
+    ".claude-plugin/plugin.json": claude.skills,
+    // Claude Code scans skills/ as well, unless the entry of a plugin at the marketplace root lists its skills.
+    ".claude-plugin/marketplace.json": entry.skills,
+    ".codex-plugin/plugin.json": json(".codex-plugin/plugin.json").skills,
+    ".hermes-plugin/plugin.json": hermes.skills,
+    "opencode.json": opencode.skills?.paths,
+  };
+  for (const [file, skills] of Object.entries(lists)) {
+    assert.ok(Array.isArray(skills), `${file} names each skill, not a whole folder`);
+    for (const path of skills) assert.ok(existsSync(new URL(`${path}SKILL.md`, root)), `${file}: ${path} has no SKILL.md on disk`);
+    assert.deepEqual([...skills].sort(), [...claude.skills].sort(), `${file} lists the same skills as Claude Code`);
+  }
+  assert.notEqual(entry.strict, false, "strict: false beside a skills list stops the plugin loading");
+  assert.equal(hermes.commands, undefined);
+  assert.deepEqual(hermes.agents, claude.agents);
+  for (const path of claude.agents) assert.ok(existsSync(new URL(path, root)), `${path} is on disk`);
+  // OpenCode's schema allows no unknown key, and a local server needs its type and one command array.
+  assert.deepEqual(Object.keys(opencode).sort(), ["$schema", "mcp", "skills"]);
+  assert.deepEqual(opencode.mcp.armory, { type: "local", command: ["npx", "-y", "armory-mcp"] });
+  assert.equal(json(".gemini/settings.json").context, undefined, "no catalog folder listed for Gemini CLI");
+});
+
+// ── CP166: the nightly agent reads the open web with permission checks off, so it runs without the push login ──
+test("integration: the nightly agent has no push login, and its edits to existing files are undone", () => {
+  const steps = readFileSync(new URL("../.github/workflows/autolab.yml", import.meta.url), "utf8").split(/\n {6}- /);
+  const checkout = steps.find((s) => s.startsWith("uses: actions/checkout@"));
+  assert.match(checkout, /^ {10}persist-credentials: false$/m, "the checkout does not save the login in the clone");
+  const agent = steps.findIndex((s) => s.includes("--dangerously-skip-permissions"));
+  assert.ok(agent > 0, "the discovery step is there");
+  assert.ok(!steps.slice(0, agent + 1).some((s) => s.includes("secrets.GITHUB_TOKEN")), "no token up to and including the agent's step");
+  const push = steps.at(-1);
+  assert.match(push, /GH_TOKEN: \$\{\{ secrets\.GITHUB_TOKEN \}\}/, "the commit step gets the login");
+  assert.match(push, /git remote set-url origin [^\n]*\$\{GH_TOKEN\}[\s\S]*git pull --rebase[\s\S]*git push/, "and sets it before it pulls and pushes");
+
+  // Run the step after the agent's in a throwaway repository. No GIT_* variable, so a git hook running this never points it here.
+  const undo = steps[agent + 1].split("run: |\n")[1];
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  const env = Object.fromEntries(Object.entries(process.env).filter(([k]) => !k.startsWith("GIT_")));
+  const git = (...args) => execFileSync("git", ["-c", "user.name=t", "-c", "user.email=t@example.com", "-c", "commit.gpgsign=false",
+    "-c", "core.hooksPath=/dev/null", ...args], { cwd: root, env, encoding: "utf8" }).trim();
+  const put = (name, text) => writeFileSync(join(root, name), text);
+  const read = (name) => readFileSync(join(root, name), "utf8");
+  try {
+    git("init", "-q");
+    for (const name of ["committed.mjs", "edited.mjs", "deleted.mjs", "MASTER-TODO.md"]) put(name, "before\n");
+    git("add", "-A");
+    git("commit", "-q", "-m", "start");
+    const sha = git("rev-parse", "HEAD");
+    put("committed.mjs", "changed by the agent\n");
+    git("commit", "-q", "-a", "-m", "agent");
+    put("edited.mjs", "changed by the agent\n");
+    rmSync(join(root, "deleted.mjs"));
+    put("MASTER-TODO.md", "before\na new item\n");
+    put("crawl-new.mjs", "a new adapter\n");
+    execFileSync("bash", ["-e", "-c", undo], { cwd: root, env: { ...env, GITHUB_SHA: sha } });
+    assert.equal(git("rev-parse", "HEAD"), sha, "the agent's own commit is dropped");
+    for (const name of ["committed.mjs", "edited.mjs", "deleted.mjs"]) assert.equal(read(name), "before\n", `${name} is restored`);
+    assert.equal(read("MASTER-TODO.md"), "before\na new item\n", "the to-do item is kept");
+    assert.equal(read("crawl-new.mjs"), "a new adapter\n", "the new adapter is kept");
+  } finally { rmSync(root, { recursive: true, force: true }); }
 });

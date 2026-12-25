@@ -135,7 +135,8 @@ const AS_WORD = Object.entries(COMPOUNDS).flatMap(([k, cs]) => cs.map((c) => [c,
 // Words that begin like a domain word but mean something else do not count (CP138 PR H): "author", "authority"
 // and "authentic" are not auth, though "authorization" and "authentication" are; "report" and "repost" are not a
 // repo; and Exa counts only as the whole word, never in "example", "exact" or "exam".
-const NOT_A_FORM = { auth: /^auth(?:or(?!i[sz])|entic(?!at))/, repo: /^repo(?:rt|st)/, exa: /^exa[a-z0-9]/ };
+// "Restaurant" and "restore" are not REST ("RESTful" is), and "logo", "logic" and "logistics" are not logs.
+const NOT_A_FORM = { rest: /^rest(?!ful|api|[^a-z0-9]|$)/, log: /^log(?:o(?!n|ut|ff)|ist|ic)/, auth: /^auth(?:or(?!i[sz])|entic(?!at))/, repo: /^repo(?:rt|st)/, exa: /^exa[a-z0-9]/ };
 const atWordStart = (t, k) => {
   for (let i = t.indexOf(k); i !== -1; i = t.indexOf(k, i + 1)) {
     const c = i === 0 ? "" : t[i - 1];
@@ -171,11 +172,13 @@ const domainOf = (text) => {
 };
 // best-matching industry vertical, or null when nothing matches (unlike domainOf, there is no "other"
 // bucket — an industry-agnostic building block should stay unclassified, not be forced into a sector).
+// Two of its words sit inside common words that name no industry: "defi" in "define" and "deficit", "rag " in "drag ".
+const VERTICAL_WORD = { defi: /defi(?!n|ci|b|an|ed|es|l[ei])/, "rag ": /(?<!\b[bdf])rag / };
 const verticalOf = (text) => {
   const t = (text || "").toLowerCase();
   let best = null, hits = 0;
   for (const [vert, kws] of Object.entries(VERTICALS)) {
-    const h = kws.reduce((n, k) => n + (t.includes(k) ? 1 : 0), 0);
+    const h = kws.reduce((n, k) => n + (VERTICAL_WORD[k]?.test(t) ?? t.includes(k) ? 1 : 0), 0);
     if (h > hits) { best = vert; hits = h; }
   }
   return best;

@@ -112,7 +112,7 @@ export function rankComponents(components: Component[], query: string): RankedCo
   const df = new Map<string, number>();
   const docTokens = components.map((e) => {
     const name = tokenize(e.name);
-    const tags = e.tags.flatMap(tokenize);
+    const tags = tokenize((e.tags || []).join(" ")); // the catalog holds a tag like 2024 as a number
     const desc = tokenize(e.description);
     const all = new Set([...name, ...tags, ...desc]);
     for (const term of qTerms) if (all.has(term)) df.set(term, (df.get(term) ?? 0) + 1);
@@ -154,8 +154,11 @@ export function extractInstallSnippet(body: string): string {
   const start = lines.findIndex((l) => /^#{1,6}\s+how to install/i.test(l));
   if (start === -1) return stripped.trim();
   const section: string[] = [];
+  let fenced = false; // inside a code block a line that starts with # is a comment, not a heading
   for (let i = start + 1; i < lines.length; i += 1) {
-    if (/^#{1,6}\s+\S/.test(lines[i])) break; // next heading ends the section
+    // A line like ```npx foo``` opens and closes itself, so it is not a fence.
+    if (/^\s*(`{3,}[^`]*$|~~~)/.test(lines[i])) fenced = !fenced;
+    else if (!fenced && /^#{1,6}\s+\S/.test(lines[i])) break; // next heading ends the section
     section.push(lines[i]);
   }
   return section.join("\n").trim();

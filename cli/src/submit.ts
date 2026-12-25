@@ -75,6 +75,15 @@ export function validateAndCopy(filePath: string): SubmitResult {
   const incoming = join(resolveRoot(), "incoming");
   mkdirSync(incoming, { recursive: true });
   const dest = join(incoming, expectedFile);
+  // A name is unique only within its type, so a waiting file with this name can be another component. A new
+  // version of the same one (same type and source) still replaces it. Same rule as armory-mcp/src/submit.ts.
+  if (existsSync(dest)) {
+    const waiting = frontmatterFields(readFileSync(dest, "utf8"));
+    const bare = (v = ""): string => v.replace(/^["']|["']$/g, "");
+    if (["type", "source_url"].some((k) => bare(waiting[k]) !== bare(fields[k]))) {
+      return { ok: false, errors: [`another component named "${name}" is already waiting at ${dest}; submit this one after it is promoted.`], name, dest: "" };
+    }
+  }
   copyFileSync(filePath, dest);
   return { ok: true, errors: [], name, dest };
 }

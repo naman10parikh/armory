@@ -21,10 +21,10 @@ pushed_at: "2026-12-24T13:41:39Z"
 🎥      Make videos programmatically with React
 
 ## When to use it
-To make videos from React code.
+To make videos from React code. For plain HTML and a free licence (Apache 2.0), see heygen-com-hyperframes.
 
 ## How to install / invoke
 New project: `npx create-video@latest --skills`. In a project: `npx remotion skills add`.
 
 ## Notes
-Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-10-11. For-profit firms over 3 staff need a paid licence.
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-10-11. For-profit firms over 3 staff need a [paid licence](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md).

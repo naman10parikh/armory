@@ -26,6 +26,7 @@ import { detailHref } from "@/lib/row-view";
 import { checkedRun } from "@/lib/run-check";
 import { plainNoteBody } from "@/lib/note-body";
 import { noteHtml } from "@/lib/note-html";
+import { relatedTo } from "@/lib/related";
 
 const EMPTY_SIGNALS: SignalValues = { tested: null, mentions: null, stars: null, forks: null, usage: null };
 
@@ -89,9 +90,7 @@ export default async function ComponentDetailPage({
 
   const allComponents = getComponents();
   const nameIndex = getNameIndex();
-  const relatedComponents: Component[] = component.related
-    .map((r) => allComponents.find((e) => e.name === r))
-    .filter((e): e is Component => Boolean(e));
+  const relatedComponents: Component[] = relatedTo(component, allComponents);
   const unresolvedRelated = component.related.filter((r) => !nameIndex.has(r));
 
   // The same board row every list shows (src/lib/rows.ts): score, signals, dates, Ours.
@@ -282,7 +281,11 @@ export default async function ComponentDetailPage({
               {relatedComponents.length > 0 && (
                 <div className="mt-5 grid grid-cols-1 gap-4 sm:grid-cols-2">
                   {relatedComponents.map((rel) => (
-                    <ComponentCard key={`${rel.type}/${rel.name}`} component={rel} />
+                    <ComponentCard
+                      key={`${rel.type}/${rel.name}`}
+                      component={rel}
+                      installable={findRow(rel.type, rel.name)?.installable}
+                    />
                   ))}
                 </div>
               )}

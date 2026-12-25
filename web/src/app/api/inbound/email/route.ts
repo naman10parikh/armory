@@ -33,6 +33,8 @@ interface Inbound {
   subject: string;
   text: string;
   inbox: string;
+  /** Sent by a machine (RFC 3834), e.g. an out-of-office reply or a bounce. Answering one can loop for ever. */
+  automatic: boolean;
 }
 
 const str = (v: unknown): string => (typeof v === "string" ? v.trim() : "");
@@ -43,7 +45,13 @@ function addressOf(from: string): string {
   return (angled ? angled[1] : from).trim();
 }
 
-/** Find the message object wherever the webhook put it, then read the four fields we need. */
+/** True when an `Auto-Submitted` header says anything but `no`. */
+function isAutomatic(headers: unknown): boolean {
+  if (typeof headers !== "object" || headers === null) return false;
+  return Object.entries(headers).some(([k, v]) => k.toLowerCase() === "auto-submitted" && /^(?!no\b)./i.test(str(v)));
+}
+
+/** Find the message object wherever the webhook put it, then read the fields we need. */
 function parseInbound(body: unknown): Inbound {
   const root = (body ?? {}) as Record<string, unknown>;
   const nested = [root.message, root.data, root].find(
@@ -53,8 +61,10 @@ function parseInbound(body: unknown): Inbound {
   return {
     from: addressOf(str(m.from) || str(m.from_) || str(root.from) || str(root.from_)),
     subject: str(m.subject) || str(root.subject),
-    text: str(m.text) || str(root.text),
+    // extracted_text is the new part only; `text` repeats the quoted thread, which would drown a second question.
+    text: str(m.extracted_text) || str(m.text) || str(root.text),
     inbox: str(m.inbox_id) || str(root.inbox_id) || str(process.env.ARMORY_INBOX) || DEFAULT_INBOX,
+    automatic: isAutomatic(m.headers),
   };
 }
 
@@ -65,11 +75,17 @@ async function sendReply(
   subject: string,
   text: string,
   key: string,
+  event: string,
 ): Promise<string | null> {
   try {
     const res = await fetch(`${AGENTMAIL_API}/inboxes/${encodeURIComponent(inbox)}/messages/send`, {
       method: "POST",
-      headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
+      headers: {
+        authorization: `Bearer ${key}`,
+        "content-type": "application/json",
+        // AgentMail sends one email per key (https://docs.agentmail.to/idempotency). It allows only these characters.
+        "idempotency-key": event.replace(/[^\w.~-]/g, "-").slice(0, 256),
+      },
       body: JSON.stringify({ to, subject, text }),
     });
     if (!res.ok) return `agentmail http ${res.status}`;
@@ -123,7 +139,8 @@ export async function POST(req: Request): Promise<NextResponse> {
   const inbound = parseInbound(body);
   // Subject carries the intent in most mail; the body refines it. Both feed the one query.
   const q = [inbound.subject, inbound.text].filter(Boolean).join(" ").trim();
-  const { items } = await askCatalog(q, LIMIT);
+  // AgentMail waits 15 seconds and then delivers the event again, so a slow Gemini must leave time to send.
+  const { items } = await askCatalog(q, LIMIT, 8_000);
   const reply = renderAnswer(items, q || inbound.subject, { channel: "email" });
   const picks = Math.min(items.length, LIMIT);
 
@@ -140,15 +157,23 @@ export async function POST(req: Request): Promise<NextResponse> {
   if (!key) {
     return NextResponse.json({ answered: false, reason: "AGENTMAIL_API_KEY not set", reply });
   }
+  // Never answer a machine or this inbox itself: each answer would bring the next message.
+  if (inbound.automatic || inbound.from.toLowerCase() === inbound.inbox.toLowerCase()) {
+    return NextResponse.json({ answered: false, reason: "automatic message", reply });
+  }
   if (!inbound.from) {
     return NextResponse.json({ answered: false, reason: "no sender in payload", reply });
   }
 
   const subject = inbound.subject ? `Re: ${inbound.subject}` : "Armory";
-  const failure = await sendReply(inbound.inbox, inbound.from, subject, reply, key);
+  // AgentMail delivers at least once, with the same event_id each time, so the id keeps it to one answer.
+  const event = str((body as { event_id?: unknown } | null)?.event_id) || str(req.headers.get("svix-id"));
+  const failure = await sendReply(inbound.inbox, inbound.from, subject, reply, key, event);
   if (failure) {
     console.warn("[api/inbound/email] send failed:", failure);
-    return NextResponse.json({ answered: false, reason: failure, reply });
+    // AgentMail delivers the event again only after a non-2xx, so say so when trying later can work.
+    const status = /^agentmail http (429|5\d\d)$/.test(failure) ? 502 : 200;
+    return NextResponse.json({ answered: false, reason: failure, reply }, { status });
   }
   return NextResponse.json({ answered: true, to: inbound.from, picks });
 }

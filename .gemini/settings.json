@@ -4,11 +4,5 @@
       "command": "npx",
       "args": ["-y", "armory-mcp"]
     }
-  },
-  "context": {
-    "paths": [
-      "./skills/",
-      "./armory-skill/"
-    ]
   }
 }

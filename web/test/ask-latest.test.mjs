@@ -25,8 +25,8 @@ function page() {
   const set = (key) => (value) => {
     state[key] = value;
   };
-  const names = ["latest", "setQ", "setData", "setLoading", "setErr", "router", "pathname", "fetch"];
-  const values = [{ current: 0 }, set("q"), set("data"), set("loading"), set("err"), { replace() {} }, "/ask", fetch];
+  const names = ["latest", "written", "setQ", "setData", "setLoading", "setErr", "router", "pathname", "fetch"];
+  const values = [{ current: 0 }, { current: [] }, set("q"), set("data"), set("loading"), set("err"), { replace() {} }, "/ask", fetch];
   const ask = new Function(...names, `${js}\nreturn ask;`)(...values);
   return { state, answer, ask };
 }

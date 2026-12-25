@@ -11,7 +11,7 @@
 // Deterministic, zero-dep, CI-safe. Run: node ingest/test-gate.mjs [dir]  (default brain/components).
 // Exit 0 = PASS · 1 = functional failures or a /stack pick gap (hard block) · 2 = behavioral drift over tolerance.
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
-import { join, dirname, basename } from "node:path";
+import { join, dirname, basename, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseFrontmatter } from "./catalog.mjs";
 import { computeRows, orderByScore } from "../lib/rank.mjs";
@@ -89,7 +89,8 @@ function stackPickGapsOnDisk() {
 }
 
 function main(argv) {
-  const dir = argv[2] ? join(ROOT, argv[2]) : join(ROOT, "brain/components");
+  const dir = resolve(ROOT, argv[2] || "brain/components");
+  if (!existsSync(dir)) { console.error(`::error:: ${dir} does not exist, so nothing was graded.`); process.exit(1); }
   const files = walk(dir);
   let l1f = 0, l2f = 0;
   const sample = [];

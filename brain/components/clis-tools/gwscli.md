@@ -2,7 +2,7 @@
 name: gwscli
 type: clis-tools
 description: >
-  Use when an agent needs Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat or Contacts from the terminal through Google's supported Workspace CLI.
+  Use when an agent needs Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat, Contacts or Tasks from the terminal through Google's supported Workspace CLI.
 source_url: https://developers.google.com/workspace/guides/workspace-cli
 license: unknown
 cli_compat: [claude, codex]

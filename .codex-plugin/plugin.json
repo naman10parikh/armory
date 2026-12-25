@@ -1,7 +1,7 @@
 {
   "name": "armory",
   "version": "0.2.0",
-  "description": "Armory — aggregator-of-aggregators registry for Codex. Bundles the Armory MCP server (search + install across 60,000+ components) and 2,546 vendored skills, commands, hooks, and agents for TDD, security, code review, browser automation, and every other harness pattern.",
+  "description": "Armory — aggregator-of-aggregators registry for Codex. Bundles the Armory MCP server (search + install across 60,000+ components) and Armory's four own skills. Nothing else loads until you install it.",
   "author": {
     "name": "Naman Parikh",
     "url": "https://github.com/naman10parikh",
@@ -11,7 +11,12 @@
   "repository": "https://github.com/naman10parikh/armory",
   "license": "MIT",
   "keywords": ["codex", "armory", "registry", "mcp", "skills", "agents", "hooks", "aggregator", "workflow", "automation"],
-  "skills": "./skills/",
+  "skills": [
+    "./armory-skill/",
+    "./skills/armory-restock/",
+    "./skills/armory-submit/",
+    "./skills/armory-vet-component/"
+  ],
   "mcpServers": {
     "armory": {
       "command": "npx",
@@ -21,7 +26,7 @@
   "interface": {
     "displayName": "Armory",
     "shortDescription": "60,000+ harness components + the Armory MCP so your agent can search and install any of them.",
-    "longDescription": "Armory is the aggregator-of-aggregators for agent harness components. It packages the Armory MCP server (search_components, get_component, submit_component over stdio), 900 vendored skills, 500 workflows, 804 subagents, 86 hooks, 256 claudemd-rules, and the armory skill that teaches agents when and how to reach into the registry. Works across Claude Code, Codex, OpenCode, Gemini CLI, and Hermes.",
+    "longDescription": "Armory is the aggregator-of-aggregators for agent harness components. It packages the Armory MCP server (search_components, get_component, submit_component over stdio), and Armory's four own skills, which teach an agent to find, vet, submit and restock components. Works across Claude Code, Codex, OpenCode, Gemini CLI, and Hermes.",
     "developerName": "Naman Parikh",
     "category": "Productivity",
     "capabilities": ["Read", "Write"],

@@ -5,6 +5,7 @@
 import { readCatalogText } from "./catalog-file";
 // @ts-expect-error — vendored plain-ESM engine (web/lib/rank.mjs, copied to the site root by prebuild)
 import { computeRows } from "../../lib/rank.mjs";
+import { installRows } from "./install-name";
 import { isInstallable } from "./installable";
 import { titleOf } from "./format";
 
@@ -16,8 +17,8 @@ interface EngineRow {
   desc: string; scores: { universal: number | null }; primary: Primary | null;
   verified?: boolean; signals: Signals;
 }
-interface RawComponent { name?: string; title?: unknown; description?: string; tags?: string[] | string }
-interface Hit { raw: RawComponent; row: EngineRow }
+interface RawComponent { name?: string; title?: unknown; description?: string; tags?: string[] | string; stars?: number | null }
+interface Hit { raw: RawComponent; row: EngineRow; installs: boolean }
 
 // The scored corpus (raw component paired with its enriched engine row, 1:1) is built once and cached in
 // the module — computeRows is O(n) with percentile sorts, so we pay it once, not per request (as /api/rank).
@@ -26,7 +27,8 @@ function corpus(): Hit[] {
   if (CACHE) return CACHE;
   const cat = JSON.parse(readCatalogText()) as { components: RawComponent[] }; // vendored by prebuild
   const rows = computeRows(cat.components) as EngineRow[]; // same order as cat.components (a .map)
-  CACHE = cat.components.map((raw, i) => ({ raw, row: rows[i] }));
+  const installs = installRows(cat.components);
+  CACHE = cat.components.map((raw, i) => ({ raw, row: rows[i], installs: installs.has(raw) }));
   return CACHE;
 }
 
@@ -95,7 +97,8 @@ function runSearch(qTerms: string[], f: Filters, limit = 12): AskItem[] {
   // matches as many distinct query terms as the best hit does (so "finance mcp for excel" keeps finance
   // rows in front and a row that merely says "mcp" stays out) — then the ranked registry answers like
   // one: browser-use (100) ahead of a repo that only has both words in its name, unmeasured rows last.
-  const bestMatched = scored[0]?.matched ?? 0;
+  // The most terms any row matches, not the top score's count: one term in a name, a tag and the text outscores two in the text.
+  const bestMatched = scored.reduce((m, x) => Math.max(m, x.matched), 0);
   const inPool = (x: { matched: number }) => x.matched >= bestMatched;
   const pool = scored.filter(inPool);
   const rest = scored.filter((x) => !inPool(x));
@@ -117,7 +120,7 @@ function runSearch(qTerms: string[], f: Filters, limit = 12): AskItem[] {
     primary: h.row.primary,
     desc: h.row.desc,
     contributor: h.row.contributor ?? null,
-    installable: isInstallable(h.row.type ?? "", h.row.name, h.row.url),
+    installable: h.installs && isInstallable(h.row.type ?? "", h.row.name, h.row.url),
     // The card leads with the ranking, so it needs the trust chip and every raw signal (for the
     // hover breakdown) — the same three things the Leaderboard row shows.
     verified: h.row.verified ?? false,
@@ -162,11 +165,11 @@ function parseInterpretation(text: string): Interpretation | null {
   }
 }
 
-// Call Gemini's FREE-tier REST endpoint (no SDK — just fetch) with a 15s timeout. Any failure returns
+// Call Gemini's FREE-tier REST endpoint (no SDK — just fetch) with the caller's timeout. Any failure returns
 // null so the handler degrades to the keyword path; the API key is NEVER logged.
-async function interpretWithGemini(q: string, key: string): Promise<Interpretation | null> {
+async function interpretWithGemini(q: string, key: string, timeoutMs: number): Promise<Interpretation | null> {
   const controller = new AbortController();
-  const timer = setTimeout(() => controller.abort(), 15_000);
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
     const prompt =
       `You are the query interpreter for Armory, a ranked index of open-source AI-agent building blocks.\n` +
@@ -178,8 +181,9 @@ async function interpretWithGemini(q: string, key: string): Promise<Interpretati
       `- domain (optional): a technical area such as payments, browser, database, search, comms, auth, front-end, back-end, devops, observability, ai-agents, github-vcs. Only if obvious.\n` +
       `- summary (optional): one plain-English sentence answering the user.\n` +
       `User request: ${JSON.stringify(q)}`;
+    // Google retires models by date: https://ai.google.dev/gemini-api/docs/deprecations
     const res = await fetch(
-      `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=${key}`,
+      `https://generativelanguage.googleapis.com/v1beta/models/gemini-3.6-flash:generateContent?key=${key}`,
       {
         method: "POST",
         headers: { "content-type": "application/json" },
@@ -229,8 +233,10 @@ export interface AskResult {
 /** The whole pipeline: interpret (Gemini, when keyed) → field-weighted keyword search → ranked items.
  *  Never throws and never returns a non-answer — a missing key or a Gemini outage degrades to keyword
  *  matches with `ok: false` rather than an error. */
-export async function askCatalog(q: string, limit = 12): Promise<AskResult> {
-  const query = q.trim();
+export async function askCatalog(q: string, limit = 12, timeoutMs = 15_000): Promise<AskResult> {
+  // The first 2,000 characters are the question. Every distinct word is scored against every row in one blocking
+  // loop, so a pasted book, or an email with a long thread under it, would hang the instance.
+  const query = q.trim().slice(0, 2000);
   if (!query) {
     return {
       ok: false, reason: "empty", interpretation: { keywords: [] },
@@ -251,7 +257,7 @@ export async function askCatalog(q: string, limit = 12): Promise<AskResult> {
   }
 
   // Key present → let Gemini interpret, then run the same scorer with its keywords + facets.
-  const interp = await interpretWithGemini(query, key);
+  const interp = await interpretWithGemini(query, key, timeoutMs);
   if (!interp) {
     return {
       ok: false, reason: "gemini_error", interpretation: { keywords: qTokens },

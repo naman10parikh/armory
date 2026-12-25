@@ -10,7 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const REPO = join(dirname(fileURLToPath(import.meta.url)), "..");
 const FILES = ["scripts/crawl-to-pr.mjs", "ingest/crawl.mjs", "ingest/catalog.mjs", "ingest/promote.mjs", "ingest/test-gate.mjs",
-  "lib/rank.mjs", "lib/same-component.mjs"];
+  "ingest/surface.mjs", "lib/rank.mjs", "lib/same-component.mjs", "web/src/data/install-check.json"];
 
 test("crawl-to-pr --pr: no new note, no pull request; one new note, one pull request", () => {
   const tmp = realpathSync(mkdtempSync(join(tmpdir(), "crawl-to-pr-")));
@@ -37,6 +37,7 @@ test("crawl-to-pr --pr: no new note, no pull request; one new note, one pull req
 
     put(".gitignore", "incoming/*\nbrain/discovered.json\nbrain/crawl-feed-plan.json\n/catalog.json.gz\n");
     put("brain/components/mcps/o-known.md", "---\nname: o-known\ntype: mcps\ndescription: A server the catalog has.\nsource_repo: o/known\nsource_url: https://github.com/o/known\nlicense: MIT\nverified_at: 2026-05-26\ntags: [mcp]\n---\nBody.\n");
+    put("README.md", "# t\n\n**Last updated:** never\n");
     put("catalog.json", JSON.stringify({ components: [{ name: "o-known", type: "mcps", source_repo: "o/known", source_url: "https://github.com/o/known" }] }));
     git("init", "-q", "-b", "main");
     execFileSync("git", ["init", "-q", "--bare", join(tmp, "origin.git")], { env });

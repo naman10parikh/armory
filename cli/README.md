@@ -33,6 +33,10 @@ It places a file only where there is one to place:
 - a skill folder
 - one sub-agent, rule, command or hook file
 
+When GitHub names the commit, a skill's files, or that one file, are all fetched from it. The install prints
+that commit, so you can review what changed before you take a newer one. It prints none when it kept a file
+that was already there; `--force` replaces those.
+
 For anything else it says "Not installed", why, and where the source is, and exits 1. A memory system
 or a CLI installs with its own tool.
 

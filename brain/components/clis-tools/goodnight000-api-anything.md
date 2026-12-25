@@ -24,7 +24,7 @@ Turn any website into an API your agent can call. Learns from the site's own fro
 When an agent reads the same public site often and it has no API.
 
 ## How to install / invoke
-`npx -y api-anything setup --local-only` (Node 22.13+). Without the flag, searches go to a shared catalog.
+`npx -y api-anything setup --local-only` (Node 22.13+). Without the flag, searches go to a shared catalog, even if you decline sharing. Check the domain of each catalog match: [the registry cannot tell a lookalike from the real site](https://github.com/goodnight000/api-anything/blob/main/docs/REGISTRY.md).
 
 ## Notes
 It does not solve CAPTCHAs.

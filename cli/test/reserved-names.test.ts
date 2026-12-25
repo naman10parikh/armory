@@ -8,7 +8,9 @@ import { afterAll, beforeAll, expect, test, vi } from "vitest";
 vi.mock("../src/fetch.js", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../src/fetch.js")>()),
   fetchFile: () => "# stub\n",
-  listDir: () => [],
+  listDir: () => [{ name: "SKILL.md", type: "file", path: "skills/ship-local/SKILL.md" }],
+  fetchBytes: () => Buffer.from("# stub\n"),
+  commitOf: () => null,
 }));
 
 import { runInstall } from "../src/install.js";

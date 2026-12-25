@@ -11,7 +11,7 @@
     {
       "name": "armory",
       "source": "./",
-      "description": "Armory — aggregator-of-aggregators. One install gives your agent the Armory MCP server (search + install across 60,000+ components spanning MCPs, skills, sub-agents, hooks, rules, and commands) plus 2,546 vendored components ready to use immediately. Works with Claude Code, Codex, OpenCode, Gemini CLI, and Hermes.",
+      "description": "Armory — aggregator-of-aggregators. One install gives your agent the Armory MCP server (search + install across 60,000+ components spanning MCPs, skills, sub-agents, hooks, rules, and commands) plus Armory's own skills. Nothing else loads until you install it. Works with Claude Code, Codex, OpenCode, Gemini CLI, and Hermes.",
       "version": "0.2.0",
       "author": {
         "name": "Naman Parikh",
@@ -41,7 +41,12 @@
         "agent-native",
         "automation"
       ],
-      "strict": false
+      "skills": [
+        "./armory-skill/",
+        "./skills/armory-restock/",
+        "./skills/armory-submit/",
+        "./skills/armory-vet-component/"
+      ]
     }
   ]
 }

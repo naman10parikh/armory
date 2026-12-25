@@ -10,6 +10,7 @@ import { SHELF_FIT, SHELF_MOVES, computeRows, facetsOf, orderByScore, rankRows }
 import type { SignalValues } from "@/components/signals-row";
 import { readCatalogText } from "./catalog-file";
 import { contributorOf, isOurs, tiedRank, titleOf } from "./format";
+import { installRows } from "./install-name";
 import { isInstallable } from "./installable";
 
 export interface BoardRow {
@@ -94,6 +95,7 @@ interface RawComponent {
   license?: string;
   verified_at?: string;
   path?: string;
+  stars?: number | null;
   tags?: unknown;
 }
 
@@ -180,6 +182,7 @@ function load(): State {
       github_read?: { since?: string | null; latest?: string | null };
     };
     const changes = readChanges();
+    const installs = installRows(cat.components);
     const listed = changes.available ? changes.listed ?? {} : {};
     const gainedMap = changes.available ? changes.gained ?? {} : {};
 
@@ -216,7 +219,7 @@ function load(): State {
         ours: isOurs(e.url),
         contributedBy: contributorOf(Array.isArray(raw.tags) ? raw.tags : null),
         tags: Array.isArray(raw.tags) ? raw.tags.filter((t): t is string => typeof t === "string") : [],
-        installable: isInstallable(type, e.name, e.url),
+        installable: installs.has(raw) && isInstallable(type, e.name, e.url),
         order: position.get(e) ?? Number.MAX_SAFE_INTEGER,
       };
     });
@@ -403,7 +406,7 @@ export function leaderboardPage(q: LeaderboardQuery): {
     .slice(q.offset)
     .map((it) => state.byKey.get(`${it.type ?? ""}/${it.name}`))
     .filter((r): r is BoardRow => r != null);
-  const folded = q.sort === "universal" && q.dir === "desc";
+  const folded = q.sort === "universal"; // in either direction equal scores, and twins, sit side by side
   // A tie that began on an earlier page keeps the rank it was given there.
   const exact = result.items[q.offset]?.exact ?? null;
   const above = { rank: result.items.findIndex((it) => it.exact === exact) + 1, exact };

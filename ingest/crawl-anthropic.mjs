@@ -241,7 +241,7 @@ function extractMcps() {
 // Derive a WHEN-to-use line from a server README: drop badges/headings, take
 // the first real sentence; fall back to a generated routing hint.
 function readmeWhen(raw, serverName) {
-  const lines = raw.split(/\r?\n/);
+  const lines = raw.replace(/<!--[\s\S]*?-->/g, "").split(/\r?\n/); // a comment is not shown to a reader
   for (const ln of lines) {
     const t = ln.trim();
     if (!t) continue;

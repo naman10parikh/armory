@@ -47,14 +47,12 @@ Plugin manifest: `.claude-plugin/plugin.json`
 codex plugin marketplace add naman10parikh/armory
 ```
 
-Or add the MCP server manually to `.codex/mcp.json`:
+Or add the MCP server manually to `.codex/config.toml`:
 
-```json
-{
-  "mcpServers": {
-    "armory": { "command": "npx", "args": ["-y", "armory-mcp"] }
-  }
-}
+```toml
+[mcp_servers.armory]
+command = "npx"
+args = ["-y", "armory-mcp"]
 ```
 
 Plugin manifest: `.codex-plugin/plugin.json`
@@ -68,7 +66,7 @@ Add to `opencode.json` in your project root:
 ```json
 {
   "mcp": {
-    "armory": { "command": "npx", "args": ["-y", "armory-mcp"] }
+    "armory": { "type": "local", "command": ["npx", "-y", "armory-mcp"] }
   }
 }
 ```
@@ -101,14 +99,13 @@ Config: `.gemini/settings.json`
 hermes plugin add naman10parikh/armory
 ```
 
-Or add the MCP server manually to `.hermes/config.json`:
+Or add the MCP server manually to `~/.hermes/config.yaml`:
 
-```json
-{
-  "mcpServers": {
-    "armory": { "command": "npx", "args": ["-y", "armory-mcp"] }
-  }
-}
+```yaml
+mcp_servers:
+  armory:
+    command: npx
+    args: ["-y", "armory-mcp"]
 ```
 
 Plugin manifest: `.hermes-plugin/plugin.json`

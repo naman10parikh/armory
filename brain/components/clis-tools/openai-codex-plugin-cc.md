@@ -21,13 +21,13 @@ pushed_at: "2026-07-08T00:17:31Z"
 Use Codex from Claude Code to review code or delegate tasks.
 
 ## When to use it
-Review: `/codex:review`. Delegate: `/codex:rescue`
+Review: `/codex:review`. Challenge the design: `/codex:adversarial-review`. Delegate: `/codex:rescue`. Move the session to Codex: `/codex:transfer`
 
 ## How to install / invoke
 `/plugin marketplace add openai/codex-plugin-cc`, `/plugin install codex@openai-codex`, `/reload-plugins`, `/codex:setup`
 
 ## Notes
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.
-- Needs Node.js 18.18 or later, and a ChatGPT subscription (Free counts) or an OpenAI API key.
+- Needs Node.js 18.18 or later, and a ChatGPT subscription (Free counts) or an OpenAI API key. Every plugin run [counts toward your Codex usage limits](https://github.com/openai/codex-plugin-cc#readme).
 - The optional review gate can start a long Claude and Codex loop and drain usage limits quickly. Turn it on only while you watch the session.
 - Install steps come from the README. Armory has not run this plugin yet.

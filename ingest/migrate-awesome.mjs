@@ -316,9 +316,10 @@ function migrateAmcp(repoDir) {
   const readme = join(repoDir, "README.md");
   if (!existsSync(readme)) throw new Error(`amcp README not found: ${readme}`);
   const outDir = join(INCOMING, "awesome-mcp-servers");
-  resetDir(outDir);
   const items = parseAmcpReadme(readFileSync(readme, "utf8"));
   const stubs = buildAmcpStubs(items);
+  if (!stubs.length) throw new Error(`no server entry parsed from ${readme}; the earlier stubs are kept`);
+  resetDir(outDir);
   for (const s of stubs) writeStub(outDir, s.frontmatter, s.body);
   writeReadme(outDir, "awesome-mcp-servers (migrated stubs)",
     "https://github.com/punkpeye/awesome-mcp-servers", stubs.length,
@@ -331,9 +332,10 @@ function migrateAcc(repoDir) {
   const csv = join(repoDir, "THE_RESOURCES_TABLE.csv");
   if (!existsSync(csv)) throw new Error(`acc CSV not found: ${csv}`);
   const outDir = join(INCOMING, "awesome-claude-code-full");
-  resetDir(outDir);
   const items = parseAccCsv(readFileSync(csv, "utf8"));
   const stubs = buildAccStubs(items);
+  if (!stubs.length) throw new Error(`no active row parsed from ${csv}; the earlier stubs are kept`);
+  resetDir(outDir);
   const byType = {};
   for (const s of stubs) {
     const typeDir = join(outDir, s.type);

@@ -18,7 +18,7 @@ forks: 8089
 pushed_at: "2026-12-16T05:30:15Z"
 ---
 ## What it is
-A local app that clones voices, speaks and transcribes. Agents use it through its MCP server. The README describes no login for that server. The source is MIT; the built app also bundles GPL-3.0 parts.
+A local app that clones voices, speaks and transcribes. Agents use it through its MCP server. That server has [no login](https://docs.voicebox.sh/overview/mcp-server): any program on the same machine can call it and have it transcribe any audio file there. The source is MIT; the built app also bundles GPL-3.0 parts. One optional voice model, OmniVoice, is [not for commercial use](https://github.com/jamiepine/voicebox#readme), and neither is its output.
 
 ## When to use it
 To transcribe or speak without a cloud API.
