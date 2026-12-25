@@ -5,13 +5,13 @@ description: "Generates an agent-native CLI for any piece of software; CLI-Hub c
   connectors tool
 source_repo: https://github.com/HKUDS/CLI-Anything
 source_url: https://github.com/HKUDS/CLI-Anything
-license: unknown
+license: Apache-2.0
 cli_compat: []
 maturity: stable
 stars: 74702
 eval_score: 1
 mentions: 2
-verified_at: 
+verified_at: 2026-12-25
 related: []
 tags: [connectors]
 forks: 6859

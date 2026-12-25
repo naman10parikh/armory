@@ -3,7 +3,7 @@ name: wrangler
 type: clis-tools
 source_repo: https://github.com/cloudflare/workers-sdk
 source_url: https://github.com/cloudflare/workers-sdk
-license: unknown
+license: Apache-2.0
 ---
 # wrangler
 

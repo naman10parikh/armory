@@ -3,7 +3,7 @@ name: gh
 type: clis-tools
 source_repo: https://github.com/cli/cli
 source_url: https://github.com/cli/cli
-license: unknown
+license: MIT
 ---
 # gh
 

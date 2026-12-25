@@ -3,7 +3,7 @@ name: flyctl
 type: clis-tools
 source_repo: https://github.com/superfly/flyctl
 source_url: https://github.com/superfly/flyctl
-license: unknown
+license: Apache-2.0
 ---
 # flyctl
 

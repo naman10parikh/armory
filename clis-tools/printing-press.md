@@ -3,7 +3,7 @@ name: printing-press
 type: clis-tools
 source_repo: https://github.com/mvanhorn/cli-printing-press
 source_url: https://github.com/mvanhorn/cli-printing-press
-license: unknown
+license: MIT
 ---
 # printing-press
 

@@ -11,7 +11,7 @@ maturity: stable
 stars: null
 eval_score: 1
 mentions: null
-verified_at: 
+verified_at: 2026-12-25
 related: []
 tags: [connectors]
 ---

@@ -3,11 +3,11 @@ name: garrytan-gbrain
 type: memory
 source_repo: garrytan/gbrain
 source_url: https://github.com/garrytan/gbrain
-license: unknown
+license: MIT
 ---
 # garrytan-gbrain
 
-Garry's Opinionated OpenClaw/Hermes Agent Brain
+Agent memory over Markdown notes, indexed in a local PGLite or Postgres database, with keyword, vector and link search
 
 **Source:** https://github.com/garrytan/gbrain
 

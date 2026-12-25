@@ -3,7 +3,7 @@ name: arcade
 type: clis-tools
 source_repo: https://github.com/ArcadeAI/arcade-mcp
 source_url: https://github.com/ArcadeAI/arcade-mcp
-license: unknown
+license: MIT
 ---
 # arcade
 

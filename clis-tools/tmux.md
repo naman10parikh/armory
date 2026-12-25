@@ -3,7 +3,7 @@ name: tmux
 type: clis-tools
 source_repo: https://github.com/tmux/tmux
 source_url: https://github.com/tmux/tmux
-license: unknown
+license: ISC
 ---
 # tmux
 

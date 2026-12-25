@@ -3,7 +3,7 @@ name: twilio
 type: clis-tools
 source_repo: https://github.com/twilio/twilio-cli
 source_url: https://github.com/twilio/twilio-cli
-license: unknown
+license: MIT
 ---
 # twilio
 

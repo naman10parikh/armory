@@ -7,7 +7,7 @@ license: unknown
 ---
 # gwscli
 
-Use when an agent needs Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat or Contacts from the terminal through Google's supported Workspace CLI.
+Use when an agent needs Gmail, Calendar, Drive, Docs, Sheets, Slides, Chat, Contacts or Tasks from the terminal through Google's supported Workspace CLI.
 
 **Source:** https://developers.google.com/workspace/guides/workspace-cli
 

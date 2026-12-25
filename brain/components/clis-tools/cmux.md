@@ -11,7 +11,7 @@ maturity: stable
 stars: 29265
 eval_score: 1
 mentions: 1
-verified_at: 
+verified_at: 2026-12-25
 related: []
 tags: [terminal]
 forks: 2773
