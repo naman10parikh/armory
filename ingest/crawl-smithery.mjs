@@ -21,7 +21,7 @@ import { parseFrontmatter } from "./catalog.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const INCOMING = join(ROOT, "incoming");
-const VERIFIED_AT = "2026-05-27";
+const VERIFIED_AT = new Date().toISOString().slice(0, 10); // the UTC day of this crawl
 const PAGE_CAP = 20;
 const PAGE_SIZE = 100;
 const API_BASE = "https://registry.smithery.ai";
@@ -145,7 +145,7 @@ function normaliseRecord(raw) {
 
 // --- Adapter (follows crawl-collections.mjs runCollection contract) ----------
 
-function smitheryAdapter() {
+export function smitheryAdapter() {
   const adapterName = "smithery";
   const type = "mcps";
   const seen = new Set();
@@ -174,7 +174,10 @@ function smitheryAdapter() {
 
     toComponent(raw) {
       const rec = normaliseRecord(raw);
-      const base = slugify(rec.name || rec.qualifiedName);
+      // A slug of digits alone reads back from the frontmatter as a number, and a name with no Latin letters
+      // slugs to "untitled": both take the qualified name, which is unique on Smithery.
+      const base = [rec.name, rec.qualifiedName].map((s) => slugify(s))
+        .find((s) => s !== "untitled" && !/^(\d+|true|false|null)$/.test(s)) ?? `smithery-${slugify(rec.name)}`;
       const uname = uniqueName(base, seen);
 
       const rawDesc = rec.description || rec.name || "MCP server from the Smithery registry.";
@@ -190,7 +193,9 @@ function smitheryAdapter() {
       const ghMatch = sourceUrl.match(/github\.com\/([^/#?]+\/[^/#?]+)/);
       const sourceRepo = ghMatch ? ghMatch[1] : "";
 
-      const stars = typeof rec.useCount === "number" ? rec.useCount : null;
+      // lib/rank.mjs reads this field as usage on a Smithery page but as GitHub stars on a GitHub URL, so a
+      // use count never goes on a GitHub row; scripts/backfill-stars.mjs asks GitHub for the real number.
+      const stars = !ghMatch && typeof rec.useCount === "number" ? rec.useCount : null;
 
       return {
         frontmatter: {

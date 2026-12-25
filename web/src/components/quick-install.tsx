@@ -3,18 +3,18 @@
 import { useState } from "react";
 import type { Component } from "@/lib/types";
 import {
-  HARNESSES,
   HARNESS_LABEL,
   buildSnippet,
   type Harness,
 } from "@/lib/install-targets";
 import { CommandText } from "./command-text";
 import { CheckIcon, CopyIcon, TerminalIcon } from "./icons";
-import { useHarness } from "./install-snippet";
+import { INSTALL_HARNESSES, useHarness } from "./install-snippet";
 
 /*
   Compact one-click install for the browse cards. A small "Install" toggle opens
-  an inline tray (no navigation, no modal) with the six-harness selector and the
+  an inline tray (no navigation, no modal) with a selector of the five harnesses
+  the CLI installs to (it has no Hermes target, so Hermes is not offered) and the
   copyable `armory install` command for the chosen harness. Sits above the card's
   whole-card link overlay (relative z-10) so interacting with it never navigates.
   It opens on the page's Harness selector when the component supports that harness.
@@ -23,7 +23,7 @@ export function QuickInstall({ component }: { component: Component }) {
   const [open, setOpen] = useState(false);
   const compat = new Set(component.cli_compat);
   const initial: Harness =
-    (HARNESSES.find((h) => compat.has(h)) as Harness | undefined) ?? "claude";
+    (INSTALL_HARNESSES.find((h) => compat.has(h)) as Harness | undefined) ?? "claude";
   const shared = useHarness();
   const [picked, setPicked] = useState<Harness | null>(null);
   const active: Harness = picked ?? (compat.has(shared) ? shared : initial);
@@ -65,7 +65,7 @@ export function QuickInstall({ component }: { component: Component }) {
             aria-label="Harness"
             className="mb-2 flex flex-wrap gap-1"
           >
-            {HARNESSES.map((h) => {
+            {INSTALL_HARNESSES.map((h) => {
               const isActive = active === h;
               return (
                 <button

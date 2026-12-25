@@ -59,7 +59,7 @@ export function GET(req: Request): NextResponse {
   const q = (sp.get("q") || "").trim();
   const component = sp.get("component");
   const domain = sp.get("domain");
-  const limit = Math.min(Number(sp.get("limit")) || 20, 200);
+  const limit = Math.min(Math.max(Number(sp.get("limit")) || 20, 1), 200);
 
   const qTerms = [...new Set(tokenize(q))];
   if (qTerms.length === 0) return NextResponse.json({ items: [], total: 0 });

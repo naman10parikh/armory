@@ -86,8 +86,9 @@ function parseServersDotTs(raw) {
   return objects.map((obj) => {
     // Extract simple string fields via regex: field: "value" or field: `value`
     const str = (field) => {
-      const m = obj.match(new RegExp(`${field}:\\s*["'\`]([^"'\`]*)["'\`]`));
-      return m ? m[1].trim() : "";
+      // The string ends at the quote mark that opened it, so "Stripe's" stays whole.
+      const m = obj.match(new RegExp(`${field}:\\s*(["'\`])((?:\\\\.|(?!\\1)[^\\\\])*)\\1`));
+      return m ? m[2].replace(/\\n/g, " ").replace(/\\(.)/g, "$1").trim() : "";
     };
     // Extract tags array: tags: ["a", "b", ...]
     const tagsMatch = obj.match(/tags:\s*\[([^\]]*)\]/);

@@ -17,7 +17,7 @@
 //
 //   node scripts/lint-catalog.mjs     # every failure, then exit 1 if there is one
 // Runs in CI on every pull request, in the nightly refresh before its commit, and in .githooks/pre-commit.
-import { existsSync, readFileSync } from "node:fs";
+import { existsSync, readFileSync, realpathSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { duplicateGroups } from "../lib/same-component.mjs";
@@ -113,4 +113,5 @@ async function main() {
   process.exit(failures.length ? 1 : 0);
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main();
+// Compared as real file paths: as text, a space in the path (%20 in the URL) or a symlink skipped the lint and exited 0.
+if (existsSync(process.argv[1] || "") && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) main();

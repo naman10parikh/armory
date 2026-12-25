@@ -77,9 +77,15 @@ function frontmatterField(raw, field) {
   if (!m) return "";
   // Handle multi-line quoted values (description can span with quotes)
   const block = m[1];
-  const line = block.split(/\r?\n/).find((l) => new RegExp(`^${field}:`).test(l));
-  if (!line) return "";
-  const val = line.replace(new RegExp(`^${field}:\\s*`), "").trim();
+  const lines = block.split(/\r?\n/);
+  const at = lines.findIndex((l) => new RegExp(`^${field}:`).test(l));
+  if (at === -1) return "";
+  const val = lines[at].replace(new RegExp(`^${field}:\\s*`), "").trim();
+  // Block value (">", ">-", "|", "|-"): the text is the indented lines below the key
+  if (/^[>|][+-]?$/.test(val)) {
+    const end = lines.findIndex((l, i) => i > at && /^\S/.test(l));
+    return lines.slice(at + 1, end === -1 ? undefined : end).map((l) => l.trim()).filter(Boolean).join(" ");
+  }
   // Strip surrounding quotes
   return val.replace(/^["']|["']$/g, "").trim();
 }
@@ -104,7 +110,7 @@ function skillToComponent({ file, owner, repo, relPath, seen }) {
   // Normalize license field: strip "Proprietary..." etc to "unknown" for non-MIT
   const license = (!fmLicense || fmLicense.toLowerCase().includes("proprietary"))
     ? (owner === "obra" ? "MIT" : "unknown")
-    : (fmLicense.toLowerCase().includes("mit") ? "MIT" : fmLicense.split(".")[0].trim() || "unknown");
+    : (/\bmit\b/i.test(fmLicense) ? "MIT" : fmLicense.split(/\.(?!\d)/)[0].trim() || "unknown"); // a version's dot (Apache-2.0) stays
 
   const dirName = basename(dirname(file));
   const base = slugify(fmName || dirName);

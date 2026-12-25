@@ -1,7 +1,7 @@
 // Validate a submitted component's frontmatter and write it into incoming/.
 // Same contract as the CLI (CONTRIBUTING.md REQUIRED fields), here taking raw
 // markdown text rather than a file path (the MCP tool receives the body).
-import { existsSync, mkdirSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { resolveRoot } from "./catalog.js";
 
@@ -67,6 +67,16 @@ export function submitMarkdown(markdown: string): SubmitResult {
   const incoming = join(resolveRoot(), "incoming");
   if (!existsSync(incoming)) mkdirSync(incoming, { recursive: true });
   const dest = join(incoming, `${result.name}.md`);
+  // A name is unique only within its type, so a waiting file with this name can be another component. A new
+  // version of the same one (same type and source) still replaces it.
+  if (existsSync(dest)) {
+    const waiting = frontmatterFields(readFileSync(dest, "utf8"));
+    const sent = frontmatterFields(markdown);
+    const bare = (v = ""): string => v.replace(/^["']|["']$/g, "");
+    if (["type", "source_url"].some((k) => bare(waiting[k]) !== bare(sent[k]))) {
+      return { ...result, ok: false, errors: [`another component named "${result.name}" is already waiting at ${dest}; submit this one after it is promoted.`] };
+    }
+  }
   writeFileSync(dest, markdown.endsWith("\n") ? markdown : `${markdown}\n`);
   return { ...result, dest };
 }

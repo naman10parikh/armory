@@ -78,7 +78,10 @@ function parseCsv(raw) {
   const headers = splitCsvLine(lines[0]);
   const rows = [];
   for (let i = 1; i < lines.length; i++) {
-    const line = lines[i].trim();
+    let line = lines[i];
+    // An odd number of quotes means a quoted field runs on to the next line.
+    while (line.split('"').length % 2 === 0 && i + 1 < lines.length) line += `\n${lines[++i]}`;
+    line = line.trim();
     if (!line) continue;
     const values = splitCsvLine(line);
     const row = {};

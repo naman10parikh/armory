@@ -2,7 +2,13 @@
 // Fixtures only; the real catalog is linted by `node scripts/lint-catalog.mjs` in CI and the nightly refresh.
 import { test } from "node:test";
 import assert from "node:assert/strict";
+import { spawnSync } from "node:child_process";
+import { copyFileSync, mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
 import { lintCatalog, RULES } from "./lint-catalog.mjs";
+import { duplicateGroups } from "../lib/same-component.mjs";
 
 const WHEN = "2026-09-28T01:30:23.739Z";
 const row = (type, name, source_url, extra = {}) =>
@@ -63,6 +69,16 @@ test("lint one-repository-one-row: entries of one list file, and same names in o
   input.catalog.components.push(row("mcps", "playwright-mcp-2", "https://github.com/executeautomation/playwright-mcp"));
   for (const name of ["pre-compact", "session-start", "playwright-mcp-2"]) input.rows.push({ type: "mcps", name, component: "mcp", domain: "browser", vertical: null });
   assert.deepEqual(lintCatalog(input, lists), []);
+});
+
+test("duplicateGroups: a list file's entries stay apart when another branch or shelf names the file too", () => {
+  const file = (branch) => `https://github.com/o/r/blob/${branch}/hooks/hooks.json`;
+  const entries = [row("hooks", "pre-compact", file("main")), row("hooks", "session-start", file("main"))];
+  assert.deepEqual(duplicateGroups([...entries, row("hooks", "stop", file("master"))]), [], "another branch");
+  assert.deepEqual(duplicateGroups([...entries, row("mcps", "hooks-list", file("main"))]), [], "another shelf");
+  // One row per branch is still one component listed twice.
+  const twice = duplicateGroups([entries[0], row("hooks", "pre-compact-2", file("master"))]);
+  assert.deepEqual(twice.map((g) => [g.kind, g.rows.length]), [["branchTwice", 2]]);
 });
 
 test("lint allowed-labels: a type, maturity, CLI, domain or vertical off its list fails", () => {
@@ -132,4 +148,22 @@ test("lint one-timestamp: a bad generated_at, or a README that states another ti
   input.catalog.generated_at = "yesterday";
   msgs = only(lintCatalog(input, lists), "one-timestamp");
   assert.deepEqual(msgs, ['catalog.json generated_at "yesterday" is not a UTC time']);
+});
+
+test("lint: the command still runs, and fails a bad catalog, in a folder with a space in its name", () => {
+  const repo = join(dirname(fileURLToPath(import.meta.url)), "..");
+  const root = mkdtempSync(join(tmpdir(), "catalog lint "));
+  try {
+    for (const f of ["scripts/lint-catalog.mjs", "lib/same-component.mjs", "lib/rank.mjs", "lib/labels.mjs", "ingest/catalog.mjs",
+      "ingest/surface.mjs", "web/src/data/stack.json", "web/src/data/install-check.json"]) {
+      mkdirSync(dirname(join(root, f)), { recursive: true });
+      copyFileSync(join(repo, f), join(root, f));
+    }
+    writeFileSync(join(root, "catalog.json"), JSON.stringify({ generated_at: "yesterday", components: [] }));
+    const r = spawnSync(process.execPath, ["scripts/lint-catalog.mjs"], { cwd: root, encoding: "utf8" });
+    assert.equal(r.status, 1, r.stderr);
+    assert.match(r.stdout, /catalog lint: FAIL/);
+  } finally {
+    rmSync(root, { recursive: true, force: true });
+  }
 });

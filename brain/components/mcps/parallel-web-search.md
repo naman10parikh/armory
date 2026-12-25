@@ -2,7 +2,7 @@
 name: parallel-web-search
 type: mcps
 description: >
-  Highest accuracy web search for AIs
+  Hosted web search and page fetch for agents
 source_repo: 
 source_url: https://parallel.ai
 license: unknown
@@ -10,18 +10,18 @@ cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
 stars: 5381
 eval_score: null
-verified_at: 2026-05-27
+verified_at: 2026-12-25
 related: []
 tags: [smithery, mcp]
 ---
 ## What it is
-Highest accuracy web search for AIs
+Parallel's `web_search` and `web_fetch` tools.
 
 ## When to use it
-Highest accuracy web search for AIs
+For current web results or a known page's text.
 
 ## How to install / invoke
-See [Smithery](https://smithery.ai/server/parallel/search) for the install config.
+`claude mcp add --transport http Parallel-Search-MCP https://search.parallel.ai/mcp`
 
 ## Notes
-Discovered via the Smithery MCP registry (live API). Pending verify -> promote.
+Found on Smithery. Light use needs no key. From Parallel's docs, not run. Pending verify -> promote.

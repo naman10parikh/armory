@@ -71,9 +71,18 @@ function frontmatterField(raw, field) {
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   if (!m) return "";
   // handle multi-line YAML values (e.g. description: "...") — take first line
-  const line = m[1].split(/\r?\n/).find((l) => new RegExp(`^${field}:`).test(l));
-  if (!line) return "";
-  return line.replace(new RegExp(`^${field}:\\s*`), "").replace(/^["']|["']$/g, "").trim();
+  const lines = m[1].split(/\r?\n/);
+  const at = lines.findIndex((l) => new RegExp(`^${field}:`).test(l));
+  if (at === -1) return "";
+  const value = lines[at].replace(new RegExp(`^${field}:\\s*`), "").replace(/^["']|["']$/g, "").trim();
+  if (!/^[>|][+-]?$/.test(value)) return value;
+  // A block (`>`, `>-`, `|`) carries its text on the indented lines below the key.
+  const block = [];
+  for (const l of lines.slice(at + 1)) {
+    if (/^\S/.test(l)) break;
+    if (l.trim()) block.push(l.trim());
+  }
+  return block.join(" ");
 }
 
 // Extract first non-empty prose line after the closing --- (body fallback).
@@ -91,6 +100,8 @@ function firstBodyLine(raw) {
 async function runCollection(adapter, { dryRun = true, outDir = INCOMING, log = console.log } = {}) {
   const items = await adapter.fetch();
   const dir = join(outDir, adapter.name);
+  // Nothing read means a wrong or empty clone: keep the last run's stubs and fail.
+  if (!dryRun && items.length === 0) throw new Error(`${adapter.name}: no source files found, ${dir} left as it was`);
   if (!dryRun) resetDir(dir);
   const written = [];
   for (const item of items) {
@@ -121,7 +132,7 @@ export function dlezoAdapter({ repoDir, existingNames = new Set() }) {
   const name = "more-subagents";
   const type = "subagents";
   const owner = "dl-ezo", repo = "claude-code-sub-agents";
-  const seen = new Set(existingNames);
+  const seen = existingNames; // shared, not copied: the merged adapter needs names unique across sources
   return {
     name, type,
     async fetch() {
@@ -185,7 +196,7 @@ export function vijayAdapter({ repoDir, existingNames = new Set() }) {
   const name = "more-subagents";
   const type = "subagents";
   const owner = "vijaythecoder", repo = "awesome-claude-agents";
-  const seen = new Set(existingNames);
+  const seen = existingNames; // shared, not copied
   return {
     name, type,
     async fetch() {
@@ -259,7 +270,7 @@ export function hrhAdapter({ repoDir, existingNames = new Set() }) {
   const name = "more-subagents";
   const type = "subagents";
   const owner = "hesreallyhim", repo = "awesome-claude-code-agents";
-  const seen = new Set(existingNames);
+  const seen = existingNames; // shared, not copied
   return {
     name, type,
     async fetch() {

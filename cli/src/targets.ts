@@ -139,6 +139,19 @@ function serverToToml(name: string, key: string, entry: McpServerEntry): string 
   return `${lines.join("\n")}\n`;
 }
 
+// Drop one TOML table and its sub-tables, keeping every other line, comments included.
+function withoutTomlTable(text: string, table: string): string {
+  let inside = false;
+  return text
+    .split("\n")
+    .filter((line) => {
+      const t = line.trim();
+      if (t.startsWith("[")) inside = t.startsWith(`[${table}]`) || t.startsWith(`[${table}.`);
+      return !inside || t === "" || t.startsWith("#");
+    })
+    .join("\n");
+}
+
 // Merge one MCP server entry into the target CLI's config WITHOUT clobbering
 // other servers. JSON configs are parsed-merged-rewritten; the TOML (codex)
 // path appends a table when absent. `force` overwrites an existing same-name
@@ -162,9 +175,9 @@ export function mergeMcpServer(
     if (!dryRun) {
       mkdirSync(dirname(filePath), { recursive: true });
       const block = serverToToml(name, spec.key, entry);
-      // When forcing over an existing table we append a fresh one rather than
-      // trying to splice TOML in place; codex reads the last definition.
-      const next = existing.trim().length > 0 ? `${existing.trimEnd()}\n\n${block}` : block;
+      // TOML allows a table once: when forcing, the old one goes before the fresh one is appended.
+      const rest = tablePresent ? withoutTomlTable(existing, `${spec.key}.${name}`) : existing;
+      const next = rest.trim().length > 0 ? `${rest.trimEnd()}\n\n${block}` : block;
       writeFileSync(filePath, next, "utf8");
     }
     return { file: filePath, created, alreadyPresent: false };
@@ -186,7 +199,11 @@ export function mergeMcpServer(
   if (servers[name] !== undefined && !force) {
     return { file: filePath, created: false, alreadyPresent: true };
   }
-  servers[name] = entry as unknown;
+  // OpenCode (the only layout keyed "mcp") takes a typed entry with the command and its args in one array.
+  servers[name] =
+    spec.key === "mcp"
+      ? { type: "local", command: [entry.command, ...entry.args], ...(entry.env ? { environment: entry.env } : {}) }
+      : entry;
   config[spec.key] = servers;
   if (!dryRun) {
     mkdirSync(dirname(filePath), { recursive: true });

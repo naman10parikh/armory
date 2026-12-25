@@ -20,7 +20,7 @@ import { parseFrontmatter } from "./catalog.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const INCOMING = join(ROOT, "incoming");
-const VERIFIED_AT = "2026-05-27";
+const VERIFIED_AT = new Date().toISOString().slice(0, 10); // the UTC day of this crawl
 const PAGE_CAP = 20;
 const PAGE_SIZE = 100;
 const API_BASE = "https://glama.ai/api/mcp/v1/servers";
@@ -136,7 +136,9 @@ function glamaAdapter() {
 
     toComponent(raw) {
       const rec = normaliseRecord(raw);
-      const base = slugify(rec.name);
+      const slug = slugify(rec.name);
+      // parseFrontmatter reads a bare number, true, false or null as a value, not as a name ("12306").
+      const base = /^(\d+|true|false|null)$/.test(slug) ? `${slug}-mcp` : slug;
       const uname = uniqueName(base, seen);
 
       const desc = scrub(rec.description).slice(0, 300) || `${rec.name} MCP server.`;

@@ -295,9 +295,14 @@ export function findRow(type: string, name: string): BoardRow | undefined {
  * The same repository listed twice (a renamed repo crawled under both names) prints one line with
  * "also listed as". Only rows that agree on the exact score, stars, forks AND last push fold, so two
  * different projects never do; in the default order such twins are always adjacent. Two different
- * projects with the same exact score share a rank (format.ts tiedRank).
+ * projects with the same exact score share a rank (format.ts tiedRank); `above` is the rank the first row's
+ * score already has on an earlier page.
  */
-export function foldSameRepo(rows: readonly BoardRow[], firstRank = 1): ListedRow[] {
+export function foldSameRepo(
+  rows: readonly BoardRow[],
+  firstRank = 1,
+  above?: { rank: number; exact: number | null },
+): ListedRow[] {
   const out: ListedRow[] = [];
   rows.forEach((r, i) => {
     const prev = out[out.length - 1];
@@ -310,7 +315,7 @@ export function foldSameRepo(rows: readonly BoardRow[], firstRank = 1): ListedRo
       prev.pushedAt === r.pushedAt &&
       prev.exact === r.exact;
     if (twin) prev.alsoListedAs.push({ name: r.name, title: r.title, type: r.type });
-    else out.push({ ...r, rank: tiedRank(prev, r.exact, firstRank + i), alsoListedAs: [] });
+    else out.push({ ...r, rank: tiedRank(prev ?? above, r.exact, firstRank + i), alsoListedAs: [] });
   });
   return out;
 }
@@ -393,14 +398,17 @@ export function leaderboardPage(q: LeaderboardQuery): {
     sort: q.sort,
     dir: q.dir,
     limit: q.offset + q.limit,
-  }) as { items: { name: string; type: string | null }[]; total: number; fit: ShelfFit | null; components: string[] | null };
+  }) as { items: { name: string; type: string | null; exact: number | null }[]; total: number; fit: ShelfFit | null; components: string[] | null };
   const rows = result.items
     .slice(q.offset)
     .map((it) => state.byKey.get(`${it.type ?? ""}/${it.name}`))
     .filter((r): r is BoardRow => r != null);
   const folded = q.sort === "universal" && q.dir === "desc";
+  // A tie that began on an earlier page keeps the rank it was given there.
+  const exact = result.items[q.offset]?.exact ?? null;
+  const above = { rank: result.items.findIndex((it) => it.exact === exact) + 1, exact };
   return {
-    rows: folded ? foldSameRepo(rows, q.offset + 1) : numbered(rows, q.offset + 1),
+    rows: folded ? foldSameRepo(rows, q.offset + 1, above) : numbered(rows, q.offset + 1),
     total: result.total,
     fit: result.fit,
     components: result.components,

@@ -127,7 +127,7 @@ function readDescription(file) {
   if (i === -1) return undefined;
   let first = lines[i].replace(/^description:\s*/, "").trim();
   // Strip a leading folded/literal indicator if present; value is on next lines.
-  if (first === ">" || first === "|") first = "";
+  if (/^[>|][+-]?$/.test(first)) first = "";
   const parts = first ? [first] : [];
   // Gather indented continuation lines (and blank lines) until the next key.
   for (let j = i + 1; j < lines.length; j++) {
@@ -140,7 +140,10 @@ function readDescription(file) {
     }
     break;
   }
-  const joined = parts.join(" ").trim();
+  let joined = parts.join(" ").trim();
+  // A quoted scalar: the quotes are YAML syntax, not text. Quotes inside a block scalar are text and stay.
+  if (/^".*"$/.test(joined) && first.startsWith('"')) joined = joined.slice(1, -1).replace(/\\(["\\])/g, "$1");
+  else if (/^'.*'$/.test(joined) && first.startsWith("'")) joined = joined.slice(1, -1).replace(/''/g, "'");
   return joined || undefined;
 }
 

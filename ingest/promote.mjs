@@ -277,7 +277,10 @@ export function promoteAll(incomingDir, toComponentsDir, sources, { dryRun = tru
       const k = `${normName(fm.name)}|${fm.type}`;
       const rank = PROVENANCE_RANK(raw);
       if (rank === -1) trueSeedCount += 1;
-      winners.set(k, { fm, raw: null, filePath: null, existingPath: path, rank, score: richness(fm), source: "existing", fromExisting: true });
+      // Two notes on disk can share a key (acme-mcp and acme): the stronger one holds it, whichever is read last,
+      // so a stub never displaces a hand-written note through a weaker import beside it.
+      const held = { fm, raw: null, filePath: null, existingPath: path, rank, score: richness(fm), source: "existing", fromExisting: true };
+      if (!winners.has(k) || beats(held, winners.get(k))) winners.set(k, held);
       const repo = repositoryOf(fm);
       if (repo && !repos.has(repo)) repos.set(repo, k);
       existingCount += 1;

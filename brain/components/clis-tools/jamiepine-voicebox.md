@@ -5,7 +5,7 @@ description: >
   The open-source AI voice studio. Clone, dictate, create.
 source_repo: jamiepine/voicebox
 source_url: https://github.com/jamiepine/voicebox
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 63621
@@ -18,13 +18,13 @@ forks: 8089
 pushed_at: "2026-12-16T05:30:15Z"
 ---
 ## What it is
-The open-source AI voice studio. Clone, dictate, create.
+A local app that clones voices, speaks and transcribes. Agents use it through its MCP server. The README describes no login for that server. The source is MIT; the built app also bundles GPL-3.0 parts.
 
 ## When to use it
-See the source: https://github.com/jamiepine/voicebox
+To transcribe or speak without a cloud API.
 
 ## How to install / invoke
-See the source README: https://github.com/jamiepine/voicebox
+Open the app, then: `claude mcp add --transport http voicebox http://127.0.0.1:17493/mcp --header "X-Voicebox-Client-Id: claude-code"`
 
 ## Notes
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-10-11.

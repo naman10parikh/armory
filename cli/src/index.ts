@@ -7,7 +7,7 @@ import { Command } from "commander";
 import chalk from "chalk";
 import { engineUrl, loadCatalog, readComponentBody, type Component } from "./catalog.js";
 import { validateAndCopy, type SubmitResult } from "./submit.js";
-import { installedSomething, runInstall, type InstallReport } from "./install.js";
+import { installedSomething, resolveComponent, runInstall, type InstallReport } from "./install.js";
 import { harnessFromFlags, runInit } from "./init.js";
 import { searchMemory } from "./memory.js";
 import { readRuns, recordRun, runsLogPath } from "./runlog.js";
@@ -20,8 +20,10 @@ program
   .description("Armory: where agents gear up. Search and install harness components.")
   .version("0.1.0");
 
+// The same row `armory install` takes when two shelves hold the name, so what is read or vetted is what installs.
 function findByName(name: string): Component | undefined {
-  return loadCatalog().components.find((e) => e.name === name.trim());
+  const hit = resolveComponent(name);
+  return hit && !hit.fuzzy ? hit.component : undefined;
 }
 
 function typeBadge(type: string): string {
@@ -30,7 +32,7 @@ function typeBadge(type: string): string {
 
 // --- search: keyword relevance over the catalog, enriched by the Universal engine ---------------
 // The programmatic query surface for agents. A term in the name outweighs a tag, which outweighs the
-// body (no LLM, no network) — the SAME simple scorer as GET /api/search and the MCP `search_catalog`
+// body (no LLM, no network) — the SAME simple scorer as GET /api/search and the MCP `search_components`
 // tool, so all three rank identically. computeRows adds each hit's normalized component, domain,
 // Universal score, and primary signal.
 interface EngineRow {

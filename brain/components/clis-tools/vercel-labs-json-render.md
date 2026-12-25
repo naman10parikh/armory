@@ -5,8 +5,8 @@ description: >
   The Generative UI framework
 source_repo: vercel-labs/json-render
 source_url: https://github.com/vercel-labs/json-render
-license: unknown
-cli_compat: [claude, codex, cursor, gemini, opencode]
+license: Apache-2.0
+cli_compat: []
 maturity: experimental
 stars: 20210
 eval_score: null
@@ -21,7 +21,7 @@ pushed_at: "2026-12-24T19:39:51Z"
 The Generative UI framework
 
 ## When to use it
-See the source: https://github.com/vercel-labs/json-render
+Use it when an answer works better as a table, chart or form built only from components you approved.
 
 ## How to install / invoke
 See the source README: https://github.com/vercel-labs/json-render

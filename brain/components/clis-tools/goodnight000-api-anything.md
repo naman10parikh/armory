@@ -5,7 +5,7 @@ description: >
   Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.
 source_repo: goodnight000/api-anything
 source_url: https://github.com/goodnight000/api-anything
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4681
@@ -21,10 +21,11 @@ pushed_at: "2026-12-25T06:53:01Z"
 Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.
 
 ## When to use it
-See the source: https://github.com/goodnight000/api-anything
+When an agent reads the same public site often and it has no API.
 
 ## How to install / invoke
-See the source README: https://github.com/goodnight000/api-anything
+`npx -y api-anything setup --local-only` (Node 22.13+). Without the flag, searches go to a shared catalog.
 
 ## Notes
+It does not solve CAPTCHAs.
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

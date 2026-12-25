@@ -93,8 +93,12 @@ export async function runCrawl(adapter, { dryRun = true, outDir = INCOMING, log 
   const items = await adapter.fetch();
   const dir = join(outDir, adapter.name);
   const written = [];
+  const seen = new Set(); // two titles can share a slug: the later one takes -2, -3, ... instead of the file
   for (const item of items) {
     const { frontmatter, body } = adapter.toComponent(item);
+    const base = frontmatter.name;
+    for (let n = 2; seen.has(frontmatter.name); n++) frontmatter.name = `${base}-${n}`;
+    seen.add(frontmatter.name);
     const file = join(dir, `${frontmatter.name}.md`);
     const md = toMarkdown({ frontmatter, body });
     if (dryRun) { log(`[dry-run] would write ${file} (${md.split("\n").length} lines)`); }

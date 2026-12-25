@@ -37,7 +37,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
 
       # 1. Refresh discoveries. Fault-isolated: if the crawler fails (auth/rate limit), stop cleanly —
       #    crawl-to-pr would otherwise reuse a stale discovered.json.

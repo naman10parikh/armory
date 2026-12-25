@@ -146,7 +146,11 @@ function readDescription(file) {
     break;
   }
   const joined = parts.join(" ").trim();
-  return joined || undefined;
+  // A quoted scalar: the outer quotes and the escapes are YAML's, not the text's.
+  const q = first && joined.match(/^(["'])([\s\S]*)\1$/);
+  if (!q) return joined || undefined;
+  const text = q[1] === '"' ? q[2].replace(/\\(["\\])/g, "$1") : q[2].replace(/''/g, "'");
+  return text.trim() || undefined;
 }
 
 // ---------------------------------------------------------------------------
@@ -435,9 +439,6 @@ function main() {
     process.exit(2);
   }
 
-  // Fresh output dir each run (idempotent, no stale leftovers).
-  if (!dryRun && existsSync(OUT)) rmSync(OUT, { recursive: true, force: true });
-
   // Group by SOURCE so we can report per-source counts; collect per-type too.
   const bySource = {
     "anthropics/skills": { skills: extractSkills() },
@@ -445,6 +446,18 @@ function main() {
     "anthropics/anthropic-cookbook": { workflows: extractCookbook() },
     "anthropics/anthropic-quickstarts": { workflows: extractQuickstarts() },
   };
+
+  // A clone that yields nothing (checkout cut short, folder moved upstream) stops the run before the wipe.
+  const empty = Object.entries(bySource)
+    .filter(([, groups]) => Object.values(groups).some((stubs) => stubs.length === 0))
+    .map(([src]) => src);
+  if (empty.length) {
+    console.error(`No components found in: ${empty.join(", ")}. Nothing written. Aborting.`);
+    process.exit(2);
+  }
+
+  // Fresh output dir each run (idempotent, no stale leftovers).
+  if (!dryRun && existsSync(OUT)) rmSync(OUT, { recursive: true, force: true });
 
   // Merge per-type across sources for writing (workflows comes from 2 sources).
   const byType = {};

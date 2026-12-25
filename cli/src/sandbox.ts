@@ -68,13 +68,16 @@ export async function sandboxVet(component: Component): Promise<SandboxReport> {
     const raw = JSON.parse(out.stdout.trim().split("\n").pop() || "{}") as {
       files: number; manifests: string; scripts: string; tests: string;
     };
+    const manifests = raw.manifests ? raw.manifests.split(",").filter(Boolean) : [];
     const installScripts = raw.scripts ? raw.scripts.split(",").filter(Boolean) : [];
+    // pip runs setup.py when it installs from source, so the file is itself install-time code.
+    if (manifests.includes("setup.py")) installScripts.push("setup.py");
     return {
       component: component.name,
       repo: url,
       sandboxId: sandbox.sandboxId,
       files: Number(raw.files) || 0,
-      manifests: raw.manifests ? raw.manifests.split(",").filter(Boolean) : [],
+      manifests,
       installScripts,
       hasTests: Boolean(raw.tests),
       verdict: installScripts.length ? "review install-time code before installing" : "no install-time code found",

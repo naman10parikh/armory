@@ -21,7 +21,7 @@ export interface RepoRef {
 export function parseGitHubUrl(sourceUrl: string, repoFallback: string): RepoRef | null {
   let owner = "";
   let repo = "";
-  let ref = "main";
+  let ref = "HEAD"; // the repository's default branch, whatever it is called
   let path = "";
   let isFile = false;
 
@@ -60,14 +60,20 @@ function curl(url: string): string {
 // Fetch one file's text. Tries `gh api …/contents/<path>` (base64), then falls
 // back to raw.githubusercontent. Throws only if both fail.
 export function fetchFile(ref: RepoRef, filePath: string): string {
+  return fetchBytes(ref, filePath).toString("utf8");
+}
+
+// The same file as raw bytes, so an image or a font in a skill folder is written unchanged.
+export function fetchBytes(ref: RepoRef, filePath: string): Buffer {
   const apiPath = `repos/${ref.owner}/${ref.repo}/contents/${filePath}?ref=${ref.ref}`;
   try {
     const b64 = gh(["api", apiPath, "--jq", ".content"]).trim();
-    if (b64) return Buffer.from(b64, "base64").toString("utf8");
+    if (b64) return Buffer.from(b64, "base64");
   } catch {
     // fall through to curl
   }
-  return curl(`https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${ref.ref}/${filePath}`);
+  const url = `https://raw.githubusercontent.com/${ref.owner}/${ref.repo}/${ref.ref}/${filePath}`;
+  return execFileSync("curl", ["-sL", "--fail", url], { maxBuffer: 16 * 1024 * 1024 });
 }
 
 export interface DirEntry {

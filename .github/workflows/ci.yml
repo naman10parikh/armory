@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: "20"
+          node-version: "24"
 
       # L1 unit + contract + chaos + integration (zero-dep, fast, reliable). Enumerated,
       # not `node --test ingest/` — directory-glob behavior varies across Node versions,
@@ -83,10 +83,6 @@ jobs:
       # The site's catalog step keeps every field the pages read (a dropped `title` left the -2 heading, CP143),
       # and the lists and replies print that title while links and install commands keep the slug. Alternatives
       # never match two rows on their own type or component (CP138 PR G).
-      # The tests import the TypeScript directly, which needs Node 22's type stripping; last, so the steps above
-      # stay on Node 20.
-      - uses: actions/setup-node@v4
-        with:
-          node-version: "22"
+      # The tests import the TypeScript directly; Node 24 strips the types by default.
       - name: Site catalog step (node:test)
-        run: node --experimental-strip-types --test web/test/normalize.test.mjs web/test/title.test.mjs web/test/alternatives.test.mjs web/test/note-body.test.mjs
+        run: node --test web/test/normalize.test.mjs web/test/title.test.mjs web/test/alternatives.test.mjs web/test/note-body.test.mjs

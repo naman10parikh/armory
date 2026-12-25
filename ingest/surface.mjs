@@ -136,26 +136,32 @@ function loadBrainType(type) {
 
 // ── MCP generation ────────────────────────────────────────────────────────────
 
-/**
- * Derive a best-effort install string from source_repo / source_url.
- * Priority: npm (if repo name looks like an npm package) → npx → git clone
- */
-function deriveInstall(source_repo, source_url) {
-  if (!source_repo && !source_url) return "# No source available — check the brain page for details";
-  const url = source_url || `https://github.com/${source_repo}`;
-  const repoName = source_repo ? source_repo.split("/").pop() : "";
+// Which packages the registry says come from the row's own repository (scripts/check-installs.mjs --write).
+const CHECKED = JSON.parse(readFileSync(join(ROOT, "web", "src", "data", "install-check.json"), "utf8")).rows;
 
-  // Heuristic: if the repo name ends with -mcp, -mcp-server, mcp-server — prefer npx
-  if (repoName && /^(@[a-z0-9-]+\/)?[a-z0-9._-]+([-_]mcp|[-_]mcp[-_]server|mcp[-_]server)$/i.test(repoName)) {
-    return `npx -y ${repoName}`;
+// "owner/repo" from a GitHub link (folder and file links included) or from a plain "owner/repo", else "".
+function githubRepo(value) {
+  const m = /^https?:\/\/(?:www\.)?github\.com\/([\w.-]+)\/([\w.-]+)/i.exec(value) || /^([\w.-]+)\/([\w.-]+)$/.exec(value);
+  return m ? `${m[1]}/${m[2].replace(/\.git$/i, "")}` : "";
+}
+
+/**
+ * The install string: npx or uvx only for a checked package, else git clone, else a link to the source.
+ * Never guess a package from the repository's name: `github-mcp-server` on npm is not GitHub's (CP143).
+ */
+export function deriveInstall({ name, source_repo, source_url }, checked = CHECKED) {
+  const repo = githubRepo(source_url) || githubRepo(source_repo);
+  const row = checked[`mcps/${name}`];
+  if (row?.match && repo && row.repository === repo.toLowerCase()) {
+    if (row.command === "npx") return `npx -y ${row.package}`;
+    if (row.command === "uvx") return `uvx ${row.package}`;
   }
-  // If source_url points to npmjs.com
-  if (url.includes("npmjs.com/package/")) {
-    const pkg = url.split("npmjs.com/package/")[1].replace(/\/.*/, "");
-    return `npx -y ${pkg}`;
-  }
-  // Fallback: git clone instruction
-  return `# git clone --depth 1 ${url}\n# See source for mcpServers config block`;
+  // Git clones a repository, not a folder link or a website.
+  const otherHost = /^https?:\/\/(?:www\.)?(?:gitlab\.com|codeberg\.org|bitbucket\.org)\//i.test(source_url);
+  const cloneUrl = otherHost ? source_url.replace(/\/-\/.*$/, "") : repo && `https://github.com/${repo}`;
+  if (cloneUrl) return `# git clone --depth 1 ${cloneUrl}\n# See source for mcpServers config block`;
+  if (source_url) return `# No install command on file. See ${source_url}`;
+  return "# No source available. Check the brain page for details";
 }
 
 function generateMcpJson(entry) {
@@ -165,7 +171,7 @@ function generateMcpJson(entry) {
       description: entry.description || entry.name,
       source_repo: entry.source_repo,
       source_url: entry.source_url,
-      install: deriveInstall(entry.source_repo, entry.source_url),
+      install: deriveInstall(entry),
     },
     null,
     2,

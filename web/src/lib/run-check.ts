@@ -29,6 +29,14 @@ function installSection(body: string): string {
   return out.join("\n");
 }
 
+// A launcher named in a sentence ("run python code in a sandbox") is not a command. A local one counts only
+// when a flag, a path or a script file follows it; uv only as `uv run` or with a flag first.
+function runsLocalFiles(run: RunCommand): boolean {
+  const next = run.args[0] ?? "";
+  if (run.command === "uv") return /^(?:run$|--?[a-z])/i.test(next);
+  return /^(?:--?[a-z]|(?:~|\.{1,2})?[/])|\.(?:pyz?|[cm]?[jt]s)$/i.test(next);
+}
+
 // The package or image a downloading command fetches, as scripts/check-installs.mjs names it.
 function packageOf(run: RunCommand): string | null {
   const first = (flags: string[]): string | null => {
@@ -61,7 +69,7 @@ function packageOf(run: RunCommand): string | null {
 export function checkedRun(type: string, name: string, description: string, body: string): RunCommand | null {
   const run = parseRunCommand(installSection(body)) ?? parseRunCommand(description) ?? parseRunCommand(body);
   if (!run) return null;
-  if (!DOWNLOADING.has(run.command)) return run;
+  if (!DOWNLOADING.has(run.command)) return runsLocalFiles(run) ? run : null;
   const pkg = packageOf(run);
   const row = ROWS[`${type}/${name}`];
   // A note edited after the last check names a package the check never saw: not shown until re-checked.

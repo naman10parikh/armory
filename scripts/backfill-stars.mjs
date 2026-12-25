@@ -16,8 +16,9 @@
 //
 // Counts move, so an answered row is not asked once and frozen (CP143). Each run also re-asks a
 // ROTATING SLICE of every repository it has already answered: the repos are split into --rotate N
-// slices (default 7) by a stable hash of owner/repo, and a run re-asks the slice for today's UTC day
-// number mod N. So every repository is re-asked once every N nights, and a nightly run costs about
+// slices (default 7) by a stable hash of owner/repo, and a run re-asks the slice the read log shows was
+// read longest ago. A skipped night, or two runs in one day, therefore never leaves a slice behind:
+// every repository is re-asked once every N runs, and a nightly run costs about
 // (repos ÷ N) ÷ 100 points: ~78 for the 54,340 repositories of 26 September 2026 at N = 7, inside the
 // 1,000 points an hour the Actions token gets (5,000 for a user token). A run stops asking when fewer
 // than 200 points are left in the hour, and the unasked repositories wait for the next run.
@@ -47,7 +48,7 @@ if (has("--help")) {
   --limit N   only process the first N repos (sample before committing to a full run)
   --apply     write stars + forks + pushed_at into catalog.json (default: dry run, writes nothing)
   --refresh   re-ask repos whose recorded answer was zero/absent
-  --rotate N  also re-ask 1/N of the answered repos, a different slice each UTC day (default 7; 0 = off)
+  --rotate N  also re-ask 1/N of the answered repos, the slice read longest ago (default 7; 0 = off)
   --help
 
 Dry run prints what it would fill in. Requires the \`gh\` CLI to be logged in.`);
@@ -124,7 +125,19 @@ const answered = (v) => typeof v === "number" && (v > 0 || !has("--refresh"));
 // The rotation: a stable FNV-1a hash of owner/repo picks each repository's slice, so slices stay the
 // same size and the same repository keeps its night as rows are added.
 const ROTATE = Math.max(0, Math.floor(Number(val("--rotate", 7)) || 0));
-const SLICE = ROTATE > 0 ? Math.floor(Date.now() / 86_400_000) % ROTATE : -1;
+// The read log (brain/lookup/github-reads.json) says which slice each run read. Entries written before it
+// carried `slice` read the slice of their UTC day number mod 7; a full read covered every slice. A run that
+// did not get through its slice records `slice: null` and counts for none.
+const LOG = join(HERE, "..", "brain", "lookup", "github-reads.json");
+const log = existsSync(LOG) ? JSON.parse(readFileSync(LOG, "utf8")) : { reads: [] };
+const lastRead = new Array(ROTATE).fill(-1); // slice → place in the log of its newest read; -1 = never
+log.reads.forEach((r, at) => {
+  if (r.slice === null) return;
+  if (r.repos >= 0.9 * r.of) lastRead.fill(at);
+  else if (r.slice === undefined) { if (ROTATE === 7) lastRead[Math.floor(Date.parse(r.date) / 86_400_000) % 7] = at; }
+  else if (r.rotate === ROTATE) lastRead[r.slice] = at;
+});
+const SLICE = ROTATE > 0 ? lastRead.indexOf(Math.min(...lastRead)) : -1;
 const fnv = (text) => {
   let h = 0x811c9dc5;
   for (let i = 0; i < text.length; i += 1) h = Math.imul(h ^ text.charCodeAt(i), 0x01000193) >>> 0;
@@ -156,7 +169,7 @@ if (limit > 0) keys = keys.slice(0, limit);
 console.log(`catalog          : ${components.length.toLocaleString()} components`);
 console.log(`missing a field  : ${needing.toLocaleString()} rows (stars, forks or both)`);
 console.log(ROTATE > 0
-  ? `rotation         : slice ${SLICE + 1} of ${ROTATE} (UTC day number mod ${ROTATE}) · ${rotating.toLocaleString()} answered rows re-asked · every repository is re-asked once every ${ROTATE} nights`
+  ? `rotation         : slice ${SLICE + 1} of ${ROTATE} (read longest ago) · ${rotating.toLocaleString()} answered rows re-asked · every repository is re-asked once every ${ROTATE} runs`
   : "rotation         : off (--rotate 0)");
 console.log(`unique repos     : ${byRepo.size.toLocaleString()}${limit ? ` (sampling ${keys.length.toLocaleString()})` : ""}`);
 console.log(`plan             : ${Math.ceil(keys.length / BATCH).toLocaleString()} GraphQL requests @ ~1 rate-limit point each\n`);
@@ -229,9 +242,9 @@ if (!has("--apply")) {
   // The read log (brain/lookup/github-reads.json): the site says how old the GitHub figures are from it,
   // since a row does not carry the date its numbers were read (CP138 T23).
   if (answers.size > 0) {
-    const LOG = join(HERE, "..", "brain", "lookup", "github-reads.json");
-    const log = existsSync(LOG) ? JSON.parse(readFileSync(LOG, "utf8")) : { reads: [] };
-    log.reads.push({ date: new Date().toISOString().slice(0, 10), repos: answers.size, of: roots.size });
+    // A sample, or a run that got answers for under half of what it planned, did not read its slice.
+    const readSlice = ROTATE > 0 && !(limit > 0) && answers.size >= keys.length / 2;
+    log.reads.push({ date: new Date().toISOString().slice(0, 10), repos: answers.size, of: roots.size, slice: readSlice ? SLICE : null, rotate: ROTATE });
     writeFileSync(LOG, JSON.stringify(log, null, 2) + "\n");
     console.log(`WROTE ${LOG}`);
   }

@@ -87,8 +87,12 @@ for (const rows of groups.values()) {
       if (apply) {
         const toDir = join(ROOT, "brain", "lookup", "duplicates", type);
         mkdirSync(toDir, { recursive: true });
-        const to = join(toDir, basename(o.path));
-        execFileSync("git", ["-C", ROOT, "mv", "-k", from, to]);
+        // A free name, and no -k: git would skip a taken name without a word. Added first, because a note the
+        // nightly run promoted minutes ago is untracked, and git will not move one: it would stop the whole fold.
+        let to = join(toDir, basename(o.path));
+        for (let i = 2; existsSync(to); i += 1) to = join(toDir, `${basename(o.path, ".md")}--${i}.md`);
+        execFileSync("git", ["-C", ROOT, "add", "--", from]);
+        execFileSync("git", ["-C", ROOT, "mv", from, to]);
         if (existsSync(to)) writeFileSync(to, setField(readFileSync(to, "utf-8"), "renamed_to", current));
       }
       moved++;

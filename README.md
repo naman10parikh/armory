@@ -258,7 +258,7 @@ Every project in this fleet is graded on the same 11 harness components and on s
 | Tools/CLIs | ✅ | cli/package.json:7 |
 | Hooks | ✅ | .claude/settings.json:4 |
 | Sub-agents | ✅ | .claude/agents/armory-curator.md:1 |
-| MCPs | ✅ | armory-mcp/src/index.ts:45 |
+| MCPs | ✅ | armory-mcp/src/index.ts:44 |
 | Dispatch | ✅ | .github/workflows/autolab.yml:17 |
 | Evals | ✅ | .github/workflows/ci.yml:29 |
 | Observability | ✅ | cli/src/runlog.ts:1 |

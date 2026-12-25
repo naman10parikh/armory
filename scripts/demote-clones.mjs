@@ -44,7 +44,10 @@ for (const rows of groups.values()) {
     const toDir = join(ROOT, "brain", "lookup", "duplicates", c.type);
     if (apply) {
       mkdirSync(toDir, { recursive: true });
-      execFileSync("git", ["-C", ROOT, "mv", "-k", from, join(toDir, `${c.name}.md`)]);
+      // A free name, and no -k: git would skip a taken name or an untracked note without a word.
+      let to = join(toDir, `${c.name}.md`);
+      for (let i = 2; existsSync(to); i += 1) to = join(toDir, `${c.name}--${i}.md`);
+      execFileSync("git", ["-C", ROOT, "mv", from, to]);
     }
     moved++;
   }

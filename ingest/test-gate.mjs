@@ -28,7 +28,7 @@ function walk(dir, acc = []) {
     const f = join(dir, e);
     if (statSync(f).isDirectory()) walk(f, acc);
     // skip READMEs/MOCs and per-type hub pages (e.g. skills/skills.md — navigation, not a component)
-    else if (f.endsWith(".md") && !/^(README|MOC|index)/i.test(e) && e.replace(/\.md$/, "") !== basename(dir)) acc.push(f);
+    else if (f.endsWith(".md") && !/^(README|MOC|index)\.md$/i.test(e) && e.replace(/\.md$/, "") !== basename(dir)) acc.push(f);
   }
   return acc;
 }

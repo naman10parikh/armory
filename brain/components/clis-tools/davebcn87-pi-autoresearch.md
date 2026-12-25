@@ -5,7 +5,7 @@ description: >
   Autonomous experiment loop extension for pi
 source_repo: davebcn87/pi-autoresearch
 source_url: https://github.com/davebcn87/pi-autoresearch
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8587
@@ -24,7 +24,7 @@ Autonomous experiment loop extension for pi
 See the source: https://github.com/davebcn87/pi-autoresearch
 
 ## How to install / invoke
-See the source README: https://github.com/davebcn87/pi-autoresearch
+`pi install npm:pi-autoresearch`. Runs with your full user permissions: review the repo first. Use a clean branch or worktree.
 
 ## Notes
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-10-10.

@@ -11,8 +11,14 @@ export const SITE = "https://armory-murex.vercel.app";
 /** Email fits a list; a text message does not. Both caps are hard. */
 const EMAIL_PICKS = 5;
 const SMS_PICKS = 3;
-/** One GSM-encoded segment is 160 chars; three is the most a single answer should cost. */
-const SMS_MAX = 480;
+/** Three segments is the most a single answer should cost. A segment of a longer message holds 153 chars in the
+ *  GSM alphabet, but one char outside it (a middle dot, an ellipsis, a curly quote) turns the whole message into
+ *  UCS-2, at 67 a segment. The few GSM_PAIR chars count twice. */
+const SMS_SEGMENTS = 3;
+const GSM = /^[\w \n@£$¥èéùìòÇØøÅåΔΦΓΛΩΠΨΣΘΞÆæßÉ!"#¤%&'()*+,\-./:;<=>?¡ÄÖÑÜ§¿äöñüà^{}[\]~|€\\]*$/;
+const GSM_PAIR = /[\^{}[\]~|€\\]/g;
+const smsMax = (text: string): number =>
+  GSM.test(text) ? SMS_SEGMENTS * 153 - (text.match(GSM_PAIR)?.length ?? 0) : SMS_SEGMENTS * 67;
 
 export type Channel = "email" | "sms";
 
@@ -56,17 +62,19 @@ function renderEmail(items: AskItem[], q: string): string {
 }
 
 function renderSms(items: AskItem[], q: string): string {
-  const head = `Armory · ${oneLine(q, 60)}`;
-  if (items.length === 0) return `${head}\nNo Results · ${SITE}/ask`;
+  // The query is echoed only when it is GSM text: one curly quote in it would more than double the cost.
+  const echo = oneLine(q, 60).replace(/…/g, "...");
+  const head = GSM.test(echo) ? `Armory: ${echo}` : "Armory";
+  if (items.length === 0) return `${head}\nNo Results: ${SITE}/ask`;
 
   // Name + Score + link only. Drop picks from the end until the whole message fits one budget —
   // a truncated URL is a broken URL, so the cut lands between picks, never inside one.
   const lines = items
     .slice(0, SMS_PICKS)
     .map((it, i) => `${i + 1}. ${it.title || it.name} ${score(it.universal)}${it.url ? ` ${it.url}` : ""}`);
-  while (lines.length > 1 && [head, ...lines].join("\n").length > SMS_MAX) lines.pop();
-  const out = [head, ...lines].join("\n");
-  return out.length <= SMS_MAX ? out : out.slice(0, SMS_MAX);
+  const text = (): string => [head, ...lines].join("\n");
+  while (lines.length > 1 && text().length > smsMax(text())) lines.pop();
+  return text().slice(0, smsMax(text()));
 }
 
 /** Render one answer for one channel. Pure — no I/O, no secrets, no network. */

@@ -5,13 +5,15 @@
 // test-gate.mjs (full-catalog behavioral gate). Nothing ships unless these pass.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, mkdirSync, writeFileSync, existsSync, readFileSync, rmSync } from "node:fs";
+import { mkdtempSync, mkdirSync, writeFileSync, existsSync, readFileSync, rmSync, copyFileSync, realpathSync } from "node:fs";
+import { execFileSync } from "node:child_process";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 import { promote, normName } from "./promote.mjs";
-import { promoteAll } from "./promote.mjs";
+import { promoteAll, enrichRelated } from "./promote.mjs";
 import { parseFrontmatter } from "./catalog.mjs";
 import { gradeComponent } from "./test-gate.mjs";
+import { deriveInstall } from "./surface.mjs";
 
 // A fully-valid stub (filename must equal `name`; carries every REQUIRED field).
 function validStub(name = "acme-mcp") {
@@ -102,6 +104,65 @@ test("integration: promote is dry-run by default (no accidental writes)", () => 
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
+test("unit: awesome-claude-code keeps a CSV row with a line break inside a quoted field", async () => {
+  const { awesomeCcAdapter } = await import("./crawl-awesome-cc.mjs");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    writeFileSync(join(root, "THE_RESOURCES_TABLE.csv"), [
+      "Display Name,Category,Primary Link,License,Description,Active,Removed From Origin",
+      'Widget,Hooks,https://github.com/acme/widget,MIT,"First line, with ""quotes""',
+      'second line",TRUE,FALSE',
+      "Gadget,Hooks,https://github.com/acme/gadget,MIT,Plain text,TRUE,FALSE",
+    ].join("\n"));
+    const adapter = awesomeCcAdapter({ repoDir: root });
+    const rows = await adapter.fetch();
+    assert.deepEqual(rows.map((r) => r["Display Name"]), ["Widget", "Gadget"]);
+    assert.equal(adapter.toComponent(rows[0]).frontmatter.description, 'First line, with "quotes" second line');
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── crawl-anthropic: a clone that yields nothing never wipes the earlier stubs ─
+test("integration: crawl-anthropic keeps earlier stubs and fails when a clone is empty", async () => {
+  const { copyFileSync, realpathSync } = await import("node:fs");
+  const { spawnSync } = await import("node:child_process");
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    const put = (path, text) => { mkdirSync(join(root, path, ".."), { recursive: true }); writeFileSync(join(root, path), text); };
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["crawl-anthropic.mjs", "crawl.mjs", "catalog.mjs"]) {
+      copyFileSync(new URL(`./${f}`, import.meta.url), join(root, "ingest", f));
+    }
+    mkdirSync(join(root, "clones", "anthropic-skills"), { recursive: true }); // cloned, but no skills/ inside
+    put("clones/mcp-servers/src/fetch/README.md", "# Fetch\n\nA server that fetches web pages for an agent.\n");
+    put("clones/anthropic-cookbook/registry.yaml", "- title: Router\n  description: Route a request to the right prompt.\n  path: patterns/router.ipynb\n");
+    put("clones/anthropic-quickstarts/agents/README.md", "# Agents\n\nA small starter project for building agents.\n");
+    put("incoming/anthropic-official/skills/docx.md", "earlier stub");
+    const run = spawnSync(process.execPath, [join(root, "ingest", "crawl-anthropic.mjs")],
+      { encoding: "utf8", env: { ...process.env, ANTHROPIC_CLONES: join(root, "clones") } });
+    assert.ok(existsSync(join(root, "incoming/anthropic-official/skills/docx.md")), "the earlier stub is still there");
+    assert.equal(run.status, 2, run.stderr);
+    assert.match(run.stderr, /anthropics\/skills/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── the gate grades mock-* and index* components; only README.md, MOC.md and index.md are navigation ──
+test("integration: test-gate grades a component whose name starts with moc or index", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { fileURLToPath } = await import("node:url");
+  const { relative } = await import("node:path");
+  const { root, incoming } = freshSandbox();
+  try {
+    const husk = (name) => `---\nname: ${name}\ntype: mcps\ndescription: x\n---\n`;
+    for (const name of ["mock-server-mcp", "indexer-mcp"]) writeFileSync(join(incoming, `${name}.md`), husk(name));
+    for (const name of ["README", "MOC", "index"]) writeFileSync(join(incoming, `${name}.md`), "# Navigation\n");
+    const repo = fileURLToPath(new URL("..", import.meta.url));
+    const gate = fileURLToPath(new URL("./test-gate.mjs", import.meta.url));
+    const run = spawnSync(process.execPath, [gate, relative(repo, incoming)], { encoding: "utf8" });
+    assert.match(run.stdout, /^test-gate: 2 components/, "both components are graded, the navigation pages are not");
+    assert.equal(run.status, 2, "two husks are over the drift tolerance");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
 // ── B5 chaos/monkey: garbage stubs must be rejected without crashing ──────────
 test("chaos: promote survives garbage/binary/huge stubs without throwing", () => {
   const { root, incoming, components } = freshSandbox();
@@ -118,11 +179,427 @@ test("chaos: promote survives garbage/binary/huge stubs without throwing", () =>
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
+// ── crawl-aimemory: a tool listed in two README tables is one stub ────────────
+test("integration: crawl-aimemory writes one stub for a tool in two tables", async () => {
+  const { copyFileSync, readdirSync, realpathSync } = await import("node:fs");
+  const { spawnSync } = await import("node:child_process");
+  const { pathToFileURL } = await import("node:url");
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["crawl-aimemory.mjs", "crawl.mjs", "catalog.mjs"]) {
+      copyFileSync(new URL(`./${f}`, import.meta.url), join(root, "ingest", f));
+    }
+    const readme = [
+      "| Name | URL | Open / Close | GitHub URL | Category | Storage |",
+      "|---|---|---|---|---|---|",
+      "| cognee | https://www.cognee.ai/ | Open source | https://github.com/topoteretes/cognee | Memory tool | Graph |",
+      "",
+      "| Name | Description | URL | Open / Close | GitHub URL | Category | Storage |",
+      "|---|---|---|---|---|---|---|",
+      "| cognee | Builds a self-hosted knowledge graph | https://www.cognee.ai/ | Open source | https://github.com/topoteretes/cognee | Memory tool | Graph |",
+    ].join("\n");
+    const mock = join(root, "mock-fetch.mjs");
+    writeFileSync(mock, `globalThis.fetch = async () => ({ ok: true, text: async () => ${JSON.stringify(readme)} });\n`);
+    const run = spawnSync(process.execPath,
+      ["--import", pathToFileURL(mock).href, join(root, "ingest", "crawl-aimemory.mjs"), "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    const out = join(root, "incoming", "aimemory");
+    assert.deepEqual(readdirSync(out), ["cognee.md"]);
+    assert.match(readFileSync(join(out, "cognee.md"), "utf8"), /self-hosted knowledge graph/, "the row with a description wins");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── runCrawl writes one file per item, even when two titles share a slug ───────
+test("integration: runCrawl keeps both items when two titles share a slug", async () => {
+  const { githubAwesomeList, runCrawl } = await import("./crawl.mjs");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const markdown = "- [Server](https://github.com/a/server) — First\n- [server](https://github.com/b/server) — Second\n";
+    const written = await runCrawl(githubAwesomeList({ name: "list", markdown }), { dryRun: false, outDir: root, log: silent });
+    assert.equal(written.length, 2);
+    const read = (name) => parseFrontmatter(readFileSync(join(root, "list", `${name}.md`), "utf8"));
+    assert.equal(read("server").source_url, "https://github.com/a/server", "the first item is not overwritten");
+    assert.equal(read("server-2").source_url, "https://github.com/b/server");
+    assert.equal(read("server-2").name, "server-2", "the name equals the filename, as promote requires");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── vendor.mjs copies a skill's other files unchanged. It runs as a copy inside a throwaway folder ──
+test("integration: vendor copies a skill's PDF, requirements and scripts byte for byte", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const clones = join(root, "clones", "armory-vendor");
+    for (const d of ["anthropic-skills", "obra-superpowers", "wshobson-agents", "wshobson-commands", "voltagent", "dl-ezo", "davila7", "patrickjs", "disler"]) {
+      mkdirSync(join(clones, `armory-${d}`), { recursive: true });
+    }
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    const skill = join(clones, "armory-anthropic-skills", "skills", "demo");
+    mkdirSync(skill, { recursive: true });
+    const files = {
+      "show.pdf": Buffer.from([0x25, 0x50, 0x44, 0x46, 0x2d, 0xff, 0xfe, 0x00, 0x80, 0x0a]),
+      "requirements.txt": Buffer.from("pillow>=10.0.0\n"),
+      "run.js": Buffer.from("#!/usr/bin/env node\nconsole.log(1);\n"),
+    };
+    for (const [name, bytes] of Object.entries(files)) writeFileSync(join(skill, name), bytes);
+    writeFileSync(join(skill, "SKILL.md"), "---\nname: demo\n---\n# Demo\n");
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    for (const [name, bytes] of Object.entries(files)) {
+      assert.ok(readFileSync(join(root, "skills", "demo", name)).equals(bytes), `${name} is unchanged`);
+    }
+    assert.match(readFileSync(join(root, "skills", "demo", "SKILL.md"), "utf8"), /vendored by Armory/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
 // ── unit: normName is the dedup key (collapses -mcp/-server suffixes) ──────────
 test("unit: normName collapses suffix/spelling variants to one dedup key", () => {
   assert.equal(normName("Stripe-MCP"), normName("stripe"));
   assert.equal(normName("github-mcp-server"), normName("github"));
   assert.notEqual(normName("microsoft-playwright-mcp"), normName("executeautomation-playwright-mcp-server"));
+});
+
+test("unit: cc-templates install commands do not depend on where the source was cloned", async () => {
+  const { ccTemplatesAdapter } = await import("./crawl-cctemplates.mjs");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const dir = join(root, "cli-tool", "components", "agents", "dev");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "reviewer.md"), "---\nname: reviewer\ndescription: Reviews a pull request.\n---\nBody.\n");
+    const adapter = ccTemplatesAdapter({ repoDir: root });
+    const [item] = await adapter.fetch();
+    const { body } = adapter.toComponent(item);
+    assert.ok(body.includes("curl -sL https://raw.githubusercontent.com/davila7/claude-code-templates/main/cli-tool/components/agents/dev/reviewer.md -o .claude/agents/reviewer.md"), body);
+    assert.ok(!body.includes(root), "no local path in the stub");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── crawl-aimemory: a README it cannot read never wipes the earlier stubs ─────
+test("integration: crawl-aimemory keeps earlier stubs when no row parses", async () => {
+  const { copyFileSync, realpathSync } = await import("node:fs");
+  const { spawnSync } = await import("node:child_process");
+  const { pathToFileURL } = await import("node:url");
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["crawl-aimemory.mjs", "crawl.mjs", "catalog.mjs"]) {
+      copyFileSync(new URL(`./${f}`, import.meta.url), join(root, "ingest", f));
+    }
+    const earlier = join(root, "incoming", "aimemory", "cognee.md");
+    mkdirSync(join(root, "incoming", "aimemory"), { recursive: true });
+    writeFileSync(earlier, "earlier stub");
+    const mock = join(root, "mock-fetch.mjs");
+    writeFileSync(mock, `globalThis.fetch = async () => ({ ok: true, text: async () => "| Tool | Source |" });\n`);
+    const run = spawnSync(process.execPath,
+      ["--import", pathToFileURL(mock).href, join(root, "ingest", "crawl-aimemory.mjs"), "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 1, "the run still fails");
+    assert.ok(existsSync(earlier), "the earlier stub is still there");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a missing clone fails the wshobson crawl and leaves the last run's stubs ───
+test("integration: crawl-wshobson --apply with a missing clone fails and deletes nothing", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { realpathSync } = await import("node:fs");
+  // The real path: the script runs main() only when its URL equals the path it was started with.
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    mkdirSync(join(root, "ingest"), { recursive: true });
+    for (const f of ["crawl-wshobson.mjs", "crawl.mjs", "catalog.mjs"]) {
+      writeFileSync(join(root, "ingest", f), readFileSync(new URL(`./${f}`, import.meta.url), "utf8"));
+    }
+    mkdirSync(join(root, "incoming", "wshobson"), { recursive: true });
+    const kept = join(root, "incoming", "wshobson", "kept.md");
+    writeFileSync(kept, validStub("kept"));
+    const run = spawnSync(process.execPath, [join(root, "ingest", "crawl-wshobson.mjs"), "--agents", join(root, "no-clone"), "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 2, "a missing source is a failure");
+    assert.match(run.stderr, /source folder not found/);
+    assert.ok(existsSync(kept), "the last run's stub is still there");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── vendor.mjs deletes nothing when a source cannot be cloned. It runs as a copy inside a throwaway folder ──
+test("integration: vendor keeps the gear on disk and fails when a clone fails", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    const kept = join(root, "skills", "demo", "SKILL.md");
+    mkdirSync(join(root, "skills", "demo"), { recursive: true });
+    writeFileSync(kept, "---\nname: demo\n---\n# Demo\n");
+    // A git that always fails, first on the PATH: no network is touched.
+    mkdirSync(join(root, "bin"));
+    writeFileSync(join(root, "bin", "git"), "#!/bin/sh\nexit 1\n", { mode: 0o755 });
+    const env = { ...process.env, PATH: `${join(root, "bin")}:${process.env.PATH}` };
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8", env });
+    assert.ok(existsSync(kept), "the skill on disk is still there");
+    assert.equal(run.status, 1, "the run reports the failure");
+    assert.match(run.stderr, /could not clone .*anthropics\/skills/);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── two rows that share one PyPI package are each checked against their own repository ─
+test("integration: check-installs checks a shared PyPI package against each row's own repository", async () => {
+  const { copyFileSync } = await import("node:fs");
+  const { execFileSync } = await import("node:child_process");
+  const { fileURLToPath, pathToFileURL } = await import("node:url");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    for (const d of ["scripts", "brain/components/mcps", "web/src/data"]) mkdirSync(join(root, d), { recursive: true });
+    const script = join(root, "scripts", "check-installs.mjs");
+    copyFileSync(fileURLToPath(new URL("../scripts/check-installs.mjs", import.meta.url)), script);
+    // PyPI's answer, without the network: the package lists both repositories.
+    const mock = join(root, "mock.mjs");
+    const info = { home_page: "https://github.com/acme/old", project_urls: { Source: "https://github.com/acme/new" } };
+    writeFileSync(mock, `globalThis.fetch = async () => Response.json(${JSON.stringify({ info })});`);
+    const components = ["old", "new"].map((name) => {
+      writeFileSync(join(root, "brain", "components", "mcps", `${name}.md`), "## How to install / invoke\nuvx acme-tool\n");
+      return { name, type: "mcps", source_url: `https://github.com/acme/${name}`, path: `components/mcps/${name}.md` };
+    });
+    writeFileSync(join(root, "catalog.json"), JSON.stringify({ components }));
+    execFileSync(process.execPath, ["--import", pathToFileURL(mock).href, script, "--write"], { encoding: "utf8" });
+    const { rows } = JSON.parse(readFileSync(join(root, "web", "src", "data", "install-check.json"), "utf8"));
+    assert.equal(rows["mcps/old"].match, true);
+    assert.equal(rows["mcps/new"].match, true, "the second row is not judged by the first row's repository");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── unit: mcps/<slug>.json never names a package nobody checked (CP166) ───────
+test("unit: deriveInstall shows a checked package only, and clones repositories only", () => {
+  const install = (name, source_url, source_repo = "", checked = {}) => deriveInstall({ name, source_url, source_repo }, checked);
+  const clone = (url) => `# git clone --depth 1 ${url}\n# See source for mcpServers config block`;
+  const github = "https://github.com/github/github-mcp-server";
+  // The real check file: npm's github-mcp-server is another publisher's package.
+  assert.equal(deriveInstall({ name: "github-mcp", source_url: github, source_repo: "github/github-mcp-server" }), clone(github));
+
+  const row = { command: "npx", package: "@acme/widgets", repository: "acme/widgets-mcp", match: true };
+  const acme = "https://github.com/Acme/widgets-mcp";
+  assert.equal(install("w", acme, "", { "mcps/w": row }), "npx -y @acme/widgets");
+  assert.equal(install("w", acme, "", { "mcps/w": { ...row, command: "uvx", package: "widgets" } }), "uvx widgets");
+  assert.equal(install("w", acme, "", { "mcps/w": { ...row, match: false } }), clone(acme), "a failed check shows no package");
+  assert.equal(install("w", "https://github.com/else/w-mcp", "", { "mcps/w": row }), clone("https://github.com/else/w-mcp"),
+    "a check of another repository does not count");
+
+  assert.equal(install("p", "https://github.com/posthog/posthog/tree/HEAD/services/mcp"), clone("https://github.com/posthog/posthog"));
+  assert.equal(install("g", "https://gitlab.com/a/b/-/tree/main/mcp", "a/b"), clone("https://gitlab.com/a/b"));
+  assert.equal(install("s", "https://mcp.so/server/s/o", "o/s"), clone("https://github.com/o/s"));
+  assert.equal(install("s", "https://mcp.so/server/s/o"), "# No install command on file. See https://mcp.so/server/s/o");
+  assert.equal(install("s", ""), "# No source available. Check the brain page for details");
+});
+
+test("unit: cc-templates reads a description written as a YAML block", async () => {
+  const { ccTemplatesAdapter } = await import("./crawl-cctemplates.mjs");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const dir = join(root, "cli-tool", "components", "skills", "dev", "pdf-tools");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "SKILL.md"), "---\nname: pdf-tools\ndescription: >-\n  Reads and fills PDF forms,\n  page by page.\nlicense: MIT\n---\nBody.\n");
+    const adapter = ccTemplatesAdapter({ repoDir: root });
+    const [item] = await adapter.fetch();
+    assert.equal(adapter.toComponent(item).frontmatter.description, "Reads and fills PDF forms, page by page.");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── crawl-anthropic: a quoted SKILL.md description loses its YAML quotes ──────
+test("unit: crawl-anthropic reads a quoted description without its YAML quotes", async () => {
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  const before = process.env.ANTHROPIC_CLONES;
+  try {
+    const dir = join(root, "anthropic-skills", "skills", "pptx");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "SKILL.md"), '---\nname: pptx\ndescription: "Use when the user says \\"make a deck\\" or opens a .pptx file."\n---\n# PPTX\n');
+    process.env.ANTHROPIC_CLONES = root; // read once, when the module loads
+    const { extractSkills } = await import("./crawl-anthropic.mjs");
+    const [stub] = extractSkills();
+    assert.equal(stub.frontmatter.description, 'Use when the user says "make a deck" or opens a .pptx file.');
+  } finally {
+    if (before === undefined) delete process.env.ANTHROPIC_CLONES; else process.env.ANTHROPIC_CLONES = before;
+    rmSync(root, { recursive: true, force: true });
+  }
+});
+
+// ── one mcp.so listing named with digits does not stop the crawl ──────────────
+test("integration: the mcpso crawler survives an all-digit slug and writes every server", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { realpathSync, readdirSync } = await import("node:fs");
+  const { pathToFileURL } = await import("node:url");
+  // A copy of the crawler in a throw-away root, so --apply never writes to the real incoming/.
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["crawl-mcpso.mjs", "crawl.mjs", "catalog.mjs"]) {
+      writeFileSync(join(root, "ingest", f), readFileSync(new URL(`./${f}`, import.meta.url), "utf8"));
+    }
+    const index = "<loc>https://mcp.so/sitemap.xml?section=servers</loc>";
+    const page = ["redis", "12306", "time"].map((s) => `<loc>https://mcp.so/servers/${s}</loc>`).join("");
+    const mock = join(root, "mock-fetch.mjs");
+    writeFileSync(mock, `globalThis.fetch = async (url) => ({ ok: true, text: async () =>
+      url.includes("page=1") ? ${JSON.stringify(page)} : url.includes("page=") ? "" : ${JSON.stringify(index)} });\n`);
+    const run = spawnSync(process.execPath,
+      ["--import", pathToFileURL(mock).href, join(root, "ingest", "crawl-mcpso.mjs"), "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    assert.deepEqual(readdirSync(join(root, "incoming", "mcpso")).sort(), ["mcp-12306.md", "redis.md", "time.md"]);
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── reorg.mjs never deletes a subfolder it did not merge ──────────────────────
+test("integration: reorg --apply keeps a source folder that still holds a subfolder", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    // reorg.mjs works on the folder above its own, so a copy in the sandbox never touches the repository.
+    mkdirSync(join(root, "ingest"), { recursive: true });
+    const script = join(root, "ingest", "reorg.mjs");
+    writeFileSync(script, readFileSync(new URL("./reorg.mjs", import.meta.url), "utf8"));
+    mkdirSync(join(root, "agents", "typescript"), { recursive: true });
+    writeFileSync(join(root, "agents", "reviewer.md"), "a real agent\n");
+    writeFileSync(join(root, "agents", "typescript", "style.md"), "a nested agent\n");
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    assert.ok(existsSync(join(root, "subagents", "reviewer.md")), "the top-level file is merged");
+    assert.ok(existsSync(join(root, "agents", "typescript", "style.md")), "the nested file is not deleted");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── vendor.mjs keeps frontmatter first with Windows line endings. It runs as a copy inside a throwaway folder ──
+test("integration: vendor keeps CRLF frontmatter at the top of a skill", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const clones = join(root, "clones", "armory-vendor");
+    for (const d of ["anthropic-skills", "obra-superpowers", "wshobson-agents", "wshobson-commands", "voltagent", "dl-ezo", "davila7", "patrickjs", "disler"]) {
+      mkdirSync(join(clones, `armory-${d}`), { recursive: true });
+    }
+    mkdirSync(join(root, "ingest"));
+    const script = join(root, "ingest", "vendor.mjs");
+    const src = readFileSync(new URL("./vendor.mjs", import.meta.url), "utf8");
+    writeFileSync(script, src.replaceAll('"/tmp/', `"${join(root, "clones")}/`));
+    const skills = join(clones, "armory-anthropic-skills", "skills");
+    for (const [name, eol] of [["crlf", "\r\n"], ["lf", "\n"]]) {
+      mkdirSync(join(skills, name), { recursive: true });
+      writeFileSync(join(skills, name, "SKILL.md"), ["---", `name: ${name}`, "---", "# Demo", ""].join(eol));
+    }
+    const run = spawnSync(process.execPath, [script, "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    for (const name of ["crlf", "lf"]) {
+      const written = readFileSync(join(root, "skills", name, "SKILL.md"), "utf8");
+      assert.equal(parseFrontmatter(written).name, name, `${name}: the frontmatter is still first`);
+      assert.match(written, /---\r?\n<!-- source: anthropics\/skills .* vendored by Armory -->\n# Demo/);
+    }
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── the star refresh reads the slice read longest ago, not the slice of the weekday ─
+test("integration: seven backfill-stars runs re-ask every repository, and a skipped night is caught up", async () => {
+  const { copyFileSync } = await import("node:fs");
+  const { execFileSync } = await import("node:child_process");
+  const { delimiter, dirname } = await import("node:path");
+  const { fileURLToPath } = await import("node:url");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    for (const d of ["scripts", "bin", "brain/lookup"]) mkdirSync(join(root, d), { recursive: true });
+    const script = join(root, "scripts", "backfill-stars.mjs");
+    copyFileSync(fileURLToPath(new URL("../scripts/backfill-stars.mjs", import.meta.url)), script);
+    // A stand-in `gh` that answers 5 stars and 5 forks for every repository asked. No network.
+    writeFileSync(join(root, "bin", "gh"), `#!/usr/bin/env node
+const data = { rateLimit: { cost: 1, remaining: 5000 } };
+for (const m of process.argv.at(-1).matchAll(/(a[0-9]+): repository/g)) data[m[1]] = { stargazerCount: 5, forkCount: 5, pushedAt: null };
+console.log(JSON.stringify({ data }));
+`, { mode: 0o755 });
+    const catalog = join(root, "catalog.json");
+    const components = Array.from({ length: 140 }, (_, i) =>
+      ({ name: `r${i}`, type: "mcps", source_url: `https://github.com/acme/repo-${i}`, stars: 1, forks: 1 }));
+    writeFileSync(catalog, JSON.stringify({ components }));
+    const env = { ...process.env, PATH: [join(root, "bin"), dirname(process.execPath), process.env.PATH].join(delimiter) };
+    const run = (...args) => execFileSync(process.execPath, [script, ...args], { encoding: "utf8", env });
+
+    for (let i = 0; i < 7; i += 1) run("--apply");
+    const stale = JSON.parse(readFileSync(catalog, "utf8")).components.filter((c) => c.stars !== 5);
+    assert.equal(stale.length, 0, `${stale.length} repositories were never re-asked in seven runs`);
+
+    // A log from before entries named their slice: the night three days ago was skipped, so its slice is due.
+    const today = Math.floor(Date.now() / 86_400_000);
+    const read = (ago) => ({ date: new Date((today - ago) * 86_400_000).toISOString().slice(0, 10), repos: 20, of: 140 });
+    writeFileSync(join(root, "brain", "lookup", "github-reads.json"), JSON.stringify({ reads: [10, 6, 5, 4, 2, 1, 0].map(read) }));
+    assert.ok(run().includes(`slice ${((today - 3) % 7) + 1} of 7`), "the skipped night's slice is read next");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── unit: a new row carries the day it was crawled, not a date fixed in the code ─
+test("unit: the glama, mcpso, pulsemcp and smithery crawlers stamp the day of the crawl", () => {
+  for (const source of ["glama", "mcpso", "pulsemcp", "smithery"]) {
+    const src = readFileSync(new URL(`./crawl-${source}.mjs`, import.meta.url), "utf8");
+    assert.match(src, /^const VERIFIED_AT = new Date\(\)\.toISOString\(\)\.slice\(0, 10\);/m, `crawl-${source}.mjs`);
+  }
+});
+
+test("unit: cc-templates never uses a line of JSON as a description", async () => {
+  const { ccTemplatesAdapter } = await import("./crawl-cctemplates.mjs");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const dir = join(root, "cli-tool", "components", "mcps", "dev");
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(join(dir, "widgets.json"), JSON.stringify({ mcpServers: { widgets: { command: "npx" } } }, null, 2));
+    const adapter = ccTemplatesAdapter({ repoDir: root });
+    const [item] = await adapter.fetch();
+    assert.equal(adapter.toComponent(item).frontmatter.description, "mcps template: widgets (dev)");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── an mcp.so row links to the page the sitemap lists, not to a rebuilt address ─
+test("integration: the mcpso crawler keeps the /servers/<slug> address the sitemap gives", async () => {
+  const { spawnSync } = await import("node:child_process");
+  const { realpathSync } = await import("node:fs");
+  const { pathToFileURL } = await import("node:url");
+  // A copy of the crawler in a throw-away root, so --apply never writes to the real incoming/.
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["crawl-mcpso.mjs", "crawl.mjs", "catalog.mjs"]) {
+      writeFileSync(join(root, "ingest", f), readFileSync(new URL(`./${f}`, import.meta.url), "utf8"));
+    }
+    const index = "<loc>https://mcp.so/sitemap.xml?section=servers</loc>";
+    const page = "<loc>https://mcp.so/servers/firecrawl-firecrawl</loc>";
+    const mock = join(root, "mock-fetch.mjs");
+    writeFileSync(mock, `globalThis.fetch = async (url) => ({ ok: true, text: async () =>
+      url.includes("page=1") ? ${JSON.stringify(page)} : url.includes("page=") ? "" : ${JSON.stringify(index)} });\n`);
+    const run = spawnSync(process.execPath,
+      ["--import", pathToFileURL(mock).href, join(root, "ingest", "crawl-mcpso.mjs"), "--apply"], { encoding: "utf8" });
+    assert.equal(run.status, 0, run.stderr);
+    const stub = readFileSync(join(root, "incoming", "mcpso", "firecrawl-firecrawl.md"), "utf8");
+    assert.equal(parseFrontmatter(stub).source_url, "https://mcp.so/servers/firecrawl-firecrawl");
+    assert.ok(stub.includes("(https://mcp.so/servers/firecrawl-firecrawl)"), "the install link is the same page");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── an adopted orphan keeps every field the catalog carries for it ─
+test("integration: adopt-orphan-components keeps an orphan's title, forks and pushed_at", async () => {
+  const { copyFileSync } = await import("node:fs");
+  const { execFileSync } = await import("node:child_process");
+  const { fileURLToPath } = await import("node:url");
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    mkdirSync(join(root, "scripts"));
+    const script = join(root, "scripts", "adopt-orphan-components.mjs");
+    copyFileSync(fileURLToPath(new URL("../scripts/adopt-orphan-components.mjs", import.meta.url)), script);
+    writeFileSync(join(root, "catalog.json"), JSON.stringify({ components: [] }));
+    const from = join(root, "from.json");
+    writeFileSync(from, JSON.stringify({ components: [{ name: "acme-2", type: "cli", title: "acme", description: "A tool.",
+      source_url: "https://github.com/acme/acme", eval_score: 1, forks: 500, pushed_at: "2026-09-01T00:00:00Z" }] }));
+    execFileSync(process.execPath, [script, "--from", from, "--apply"], { encoding: "utf8" });
+    const fm = parseFrontmatter(readFileSync(join(root, "brain", "components", "clis-tools", "acme-2.md"), "utf8"));
+    assert.equal(fm.title, "acme");
+    assert.equal(fm.forks, 500);
+    assert.equal(fm.pushed_at, "2026-09-01T00:00:00Z");
+    assert.equal(fm.eval_score, 1);
+  } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
 // ── the mega-crawl's replace keeps a note's title (CP143) ─────────────────────
@@ -175,6 +652,26 @@ Discovered via the PulseMCP registry (https://www.pulsemcp.com/servers/microsoft
     const expected = stub.replace("name: microsoft-playwright\n", "name: microsoft-playwright\ntitle: microsoft-playwright-mcp\n");
     assert.equal(written, expected, "every other line is the stub's");
     assert.ok(!existsSync(stubPath), "the stub is consumed");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a hand-written note is never replaced through an import that shares its key ─
+test("integration: promoteAll keeps a hand-written note when an import beside it shares its normalized name", () => {
+  const root = mkdtempSync(join(tmpdir(), "armory-it-"));
+  try {
+    const components = join(root, "components");
+    const incoming = join(root, "incoming");
+    mkdirSync(join(components, "mcps"), { recursive: true });
+    mkdirSync(join(incoming, "anthropic-official"), { recursive: true });
+    const seedPath = join(components, "mcps", "acme-mcp.md");
+    const importPath = join(components, "mcps", "acme.md");
+    const seed = validStub("acme-mcp");
+    writeFileSync(seedPath, seed);
+    writeFileSync(importPath, validStub("acme") + "Discovered via the PulseMCP registry.\n");
+    writeFileSync(join(incoming, "anthropic-official", "acme-mcp.md"), validStub("acme-mcp") + "The incoming stub.\n");
+    promoteAll(incoming, components, ["anthropic-official", "anthropic-skills", "pulsemcp-full"], { dryRun: false, log: silent });
+    assert.equal(readFileSync(seedPath, "utf8"), seed, "the hand-written note is untouched");
+    assert.ok(existsSync(importPath), "the import beside it is not deleted");
   } finally { rmSync(root, { recursive: true, force: true }); }
 });
 
@@ -245,5 +742,28 @@ test("integration: promoteAll (the bulk path) adds no second row for a repositor
     assert.ok(!existsSync(join(components, "mcps", "apple-mcp.md")), "no second row");
     assert.ok(existsSync(join(components, "mcps", "apple-music-mcp.md")));
     assert.equal(readFileSync(held, "utf8"), before, "the row that holds the repository is untouched");
+  } finally { rmSync(root, { recursive: true, force: true }); }
+});
+
+// ── a repeated tag must not count twice when related rows are picked ─────────
+test("integration: crawl-exptrack writes each tag once, so enrichRelated links the closest rows", () => {
+  const root = realpathSync(mkdtempSync(join(tmpdir(), "armory-it-")));
+  try {
+    // The crawler writes beside its own folder, so a copy keeps the real incoming/ untouched.
+    mkdirSync(join(root, "ingest"));
+    for (const f of ["crawl-exptrack.mjs", "crawl.mjs", "catalog.mjs"]) {
+      copyFileSync(new URL(`./${f}`, import.meta.url), join(root, "ingest", f));
+    }
+    execFileSync(process.execPath, [join(root, "ingest", "crawl-exptrack.mjs"), "--apply"]);
+    const components = join(root, "components");
+    const res = promote(join(root, "incoming", "exptrack"), components, { dryRun: false, log: silent });
+    assert.equal(res.invalid.length, 0);
+    for (const { dest } of res.promoted) {
+      const { tags } = parseFrontmatter(readFileSync(dest, "utf8"));
+      assert.equal(new Set(tags).size, tags.length, `${dest} repeats a tag`);
+    }
+    enrichRelated(components, { types: ["observability"], apply: true, log: silent });
+    const keepsake = parseFrontmatter(readFileSync(join(components, "observability", "keepsake.md"), "utf8"));
+    assert.deepEqual(keepsake.related, ["metaflow", "guild-ai"], "metaflow shares six tags, guild-ai five");
   } finally { rmSync(root, { recursive: true, force: true }); }
 });

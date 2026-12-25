@@ -72,9 +72,16 @@ function scrub(s) {
 function frontmatterField(raw, field) {
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   if (!m) return "";
-  const line = m[1].split(/\r?\n/).find((l) => new RegExp(`^${field}:`).test(l));
-  if (!line) return "";
-  return line.replace(new RegExp(`^${field}:\\s*`), "").replace(/^["']|["']$/g, "").trim();
+  const lines = m[1].split(/\r?\n/);
+  const at = lines.findIndex((l) => new RegExp(`^${field}:`).test(l));
+  if (at === -1) return "";
+  const value = lines[at].replace(new RegExp(`^${field}:\\s*`), "").trim();
+  // A block value (| or >, with an optional - or +): the text is the indented lines below.
+  if (/^[|>][-+\d]*$/.test(value)) {
+    const end = lines.findIndex((l, i) => i > at && /^\S/.test(l));
+    return oneLine(lines.slice(at + 1, end === -1 ? undefined : end).join(" "));
+  }
+  return value.replace(/^["']|["']$/g, "").trim();
 }
 
 // Return the first non-heading, non-empty prose line from a markdown body
@@ -266,7 +273,7 @@ export function ccTemplatesAdapter({ repoDir }) {
       // Derive description: frontmatter > first prose line > sensible default
       const desc = scrub(
         item.descFromFm ||
-        firstProseLine(item.raw) ||
+        (extname(item.file) === ".md" && firstProseLine(item.raw)) || // JSON and scripts have no prose
         `${item.type.replace(/-/g, " ")} template: ${humanName(item.file)} (${item.category})`
       );
 
@@ -318,41 +325,42 @@ function buildBody(item, uname, desc, url) {
 function buildInstallHint(item, uname, url) {
   const stem = basename(item.file, extname(item.file));
   const ext = extname(item.file);
+  const rawUrl = url.replace(GITHUB_BLOB, `https://raw.githubusercontent.com/${OWNER}/${REPO}/main`);
   switch (item.type) {
     case "subagents":
       return (
         "```bash\n# Copy the agent definition into your project's .claude/agents/\n" +
-        `curl -sL https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${relative("/tmp/eng-cctemplates", item.file).replace(/\\/g, "/")} -o .claude/agents/${stem}.md\n` +
+        `curl -sL ${rawUrl} -o .claude/agents/${stem}.md\n` +
         "```"
       );
     case "workflows":
       return (
         "```bash\n# Copy the command into your project's .claude/commands/\n" +
-        `curl -sL https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${relative("/tmp/eng-cctemplates", item.file).replace(/\\/g, "/")} -o .claude/commands/${stem}.md\n` +
+        `curl -sL ${rawUrl} -o .claude/commands/${stem}.md\n` +
         "```"
       );
     case "hooks":
       return (
         "```bash\n# Wire this hook script into .claude/settings.json\n" +
-        `curl -sL https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${relative("/tmp/eng-cctemplates", item.file).replace(/\\/g, "/")} -o .claude/hooks/${stem}${ext}\n` +
+        `curl -sL ${rawUrl} -o .claude/hooks/${stem}${ext}\n` +
         "```"
       );
     case "mcps":
       return (
         "```bash\n# Add the mcpServers block to your .claude/settings.json or .mcp.json\n" +
-        `curl -sL https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${relative("/tmp/eng-cctemplates", item.file).replace(/\\/g, "/")} | jq .mcpServers\n` +
+        `curl -sL ${rawUrl} | jq .mcpServers\n` +
         "```"
       );
     case "claudemd-rules":
       return (
         "```bash\n# Merge the settings block into your .claude/settings.json\n" +
-        `curl -sL https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${relative("/tmp/eng-cctemplates", item.file).replace(/\\/g, "/")} | jq .\n` +
+        `curl -sL ${rawUrl} | jq .\n` +
         "```"
       );
     case "skills":
       return (
         "```bash\n# Copy the skill into your .claude/skills/ directory\n" +
-        `curl -sL https://raw.githubusercontent.com/${OWNER}/${REPO}/main/${relative("/tmp/eng-cctemplates", item.file).replace(/\\/g, "/")} -o .claude/skills/${basename(dirname(item.file))}/SKILL.md\n` +
+        `curl -sL ${rawUrl} -o .claude/skills/${basename(dirname(item.file))}/SKILL.md\n` +
         "```"
       );
     default:

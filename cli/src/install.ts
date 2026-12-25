@@ -23,6 +23,7 @@ import {
 import {
   parseGitHubUrl,
   fetchFile,
+  fetchBytes,
   listDir,
   fetchNpmName,
   parseRunCommand,
@@ -31,6 +32,7 @@ import {
   checkPackage,
   plainRun,
   type RepoRef,
+  type DirEntry,
 } from "./fetch.js";
 
 export interface InstallOptions {
@@ -85,7 +87,7 @@ function writeComponentFile(
   root: string,
   spec: DirSpec,
   fileName: string,
-  content: string,
+  content: string | Buffer,
   force: boolean,
   dryRun: boolean,
 ): InstallStep {
@@ -181,6 +183,18 @@ function installMcp(report: InstallReport, body: string, ref: RepoRef, opts: Ins
   }
 }
 
+// Every file under a listed folder, with the folder it belongs in. Git keeps no empty folders, so an empty
+// listing means the read failed: stop, rather than report a skill with files missing as installed.
+function filesUnder(ref: RepoRef, entries: DirEntry[], dir: string): { entry: DirEntry; dir: string }[] {
+  return entries.flatMap((entry): { entry: DirEntry; dir: string }[] => {
+    if (entry.type === "file") return [{ entry, dir }];
+    if (entry.type !== "dir") return [];
+    const inside = listDir(ref, entry.path);
+    if (inside.length === 0) throw new Error(`could not list ${entry.path} in ${ref.owner}/${ref.repo}`);
+    return filesUnder(ref, inside, `${dir}/${entry.name}`);
+  });
+}
+
 // Skill: skills are directories (SKILL.md + siblings). Fetch the dir if the
 // source points at one, else fetch the single SKILL.md and place it under
 // <skillsDir>/<name>/SKILL.md.
@@ -198,9 +212,12 @@ function installSkill(report: InstallReport, ref: RepoRef, opts: InstallOptions)
 
   if (entries.length > 0) {
     let wrote = 0;
-    for (const entry of entries.filter((e) => e.type === "file")) {
-      const content = fetchFile(ref, entry.path);
-      const step = writeComponentFile(report.root, { dir: skillDir, ext: "" }, entry.name, content, opts.force, opts.dryRun);
+    // Only a folder with its own SKILL.md is one skill. A link to a file in a shared folder must not pull the whole tree.
+    const isSkill = entries.some((e) => e.type === "file" && /^skill\.md$/i.test(e.name));
+    const wanted = isSkill ? entries : entries.filter((e) => e.type === "file");
+    for (const { entry, dir } of filesUnder(ref, wanted, skillDir)) {
+      const content = fetchBytes(ref, entry.path);
+      const step = writeComponentFile(report.root, { dir, ext: "" }, entry.name, content, opts.force, opts.dryRun);
       report.steps.push(step);
       if (step.action === "wrote-file") wrote += 1;
     }
@@ -348,6 +365,13 @@ export function runInstall(name: string, opts: InstallOptions): InstallReport {
       break;
     default:
       installPrintOnly(report);
+  }
+  // Claude Code keeps these names for its own commands and does not load a custom one that uses them. A steward
+  // skill is left out: Claude Code reads that file as instructions, so it should keep its name.
+  const { name: placed } = resolved.component;
+  const reserved = type === "workflows" ? ["ship", "ship-local", "steward"] : type === "skills" ? ["ship", "ship-local"] : [];
+  if (cli === "claude" && reserved.includes(placed) && installedSomething(report)) {
+    report.followUp.push(`Rename it, then restart Claude Code: recent versions keep /${placed} for their own command and do not load this one.`);
   }
   return report;
 }

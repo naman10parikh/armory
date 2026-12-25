@@ -4,7 +4,9 @@
 // and armory-mcp's vitest. Nothing ships unless these pass.
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { readFileSync, existsSync, readdirSync } from "node:fs";
+import { readFileSync, existsSync, readdirSync, mkdtempSync, mkdirSync, copyFileSync, symlinkSync, rmSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseFrontmatter, TYPES } from "./catalog.mjs";
@@ -447,4 +449,25 @@ test("stackPickGaps flags a pick at the top of its shelf that still has a reason
     }],
   };
   assert.deepEqual(stackPickGaps(stack, rows), ["sandbox: top is the top row and still has a reason, which no page shows"]);
+});
+
+// ── a crawler run from any checkout path does its work ───────────────────────
+test("the curated crawlers run from a path with a space and through a symlink", () => {
+  const root = mkdtempSync(join(tmpdir(), "armory-path-"));
+  try {
+    const sources = ["embeddings", "evals", "exptrack", "featurestore", "frameworks"];
+    const spaced = join(root, "my repo");
+    const linked = join(root, "linked");
+    mkdirSync(join(spaced, "ingest"), { recursive: true });
+    for (const f of ["crawl.mjs", "catalog.mjs", ...sources.map((s) => `crawl-${s}.mjs`)]) {
+      copyFileSync(join(ROOT, "ingest", f), join(spaced, "ingest", f));
+    }
+    symlinkSync(spaced, linked, "dir");
+    for (const checkout of [spaced, linked]) {
+      for (const s of sources) {
+        const out = execFileSync(process.execPath, [join(checkout, "ingest", `crawl-${s}.mjs`)], { encoding: "utf8" });
+        assert.match(out, /\d+ stub\(s\)/, `crawl-${s}.mjs did nothing from ${checkout}`);
+      }
+    }
+  } finally { rmSync(root, { recursive: true, force: true }); }
 });

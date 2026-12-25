@@ -2,10 +2,10 @@
 name: github-spec-kit
 type: clis-tools
 description: >
-  💫 Toolkit to help you get started with SDD or any other process!
+  GitHub's toolkit for spec-driven development: spec, plan and tasks before code.
 source_repo: github/spec-kit
 source_url: https://github.com/github/spec-kit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 156858
@@ -18,13 +18,13 @@ forks: 14055
 pushed_at: "2026-12-24T21:53:14Z"
 ---
 ## What it is
-💫 Toolkit to help you get started with SDD or any other process!
+It adds commands that take a coding agent from spec to plan to tasks to code.
 
 ## When to use it
-See the source: https://github.com/github/spec-kit
+When you want a spec, a plan and tasks before an agent writes code.
 
 ## How to install / invoke
-See the source README: https://github.com/github/spec-kit
+`uv tool install specify-cli`, then `specify init my-project --integration <agent>`
 
 ## Notes
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

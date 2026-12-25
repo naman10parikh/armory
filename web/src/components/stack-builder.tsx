@@ -8,7 +8,7 @@
     StackCommand — the chosen picks as ONE shell command, following the page's harness selector
     CopyText     — copies a line of text (the share link)
 */
-import { useCallback, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { installCommand } from "@/lib/install-targets";
 import { CommandText } from "./command-text";
 import { CheckIcon, CopyIcon } from "./icons";
@@ -43,8 +43,14 @@ export function PickSelect({
   value: string;
   options: readonly PickOption[];
 }) {
+  // Reset, Back and a nav link change the picks without a reload, and defaultValue counts at mount only.
+  const ref = useRef<HTMLSelectElement>(null);
+  useEffect(() => {
+    if (ref.current) ref.current.value = value;
+  }, [value]);
   return (
     <select
+      ref={ref}
       name={name}
       aria-label={`${label} pick`}
       defaultValue={value}

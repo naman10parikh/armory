@@ -2,26 +2,28 @@
 name: lightpanda
 type: infrastructure
 description: >
-  Ultra-fast headless browser written in Zig specifically for AI and automation workloads. It runs JavaScript natively, uses 9x less memory than Chrome headless, and targets sub-100ms page execution.
-source_repo: lightpanda-io/lightpanda
-source_url: https://github.com/lightpanda-io/lightpanda
+  Ultra-fast headless browser written in Zig for AI and automation workloads. It runs JavaScript natively. Its README reports 16x less memory and 9x faster runs than headless Chrome.
+source_repo: lightpanda-io/browser
+source_url: https://github.com/lightpanda-io/browser
 license: AGPL-3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: null
+stars: 43839
 eval_score: null
-verified_at: 2026-05-28
+mentions: 2
+forks: 2252
+verified_at: 2026-12-25
 related: []
 tags: [browser, lightpanda]
 ---
 ## What it is
-Ultra-fast headless browser written in Zig specifically for AI and automation workloads. It runs JavaScript natively, uses 9x less memory than Chrome headless, and targets sub-100ms page execution.
+Headless browser written in Zig for AI and automation workloads. It runs JavaScript natively. Its README gives 100 pages in 5 seconds against 46 for headless Chrome. We have not rerun it.
 
 ## When to use it
-Ultra-fast headless browser written in Zig specifically for AI and automation workloads. It runs JavaScript natively, uses 9x less memory than Chrome headless, and targets sub-100ms page execution.
+When an agent must read many pages and full Chrome costs too much memory. Drive it over CDP or MCP.
 
 ## How to install / invoke
-See the source repo README: https://github.com/lightpanda-io/lightpanda
+See the source repo README: https://github.com/lightpanda-io/browser
 
 ## Notes
-Curated by the Engram browser-tools adapter. Pending verify -> promote.
+Curated by the Engram browser-tools adapter. Pending verify -> promote. Corrected on 2026-12-25: the old address, lightpanda-io/lightpanda, returned 404, and the memory figure was 9x, not the README's 16x.

@@ -171,7 +171,15 @@ function aimemoryAdapter() {
       // so no husk-only rows slip through the behavioral gate.
       const anchored = records.filter((r) => extractGithubRepo(r.github) || /^https?:\/\//.test(r.url));
       console.log(`[aimemory] parsed ${records.length} rows, ${anchored.length} anchored to a source`);
-      return anchored;
+      // The README lists most tools twice: in one overview table with no descriptions, then by section.
+      // One tool is one stub, and the row with a description wins.
+      const unique = new Map();
+      for (const r of anchored) {
+        const key = `${slugify(r.name)}|${(extractGithubRepo(r.github) || r.url).toLowerCase()}`;
+        const held = unique.get(key);
+        if (!held || (!held.description && r.description)) unique.set(key, r);
+      }
+      return [...unique.values()];
     },
 
     toComponent(rec) {
@@ -238,7 +246,7 @@ function aimemoryAdapter() {
 async function runCollection(adapter, { dryRun = true, outDir = INCOMING, log = console.log } = {}) {
   const items = await adapter.fetch();
   const dir = join(outDir, adapter.name);
-  if (!dryRun) resetDir(dir);
+  if (!dryRun && items.length > 0) resetDir(dir); // nothing parsed: keep the earlier stubs, main() exits 1
   const written = [];
   for (const item of items) {
     const { frontmatter, body } = adapter.toComponent(item);

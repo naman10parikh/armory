@@ -23,7 +23,8 @@ Master pipeline entry point. Routes requirements from a story file through scan 
 ## How to install / invoke
 ```bash
 # copy the workflow into your project's .claude/commands/
-curl -sL https://github.com/wshobson/agents/raw/main/plugins/ship-mate/commands/ship.md -o .claude/commands/ship.md
+# Claude Code has its own /ship, so type /story-ship where the text says /ship (2026-12-25)
+curl -sL https://github.com/wshobson/agents/raw/main/plugins/ship-mate/commands/ship.md -o .claude/commands/story-ship.md
 ```
 
 ## Notes

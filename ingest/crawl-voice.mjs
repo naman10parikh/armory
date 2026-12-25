@@ -28,9 +28,9 @@
 // Run:
 //   node ingest/crawl-voice.mjs           # dry-run
 //   node ingest/crawl-voice.mjs --apply   # write to incoming/voice/
-import { mkdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, realpathSync, rmSync } from "node:fs";
 import { join, dirname } from "node:path";
-import { fileURLToPath } from "node:url";
+import { fileURLToPath, pathToFileURL } from "node:url";
 import { toMarkdown, slugify } from "./crawl.mjs";
 import { parseFrontmatter } from "./catalog.mjs";
 
@@ -381,4 +381,5 @@ async function main(argv) {
   }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main(process.argv);
+// Compare real, encoded paths: a space or a symlink in the path must not skip main() with exit 0.
+if (existsSync(process.argv[1] || "") && import.meta.url === pathToFileURL(realpathSync(process.argv[1])).href) main(process.argv);

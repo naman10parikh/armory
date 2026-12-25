@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { marked } from "marked";
 import {
   findComponent,
   getComponents,
@@ -26,6 +25,7 @@ import { boardMeta, findRow, isMoved } from "@/lib/rows";
 import { detailHref } from "@/lib/row-view";
 import { checkedRun } from "@/lib/run-check";
 import { plainNoteBody } from "@/lib/note-body";
+import { noteHtml } from "@/lib/note-html";
 
 const EMPTY_SIGNALS: SignalValues = { tested: null, mentions: null, stars: null, forks: null, usage: null };
 
@@ -84,7 +84,7 @@ export default async function ComponentDetailPage({
 
   const body = readComponentBody(component);
   const html = body
-    ? await marked.parse(plainNoteBody(body), { async: true, gfm: true, breaks: false })
+    ? noteHtml(plainNoteBody(body))
     : "";
 
   const allComponents = getComponents();
@@ -262,7 +262,7 @@ export default async function ComponentDetailPage({
           {html ? (
             <div
               className="component-prose mt-10"
-              // Build-time repo content authored by maintainers — trusted.
+              // Notes carry crawled third-party text: noteHtml prints any HTML in them as text.
               dangerouslySetInnerHTML={{ __html: html }}
             />
           ) : (

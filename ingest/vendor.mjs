@@ -115,8 +115,8 @@ function withProvenance(content, owner, repo, license, ext) {
   if (ext === ".json") return content; // don't break JSON
   // .md and everything else → HTML comment
   if (content.includes("vendored by Armory")) return content;
-  const close = content.startsWith("---\n") ? content.indexOf("\n---\n", 3) : -1;
-  const at = close === -1 ? 0 : close + 5;
+  const fm = /^---\r?\n(?:[\s\S]*?\n)??---\r?\n/.exec(content); // either line ending
+  const at = fm ? fm[0].length : 0;
   return `${content.slice(0, at)}<!-- ${safeComment} -->\n${content.slice(at)}`;
 }
 
@@ -147,9 +147,11 @@ function vendorSkillDir(skillDir, destDir, slug, owner, repo, license, seen) {
     for (const f of files) {
       if (!f.isFile()) continue;
       const srcFile = join(skillDir, f.name);
-      let content = readFileSync(srcFile, "utf8");
       const ext = extname(f.name);
-      content = withProvenance(content, owner, repo, license, ext);
+      // Only these can hold the comment. A PDF, a requirements.txt or a .js file breaks with one, so the rest is
+      // copied byte for byte; the SKILL.md beside it names the source.
+      if (![".md", ".py", ".sh"].includes(ext)) { copyFileSync(srcFile, join(destSkillDir, f.name)); continue; }
+      const content = withProvenance(readFileSync(srcFile, "utf8"), owner, repo, license, ext);
       writeFileSync(join(destSkillDir, f.name), content, "utf8");
     }
   }
@@ -428,9 +430,7 @@ async function main() {
   const destHooks    = join(COMP, "hooks");
   const destRules    = join(COMP, "claudemd-rules");
 
-  if (!DRY_RUN) {
-    for (const d of [destSkills, destAgents, destCommands, destHooks, destRules]) resetVendoredDir(d);
-  } else {
+  if (DRY_RUN) {
     // Dry-run: just ensure the dirs exist for counting
     for (const d of [destSkills, destAgents, destCommands, destHooks, destRules]) ensureDir(d);
   }
@@ -484,6 +484,13 @@ async function main() {
       cloneDirs[key] = result;
       cloneResults[repo] = result ? "ok" : "SKIP (clone failed)";
     }
+  }
+
+  // Reset only once every source is here: a failed clone would delete its files with nothing to replace them.
+  if (!DRY_RUN) {
+    const failed = Object.keys(sources).filter((key) => !cloneDirs[key]).map((key) => sources[key].repo);
+    if (failed.length) throw new Error(`could not clone ${failed.join(", ")}; nothing was reset or copied`);
+    for (const d of [destSkills, destAgents, destCommands, destHooks, destRules]) resetVendoredDir(d);
   }
 
   console.log("\n── Processing sources ──\n");

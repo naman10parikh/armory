@@ -2,11 +2,11 @@
 name: google-research-harness2
 type: clis-tools
 description: >
-  Harness2: cited by 1 practitioner note in the Sentinel brain.
+  Research code that refines an agent's harness for each task while the model weights stay fixed.
 source_repo: google-research/harness2
 source_url: https://github.com/google-research/harness2
-license: unknown
-cli_compat: [claude, codex, cursor, gemini, opencode]
+license: Apache-2.0
+cli_compat: [codex, opencode]
 maturity: experimental
 stars: 33264
 eval_score: null
@@ -18,10 +18,10 @@ forks: 3270
 pushed_at: "2026-11-02T02:17:27Z"
 ---
 ## What it is
-Harness2: cited by 1 practitioner note in the Sentinel brain.
+Code for arXiv 2610.14224. Not an officially supported Google product.
 
 ## When to use it
-See the source: https://github.com/google-research/harness2
+To study per-task harness changes with OpenCode or Codex. Use a throwaway machine: the agent's network access is unrestricted and Codex runs with its sandbox disabled.
 
 ## How to install / invoke
 See the source README: https://github.com/google-research/harness2

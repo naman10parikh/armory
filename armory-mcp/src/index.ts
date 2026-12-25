@@ -10,13 +10,12 @@ import {
   engineUrl,
   fetchComponentBody,
   loadCatalog,
-  rankComponents,
   type Component,
 } from "./catalog.js";
 import { submitMarkdown } from "./submit.js";
 
 // Enriched shape returned by the shared engine's computeRows (a normalized component + domain, a 0-100
-// Universal score, and the primary popularity signal). Used by the `search_catalog` tool below.
+// Universal score, and the primary popularity signal). Used by the `search_components` tool below.
 interface EngineRow {
   name: string; component: string; domain: string; url: string | null; desc: string;
   scores: { universal: number | null };
@@ -45,43 +44,12 @@ export function createServer(): McpServer {
   const server = new McpServer({ name: "armory", version: "0.1.0" });
 
   server.registerTool(
-    "search_components",
-    {
-      title: "Search components",
-      description:
-        "Keyword-rank agent-harness components by name, description, and tags. Use to find the right MCP, skill, hook, sub-agent, or rule for a task.",
-      inputSchema: z.object({
-        query: z.string().min(1).describe("search terms"),
-        type: z
-          .string()
-          .optional()
-          .describe("optional: filter to one of the 12 component types"),
-        limit: z.number().int().positive().max(50).default(10),
-      }),
-    },
-    async ({ query, type, limit }) => {
-      let components = loadCatalog().components;
-      if (type) components = components.filter((e) => e.type === type);
-      const ranked = rankComponents(components, query).slice(0, limit);
-      const results = ranked.map(({ component, score }) => ({
-        name: component.name,
-        type: component.type,
-        description: component.description.trim(),
-        source_url: component.source_url,
-        score: Number(score.toFixed(3)),
-      }));
-      return {
-        content: [{ type: "text" as const, text: JSON.stringify(results, null, 2) }],
-      };
-    }
-  );
-
-  server.registerTool(
     "get_component",
     {
       title: "Get component",
       description:
-        "Fetch the full markdown of a single component by exact name (frontmatter + body, including its install/invoke block).",
+        "Fetch the full markdown of a single Armory component by exact name (frontmatter + body, including its install/invoke block).",
+      annotations: { readOnlyHint: true },
       inputSchema: z.object({
         name: z.string().min(1).describe("exact component name (kebab-case)"),
       }),
@@ -103,7 +71,7 @@ export function createServer(): McpServer {
     {
       title: "Submit component",
       description:
-        "Validate an component's frontmatter against the contract and drop it into incoming/ for verify + promotion.",
+        "Validate an Armory component's frontmatter against the contract and drop it into incoming/ for verify + promotion.",
       inputSchema: z.object({
         markdown: z
           .string()
@@ -140,7 +108,8 @@ export function createServer(): McpServer {
     {
       title: "Rank components",
       description:
-        "Rank open-source building blocks by a Universal score (or another axis), sliceable by component type and domain. Use to find the BEST or TRENDING tool in a space, for example the top MCP for browser automation, or the leading front-end CLI. Returns ranked JSON with a 0-100 Universal score, GitHub stars, measured test score, and community mentions. The Universal score normalizes each signal within its own kind so a docs page ranks fairly against a 40k-star repo. Pass a shelf name (tools, sandbox, dispatch, skills, mcps, ...) to rank a whole shelf of the site. The Sandbox, Tools and Dispatch shelves list only rows made for that job (sandboxes, terminal commands, orchestration); `fit` names the job and counts the rows left out.",
+        "Rank the open-source building blocks in the Armory catalog by a Universal score (or another axis), sliceable by component type and domain. Use to find the BEST or TRENDING tool in a space, for example the top MCP for browser automation, or the leading front-end CLI. Returns ranked JSON with a 0-100 Universal score, GitHub stars, measured test score, and community mentions. The Universal score normalizes each signal within its own kind so a docs page ranks fairly against a 40k-star repo. Pass a shelf name (tools, sandbox, dispatch, skills, mcps, ...) to rank a whole shelf of the site. The Sandbox, Tools and Dispatch shelves list only rows made for that job (sandboxes, terminal commands, orchestration); `fit` names the job and counts the rows left out.",
+      annotations: { readOnlyHint: true },
       inputSchema: z.object({
         component: z
           .string()
@@ -166,11 +135,12 @@ export function createServer(): McpServer {
   );
 
   server.registerTool(
-    "search_catalog",
+    "search_components",
     {
-      title: "Search catalog",
+      title: "Search components",
       description:
-        "Keyword-search the catalog by name + description + tags and return ranked JSON, each hit enriched with its normalized component type, domain, 0-100 Universal score, and primary signal. Optional component and domain filters. Use to find the building blocks that match a task phrase — e.g. 'browser automation' MCPs, or 'oauth' skills. Deterministic keyword relevance, no LLM. Complements rank_components: search finds by words, rank orders a whole slice by score.",
+        "Keyword-search the Armory catalog of open-source agent components (MCP servers, skills, hooks, sub-agents, rules, CLIs) by name, description and tags. Returns ranked JSON, each hit with its component type, domain, 0-100 Universal score and primary signal. Use to find the parts that match a task phrase, for example 'browser automation' MCPs or 'oauth' skills. Search finds by words; rank_components orders a whole shelf or domain by score.",
+      annotations: { readOnlyHint: true },
       inputSchema: z.object({
         query: z.string().min(1).describe("search terms"),
         component: z

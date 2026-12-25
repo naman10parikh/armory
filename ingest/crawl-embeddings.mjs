@@ -14,7 +14,7 @@
 // Run:
 //   node ingest/crawl-embeddings.mjs           # dry-run
 //   node ingest/crawl-embeddings.mjs --apply   # write to incoming/embeddings/
-import { mkdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, rmSync, realpathSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { toMarkdown, slugify } from "./crawl.mjs";
@@ -328,4 +328,4 @@ async function main(argv) {
   }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main(process.argv);
+if (process.argv[1] && fileURLToPath(import.meta.url) === realpathSync(process.argv[1])) main(process.argv);

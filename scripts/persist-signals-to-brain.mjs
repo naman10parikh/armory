@@ -42,9 +42,10 @@ for (const c of cat.components || []) {
   const file = join(ROOT, "brain", c.path);
   if (!existsSync(file)) { noFile++; continue; }
 
-  let src = readFileSync(file, "utf-8");
-  const orig = src;
-  if (src.indexOf("\n---", 4) === -1) { noFile++; continue; }
+  const orig = readFileSync(file, "utf-8");
+  const end = orig.indexOf("\n---", 4);
+  if (end === -1) { noFile++; continue; }
+  let head = orig.slice(0, end); // the frontmatter only: a body line such as `forks: …` is the note's own text
 
   for (const f of FIELDS) {
     // A signal the catalog does not carry is left alone — never blank out a value we simply did not
@@ -53,16 +54,16 @@ for (const c of cat.components || []) {
     if (c[f] === undefined || c[f] === null || c[f] === "") continue;
     const want = render(c[f]);
     const re = new RegExp(`^${f}:[ \\t]*(.*)$`, "m");
-    const m = src.match(re);
+    const m = head.match(re);
     if (m) {
       if (m[1].trim() === want) continue;
-      src = src.replace(re, `${f}: ${want}`);
+      head = head.replace(re, `${f}: ${want}`);
     } else {
-      const end = src.indexOf("\n---", 4);
-      src = `${src.slice(0, end)}\n${f}: ${want}${src.slice(end)}`;
+      head = `${head}\n${f}: ${want}`;
     }
     changed[f]++;
   }
+  const src = head + orig.slice(end);
   if (src !== orig) { files++; if (apply) writeFileSync(file, src); } else same++;
 }
 

@@ -4,6 +4,7 @@ type: infrastructure
 description: >
   Use to let a hosted agent reach a private-data MCP server behind your firewall (an outbound tunnel plus a proxy,
   with per-server OAuth) so internal tools are usable without exposing them to the public internet.
+  Also shares a local app with named people.
 source_repo: cloudflare/cloudflared
 source_url: https://github.com/cloudflare/cloudflared
 license: Apache-2.0
@@ -28,9 +29,12 @@ When an agent runs in a hosted control plane but needs tools or data that must s
 company knowledge, on-prem services exposed as MCP. The trigger is "the hosted agent needs our private MCP server."
 
 ## How to install / invoke
-Run the tunnel agent to establish an outbound connection on its dedicated port, deploy it via your container/Helm
-setup, and set the appropriate MCP-client beta header so the agent reaches the tunneled servers with per-server OAuth.
+Run the tunnel agent on its dedicated outbound port, deploy it via your container/Helm
+setup, and set the MCP-client beta header so the agent reaches the servers with per-server OAuth.
+
+Share a local app (2026.9.3 or later): `cloudflared tunnel --url http://localhost:8000 --allowed-mail a@example.com`.
+Without the flag, anyone with the link can open it.
 
 ## Notes
-Outbound-only tunnels avoid opening inbound firewall ports: the security win. Scope each MCP server's OAuth
+Outbound-only is the security win. Scope each MCP server's OAuth
 narrowly. Pair with a hosted-control runtime when the data plane stays on your infra.

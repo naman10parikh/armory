@@ -233,7 +233,8 @@ export function hooksAdapter({ dislerDir, deciderDir, existingNames = new Set() 
     async fetch() {
       const items = [];
       // 3a. disler lifecycle hooks (top-level .claude/hooks/*.py only — skip utils/validators).
-      const dislerHooks = join(dislerDir, ".claude", "hooks");
+      // No dir passed = no source: join("", ...) would read the current folder's own hooks.
+      const dislerHooks = dislerDir ? join(dislerDir, ".claude", "hooks") : "";
       if (existsSync(dislerHooks)) {
         for (const f of readdirSync(dislerHooks).filter((x) => x.endsWith(".py")).sort()) {
           const stem = basename(f, ".py");
@@ -249,7 +250,7 @@ export function hooksAdapter({ dislerDir, deciderDir, existingNames = new Set() 
         }
       }
       // 3b. decider hook scripts (kebab-named dispatchers/validators in hooks/).
-      const deciderHooks = join(deciderDir, "hooks");
+      const deciderHooks = deciderDir ? join(deciderDir, "hooks") : "";
       if (existsSync(deciderHooks)) {
         for (const f of readdirSync(deciderHooks)
           .filter((x) => x.endsWith(".py") && x.includes("-")).sort()) {
@@ -264,6 +265,10 @@ export function hooksAdapter({ dislerDir, deciderDir, existingNames = new Set() 
             docstring: pyDocstring(raw),
           });
         }
+      }
+      // Each source that was passed must give something, or the reset would drop its staged stubs.
+      for (const [owner, dir] of [["disler", dislerDir], ["decider", deciderDir]]) {
+        if (dir && !items.some((i) => i.owner === owner)) throw new Error(`${name}: no source files found for ${owner}, check the source dir`);
       }
       return items;
     },
@@ -297,6 +302,8 @@ export function hooksAdapter({ dislerDir, deciderDir, existingNames = new Set() 
 // --- Run one adapter: fetch -> toComponent -> write stubs (resets dir first) ---
 export async function runCollection(adapter, { dryRun = true, outDir = INCOMING, log = console.log } = {}) {
   const items = await adapter.fetch();
+  // An empty source is a wrong path or a failed clone: stop before the reset.
+  if (!items.length) throw new Error(`${adapter.name}: no source files found, check the source dir`);
   const dir = join(outDir, adapter.name);
   if (!dryRun) resetDir(dir);
   const written = [];

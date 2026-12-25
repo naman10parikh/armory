@@ -309,6 +309,17 @@ async function main(argv) {
     process.exit(2);
   }
 
+  // A missing clone would read as an empty source: stop before the reset below deletes the last run's stubs.
+  const missing = [
+    agentsDir && join(agentsDir, "plugins"),
+    commandsDir && join(commandsDir, "tools"),
+    commandsDir && join(commandsDir, "workflows"),
+  ].filter((p) => p && !existsSync(p));
+  if (missing.length) {
+    console.error(`source folder not found: ${missing.join(", ")}`);
+    process.exit(2);
+  }
+
   // Single shared seen set so slug uniqueness spans both adapters.
   const seen = new Set();
 
