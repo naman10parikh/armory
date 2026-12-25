@@ -41,7 +41,7 @@ export function validateMarkdown(markdown: string): SubmitResult {
   for (const key of REQUIRED) {
     const val = fields[key];
     if (val === undefined) errors.push(`missing required field: ${key}`);
-    else if (val === "" && key !== "description") errors.push(`field "${key}" is empty.`);
+    else if (val === '""' || val === "''" || (val === "" && key !== "description")) errors.push(`field "${key}" is empty.`);
   }
 
   const name = (fields.name ?? "").replace(/^["']|["']$/g, "");
