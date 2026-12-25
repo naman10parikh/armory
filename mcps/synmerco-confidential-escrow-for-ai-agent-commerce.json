@@ -3,5 +3,5 @@
   "description": "The only MCP server with Confidential Escrow Mode — HIPAA/GDPR-ready encrypted transactions for regulated AI agents. 46 tools for the full agent commerce lifecycle. **Confidential Escrow** — encrypted transactions with buyer-only decryption (x25519) and zero-knowledge proof of delivery. The escrow s",
   "source_repo": "",
   "source_url": "https://synmerco.com/enterprise",
-  "install": "# git clone --depth 1 https://synmerco.com/enterprise\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://synmerco.com/enterprise"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for meeting scheduling, availability checking, timezone conversion, and recurring date generation.",
   "source_repo": "josephtandle/calendly-mcp-mcp",
   "source_url": "https://github.com/josephtandle/calendly-mcp-mcp",
-  "install": "npx -y calendly-mcp-mcp"
+  "install": "# git clone --depth 1 https://github.com/josephtandle/calendly-mcp-mcp\n# See source for mcpServers config block"
 }

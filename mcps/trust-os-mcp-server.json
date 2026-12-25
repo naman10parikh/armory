@@ -3,5 +3,5 @@
   "description": "MCP server for verifying high-impact decisions with Trust OS.",
   "source_repo": "trustos-trustfolio/trustos-mcp-server",
   "source_url": "https://github.com/trustos-trustfolio/trustos-mcp-server",
-  "install": "npx -y trustos-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/trustos-trustfolio/trustos-mcp-server\n# See source for mcpServers config block"
 }

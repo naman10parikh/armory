@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to understand and query LPC codebases through natural language, using a language server for hover info, definitions, references, and diagnostics.",
   "source_repo": "gesslar/lpc-mcp",
   "source_url": "https://github.com/gesslar/lpc-mcp",
-  "install": "npx -y lpc-mcp"
+  "install": "# git clone --depth 1 https://github.com/gesslar/lpc-mcp\n# See source for mcpServers config block"
 }

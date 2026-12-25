@@ -3,5 +3,5 @@
   "description": "Remote MCP server for Pruva, enabling AI assistants to manage products, features, and documents over HTTPS with OAuth authentication.",
   "source_repo": "pruva-ai/pruva-mcp",
   "source_url": "https://github.com/pruva-ai/pruva-mcp",
-  "install": "npx -y pruva-mcp"
+  "install": "# git clone --depth 1 https://github.com/pruva-ai/pruva-mcp\n# See source for mcpServers config block"
 }

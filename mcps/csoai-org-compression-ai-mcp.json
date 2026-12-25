@@ -3,5 +3,5 @@
   "description": "AI-assisted data compression and archive management tools.",
   "source_repo": "csoai-org/compression-ai-mcp",
   "source_url": "https://github.com/csoai-org/compression-ai-mcp",
-  "install": "npx -y compression-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/compression-ai-mcp\n# See source for mcpServers config block"
 }

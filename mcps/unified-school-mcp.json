@@ -3,5 +3,5 @@
   "description": "Unifies school information, real estate transaction data, and school zone lookup into a single MCP server, allowing users to query school details, property prices, and attendance boundaries.",
   "source_repo": "kimju1416/unified-school-mcp",
   "source_url": "https://github.com/kimju1416/unified-school-mcp",
-  "install": "npx -y unified-school-mcp"
+  "install": "# git clone --depth 1 https://github.com/kimju1416/unified-school-mcp\n# See source for mcpServers config block"
 }

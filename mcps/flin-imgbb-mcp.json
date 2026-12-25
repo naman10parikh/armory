@@ -3,5 +3,5 @@
   "description": "MCP server for uploading images to ImgBB from Claude-compatible clients.",
   "source_repo": "flin-agency/flin-imgbb-mcp",
   "source_url": "https://github.com/flin-agency/flin-imgbb-mcp",
-  "install": "npx -y flin-imgbb-mcp"
+  "install": "# git clone --depth 1 https://github.com/flin-agency/flin-imgbb-mcp\n# See source for mcpServers config block"
 }

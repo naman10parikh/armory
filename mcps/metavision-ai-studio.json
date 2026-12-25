@@ -3,5 +3,5 @@
   "description": "Generate 3D models from text or image. Browse 10K+ free 3D models. AI creative platform with API",
   "source_repo": "adminmetavision-rgb/metavision-mcp",
   "source_url": "https://github.com/adminmetavision-rgb/metavision-mcp",
-  "install": "npx -y metavision-mcp"
+  "install": "# git clone --depth 1 https://github.com/adminmetavision-rgb/metavision-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides comprehensive access to CDISC clinical data standards (SDTM, ADaM, CDASH, CT) through 15 MCP tools, resources, and prompts.",
   "source_repo": "whereayan/cdisc-library-mcp",
   "source_url": "https://github.com/whereayan/cdisc-library-mcp",
-  "install": "npx -y cdisc-library-mcp"
+  "install": "# git clone --depth 1 https://github.com/whereayan/cdisc-library-mcp\n# See source for mcpServers config block"
 }

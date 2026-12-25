@@ -3,5 +3,5 @@
   "description": "A pure SQLite structured long-term memory MCP server for AI agents, featuring adaptive Ebbinghaus forgetting curves, hierarchical memory tiers, trust feedback, and anomaly detection—all fully offline with deterministic scoring.",
   "source_repo": "jiayoupengpeng/firmmem-mcp",
   "source_url": "https://github.com/jiayoupengpeng/firmmem-mcp",
-  "install": "npx -y firmmem-mcp"
+  "install": "# git clone --depth 1 https://github.com/jiayoupengpeng/firmmem-mcp\n# See source for mcpServers config block"
 }

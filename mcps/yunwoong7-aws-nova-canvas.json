@@ -3,5 +3,5 @@
   "description": "Bridges to Amazon's Nova Canvas image generation model through AWS Bedrock, enabling AI-powered image creation with configurable storage options.",
   "source_repo": "yunwoong7/aws-nova-canvas-mcp",
   "source_url": "https://github.com/yunwoong7/aws-nova-canvas-mcp",
-  "install": "npx -y aws-nova-canvas-mcp"
+  "install": "# git clone --depth 1 https://github.com/yunwoong7/aws-nova-canvas-mcp\n# See source for mcpServers config block"
 }

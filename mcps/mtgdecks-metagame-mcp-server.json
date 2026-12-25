@@ -3,5 +3,5 @@
   "description": "Provides Magic: The Gathering deck metagame data from MTGDecks.net via MCP tools, including deck lists, archetypes, and performance metrics.",
   "source_repo": "mingun-kim/MTG-Metagame-MCP",
   "source_url": "https://github.com/mingun-kim/MTG-Metagame-MCP",
-  "install": "npx -y MTG-Metagame-MCP"
+  "install": "# git clone --depth 1 https://github.com/mingun-kim/MTG-Metagame-MCP\n# See source for mcpServers config block"
 }

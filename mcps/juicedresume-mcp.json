@@ -3,5 +3,5 @@
   "description": "MCP server to score, tailor, and edit resumes on JuicedResume from any MCP client.",
   "source_repo": "HarshitSingh-PM/juicedresume-mcp",
   "source_url": "https://github.com/HarshitSingh-PM/juicedresume-mcp",
-  "install": "npx -y juicedresume-mcp"
+  "install": "# git clone --depth 1 https://github.com/HarshitSingh-PM/juicedresume-mcp\n# See source for mcpServers config block"
 }

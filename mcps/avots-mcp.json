@@ -3,5 +3,5 @@
   "description": "Hosted multi-model AI media + chat MCP server. Generates images, video, audio, face-swaps and talking-avatars, and chats across 300+ models (Claude, GPT, Gemini, DeepSeek…) - all from one balance and one API key.",
   "source_repo": "avotsai/avots-mcp",
   "source_url": "https://github.com/avotsai/avots-mcp",
-  "install": "npx -y avots-mcp"
+  "install": "# git clone --depth 1 https://github.com/avotsai/avots-mcp\n# See source for mcpServers config block"
 }

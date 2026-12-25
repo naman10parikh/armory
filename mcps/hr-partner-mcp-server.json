@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to read and write HR Partner company data via the HR Partner API, including employees, leave, expenses, recruitment, and more.",
   "source_repo": "HR-Partner/hrpartner-mcp",
   "source_url": "https://github.com/HR-Partner/hrpartner-mcp",
-  "install": "npx -y hrpartner-mcp"
+  "install": "# git clone --depth 1 https://github.com/HR-Partner/hrpartner-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for Dell OpenManage Enterprise that allows AI assistants to monitor and manage Dell servers, including device health, alerts, warranties, firmware compliance, and jobs.",
   "source_repo": "clearminds/clr-openmanage-mcp",
   "source_url": "https://github.com/clearminds/clr-openmanage-mcp",
-  "install": "npx -y clr-openmanage-mcp"
+  "install": "# git clone --depth 1 https://github.com/clearminds/clr-openmanage-mcp\n# See source for mcpServers config block"
 }

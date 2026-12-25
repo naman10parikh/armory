@@ -3,5 +3,5 @@
   "description": "MCP server to debug Telegram bots by controlling your Telegram user session over MTProto. It enables sending messages, reading chats, handling updates, and invoking raw Telegram API methods.",
   "source_repo": "z-mio/kurigram-mcp",
   "source_url": "https://github.com/z-mio/kurigram-mcp",
-  "install": "npx -y kurigram-mcp"
+  "install": "# git clone --depth 1 https://github.com/z-mio/kurigram-mcp\n# See source for mcpServers config block"
 }

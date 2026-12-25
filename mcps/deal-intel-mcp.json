@@ -3,5 +3,5 @@
   "description": "A self-owned deal memory layer that turns meeting notes, emails, and calls into structured deal signals for solo founders and early teams.",
   "source_repo": "JrJuni/recruit-ai-mcp",
   "source_url": "https://github.com/JrJuni/recruit-ai-mcp",
-  "install": "npx -y recruit-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/JrJuni/recruit-ai-mcp\n# See source for mcpServers config block"
 }

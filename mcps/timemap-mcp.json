@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform Chinese metaphysics calculations including BaZi charts, Tong Shu indicators, solar terms, and more, using a verified engine with 740+ tests.",
   "source_repo": "cnick26/timemap-mcp",
   "source_url": "https://github.com/cnick26/timemap-mcp",
-  "install": "npx -y timemap-mcp"
+  "install": "# git clone --depth 1 https://github.com/cnick26/timemap-mcp\n# See source for mcpServers config block"
 }

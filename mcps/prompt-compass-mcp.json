@@ -3,5 +3,5 @@
   "description": "Provides MCP clients a single decision-only tool to classify prompts as safe for local or cloud models, or as containing PII or jailbreak content, without executing actions or calling AI models.",
   "source_repo": "rishabhmpc/prompt-compass-mcp",
   "source_url": "https://github.com/rishabhmpc/prompt-compass-mcp",
-  "install": "npx -y prompt-compass-mcp"
+  "install": "# git clone --depth 1 https://github.com/rishabhmpc/prompt-compass-mcp\n# See source for mcpServers config block"
 }

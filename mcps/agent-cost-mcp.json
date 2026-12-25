@@ -3,5 +3,5 @@
   "description": "Tracks AI agent token usage and spending in real time, with budget alerts, per-task cost breakdown, and a visual dashboard.",
   "source_repo": "vanthienha199/agent-cost-mcp",
   "source_url": "https://github.com/vanthienha199/agent-cost-mcp",
-  "install": "npx -y agent-cost-mcp"
+  "install": "# git clone --depth 1 https://github.com/vanthienha199/agent-cost-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to programmatically read, modify, and query Tableau workbook files (.twb and .twbx) on the local filesystem via 80 tools.",
   "source_repo": "Evgenzh2007/tableau-local-mcp",
   "source_url": "https://github.com/Evgenzh2007/tableau-local-mcp",
-  "install": "npx -y tableau-local-mcp"
+  "install": "# git clone --depth 1 https://github.com/Evgenzh2007/tableau-local-mcp\n# See source for mcpServers config block"
 }

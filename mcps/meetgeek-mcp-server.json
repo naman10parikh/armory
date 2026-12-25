@@ -3,5 +3,5 @@
   "description": "Enables AI tools to access and manage MeetGeek meetings, including transcripts, highlights, summaries, and recording uploads.",
   "source_repo": "meetgeekai/meetgeek-mcp-server",
   "source_url": "https://github.com/meetgeekai/meetgeek-mcp-server",
-  "install": "npx -y meetgeek-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/meetgeekai/meetgeek-mcp-server\n# See source for mcpServers config block"
 }

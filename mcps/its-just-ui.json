@@ -3,5 +3,5 @@
   "description": "Provides tools for generating, customizing, and documenting React components from the its-just-ui library through natural language interactions, enabling component creation with props and styling, form generation with validation, responsive layouts, theme configuration, and Tailwind CSS utility class generation.",
   "source_repo": "its-just-ui/its-just-mcp",
   "source_url": "https://github.com/its-just-ui/its-just-mcp",
-  "install": "npx -y its-just-mcp"
+  "install": "# git clone --depth 1 https://github.com/its-just-ui/its-just-mcp\n# See source for mcpServers config block"
 }

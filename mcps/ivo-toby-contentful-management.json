@@ -3,5 +3,5 @@
   "description": "Integrate with Contentful's Content Management API for CMS management.",
   "source_repo": "ivo-toby/contentful-mcp",
   "source_url": "https://github.com/ivo-toby/contentful-mcp",
-  "install": "npx -y contentful-mcp"
+  "install": "# git clone --depth 1 https://github.com/ivo-toby/contentful-mcp\n# See source for mcpServers config block"
 }

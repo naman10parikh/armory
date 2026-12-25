@@ -3,5 +3,5 @@
   "description": "An MCP server that lets OpenAI Codex delegate tasks to Google Gemini agents as isolated background workers, with Git worktree isolation, loop detection, and security boundary enforcement.",
   "source_repo": "psychofanPLAYS/gemini4codex-mcp",
   "source_url": "https://github.com/psychofanPLAYS/gemini4codex-mcp",
-  "install": "npx -y gemini4codex-mcp"
+  "install": "# git clone --depth 1 https://github.com/psychofanPLAYS/gemini4codex-mcp\n# See source for mcpServers config block"
 }

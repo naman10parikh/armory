@@ -3,5 +3,5 @@
   "description": "A Codex stdio MCP server that generates simple tldraw product workflow diagrams as .tldr files.",
   "source_repo": "jananadiw/codex-tldraw-mcp",
   "source_url": "https://github.com/jananadiw/codex-tldraw-mcp",
-  "install": "npx -y codex-tldraw-mcp"
+  "install": "# git clone --depth 1 https://github.com/jananadiw/codex-tldraw-mcp\n# See source for mcpServers config block"
 }

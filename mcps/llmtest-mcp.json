@@ -3,5 +3,5 @@
   "description": "MCP server that benchmarks AI models on your actual prompts and finds cheaper, faster alternatives.",
   "source_repo": "tjacquesson/llmtest-mcp",
   "source_url": "https://github.com/tjacquesson/llmtest-mcp",
-  "install": "npx -y llmtest-mcp"
+  "install": "# git clone --depth 1 https://github.com/tjacquesson/llmtest-mcp\n# See source for mcpServers config block"
 }

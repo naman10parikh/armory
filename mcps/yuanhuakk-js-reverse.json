@@ -3,5 +3,5 @@
   "description": "JavaScript reverse engineering tools for AI agents with anti-detection browser debugging capabilities.",
   "source_repo": "yuanhuakk/js-reverse-mcp",
   "source_url": "https://github.com/yuanhuakk/js-reverse-mcp",
-  "install": "npx -y js-reverse-mcp"
+  "install": "# git clone --depth 1 https://github.com/yuanhuakk/js-reverse-mcp\n# See source for mcpServers config block"
 }

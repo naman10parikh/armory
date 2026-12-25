@@ -3,5 +3,5 @@
   "description": "Enables semantic search over TwinCAT 3 documentation using natural language queries, with intelligent caching for fast results.",
   "source_repo": "njfsmallet-eng/twincat-knowledge-mcp-server",
   "source_url": "https://github.com/njfsmallet-eng/twincat-knowledge-mcp-server",
-  "install": "npx -y twincat-knowledge-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/njfsmallet-eng/twincat-knowledge-mcp-server\n# See source for mcpServers config block"
 }

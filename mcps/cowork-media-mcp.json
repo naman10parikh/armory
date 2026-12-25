@@ -3,5 +3,5 @@
   "description": "Lets Claude Cowork/Desktop generate images via Gemini Flash Image and videos via Google Veo through plain language requests.",
   "source_repo": "BimRoss/cowork-media-mcp",
   "source_url": "https://github.com/BimRoss/cowork-media-mcp",
-  "install": "npx -y cowork-media-mcp"
+  "install": "# git clone --depth 1 https://github.com/BimRoss/cowork-media-mcp\n# See source for mcpServers config block"
 }

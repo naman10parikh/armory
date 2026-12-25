@@ -3,5 +3,5 @@
   "description": "Allow MCP clients to perform Unity Editor actions.",
   "source_repo": "coplaydev/unity-mcp",
   "source_url": "https://github.com/coplaydev/unity-mcp",
-  "install": "npx -y unity-mcp"
+  "install": "# git clone --depth 1 https://github.com/coplaydev/unity-mcp\n# See source for mcpServers config block"
 }

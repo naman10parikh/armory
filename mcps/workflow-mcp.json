@@ -3,5 +3,5 @@
   "description": "A standalone runtime and MCP server that executes Claude Code dynamic workflow files through interchangeable agent providers, ensuring compatibility with Claude Code's workflow format.",
   "source_repo": "Juliusolsson05/workflow-mcp",
   "source_url": "https://github.com/Juliusolsson05/workflow-mcp",
-  "install": "npx -y workflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/Juliusolsson05/workflow-mcp\n# See source for mcpServers config block"
 }

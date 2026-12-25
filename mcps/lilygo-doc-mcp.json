@@ -3,5 +3,5 @@
   "description": "Provides tools to search and retrieve LILYGO hardware documentation, including product listings, full specs, and sectioned guides, with live fetching from GitHub.",
   "source_repo": "Xinyuan-LilyGO/lilygo-doc-mcp",
   "source_url": "https://github.com/Xinyuan-LilyGO/lilygo-doc-mcp",
-  "install": "npx -y lilygo-doc-mcp"
+  "install": "# git clone --depth 1 https://github.com/Xinyuan-LilyGO/lilygo-doc-mcp\n# See source for mcpServers config block"
 }

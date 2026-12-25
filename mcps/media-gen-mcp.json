@@ -3,5 +3,5 @@
   "description": "MCP server for generating and editing images using OpenAI, and creating videos using OpenAI Sora and Google Veo. Enables fetching media from URLs or disk with smart output placement.",
   "source_repo": "strato-space/media-gen-mcp",
   "source_url": "https://github.com/strato-space/media-gen-mcp",
-  "install": "npx -y media-gen-mcp"
+  "install": "# git clone --depth 1 https://github.com/strato-space/media-gen-mcp\n# See source for mcpServers config block"
 }

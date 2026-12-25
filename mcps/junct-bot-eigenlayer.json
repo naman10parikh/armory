@@ -3,5 +3,5 @@
   "description": "Hosted proxy for EigenLayer restaking protocol APIs with 8 auto-generated tools for restaking data.",
   "source_repo": "junct-bot/eigenlayer-mcp",
   "source_url": "https://github.com/junct-bot/eigenlayer-mcp",
-  "install": "npx -y eigenlayer-mcp"
+  "install": "# git clone --depth 1 https://github.com/junct-bot/eigenlayer-mcp\n# See source for mcpServers config block"
 }

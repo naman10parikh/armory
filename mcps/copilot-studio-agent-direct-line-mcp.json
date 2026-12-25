@@ -3,5 +3,5 @@
   "description": "Enables interaction with Microsoft Copilot Studio Agents through the Direct Line 3.0 API, allowing users to start conversations, send messages, retrieve history, and end conversations directly from their code editor.",
   "source_repo": "swigerb/copilot-studio-agent-direct-line-mcp",
   "source_url": "https://github.com/swigerb/copilot-studio-agent-direct-line-mcp",
-  "install": "npx -y copilot-studio-agent-direct-line-mcp"
+  "install": "# git clone --depth 1 https://github.com/swigerb/copilot-studio-agent-direct-line-mcp\n# See source for mcpServers config block"
 }

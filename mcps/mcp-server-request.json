@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "yaxingson/mcp-server-request",
   "source_url": "https://mcp.so/server/mcp-server-request/yaxingson",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-server-request/yaxingson\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/yaxingson/mcp-server-request\n# See source for mcpServers config block"
 }

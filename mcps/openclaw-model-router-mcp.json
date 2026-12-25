@@ -3,5 +3,5 @@
   "description": "Routes model requests to Sol, Terra, or Luna via OpenClaw Gateway's Codex auth profile, with strict validation and no fallback.",
   "source_repo": "Miraigent/openclaw-model-router-mcp",
   "source_url": "https://github.com/Miraigent/openclaw-model-router-mcp",
-  "install": "npx -y openclaw-model-router-mcp"
+  "install": "# git clone --depth 1 https://github.com/Miraigent/openclaw-model-router-mcp\n# See source for mcpServers config block"
 }

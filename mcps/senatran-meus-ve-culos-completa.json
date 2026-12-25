@@ -3,5 +3,5 @@
   "description": "MCP server for querying official Brazilian vehicle data (SENATRAN), offering a read-only consultation tool via hosted API with prepaid credits.",
   "source_repo": "mcp-dir/senatran_meus_veiculos_comp-mcp",
   "source_url": "https://github.com/mcp-dir/senatran_meus_veiculos_comp-mcp",
-  "install": "npx -y senatran_meus_veiculos_comp-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/senatran_meus_veiculos_comp-mcp\n# See source for mcpServers config block"
 }

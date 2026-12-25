@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "nakashima-takeo/view-control-mcp-server",
   "source_url": "https://mcp.so/server/view-control-mcp-server/nakashima-takeo",
-  "install": "npx -y view-control-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nakashima-takeo/view-control-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to access your Oura Ring health data through OAuth2-authenticated API calls.",
   "source_repo": "meimakes/oura-mcp-server",
   "source_url": "https://github.com/meimakes/oura-mcp-server",
-  "install": "npx -y oura-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/meimakes/oura-mcp-server\n# See source for mcpServers config block"
 }

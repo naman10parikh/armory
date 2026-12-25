@@ -3,7 +3,7 @@ name: nvidia-noca
 type: clis-tools
 source_repo: NVIDIA/NOCA
 source_url: https://github.com/NVIDIA/NOCA
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-noca
 

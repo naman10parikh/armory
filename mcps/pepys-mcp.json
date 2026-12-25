@@ -3,5 +3,5 @@
   "description": "Enables AI agents to transcribe audio and video with speaker labels, timestamps, and captions via Pepys API.",
   "source_repo": "ankurmans/pepys-mcp",
   "source_url": "https://github.com/ankurmans/pepys-mcp",
-  "install": "npx -y pepys-mcp"
+  "install": "# git clone --depth 1 https://github.com/ankurmans/pepys-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Run DAST scans, onboard scan targets, configure authentication, and triage Dynamic Application Security Testing findings through natural language using the official Snyk MCP server.",
   "source_repo": "snyk/saw-mcp",
   "source_url": "https://github.com/snyk/saw-mcp",
-  "install": "npx -y saw-mcp"
+  "install": "# git clone --depth 1 https://github.com/snyk/saw-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Jenkins HOT/QAT deployment assistant MCP server that enables agents to locate jobs, check branches, perform safe deployments with overwrite protection, and rollback deployments via natural language.",
   "source_repo": "sun-jingtao/dramabox-jenkins-mcp",
   "source_url": "https://github.com/sun-jingtao/dramabox-jenkins-mcp",
-  "install": "npx -y dramabox-jenkins-mcp"
+  "install": "# git clone --depth 1 https://github.com/sun-jingtao/dramabox-jenkins-mcp\n# See source for mcpServers config block"
 }

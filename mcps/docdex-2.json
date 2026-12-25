@@ -3,5 +3,5 @@
   "description": "An MCP server that turns a directory of markdown documentation into searchable, citable tools for AI assistants, enabling them to find, read, and reference specific sections with auditable citations.",
   "source_repo": "tgautam2/docdex-mcp",
   "source_url": "https://github.com/tgautam2/docdex-mcp",
-  "install": "npx -y docdex-mcp"
+  "install": "# git clone --depth 1 https://github.com/tgautam2/docdex-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Lets AI agents search and buy travel eSIMs from ALT eSIM for 200+ destinations, with Stripe payment links and email delivery of QR codes.",
   "source_repo": "Stoneip/esim-mcp-server",
   "source_url": "https://github.com/Stoneip/esim-mcp-server",
-  "install": "npx -y esim-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Stoneip/esim-mcp-server\n# See source for mcpServers config block"
 }

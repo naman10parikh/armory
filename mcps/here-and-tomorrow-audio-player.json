@@ -3,5 +3,5 @@
   "description": "Enables audio playback control on your computer through a secure, directory-isolated interface that can play MP3, WAV, and OGG files from a designated folder.",
   "source_repo": "here-and-tomorrow-llc/audio-player-mcp",
   "source_url": "https://github.com/here-and-tomorrow-llc/audio-player-mcp",
-  "install": "npx -y audio-player-mcp"
+  "install": "# git clone --depth 1 https://github.com/here-and-tomorrow-llc/audio-player-mcp\n# See source for mcpServers config block"
 }

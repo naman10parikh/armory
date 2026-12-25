@@ -3,5 +3,5 @@
   "description": "Integrates with Malt.fr freelance platform via browser automation to expose profile data, statistics, and mission information.",
   "source_repo": "leombm/malt-mcp",
   "source_url": "https://github.com/leombm/malt-mcp",
-  "install": "npx -y malt-mcp"
+  "install": "# git clone --depth 1 https://github.com/leombm/malt-mcp\n# See source for mcpServers config block"
 }

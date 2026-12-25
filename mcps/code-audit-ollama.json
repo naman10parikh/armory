@@ -3,5 +3,5 @@
   "description": "Provides local code auditing using Ollama models to analyze security vulnerabilities, performance bottlenecks, quality issues, architectural problems, testing gaps, and documentation deficiencies across multiple programming languages with configurable analysis depth and severity classification.",
   "source_repo": "moikas-code/code-audit-mcp",
   "source_url": "https://github.com/moikas-code/code-audit-mcp",
-  "install": "npx -y code-audit-mcp"
+  "install": "# git clone --depth 1 https://github.com/moikas-code/code-audit-mcp\n# See source for mcpServers config block"
 }

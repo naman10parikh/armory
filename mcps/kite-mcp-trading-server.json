@@ -3,5 +3,5 @@
   "description": "An MCP server for Zerodha Kite Connect that enables AI agents to execute trades, manage portfolios, fetch market data, and perform technical and fundamental analysis.",
   "source_repo": "BrextherFx/kite-mcp-server",
   "source_url": "https://github.com/BrextherFx/kite-mcp-server",
-  "install": "npx -y kite-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/BrextherFx/kite-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A high-precision damage calculator for Pokemon Scarlet and Violet, supporting 16-step random rolls, type effectiveness, terastal, and weather effects. Enables users to calculate damage, compare moves, search Pokemon/moves/items, and analyze KO probabilities.",
   "source_repo": "fufufukakaka/pokemon_sv_damage_calc_mcp",
   "source_url": "https://github.com/fufufukakaka/pokemon_sv_damage_calc_mcp",
-  "install": "npx -y pokemon_sv_damage_calc_mcp"
+  "install": "# git clone --depth 1 https://github.com/fufufukakaka/pokemon_sv_damage_calc_mcp\n# See source for mcpServers config block"
 }

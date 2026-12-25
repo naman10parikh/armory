@@ -3,5 +3,5 @@
   "description": "Web content fetching, summarizing, comparing, and extracting information",
   "source_repo": "kylinmountain/web-fetch-mcp",
   "source_url": "https://github.com/kylinmountain/web-fetch-mcp",
-  "install": "npx -y web-fetch-mcp"
+  "install": "# git clone --depth 1 https://github.com/kylinmountain/web-fetch-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "apimatic/apimatic-validator-mcp",
   "source_url": "https://mcp.so/server/apimatic-validator-mcp/apimatic",
-  "install": "npx -y apimatic-validator-mcp"
+  "install": "# git clone --depth 1 https://github.com/apimatic/apimatic-validator-mcp\n# See source for mcpServers config block"
 }

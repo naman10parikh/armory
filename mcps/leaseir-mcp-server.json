@@ -3,5 +3,5 @@
   "description": "Enables natural language access to Leaseir operational data from Airtable, Jira, and MongoDB. Supports querying orders, equipment, service incidents, and real-time telemetry.",
   "source_repo": "iortizfigueroa/leaseir-mcp",
   "source_url": "https://github.com/iortizfigueroa/leaseir-mcp",
-  "install": "npx -y leaseir-mcp"
+  "install": "# git clone --depth 1 https://github.com/iortizfigueroa/leaseir-mcp\n# See source for mcpServers config block"
 }

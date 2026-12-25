@@ -3,5 +3,5 @@
   "description": "Connects ParaView to LLM assistants via the Model Context Protocol, enabling direct Python code execution and pipeline control within the ParaView GUI.",
   "source_repo": "failed33/paraview-mcp",
   "source_url": "https://github.com/failed33/paraview-mcp",
-  "install": "npx -y paraview-mcp"
+  "install": "# git clone --depth 1 https://github.com/failed33/paraview-mcp\n# See source for mcpServers config block"
 }

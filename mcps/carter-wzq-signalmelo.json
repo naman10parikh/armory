@@ -3,5 +3,5 @@
   "description": "Analyze Reddit community sentiment and track competitor mentions in real time.",
   "source_repo": "carter-wzq/signalmelo-mcp",
   "source_url": "https://github.com/carter-wzq/signalmelo-mcp",
-  "install": "npx -y signalmelo-mcp"
+  "install": "# git clone --depth 1 https://github.com/carter-wzq/signalmelo-mcp\n# See source for mcpServers config block"
 }

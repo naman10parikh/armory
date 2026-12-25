@@ -3,5 +3,5 @@
   "description": "Enables intelligent organization and retrieval of Baidu Netdisk files through semantic scanning, event clustering, and structured queries. Adds safety with protected moves, undo history, and customizable profiles, building on the official Baidu Netdisk MCP data layer.",
   "source_repo": "andykair55-byte/baidunetdisk-MCP",
   "source_url": "https://github.com/andykair55-byte/baidunetdisk-MCP",
-  "install": "npx -y baidunetdisk-MCP"
+  "install": "# git clone --depth 1 https://github.com/andykair55-byte/baidunetdisk-MCP\n# See source for mcpServers config block"
 }

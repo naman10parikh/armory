@@ -3,5 +3,5 @@
   "description": "Enables Claude Desktop and other MCP clients to manage Todoist tasks, projects, and labels through natural language.",
   "source_repo": "amattas/todoist-mcp",
   "source_url": "https://github.com/amattas/todoist-mcp",
-  "install": "npx -y todoist-mcp"
+  "install": "# git clone --depth 1 https://github.com/amattas/todoist-mcp\n# See source for mcpServers config block"
 }

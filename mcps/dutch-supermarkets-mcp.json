@@ -3,5 +3,5 @@
   "description": "MCP server for Dutch supermarkets and drugstores, enabling product search, price comparison, promotions, shopping lists, meal planning, price alerts, and budget tracking via natural language.",
   "source_repo": "thijserven/dutch-supermarkets-mcp",
   "source_url": "https://github.com/thijserven/dutch-supermarkets-mcp",
-  "install": "npx -y dutch-supermarkets-mcp"
+  "install": "# git clone --depth 1 https://github.com/thijserven/dutch-supermarkets-mcp\n# See source for mcpServers config block"
 }

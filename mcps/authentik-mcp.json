@@ -3,5 +3,5 @@
   "description": "MCP server for Authentik identity provider enabling management of users, groups, apps, tokens, flows, and policy bindings through natural language.",
   "source_repo": "nikitatsym/authentik-mcp",
   "source_url": "https://github.com/nikitatsym/authentik-mcp",
-  "install": "npx -y authentik-mcp"
+  "install": "# git clone --depth 1 https://github.com/nikitatsym/authentik-mcp\n# See source for mcpServers config block"
 }

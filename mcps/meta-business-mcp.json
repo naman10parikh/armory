@@ -3,5 +3,5 @@
   "description": "A safe, self-hosted gateway for inspecting Meta Business assets and creating reviewable proposals without exposing broad Graph API access.",
   "source_repo": "guangyusong/meta-business-mcp",
   "source_url": "https://github.com/guangyusong/meta-business-mcp",
-  "install": "npx -y meta-business-mcp"
+  "install": "# git clone --depth 1 https://github.com/guangyusong/meta-business-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Analyzes Playwright test results to provide structured QA insights, including test metrics, failure analysis, bug report drafts, and release-quality recommendations.",
   "source_repo": "sadi-qa/ai-qa-agent-mcp",
   "source_url": "https://github.com/sadi-qa/ai-qa-agent-mcp",
-  "install": "npx -y ai-qa-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/sadi-qa/ai-qa-agent-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that turns Project PLATEAU's 3D city data into scene-editing and glTF export tools for creative LLM agents.",
   "source_repo": "pixelx-jp/plateau-creative-mcp",
   "source_url": "https://github.com/pixelx-jp/plateau-creative-mcp",
-  "install": "npx -y plateau-creative-mcp"
+  "install": "# git clone --depth 1 https://github.com/pixelx-jp/plateau-creative-mcp\n# See source for mcpServers config block"
 }

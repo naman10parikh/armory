@@ -3,5 +3,5 @@
   "description": "Provides MCP tools to query the Tenable Identity Exposure (TIE) API for security profiles, deviances, attacks, and activity timelines, with enforced read-only mode to protect credentials.",
   "source_repo": "ukkugh/tenable-identity-exposure-mcp",
   "source_url": "https://github.com/ukkugh/tenable-identity-exposure-mcp",
-  "install": "npx -y tenable-identity-exposure-mcp"
+  "install": "# git clone --depth 1 https://github.com/ukkugh/tenable-identity-exposure-mcp\n# See source for mcpServers config block"
 }

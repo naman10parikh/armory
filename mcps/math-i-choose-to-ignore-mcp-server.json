@@ -3,5 +3,5 @@
   "description": "AI-powered expense tracking MCP server that connects LLM clients to PostgreSQL for natural language expense management.",
   "source_repo": "Sanchit1403/Math-I-Choose-to-Ignore-MCP-Server",
   "source_url": "https://github.com/Sanchit1403/Math-I-Choose-to-Ignore-MCP-Server",
-  "install": "npx -y Math-I-Choose-to-Ignore-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Sanchit1403/Math-I-Choose-to-Ignore-MCP-Server\n# See source for mcpServers config block"
 }

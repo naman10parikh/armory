@@ -3,5 +3,5 @@
   "description": "An MCP server enabling LLMs to interact with the NodeSeek forum, supporting account status retrieval, daily check-in, post browsing, reading, replying, and posting.",
   "source_repo": "chillpoints/nodeseek-mcp",
   "source_url": "https://github.com/chillpoints/nodeseek-mcp",
-  "install": "npx -y nodeseek-mcp"
+  "install": "# git clone --depth 1 https://github.com/chillpoints/nodeseek-mcp\n# See source for mcpServers config block"
 }

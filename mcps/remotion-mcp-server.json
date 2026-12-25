@@ -3,5 +3,5 @@
   "description": "Enables AI agents to analyze audio beats, synthesize voices with Google Gemini TTS, and programmatically construct and render professional videos using Remotion and React.",
   "source_repo": "ivalenzuela/remotion-mcp-server",
   "source_url": "https://github.com/ivalenzuela/remotion-mcp-server",
-  "install": "npx -y remotion-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ivalenzuela/remotion-mcp-server\n# See source for mcpServers config block"
 }

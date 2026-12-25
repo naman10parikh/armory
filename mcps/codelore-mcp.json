@@ -3,5 +3,5 @@
   "description": "Turn any code repository into a searchable Obsidian vault — then let Claude Code navigate it as a set of MCP tools.",
   "source_repo": "Ayush-Sadekar/codelore-mcp",
   "source_url": "https://github.com/Ayush-Sadekar/codelore-mcp",
-  "install": "npx -y codelore-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ayush-Sadekar/codelore-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Open-source MCP server for AI image and video creation, enabling prompt library search, prompt enhancement, and media generation from Claude Code, Cursor, and other MCP hosts.",
   "source_repo": "gptimage2prompts/lemgen-ai-design-mcp",
   "source_url": "https://github.com/gptimage2prompts/lemgen-ai-design-mcp",
-  "install": "npx -y lemgen-ai-design-mcp"
+  "install": "# git clone --depth 1 https://github.com/gptimage2prompts/lemgen-ai-design-mcp\n# See source for mcpServers config block"
 }

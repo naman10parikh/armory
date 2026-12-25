@@ -3,5 +3,5 @@
   "description": "Transforms ESP32 CYD boards into remotely controllable IoT devices with display control, touch input, GPIO manipulation, sensor readings, file management, and audio playback through WebSocket communication.",
   "source_repo": "ofryl/esp-cyd-mcp",
   "source_url": "https://github.com/ofryl/esp-cyd-mcp",
-  "install": "npx -y esp-cyd-mcp"
+  "install": "# git clone --depth 1 https://github.com/ofryl/esp-cyd-mcp\n# See source for mcpServers config block"
 }

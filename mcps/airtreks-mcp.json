@@ -3,5 +3,5 @@
   "description": "Around the World and Complex Must-Stop Airfare and routing MCP",
   "source_repo": "SEKeener/airtreks-mcp",
   "source_url": "https://github.com/SEKeener/airtreks-mcp",
-  "install": "npx -y airtreks-mcp"
+  "install": "# git clone --depth 1 https://github.com/SEKeener/airtreks-mcp\n# See source for mcpServers config block"
 }

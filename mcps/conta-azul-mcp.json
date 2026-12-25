@@ -3,5 +3,5 @@
   "description": "MCP server to connect Conta Azul ERP to AI agents, enabling natural language management of clients, products, sales, contracts, finances, and NF-e via OAuth.",
   "source_repo": "douglac/contaazul-mcp",
   "source_url": "https://github.com/douglac/contaazul-mcp",
-  "install": "npx -y contaazul-mcp"
+  "install": "# git clone --depth 1 https://github.com/douglac/contaazul-mcp\n# See source for mcpServers config block"
 }

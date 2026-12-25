@@ -3,5 +3,5 @@
   "description": "Tools for finding and formatting academic citations and bibliographic references.",
   "source_repo": "csoai-org/citation-finder-ai-mcp",
   "source_url": "https://github.com/csoai-org/citation-finder-ai-mcp",
-  "install": "npx -y citation-finder-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/citation-finder-ai-mcp\n# See source for mcpServers config block"
 }

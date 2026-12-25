@@ -35,14 +35,14 @@ lookup() { # print the value of $1 from the first source file that defines it (n
 }
 
 echo "Pushing env vars into the linked Vercel project ($(vercel project ls 2>/dev/null | grep -m1 -oE 'armory[^ ]*' || echo armory)) — production."
-ok=0; missing=()
+ok=0; failed=0; missing=()
 for n in "${NAMES[@]}"; do
   if v=$(lookup "$n"); then
-    vercel env rm "$n" production --yes >/dev/null 2>&1 || true
-    if printf '%s' "$v" | vercel env add "$n" production >/dev/null 2>&1; then
+    # --force overwrites in one step: removing the old value first lost it whenever the add then failed.
+    if printf '%s' "$v" | vercel env add "$n" production --force >/dev/null 2>&1; then
       echo "  ✓ $n"; ok=$((ok+1))
     else
-      echo "  ✗ $n (vercel env add failed — are you logged in? try: vercel login)"
+      echo "  ✗ $n (vercel env add failed — are you logged in? try: vercel login)"; failed=$((failed+1))
     fi
   else
     missing+=("$n")
@@ -50,3 +50,4 @@ for n in "${NAMES[@]}"; do
 done
 [ ${#missing[@]} -gt 0 ] && echo "  – not found on disk, skipped: ${missing[*]}"
 echo "Done: $ok pushed. Redeploy picks them up (Claude will trigger the next deploy)."
+[ "$failed" -eq 0 ] || exit 1

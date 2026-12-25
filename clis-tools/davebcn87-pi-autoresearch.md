@@ -3,7 +3,7 @@ name: davebcn87-pi-autoresearch
 type: clis-tools
 source_repo: davebcn87/pi-autoresearch
 source_url: https://github.com/davebcn87/pi-autoresearch
-license: unknown
+license: MIT
 ---
 # davebcn87-pi-autoresearch
 

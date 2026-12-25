@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search and monitor Dutch and Belgian classifieds (Marktplaats and 2dehands) for listings, seller profiles, and categories.",
   "source_repo": "jasp-nerd/marktplaats-mcp",
   "source_url": "https://github.com/jasp-nerd/marktplaats-mcp",
-  "install": "npx -y marktplaats-mcp"
+  "install": "# git clone --depth 1 https://github.com/jasp-nerd/marktplaats-mcp\n# See source for mcpServers config block"
 }

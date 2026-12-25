@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to query bloxberg blockchain state, explore transactions and contracts via Blockscout, and verify Research Object Certificates anchored on-chain.",
   "source_repo": "adi-ghag/bloxberg-mcp",
   "source_url": "https://github.com/adi-ghag/bloxberg-mcp",
-  "install": "npx -y bloxberg-mcp"
+  "install": "# git clone --depth 1 https://github.com/adi-ghag/bloxberg-mcp\n# See source for mcpServers config block"
 }

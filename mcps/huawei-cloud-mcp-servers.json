@@ -3,5 +3,5 @@
   "description": "Provides MCP servers for managing Huawei Cloud ECS, CodeArts Pipeline, and CTS audit logs with unified JWT authentication and role-based access control.",
   "source_repo": "lexcodee/huaweicloud-mcp-server",
   "source_url": "https://github.com/lexcodee/huaweicloud-mcp-server",
-  "install": "npx -y huaweicloud-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/lexcodee/huaweicloud-mcp-server\n# See source for mcpServers config block"
 }

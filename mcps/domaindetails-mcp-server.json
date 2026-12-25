@@ -3,5 +3,5 @@
   "description": "Provides comprehensive domain research tools including RDAP, WHOIS, and DNS lookup capabilities, with automatic fallback and support for 50+ TLDs.",
   "source_repo": "simplebytes-com/domaindetails-mcp",
   "source_url": "https://github.com/simplebytes-com/domaindetails-mcp",
-  "install": "npx -y domaindetails-mcp"
+  "install": "# git clone --depth 1 https://github.com/simplebytes-com/domaindetails-mcp\n# See source for mcpServers config block"
 }

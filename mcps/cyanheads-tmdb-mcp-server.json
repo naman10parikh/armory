@@ -3,5 +3,5 @@
   "description": "Enables searching and retrieving detailed information about movies, TV shows, and people from The Movie Database (TMDB), including streaming availability, via the Model Context Protocol.",
   "source_repo": "cyanheads/tmdb-mcp-server",
   "source_url": "https://github.com/cyanheads/tmdb-mcp-server",
-  "install": "npx -y tmdb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/tmdb-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Vedic astrology MCP server that computes birth charts, dashas, transits, and ashtakavarga using Swiss ephemerides, enabling Claude to provide astrological interpretations.",
   "source_repo": "Aikanysh7/jyotish-mcp",
   "source_url": "https://github.com/Aikanysh7/jyotish-mcp",
-  "install": "npx -y jyotish-mcp"
+  "install": "# git clone --depth 1 https://github.com/Aikanysh7/jyotish-mcp\n# See source for mcpServers config block"
 }

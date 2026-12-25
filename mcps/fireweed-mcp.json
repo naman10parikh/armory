@@ -3,5 +3,5 @@
   "description": "An agent memory server that admits only evidence-backed claims, provides tamper-evident recall and verification, and issues signed certificates for erasure, enabling trustworthy and auditable agent memory.",
   "source_repo": "Starksood/fireweed-mcp",
   "source_url": "https://github.com/Starksood/fireweed-mcp",
-  "install": "npx -y fireweed-mcp"
+  "install": "# git clone --depth 1 https://github.com/Starksood/fireweed-mcp\n# See source for mcpServers config block"
 }

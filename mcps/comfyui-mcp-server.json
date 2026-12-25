@@ -3,5 +3,5 @@
   "description": "Generate and refine AI images/audio/video through natural conversation.",
   "source_repo": "joenorton/comfyui-mcp-server",
   "source_url": "https://github.com/joenorton/comfyui-mcp-server",
-  "install": "npx -y comfyui-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/joenorton/comfyui-mcp-server\n# See source for mcpServers config block"
 }

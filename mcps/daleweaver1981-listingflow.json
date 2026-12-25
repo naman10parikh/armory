@@ -3,5 +3,5 @@
   "description": "50 AI prompts for real estate listing agents covering CMA, MLS, and buyer presentations.",
   "source_repo": "daleweaver1981/listingflow-mcp",
   "source_url": "https://github.com/daleweaver1981/listingflow-mcp",
-  "install": "npx -y listingflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/daleweaver1981/listingflow-mcp\n# See source for mcpServers config block"
 }

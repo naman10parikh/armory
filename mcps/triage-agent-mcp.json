@@ -3,5 +3,5 @@
   "description": "MCP server that guides an AI agent through stack trace triage, from raw error to the commit and PR that introduced it.",
   "source_repo": "rahulnayanegali/triage-agent-mcp",
   "source_url": "https://github.com/rahulnayanegali/triage-agent-mcp",
-  "install": "npx -y triage-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/rahulnayanegali/triage-agent-mcp\n# See source for mcpServers config block"
 }

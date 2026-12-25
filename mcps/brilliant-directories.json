@@ -3,5 +3,5 @@
   "description": "Manage members, posts, leads, reviews, and pages on Brilliant Directories membership sites.",
   "source_repo": "brilliantdirectories/brilliant-directories-mcp",
   "source_url": "https://github.com/brilliantdirectories/brilliant-directories-mcp",
-  "install": "npx -y brilliant-directories-mcp"
+  "install": "# git clone --depth 1 https://github.com/brilliantdirectories/brilliant-directories-mcp\n# See source for mcpServers config block"
 }

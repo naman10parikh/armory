@@ -3,5 +3,5 @@
   "description": "Provides AI agents with Roku BrightScript debugging tools, including log reading, scene graph inspection, breakpoint management, variable inspection, and execution control.",
   "source_repo": "dominick253/roku-debug-mcp",
   "source_url": "https://github.com/dominick253/roku-debug-mcp",
-  "install": "npx -y roku-debug-mcp"
+  "install": "# git clone --depth 1 https://github.com/dominick253/roku-debug-mcp\n# See source for mcpServers config block"
 }

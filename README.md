@@ -29,7 +29,7 @@ _Armory is part of an agent-native play for agent-native systems that can eventu
 
 ![components](https://img.shields.io/badge/components-60%2C000%2B-e0a458) ![categories](https://img.shields.io/badge/categories-12-e0a458)
 
-**Last updated:** 2026-12-25T07:38:38.769Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-25T09:56:11.533Z (UTC), when `catalog.json` was last generated.
 
 </div>
 
@@ -258,7 +258,7 @@ Every project in this fleet is graded on the same 11 harness components and on s
 | Tools/CLIs | ✅ | cli/package.json:7 |
 | Hooks | ✅ | .claude/settings.json:4 |
 | Sub-agents | ✅ | .claude/agents/armory-curator.md:1 |
-| MCPs | ✅ | armory-mcp/src/index.ts:45 |
+| MCPs | ✅ | armory-mcp/src/index.ts:44 |
 | Dispatch | ✅ | .github/workflows/autolab.yml:17 |
 | Evals | ✅ | .github/workflows/ci.yml:29 |
 | Observability | ✅ | cli/src/runlog.ts:1 |

@@ -3,5 +3,5 @@
   "description": "MCP server to interact with the QMetry for Jira API, enabling management of test cases, test cycles, test plans, and more through well-defined tools.",
   "source_repo": "albertor03/jira-qmetry-mcp",
   "source_url": "https://github.com/albertor03/jira-qmetry-mcp",
-  "install": "npx -y jira-qmetry-mcp"
+  "install": "# git clone --depth 1 https://github.com/albertor03/jira-qmetry-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Japanese LLM security — prompt injection detection and PII masking for Japanese text.",
   "source_repo": "nexus-api-lab/nexus-mcp",
   "source_url": "https://github.com/nexus-api-lab/nexus-mcp",
-  "install": "npx -y nexus-mcp"
+  "install": "# git clone --depth 1 https://github.com/nexus-api-lab/nexus-mcp\n# See source for mcpServers config block"
 }

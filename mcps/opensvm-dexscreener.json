@@ -3,5 +3,5 @@
   "description": "Integrates with decentralized exchanges across multiple blockchains to provide real-time crypto market data, focusing on Solana memecoin markets.",
   "source_repo": "opensvm/dexscreener-mcp-server",
   "source_url": "https://github.com/opensvm/dexscreener-mcp-server",
-  "install": "npx -y dexscreener-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/opensvm/dexscreener-mcp-server\n# See source for mcpServers config block"
 }

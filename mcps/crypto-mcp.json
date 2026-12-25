@@ -3,5 +3,5 @@
   "description": "Provides cryptocurrency market data (prices, symbols) and a gated demo trading flow via MCP tools, with safety defaults like dry-run and confirmation gates.",
   "source_repo": "DressPD/crypto_mcp",
   "source_url": "https://github.com/DressPD/crypto_mcp",
-  "install": "npx -y crypto_mcp"
+  "install": "# git clone --depth 1 https://github.com/DressPD/crypto_mcp\n# See source for mcpServers config block"
 }

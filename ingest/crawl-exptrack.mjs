@@ -44,7 +44,7 @@
 // Run:
 //   node ingest/crawl-exptrack.mjs           # dry-run
 //   node ingest/crawl-exptrack.mjs --apply   # write to incoming/exptrack/
-import { mkdirSync, writeFileSync, existsSync, rmSync } from "node:fs";
+import { mkdirSync, writeFileSync, existsSync, rmSync, realpathSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 import { toMarkdown, slugify } from "./crawl.mjs";
@@ -280,7 +280,8 @@ function exptrackAdapter() {
           eval_score: null,
           verified_at: VERIFIED_AT,
           related: [],
-          tags: ["experiment-tracking", "mlops", "model-registry", "training-observability", ...(item.tags || [])],
+          // A record may repeat a base tag; enrichRelated counts every copy, so each tag is written once.
+          tags: [...new Set(["experiment-tracking", "mlops", "model-registry", "training-observability", ...(item.tags || [])])],
         },
         body:
           `## What it is\n${desc}\n\n` +
@@ -336,4 +337,4 @@ async function main(argv) {
   }
 }
 
-if (import.meta.url === `file://${process.argv[1]}`) main(process.argv);
+if (process.argv[1] && fileURLToPath(import.meta.url) === realpathSync(process.argv[1])) main(process.argv);

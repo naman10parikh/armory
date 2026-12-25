@@ -3,5 +3,5 @@
   "description": "Zcash shielded operations for AI agents — memo decoding, attestation, and proof verification.",
   "source_repo": "frontier-compute/zcash-mcp",
   "source_url": "https://github.com/frontier-compute/zcash-mcp",
-  "install": "npx -y zcash-mcp"
+  "install": "# git clone --depth 1 https://github.com/frontier-compute/zcash-mcp\n# See source for mcpServers config block"
 }

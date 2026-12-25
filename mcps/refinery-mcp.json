@@ -3,5 +3,5 @@
   "description": "Cleans HTML from URLs or raw HTML into LLM-ready text, reducing token burn for AI agents.",
   "source_repo": "LareLabs/refinery-mcp",
   "source_url": "https://github.com/LareLabs/refinery-mcp",
-  "install": "npx -y refinery-mcp"
+  "install": "# git clone --depth 1 https://github.com/LareLabs/refinery-mcp\n# See source for mcpServers config block"
 }

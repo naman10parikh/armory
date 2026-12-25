@@ -3,5 +3,5 @@
   "description": "High-performance MCP server giving AI agents advanced filesystem and automation capabilities on Windows, with 26 tools across file I/O, search, Git, process management, and more.",
   "source_repo": "AesirKode/enhanced-filesystem-mcp",
   "source_url": "https://github.com/AesirKode/enhanced-filesystem-mcp",
-  "install": "npx -y enhanced-filesystem-mcp"
+  "install": "# git clone --depth 1 https://github.com/AesirKode/enhanced-filesystem-mcp\n# See source for mcpServers config block"
 }

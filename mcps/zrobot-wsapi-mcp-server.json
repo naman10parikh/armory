@@ -3,5 +3,5 @@
   "description": "MCP server for IBM Z Hardware Management Console Web Services API integration with Bob AI, enabling management of HMC systems and partitions through natural language.",
   "source_repo": "thirrukumar/zrobot-wsapi-mcp",
   "source_url": "https://github.com/thirrukumar/zrobot-wsapi-mcp",
-  "install": "npx -y zrobot-wsapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/thirrukumar/zrobot-wsapi-mcp\n# See source for mcpServers config block"
 }

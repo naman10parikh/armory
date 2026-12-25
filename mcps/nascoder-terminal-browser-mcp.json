@@ -3,5 +3,5 @@
   "description": "Ultimate Standalone Terminal Browser & Web Scraper - Browse any website, extract content & links directly in your terminal.",
   "source_repo": "freelancernasimofficial/nascoder-terminal-browser-mcp",
   "source_url": "https://github.com/freelancernasimofficial/nascoder-terminal-browser-mcp",
-  "install": "npx -y nascoder-terminal-browser-mcp"
+  "install": "# git clone --depth 1 https://github.com/freelancernasimofficial/nascoder-terminal-browser-mcp\n# See source for mcpServers config block"
 }

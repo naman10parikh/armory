@@ -3,5 +3,5 @@
   "description": "A remote MCP server for traceable research across JW.org and the Watchtower Online Library, providing tools for searching, retrieving articles, footnotes, cross-references, and daily texts with optional AI-powered synthesis.",
   "source_repo": "prreobby/jw-research-mcp",
   "source_url": "https://github.com/prreobby/jw-research-mcp",
-  "install": "npx -y jw-research-mcp"
+  "install": "# git clone --depth 1 https://github.com/prreobby/jw-research-mcp\n# See source for mcpServers config block"
 }

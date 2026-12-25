@@ -3,5 +3,5 @@
   "description": "MCP server that provides condensed and normalized data from OpenCTI to LLMs, enabling lookup of observables, adversaries, and reports with enriched context.",
   "source_repo": "ckane/pycti-mcp",
   "source_url": "https://github.com/ckane/pycti-mcp",
-  "install": "npx -y pycti-mcp"
+  "install": "# git clone --depth 1 https://github.com/ckane/pycti-mcp\n# See source for mcpServers config block"
 }

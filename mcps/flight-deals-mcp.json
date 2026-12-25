@@ -3,5 +3,5 @@
   "description": "Enables AI clients to search for domestic low-cost flight routes in China and verify flight options before purchase.",
   "source_repo": "Relyonyou/flight-deals-mcp",
   "source_url": "https://github.com/Relyonyou/flight-deals-mcp",
-  "install": "npx -y flight-deals-mcp"
+  "install": "# git clone --depth 1 https://github.com/Relyonyou/flight-deals-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI access to QuickBooks Online for managing customers, invoices, expenses, payments, and financial reports.",
   "source_repo": "wyre-technology/qbo-mcp",
   "source_url": "https://github.com/wyre-technology/qbo-mcp",
-  "install": "npx -y qbo-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/qbo-mcp\n# See source for mcpServers config block"
 }

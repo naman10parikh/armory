@@ -3,5 +3,5 @@
   "description": "Enables managing a GitBranch stock token portfolio, including buying, selling, swapping tokens, and checking balances.",
   "source_repo": "gitbranchorg/gitbranch-mcp",
   "source_url": "https://github.com/gitbranchorg/gitbranch-mcp",
-  "install": "npx -y gitbranch-mcp"
+  "install": "# git clone --depth 1 https://github.com/gitbranchorg/gitbranch-mcp\n# See source for mcpServers config block"
 }

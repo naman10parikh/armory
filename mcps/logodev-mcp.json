@@ -3,5 +3,5 @@
   "description": "Enables looking up company logos and brand data via the logo.dev API.",
   "source_repo": "pvliesdonk/logodev-mcp",
   "source_url": "https://github.com/pvliesdonk/logodev-mcp",
-  "install": "npx -y logodev-mcp"
+  "install": "# git clone --depth 1 https://github.com/pvliesdonk/logodev-mcp\n# See source for mcpServers config block"
 }

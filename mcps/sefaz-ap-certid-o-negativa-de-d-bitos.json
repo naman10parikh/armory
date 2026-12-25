@@ -3,5 +3,5 @@
   "description": "Consulta certidões negativas de débitos da SEFAZ AP em fonte oficial, com uma ferramenta somente leitura para agentes de IA via MCP.",
   "source_repo": "mcp-dir/sefaz_ap_certidao_debitos-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_ap_certidao_debitos-mcp",
-  "install": "npx -y sefaz_ap_certidao_debitos-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_ap_certidao_debitos-mcp\n# See source for mcpServers config block"
 }

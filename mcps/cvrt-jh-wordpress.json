@@ -3,5 +3,5 @@
   "description": "Integrates with the WordPress REST API to provide token-optimized site management including posts, pages, media, users, comments, taxonomies, plugins, themes, and settings through streamlined responses designed for efficient AI interactions.",
   "source_repo": "cvrt-jh/wordpress-mcp",
   "source_url": "https://github.com/cvrt-jh/wordpress-mcp",
-  "install": "npx -y wordpress-mcp"
+  "install": "# git clone --depth 1 https://github.com/cvrt-jh/wordpress-mcp\n# See source for mcpServers config block"
 }

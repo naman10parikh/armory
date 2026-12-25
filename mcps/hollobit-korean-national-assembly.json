@@ -3,5 +3,5 @@
   "description": "Queries the Korean National Assembly's open data API for legislative and parliamentary information.",
   "source_repo": "hollobit/assembly-api-mcp",
   "source_url": "https://github.com/hollobit/assembly-api-mcp",
-  "install": "npx -y assembly-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/hollobit/assembly-api-mcp\n# See source for mcpServers config block"
 }

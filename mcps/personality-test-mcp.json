@@ -3,5 +3,5 @@
   "description": "Enables AI models to administer personality tests, score responses, and provide personality type assessments, with optional integration with Ollama for personalized AI interactions.",
   "source_repo": "devshark/personality-test-mcp",
   "source_url": "https://github.com/devshark/personality-test-mcp",
-  "install": "npx -y personality-test-mcp"
+  "install": "# git clone --depth 1 https://github.com/devshark/personality-test-mcp\n# See source for mcpServers config block"
 }

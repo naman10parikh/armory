@@ -3,5 +3,5 @@
   "description": "Enables Claude Code agents to generate images via the Runware API with full parameter control, exact USD cost reporting, local image saving, and a live gallery.",
   "source_repo": "Oriolshhh/runware-image-mcp",
   "source_url": "https://github.com/Oriolshhh/runware-image-mcp",
-  "install": "npx -y runware-image-mcp"
+  "install": "# git clone --depth 1 https://github.com/Oriolshhh/runware-image-mcp\n# See source for mcpServers config block"
 }

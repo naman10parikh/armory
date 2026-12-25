@@ -3,5 +3,5 @@
   "description": "UN FAOSTAT global food & agriculture statistics over a local SQLite mirror, via MCP.",
   "source_repo": "",
   "source_url": "https://faostat.caseyjhand.com/mcp",
-  "install": "# git clone --depth 1 https://faostat.caseyjhand.com/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://faostat.caseyjhand.com/mcp"
 }

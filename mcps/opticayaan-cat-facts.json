@@ -3,5 +3,5 @@
   "description": "Connects to the Layer API service to provide cat facts through a stdio transport server built with the MCP SDK.",
   "source_repo": "opticayaan/cat-facts-mcp",
   "source_url": "https://github.com/opticayaan/cat-facts-mcp",
-  "install": "npx -y cat-facts-mcp"
+  "install": "# git clone --depth 1 https://github.com/opticayaan/cat-facts-mcp\n# See source for mcpServers config block"
 }

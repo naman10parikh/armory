@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with access to commercial real estate deal intelligence for the Northeast US market.",
   "source_repo": "creintel/ndi-mcp-server",
   "source_url": "https://github.com/creintel/ndi-mcp-server",
-  "install": "npx -y ndi-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/creintel/ndi-mcp-server\n# See source for mcpServers config block"
 }

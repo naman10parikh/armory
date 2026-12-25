@@ -3,5 +3,5 @@
   "description": "Query books, book series, and user information from Hardcover.app",
   "source_repo": "alexsowt/hardcover-mcp",
   "source_url": "https://github.com/alexsowt/hardcover-mcp",
-  "install": "npx -y hardcover-mcp"
+  "install": "# git clone --depth 1 https://github.com/alexsowt/hardcover-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables GitHub API integration via MCP, allowing search, repository details, file contents, and issue management.",
   "source_repo": "mdabdullahfaruque/github-mcp-server",
   "source_url": "https://github.com/mdabdullahfaruque/github-mcp-server",
-  "install": "npx -y github-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mdabdullahfaruque/github-mcp-server\n# See source for mcpServers config block"
 }

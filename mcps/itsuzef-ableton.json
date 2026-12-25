@@ -3,5 +3,5 @@
   "description": "Integrates with Ableton Live to enable music production control including session management, track creation, MIDI editing, and audio effect manipulation for enhanced creative workflows.",
   "source_repo": "itsuzef/ableton-mcp",
   "source_url": "https://github.com/itsuzef/ableton-mcp",
-  "install": "npx -y ableton-mcp"
+  "install": "# git clone --depth 1 https://github.com/itsuzef/ableton-mcp\n# See source for mcpServers config block"
 }

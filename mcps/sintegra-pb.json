@@ -3,5 +3,5 @@
   "description": "Enables querying SINTEGRA PB (Paraíba state tax registration) data from official sources through a read-only MCP tool, with prepaid per-query pricing.",
   "source_repo": "mcp-dir/sintegra_pb-mcp",
   "source_url": "https://github.com/mcp-dir/sintegra_pb-mcp",
-  "install": "npx -y sintegra_pb-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sintegra_pb-mcp\n# See source for mcpServers config block"
 }

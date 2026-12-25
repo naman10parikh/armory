@@ -3,5 +3,5 @@
   "description": "Exposes Whoop fitness data (recovery, sleep, strain, workouts) to Claude for use as a daily training coach, enabling natural language queries about your health metrics and training readiness.",
   "source_repo": "cbellbell-spin/whoop-mcp",
   "source_url": "https://github.com/cbellbell-spin/whoop-mcp",
-  "install": "npx -y whoop-mcp"
+  "install": "# git clone --depth 1 https://github.com/cbellbell-spin/whoop-mcp\n# See source for mcpServers config block"
 }

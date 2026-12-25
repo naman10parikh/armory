@@ -3,5 +3,5 @@
   "description": "Connects any MCP-compatible AI assistant to the MojaWave SMS Gateway, enabling sending SMS, checking credit balances, and managing bulk SMS jobs.",
   "source_repo": "mojawave/mojawave-mcp",
   "source_url": "https://github.com/mojawave/mojawave-mcp",
-  "install": "npx -y mojawave-mcp"
+  "install": "# git clone --depth 1 https://github.com/mojawave/mojawave-mcp\n# See source for mcpServers config block"
 }

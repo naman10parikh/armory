@@ -3,5 +3,5 @@
   "description": "Provides safe, typed access to Amateur Radio logging data with ADIF validation, parsing, spec search, and geospatial utilities for Maidenhead locators.",
   "source_repo": "qso-graph/adif-mcp",
   "source_url": "https://github.com/qso-graph/adif-mcp",
-  "install": "npx -y adif-mcp"
+  "install": "# git clone --depth 1 https://github.com/qso-graph/adif-mcp\n# See source for mcpServers config block"
 }

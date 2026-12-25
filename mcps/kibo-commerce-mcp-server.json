@@ -3,5 +3,5 @@
   "description": "Deprecated MCP server integrating with Kibo Commerce for product, order, customer, and inventory management via its TypeScript SDK.",
   "source_repo": "KiboSoftware/kibo-commerce-mcp",
   "source_url": "https://github.com/KiboSoftware/kibo-commerce-mcp",
-  "install": "npx -y kibo-commerce-mcp"
+  "install": "# git clone --depth 1 https://github.com/KiboSoftware/kibo-commerce-mcp\n# See source for mcpServers config block"
 }

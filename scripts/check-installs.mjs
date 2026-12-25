@@ -133,7 +133,8 @@ for (const c of cat) {
   if (pkg) rows.push({ c, run, pkg, repo: rowRepo(c) });
 }
 
-const lookups = new Map(); // "registry:name" → Promise<{from, why}>
+// Keyed by the row's repository too: PyPI can list several, and publishedFrom prefers the row's own.
+const lookups = new Map(); // "registry:name:owner/repo" → Promise<{from, why}>
 const out = {};
 let next = 0;
 async function worker() {
@@ -145,7 +146,7 @@ async function worker() {
       out[key] = { ...base, published_from: null, match: false, why: r.repo ? "the command names no package" : "the row has no GitHub repository" };
       continue;
     }
-    const k = `${r.pkg.registry}:${r.pkg.name}`;
+    const k = `${r.pkg.registry}:${r.pkg.name}:${r.repo}`;
     if (!lookups.has(k)) lookups.set(k, publishedFrom(r.pkg, r.repo).catch((e) => ({ from: null, why: `lookup failed: ${e.message}` })));
     const { from, why } = await lookups.get(k);
     const match = r.pkg.registry === "ghcr" ? from === r.repo.split("/")[0] : from === r.repo;

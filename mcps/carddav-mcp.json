@@ -3,5 +3,5 @@
   "description": "A CardDAV MCP server that exposes contacts and address books as tools for AI assistants.",
   "source_repo": "dominik1001/carddav-mcp",
   "source_url": "https://github.com/dominik1001/carddav-mcp",
-  "install": "npx -y carddav-mcp"
+  "install": "# git clone --depth 1 https://github.com/dominik1001/carddav-mcp\n# See source for mcpServers config block"
 }

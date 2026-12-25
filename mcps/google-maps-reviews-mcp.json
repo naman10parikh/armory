@@ -3,5 +3,5 @@
   "description": "Enables fetching Google Maps reviews and place info without authentication by using a mobile user-agent with Playwright.",
   "source_repo": "limehawk/google-maps-reviews-mcp",
   "source_url": "https://github.com/limehawk/google-maps-reviews-mcp",
-  "install": "npx -y google-maps-reviews-mcp"
+  "install": "# git clone --depth 1 https://github.com/limehawk/google-maps-reviews-mcp\n# See source for mcpServers config block"
 }

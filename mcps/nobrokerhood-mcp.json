@@ -3,5 +3,5 @@
   "description": "Enables pre-approving deliveries and visitors at your gate via the NoBrokerHood resident app, so you or an LLM can automate gate access.",
   "source_repo": "smtchahal/nobrokerhood-mcp",
   "source_url": "https://github.com/smtchahal/nobrokerhood-mcp",
-  "install": "npx -y nobrokerhood-mcp"
+  "install": "# git clone --depth 1 https://github.com/smtchahal/nobrokerhood-mcp\n# See source for mcpServers config block"
 }

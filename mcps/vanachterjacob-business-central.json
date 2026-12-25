@@ -3,5 +3,5 @@
   "description": "Provides standardized development rules and real-time guidance for Business Central projects, offering rule validation, architectural suggestions, and component structure optimization for consistent coding standards and best practices.",
   "source_repo": "vanachterjacob/bc-mcp",
   "source_url": "https://github.com/vanachterjacob/bc-mcp",
-  "install": "npx -y bc-mcp"
+  "install": "# git clone --depth 1 https://github.com/vanachterjacob/bc-mcp\n# See source for mcpServers config block"
 }

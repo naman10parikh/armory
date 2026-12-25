@@ -3,5 +3,5 @@
   "description": "Visual software architecture canvas for AI coding agents.",
   "source_repo": "olivergrabner/composer-mcp",
   "source_url": "https://github.com/olivergrabner/composer-mcp",
-  "install": "npx -y composer-mcp"
+  "install": "# git clone --depth 1 https://github.com/olivergrabner/composer-mcp\n# See source for mcpServers config block"
 }

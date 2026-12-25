@@ -3,5 +3,5 @@
   "description": "Enables AI coding agents to visually interact with frontend apps by taking screenshots, clicking elements, reading console logs, and performing visual diffs.",
   "source_repo": "amoghmanral/pagelens-mcp",
   "source_url": "https://github.com/amoghmanral/pagelens-mcp",
-  "install": "npx -y pagelens-mcp"
+  "install": "# git clone --depth 1 https://github.com/amoghmanral/pagelens-mcp\n# See source for mcpServers config block"
 }

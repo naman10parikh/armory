@@ -3,5 +3,5 @@
   "description": "A minimal MCP server providing greeting, addition, and time zone tools, plus static and templated resources.",
   "source_repo": "paodanchacon/plc-mcp",
   "source_url": "https://github.com/paodanchacon/plc-mcp",
-  "install": "npx -y plc-mcp"
+  "install": "# git clone --depth 1 https://github.com/paodanchacon/plc-mcp\n# See source for mcpServers config block"
 }

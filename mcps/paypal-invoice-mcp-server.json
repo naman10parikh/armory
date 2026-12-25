@@ -3,5 +3,5 @@
   "description": "Enables LLMs to create PayPal invoices through a simple tool interface.",
   "source_repo": "techflavors/paypal-invoice-mcp-server",
   "source_url": "https://github.com/techflavors/paypal-invoice-mcp-server",
-  "install": "npx -y paypal-invoice-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/techflavors/paypal-invoice-mcp-server\n# See source for mcpServers config block"
 }

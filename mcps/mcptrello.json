@@ -3,5 +3,5 @@
   "description": "Enables AI agents to read Trello boards and cards and perform light updates, such as creating, moving, editing cards and adding checklist items, through MCP.",
   "source_repo": "sorialex/trello-mcp-server",
   "source_url": "https://github.com/sorialex/trello-mcp-server",
-  "install": "npx -y trello-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sorialex/trello-mcp-server\n# See source for mcpServers config block"
 }

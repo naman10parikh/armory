@@ -3,5 +3,5 @@
   "description": "Provides AI agents with tools to detect Shopify apps, WordPress plugins, DNS/email/SaaS footprint, and estimate SaaS spend for competitive intelligence and vendor research.",
   "source_repo": "emily397/techstack-detective-mcp",
   "source_url": "https://github.com/emily397/techstack-detective-mcp",
-  "install": "npx -y techstack-detective-mcp"
+  "install": "# git clone --depth 1 https://github.com/emily397/techstack-detective-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for reading Quip documents and spreadsheets, enabling interaction with Quip content via natural language.",
   "source_repo": "yashj645/quip-mcp-server",
   "source_url": "https://github.com/yashj645/quip-mcp-server",
-  "install": "npx -y quip-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yashj645/quip-mcp-server\n# See source for mcpServers config block"
 }

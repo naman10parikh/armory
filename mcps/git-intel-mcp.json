@@ -3,5 +3,5 @@
   "description": "A lightweight MCP server that analyzes Git repository history and provides insights through AI-compatible tools. It supports hotspot detection, contributor analysis, and code churn tracking.",
   "source_repo": "s-zaid-13/git-intel-mcp",
   "source_url": "https://github.com/s-zaid-13/git-intel-mcp",
-  "install": "npx -y git-intel-mcp"
+  "install": "# git clone --depth 1 https://github.com/s-zaid-13/git-intel-mcp\n# See source for mcpServers config block"
 }

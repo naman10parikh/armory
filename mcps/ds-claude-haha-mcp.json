@@ -3,5 +3,5 @@
   "description": "Bridges a main agent (e.g., Codex) to a separate execution model in Claude Code Haha Desktop, enabling delegated coding tasks with file modifications, test runs, and change auditing.",
   "source_repo": "OPFIMISS/DS-Claude-haha-MCP",
   "source_url": "https://github.com/OPFIMISS/DS-Claude-haha-MCP",
-  "install": "npx -y DS-Claude-haha-MCP"
+  "install": "# git clone --depth 1 https://github.com/OPFIMISS/DS-Claude-haha-MCP\n# See source for mcpServers config block"
 }

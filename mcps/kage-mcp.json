@@ -3,5 +3,5 @@
   "description": "A lightweight MCP server for parsing HTML, fetching URLs, rendering terminal-style screenshots, and executing JavaScript on static HTML without external dependencies.",
   "source_repo": "lxyct825-ops/kage-mcp",
   "source_url": "https://github.com/lxyct825-ops/kage-mcp",
-  "install": "npx -y kage-mcp"
+  "install": "# git clone --depth 1 https://github.com/lxyct825-ops/kage-mcp\n# See source for mcpServers config block"
 }

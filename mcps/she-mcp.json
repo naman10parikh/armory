@@ -3,5 +3,5 @@
   "description": "MCP server for querying Korean occupational safety, health, and chemical regulations, including MSDS, KOSHA GUIDE, and legal information.",
   "source_repo": "zxc8661/safety-health-chemical-mcp",
   "source_url": "https://github.com/zxc8661/safety-health-chemical-mcp",
-  "install": "npx -y safety-health-chemical-mcp"
+  "install": "# git clone --depth 1 https://github.com/zxc8661/safety-health-chemical-mcp\n# See source for mcpServers config block"
 }

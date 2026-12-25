@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "smartheye/mcp-yahoo-finance",
   "source_url": "https://mcp.so/server/mcp-yahoo-finance/smartheye",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-yahoo-finance/smartheye\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/smartheye/mcp-yahoo-finance\n# See source for mcpServers config block"
 }

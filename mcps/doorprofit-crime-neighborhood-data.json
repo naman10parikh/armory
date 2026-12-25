@@ -3,5 +3,5 @@
   "description": "US crime safety scores, recent incidents, neighborhood demographics, rent data, and registered-offender search by address. Free tier available.",
   "source_repo": "shawndoor/doorprofit-mcp",
   "source_url": "https://github.com/shawndoor/doorprofit-mcp",
-  "install": "npx -y doorprofit-mcp"
+  "install": "# git clone --depth 1 https://github.com/shawndoor/doorprofit-mcp\n# See source for mcpServers config block"
 }

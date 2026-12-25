@@ -3,5 +3,5 @@
   "description": "GitLab integration covering projects, issues, merge requests, and CI/CD pipelines via HTTP API with npm distribution.",
   "source_repo": "rkorablin/gitlab-http-api-mcp",
   "source_url": "https://github.com/rkorablin/gitlab-http-api-mcp",
-  "install": "npx -y gitlab-http-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/rkorablin/gitlab-http-api-mcp\n# See source for mcpServers config block"
 }

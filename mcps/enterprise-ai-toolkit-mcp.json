@@ -3,5 +3,5 @@
   "description": "An enterprise MCP server that exposes 16 standardized tools for document intelligence, RAG, knowledge graph, SQL analysis, LLM evaluation, cost estimation, and AI architecture design, enabling AI agents to securely access and compose enterprise AI capabilities.",
   "source_repo": "Prasanjeet1982/enterprise-ai-toolkit-mcp",
   "source_url": "https://github.com/Prasanjeet1982/enterprise-ai-toolkit-mcp",
-  "install": "npx -y enterprise-ai-toolkit-mcp"
+  "install": "# git clone --depth 1 https://github.com/Prasanjeet1982/enterprise-ai-toolkit-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables sending emails via the Resend API from Claude, with tools for sending, checking delivery status, listing recent emails, and managing domains.",
   "source_repo": "blw10210/resend-mcp-server",
   "source_url": "https://github.com/blw10210/resend-mcp-server",
-  "install": "npx -y resend-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/blw10210/resend-mcp-server\n# See source for mcpServers config block"
 }

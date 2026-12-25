@@ -3,5 +3,5 @@
   "description": "Provides sandboxed file system tools (read, write, search, list, watch) over the Model Context Protocol, enabling resume matching and analysis workflows via an agent.",
   "source_repo": "roncyrthomas/resume-matcher-mcp",
   "source_url": "https://github.com/roncyrthomas/resume-matcher-mcp",
-  "install": "npx -y resume-matcher-mcp"
+  "install": "# git clone --depth 1 https://github.com/roncyrthomas/resume-matcher-mcp\n# See source for mcpServers config block"
 }

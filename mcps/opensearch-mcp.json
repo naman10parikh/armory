@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI agents to interact with OpenSearch, including searching indices, managing documents, creating and deleting indexes, checking cluster health, and monitoring statistics.",
   "source_repo": "mrfentmen/opensearch-mcp",
   "source_url": "https://github.com/mrfentmen/opensearch-mcp",
-  "install": "npx -y opensearch-mcp"
+  "install": "# git clone --depth 1 https://github.com/mrfentmen/opensearch-mcp\n# See source for mcpServers config block"
 }

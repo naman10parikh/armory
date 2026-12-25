@@ -3,5 +3,5 @@
   "description": "Execute web searches, news queries, and content extraction.",
   "source_repo": "fatwang2/search1api-mcp",
   "source_url": "https://github.com/fatwang2/search1api-mcp",
-  "install": "npx -y search1api-mcp"
+  "install": "# git clone --depth 1 https://github.com/fatwang2/search1api-mcp\n# See source for mcpServers config block"
 }

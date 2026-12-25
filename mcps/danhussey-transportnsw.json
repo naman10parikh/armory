@@ -3,5 +3,5 @@
   "description": "Integrates with Transport NSW API to provide real-time public transportation data, including nearby stops, service alerts, and disruptions across trains, buses, and ferries throughout New South Wales.",
   "source_repo": "danhussey/transportnsw-mcp",
   "source_url": "https://github.com/danhussey/transportnsw-mcp",
-  "install": "npx -y transportnsw-mcp"
+  "install": "# git clone --depth 1 https://github.com/danhussey/transportnsw-mcp\n# See source for mcpServers config block"
 }

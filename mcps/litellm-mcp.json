@@ -3,5 +3,5 @@
   "description": "MCP server that provides tools to interact with the LiteLLM proxy API, enabling LLM completions, embeddings, image generation, and admin operations.",
   "source_repo": "weeebdev/litellm-mcp",
   "source_url": "https://github.com/weeebdev/litellm-mcp",
-  "install": "npx -y litellm-mcp"
+  "install": "# git clone --depth 1 https://github.com/weeebdev/litellm-mcp\n# See source for mcpServers config block"
 }

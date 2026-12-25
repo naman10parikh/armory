@@ -3,5 +3,5 @@
   "description": "MCP-сервер для полного управления Kaiten из любого MCP-клиента. Предоставляет 36 инструментов для работы с пространствами, досками, карточками, комментариями, чек-листами, учётом времени, тегами, участниками, гибкими выборками и планированием дня.",
   "source_repo": "aimuzov/kaiten-mcp",
   "source_url": "https://github.com/aimuzov/kaiten-mcp",
-  "install": "npx -y kaiten-mcp"
+  "install": "# git clone --depth 1 https://github.com/aimuzov/kaiten-mcp\n# See source for mcpServers config block"
 }

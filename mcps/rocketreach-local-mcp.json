@@ -3,5 +3,5 @@
   "description": "Provides local MCP access to RocketReach's REST API, enabling person and company search, profile lookups, and account management without OAuth.",
   "source_repo": "SmartManoj/RocketReach-MCP",
   "source_url": "https://github.com/SmartManoj/RocketReach-MCP",
-  "install": "npx -y RocketReach-MCP"
+  "install": "# git clone --depth 1 https://github.com/SmartManoj/RocketReach-MCP\n# See source for mcpServers config block"
 }

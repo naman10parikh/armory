@@ -3,5 +3,5 @@
   "description": "Safe Todoist task management with recurring-pattern-preserving rescheduling, reminder retention, and comprehensive read/write operations via REST and Sync APIs.",
   "source_repo": "kpanko/todoist-mcp",
   "source_url": "https://github.com/kpanko/todoist-mcp",
-  "install": "npx -y todoist-mcp"
+  "install": "# git clone --depth 1 https://github.com/kpanko/todoist-mcp\n# See source for mcpServers config block"
 }

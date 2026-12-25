@@ -3,5 +3,5 @@
   "description": "Enables SEO auditing and site analysis by crawling websites, identifying issues, and generating reports like sitemaps and markdown exports.",
   "source_repo": "Dorkside/siteone-mcp-server",
   "source_url": "https://github.com/Dorkside/siteone-mcp-server",
-  "install": "npx -y siteone-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Dorkside/siteone-mcp-server\n# See source for mcpServers config block"
 }

@@ -19,7 +19,7 @@ import {
   mkdirSync, writeFileSync, readFileSync, existsSync, rmSync,
   readdirSync, statSync,
 } from "node:fs";
-import { join, dirname, basename } from "node:path";
+import { join, dirname, basename, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { toMarkdown, slugify } from "./crawl.mjs";
 import { parseFrontmatter } from "./catalog.mjs";
@@ -71,9 +71,18 @@ function scrub(s) {
 function frontmatterField(raw, field) {
   const m = raw.match(/^---\r?\n([\s\S]*?)\r?\n---/);
   if (!m) return "";
-  const line = m[1].split(/\r?\n/).find((l) => new RegExp(`^${field}:`).test(l));
-  if (!line) return "";
-  return line.replace(new RegExp(`^${field}:\\s*`), "").replace(/^["']|["']$/g, "").trim();
+  const lines = m[1].split(/\r?\n/);
+  const at = lines.findIndex((l) => new RegExp(`^${field}:`).test(l));
+  if (at === -1) return "";
+  const value = lines[at].replace(new RegExp(`^${field}:\\s*`), "").replace(/^["']|["']$/g, "").trim();
+  if (!/^[>|][+-]?$/.test(value)) return value;
+  // A block (`>`, `>-`, `|`) carries its text on the indented lines below the key.
+  const block = [];
+  for (const l of lines.slice(at + 1)) {
+    if (/^\S/.test(l)) break;
+    if (l.trim()) block.push(l.trim());
+  }
+  return block.join(" ");
 }
 
 // Return the first non-empty, non-heading prose line from markdown body
@@ -128,7 +137,7 @@ export function cookbookAdapter({ repoDir, existingNames = new Set() }) {
       for (const f of skillFiles) {
         const raw = readFileSync(f, "utf8");
         // Compute path relative to repo root
-        const relPath = f.replace(repoDir + "/", "");
+        const relPath = relative(repoDir, f);
         // Use the SKILL.md frontmatter name, then dir name, then relPath slug.
         const fmName = frontmatterField(raw, "name");
         items.push({
@@ -218,6 +227,8 @@ export async function runMoreSkills(adapter, { dryRun = true, log = console.log 
   const items = await adapter.fetch();
   const dir   = OUT_DIR;
 
+  // Nothing read means a wrong or empty clone: keep the last run's stubs and fail.
+  if (!dryRun && items.length === 0) throw new Error(`${adapter.name}: no source files found, ${dir} left as it was`);
   if (!dryRun) resetDir(dir);
 
   const written = [];

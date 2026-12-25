@@ -3,5 +3,5 @@
   "description": "Enables controlling smart bulbs over IP with power, brightness, and color adjustments, plus real-time state queries and a mock mode for testing.",
   "source_repo": "PalwinderSinghPaali/smart-bulb-mcp-server",
   "source_url": "https://github.com/PalwinderSinghPaali/smart-bulb-mcp-server",
-  "install": "npx -y smart-bulb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/PalwinderSinghPaali/smart-bulb-mcp-server\n# See source for mcpServers config block"
 }

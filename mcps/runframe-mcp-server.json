@@ -3,5 +3,5 @@
   "description": "Enables managing incident response workflows including incidents, on-call, postmortems, and more through the Runframe platform using MCP tools.",
   "source_repo": "runframe/runframe-mcp-server",
   "source_url": "https://github.com/runframe/runframe-mcp-server",
-  "install": "npx -y runframe-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/runframe/runframe-mcp-server\n# See source for mcpServers config block"
 }

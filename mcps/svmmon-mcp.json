@@ -3,5 +3,5 @@
   "description": "Generate TikTok slideshows from Claude (and any MCP client) using your Svmmon account.",
   "source_repo": "coreywessel/svmmon-mcp",
   "source_url": "https://github.com/coreywessel/svmmon-mcp",
-  "install": "npx -y svmmon-mcp"
+  "install": "# git clone --depth 1 https://github.com/coreywessel/svmmon-mcp\n# See source for mcpServers config block"
 }

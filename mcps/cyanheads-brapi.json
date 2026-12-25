@@ -3,5 +3,5 @@
   "description": "Provides AI agents access to agricultural breeding data across BrAPI-compliant platforms including Breedbase and T3.",
   "source_repo": "cyanheads/brapi-mcp-server",
   "source_url": "https://github.com/cyanheads/brapi-mcp-server",
-  "install": "npx -y brapi-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/brapi-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Records every browser session (screen, DOM, network, console, storage) and enables time-travel debugging to rewind and analyze failures.",
   "source_repo": "funkyfunc/browser-dvr-mcp",
   "source_url": "https://github.com/funkyfunc/browser-dvr-mcp",
-  "install": "npx -y browser-dvr-mcp"
+  "install": "# git clone --depth 1 https://github.com/funkyfunc/browser-dvr-mcp\n# See source for mcpServers config block"
 }

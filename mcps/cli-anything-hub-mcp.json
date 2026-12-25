@@ -3,5 +3,5 @@
   "description": "Paid remote MCP server enabling CLI tool execution with structured receipts, usage logs, and audit-ready evidence for agent and CI workflows.",
   "source_repo": "clauxel/cli-anything-hub-mcp",
   "source_url": "https://github.com/clauxel/cli-anything-hub-mcp",
-  "install": "npx -y cli-anything-hub-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/cli-anything-hub-mcp\n# See source for mcpServers config block"
 }

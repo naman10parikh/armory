@@ -3,5 +3,5 @@
   "description": "Analyzes GitHub Pull Request diffs for security vulnerabilities and data leaks, using a deterministic filter to skip trivial changes and an AI-powered analysis for logic changes.",
   "source_repo": "maiv3n/pr-guardian-mcp",
   "source_url": "https://github.com/maiv3n/pr-guardian-mcp",
-  "install": "npx -y pr-guardian-mcp"
+  "install": "# git clone --depth 1 https://github.com/maiv3n/pr-guardian-mcp\n# See source for mcpServers config block"
 }

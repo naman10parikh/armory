@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { copyText } from "@/lib/clipboard";
 import { CommandText } from "./command-text";
 import { CheckIcon, CopyIcon } from "./icons";
 
@@ -25,26 +26,11 @@ export function CopyCommand({
 
   async function copy() {
     try {
-      await navigator.clipboard.writeText(command);
+      await copyText(command);
       setCopied(true);
       window.setTimeout(() => setCopied(false), 1600);
     } catch (err) {
-      // Fallback for non-secure contexts / older browsers where the async
-      // Clipboard API is unavailable — never silently fail a primary action.
-      try {
-        const ta = document.createElement("textarea");
-        ta.value = command;
-        ta.style.position = "fixed";
-        ta.style.opacity = "0";
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        document.body.removeChild(ta);
-        setCopied(true);
-        window.setTimeout(() => setCopied(false), 1600);
-      } catch (err2) {
-        console.warn("[copy-command] clipboard write failed:", String(err), String(err2));
-      }
+      console.warn("[copy-command] clipboard write failed:", String(err));
     }
   }
 

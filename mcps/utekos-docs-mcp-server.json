@@ -3,5 +3,5 @@
   "description": "A template for building MCP servers using the xmcp framework, with automatic discovery of tools, prompts, and resources.",
   "source_repo": "utekos-brand/utekos-docs-mcp-server",
   "source_url": "https://github.com/utekos-brand/utekos-docs-mcp-server",
-  "install": "npx -y utekos-docs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/utekos-brand/utekos-docs-mcp-server\n# See source for mcpServers config block"
 }

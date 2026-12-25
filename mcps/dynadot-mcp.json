@@ -3,5 +3,5 @@
   "description": "MCP server for Dynadot API to manage domains, DNS, contacts, nameservers, folders, and aftermarket.",
   "source_repo": "Eyalm321/dynadot-mcp",
   "source_url": "https://github.com/Eyalm321/dynadot-mcp",
-  "install": "npx -y dynadot-mcp"
+  "install": "# git clone --depth 1 https://github.com/Eyalm321/dynadot-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "FastMCP server providing 9 tools for SQLite database operations including queries, CRUD, and schema inspection.",
   "source_repo": "kuldeepjeengar/database_mcp",
   "source_url": "https://github.com/kuldeepjeengar/database_mcp",
-  "install": "npx -y database_mcp"
+  "install": "# git clone --depth 1 https://github.com/kuldeepjeengar/database_mcp\n# See source for mcpServers config block"
 }

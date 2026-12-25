@@ -3,5 +3,5 @@
   "description": "MCP server that enables AI agents to search domain, IP, port, service, title, ICP, server header, and component assets via the SCANDOMAIN API using Quake-style DSL queries.",
   "source_repo": "Batman0506/scandomain-mcp",
   "source_url": "https://github.com/Batman0506/scandomain-mcp",
-  "install": "npx -y scandomain-mcp"
+  "install": "# git clone --depth 1 https://github.com/Batman0506/scandomain-mcp\n# See source for mcpServers config block"
 }

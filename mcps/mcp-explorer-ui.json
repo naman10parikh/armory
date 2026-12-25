@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "barnuri/mcp-explorer-ui",
   "source_url": "https://mcp.so/server/mcp-explorer-ui/barnuri",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-explorer-ui/barnuri\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/barnuri/mcp-explorer-ui\n# See source for mcpServers config block"
 }

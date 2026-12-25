@@ -3,5 +3,5 @@
   "description": "Enables security professionals to inspect and analyze AWS infrastructure for security issues through natural language queries about GuardDuty findings, IAM permissions, S3 buckets, and CloudFront distributions.",
   "source_repo": "groovybugify/aws-security-mcp",
   "source_url": "https://github.com/groovybugify/aws-security-mcp",
-  "install": "npx -y aws-security-mcp"
+  "install": "# git clone --depth 1 https://github.com/groovybugify/aws-security-mcp\n# See source for mcpServers config block"
 }

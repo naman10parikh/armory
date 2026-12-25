@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "hanlinyuanexplosivescholar/Rhino-MCP-Server",
   "source_url": "https://mcp.so/server/Rhino-MCP-Server/hanlinyuanexplosivescholar",
-  "install": "npx -y Rhino-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/hanlinyuanexplosivescholar/Rhino-MCP-Server\n# See source for mcpServers config block"
 }

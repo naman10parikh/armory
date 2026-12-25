@@ -3,5 +3,5 @@
   "description": "Cartograph is an MCP server that provides agent-native code intelligence by building a queryable code graph from a repository using tree-sitter and SQLite. It offers tools for symbol lookup, call graph traversal, blast radius analysis, and architecture overview to help coding agents answer structura",
   "source_repo": "GokulRaj2210/cartograph-mcp",
   "source_url": "https://github.com/GokulRaj2210/cartograph-mcp",
-  "install": "npx -y cartograph-mcp"
+  "install": "# git clone --depth 1 https://github.com/GokulRaj2210/cartograph-mcp\n# See source for mcpServers config block"
 }

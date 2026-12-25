@@ -3,5 +3,5 @@
   "description": "Query SonarQube projects, metrics, quality gates, and issues, with cross-project worst-metric ranking.",
   "source_repo": "mshegolev/sonarqube-mcp",
   "source_url": "https://github.com/mshegolev/sonarqube-mcp",
-  "install": "npx -y sonarqube-mcp"
+  "install": "# git clone --depth 1 https://github.com/mshegolev/sonarqube-mcp\n# See source for mcpServers config block"
 }

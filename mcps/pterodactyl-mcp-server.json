@@ -3,5 +3,5 @@
   "description": "Enables managing Pterodactyl Game Panel servers via Client and Application APIs, including power actions, files, databases, backups, schedules, and administrative operations.",
   "source_repo": "Ethereal-Jay/pterodactyl-mcp",
   "source_url": "https://github.com/Ethereal-Jay/pterodactyl-mcp",
-  "install": "npx -y pterodactyl-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ethereal-Jay/pterodactyl-mcp\n# See source for mcpServers config block"
 }

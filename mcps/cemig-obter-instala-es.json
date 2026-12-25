@@ -3,5 +3,5 @@
   "description": "MCP server to query Cemig installations from the official source, read-only, works with any MCP client, pay-per-use.",
   "source_repo": "mcp-dir/contas_cemig_obter_instalacoes-mcp",
   "source_url": "https://github.com/mcp-dir/contas_cemig_obter_instalacoes-mcp",
-  "install": "npx -y contas_cemig_obter_instalacoes-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/contas_cemig_obter_instalacoes-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes any IMAP mailbox and SMTP relay as MCP tools, enabling email management (read, search, send, delete) through MCP-compatible agents.",
   "source_repo": "DeamonDev888/imap-smtp-mcp",
   "source_url": "https://github.com/DeamonDev888/imap-smtp-mcp",
-  "install": "npx -y imap-smtp-mcp"
+  "install": "# git clone --depth 1 https://github.com/DeamonDev888/imap-smtp-mcp\n# See source for mcpServers config block"
 }

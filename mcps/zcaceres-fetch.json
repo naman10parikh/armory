@@ -3,5 +3,5 @@
   "description": "Fetches and transforms web content into various formats.",
   "source_repo": "zcaceres/fetch-mcp",
   "source_url": "https://github.com/zcaceres/fetch-mcp",
-  "install": "npx -y fetch-mcp"
+  "install": "# git clone --depth 1 https://github.com/zcaceres/fetch-mcp\n# See source for mcpServers config block"
 }

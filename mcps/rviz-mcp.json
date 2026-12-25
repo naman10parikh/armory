@@ -3,5 +3,5 @@
   "description": "MCP server enabling AI agents to control RViz2 displays, fixed frames, and views, with offline mock support for CI and demos.",
   "source_repo": "mergeos-bounties/rviz-mcp",
   "source_url": "https://github.com/mergeos-bounties/rviz-mcp",
-  "install": "npx -y rviz-mcp"
+  "install": "# git clone --depth 1 https://github.com/mergeos-bounties/rviz-mcp\n# See source for mcpServers config block"
 }

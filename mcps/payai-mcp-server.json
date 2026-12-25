@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "notorious-d-e-v/payai-mcp-server",
   "source_url": "https://mcp.so/server/payai-mcp-server/notorious-d-e-v",
-  "install": "npx -y payai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/notorious-d-e-v/payai-mcp-server\n# See source for mcpServers config block"
 }

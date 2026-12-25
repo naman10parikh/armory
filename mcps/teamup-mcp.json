@@ -3,5 +3,5 @@
   "description": "MCP server for the Teamup Calendar API, enabling event management, calendar listing, and available slot search.",
   "source_repo": "LarsZilch/teamup-mcp",
   "source_url": "https://github.com/LarsZilch/teamup-mcp",
-  "install": "npx -y teamup-mcp"
+  "install": "# git clone --depth 1 https://github.com/LarsZilch/teamup-mcp\n# See source for mcpServers config block"
 }

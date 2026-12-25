@@ -3,5 +3,5 @@
   "description": "Enables searching and retrieving Korean Supreme Court precedents from the law.go.kr Open API, with support for keyword search and detailed judgment text.",
   "source_repo": "memorise8/law-search-mcp",
   "source_url": "https://github.com/memorise8/law-search-mcp",
-  "install": "npx -y law-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/memorise8/law-search-mcp\n# See source for mcpServers config block"
 }

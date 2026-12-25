@@ -3,5 +3,5 @@
   "description": "Maps function and component dependencies in Haskell and ReScript codebases, providing LLMs with a real dependency graph for accurate test generation and change-impact analysis.",
   "source_repo": "pdogra1299/dep-tracer-mcp",
   "source_url": "https://github.com/pdogra1299/dep-tracer-mcp",
-  "install": "npx -y dep-tracer-mcp"
+  "install": "# git clone --depth 1 https://github.com/pdogra1299/dep-tracer-mcp\n# See source for mcpServers config block"
 }

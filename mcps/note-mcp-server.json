@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "shimayuz/note-mcp-server",
   "source_url": "https://mcp.so/server/note-mcp-server/shimayuz",
-  "install": "npx -y note-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/shimayuz/note-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables users to interact with Prow CI/CD systems, retrieving build logs and diagnosing PR build issues through natural language.",
   "source_repo": "redhat-community-ai-tools/prow-mcp-server",
   "source_url": "https://github.com/redhat-community-ai-tools/prow-mcp-server",
-  "install": "npx -y prow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/redhat-community-ai-tools/prow-mcp-server\n# See source for mcpServers config block"
 }

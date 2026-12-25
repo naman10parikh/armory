@@ -3,5 +3,5 @@
   "description": "Tracks subscriptions and recurring bills with flexible billing cycles, and provides upcoming renewals and spending summaries.",
   "source_repo": "4hmad69/subtrack-mcp",
   "source_url": "https://github.com/4hmad69/subtrack-mcp",
-  "install": "npx -y subtrack-mcp"
+  "install": "# git clone --depth 1 https://github.com/4hmad69/subtrack-mcp\n# See source for mcpServers config block"
 }

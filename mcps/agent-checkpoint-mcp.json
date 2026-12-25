@@ -3,5 +3,5 @@
   "description": "A local MCP server that saves work-in-progress checkpoints to SQLite, enabling AI agents to resume interrupted sessions without redoing work.",
   "source_repo": "DiegoWare/agent-checkpoint-mcp",
   "source_url": "https://github.com/DiegoWare/agent-checkpoint-mcp",
-  "install": "npx -y agent-checkpoint-mcp"
+  "install": "# git clone --depth 1 https://github.com/DiegoWare/agent-checkpoint-mcp\n# See source for mcpServers config block"
 }

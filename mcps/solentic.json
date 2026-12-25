@@ -3,5 +3,5 @@
   "description": "Native Solana staking infrastructure for AI agents with 26 MCP tools, one-shot signing, and webhook monitoring.",
   "source_repo": "blueprint-infrastructure/solentic-mcp",
   "source_url": "https://github.com/blueprint-infrastructure/solentic-mcp",
-  "install": "npx -y solentic-mcp"
+  "install": "# git clone --depth 1 https://github.com/blueprint-infrastructure/solentic-mcp\n# See source for mcpServers config block"
 }

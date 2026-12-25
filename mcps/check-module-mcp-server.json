@@ -3,5 +3,5 @@
   "description": "Enables managing internal documentation with search and add capabilities, and fetching official documentation from 13+ popular libraries via MCP tools.",
   "source_repo": "muhammedehab35/CHECK-MODULE-MCP",
   "source_url": "https://github.com/muhammedehab35/CHECK-MODULE-MCP",
-  "install": "npx -y CHECK-MODULE-MCP"
+  "install": "# git clone --depth 1 https://github.com/muhammedehab35/CHECK-MODULE-MCP\n# See source for mcpServers config block"
 }

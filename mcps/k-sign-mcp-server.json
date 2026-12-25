@@ -3,5 +3,5 @@
   "description": "Provides Korean Sign Language (KSL) data through MCP, enabling search and retrieval of sign language terms and details.",
   "source_repo": "a4file/k-sign-mcp-server",
   "source_url": "https://github.com/a4file/k-sign-mcp-server",
-  "install": "npx -y k-sign-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/a4file/k-sign-mcp-server\n# See source for mcpServers config block"
 }

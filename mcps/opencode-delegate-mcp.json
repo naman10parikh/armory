@@ -3,5 +3,5 @@
   "description": "Lets your primary coding agent delegate grunt work to a cheaper model via OpenCode, enabling cost-effective task distribution.",
   "source_repo": "mryesiller/opencode-delegate-mcp",
   "source_url": "https://github.com/mryesiller/opencode-delegate-mcp",
-  "install": "npx -y opencode-delegate-mcp"
+  "install": "# git clone --depth 1 https://github.com/mryesiller/opencode-delegate-mcp\n# See source for mcpServers config block"
 }

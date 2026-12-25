@@ -3,5 +3,5 @@
   "description": "MCP server for freee HR attendance workflows, enabling clock in/out, team status, and approval operations through a shared core service with API or Playwright backends.",
   "source_repo": "newbdez33/freee-mcp",
   "source_url": "https://github.com/newbdez33/freee-mcp",
-  "install": "npx -y freee-mcp"
+  "install": "# git clone --depth 1 https://github.com/newbdez33/freee-mcp\n# See source for mcpServers config block"
 }

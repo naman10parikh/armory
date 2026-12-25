@@ -3,5 +3,5 @@
   "description": "A local-first, deterministic, read-only MCP server that audits test suites for false-green tests, tautological assertions, and mock-contract drift, ensuring tests truly validate production code. It provides tools to detect test fidelity issues, verify mock drift, and synthesize strict mock contracts",
   "source_repo": "AraneaDev/Momus-MCP",
   "source_url": "https://github.com/AraneaDev/Momus-MCP",
-  "install": "npx -y Momus-MCP"
+  "install": "# git clone --depth 1 https://github.com/AraneaDev/Momus-MCP\n# See source for mcpServers config block"
 }

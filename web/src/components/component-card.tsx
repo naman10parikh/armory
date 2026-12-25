@@ -6,6 +6,7 @@ import { ArrowRightIcon, TypeIcon } from "./icons";
 import { QuickInstall } from "./quick-install";
 import { NoInstall } from "./install-snippet";
 import { isInstallable } from "@/lib/installable";
+import { rawSignals } from "@/lib/raw-signals";
 import { ScoreBadge } from "./score-badge";
 import { SignalsRow, type SignalValues } from "./signals-row";
 
@@ -39,6 +40,7 @@ export function ComponentCard({
   const contributedBy = contributorOf(component.tags);
   // A `<name>-feed` tag is the intake pipeline's, and "Contributed by" already says it (CP138 T51).
   const tags = component.tags.filter((t) => !t.endsWith("-feed"));
+  const raw = rawSignals(component);
   return (
     // Outer shell (bezel)
     <article className="group relative h-full rounded-2xl bg-raise-1 p-1.5 ring-1 ring-line-subtle transition duration-[220ms] ease-out-quart hover:ring-accent-line hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.985]">
@@ -86,17 +88,9 @@ export function ComponentCard({
             <SignalsRow signals={score.signals} />
           </div>
         ) : (
-          (typeof component.stars === "number" || typeof component.eval_score === "number") && (
+          (raw.stars != null || raw.usage != null || raw.tested != null) && (
             <div className="pointer-events-none relative z-[2] mt-4">
-              <SignalsRow
-                signals={{
-                  tested: typeof component.eval_score === "number" ? component.eval_score : null,
-                  mentions: null,
-                  stars: typeof component.stars === "number" ? component.stars : null,
-                  forks: null,
-                  usage: null,
-                }}
-              />
+              <SignalsRow signals={raw} />
             </div>
           )
         )}

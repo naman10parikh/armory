@@ -3,5 +3,5 @@
   "description": "Gives AI agents persistent, local-first memory using SQLite and on-device embeddings, enabling semantic search and recall across sessions with no cloud calls.",
   "source_repo": "OpenAgentHQ/localmem-mcp",
   "source_url": "https://github.com/OpenAgentHQ/localmem-mcp",
-  "install": "npx -y localmem-mcp"
+  "install": "# git clone --depth 1 https://github.com/OpenAgentHQ/localmem-mcp\n# See source for mcpServers config block"
 }

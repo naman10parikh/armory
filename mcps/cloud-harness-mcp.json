@@ -3,5 +3,5 @@
   "description": "Enables AI clients to securely operate isolated coding workspaces with file, command, Git, and deployment tools via authenticated remote MCP.",
   "source_repo": "bestagentkits/cloud-harness-mcp",
   "source_url": "https://github.com/bestagentkits/cloud-harness-mcp",
-  "install": "npx -y cloud-harness-mcp"
+  "install": "# git clone --depth 1 https://github.com/bestagentkits/cloud-harness-mcp\n# See source for mcpServers config block"
 }

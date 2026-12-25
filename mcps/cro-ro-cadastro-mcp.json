@@ -3,5 +3,5 @@
   "description": "MCP server to query official dental council registration data for Rondônia, Brazil, via a pay-per-use hosted API.",
   "source_repo": "mcp-dir/cro_ro_cadastro-mcp",
   "source_url": "https://github.com/mcp-dir/cro_ro_cadastro-mcp",
-  "install": "npx -y cro_ro_cadastro-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/cro_ro_cadastro-mcp\n# See source for mcpServers config block"
 }

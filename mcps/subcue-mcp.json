@@ -3,5 +3,5 @@
   "description": "Public read-only MCP server for SubcueAI, the AI interview assistant for macOS and Windows. Exposes live pricing and the latest desktop version as tools, plus product overview and FAQ resources. Includes a zero-dependency stdio bridge and Dockerfile.",
   "source_repo": "Subcue/subcue-mcp",
   "source_url": "https://github.com/Subcue/subcue-mcp",
-  "install": "npx -y subcue-mcp"
+  "install": "# git clone --depth 1 https://github.com/Subcue/subcue-mcp\n# See source for mcpServers config block"
 }

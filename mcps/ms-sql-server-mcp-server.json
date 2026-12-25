@@ -3,5 +3,5 @@
   "description": "A secure, read-only MCP server for Microsoft SQL Server with built-in performance monitoring and lock detection.",
   "source_repo": "PiyapatRag/mssql-mcp-server",
   "source_url": "https://github.com/PiyapatRag/mssql-mcp-server",
-  "install": "npx -y mssql-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/PiyapatRag/mssql-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Automates Firefox via WebDriver BiDi for browser control, including navigation, screenshot, network capture, and script execution, using natural language through MCP clients.",
   "source_repo": "mozilla/firefox-devtools-mcp",
   "source_url": "https://github.com/mozilla/firefox-devtools-mcp",
-  "install": "npx -y firefox-devtools-mcp"
+  "install": "# git clone --depth 1 https://github.com/mozilla/firefox-devtools-mcp\n# See source for mcpServers config block"
 }

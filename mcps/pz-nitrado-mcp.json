@@ -3,5 +3,5 @@
   "description": "MCP server for managing a Nitrado-hosted Project Zomboid server. It lets you check status, edit sandbox settings, manage mods, and tail logs through natural language.",
   "source_repo": "aolmosj/pz-nitrado-mcp",
   "source_url": "https://github.com/aolmosj/pz-nitrado-mcp",
-  "install": "npx -y pz-nitrado-mcp"
+  "install": "# git clone --depth 1 https://github.com/aolmosj/pz-nitrado-mcp\n# See source for mcpServers config block"
 }

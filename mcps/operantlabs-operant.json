@@ -3,5 +3,5 @@
   "description": "Security testing toolkit with 51 tools for penetration testing, forensics, and vulnerability assessment.",
   "source_repo": "operantlabs/operant-mcp",
   "source_url": "https://github.com/operantlabs/operant-mcp",
-  "install": "npx -y operant-mcp"
+  "install": "# git clone --depth 1 https://github.com/operantlabs/operant-mcp\n# See source for mcpServers config block"
 }

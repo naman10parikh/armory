@@ -3,5 +3,5 @@
   "description": "YouTube comment social network analysis (SNA): influencer centrality ranking, community detection (Louvain), sentiment analysis, and public JSON API for AI agents",
   "source_repo": "Leekangbum/networklytics-mcp",
   "source_url": "https://github.com/Leekangbum/networklytics-mcp",
-  "install": "npx -y networklytics-mcp"
+  "install": "# git clone --depth 1 https://github.com/Leekangbum/networklytics-mcp\n# See source for mcpServers config block"
 }

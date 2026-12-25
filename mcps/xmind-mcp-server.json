@@ -3,5 +3,5 @@
   "description": "Enables incremental editing of XMind mind maps using atomic tools for reading, creating, and surgically editing .xmind files.",
   "source_repo": "sc0tfree/xmind-mcp",
   "source_url": "https://github.com/sc0tfree/xmind-mcp",
-  "install": "npx -y xmind-mcp"
+  "install": "# git clone --depth 1 https://github.com/sc0tfree/xmind-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes the Filly Forms REST API as MCP tools for AI agents, enabling form type listing, record CRUD, data preview, and document upload with AI extraction.",
   "source_repo": "eneopt/filly-forms-mcp",
   "source_url": "https://github.com/eneopt/filly-forms-mcp",
-  "install": "npx -y filly-forms-mcp"
+  "install": "# git clone --depth 1 https://github.com/eneopt/filly-forms-mcp\n# See source for mcpServers config block"
 }

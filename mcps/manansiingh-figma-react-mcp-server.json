@@ -3,5 +3,5 @@
   "description": "Converts Figma designs into production-ready React components with design token extraction, widget registry integration, and micro-frontend module generation.",
   "source_repo": "MananSingh2001/figma-react-mcp-server",
   "source_url": "https://github.com/MananSingh2001/figma-react-mcp-server",
-  "install": "npx -y figma-react-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/MananSingh2001/figma-react-mcp-server\n# See source for mcpServers config block"
 }

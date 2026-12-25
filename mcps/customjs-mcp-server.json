@@ -3,5 +3,5 @@
   "description": "A remote MCP server that enables AI agents to host HTML pages, generate PDFs, capture screenshots, scrape sites, and run sandboxed code using a CustomJS API key.",
   "source_repo": "customjs/customjs-mcp",
   "source_url": "https://github.com/customjs/customjs-mcp",
-  "install": "npx -y customjs-mcp"
+  "install": "# git clone --depth 1 https://github.com/customjs/customjs-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Wraps yt-dlp to enable MCP-compatible clients to look up video metadata and download videos.",
   "source_repo": "kingithegreat/yt-dlp-mcp",
   "source_url": "https://github.com/kingithegreat/yt-dlp-mcp",
-  "install": "npx -y yt-dlp-mcp"
+  "install": "# git clone --depth 1 https://github.com/kingithegreat/yt-dlp-mcp\n# See source for mcpServers config block"
 }

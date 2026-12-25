@@ -3,5 +3,5 @@
   "description": "Tracks mistakes and solutions from past Claude sessions to avoid repeating failed approaches.",
   "source_repo": "Dithilli/context-memory-mcp",
   "source_url": "https://github.com/Dithilli/context-memory-mcp",
-  "install": "npx -y context-memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/Dithilli/context-memory-mcp\n# See source for mcpServers config block"
 }

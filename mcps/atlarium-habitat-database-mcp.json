@@ -3,5 +3,5 @@
   "description": "Public read-only MCP server providing structured access to Atlarium habitat data and advisory functions for aquariums, terrariums, and related systems.",
   "source_repo": "techgardeners/atlarium-mcp",
   "source_url": "https://github.com/techgardeners/atlarium-mcp",
-  "install": "npx -y atlarium-mcp"
+  "install": "# git clone --depth 1 https://github.com/techgardeners/atlarium-mcp\n# See source for mcpServers config block"
 }

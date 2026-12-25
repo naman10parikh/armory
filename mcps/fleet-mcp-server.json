@@ -3,5 +3,5 @@
   "description": "Enables semantic search, recommendations, and similar crate lookups for Rust crates via vector embeddings.",
   "source_repo": "SuperInstance/fleet-mcp-server",
   "source_url": "https://github.com/SuperInstance/fleet-mcp-server",
-  "install": "npx -y fleet-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/SuperInstance/fleet-mcp-server\n# See source for mcpServers config block"
 }

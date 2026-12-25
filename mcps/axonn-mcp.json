@@ -3,5 +3,5 @@
   "description": "MCP server for Axonn, enabling access to US energy regulatory filings, real-time ISO prices, and market data.",
   "source_repo": "beee003/axonn-mcp",
   "source_url": "https://github.com/beee003/axonn-mcp",
-  "install": "npx -y axonn-mcp"
+  "install": "# git clone --depth 1 https://github.com/beee003/axonn-mcp\n# See source for mcpServers config block"
 }

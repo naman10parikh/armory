@@ -3,5 +3,5 @@
   "description": "Connects your Amazing Marvin productivity system with AI assistants like Claude for intelligent task management, enabling personalized productivity advice and seamless task operations.",
   "source_repo": "qemqemqem/Amazing-Marvin-MCP",
   "source_url": "https://github.com/qemqemqem/Amazing-Marvin-MCP",
-  "install": "npx -y Amazing-Marvin-MCP"
+  "install": "# git clone --depth 1 https://github.com/qemqemqem/Amazing-Marvin-MCP\n# See source for mcpServers config block"
 }

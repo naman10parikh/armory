@@ -3,5 +3,5 @@
   "description": "A legacy MCP server for Avanan cloud email security, providing tools to manage threat detection, email policies, and security incidents through Avanan's API.",
   "source_repo": "wyre-technology/avanan-legacy-mcp",
   "source_url": "https://github.com/wyre-technology/avanan-legacy-mcp",
-  "install": "npx -y avanan-legacy-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyre-technology/avanan-legacy-mcp\n# See source for mcpServers config block"
 }

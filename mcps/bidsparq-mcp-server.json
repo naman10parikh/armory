@@ -3,5 +3,5 @@
   "description": "Query federal RFP, subaward, pricing, and vendor data from AI clients via 55 tools, including procurement contact graph and contract vehicle intelligence.",
   "source_repo": "n0edlg/bidsparq-mcp-server",
   "source_url": "https://github.com/n0edlg/bidsparq-mcp-server",
-  "install": "npx -y bidsparq-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/n0edlg/bidsparq-mcp-server\n# See source for mcpServers config block"
 }

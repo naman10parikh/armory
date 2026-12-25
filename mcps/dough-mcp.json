@@ -3,5 +3,5 @@
   "description": "A read-only MCP server for the Dough personal finance app, enabling assistants to query financial data like balances, transactions, and budgets through natural language.",
   "source_repo": "rollecode/dough-mcp",
   "source_url": "https://github.com/rollecode/dough-mcp",
-  "install": "npx -y dough-mcp"
+  "install": "# git clone --depth 1 https://github.com/rollecode/dough-mcp\n# See source for mcpServers config block"
 }

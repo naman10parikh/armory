@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "haakonjacobsen/ssb-mcp",
   "source_url": "https://mcp.so/server/ssb-mcp/haakonjacobsen",
-  "install": "npx -y ssb-mcp"
+  "install": "# git clone --depth 1 https://github.com/haakonjacobsen/ssb-mcp\n# See source for mcpServers config block"
 }

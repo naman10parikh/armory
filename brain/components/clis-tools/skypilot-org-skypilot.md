@@ -5,7 +5,7 @@ description: >
   The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.
 source_repo: skypilot-org/skypilot
 source_url: https://github.com/skypilot-org/skypilot
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11010
@@ -18,13 +18,17 @@ forks: 1435
 pushed_at: "2026-12-25T07:31:50Z"
 ---
 ## What it is
-The AI Compute Platform for frontier teams. SkyPilot turns fragmented AI compute into one AI supercomputer, so frontier AI teams build custom intelligence faster.
+Runs AI jobs on many clouds and on Kubernetes, and ships its own agent skill.
 
 ## When to use it
-See the source: https://github.com/skypilot-org/skypilot
+When an agent must run a training or batch job on whichever cloud has a GPU.
 
 ## How to install / invoke
-See the source README: https://github.com/skypilot-org/skypilot
+```bash
+claude plugin marketplace add skypilot-org/skypilot
+claude plugin install skypilot@skypilot
+```
+Other agents: see `agent/INSTALL.md`. It starts paid machines: set a spend limit first.
 
 ## Notes
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

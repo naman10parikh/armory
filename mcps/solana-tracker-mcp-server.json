@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "8bitsats/SOLANA_TRACKER_MCP_SERVER",
   "source_url": "https://mcp.so/server/SOLANA_TRACKER_MCP_SERVER/8bitsats",
-  "install": "npx -y SOLANA_TRACKER_MCP_SERVER"
+  "install": "# git clone --depth 1 https://github.com/8bitsats/SOLANA_TRACKER_MCP_SERVER\n# See source for mcpServers config block"
 }

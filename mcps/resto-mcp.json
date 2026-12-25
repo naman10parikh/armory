@@ -3,5 +3,5 @@
   "description": "Searches restaurants via Google Places API and returns an interactive carousel, ready for Mistral Le Chat / Alpic.",
   "source_repo": "aristochatti/restaurant-mcp",
   "source_url": "https://github.com/aristochatti/restaurant-mcp",
-  "install": "npx -y restaurant-mcp"
+  "install": "# git clone --depth 1 https://github.com/aristochatti/restaurant-mcp\n# See source for mcpServers config block"
 }

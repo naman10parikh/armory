@@ -3,5 +3,5 @@
   "description": "Exposes Composio tools and actions (Gmail, Linear, etc.) as MCP-compatible tools for language models to interact with in a structured way.",
   "source_repo": "comigor/composio-mcp-server",
   "source_url": "https://github.com/comigor/composio-mcp-server",
-  "install": "npx -y composio-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/comigor/composio-mcp-server\n# See source for mcpServers config block"
 }

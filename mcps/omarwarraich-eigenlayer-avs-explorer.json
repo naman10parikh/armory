@@ -3,5 +3,5 @@
   "description": "Integrates with EigenLayer's API to provide detailed information about Active Validator Services (AVS) through a single tool that retrieves and analyzes validator data for users exploring the decentralized validation ecosystem.",
   "source_repo": "omarmwarraich/eigenlayer-mcp",
   "source_url": "https://github.com/omarmwarraich/eigenlayer-mcp",
-  "install": "npx -y eigenlayer-mcp"
+  "install": "# git clone --depth 1 https://github.com/omarmwarraich/eigenlayer-mcp\n# See source for mcpServers config block"
 }

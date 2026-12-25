@@ -3,5 +3,5 @@
   "description": "Enables planning bike routes using the BRouter engine, with support for waypoints, route profiles, and exporting routes as GPX or other formats.",
   "source_repo": "mzorz/bikerouter-mcp",
   "source_url": "https://github.com/mzorz/bikerouter-mcp",
-  "install": "npx -y bikerouter-mcp"
+  "install": "# git clone --depth 1 https://github.com/mzorz/bikerouter-mcp\n# See source for mcpServers config block"
 }

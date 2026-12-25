@@ -3,5 +3,5 @@
   "description": "Scrapes and indexes Strands Agents documentation into Elasticsearch, providing a searchable MCP server for Amazon Q and other AI assistants.",
   "source_repo": "ShawnKyzer/strands-mcp",
   "source_url": "https://github.com/ShawnKyzer/strands-mcp",
-  "install": "npx -y strands-mcp"
+  "install": "# git clone --depth 1 https://github.com/ShawnKyzer/strands-mcp\n# See source for mcpServers config block"
 }

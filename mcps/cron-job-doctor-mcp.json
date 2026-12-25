@@ -3,5 +3,5 @@
   "description": "Diagnoses scheduled GitHub Actions workflows for anomalies like stuck jobs, retry storms, duration creep, or recent failures.",
   "source_repo": "jtaylor98/cron-job-doctor-mcp",
   "source_url": "https://github.com/jtaylor98/cron-job-doctor-mcp",
-  "install": "npx -y cron-job-doctor-mcp"
+  "install": "# git clone --depth 1 https://github.com/jtaylor98/cron-job-doctor-mcp\n# See source for mcpServers config block"
 }

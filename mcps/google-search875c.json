@@ -3,5 +3,5 @@
   "description": "Bypasses Google search anti-bot mechanisms with advanced browser fingerprinting and automatic CAPTCHA handling to provide real-time, multi-language search capabilities for external tools.",
   "source_repo": "modelcontextprotocol-servers/google-search-mcp",
   "source_url": "https://github.com/modelcontextprotocol-servers/google-search-mcp",
-  "install": "npx -y google-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/modelcontextprotocol-servers/google-search-mcp\n# See source for mcpServers config block"
 }

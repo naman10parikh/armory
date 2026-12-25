@@ -3,5 +3,5 @@
   "description": "Provides a flexible bridge to Shopify store data, enabling interaction with product, order, and inventory information through GraphQL queries for e-commerce managers and developers",
   "source_repo": "codeyogi911/shopify-mcp",
   "source_url": "https://github.com/codeyogi911/shopify-mcp",
-  "install": "npx -y shopify-mcp"
+  "install": "# git clone --depth 1 https://github.com/codeyogi911/shopify-mcp\n# See source for mcpServers config block"
 }

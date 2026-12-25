@@ -3,5 +3,5 @@
   "description": "Enables natural language interaction with your T-Invest brokerage account for portfolio analysis, dividend tracking, and optional trading with safety confirmations.",
   "source_repo": "human-turn/t-invest-mcp",
   "source_url": "https://github.com/human-turn/t-invest-mcp",
-  "install": "npx -y t-invest-mcp"
+  "install": "# git clone --depth 1 https://github.com/human-turn/t-invest-mcp\n# See source for mcpServers config block"
 }

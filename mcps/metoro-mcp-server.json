@@ -3,5 +3,5 @@
   "description": "MCP server enabling AI assistants to query and analyze Kubernetes telemetry data collected via eBPF instrumentation for observability and optimization.",
   "source_repo": "metoro-io/metoro-mcp-server",
   "source_url": "https://github.com/metoro-io/metoro-mcp-server",
-  "install": "npx -y metoro-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/metoro-io/metoro-mcp-server\n# See source for mcpServers config block"
 }

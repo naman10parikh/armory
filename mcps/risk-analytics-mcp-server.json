@@ -3,5 +3,5 @@
   "description": "Provides AI agents with quantitative risk tools such as VaR, expected shortfall, GARCH volatility, backtesting, stress testing, tail risk analysis, and credit scoring using synthetic or user-supplied data.",
   "source_repo": "chenxi-bot21/risk-analytics-mcp-server",
   "source_url": "https://github.com/chenxi-bot21/risk-analytics-mcp-server",
-  "install": "npx -y risk-analytics-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/chenxi-bot21/risk-analytics-mcp-server\n# See source for mcpServers config block"
 }

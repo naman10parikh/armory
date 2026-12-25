@@ -3,5 +3,5 @@
   "description": "Remote MCP connector for AgentSearch API that exposes web search, instant answers, and URL-to-clean-text fetching as typed MCP tools for agents and RAG pipelines.",
   "source_repo": "IsaiahDupree/agentsearch-mcp",
   "source_url": "https://github.com/IsaiahDupree/agentsearch-mcp",
-  "install": "npx -y agentsearch-mcp"
+  "install": "# git clone --depth 1 https://github.com/IsaiahDupree/agentsearch-mcp\n# See source for mcpServers config block"
 }

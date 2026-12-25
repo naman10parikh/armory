@@ -3,5 +3,5 @@
   "description": "Exposes local markdown documentation, notes, and knowledge bases to AI tools via the Model Context Protocol without embeddings or uploading.",
   "source_repo": "ly2xxx/md-mcp",
   "source_url": "https://github.com/ly2xxx/md-mcp",
-  "install": "npx -y md-mcp"
+  "install": "# git clone --depth 1 https://github.com/ly2xxx/md-mcp\n# See source for mcpServers config block"
 }

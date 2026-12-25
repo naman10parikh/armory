@@ -3,5 +3,5 @@
   "description": "Provides SQL database access through the RBDC framework, supporting SQLite, MySQL, PostgreSQL, and MSSQL with connection pooling for executing queries, data modifications, and monitoring database connections.",
   "source_repo": "rbatis/rbdc-mcp",
   "source_url": "https://github.com/rbatis/rbdc-mcp",
-  "install": "npx -y rbdc-mcp"
+  "install": "# git clone --depth 1 https://github.com/rbatis/rbdc-mcp\n# See source for mcpServers config block"
 }

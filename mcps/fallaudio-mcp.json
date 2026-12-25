@@ -3,5 +3,5 @@
   "description": "Exposes audio processing tools (inspect, normalize, trim, fade, gain, filter, speed, reverse) as MCP tools, enabling Claude to manipulate WAV files through natural language commands.",
   "source_repo": "sjgant80-hub/fallaudio-mcp",
   "source_url": "https://github.com/sjgant80-hub/fallaudio-mcp",
-  "install": "npx -y fallaudio-mcp"
+  "install": "# git clone --depth 1 https://github.com/sjgant80-hub/fallaudio-mcp\n# See source for mcpServers config block"
 }

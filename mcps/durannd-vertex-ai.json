@@ -3,5 +3,5 @@
   "description": "Offload repository analysis and screenshot understanding to Google Vertex AI.",
   "source_repo": "durannd/vertex-ai-mcp",
   "source_url": "https://github.com/durannd/vertex-ai-mcp",
-  "install": "npx -y vertex-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/durannd/vertex-ai-mcp\n# See source for mcpServers config block"
 }

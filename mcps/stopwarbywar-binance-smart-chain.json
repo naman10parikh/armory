@@ -3,5 +3,5 @@
   "description": "Enables blockchain operations on Binance Smart Chain including token deployment, trading, and asset management through Web3.py integration with PancakeSwap V3 for cryptocurrency workflows.",
   "source_repo": "stopwarbywar/beeper-mcp-server",
   "source_url": "https://github.com/stopwarbywar/beeper-mcp-server",
-  "install": "npx -y beeper-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/stopwarbywar/beeper-mcp-server\n# See source for mcpServers config block"
 }

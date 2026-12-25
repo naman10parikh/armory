@@ -3,5 +3,5 @@
   "description": "Enables searching 12M+ verified businesses across 10 countries and 19 directories, with tools for lead generation, competitive analysis, and market research.",
   "source_repo": "BigJai/opendirectories-mcp",
   "source_url": "https://github.com/BigJai/opendirectories-mcp",
-  "install": "npx -y opendirectories-mcp"
+  "install": "# git clone --depth 1 https://github.com/BigJai/opendirectories-mcp\n# See source for mcpServers config block"
 }

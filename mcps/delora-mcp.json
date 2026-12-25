@@ -3,5 +3,5 @@
   "description": "Enables cross-chain quote retrieval, chain/token information, and tool discovery via the Delora API.",
   "source_repo": "DeloraProtocol/delora-mcp",
   "source_url": "https://github.com/DeloraProtocol/delora-mcp",
-  "install": "npx -y delora-mcp"
+  "install": "# git clone --depth 1 https://github.com/DeloraProtocol/delora-mcp\n# See source for mcpServers config block"
 }

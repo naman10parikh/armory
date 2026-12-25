@@ -3,5 +3,5 @@
   "description": "An MCP server that lets AI agents delegate domain-specific tasks to local Ollama models, using purpose-built specialists for structured tasks like config generation, parsing, and validation.",
   "source_repo": "byrn-baker/ollama-domain-experts-mcp",
   "source_url": "https://github.com/byrn-baker/ollama-domain-experts-mcp",
-  "install": "npx -y ollama-domain-experts-mcp"
+  "install": "# git clone --depth 1 https://github.com/byrn-baker/ollama-domain-experts-mcp\n# See source for mcpServers config block"
 }

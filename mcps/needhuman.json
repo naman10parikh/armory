@@ -3,5 +3,5 @@
   "description": "Human-as-a-Service API for AI agents to delegate tasks requiring real humans.",
   "source_repo": "mariusaure/needhuman-mcp",
   "source_url": "https://github.com/mariusaure/needhuman-mcp",
-  "install": "npx -y needhuman-mcp"
+  "install": "# git clone --depth 1 https://github.com/mariusaure/needhuman-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides AI coding agents with structured Git repository context including project state, code structure, activity, and risk analysis without modifying or uploading code.",
   "source_repo": "TamiShaks-2/git-context-mcp",
   "source_url": "https://github.com/TamiShaks-2/git-context-mcp",
-  "install": "npx -y git-context-mcp"
+  "install": "# git clone --depth 1 https://github.com/TamiShaks-2/git-context-mcp\n# See source for mcpServers config block"
 }

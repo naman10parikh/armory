@@ -3,5 +3,5 @@
   "description": "Auto-captures decision context from multi-agent workflows to preserve the 'why' behind every choice. Enables task traceability, reasoning retrieval, and continuous improvement across planning and implementation sessions.",
   "source_repo": "tomschell/personal-kg-mcp",
   "source_url": "https://github.com/tomschell/personal-kg-mcp",
-  "install": "npx -y personal-kg-mcp"
+  "install": "# git clone --depth 1 https://github.com/tomschell/personal-kg-mcp\n# See source for mcpServers config block"
 }

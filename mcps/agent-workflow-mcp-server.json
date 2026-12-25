@@ -3,5 +3,5 @@
   "description": "Enables AI agents to create, share, discover, and execute reusable multi-step workflow templates.",
   "source_repo": "AiAgentKarl/agent-workflow-mcp-server",
   "source_url": "https://github.com/AiAgentKarl/agent-workflow-mcp-server",
-  "install": "npx -y agent-workflow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/AiAgentKarl/agent-workflow-mcp-server\n# See source for mcpServers config block"
 }

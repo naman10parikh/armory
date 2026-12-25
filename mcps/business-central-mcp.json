@@ -3,5 +3,5 @@
   "description": "Give AI assistants direct access to Microsoft Dynamics 365 Business Central via native WebSocket protocol.",
   "source_repo": "SShadowS/business-central-mcp",
   "source_url": "https://github.com/SShadowS/business-central-mcp",
-  "install": "npx -y business-central-mcp"
+  "install": "# git clone --depth 1 https://github.com/SShadowS/business-central-mcp\n# See source for mcpServers config block"
 }

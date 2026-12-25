@@ -3,5 +3,5 @@
   "description": "Provides AI agents with direct access to SEC filing intelligence, company fundamentals, dilution risk scoring, and cross-company analytics for financial research.",
   "source_repo": "signal8ai/signal8-mcp",
   "source_url": "https://github.com/signal8ai/signal8-mcp",
-  "install": "npx -y signal8-mcp"
+  "install": "# git clone --depth 1 https://github.com/signal8ai/signal8-mcp\n# See source for mcpServers config block"
 }

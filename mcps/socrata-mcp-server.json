@@ -3,5 +3,5 @@
   "description": "Search and query government open-data portals (Socrata SODA API).",
   "source_repo": "",
   "source_url": "https://socrata.caseyjhand.com/mcp",
-  "install": "# git clone --depth 1 https://socrata.caseyjhand.com/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://socrata.caseyjhand.com/mcp"
 }

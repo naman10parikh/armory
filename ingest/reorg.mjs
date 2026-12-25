@@ -138,7 +138,8 @@ function mergeDir(srcDir, dstDir, label) {
 
   // Remove source dir if now empty (after apply)
   if (!DRY_RUN) {
-    const remaining = readdirSync(srcDir).filter((f) => statSync(join(srcDir, f)).isFile());
+    // Subfolders are not merged above, so they count as remaining: a source that still has one is kept.
+    const remaining = readdirSync(srcDir);
     if (remaining.length === 0) {
       try {
         execSync(`git rm -r --cached "${srcDir}" 2>/dev/null; rm -rf "${srcDir}"`, {
@@ -150,7 +151,7 @@ function mergeDir(srcDir, dstDir, label) {
         console.log(`  rmdir ${label}/  (fs-only)`);
       }
     } else {
-      console.log(`  WARN: ${remaining.length} file(s) still in ${srcDir} after merge (check manually)`);
+      console.log(`  WARN: ${remaining.length} file(s) or folder(s) still in ${srcDir} after merge (check manually)`);
     }
   }
 

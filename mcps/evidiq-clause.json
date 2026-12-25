@@ -3,5 +3,5 @@
   "description": "Decodes agreements and policy documents into plain language with verified citations, risk flags, obligation calendars, and comparisons, running in TEE-attested enclaves and producing cryptographically sealed, anchored reports.",
   "source_repo": "evidiq/evidiq-clause-mcp",
   "source_url": "https://github.com/evidiq/evidiq-clause-mcp",
-  "install": "npx -y evidiq-clause-mcp"
+  "install": "# git clone --depth 1 https://github.com/evidiq/evidiq-clause-mcp\n# See source for mcpServers config block"
 }

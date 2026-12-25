@@ -3,5 +3,5 @@
   "description": "Unified OSINT and reconnaissance intelligence aggregating 12 data sources into 37 tools.",
   "source_repo": "badchars/osint-mcp-server",
   "source_url": "https://github.com/badchars/osint-mcp-server",
-  "install": "npx -y osint-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/badchars/osint-mcp-server\n# See source for mcpServers config block"
 }

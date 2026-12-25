@@ -3,5 +3,5 @@
   "description": "A Rust MCP server for SQL Server Express LocalDB on Windows, enabling AI agents to create and manage LocalDB instances, run T-SQL scripts, and find/attach loose database files.",
   "source_repo": "HermesSilva/LocalDB-MCP",
   "source_url": "https://github.com/HermesSilva/LocalDB-MCP",
-  "install": "npx -y LocalDB-MCP"
+  "install": "# git clone --depth 1 https://github.com/HermesSilva/LocalDB-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Bridges to Kibela's knowledge management platform, enabling search, creation, and management of notes, folders, comments, and groups within workspaces through GraphQL API calls.",
   "source_repo": "kibela/kibela-mcp-server",
   "source_url": "https://github.com/kibela/kibela-mcp-server",
-  "install": "npx -y kibela-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kibela/kibela-mcp-server\n# See source for mcpServers config block"
 }

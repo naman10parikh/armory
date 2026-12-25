@@ -3,5 +3,5 @@
   "description": "Enables troubleshooting of LDAP directory services through natural language queries, providing health diagnostics, replication status, performance metrics, log analysis, and configuration comparisons across multiple servers.",
   "source_repo": "droideck/ldap-assistant-mcp",
   "source_url": "https://github.com/droideck/ldap-assistant-mcp",
-  "install": "npx -y ldap-assistant-mcp"
+  "install": "# git clone --depth 1 https://github.com/droideck/ldap-assistant-mcp\n# See source for mcpServers config block"
 }

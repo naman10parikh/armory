@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to control YouTube Live Streaming, including creating broadcasts, managing chat, and monitoring stream health via MCP tools.",
   "source_repo": "iamstefanp/youtube-mcp",
   "source_url": "https://github.com/iamstefanp/youtube-mcp",
-  "install": "npx -y youtube-mcp"
+  "install": "# git clone --depth 1 https://github.com/iamstefanp/youtube-mcp\n# See source for mcpServers config block"
 }

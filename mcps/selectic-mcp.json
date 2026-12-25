@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to call, text, and email businesses on your behalf, read back transcripts, recordings, and replies.",
   "source_repo": "selectic-ai/selectic-mcp",
   "source_url": "https://github.com/selectic-ai/selectic-mcp",
-  "install": "npx -y selectic-mcp"
+  "install": "# git clone --depth 1 https://github.com/selectic-ai/selectic-mcp\n# See source for mcpServers config block"
 }

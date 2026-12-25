@@ -3,5 +3,5 @@
   "description": "Enables image recognition using vision models via OpenAI-compatible APIs, supporting multiple platforms like OpenAI, DeepSeek, and Ollama.",
   "source_repo": "stzhiyang/api-vision-mcp",
   "source_url": "https://github.com/stzhiyang/api-vision-mcp",
-  "install": "npx -y api-vision-mcp"
+  "install": "# git clone --depth 1 https://github.com/stzhiyang/api-vision-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides identity, permission, audit, and recall for healthcare AI agents, with tools for registering agents, checking permissions, recording actions, and verifying audit integrity.",
   "source_repo": "haverAI/haver-governance-mcp",
   "source_url": "https://github.com/haverAI/haver-governance-mcp",
-  "install": "npx -y haver-governance-mcp"
+  "install": "# git clone --depth 1 https://github.com/haverAI/haver-governance-mcp\n# See source for mcpServers config block"
 }

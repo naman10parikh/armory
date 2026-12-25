@@ -3,5 +3,5 @@
   "description": "MCP server for Java branch coverage analysis using JaCoCo. Enables agent-style coverage feedback with per-test-class granularity and uncovered line identification.",
   "source_repo": "ProgrammerDream/coverage-mcp",
   "source_url": "https://github.com/ProgrammerDream/coverage-mcp",
-  "install": "npx -y coverage-mcp"
+  "install": "# git clone --depth 1 https://github.com/ProgrammerDream/coverage-mcp\n# See source for mcpServers config block"
 }

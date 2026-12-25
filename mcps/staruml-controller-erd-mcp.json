@@ -3,5 +3,5 @@
   "description": "An MCP server for AI assistants to programmatically create and manage Entity-Relationship Diagrams in StarUML, including full CRUD operations and PostgreSQL DDL generation.",
   "source_repo": "pontasan/staruml-controller-erd-mcp",
   "source_url": "https://github.com/pontasan/staruml-controller-erd-mcp",
-  "install": "npx -y staruml-controller-erd-mcp"
+  "install": "# git clone --depth 1 https://github.com/pontasan/staruml-controller-erd-mcp\n# See source for mcpServers config block"
 }

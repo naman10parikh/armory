@@ -3,5 +3,5 @@
   "description": "A MCP Server and an extension enables natural language control of NVIDIA Isaac Sim, Lab, OpenUSD and etc.",
   "source_repo": "omni-mcp/isaac-sim-mcp",
   "source_url": "https://github.com/omni-mcp/isaac-sim-mcp",
-  "install": "npx -y isaac-sim-mcp"
+  "install": "# git clone --depth 1 https://github.com/omni-mcp/isaac-sim-mcp\n# See source for mcpServers config block"
 }

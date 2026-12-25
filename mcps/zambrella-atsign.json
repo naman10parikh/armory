@@ -3,5 +3,5 @@
   "description": "Integrates with the atPlatform decentralized ecosystem to provide atSign data operations including atKey listing with filtering and value retrieval, plus comprehensive atPlatform documentation for building decentralized identity applications.",
   "source_repo": "zambrella/at_mcp_server",
   "source_url": "https://github.com/zambrella/at_mcp_server",
-  "install": "npx -y at_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/zambrella/at_mcp_server\n# See source for mcpServers config block"
 }

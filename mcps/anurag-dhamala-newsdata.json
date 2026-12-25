@@ -3,5 +3,5 @@
   "description": "Fetches the latest news and sources based on country and language using newsdata.io.",
   "source_repo": "anurag-dhamala/news-mcp-server",
   "source_url": "https://github.com/anurag-dhamala/news-mcp-server",
-  "install": "npx -y news-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/anurag-dhamala/news-mcp-server\n# See source for mcpServers config block"
 }

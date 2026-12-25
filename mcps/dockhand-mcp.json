@@ -3,5 +3,5 @@
   "description": "Exposes the Dockhand Docker management API as tools for LLMs, enabling container, stack, image, volume, and network management via natural language.",
   "source_repo": "markhaines/dockhand-mcp",
   "source_url": "https://github.com/markhaines/dockhand-mcp",
-  "install": "npx -y dockhand-mcp"
+  "install": "# git clone --depth 1 https://github.com/markhaines/dockhand-mcp\n# See source for mcpServers config block"
 }

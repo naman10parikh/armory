@@ -3,5 +3,5 @@
   "description": "Enables AI agents to access prebuilt actions for 130+ SaaS integrations via Paragon's ActionKit, with automatic OAuth and API key flows.",
   "source_repo": "useparagon/paragon-mcp",
   "source_url": "https://github.com/useparagon/paragon-mcp",
-  "install": "npx -y paragon-mcp"
+  "install": "# git clone --depth 1 https://github.com/useparagon/paragon-mcp\n# See source for mcpServers config block"
 }

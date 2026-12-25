@@ -3,5 +3,5 @@
   "description": "Integrates with Discord's API to provide server management capabilities including messaging, moderation, role management, event scheduling, and community administration through 46+ specialized tools with robust error handling and deployment support.",
   "source_repo": "aj-geddes/discord-agent-mcp",
   "source_url": "https://github.com/aj-geddes/discord-agent-mcp",
-  "install": "npx -y discord-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/aj-geddes/discord-agent-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server for interacting with VictoriaMetrics database.",
   "source_repo": "yincongcyincong/VictoriaMetrics-mcp-server",
   "source_url": "https://github.com/yincongcyincong/VictoriaMetrics-mcp-server",
-  "install": "npx -y VictoriaMetrics-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yincongcyincong/VictoriaMetrics-mcp-server\n# See source for mcpServers config block"
 }

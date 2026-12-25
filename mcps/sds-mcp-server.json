@@ -3,5 +3,5 @@
   "description": "MCP server that lets users search Safety Data Sheets (SDS) by chemical or product name, returning records with direct links to SDS documents.",
   "source_repo": "cat-people-82/sds-mcp-server",
   "source_url": "https://github.com/cat-people-82/sds-mcp-server",
-  "install": "npx -y sds-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cat-people-82/sds-mcp-server\n# See source for mcpServers config block"
 }

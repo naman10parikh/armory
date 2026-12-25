@@ -3,5 +3,5 @@
   "description": "A financial data MCP server providing stock, fund, macroeconomic, and news queries through Tushare and Baidu News.",
   "source_repo": "jackdark425/aigroup-market-mcp",
   "source_url": "https://github.com/jackdark425/aigroup-market-mcp",
-  "install": "npx -y aigroup-market-mcp"
+  "install": "# git clone --depth 1 https://github.com/jackdark425/aigroup-market-mcp\n# See source for mcpServers config block"
 }

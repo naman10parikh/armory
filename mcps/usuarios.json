@@ -3,5 +3,5 @@
   "description": "Creates synthetic user profiles from research data to validate service designs through natural conversation.",
   "source_repo": "Sebtiago/usuarios-mcp",
   "source_url": "https://github.com/Sebtiago/usuarios-mcp",
-  "install": "npx -y usuarios-mcp"
+  "install": "# git clone --depth 1 https://github.com/Sebtiago/usuarios-mcp\n# See source for mcpServers config block"
 }

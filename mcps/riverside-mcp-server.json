@@ -3,5 +3,5 @@
   "description": "MCP server for the Riverside Business API v3, enabling management of recordings, exports, webinars, timeline exports, and more through natural language in MCP clients.",
   "source_repo": "edpreble/riverside-mcp-server",
   "source_url": "https://github.com/edpreble/riverside-mcp-server",
-  "install": "npx -y riverside-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/edpreble/riverside-mcp-server\n# See source for mcpServers config block"
 }

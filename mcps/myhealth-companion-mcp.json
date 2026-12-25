@@ -3,5 +3,5 @@
   "description": "Enables users to understand lab test results, check food-drug interactions, and get medication information from official Korean sources. Offers personalized insights based on user's health profile and current medications.",
   "source_repo": "colinkkk/medical-helper-mcp",
   "source_url": "https://github.com/colinkkk/medical-helper-mcp",
-  "install": "npx -y medical-helper-mcp"
+  "install": "# git clone --depth 1 https://github.com/colinkkk/medical-helper-mcp\n# See source for mcpServers config block"
 }

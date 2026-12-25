@@ -3,5 +3,5 @@
   "description": "Integrates with the Unstructured API to enable document processing operations including managing connectors and workflows for extracting structured information from documents without switching tools.",
   "source_repo": "unstructured-io/uns-mcp",
   "source_url": "https://github.com/unstructured-io/uns-mcp",
-  "install": "npx -y uns-mcp"
+  "install": "# git clone --depth 1 https://github.com/unstructured-io/uns-mcp\n# See source for mcpServers config block"
 }

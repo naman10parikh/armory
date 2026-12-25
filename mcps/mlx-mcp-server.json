@@ -3,5 +3,5 @@
   "description": "Bridges Claude Code and Claude Desktop to a locally-running LLM, optimized for MLX LM on Apple Silicon with support for any OpenAI-compatible backend.",
   "source_repo": "deresolution20/mlx-mcp-server",
   "source_url": "https://github.com/deresolution20/mlx-mcp-server",
-  "install": "npx -y mlx-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/deresolution20/mlx-mcp-server\n# See source for mcpServers config block"
 }

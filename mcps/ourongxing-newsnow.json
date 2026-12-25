@@ -3,5 +3,5 @@
   "description": "Provides a bridge to the NewsNow platform for retrieving trending and latest news from various sources with customizable result limits and markdown-formatted output.",
   "source_repo": "ourongxing/newsnow-mcp-server",
   "source_url": "https://github.com/ourongxing/newsnow-mcp-server",
-  "install": "npx -y newsnow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ourongxing/newsnow-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Fugle MCP server for stock market data and trading, supporting real-time quotes, historical data, and optional order execution.",
   "source_repo": "fugle-dev/fugle-mcp-server",
   "source_url": "https://github.com/fugle-dev/fugle-mcp-server",
-  "install": "npx -y fugle-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/fugle-dev/fugle-mcp-server\n# See source for mcpServers config block"
 }

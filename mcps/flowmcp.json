@@ -3,5 +3,5 @@
   "description": "Cross-model AI memory persistence server that gives every AI tool you use access to the same persistent memory.",
   "source_repo": "tydeck1016/flow-mcp-server",
   "source_url": "https://github.com/tydeck1016/flow-mcp-server",
-  "install": "npx -y flow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tydeck1016/flow-mcp-server\n# See source for mcpServers config block"
 }

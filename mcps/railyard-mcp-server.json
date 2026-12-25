@@ -3,5 +3,5 @@
   "description": "Provides read and write access to Railyard projects and organizations via the Model Context Protocol, enabling project management, validation, export, and org administration through natural language.",
   "source_repo": "railyard-sh/railyard-mcp",
   "source_url": "https://github.com/railyard-sh/railyard-mcp",
-  "install": "npx -y railyard-mcp"
+  "install": "# git clone --depth 1 https://github.com/railyard-sh/railyard-mcp\n# See source for mcpServers config block"
 }

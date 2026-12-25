@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search and retrieve content from Bucketeer's feature flag and experimentation documentation for accurate information.",
   "source_repo": "bucketeer-io/bucketeer-docs-local-mcp-server",
   "source_url": "https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server",
-  "install": "npx -y bucketeer-docs-local-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/bucketeer-io/bucketeer-docs-local-mcp-server\n# See source for mcpServers config block"
 }

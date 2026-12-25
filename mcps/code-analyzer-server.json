@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "vigourpt/code-analyzer-server",
   "source_url": "https://mcp.so/server/code-analyzer-server/vigourpt",
-  "install": "# git clone --depth 1 https://mcp.so/server/code-analyzer-server/vigourpt\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/vigourpt/code-analyzer-server\n# See source for mcpServers config block"
 }

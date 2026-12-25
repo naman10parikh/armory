@@ -3,5 +3,5 @@
   "description": "Enables direct access to Norwegian company data — lookup, search, roles, subunits, and live updates — through the free Brønnøysund Open Data API.",
   "source_repo": "hellosverre/brreg-mcp",
   "source_url": "https://github.com/hellosverre/brreg-mcp",
-  "install": "npx -y brreg-mcp"
+  "install": "# git clone --depth 1 https://github.com/hellosverre/brreg-mcp\n# See source for mcpServers config block"
 }

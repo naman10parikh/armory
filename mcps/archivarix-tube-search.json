@@ -3,5 +3,5 @@
   "description": "YouTube archive search MCP providing access to 1.5B+ indexed videos including deleted content and transcripts.",
   "source_repo": "archivarix-com/tube-search-mcp",
   "source_url": "https://github.com/archivarix-com/tube-search-mcp",
-  "install": "npx -y tube-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/archivarix-com/tube-search-mcp\n# See source for mcpServers config block"
 }

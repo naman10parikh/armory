@@ -3,5 +3,5 @@
   "description": "Track research attention across news, policy documents, social media, and online platforms",
   "source_repo": "altmetric/altmetric-mcp",
   "source_url": "https://github.com/altmetric/altmetric-mcp",
-  "install": "npx -y altmetric-mcp"
+  "install": "# git clone --depth 1 https://github.com/altmetric/altmetric-mcp\n# See source for mcpServers config block"
 }

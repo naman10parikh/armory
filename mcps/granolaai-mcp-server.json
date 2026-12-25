@@ -3,5 +3,5 @@
   "description": "Bridges Granola.ai meeting intelligence with Claude Desktop, enabling natural language access to meeting transcripts, notes, and insights.",
   "source_repo": "proofsh/granola-mcp-server",
   "source_url": "https://github.com/proofsh/granola-mcp-server",
-  "install": "npx -y granola-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/proofsh/granola-mcp-server\n# See source for mcpServers config block"
 }

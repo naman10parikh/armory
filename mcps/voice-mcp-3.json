@@ -3,5 +3,5 @@
   "description": "Give your AI agent a voice with x402 pay-per-call speech synthesis, offering 20 voices, 10 personas, 31 languages, and granular controls.",
   "source_repo": "forgemeshlabs/voice-mcp",
   "source_url": "https://github.com/forgemeshlabs/voice-mcp",
-  "install": "npx -y voice-mcp"
+  "install": "# git clone --depth 1 https://github.com/forgemeshlabs/voice-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An offline-first MCP server for querying Google ADK documentation using vector search, enabling AI models to access and understand ADK docs.",
   "source_repo": "nkaewam/adk-mcp",
   "source_url": "https://github.com/nkaewam/adk-mcp",
-  "install": "npx -y adk-mcp"
+  "install": "# git clone --depth 1 https://github.com/nkaewam/adk-mcp\n# See source for mcpServers config block"
 }

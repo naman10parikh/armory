@@ -3,5 +3,5 @@
   "description": "MCP server for serial ports — non-blocking reads, DTR/RTS, streaming subscriptions, port allowlist.",
   "source_repo": "qarnet/serial-mcp",
   "source_url": "https://github.com/qarnet/serial-mcp",
-  "install": "npx -y serial-mcp"
+  "install": "# git clone --depth 1 https://github.com/qarnet/serial-mcp\n# See source for mcpServers config block"
 }

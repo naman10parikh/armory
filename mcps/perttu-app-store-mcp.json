@@ -3,5 +3,5 @@
   "description": "MCP server for looking up apps, reviews, ratings, charts, in-app purchases, privacy details, and version history on Apple's App Store. It requires no API key.",
   "source_repo": "plahteenlahti/app-store-mcp",
   "source_url": "https://github.com/plahteenlahti/app-store-mcp",
-  "install": "npx -y app-store-mcp"
+  "install": "# git clone --depth 1 https://github.com/plahteenlahti/app-store-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Lets Claude Code offload cheap, mechanical tasks to opencode's free models for codebase summaries, exploration, web research, and bulk edits, saving paid tokens.",
   "source_repo": "rajib884/opencode-mcp",
   "source_url": "https://github.com/rajib884/opencode-mcp",
-  "install": "npx -y opencode-mcp"
+  "install": "# git clone --depth 1 https://github.com/rajib884/opencode-mcp\n# See source for mcpServers config block"
 }

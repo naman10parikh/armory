@@ -3,5 +3,5 @@
   "description": "Enables retrieval of CV data as JSON, listing available themes, and generating themed CV PDFs via MCP tools and REST endpoints.",
   "source_repo": "ivanprytula/cv-rest-mcp-server",
   "source_url": "https://github.com/ivanprytula/cv-rest-mcp-server",
-  "install": "npx -y cv-rest-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ivanprytula/cv-rest-mcp-server\n# See source for mcpServers config block"
 }

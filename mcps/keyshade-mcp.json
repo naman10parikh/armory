@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with Keyshade's secrets management platform, enabling secure retrieval and management of secrets via natural language.",
   "source_repo": "keyshade-xyz/keyshade-mcp",
   "source_url": "https://github.com/keyshade-xyz/keyshade-mcp",
-  "install": "npx -y keyshade-mcp"
+  "install": "# git clone --depth 1 https://github.com/keyshade-xyz/keyshade-mcp\n# See source for mcpServers config block"
 }

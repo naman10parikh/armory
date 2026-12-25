@@ -3,5 +3,5 @@
   "description": "Manage TimeZest appointments, pending requests, and ticket schedules for MSP workflows.",
   "source_repo": "sagarkalra-tech/timezest-mcp",
   "source_url": "https://github.com/sagarkalra-tech/timezest-mcp",
-  "install": "npx -y timezest-mcp"
+  "install": "# git clone --depth 1 https://github.com/sagarkalra-tech/timezest-mcp\n# See source for mcpServers config block"
 }

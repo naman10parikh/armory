@@ -3,5 +3,5 @@
   "description": "Integrates with Discourse forums through API tools and remote tool discovery, enabling search, content management, user lookup, and automated community operations with configurable security controls and authentication support.",
   "source_repo": "discourse/discourse-mcp",
   "source_url": "https://github.com/discourse/discourse-mcp",
-  "install": "npx -y discourse-mcp"
+  "install": "# git clone --depth 1 https://github.com/discourse/discourse-mcp\n# See source for mcpServers config block"
 }

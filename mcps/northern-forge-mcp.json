@@ -3,5 +3,5 @@
   "description": "Portable agent tools with typed schemas (diff, cron, units, JSON→TS, outdoor helpers, prompts). Free to try—no account required.",
   "source_repo": "Menoxcide/nf-mcp",
   "source_url": "https://github.com/Menoxcide/nf-mcp",
-  "install": "npx -y nf-mcp"
+  "install": "# git clone --depth 1 https://github.com/Menoxcide/nf-mcp\n# See source for mcpServers config block"
 }

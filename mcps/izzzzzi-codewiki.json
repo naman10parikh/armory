@@ -3,5 +3,5 @@
   "description": "Searches repos, fetches AI-generated wiki docs, and answers questions about open-source projects via codewiki.google.",
   "source_repo": "izzzzzi/codewiki-mcp",
   "source_url": "https://github.com/izzzzzi/codewiki-mcp",
-  "install": "npx -y codewiki-mcp"
+  "install": "# git clone --depth 1 https://github.com/izzzzzi/codewiki-mcp\n# See source for mcpServers config block"
 }

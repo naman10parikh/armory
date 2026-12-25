@@ -3,5 +3,5 @@
   "description": "Local-first CGM MCP for AI agents: Dexcom Developer API and FreeStyle Libre via LibreLink Up.",
   "source_repo": "davidmosiah/wellness-cgm-mcp",
   "source_url": "https://github.com/davidmosiah/wellness-cgm-mcp",
-  "install": "npx -y wellness-cgm-mcp"
+  "install": "# git clone --depth 1 https://github.com/davidmosiah/wellness-cgm-mcp\n# See source for mcpServers config block"
 }

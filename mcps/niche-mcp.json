@@ -3,5 +3,5 @@
   "description": "Editorial intelligence MCP server that helps agents discover stories worth writing about by analyzing primary sources, ranking angles, and turning signal into publishable drafts.",
   "source_repo": "sailquery/niche-mcp",
   "source_url": "https://github.com/sailquery/niche-mcp",
-  "install": "npx -y niche-mcp"
+  "install": "# git clone --depth 1 https://github.com/sailquery/niche-mcp\n# See source for mcpServers config block"
 }

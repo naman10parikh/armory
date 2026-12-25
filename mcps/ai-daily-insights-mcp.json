@@ -3,5 +3,5 @@
   "description": "Enables listing, reading, and searching daily AI news from AI Daily Insights with structured tools and no API key required.",
   "source_repo": "WhaleCupl/ai-daily-insights-mcp",
   "source_url": "https://github.com/WhaleCupl/ai-daily-insights-mcp",
-  "install": "npx -y ai-daily-insights-mcp"
+  "install": "# git clone --depth 1 https://github.com/WhaleCupl/ai-daily-insights-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search Bolivian Constitutional Court jurisprudence, legal cases, and resolutions, and download official signed PDF documents.",
   "source_repo": "israelmamani/tcp-bolivia-mcp",
   "source_url": "https://github.com/israelmamani/tcp-bolivia-mcp",
-  "install": "npx -y tcp-bolivia-mcp"
+  "install": "# git clone --depth 1 https://github.com/israelmamani/tcp-bolivia-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Reads and writes Korean Hangul Word Processor (HWP/HWPX) documents with parsing and generation capabilities.",
   "source_repo": "treesoop/hwp-mcp",
   "source_url": "https://github.com/treesoop/hwp-mcp",
-  "install": "npx -y hwp-mcp"
+  "install": "# git clone --depth 1 https://github.com/treesoop/hwp-mcp\n# See source for mcpServers config block"
 }

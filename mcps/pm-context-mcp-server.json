@@ -3,5 +3,5 @@
   "description": "A Python MCP server that gives Claude access to PM workflow data such as sprints, roadmap, blockers, and workload, using synthetic fixture data (no API keys required) and can be forked for real Linear/Jira integration.",
   "source_repo": "jackhendon/pm-mcp-server",
   "source_url": "https://github.com/jackhendon/pm-mcp-server",
-  "install": "npx -y pm-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jackhendon/pm-mcp-server\n# See source for mcpServers config block"
 }

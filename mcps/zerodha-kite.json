@@ -3,5 +3,5 @@
   "description": "Enables natural language interaction with Zerodha Kite trading platform for executing stock orders, retrieving portfolio information, and managing market transactions",
   "source_repo": "121yaseen/zerodha-mcp",
   "source_url": "https://github.com/121yaseen/zerodha-mcp",
-  "install": "npx -y zerodha-mcp"
+  "install": "# git clone --depth 1 https://github.com/121yaseen/zerodha-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Texas utility plan comparison and enrollment for electricity, internet, natural gas, water, and trash across 4,844 ZIP codes.",
   "source_repo": "utilify-io/utilify-mcp",
   "source_url": "https://github.com/utilify-io/utilify-mcp",
-  "install": "npx -y utilify-mcp"
+  "install": "# git clone --depth 1 https://github.com/utilify-io/utilify-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to author and push CAR-TER control surface layouts to paired iOS devices in real time, with tools for incremental editing, live preview, and data wiring.",
   "source_repo": "Mariner10/carter-mcp",
   "source_url": "https://github.com/Mariner10/carter-mcp",
-  "install": "npx -y carter-mcp"
+  "install": "# git clone --depth 1 https://github.com/Mariner10/carter-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Live Iran exchange rates, gold, crypto, and Toman/Rial market data for AI agents.",
   "source_repo": "arzbin-com/arzbin-mcp",
   "source_url": "https://github.com/arzbin-com/arzbin-mcp",
-  "install": "npx -y arzbin-mcp"
+  "install": "# git clone --depth 1 https://github.com/arzbin-com/arzbin-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Bridges AI assistants to Salla e-commerce stores for natural language operations on products, orders, and analytics.",
   "source_repo": "adshaa/salla-mcp-server",
   "source_url": "https://github.com/adshaa/salla-mcp-server",
-  "install": "npx -y salla-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/adshaa/salla-mcp-server\n# See source for mcpServers config block"
 }

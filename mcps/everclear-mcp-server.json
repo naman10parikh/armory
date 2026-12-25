@@ -3,5 +3,5 @@
   "description": "Provides Claude AI with direct access to Everclear.org's API endpoints for querying intents, invoices, analytics, and performing blockchain operations.",
   "source_repo": "counter-measure/everclear-mcp",
   "source_url": "https://github.com/counter-measure/everclear-mcp",
-  "install": "npx -y everclear-mcp"
+  "install": "# git clone --depth 1 https://github.com/counter-measure/everclear-mcp\n# See source for mcpServers config block"
 }

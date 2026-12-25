@@ -3,5 +3,5 @@
   "description": "An MCP server that integrates HandaaS data APIs for industrial chain analysis, enabling enterprise search, supply chain prospecting, patent analytics, and bidding intelligence.",
   "source_repo": "handaas/industry-chain-mcp-server",
   "source_url": "https://github.com/handaas/industry-chain-mcp-server",
-  "install": "npx -y industry-chain-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/handaas/industry-chain-mcp-server\n# See source for mcpServers config block"
 }

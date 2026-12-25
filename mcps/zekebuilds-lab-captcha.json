@@ -3,5 +3,5 @@
   "description": "Autonomous AI agent authentication combining proof-of-work and Lightning micropayments.",
   "source_repo": "zekebuilds-lab/captcha-mcp",
   "source_url": "https://github.com/zekebuilds-lab/captcha-mcp",
-  "install": "npx -y captcha-mcp"
+  "install": "# git clone --depth 1 https://github.com/zekebuilds-lab/captcha-mcp\n# See source for mcpServers config block"
 }

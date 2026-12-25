@@ -3,5 +3,5 @@
   "description": "Enables querying GitHub repos and stats, and managing DEV.to articles (list, create, update) through natural language.",
   "source_repo": "enjoykumawat/developer-presence-mcp",
   "source_url": "https://github.com/enjoykumawat/developer-presence-mcp",
-  "install": "npx -y developer-presence-mcp"
+  "install": "# git clone --depth 1 https://github.com/enjoykumawat/developer-presence-mcp\n# See source for mcpServers config block"
 }

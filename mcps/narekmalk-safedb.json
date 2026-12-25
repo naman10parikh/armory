@@ -3,5 +3,5 @@
   "description": "Secure MCP server for AI agent database querying with read-only guardrails and PII masking.",
   "source_repo": "narekmalk/safedb-mcp",
   "source_url": "https://github.com/narekmalk/safedb-mcp",
-  "install": "npx -y safedb-mcp"
+  "install": "# git clone --depth 1 https://github.com/narekmalk/safedb-mcp\n# See source for mcpServers config block"
 }

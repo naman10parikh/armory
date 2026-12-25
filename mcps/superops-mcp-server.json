@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with the SuperOps.ai PSA/RMM platform, providing tools for managing clients, tickets, assets, and technicians via GraphQL API.",
   "source_repo": "Matt-Beyond-Tech/superops-mcp",
   "source_url": "https://github.com/Matt-Beyond-Tech/superops-mcp",
-  "install": "npx -y superops-mcp"
+  "install": "# git clone --depth 1 https://github.com/Matt-Beyond-Tech/superops-mcp\n# See source for mcpServers config block"
 }

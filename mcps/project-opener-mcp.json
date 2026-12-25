@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "jlmelis/project-opener-mcp",
   "source_url": "https://mcp.so/server/project-opener-mcp/jlmelis",
-  "install": "npx -y project-opener-mcp"
+  "install": "# git clone --depth 1 https://github.com/jlmelis/project-opener-mcp\n# See source for mcpServers config block"
 }

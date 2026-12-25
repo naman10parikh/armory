@@ -3,5 +3,5 @@
   "description": "An MCP server for inspecting and editing StarCraft II maps and mods directly, enabling file-level manipulation of map components, triggers, scripts, and more without the Galaxy Editor UI.",
   "source_repo": "erivgout/sc2-map-editor-mcp",
   "source_url": "https://github.com/erivgout/sc2-map-editor-mcp",
-  "install": "npx -y sc2-map-editor-mcp"
+  "install": "# git clone --depth 1 https://github.com/erivgout/sc2-map-editor-mcp\n# See source for mcpServers config block"
 }

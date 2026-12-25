@@ -3,5 +3,5 @@
   "description": "Provides 40 tools to Claude for Wikipedia citation analysis, edit history, and DOI/ISBN annotation, enabling citation quality scoring and metadata enrichment without leaving the chat.",
   "source_repo": "jsobel1/wikicitation-mcp",
   "source_url": "https://github.com/jsobel1/wikicitation-mcp",
-  "install": "npx -y wikicitation-mcp"
+  "install": "# git clone --depth 1 https://github.com/jsobel1/wikicitation-mcp\n# See source for mcpServers config block"
 }

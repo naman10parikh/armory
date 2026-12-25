@@ -3,5 +3,5 @@
   "description": "Enables querying Base Network blockchain data including blocks, transactions, balances, and smart contracts on mainnet and testnet.",
   "source_repo": "u-Operating-System/basescan-mcp-server",
   "source_url": "https://github.com/u-Operating-System/basescan-mcp-server",
-  "install": "npx -y basescan-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/u-Operating-System/basescan-mcp-server\n# See source for mcpServers config block"
 }

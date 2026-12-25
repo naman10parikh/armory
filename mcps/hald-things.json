@@ -3,5 +3,5 @@
   "description": "Integrates with the Things task management app to enable natural language queries and updates for tasks, projects, and areas.",
   "source_repo": "hald/things-mcp",
   "source_url": "https://github.com/hald/things-mcp",
-  "install": "npx -y things-mcp"
+  "install": "# git clone --depth 1 https://github.com/hald/things-mcp\n# See source for mcpServers config block"
 }

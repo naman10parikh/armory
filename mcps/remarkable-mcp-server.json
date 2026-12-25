@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to read, search, and traverse your entire reMarkable library, including handwritten notes via OCR.",
   "source_repo": "SamMorrowDrums/remarkable-mcp",
   "source_url": "https://github.com/SamMorrowDrums/remarkable-mcp",
-  "install": "npx -y remarkable-mcp"
+  "install": "# git clone --depth 1 https://github.com/SamMorrowDrums/remarkable-mcp\n# See source for mcpServers config block"
 }

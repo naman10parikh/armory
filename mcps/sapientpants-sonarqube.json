@@ -3,5 +3,5 @@
   "description": "Integrates with SonarQube to provide code quality metrics, issue tracking, and quality gate status information for software development projects",
   "source_repo": "sapientpants/sonarqube-mcp-server",
   "source_url": "https://github.com/sapientpants/sonarqube-mcp-server",
-  "install": "npx -y sonarqube-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sapientpants/sonarqube-mcp-server\n# See source for mcpServers config block"
 }

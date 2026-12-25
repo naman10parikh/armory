@@ -3,5 +3,5 @@
   "description": "TriliumNext knowledge base MCP for reading and writing notes, managing hierarchies, and searching content via ETAPI.",
   "source_repo": "ovden13/trilium-mcp",
   "source_url": "https://github.com/ovden13/trilium-mcp",
-  "install": "npx -y trilium-mcp"
+  "install": "# git clone --depth 1 https://github.com/ovden13/trilium-mcp\n# See source for mcpServers config block"
 }

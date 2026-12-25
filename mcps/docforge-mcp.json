@@ -3,5 +3,5 @@
   "description": "Enables complete Office document lifecycle management for AI agents, including creation, editing, conversion, and templating of DOCX, XLSX, PPTX, PDF, and EML files.",
   "source_repo": "filhocf/docforge-mcp",
   "source_url": "https://github.com/filhocf/docforge-mcp",
-  "install": "npx -y docforge-mcp"
+  "install": "# git clone --depth 1 https://github.com/filhocf/docforge-mcp\n# See source for mcpServers config block"
 }

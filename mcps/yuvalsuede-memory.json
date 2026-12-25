@@ -3,5 +3,5 @@
   "description": "Automatically extracts and organizes project memories from conversation transcripts, maintaining both quick-access CLAUDE.md files and comprehensive .memory/state.json stores for persistent project knowledge across sessions.",
   "source_repo": "yuvalsuede/memory-mcp",
   "source_url": "https://github.com/yuvalsuede/memory-mcp",
-  "install": "npx -y memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/yuvalsuede/memory-mcp\n# See source for mcpServers config block"
 }

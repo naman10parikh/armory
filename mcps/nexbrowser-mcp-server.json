@@ -3,5 +3,5 @@
   "description": "Connects MCP clients to a local NexBrowser desktop app for browser automation, environment management, and session-isolated page inspection via the Model Context Protocol.",
   "source_repo": "nex-browser/nexbrowser-mcp",
   "source_url": "https://github.com/nex-browser/nexbrowser-mcp",
-  "install": "npx -y nexbrowser-mcp"
+  "install": "# git clone --depth 1 https://github.com/nex-browser/nexbrowser-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Personal expense tracking with SQLite storage for adding categorized expenses, retrieving filtered records, and generating summaries by category or date range.",
   "source_repo": "maroofgadiwale/own-mcp-server",
   "source_url": "https://github.com/maroofgadiwale/own-mcp-server",
-  "install": "npx -y own-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/maroofgadiwale/own-mcp-server\n# See source for mcpServers config block"
 }

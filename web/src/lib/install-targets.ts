@@ -139,6 +139,12 @@ const LAUNCHERS = [
   "python3",
 ];
 
+// node, python and uv are also ordinary words ("executes python code"), and nothing checks a local command
+// after this, so one counts only when what follows starts something: a flag, a path or a script file.
+const STARTS_LOCAL = /^--?\w|^(?:~|\.{1,2})?\/|\.(?:[cm]?[jt]s|pyz?)$/i;
+const startsLocal = (command: string, first: string): boolean =>
+  STARTS_LOCAL.test(first) || (command === "uv" && (first === "run" || first === "tool"));
+
 // Scan free text (a description) for the first plausible MCP run-command, the
 // same heuristic the CLI uses. Many migrated MCP descriptions embed
 // `Install: \`npx -y <pkg>\``, so we can surface the real command client-side.
@@ -155,6 +161,7 @@ export function parseRunCommand(text: string): RunCommand | null {
     const command = slice[0];
     const args = slice.slice(1).filter((a) => a.length > 0 && !a.includes("&&"));
     if (args.length === 0 && command !== "docker") continue;
+    if (!DOWNLOADING.has(command) && !startsLocal(command, args[0])) continue;
     return { command, args };
   }
   return null;
@@ -212,7 +219,11 @@ function mcpConfig(
 
   const json = {
     [layout.mcp.key]: {
-      [component.name]: { command: run.command, args: run.args },
+      // OpenCode (the only layout keyed "mcp") takes a typed entry with the command and its args in one array.
+      [component.name]:
+        layout.mcp.key === "mcp"
+          ? { type: "local", command: [run.command, ...run.args] }
+          : { command: run.command, args: run.args },
     },
   };
   return { config: JSON.stringify(json, null, 2), lang: "json", manual: false };
@@ -249,9 +260,14 @@ export function buildSnippet(component: Component, harness: Harness, run?: RunCo
     : null;
 
   if (fileSpec) {
+    // A hook keeps its source file's name (installHook in cli/src/install.ts). A row that points at a whole
+    // repository does not carry that name here, so only the folder is shown.
+    const hookFile = /github\.com\/[^/]+\/[^/]+\/blob\/[^/]+\/([^#?]+)/i.exec(component.source_url)?.[1].split("/").pop();
     const dest =
       type === "skills"
         ? `${fileSpec.dir}/${component.name}/SKILL.md`
+        : type === "hooks"
+        ? `${fileSpec.dir}/${hookFile ?? ""}`
         : `${fileSpec.dir}/${component.name}${fileSpec.ext}`;
     const note =
       type === "hooks"

@@ -3,5 +3,5 @@
   "description": "Plan your perfect day out, anywhere.",
   "source_repo": "yondry-ltd/yondry-mcp",
   "source_url": "https://github.com/yondry-ltd/yondry-mcp",
-  "install": "npx -y yondry-mcp"
+  "install": "# git clone --depth 1 https://github.com/yondry-ltd/yondry-mcp\n# See source for mcpServers config block"
 }

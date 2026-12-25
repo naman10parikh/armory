@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "virajsharma2000/simple-mcp-ollama-bridge",
   "source_url": "https://mcp.so/server/simple-mcp-ollama-bridge/virajsharma2000",
-  "install": "# git clone --depth 1 https://mcp.so/server/simple-mcp-ollama-bridge/virajsharma2000\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/virajsharma2000/simple-mcp-ollama-bridge\n# See source for mcpServers config block"
 }

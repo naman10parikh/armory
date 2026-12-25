@@ -3,5 +3,5 @@
   "description": "Enables querying official SINTEGRA DF tax registration data from any MCP-compatible client. Read-only server with a single tool, paid per query via prepaid credits.",
   "source_repo": "mcp-dir/sintegra_df-mcp",
   "source_url": "https://github.com/mcp-dir/sintegra_df-mcp",
-  "install": "npx -y sintegra_df-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sintegra_df-mcp\n# See source for mcpServers config block"
 }

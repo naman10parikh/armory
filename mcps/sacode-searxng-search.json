@@ -3,5 +3,5 @@
   "description": "Integrates with SearxNG privacy-focused search engine to provide web search capabilities with customizable parameters like result count, language, and time range.",
   "source_repo": "sacode/searxng-simple-mcp",
   "source_url": "https://github.com/sacode/searxng-simple-mcp",
-  "install": "npx -y searxng-simple-mcp"
+  "install": "# git clone --depth 1 https://github.com/sacode/searxng-simple-mcp\n# See source for mcpServers config block"
 }

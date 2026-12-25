@@ -3,5 +3,5 @@
   "description": "Control Linux WiFi from Claude and other MCP clients — scan, connect, debug, and automate networks (WPA-PSK, WPA2-Enterprise, EAP-TLS, Hotspot 2.0, captive portals, MAC randomization) over the Model Context Protocol.",
   "source_repo": "dogkeeper886/wpa-mcp",
   "source_url": "https://github.com/dogkeeper886/wpa-mcp",
-  "install": "npx -y wpa-mcp"
+  "install": "# git clone --depth 1 https://github.com/dogkeeper886/wpa-mcp\n# See source for mcpServers config block"
 }

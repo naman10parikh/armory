@@ -3,5 +3,5 @@
   "description": "MCP server for Stableperp options markets on Solana. Enables AI agents to fetch market liquidity, wallet portfolios, and generate secure trade links for transaction signing.",
   "source_repo": "STABLEPERP/STABLEPERP-MCP",
   "source_url": "https://github.com/STABLEPERP/STABLEPERP-MCP",
-  "install": "npx -y STABLEPERP-MCP"
+  "install": "# git clone --depth 1 https://github.com/STABLEPERP/STABLEPERP-MCP\n# See source for mcpServers config block"
 }

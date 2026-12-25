@@ -3,5 +3,5 @@
   "description": "Structured A-share announcement event feed. 16 MCP tools, 13 event types.",
   "source_repo": "NengjiangLunpi/astockevent-mcp",
   "source_url": "https://github.com/NengjiangLunpi/astockevent-mcp",
-  "install": "npx -y astockevent-mcp"
+  "install": "# git clone --depth 1 https://github.com/NengjiangLunpi/astockevent-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides a bridge between AI and Coda documents, enabling listing, creating, reading, updating, and duplicating pages for collaborative document management and content creation.",
   "source_repo": "orellazri/coda-mcp",
   "source_url": "https://github.com/orellazri/coda-mcp",
-  "install": "npx -y coda-mcp"
+  "install": "# git clone --depth 1 https://github.com/orellazri/coda-mcp\n# See source for mcpServers config block"
 }

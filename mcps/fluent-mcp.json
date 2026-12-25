@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "FluentData/fluent_mcp",
   "source_url": "https://mcp.so/server/fluent_mcp/FluentData",
-  "install": "npx -y fluent_mcp"
+  "install": "# git clone --depth 1 https://github.com/FluentData/fluent_mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "yuhuangou/wordware-mcp",
   "source_url": "https://mcp.so/server/wordware-mcp/yuhuangou",
-  "install": "npx -y wordware-mcp"
+  "install": "# git clone --depth 1 https://github.com/yuhuangou/wordware-mcp\n# See source for mcpServers config block"
 }

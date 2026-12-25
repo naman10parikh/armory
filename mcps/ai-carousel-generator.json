@@ -3,5 +3,5 @@
   "description": "Enables AI clients to generate premium 4K carousel slides from a single instruction, combining expert copywriting, AI image generation, and premium typography compositing.",
   "source_repo": "Deepak-ai-93/Deepak-mcp",
   "source_url": "https://github.com/Deepak-ai-93/Deepak-mcp",
-  "install": "npx -y Deepak-mcp"
+  "install": "# git clone --depth 1 https://github.com/Deepak-ai-93/Deepak-mcp\n# See source for mcpServers config block"
 }

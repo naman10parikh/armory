@@ -3,5 +3,5 @@
   "description": "German public procurement data (OCDS) — semantic search, tender matching with company profiles, and structured filtering.",
   "source_repo": "qune-tech/ocds-mcp",
   "source_url": "https://github.com/qune-tech/ocds-mcp",
-  "install": "npx -y ocds-mcp"
+  "install": "# git clone --depth 1 https://github.com/qune-tech/ocds-mcp\n# See source for mcpServers config block"
 }

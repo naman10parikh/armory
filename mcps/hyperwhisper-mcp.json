@@ -3,5 +3,5 @@
   "description": "Enables Cursor, Claude, and other MCP agents to interact with the HyperWhisper app for voice transcription, model management, and recording search.",
   "source_repo": "hyperwhisper-app/hyperwhisper-mcp",
   "source_url": "https://github.com/hyperwhisper-app/hyperwhisper-mcp",
-  "install": "npx -y hyperwhisper-mcp"
+  "install": "# git clone --depth 1 https://github.com/hyperwhisper-app/hyperwhisper-mcp\n# See source for mcpServers config block"
 }

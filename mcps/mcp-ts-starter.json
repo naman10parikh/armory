@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "madhukarkumar/mcp-ts-starter",
   "source_url": "https://mcp.so/server/mcp-ts-starter/madhukarkumar",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-ts-starter/madhukarkumar\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/madhukarkumar/mcp-ts-starter\n# See source for mcpServers config block"
 }

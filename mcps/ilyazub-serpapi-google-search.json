@@ -3,5 +3,5 @@
   "description": "Integrates with the SerpApi Google Search API to enable access to structured search results data for SEO tools, market research, or data aggregation services.",
   "source_repo": "serpapi/serpapi-mcp",
   "source_url": "https://github.com/serpapi/serpapi-mcp",
-  "install": "npx -y serpapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/serpapi/serpapi-mcp\n# See source for mcpServers config block"
 }

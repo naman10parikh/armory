@@ -3,5 +3,5 @@
   "description": "Enables Claude to securely read Sleeper fantasy football league data over the internet via the public API, supporting access from both Claude Desktop and mobile devices.",
   "source_repo": "dduderstadt/sleeper-fantasy-football-claude-mcp",
   "source_url": "https://github.com/dduderstadt/sleeper-fantasy-football-claude-mcp",
-  "install": "npx -y sleeper-fantasy-football-claude-mcp"
+  "install": "# git clone --depth 1 https://github.com/dduderstadt/sleeper-fantasy-football-claude-mcp\n# See source for mcpServers config block"
 }

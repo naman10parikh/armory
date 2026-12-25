@@ -3,5 +3,5 @@
   "description": "Discover WebSim projects, creators, and trending content with powerful search and filters. Inspect project details, screenshots, comments, and engagement stats to guide research and curation. Track user profiles and activity to surface influential creators and relevant assets.",
   "source_repo": "",
   "source_url": "https://smithery.ai/servers/gigachadtrey/websimm",
-  "install": "# git clone --depth 1 https://smithery.ai/servers/gigachadtrey/websimm\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://smithery.ai/servers/gigachadtrey/websimm"
 }

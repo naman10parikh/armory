@@ -3,5 +3,5 @@
   "description": "Transcriptor MCP is your choice when you need transcripts and metadata for AI, summarization, or content analysis",
   "source_repo": "samson-art/transcriptor-mcp",
   "source_url": "https://github.com/samson-art/transcriptor-mcp",
-  "install": "npx -y transcriptor-mcp"
+  "install": "# git clone --depth 1 https://github.com/samson-art/transcriptor-mcp\n# See source for mcpServers config block"
 }

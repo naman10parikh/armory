@@ -3,5 +3,5 @@
   "description": "Model Context Protocol server wrapping Microsoft Graph API for OneDrive, SharePoint, and Calendar with read and write operations, plus Teams meeting transcript support.",
   "source_repo": "juvantlabs/m365-graph-mcp-server",
   "source_url": "https://github.com/juvantlabs/m365-graph-mcp-server",
-  "install": "npx -y m365-graph-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/juvantlabs/m365-graph-mcp-server\n# See source for mcpServers config block"
 }

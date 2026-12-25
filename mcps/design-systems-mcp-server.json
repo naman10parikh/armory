@@ -3,5 +3,5 @@
   "description": "Enables AI-powered access to authoritative design systems knowledge, including W3C standards, WCAG guidelines, and best practices from 188+ curated entries via semantic vector search.",
   "source_repo": "southleft/design-systems-mcp",
   "source_url": "https://github.com/southleft/design-systems-mcp",
-  "install": "npx -y design-systems-mcp"
+  "install": "# git clone --depth 1 https://github.com/southleft/design-systems-mcp\n# See source for mcpServers config block"
 }

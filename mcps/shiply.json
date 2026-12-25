@@ -3,5 +3,5 @@
   "description": "Instant web hosting for AI agents. Publish a live site in one call, no account needed.",
   "source_repo": "stevejford/shiply-mcp",
   "source_url": "https://github.com/stevejford/shiply-mcp",
-  "install": "npx -y shiply-mcp"
+  "install": "# git clone --depth 1 https://github.com/stevejford/shiply-mcp\n# See source for mcpServers config block"
 }

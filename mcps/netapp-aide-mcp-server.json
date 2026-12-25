@@ -3,5 +3,5 @@
   "description": "MCP server that exposes NetApp AI Data Engine's RAG search for semantic document retrieval.",
   "source_repo": "NetApp/aide-mcp-server",
   "source_url": "https://github.com/NetApp/aide-mcp-server",
-  "install": "npx -y aide-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/NetApp/aide-mcp-server\n# See source for mcpServers config block"
 }

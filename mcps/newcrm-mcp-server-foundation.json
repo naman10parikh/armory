@@ -3,5 +3,5 @@
   "description": "Read-only MCP foundation server for NewCrm CRM, exposing a single /mcp endpoint and currently supporting GET /api/leads via the existing backend API without direct MongoDB access.",
   "source_repo": "JTSTBP/crm-mcp",
   "source_url": "https://github.com/JTSTBP/crm-mcp",
-  "install": "npx -y crm-mcp"
+  "install": "# git clone --depth 1 https://github.com/JTSTBP/crm-mcp\n# See source for mcpServers config block"
 }

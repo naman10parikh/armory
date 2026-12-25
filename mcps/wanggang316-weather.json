@@ -3,5 +3,5 @@
   "description": "Integrates with weather data APIs to provide real-time conditions and forecasts for location-based decision making, travel planning, and outdoor activity scheduling.",
   "source_repo": "wanggang316/zongzi-mcp",
   "source_url": "https://github.com/wanggang316/zongzi-mcp/tree/HEAD/weather",
-  "install": "npx -y zongzi-mcp"
+  "install": "# git clone --depth 1 https://github.com/wanggang316/zongzi-mcp\n# See source for mcpServers config block"
 }

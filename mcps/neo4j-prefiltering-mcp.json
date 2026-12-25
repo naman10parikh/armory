@@ -3,5 +3,5 @@
   "description": "Automatically discovers vector indexes in a Neo4j database and exposes each as a semantic search tool with metadata pre-filtering, enabling natural language queries with dynamic filter support.",
   "source_repo": "tomasonjo/neo4j-prefiltering-mcp",
   "source_url": "https://github.com/tomasonjo/neo4j-prefiltering-mcp",
-  "install": "npx -y neo4j-prefiltering-mcp"
+  "install": "# git clone --depth 1 https://github.com/tomasonjo/neo4j-prefiltering-mcp\n# See source for mcpServers config block"
 }

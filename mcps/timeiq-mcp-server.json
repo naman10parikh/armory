@@ -3,5 +3,5 @@
   "description": "A production-ready, fully anonymized Model Context Protocol (MCP) server for TimeIQ time tracking. It allows LLM agents to view and manage time entries, projects, clients, reports, invoices, expenses, services, and timesheets via a secure stdio transport.",
   "source_repo": "Tomi2k/timeiq-mcp",
   "source_url": "https://github.com/Tomi2k/timeiq-mcp",
-  "install": "npx -y timeiq-mcp"
+  "install": "# git clone --depth 1 https://github.com/Tomi2k/timeiq-mcp\n# See source for mcpServers config block"
 }

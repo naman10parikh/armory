@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage bookmarks (webpages, articles, videos) on behalf of users, including registration, categorization, tagging, and sharing.",
   "source_repo": "Piccolo123/url-manager-mcp",
   "source_url": "https://github.com/Piccolo123/url-manager-mcp",
-  "install": "npx -y url-manager-mcp"
+  "install": "# git clone --depth 1 https://github.com/Piccolo123/url-manager-mcp\n# See source for mcpServers config block"
 }

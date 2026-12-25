@@ -3,5 +3,5 @@
   "description": "Enables LLM clients to access DevSecOps tooling such as CI/CD pipeline status, vulnerability triage, log search, and dependency scanning through MCP, turning AI copilots into security-aware engineering partners.",
   "source_repo": "SumitDalavi/ai-devsecops-agent-mcp",
   "source_url": "https://github.com/SumitDalavi/ai-devsecops-agent-mcp",
-  "install": "npx -y ai-devsecops-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/SumitDalavi/ai-devsecops-agent-mcp\n# See source for mcpServers config block"
 }

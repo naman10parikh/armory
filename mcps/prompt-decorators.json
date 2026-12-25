@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "synaptiai/prompt-decorators",
   "source_url": "https://mcp.so/server/prompt-decorators/synaptiai",
-  "install": "# git clone --depth 1 https://mcp.so/server/prompt-decorators/synaptiai\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/synaptiai/prompt-decorators\n# See source for mcpServers config block"
 }

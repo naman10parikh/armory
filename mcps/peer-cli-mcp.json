@@ -3,5 +3,5 @@
   "description": "MCP bridge for calling local coding-agent CLIs (Codex, Claude) from another agent, enabling bounded tasks like code review, verification, and bug hunting.",
   "source_repo": "domucchi/peer-cli-mcp",
   "source_url": "https://github.com/domucchi/peer-cli-mcp",
-  "install": "npx -y peer-cli-mcp"
+  "install": "# git clone --depth 1 https://github.com/domucchi/peer-cli-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that automates Google Classroom web pages for accounts without OAuth access, enabling search and reading of courses, classwork, and attachments.",
   "source_repo": "tirbofish/google-classroom-mcp",
   "source_url": "https://github.com/tirbofish/google-classroom-mcp",
-  "install": "npx -y google-classroom-mcp"
+  "install": "# git clone --depth 1 https://github.com/tirbofish/google-classroom-mcp\n# See source for mcpServers config block"
 }

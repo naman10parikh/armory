@@ -3,5 +3,5 @@
   "description": "Provides AI-powered assistance for Microsoft Business Central (BC) development, enabling users to get expert help with debugging, coding, upgrades, testing, and more through specialized AI agents.",
   "source_repo": "JeremyVyska/bc-code-intelligence-mcp",
   "source_url": "https://github.com/JeremyVyska/bc-code-intelligence-mcp",
-  "install": "npx -y bc-code-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/JeremyVyska/bc-code-intelligence-mcp\n# See source for mcpServers config block"
 }

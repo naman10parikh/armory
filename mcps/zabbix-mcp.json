@@ -3,5 +3,5 @@
   "description": "Exposes Zabbix monitoring capabilities as callable tools for AI agents and MCP-compatible clients.",
   "source_repo": "lordraw77/zabbix-mcp",
   "source_url": "https://github.com/lordraw77/zabbix-mcp",
-  "install": "npx -y zabbix-mcp"
+  "install": "# git clone --depth 1 https://github.com/lordraw77/zabbix-mcp\n# See source for mcpServers config block"
 }

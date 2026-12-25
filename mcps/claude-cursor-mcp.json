@@ -3,5 +3,5 @@
   "description": "Enables Claude.ai to interact with the Cursor editor to read files, write code, get selections, and more.",
   "source_repo": "one06cm127/claude-cursor-mcp",
   "source_url": "https://github.com/one06cm127/claude-cursor-mcp",
-  "install": "npx -y claude-cursor-mcp"
+  "install": "# git clone --depth 1 https://github.com/one06cm127/claude-cursor-mcp\n# See source for mcpServers config block"
 }

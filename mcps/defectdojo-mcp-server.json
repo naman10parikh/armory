@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that provides comprehensive access to DefectDojo vulnerability management platform.",
   "source_repo": "dcianciulli/defectdojo-mcp-server",
   "source_url": "https://github.com/dcianciulli/defectdojo-mcp-server",
-  "install": "npx -y defectdojo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/dcianciulli/defectdojo-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables discovery, execution, indexing, and querying of Rust program traces using FireDBG, scoped to a single Cargo workspace.",
   "source_repo": "ConVonKnorrisson/firedbg-mcp",
   "source_url": "https://github.com/ConVonKnorrisson/firedbg-mcp",
-  "install": "npx -y firedbg-mcp"
+  "install": "# git clone --depth 1 https://github.com/ConVonKnorrisson/firedbg-mcp\n# See source for mcpServers config block"
 }

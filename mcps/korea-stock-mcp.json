@@ -3,5 +3,5 @@
   "description": "Enables AI-powered analysis of Korean stock market data and corporate disclosures using official DART and KRX APIs.",
   "source_repo": "fastmcp-me/korea-stock-mcp",
   "source_url": "https://github.com/fastmcp-me/korea-stock-mcp",
-  "install": "npx -y korea-stock-mcp"
+  "install": "# git clone --depth 1 https://github.com/fastmcp-me/korea-stock-mcp\n# See source for mcpServers config block"
 }

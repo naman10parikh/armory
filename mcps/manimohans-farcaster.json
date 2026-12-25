@@ -3,5 +3,5 @@
   "description": "Integrates with the Farcaster Hubble API to fetch and analyze social data, enabling real-time content monitoring and user engagement tracking on the Farcaster network.",
   "source_repo": "manimohans/farcaster-mcp",
   "source_url": "https://github.com/manimohans/farcaster-mcp",
-  "install": "npx -y farcaster-mcp"
+  "install": "# git clone --depth 1 https://github.com/manimohans/farcaster-mcp\n# See source for mcpServers config block"
 }

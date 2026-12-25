@@ -3,5 +3,5 @@
   "description": "MCP server for rurussian.com that enables multi-agent learning workflows with tools for sentence parsing, lesson generation, and learner modeling.",
   "source_repo": "shuyueW1991/rurussian-mcp",
   "source_url": "https://github.com/shuyueW1991/rurussian-mcp",
-  "install": "npx -y rurussian-mcp"
+  "install": "# git clone --depth 1 https://github.com/shuyueW1991/rurussian-mcp\n# See source for mcpServers config block"
 }

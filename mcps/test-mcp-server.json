@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "nemono0ne/test_mcp_server",
   "source_url": "https://mcp.so/server/test_mcp_server/nemono0ne",
-  "install": "npx -y test_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/nemono0ne/test_mcp_server\n# See source for mcpServers config block"
 }

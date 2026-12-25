@@ -3,5 +3,5 @@
   "description": "Preserves continuity between coding agent sessions (e.g., Claude Code and Codex) via local, structured checkpoints, enabling a checkpoint → clear → resume workflow.",
   "source_repo": "Dev-Russo/session-handoff-mcp",
   "source_url": "https://github.com/Dev-Russo/session-handoff-mcp",
-  "install": "npx -y session-handoff-mcp"
+  "install": "# git clone --depth 1 https://github.com/Dev-Russo/session-handoff-mcp\n# See source for mcpServers config block"
 }

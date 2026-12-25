@@ -3,5 +3,5 @@
   "description": "A sample MCP server built with NestJS and TypeScript, demonstrating a ping tool for testing connectivity with MCP clients.",
   "source_repo": "JeonJunYeong/sample-mcp",
   "source_url": "https://github.com/JeonJunYeong/sample-mcp",
-  "install": "npx -y sample-mcp"
+  "install": "# git clone --depth 1 https://github.com/JeonJunYeong/sample-mcp\n# See source for mcpServers config block"
 }

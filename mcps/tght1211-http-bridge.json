@@ -3,5 +3,5 @@
   "description": "Middleware server that enables secure interaction with HTTP APIs through a configurable bridge, allowing dynamic integration with external web services without requiring direct HTTP access.",
   "source_repo": "tght1211/http-4-mcp",
   "source_url": "https://github.com/tght1211/http-4-mcp",
-  "install": "npx -y http-4-mcp"
+  "install": "# git clone --depth 1 https://github.com/tght1211/http-4-mcp\n# See source for mcpServers config block"
 }

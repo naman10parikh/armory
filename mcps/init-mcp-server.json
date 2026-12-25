@@ -3,5 +3,5 @@
   "description": "Deployable MCP server enabling Gemini to connect via SSE and use utility tools for echoing text, adding numbers, getting the current time, and reversing strings.",
   "source_repo": "rudeeh/init-mcp-server",
   "source_url": "https://github.com/rudeeh/init-mcp-server",
-  "install": "npx -y init-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rudeeh/init-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI clients like Claude to understand, analyze, and describe local images via VL models through the MCP protocol.",
   "source_repo": "tain-alphanume/readpic-mcp",
   "source_url": "https://github.com/tain-alphanume/readpic-mcp",
-  "install": "npx -y readpic-mcp"
+  "install": "# git clone --depth 1 https://github.com/tain-alphanume/readpic-mcp\n# See source for mcpServers config block"
 }

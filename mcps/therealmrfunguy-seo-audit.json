@@ -3,5 +3,5 @@
   "description": "Website SEO analysis, performance auditing, and optimization recommendations.",
   "source_repo": "",
   "source_url": "https://seo.rjctdlabs.xyz/sse",
-  "install": "# git clone --depth 1 https://seo.rjctdlabs.xyz/sse\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://seo.rjctdlabs.xyz/sse"
 }

@@ -3,5 +3,5 @@
   "description": "Enables natural language control of Wwise audio middleware, allowing project auditing, batch editing, event creation, and reference checking through conversational interaction.",
   "source_repo": "linnn-nb/wwise-mcp",
   "source_url": "https://github.com/linnn-nb/wwise-mcp",
-  "install": "npx -y wwise-mcp"
+  "install": "# git clone --depth 1 https://github.com/linnn-nb/wwise-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Orchestrates multi-step financial research workflows by combining web search, data scraping, and market APIs to automatically extract security codes from natural language queries and generate comprehensive investment analysis reports.",
   "source_repo": "flowllm-ai/finance-mcp",
   "source_url": "https://github.com/flowllm-ai/finance-mcp",
-  "install": "npx -y finance-mcp"
+  "install": "# git clone --depth 1 https://github.com/flowllm-ai/finance-mcp\n# See source for mcpServers config block"
 }

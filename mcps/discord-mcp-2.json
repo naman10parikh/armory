@@ -3,5 +3,5 @@
   "description": "Control your Discord server with AI. Lets you manage channels, roles, members, messages, and more through natural language.",
   "source_repo": "arrrnmp/discord-mcp",
   "source_url": "https://github.com/arrrnmp/discord-mcp",
-  "install": "npx -y discord-mcp"
+  "install": "# git clone --depth 1 https://github.com/arrrnmp/discord-mcp\n# See source for mcpServers config block"
 }

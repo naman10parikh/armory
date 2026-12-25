@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage Plone CMS content, search, workflows, and Volto blocks via REST API.",
   "source_repo": "plone/plone-mcp",
   "source_url": "https://github.com/plone/plone-mcp",
-  "install": "npx -y plone-mcp"
+  "install": "# git clone --depth 1 https://github.com/plone/plone-mcp\n# See source for mcpServers config block"
 }

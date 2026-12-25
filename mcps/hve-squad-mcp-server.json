@@ -3,5 +3,5 @@
   "description": "An outbound MCP server that exposes a squad of 98 advisory agents as five model-invocable tools for research, planning, review, architecture, and async pipeline runs.",
   "source_repo": "Peter-N91/hve-squad-mcp",
   "source_url": "https://github.com/Peter-N91/hve-squad-mcp",
-  "install": "npx -y hve-squad-mcp"
+  "install": "# git clone --depth 1 https://github.com/Peter-N91/hve-squad-mcp\n# See source for mcpServers config block"
 }

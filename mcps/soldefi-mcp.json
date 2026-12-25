@@ -3,5 +3,5 @@
   "description": "Paid access to Solana DeFi risk intelligence — rug/honeypot scans, liquidity-pool analysis, and wash-trade-filtered pool rankings. Automatically settles micropayments in USDC via x402.",
   "source_repo": "thomenz/soldefi-mcp",
   "source_url": "https://github.com/thomenz/soldefi-mcp",
-  "install": "npx -y soldefi-mcp"
+  "install": "# git clone --depth 1 https://github.com/thomenz/soldefi-mcp\n# See source for mcpServers config block"
 }

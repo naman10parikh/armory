@@ -3,5 +3,5 @@
   "description": "MCP server for the Federal Register of Legislation, enabling point-in-time searches, retrieval, and verification of Australian Commonwealth law, including citation checking.",
   "source_repo": "ChangkeunJ/australian-law-mcp",
   "source_url": "https://github.com/ChangkeunJ/australian-law-mcp",
-  "install": "npx -y australian-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/ChangkeunJ/australian-law-mcp\n# See source for mcpServers config block"
 }

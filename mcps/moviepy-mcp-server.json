@@ -3,5 +3,5 @@
   "description": "An LLM-friendly Model Context Protocol server for video and audio editing, built on MoviePy v2 and FastMCP. It lets MCP clients trim, merge, resize, overlay, mix audio, and render video through natural language.",
   "source_repo": "vive1101011/moviepy-mcp",
   "source_url": "https://github.com/vive1101011/moviepy-mcp",
-  "install": "npx -y moviepy-mcp"
+  "install": "# git clone --depth 1 https://github.com/vive1101011/moviepy-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables non-coders to build software by describing ideas in natural language, orchestrating AI agents and CLI workers via chat without needing a terminal.",
   "source_repo": "Synvoya/cerebro-mcp",
   "source_url": "https://github.com/Synvoya/cerebro-mcp",
-  "install": "npx -y cerebro-mcp"
+  "install": "# git clone --depth 1 https://github.com/Synvoya/cerebro-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Executes advanced logic primitives and cognitive operations via MCP tools, with dynamic LLM configuration and database tracing for reasoning tasks.",
   "source_repo": "mjjalfar/logic-mcp",
   "source_url": "https://github.com/mjjalfar/logic-mcp",
-  "install": "npx -y logic-mcp"
+  "install": "# git clone --depth 1 https://github.com/mjjalfar/logic-mcp\n# See source for mcpServers config block"
 }

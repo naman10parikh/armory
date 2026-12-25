@@ -3,5 +3,5 @@
   "description": "Enables DOM-aware visual annotation of web pages with drawing tools and element selection, submitting structured annotations to Claude Code via MCP for automated feedback processing.",
   "source_repo": "cc10143/annotation-overlay-mcp",
   "source_url": "https://github.com/cc10143/annotation-overlay-mcp",
-  "install": "npx -y annotation-overlay-mcp"
+  "install": "# git clone --depth 1 https://github.com/cc10143/annotation-overlay-mcp\n# See source for mcpServers config block"
 }

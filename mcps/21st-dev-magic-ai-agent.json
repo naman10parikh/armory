@@ -3,5 +3,5 @@
   "description": "Enables AI-powered UI component generation from natural language descriptions, integrating with IDEs like Cursor and Windsurf.",
   "source_repo": "vparsatwar-git/magic-mcp",
   "source_url": "https://github.com/vparsatwar-git/magic-mcp",
-  "install": "npx -y magic-mcp"
+  "install": "# git clone --depth 1 https://github.com/vparsatwar-git/magic-mcp\n# See source for mcpServers config block"
 }

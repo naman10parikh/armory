@@ -3,5 +3,5 @@
   "description": "MCP server that automates Coupang Supplier Hub Private Label fulfillment workflows, including order lookup, confirmation, courier registration, waybill printing, and shipment document output, with a local dashboard and 16-step tools.",
   "source_repo": "xcbyte-cmyk/supplierhub-fulfillment-workflow-mcp",
   "source_url": "https://github.com/xcbyte-cmyk/supplierhub-fulfillment-workflow-mcp",
-  "install": "npx -y supplierhub-fulfillment-workflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/xcbyte-cmyk/supplierhub-fulfillment-workflow-mcp\n# See source for mcpServers config block"
 }

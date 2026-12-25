@@ -3,5 +3,5 @@
   "description": "An MCP server that pre-flights DayZ Enforce mods, catching boot-crashing mistakes before packing PBO files.",
   "source_repo": "ZeripeDaniel/Lake-Dayz-MCP",
   "source_url": "https://github.com/ZeripeDaniel/Lake-Dayz-MCP",
-  "install": "npx -y Lake-Dayz-MCP"
+  "install": "# git clone --depth 1 https://github.com/ZeripeDaniel/Lake-Dayz-MCP\n# See source for mcpServers config block"
 }

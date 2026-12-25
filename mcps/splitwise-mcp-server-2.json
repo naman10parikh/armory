@@ -3,5 +3,5 @@
   "description": "A standalone MCP server that provides complete access to the Splitwise API, enabling natural language management of expenses, groups, friends, and notifications in MCP-compatible clients like Claude Desktop and VS Code Copilot.",
   "source_repo": "svarun115/splitwise-mcp-server",
   "source_url": "https://github.com/svarun115/splitwise-mcp-server",
-  "install": "npx -y splitwise-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/svarun115/splitwise-mcp-server\n# See source for mcpServers config block"
 }

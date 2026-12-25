@@ -3,5 +3,5 @@
   "description": "Connects AI assistants to a persistent memory engine with Neo4j knowledge graph and ProMem extraction, enabling long-term context and associative memory across chats and workspaces.",
   "source_repo": "Himan-D/hystersis-mcp",
   "source_url": "https://github.com/Himan-D/hystersis-mcp",
-  "install": "npx -y hystersis-mcp"
+  "install": "# git clone --depth 1 https://github.com/Himan-D/hystersis-mcp\n# See source for mcpServers config block"
 }

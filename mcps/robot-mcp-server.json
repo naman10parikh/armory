@@ -3,5 +3,5 @@
   "description": "A robot-control MCP server enabling LLMs to control Unitree robots and DJI Tello drones with mock and hardware backends, built-in routines, and sequence execution.",
   "source_repo": "showkeyjar/robot-mcp-server",
   "source_url": "https://github.com/showkeyjar/robot-mcp-server",
-  "install": "npx -y robot-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/showkeyjar/robot-mcp-server\n# See source for mcpServers config block"
 }

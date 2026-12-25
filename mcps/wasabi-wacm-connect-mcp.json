@@ -3,5 +3,5 @@
   "description": "MCP server for the Wasabi WACM Connect API, enabling management of account hierarchy, storage, and billing data through Claude with 18 read-only and 12 opt-in write tools.",
   "source_repo": "myst3k/wasabi-wacm-connect-mcp",
   "source_url": "https://github.com/myst3k/wasabi-wacm-connect-mcp",
-  "install": "npx -y wasabi-wacm-connect-mcp"
+  "install": "# git clone --depth 1 https://github.com/myst3k/wasabi-wacm-connect-mcp\n# See source for mcpServers config block"
 }

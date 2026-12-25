@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server for interacting with DolphinDB databases, enabling SQL script execution, database listing, and table inspection.",
   "source_repo": "tradercjz/dolphindb-mcp-server",
   "source_url": "https://github.com/tradercjz/dolphindb-mcp-server",
-  "install": "npx -y dolphindb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tradercjz/dolphindb-mcp-server\n# See source for mcpServers config block"
 }

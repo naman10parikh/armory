@@ -3,5 +3,5 @@
   "description": "AI-driven USB oscilloscope control via FastMCP, enabling waveform capture, CSV export, and frequency measurements on PicoScope, Hantek, or a built-in simulator.",
   "source_repo": "sandraschi/oscilloscope-mcp",
   "source_url": "https://github.com/sandraschi/oscilloscope-mcp",
-  "install": "npx -y oscilloscope-mcp"
+  "install": "# git clone --depth 1 https://github.com/sandraschi/oscilloscope-mcp\n# See source for mcpServers config block"
 }

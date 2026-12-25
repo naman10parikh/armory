@@ -3,5 +3,5 @@
   "description": "MCP server that exposes a Microsoft 365 mailbox via the Model Context Protocol, enabling AI assistants to search, read, and download emails and attachments, and optionally send mail.",
   "source_repo": "OAE-Istanbul/Finans-Mail-MCP",
   "source_url": "https://github.com/OAE-Istanbul/Finans-Mail-MCP",
-  "install": "npx -y Finans-Mail-MCP"
+  "install": "# git clone --depth 1 https://github.com/OAE-Istanbul/Finans-Mail-MCP\n# See source for mcpServers config block"
 }

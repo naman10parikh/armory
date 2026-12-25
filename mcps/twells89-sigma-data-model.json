@@ -3,5 +3,5 @@
   "description": "Converts data models from dbt, Snowflake, LookML, Tableau, and Power BI into Sigma Computing data model format.",
   "source_repo": "twells89/sigma-data-model-mcp",
   "source_url": "https://github.com/twells89/sigma-data-model-mcp",
-  "install": "npx -y sigma-data-model-mcp"
+  "install": "# git clone --depth 1 https://github.com/twells89/sigma-data-model-mcp\n# See source for mcpServers config block"
 }

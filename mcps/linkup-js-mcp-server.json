@@ -3,5 +3,5 @@
   "description": "Enables AI assistants and development tools to perform intelligent web searches with natural language queries using Linkup's search API.",
   "source_repo": "LinkupPlatform/js-mcp-server",
   "source_url": "https://github.com/LinkupPlatform/js-mcp-server",
-  "install": "npx -y js-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/LinkupPlatform/js-mcp-server\n# See source for mcpServers config block"
 }

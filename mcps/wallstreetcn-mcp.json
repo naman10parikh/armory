@@ -3,5 +3,5 @@
   "description": "A remote MCP server on Cloudflare Workers that supports tool registration and connects to AI clients like Cloudflare AI Playground and Claude Desktop without authentication.",
   "source_repo": "Larsen0529/wallstreetcn-mcp",
   "source_url": "https://github.com/Larsen0529/wallstreetcn-mcp",
-  "install": "npx -y wallstreetcn-mcp"
+  "install": "# git clone --depth 1 https://github.com/Larsen0529/wallstreetcn-mcp\n# See source for mcpServers config block"
 }

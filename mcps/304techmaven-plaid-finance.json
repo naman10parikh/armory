@@ -3,5 +3,5 @@
   "description": "Provides a robust bridge to the Plaid financial API, enabling secure access to bank account data, transactions, and authentication flows for financial analysis and personal finance tracking.",
   "source_repo": "304techmaven/plaid-mcp-server",
   "source_url": "https://github.com/304techmaven/plaid-mcp-server",
-  "install": "npx -y plaid-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/304techmaven/plaid-mcp-server\n# See source for mcpServers config block"
 }

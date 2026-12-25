@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage veterinary practice data through ezyVet API, including animals, contacts, appointments, consults, invoices, and products.",
   "source_repo": "NoBanks/ezyvet-mcp",
   "source_url": "https://github.com/NoBanks/ezyvet-mcp",
-  "install": "npx -y ezyvet-mcp"
+  "install": "# git clone --depth 1 https://github.com/NoBanks/ezyvet-mcp\n# See source for mcpServers config block"
 }

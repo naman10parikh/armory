@@ -3,5 +3,5 @@
   "description": "MCP server that provides tools for evaluating LLM agent reliability, including adversarial task generation, automated LLM-as-judge assessment, and confidence statistics.",
   "source_repo": "cdywolf/llm-eval-mcp",
   "source_url": "https://github.com/cdywolf/llm-eval-mcp",
-  "install": "npx -y llm-eval-mcp"
+  "install": "# git clone --depth 1 https://github.com/cdywolf/llm-eval-mcp\n# See source for mcpServers config block"
 }

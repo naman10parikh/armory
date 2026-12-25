@@ -3,5 +3,5 @@
   "description": "MCP server for full control of Rachio sprinkler controllers via the reverse-engineered internal gRPC API, enabling schedule management, manual zone runs, rain delays, and weather data retrieval.",
   "source_repo": "rwestergren/rachio-mcp",
   "source_url": "https://github.com/rwestergren/rachio-mcp",
-  "install": "npx -y rachio-mcp"
+  "install": "# git clone --depth 1 https://github.com/rwestergren/rachio-mcp\n# See source for mcpServers config block"
 }

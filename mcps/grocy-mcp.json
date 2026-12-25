@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage household operations including groceries, inventory, chores, recipes, and shopping lists through the Grocy self-hosted ERP system.",
   "source_repo": "rusty4444/grocy-mcp",
   "source_url": "https://github.com/rusty4444/grocy-mcp",
-  "install": "npx -y grocy-mcp"
+  "install": "# git clone --depth 1 https://github.com/rusty4444/grocy-mcp\n# See source for mcpServers config block"
 }

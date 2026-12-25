@@ -3,5 +3,5 @@
   "description": "MCP server for Piazza Q&A platform, enabling course management, post creation, search, and user interactions via reverse-engineered API.",
   "source_repo": "TylerFlar/claude-piazza-mcp",
   "source_url": "https://github.com/TylerFlar/claude-piazza-mcp",
-  "install": "npx -y claude-piazza-mcp"
+  "install": "# git clone --depth 1 https://github.com/TylerFlar/claude-piazza-mcp\n# See source for mcpServers config block"
 }

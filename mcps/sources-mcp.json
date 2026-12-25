@@ -3,5 +3,5 @@
   "description": "Read-only MCP server exposing homelab data sources (files, mail, calls) to Cloudflare OS, enabling read-only access to documents, emails, and call records.",
   "source_repo": "Eingin/sources-mcp",
   "source_url": "https://github.com/Eingin/sources-mcp",
-  "install": "npx -y sources-mcp"
+  "install": "# git clone --depth 1 https://github.com/Eingin/sources-mcp\n# See source for mcpServers config block"
 }

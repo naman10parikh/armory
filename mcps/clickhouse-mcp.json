@@ -3,5 +3,5 @@
   "description": "Enables SQL query execution on ClickHouse databases with per-request connection switching via HTTP headers, supporting multi-tenant deployments.",
   "source_repo": "stackblaze/clickhouse-mcp",
   "source_url": "https://github.com/stackblaze/clickhouse-mcp",
-  "install": "npx -y clickhouse-mcp"
+  "install": "# git clone --depth 1 https://github.com/stackblaze/clickhouse-mcp\n# See source for mcpServers config block"
 }

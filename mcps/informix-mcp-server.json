@@ -3,5 +3,5 @@
   "description": "Enables interaction with IBM Informix databases via MCP, providing tools for querying, listing tables, describing schemas, and more.",
   "source_repo": "blakecodes/informix-mcp",
   "source_url": "https://github.com/blakecodes/informix-mcp",
-  "install": "npx -y informix-mcp"
+  "install": "# git clone --depth 1 https://github.com/blakecodes/informix-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "PaddyAlton/gotask-mcp",
   "source_url": "https://mcp.so/server/gotask-mcp/PaddyAlton",
-  "install": "npx -y gotask-mcp"
+  "install": "# git clone --depth 1 https://github.com/PaddyAlton/gotask-mcp\n# See source for mcpServers config block"
 }

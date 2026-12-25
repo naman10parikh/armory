@@ -3,5 +3,5 @@
   "description": "Enables querying Kiwify sales, subscriptions, products, and affiliates via the official API. Read-only access for viewing data.",
   "source_repo": "mcp-dir/kiwify-mcp",
   "source_url": "https://github.com/mcp-dir/kiwify-mcp",
-  "install": "npx -y kiwify-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/kiwify-mcp\n# See source for mcpServers config block"
 }

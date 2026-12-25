@@ -3,5 +3,5 @@
   "description": "Enables natural-language queries about Azure resource compliance, including VM compliance, patch status, orphaned RBAC, and infrastructure health, through read-only MCP tools.",
   "source_repo": "vivekanjana76/azure-compliance-mcp",
   "source_url": "https://github.com/vivekanjana76/azure-compliance-mcp",
-  "install": "npx -y azure-compliance-mcp"
+  "install": "# git clone --depth 1 https://github.com/vivekanjana76/azure-compliance-mcp\n# See source for mcpServers config block"
 }

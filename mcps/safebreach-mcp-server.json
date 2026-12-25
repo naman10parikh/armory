@@ -3,5 +3,5 @@
   "description": "Bridges AI agents with SafeBreach's Breach and Attack Simulation platform, enabling natural language queries and seamless integration through a multi-server architecture with specialized domains.",
   "source_repo": "SafeBreach/safebreach-mcp",
   "source_url": "https://github.com/SafeBreach/safebreach-mcp",
-  "install": "npx -y safebreach-mcp"
+  "install": "# git clone --depth 1 https://github.com/SafeBreach/safebreach-mcp\n# See source for mcpServers config block"
 }

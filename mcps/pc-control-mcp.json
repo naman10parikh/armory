@@ -3,5 +3,5 @@
   "description": "A safety-first MCP server enabling file inspection/editing, allowlisted command execution, process listing, and optional desktop automation. It emphasizes security with disabled writes/commands/GUI by default and local feature gates.",
   "source_repo": "gugu9999gu/pc-control-mcp",
   "source_url": "https://github.com/gugu9999gu/pc-control-mcp",
-  "install": "npx -y pc-control-mcp"
+  "install": "# git clone --depth 1 https://github.com/gugu9999gu/pc-control-mcp\n# See source for mcpServers config block"
 }

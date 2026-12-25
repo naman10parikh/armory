@@ -3,5 +3,5 @@
   "description": "MCP server for managing AppLovin/Axon campaigns, including reporting, creative uploads, and campaign operations.",
   "source_repo": "dariastupakova-svg/applovin-mcp-server",
   "source_url": "https://github.com/dariastupakova-svg/applovin-mcp-server",
-  "install": "npx -y applovin-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/dariastupakova-svg/applovin-mcp-server\n# See source for mcpServers config block"
 }

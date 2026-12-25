@@ -3,5 +3,5 @@
   "description": "Provides access to Rust documentation from docs.rs, crates.io search, and the Rust Book with intelligent caching, source code browsing, dependency analysis, and macro expansion capabilities.",
   "source_repo": "zakarialabib/rustools-mcp",
   "source_url": "https://github.com/zakarialabib/rustools-mcp",
-  "install": "npx -y rustools-mcp"
+  "install": "# git clone --depth 1 https://github.com/zakarialabib/rustools-mcp\n# See source for mcpServers config block"
 }

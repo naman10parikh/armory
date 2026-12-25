@@ -3,5 +3,5 @@
   "description": "Integrates with Jira Cloud instances to enable secure issue management, project operations, sprint handling, board configuration, user management, and file attachments with enterprise-grade security features including rate limiting, audit logging, and permission checking.",
   "source_repo": "sespinosa/jira-mcp-server",
   "source_url": "https://github.com/sespinosa/jira-mcp-server",
-  "install": "npx -y jira-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sespinosa/jira-mcp-server\n# See source for mcpServers config block"
 }

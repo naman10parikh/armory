@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to issue and manage virtual cards, check balances, pull transactions, file disputes, and start KYC via the CardOS API.",
   "source_repo": "CMSCardOS/cardos-mcp",
   "source_url": "https://github.com/CMSCardOS/cardos-mcp",
-  "install": "npx -y cardos-mcp"
+  "install": "# git clone --depth 1 https://github.com/CMSCardOS/cardos-mcp\n# See source for mcpServers config block"
 }

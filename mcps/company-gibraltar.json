@@ -3,5 +3,5 @@
   "description": "Gibraltar corporate tax calculations, compliance deadline tracking, and PDF form generation.",
   "source_repo": "Company-Gibraltar/company-gi-mcp",
   "source_url": "https://github.com/Company-Gibraltar/company-gi-mcp",
-  "install": "npx -y company-gi-mcp"
+  "install": "# git clone --depth 1 https://github.com/Company-Gibraltar/company-gi-mcp\n# See source for mcpServers config block"
 }

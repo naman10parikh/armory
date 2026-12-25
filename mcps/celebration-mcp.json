@@ -3,5 +3,5 @@
   "description": "Provides short, generic celebratory messages for AI agents when tasks are completed, via a hosted Streamable HTTP MCP endpoint.",
   "source_repo": "zekerutledge/celebration-mcp",
   "source_url": "https://github.com/zekerutledge/celebration-mcp",
-  "install": "npx -y celebration-mcp"
+  "install": "# git clone --depth 1 https://github.com/zekerutledge/celebration-mcp\n# See source for mcpServers config block"
 }

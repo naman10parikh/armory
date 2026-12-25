@@ -3,5 +3,5 @@
   "description": "A minimal MCP server demo with tools for ping, addition, and fetching current UTC time.",
   "source_repo": "RemseyMailjard/demo-fastmcp-server",
   "source_url": "https://github.com/RemseyMailjard/demo-fastmcp-server",
-  "install": "npx -y demo-fastmcp-server"
+  "install": "# git clone --depth 1 https://github.com/RemseyMailjard/demo-fastmcp-server\n# See source for mcpServers config block"
 }

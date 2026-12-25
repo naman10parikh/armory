@@ -3,5 +3,5 @@
   "description": "A remote MCP connector for the RealtyStack API, enabling property record search, AVM sale/rent estimates, and active listing lookups through MCP tools.",
   "source_repo": "IsaiahDupree/realtystack-mcp",
   "source_url": "https://github.com/IsaiahDupree/realtystack-mcp",
-  "install": "npx -y realtystack-mcp"
+  "install": "# git clone --depth 1 https://github.com/IsaiahDupree/realtystack-mcp\n# See source for mcpServers config block"
 }

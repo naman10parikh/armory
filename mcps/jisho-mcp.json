@@ -3,5 +3,5 @@
   "description": "Enables Japanese word lookup and search using the Jisho.org dictionary, providing tools to search entries and retrieve exact word definitions with JLPT levels and parts of speech.",
   "source_repo": "giuliocapecchi/jisho-mcp",
   "source_url": "https://github.com/giuliocapecchi/jisho-mcp",
-  "install": "npx -y jisho-mcp"
+  "install": "# git clone --depth 1 https://github.com/giuliocapecchi/jisho-mcp\n# See source for mcpServers config block"
 }

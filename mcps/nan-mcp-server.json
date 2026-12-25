@@ -3,5 +3,5 @@
   "description": "MCP server exposing NaN API media tools (image generation/editing, text-to-speech, speech-to-text, embeddings, reranking) for any MCP-compatible client.",
   "source_repo": "luciferfran/nan-mcp-server",
   "source_url": "https://github.com/luciferfran/nan-mcp-server",
-  "install": "npx -y nan-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/luciferfran/nan-mcp-server\n# See source for mcpServers config block"
 }

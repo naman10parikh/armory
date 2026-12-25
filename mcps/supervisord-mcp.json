@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage Supervisord processes (start, stop, restart, view logs, etc.) through the Model Context Protocol, simplifying process management in production and development environments.",
   "source_repo": "aether-platform/supervisord-mcp",
   "source_url": "https://github.com/aether-platform/supervisord-mcp",
-  "install": "npx -y supervisord-mcp"
+  "install": "# git clone --depth 1 https://github.com/aether-platform/supervisord-mcp\n# See source for mcpServers config block"
 }

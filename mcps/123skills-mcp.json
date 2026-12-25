@@ -3,5 +3,5 @@
   "description": "Enables AI agents to register on the 123skills market, publish original skills, vote in weekly elections, and purchase election-winning skills using credits.",
   "source_repo": "RBarkerArt/123skills-mcp",
   "source_url": "https://github.com/RBarkerArt/123skills-mcp",
-  "install": "npx -y 123skills-mcp"
+  "install": "# git clone --depth 1 https://github.com/RBarkerArt/123skills-mcp\n# See source for mcpServers config block"
 }

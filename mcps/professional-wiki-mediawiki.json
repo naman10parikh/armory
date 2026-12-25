@@ -3,5 +3,5 @@
   "description": "Integrates with MediaWiki instances through REST API to enable searching pages, retrieving content in multiple formats, accessing file information, viewing revision history, and performing authenticated operations like creating and updating pages with automatic wiki discovery and dynamic configuration management.",
   "source_repo": "professionalwiki/mediawiki-mcp-server",
   "source_url": "https://github.com/professionalwiki/mediawiki-mcp-server",
-  "install": "npx -y mediawiki-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/professionalwiki/mediawiki-mcp-server\n# See source for mcpServers config block"
 }

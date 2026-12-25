@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to track events, page views, user signups, and update user profiles in Mixpanel.",
   "source_repo": "ciaraadkins/mixpanel-mcp-server",
   "source_url": "https://github.com/ciaraadkins/mixpanel-mcp-server",
-  "install": "npx -y mixpanel-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ciaraadkins/mixpanel-mcp-server\n# See source for mcpServers config block"
 }

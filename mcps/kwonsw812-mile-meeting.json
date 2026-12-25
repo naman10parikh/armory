@@ -3,5 +3,5 @@
   "description": "Manage conference room reservations and bookings through the Mile Meeting API.",
   "source_repo": "kwonsw812/mile-mcp",
   "source_url": "https://github.com/kwonsw812/mile-mcp",
-  "install": "npx -y mile-mcp"
+  "install": "# git clone --depth 1 https://github.com/kwonsw812/mile-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server that archives Decent DE1 espresso shots from Visualizer.coffee into SQLite and provides analysis tools for shots, beans, and profiles via MCP.",
   "source_repo": "The-Walker443/visualizer-mcp",
   "source_url": "https://github.com/The-Walker443/visualizer-mcp",
-  "install": "npx -y visualizer-mcp"
+  "install": "# git clone --depth 1 https://github.com/The-Walker443/visualizer-mcp\n# See source for mcpServers config block"
 }

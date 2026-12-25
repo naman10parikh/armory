@@ -3,5 +3,5 @@
   "description": "Connects to the EODHD financial data API for stock prices, fundamentals, technical indicators, news, macroeconomic data, and screening.",
   "source_repo": "mklmto/eodhd-mcp",
   "source_url": "https://github.com/mklmto/eodhd-mcp",
-  "install": "npx -y eodhd-mcp"
+  "install": "# git clone --depth 1 https://github.com/mklmto/eodhd-mcp\n# See source for mcpServers config block"
 }

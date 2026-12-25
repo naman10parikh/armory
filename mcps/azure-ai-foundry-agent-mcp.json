@@ -3,5 +3,5 @@
   "description": "Enables interaction with Azure AI Agent Service by automatically discovering agents and creating MCP tools for querying and managing agent workflows.",
   "source_repo": "sebafo/azure-ai-foundry-mcp",
   "source_url": "https://github.com/sebafo/azure-ai-foundry-mcp",
-  "install": "npx -y azure-ai-foundry-mcp"
+  "install": "# git clone --depth 1 https://github.com/sebafo/azure-ai-foundry-mcp\n# See source for mcpServers config block"
 }

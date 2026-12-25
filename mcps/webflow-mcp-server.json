@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with Webflow APIs for managing sites, pages, components, CMS collections, and custom code.",
   "source_repo": "ampcome-mcps/webflow-mcp",
   "source_url": "https://github.com/ampcome-mcps/webflow-mcp",
-  "install": "npx -y webflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/ampcome-mcps/webflow-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables users to create, manage, and monitor Meta (Facebook/Instagram) ad campaigns directly from Claude using natural language.",
   "source_repo": "attainmentlabs/meta-ads-mcp",
   "source_url": "https://github.com/attainmentlabs/meta-ads-mcp",
-  "install": "npx -y meta-ads-mcp"
+  "install": "# git clone --depth 1 https://github.com/attainmentlabs/meta-ads-mcp\n# See source for mcpServers config block"
 }

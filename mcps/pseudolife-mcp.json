@@ -3,5 +3,5 @@
   "description": "Enables persistent long-term memory for Claude Code across sessions, with tools for storing, searching, and managing facts, knowledge graphs, and procedural lessons.",
   "source_repo": "Pseudogiant-xr/Pseudolife-MCP",
   "source_url": "https://github.com/Pseudogiant-xr/Pseudolife-MCP",
-  "install": "npx -y Pseudolife-MCP"
+  "install": "# git clone --depth 1 https://github.com/Pseudogiant-xr/Pseudolife-MCP\n# See source for mcpServers config block"
 }

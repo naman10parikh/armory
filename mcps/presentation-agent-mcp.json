@@ -3,5 +3,5 @@
   "description": "A TypeScript-based MCP server that automatically generates structured technical presentation PPTX files via deck JSON and layout engine.",
   "source_repo": "gaowanlong/presentation-agent-mcp",
   "source_url": "https://github.com/gaowanlong/presentation-agent-mcp",
-  "install": "npx -y presentation-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/gaowanlong/presentation-agent-mcp\n# See source for mcpServers config block"
 }

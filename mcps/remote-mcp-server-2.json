@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "cmsparks/remote-mcp-server-2",
   "source_url": "https://mcp.so/server/remote-mcp-server-2/cmsparks",
-  "install": "# git clone --depth 1 https://mcp.so/server/remote-mcp-server-2/cmsparks\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/cmsparks/remote-mcp-server-2\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for drupal.org's public REST API. Enables querying projects, issues, comments, and user information on drupal.org.",
   "source_repo": "zaporylie/drupalorg-mcp",
   "source_url": "https://github.com/zaporylie/drupalorg-mcp",
-  "install": "npx -y drupalorg-mcp"
+  "install": "# git clone --depth 1 https://github.com/zaporylie/drupalorg-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Image editing and AI product photography with free local tools and premium generation features.",
   "source_repo": "ryankramer/pixelpanda-mcp",
   "source_url": "https://github.com/ryankramer/pixelpanda-mcp",
-  "install": "npx -y pixelpanda-mcp"
+  "install": "# git clone --depth 1 https://github.com/ryankramer/pixelpanda-mcp\n# See source for mcpServers config block"
 }

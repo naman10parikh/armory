@@ -3,5 +3,5 @@
   "description": "A unified interface for managing all your MCP servers.",
   "source_repo": "veriteknik/pluggedin-mcp",
   "source_url": "https://github.com/veriteknik/pluggedin-mcp",
-  "install": "npx -y pluggedin-mcp"
+  "install": "# git clone --depth 1 https://github.com/veriteknik/pluggedin-mcp\n# See source for mcpServers config block"
 }

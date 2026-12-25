@@ -3,5 +3,5 @@
   "description": "Integrates with Excel files to enable efficient processing and analysis of large spreadsheet datasets through automatic chunking and pagination.",
   "source_repo": "archimedescrypto/excel-reader-mcp",
   "source_url": "https://github.com/archimedescrypto/excel-reader-mcp",
-  "install": "npx -y excel-reader-mcp"
+  "install": "# git clone --depth 1 https://github.com/archimedescrypto/excel-reader-mcp\n# See source for mcpServers config block"
 }

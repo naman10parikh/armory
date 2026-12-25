@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server that renders Apache ECharts options to SVG, enabling AI agents to generate deterministic charts server-side without a browser.",
   "source_repo": "ryuk3nd0/echarts-mcp",
   "source_url": "https://github.com/ryuk3nd0/echarts-mcp",
-  "install": "npx -y echarts-mcp"
+  "install": "# git clone --depth 1 https://github.com/ryuk3nd0/echarts-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Retrieves real-time token prices on Base from on-chain DEX pools using pure blockchain reads.",
   "source_repo": "lordbasilaiassistant-sudo/base-price-oracle-mcp",
   "source_url": "https://github.com/lordbasilaiassistant-sudo/base-price-oracle-mcp",
-  "install": "npx -y base-price-oracle-mcp"
+  "install": "# git clone --depth 1 https://github.com/lordbasilaiassistant-sudo/base-price-oracle-mcp\n# See source for mcpServers config block"
 }

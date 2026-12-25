@@ -3,5 +3,5 @@
   "description": "Connects AI assistants and agentic frameworks to the Graphor API, enabling graph-based operations through natural language.",
   "source_repo": "synapseops/graphor-mcp-server",
   "source_url": "https://github.com/synapseops/graphor-mcp-server",
-  "install": "npx -y graphor-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/synapseops/graphor-mcp-server\n# See source for mcpServers config block"
 }

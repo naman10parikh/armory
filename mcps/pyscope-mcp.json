@@ -3,5 +3,5 @@
   "description": "MCP server that exposes Python function- and module-level call graphs for agentic coding clients, enabling tools like callers_of, callees_of, and neighborhood queries.",
   "source_repo": "hyang0129/pyscope-mcp",
   "source_url": "https://github.com/hyang0129/pyscope-mcp",
-  "install": "npx -y pyscope-mcp"
+  "install": "# git clone --depth 1 https://github.com/hyang0129/pyscope-mcp\n# See source for mcpServers config block"
 }

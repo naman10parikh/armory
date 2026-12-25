@@ -3,5 +3,5 @@
   "description": "MCP server that exposes the Backtest360 backtesting engine API as tools, enabling AI agents to conversationally discover indicators, build and validate strategies, run backtests, and read results.",
   "source_repo": "Backtest360/backtest360-mcp",
   "source_url": "https://github.com/Backtest360/backtest360-mcp",
-  "install": "npx -y backtest360-mcp"
+  "install": "# git clone --depth 1 https://github.com/Backtest360/backtest360-mcp\n# See source for mcpServers config block"
 }

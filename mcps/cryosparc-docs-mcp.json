@@ -3,5 +3,5 @@
   "description": "Enables AI coding agents to search and retrieve official CryoSPARC documentation with version awareness, using a local prebuilt index for safe and fast access.",
   "source_repo": "riku359/cryosparc-docs-mcp",
   "source_url": "https://github.com/riku359/cryosparc-docs-mcp",
-  "install": "npx -y cryosparc-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/riku359/cryosparc-docs-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Japan utilities for AI agents covering era conversion, romaji, postal codes, holidays, kana, and name splitting.",
   "source_repo": "vivek081166/japan-utils-mcp",
   "source_url": "https://github.com/vivek081166/japan-utils-mcp",
-  "install": "npx -y japan-utils-mcp"
+  "install": "# git clone --depth 1 https://github.com/vivek081166/japan-utils-mcp\n# See source for mcpServers config block"
 }

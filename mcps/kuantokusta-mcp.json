@@ -3,5 +3,5 @@
   "description": "Enables searching for products on KuantoKusta.pt with filters and retrieving detailed product information including prices from multiple stores.",
   "source_repo": "ThiagoJacobLannes/kuantokusta-mcp",
   "source_url": "https://github.com/ThiagoJacobLannes/kuantokusta-mcp",
-  "install": "npx -y kuantokusta-mcp"
+  "install": "# git clone --depth 1 https://github.com/ThiagoJacobLannes/kuantokusta-mcp\n# See source for mcpServers config block"
 }

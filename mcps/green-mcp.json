@@ -3,5 +3,5 @@
   "description": "Measures CPU energy and LLM token usage of programs to enable cost-efficient refactoring, using real hardware telemetry and a non-blocking token proxy.",
   "source_repo": "rlawogh1005/green-mcp",
   "source_url": "https://github.com/rlawogh1005/green-mcp",
-  "install": "npx -y green-mcp"
+  "install": "# git clone --depth 1 https://github.com/rlawogh1005/green-mcp\n# See source for mcpServers config block"
 }

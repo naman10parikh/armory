@@ -3,5 +3,5 @@
   "description": "An MCP server for searching Google Scholar, enabling paper search, author lookup, citation tracking, and BibTeX export for AI assistants and automation workflows.",
   "source_repo": "LWaetzig/google-scholar-search-mcp",
   "source_url": "https://github.com/LWaetzig/google-scholar-search-mcp",
-  "install": "npx -y google-scholar-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/LWaetzig/google-scholar-search-mcp\n# See source for mcpServers config block"
 }

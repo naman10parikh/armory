@@ -3,5 +3,5 @@
   "description": "Provides anonymous email management through Firefox Relay, enabling sending, receiving, and OTP extraction while maintaining privacy and security.",
   "source_repo": "VrilLabs/anonsec-mcp-server",
   "source_url": "https://github.com/VrilLabs/anonsec-mcp-server",
-  "install": "npx -y anonsec-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/VrilLabs/anonsec-mcp-server\n# See source for mcpServers config block"
 }

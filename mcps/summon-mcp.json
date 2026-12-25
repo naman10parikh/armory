@@ -3,5 +3,5 @@
   "description": "Self-evolving knowledge graph for AI agents — persistent memory that gets smarter with every interaction.",
   "source_repo": "Aiskillhub/summon-mcp",
   "source_url": "https://github.com/Aiskillhub/summon-mcp",
-  "install": "npx -y summon-mcp"
+  "install": "# git clone --depth 1 https://github.com/Aiskillhub/summon-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Identity resolution server for phone/email lookups, platform checks, and breach detection across 31+ services with global and India coverage.",
   "source_repo": "outris-dev-user/outris-identity-mcp",
   "source_url": "https://github.com/outris-dev-user/outris-identity-mcp",
-  "install": "npx -y outris-identity-mcp"
+  "install": "# git clone --depth 1 https://github.com/outris-dev-user/outris-identity-mcp\n# See source for mcpServers config block"
 }

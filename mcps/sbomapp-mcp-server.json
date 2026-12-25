@@ -3,5 +3,5 @@
   "description": "MCP server that enables generating SBOMs, scanning for CVEs, and checking license compliance in VS Code via natural language with GitHub Copilot.",
   "source_repo": "mcpsbom/sbomapp-mcp-server",
   "source_url": "https://github.com/mcpsbom/sbomapp-mcp-server",
-  "install": "npx -y sbomapp-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mcpsbom/sbomapp-mcp-server\n# See source for mcpServers config block"
 }

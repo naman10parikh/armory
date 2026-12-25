@@ -3,5 +3,5 @@
   "description": "Enables natural-language control and monitoring of Rain Bird ESP-TM2 irrigation controllers over a local LAN, including starting zones, running programs, setting rain delays, and checking status.",
   "source_repo": "rudy325/rainbird-mcp",
   "source_url": "https://github.com/rudy325/rainbird-mcp",
-  "install": "npx -y rainbird-mcp"
+  "install": "# git clone --depth 1 https://github.com/rudy325/rainbird-mcp\n# See source for mcpServers config block"
 }

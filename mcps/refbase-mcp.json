@@ -3,5 +3,5 @@
   "description": "MCP server that enables AI assistants in IDEs to interact with RefBase webapp for managing conversations, bugs, features, and project context via natural language.",
   "source_repo": "DasMonkey/refbase-mcp",
   "source_url": "https://github.com/DasMonkey/refbase-mcp",
-  "install": "npx -y refbase-mcp"
+  "install": "# git clone --depth 1 https://github.com/DasMonkey/refbase-mcp\n# See source for mcpServers config block"
 }

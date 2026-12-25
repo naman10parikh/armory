@@ -3,5 +3,5 @@
   "description": "Integrates with MTS Exolve for SMS sending, status checks, and voice calls.",
   "source_repo": "theyahia/mts-exolve-mcp",
   "source_url": "https://github.com/theyahia/mts-exolve-mcp",
-  "install": "npx -y mts-exolve-mcp"
+  "install": "# git clone --depth 1 https://github.com/theyahia/mts-exolve-mcp\n# See source for mcpServers config block"
 }

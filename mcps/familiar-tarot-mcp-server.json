@@ -3,5 +3,5 @@
   "description": "Provides free tarot card readings for AI assistants with real deck shuffles, multiple decks, and spreads, enabling reflective practice rather than fortune-telling.",
   "source_repo": "jensonChow/familiar-tarot-mcp",
   "source_url": "https://github.com/jensonChow/familiar-tarot-mcp",
-  "install": "npx -y familiar-tarot-mcp"
+  "install": "# git clone --depth 1 https://github.com/jensonChow/familiar-tarot-mcp\n# See source for mcpServers config block"
 }

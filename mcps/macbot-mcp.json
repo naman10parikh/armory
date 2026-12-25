@@ -3,5 +3,5 @@
   "description": "Enables AI agents to control macOS applications through the Accessibility API, AppleScript, and CGEvents, providing structured text output of UI elements and actions without needing screenshots.",
   "source_repo": "anomalous3/macbot-mcp",
   "source_url": "https://github.com/anomalous3/macbot-mcp",
-  "install": "npx -y macbot-mcp"
+  "install": "# git clone --depth 1 https://github.com/anomalous3/macbot-mcp\n# See source for mcpServers config block"
 }

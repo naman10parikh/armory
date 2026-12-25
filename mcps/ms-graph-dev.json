@@ -3,5 +3,5 @@
   "description": "Helps construct and validate Microsoft Graph REST API calls with on-demand tool loading, providing request details, required permissions, and code examples for categories like users, files, mail, calendar, groups, notes, tasks, sites, and subscriptions.",
   "source_repo": "stubbedev/ms-graph-dev-mcp",
   "source_url": "https://github.com/stubbedev/ms-graph-dev-mcp",
-  "install": "npx -y ms-graph-dev-mcp"
+  "install": "# git clone --depth 1 https://github.com/stubbedev/ms-graph-dev-mcp\n# See source for mcpServers config block"
 }

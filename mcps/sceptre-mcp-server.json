@@ -3,5 +3,5 @@
   "description": "MCP server that exposes Sceptre CloudFormation management operations as tools for AI agents.",
   "source_repo": "Sceptre/sceptre-mcp-server",
   "source_url": "https://github.com/Sceptre/sceptre-mcp-server",
-  "install": "npx -y sceptre-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Sceptre/sceptre-mcp-server\n# See source for mcpServers config block"
 }

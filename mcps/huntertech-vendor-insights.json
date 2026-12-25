@@ -3,5 +3,5 @@
   "description": "Vendor incident status monitoring with public active incidents and plan-scoped history.",
   "source_repo": "",
   "source_url": "https://www.huntertech.io",
-  "install": "# git clone --depth 1 https://www.huntertech.io\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://www.huntertech.io"
 }

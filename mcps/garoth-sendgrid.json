@@ -3,5 +3,5 @@
   "description": "Integrates with SendGrid's Marketing API to enable email campaign management, contact list operations, and analytics for automated marketing workflows.",
   "source_repo": "garoth/sendgrid-mcp",
   "source_url": "https://github.com/garoth/sendgrid-mcp",
-  "install": "npx -y sendgrid-mcp"
+  "install": "# git clone --depth 1 https://github.com/garoth/sendgrid-mcp\n# See source for mcpServers config block"
 }

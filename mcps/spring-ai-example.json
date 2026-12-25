@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "lucasdengcn/spring-ai-example",
   "source_url": "https://mcp.so/server/spring-ai-example/lucasdengcn",
-  "install": "# git clone --depth 1 https://mcp.so/server/spring-ai-example/lucasdengcn\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/lucasdengcn/spring-ai-example\n# See source for mcpServers config block"
 }

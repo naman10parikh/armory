@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that gives AI agents accurate current time, timezone conversions, DST transitions, and city lookups using live IANA timezone data, with cited sources.",
   "source_repo": "worldclockpro/worldclock-mcp",
   "source_url": "https://github.com/worldclockpro/worldclock-mcp",
-  "install": "npx -y worldclock-mcp"
+  "install": "# git clone --depth 1 https://github.com/worldclockpro/worldclock-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Create, read, validate, and save Stella system dynamics models (.stmx files in XMILE format) for scientific simulation and modeling.",
   "source_repo": "bradleylab/stella-mcp",
   "source_url": "https://github.com/bradleylab/stella-mcp",
-  "install": "npx -y stella-mcp"
+  "install": "# git clone --depth 1 https://github.com/bradleylab/stella-mcp\n# See source for mcpServers config block"
 }

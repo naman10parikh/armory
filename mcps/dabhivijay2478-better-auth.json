@@ -3,5 +3,5 @@
   "description": "Integrates with Better Auth documentation through web scraping to provide authentication provider listings, feature details with code examples, keyword-based documentation search, and framework-specific integration guides with intelligent caching for improved performance.",
   "source_repo": "dabhivijay2478/better-auth-mcp-server",
   "source_url": "https://github.com/dabhivijay2478/better-auth-mcp-server",
-  "install": "npx -y better-auth-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/dabhivijay2478/better-auth-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for ChipsNews — manage news configuration, sources, articles, and fetch triggers from any MCP client.",
   "source_repo": "fgasparetto/chipsnews-mcp",
   "source_url": "https://github.com/fgasparetto/chipsnews-mcp",
-  "install": "npx -y chipsnews-mcp"
+  "install": "# git clone --depth 1 https://github.com/fgasparetto/chipsnews-mcp\n# See source for mcpServers config block"
 }

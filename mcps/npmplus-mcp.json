@@ -3,5 +3,5 @@
   "description": "Enables AI-powered JavaScript package management including search, install, update, remove, and security auditing across npm, yarn, and pnpm.",
   "source_repo": "shacharsol/js-package-manager-mcp",
   "source_url": "https://github.com/shacharsol/js-package-manager-mcp",
-  "install": "npx -y js-package-manager-mcp"
+  "install": "# git clone --depth 1 https://github.com/shacharsol/js-package-manager-mcp\n# See source for mcpServers config block"
 }

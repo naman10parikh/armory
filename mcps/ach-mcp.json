@@ -3,5 +3,5 @@
   "description": "An in-editor MCP server that exposes Unity convenience tools to AI assistants, allowing them to read console logs, execute menu items, dump scene hierarchies, and take screenshots.",
   "source_repo": "achieveonepark/ach-mcp",
   "source_url": "https://github.com/achieveonepark/ach-mcp",
-  "install": "npx -y ach-mcp"
+  "install": "# git clone --depth 1 https://github.com/achieveonepark/ach-mcp\n# See source for mcpServers config block"
 }

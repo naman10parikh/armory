@@ -3,5 +3,5 @@
   "description": "Enables to create and edit Microsoft Visio diagrams programmatically via a standardized API.",
   "source_repo": "GongRzhe/Office-Visio-MCP-Server",
   "source_url": "https://github.com/GongRzhe/Office-Visio-MCP-Server",
-  "install": "npx -y Office-Visio-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/GongRzhe/Office-Visio-MCP-Server\n# See source for mcpServers config block"
 }

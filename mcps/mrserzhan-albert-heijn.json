@@ -3,5 +3,5 @@
   "description": "Retrieves product information, prices, and store data from the Albert Heijn Dutch supermarket.",
   "source_repo": "mrserzhan/ah-mcp",
   "source_url": "https://github.com/mrserzhan/ah-mcp",
-  "install": "npx -y ah-mcp"
+  "install": "# git clone --depth 1 https://github.com/mrserzhan/ah-mcp\n# See source for mcpServers config block"
 }

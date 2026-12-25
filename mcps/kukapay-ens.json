@@ -3,5 +3,5 @@
   "description": "Resolves ENS domains to Ethereum addresses and retrieves comprehensive domain information including ownership, registration history, and resolver changes through The Graph's ENS subgraph integration.",
   "source_repo": "kukapay/ens-mcp",
   "source_url": "https://github.com/kukapay/ens-mcp",
-  "install": "npx -y ens-mcp"
+  "install": "# git clone --depth 1 https://github.com/kukapay/ens-mcp\n# See source for mcpServers config block"
 }

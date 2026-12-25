@@ -3,5 +3,5 @@
   "description": "MCP server to manage your Aranet4 CO2 sensor, enabling scanning, data fetching, historical querying, and plotting.",
   "source_repo": "diegobit/aranet4-mcp-server",
   "source_url": "https://github.com/diegobit/aranet4-mcp-server",
-  "install": "npx -y aranet4-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/diegobit/aranet4-mcp-server\n# See source for mcpServers config block"
 }

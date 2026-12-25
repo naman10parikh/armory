@@ -3,5 +3,5 @@
   "description": "Search, trending, topics, and local news all in one MCP server. Article previews, deduplication, source filtering, and 40+ languages built in.",
   "source_repo": "wllrdev/Fast-News-MCP",
   "source_url": "https://github.com/wllrdev/Fast-News-MCP",
-  "install": "npx -y Fast-News-MCP"
+  "install": "# git clone --depth 1 https://github.com/wllrdev/Fast-News-MCP\n# See source for mcpServers config block"
 }

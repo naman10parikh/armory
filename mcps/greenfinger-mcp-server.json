@@ -3,5 +3,5 @@
   "description": "Enables plant disease diagnosis and identification, plant recommendations, garden layout design, pot management, and care scheduling with reminders, integrating with Kakao services.",
   "source_repo": "dewgod07-a11y/greenfinger-mcp",
   "source_url": "https://github.com/dewgod07-a11y/greenfinger-mcp",
-  "install": "npx -y greenfinger-mcp"
+  "install": "# git clone --depth 1 https://github.com/dewgod07-a11y/greenfinger-mcp\n# See source for mcpServers config block"
 }

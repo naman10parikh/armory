@@ -3,5 +3,5 @@
   "description": "Provide persistent structured memory across conversation sessions.",
   "source_repo": "leszini/memoria-mcp",
   "source_url": "https://github.com/leszini/memoria-mcp",
-  "install": "npx -y memoria-mcp"
+  "install": "# git clone --depth 1 https://github.com/leszini/memoria-mcp\n# See source for mcpServers config block"
 }

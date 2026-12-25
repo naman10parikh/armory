@@ -3,5 +3,5 @@
   "description": "Local MCP server for managing JioAICloud backups from Cursor, enabling browsing, duplicate detection, safe trashing, album management, and inventory exports using your own account.",
   "source_repo": "Ashu-codeai/jioaicloud-mcp-server",
   "source_url": "https://github.com/Ashu-codeai/jioaicloud-mcp-server",
-  "install": "npx -y jioaicloud-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Ashu-codeai/jioaicloud-mcp-server\n# See source for mcpServers config block"
 }

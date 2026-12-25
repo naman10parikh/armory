@@ -3,5 +3,5 @@
   "description": "Enables Mimer SQL database connectivity for browsing schemas, executing read-only queries with parameterization, and managing stored procedures.",
   "source_repo": "mimersql/mimer-mcp",
   "source_url": "https://github.com/mimersql/mimer-mcp",
-  "install": "npx -y mimer-mcp"
+  "install": "# git clone --depth 1 https://github.com/mimersql/mimer-mcp\n# See source for mcpServers config block"
 }

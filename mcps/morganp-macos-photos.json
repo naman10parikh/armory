@@ -3,5 +3,5 @@
   "description": "Provides access to macOS Photos.app libraries through Apple's PhotoKit framework for photo search, album management, asset export, and organization.",
   "source_repo": "morganp/photos-mcp",
   "source_url": "https://github.com/morganp/photos-mcp",
-  "install": "npx -y photos-mcp"
+  "install": "# git clone --depth 1 https://github.com/morganp/photos-mcp\n# See source for mcpServers config block"
 }

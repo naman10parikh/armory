@@ -3,5 +3,5 @@
   "description": "Enables querying logs, traces, and metrics from multiple OpenObserve instances via MCP tools, with parallel execution, batching, and caching.",
   "source_repo": "adarshba/openobserve-mcp",
   "source_url": "https://github.com/adarshba/openobserve-mcp",
-  "install": "npx -y openobserve-mcp"
+  "install": "# git clone --depth 1 https://github.com/adarshba/openobserve-mcp\n# See source for mcpServers config block"
 }

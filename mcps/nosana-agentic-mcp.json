@@ -3,5 +3,5 @@
   "description": "This MCP server enables AI agents to manage Nosana compute network deployments, jobs, scaling, and secrets through natural language.",
   "source_repo": "naveendhaterwal/Nosana-Agentic-Mcp",
   "source_url": "https://github.com/naveendhaterwal/Nosana-Agentic-Mcp",
-  "install": "npx -y Nosana-Agentic-Mcp"
+  "install": "# git clone --depth 1 https://github.com/naveendhaterwal/Nosana-Agentic-Mcp\n# See source for mcpServers config block"
 }

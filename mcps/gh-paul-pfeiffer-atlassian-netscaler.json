@@ -3,5 +3,5 @@
   "description": "Jira and Confluence access for instances protected by Citrix NetScaler SSO, with automated browser-based authentication.",
   "source_repo": "paul-pfeiffer/atlassian-netscaler-mcp",
   "source_url": "https://github.com/paul-pfeiffer/atlassian-netscaler-mcp",
-  "install": "npx -y atlassian-netscaler-mcp"
+  "install": "# git clone --depth 1 https://github.com/paul-pfeiffer/atlassian-netscaler-mcp\n# See source for mcpServers config block"
 }

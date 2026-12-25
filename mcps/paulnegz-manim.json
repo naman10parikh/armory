@@ -3,5 +3,5 @@
   "description": "Generates mathematical animation videos from natural language prompts using multi-agent orchestration.",
   "source_repo": "paulnegz/manim-mcp",
   "source_url": "https://github.com/paulnegz/manim-mcp",
-  "install": "npx -y manim-mcp"
+  "install": "# git clone --depth 1 https://github.com/paulnegz/manim-mcp\n# See source for mcpServers config block"
 }

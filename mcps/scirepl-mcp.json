@@ -3,5 +3,5 @@
   "description": "MCP servers for controlling SciREPL from coding agents and MCP clients, offering an app-connected broker and a Playwright driver for browser automation.",
   "source_repo": "s243a/SciREPL-MCP",
   "source_url": "https://github.com/s243a/SciREPL-MCP",
-  "install": "npx -y SciREPL-MCP"
+  "install": "# git clone --depth 1 https://github.com/s243a/SciREPL-MCP\n# See source for mcpServers config block"
 }

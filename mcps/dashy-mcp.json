@@ -3,5 +3,5 @@
   "description": "MCP server exposing Dashy's REST API as tools, enabling an LLM to read and edit dashboard config, including sections, items, and top-level config keys.",
   "source_repo": "SavageCore/dashy-mcp",
   "source_url": "https://github.com/SavageCore/dashy-mcp",
-  "install": "npx -y dashy-mcp"
+  "install": "# git clone --depth 1 https://github.com/SavageCore/dashy-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Loag/mcp-server-test",
   "source_url": "https://mcp.so/server/mcp-server-test/Loag",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-server-test/Loag\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Loag/mcp-server-test\n# See source for mcpServers config block"
 }

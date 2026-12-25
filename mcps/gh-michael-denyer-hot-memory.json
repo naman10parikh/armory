@@ -3,5 +3,5 @@
   "description": "Two-tier memory system with instant hot cache and semantic search. Self-organizing storage.",
   "source_repo": "michael-denyer/memory-mcp",
   "source_url": "https://github.com/michael-denyer/memory-mcp",
-  "install": "npx -y memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/michael-denyer/memory-mcp\n# See source for mcpServers config block"
 }

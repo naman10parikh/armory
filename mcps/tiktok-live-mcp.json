@@ -3,5 +3,5 @@
   "description": "Provides live access to TikTok LIVE data including live detection, room info, creator data, gifts, and regional leaderboards via chat prompts.",
   "source_repo": "tiktooldev/tiktok-live-mcp",
   "source_url": "https://github.com/tiktooldev/tiktok-live-mcp",
-  "install": "npx -y tiktok-live-mcp"
+  "install": "# git clone --depth 1 https://github.com/tiktooldev/tiktok-live-mcp\n# See source for mcpServers config block"
 }

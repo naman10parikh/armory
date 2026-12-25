@@ -3,5 +3,5 @@
   "description": "MCP server providing structured access to OpenStreetMap data through Overpass and Nominatim APIs, enabling geocoding, nearby place searches, element queries, and tag counting without API keys.",
   "source_repo": "Rusty0508/overpass-mcp",
   "source_url": "https://github.com/Rusty0508/overpass-mcp",
-  "install": "npx -y overpass-mcp"
+  "install": "# git clone --depth 1 https://github.com/Rusty0508/overpass-mcp\n# See source for mcpServers config block"
 }

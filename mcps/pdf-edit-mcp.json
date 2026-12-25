@@ -3,5 +3,5 @@
   "description": "Enables editing text in existing PDFs by modifying content stream operators, preserving original fonts and positions. Provides fidelity reports on every edit, indicating font preservation, substitution, overflow, and other degradations.",
   "source_repo": "AryanBV/pdf-edit-mcp",
   "source_url": "https://github.com/AryanBV/pdf-edit-mcp",
-  "install": "npx -y pdf-edit-mcp"
+  "install": "# git clone --depth 1 https://github.com/AryanBV/pdf-edit-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server that filters Kubernetes warning/failure events and presents them to AI assistants for diagnostics. Enables AI to identify and troubleshoot cluster issues without consuming context on normal events.",
   "source_repo": "tanmaysama/k8s-warning-monitor-MCP",
   "source_url": "https://github.com/tanmaysama/k8s-warning-monitor-MCP",
-  "install": "npx -y k8s-warning-monitor-MCP"
+  "install": "# git clone --depth 1 https://github.com/tanmaysama/k8s-warning-monitor-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with Linear's project management API to enable creation, viewing, updating, and management of projects, initiatives, and issues for holistic workflow support.",
   "source_repo": "samcfinan/linear-mcp-server",
   "source_url": "https://github.com/samcfinan/linear-mcp-server",
-  "install": "npx -y linear-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/samcfinan/linear-mcp-server\n# See source for mcpServers config block"
 }

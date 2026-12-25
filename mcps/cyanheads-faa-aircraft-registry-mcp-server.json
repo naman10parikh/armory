@@ -3,5 +3,5 @@
   "description": "Enables offline lookup and search of the US civil aircraft registry by N-number, owner, type, or state, returning detailed aircraft and ownership information.",
   "source_repo": "cyanheads/faa-aircraft-registry-mcp-server",
   "source_url": "https://github.com/cyanheads/faa-aircraft-registry-mcp-server",
-  "install": "npx -y faa-aircraft-registry-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/faa-aircraft-registry-mcp-server\n# See source for mcpServers config block"
 }

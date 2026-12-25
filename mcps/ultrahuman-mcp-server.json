@@ -3,5 +3,5 @@
   "description": "Provides access to Ultrahuman health and fitness data through standardized MCP tools, enabling AI assistants to retrieve metrics like sleep, movement, heart rate, and glucose.",
   "source_repo": "Vodolazkyi/Ultrahuman-MCP-Server",
   "source_url": "https://github.com/Vodolazkyi/Ultrahuman-MCP-Server",
-  "install": "npx -y Ultrahuman-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Vodolazkyi/Ultrahuman-MCP-Server\n# See source for mcpServers config block"
 }

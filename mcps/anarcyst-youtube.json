@@ -3,5 +3,5 @@
   "description": "Zero-configuration YouTube integration with transcript extraction and video search.",
   "source_repo": "anarcyst/youtube-mcp-server",
   "source_url": "https://github.com/anarcyst/youtube-mcp-server",
-  "install": "npx -y youtube-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/anarcyst/youtube-mcp-server\n# See source for mcpServers config block"
 }

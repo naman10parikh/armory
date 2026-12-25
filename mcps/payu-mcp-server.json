@@ -3,5 +3,5 @@
   "description": "Integrates PayU payment services with AI tools through the Model Context Protocol, enabling payment link creation, transaction retrieval, and settlement analysis.",
   "source_repo": "payu-intrepos/payu-mcp-server",
   "source_url": "https://github.com/payu-intrepos/payu-mcp-server",
-  "install": "npx -y payu-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/payu-intrepos/payu-mcp-server\n# See source for mcpServers config block"
 }

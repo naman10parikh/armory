@@ -3,5 +3,5 @@
   "description": "Controls Slay the Spire 2 gameplay through a native C# bridge mod with precise game state extraction and legal action execution.",
   "source_repo": "yidhar/sts2-mcp",
   "source_url": "https://github.com/yidhar/sts2-mcp",
-  "install": "npx -y sts2-mcp"
+  "install": "# git clone --depth 1 https://github.com/yidhar/sts2-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes Instagram actions (posts, media, comments, DMs, insights, Messenger profile) to Claude and ChatGPT via MCP.",
   "source_repo": "selvin-paul-raj/Instagram-Alpic-mcp",
   "source_url": "https://github.com/selvin-paul-raj/Instagram-Alpic-mcp",
-  "install": "npx -y Instagram-Alpic-mcp"
+  "install": "# git clone --depth 1 https://github.com/selvin-paul-raj/Instagram-Alpic-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Access Brazilian Federal Senate open data including legislators, bills, and votes.",
   "source_repo": "sidneybissoli/senado-br-mcp",
   "source_url": "https://github.com/sidneybissoli/senado-br-mcp",
-  "install": "npx -y senado-br-mcp"
+  "install": "# git clone --depth 1 https://github.com/sidneybissoli/senado-br-mcp\n# See source for mcpServers config block"
 }

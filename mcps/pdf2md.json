@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "FutureUnreal/pdf2md",
   "source_url": "https://mcp.so/server/pdf2md/FutureUnreal",
-  "install": "# git clone --depth 1 https://mcp.so/server/pdf2md/FutureUnreal\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/FutureUnreal/pdf2md\n# See source for mcpServers config block"
 }

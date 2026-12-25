@@ -3,5 +3,5 @@
   "description": "Provides AI agents with real-time social trends, cross-platform sentiment, viral content velocity, and brand mentions from Reddit, Hacker News, and Google Trends.",
   "source_repo": "FoundryNet/social-intel-mcp",
   "source_url": "https://github.com/FoundryNet/social-intel-mcp",
-  "install": "npx -y social-intel-mcp"
+  "install": "# git clone --depth 1 https://github.com/FoundryNet/social-intel-mcp\n# See source for mcpServers config block"
 }

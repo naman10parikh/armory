@@ -3,5 +3,5 @@
   "description": "Enables managing employee leave through natural language, including checking balances, applying for or canceling leave, and viewing history, with data stored in a local SQLite database.",
   "source_repo": "TharushiDinushika/Employee-Leave-Manager-MCP",
   "source_url": "https://github.com/TharushiDinushika/Employee-Leave-Manager-MCP",
-  "install": "npx -y Employee-Leave-Manager-MCP"
+  "install": "# git clone --depth 1 https://github.com/TharushiDinushika/Employee-Leave-Manager-MCP\n# See source for mcpServers config block"
 }

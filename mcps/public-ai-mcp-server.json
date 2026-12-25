@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to access community-maintained information and real-time services like transit, parking, and crisis hotlines through wiki tools and external APIs.",
   "source_repo": "forpublicai/publicai-mcp-server",
   "source_url": "https://github.com/forpublicai/publicai-mcp-server",
-  "install": "npx -y publicai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/forpublicai/publicai-mcp-server\n# See source for mcpServers config block"
 }

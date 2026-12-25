@@ -3,5 +3,5 @@
   "description": "Provides a bridge to Trello for creating and managing boards, lists, cards, labels, members, and checklists through TypeScript-based service handlers that handle authentication and API communication.",
   "source_repo": "v4lheru/trello-mcp-server",
   "source_url": "https://github.com/v4lheru/trello-mcp-server",
-  "install": "npx -y trello-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/v4lheru/trello-mcp-server\n# See source for mcpServers config block"
 }

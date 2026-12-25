@@ -3,5 +3,5 @@
   "description": "Provides semantic code search over codebases using local embeddings with natural language queries. Supports hybrid search, file watching, and respects .gitignore.",
   "source_repo": "adam-hanna/semantic-search-mcp",
   "source_url": "https://github.com/adam-hanna/semantic-search-mcp",
-  "install": "npx -y semantic-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/adam-hanna/semantic-search-mcp\n# See source for mcpServers config block"
 }

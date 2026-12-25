@@ -3,5 +3,5 @@
   "description": "A PDF MCP server for extracting text, rendered pages, tables, links, annotations, outlines, metadata, and text statistics from PDF files.",
   "source_repo": "Xvvln/pdf-reader-mcp",
   "source_url": "https://github.com/Xvvln/pdf-reader-mcp",
-  "install": "npx -y pdf-reader-mcp"
+  "install": "# git clone --depth 1 https://github.com/Xvvln/pdf-reader-mcp\n# See source for mcpServers config block"
 }

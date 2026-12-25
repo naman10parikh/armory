@@ -3,5 +3,5 @@
   "description": "Creates isolated Docker environments for executing code in multiple languages, with persistent containers and Dockerfile generation for reproducible setups.",
   "source_repo": "tsuchijo/sandbox-mcp",
   "source_url": "https://github.com/tsuchijo/sandbox-mcp",
-  "install": "npx -y sandbox-mcp"
+  "install": "# git clone --depth 1 https://github.com/tsuchijo/sandbox-mcp\n# See source for mcpServers config block"
 }

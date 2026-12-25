@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search and retrieve Narcotics Anonymous meeting information from the BMLT database, supporting queries by location, time, format, and service body.",
   "source_repo": "bmlt-enabled/bmlt-server-mcp",
   "source_url": "https://github.com/bmlt-enabled/bmlt-server-mcp",
-  "install": "npx -y bmlt-server-mcp"
+  "install": "# git clone --depth 1 https://github.com/bmlt-enabled/bmlt-server-mcp\n# See source for mcpServers config block"
 }

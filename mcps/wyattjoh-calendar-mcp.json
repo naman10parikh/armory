@@ -3,5 +3,5 @@
   "description": "MCP server for accessing macOS Calendar events",
   "source_repo": "wyattjoh/calendar-mcp",
   "source_url": "https://github.com/wyattjoh/calendar-mcp",
-  "install": "npx -y calendar-mcp"
+  "install": "# git clone --depth 1 https://github.com/wyattjoh/calendar-mcp\n# See source for mcpServers config block"
 }

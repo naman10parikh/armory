@@ -3,5 +3,5 @@
   "description": "Enables AI agents to investigate threats, pull reports, manage security policies, and administer deployment infrastructure through the Cisco Secure Access REST API.",
   "source_repo": "ACSmith1337/cisco-secure-access-mcp",
   "source_url": "https://github.com/ACSmith1337/cisco-secure-access-mcp",
-  "install": "npx -y cisco-secure-access-mcp"
+  "install": "# git clone --depth 1 https://github.com/ACSmith1337/cisco-secure-access-mcp\n# See source for mcpServers config block"
 }

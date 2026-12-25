@@ -3,5 +3,5 @@
   "description": "Hosted integration with Synthetix derivatives protocol for synthetic asset analytics via Junct platform.",
   "source_repo": "junct-bot/synthetix-mcp",
   "source_url": "https://github.com/junct-bot/synthetix-mcp",
-  "install": "npx -y synthetix-mcp"
+  "install": "# git clone --depth 1 https://github.com/junct-bot/synthetix-mcp\n# See source for mcpServers config block"
 }

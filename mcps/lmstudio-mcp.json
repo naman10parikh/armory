@@ -3,5 +3,5 @@
   "description": "A Model Control Protocol (MCP) server that allows Claude to communicate with locally running LLM models via LM Studio.",
   "source_repo": "samscarrow/LMStudio-MCP",
   "source_url": "https://github.com/samscarrow/LMStudio-MCP",
-  "install": "npx -y LMStudio-MCP"
+  "install": "# git clone --depth 1 https://github.com/samscarrow/LMStudio-MCP\n# See source for mcpServers config block"
 }

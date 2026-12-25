@@ -3,5 +3,5 @@
   "description": "Provides tools for managing RPG Maker MZ game data, maps, events, and system settings through natural language, enabling AI-assisted game development.",
   "source_repo": "k4zuki0539/-rpgmaker-mz-mcp",
   "source_url": "https://github.com/k4zuki0539/-rpgmaker-mz-mcp",
-  "install": "npx -y -rpgmaker-mz-mcp"
+  "install": "# git clone --depth 1 https://github.com/k4zuki0539/-rpgmaker-mz-mcp\n# See source for mcpServers config block"
 }

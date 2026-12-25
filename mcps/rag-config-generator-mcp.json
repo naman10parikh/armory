@@ -3,5 +3,5 @@
   "description": "Generates RAG pipeline configurations from natural language descriptions, providing recommendations for chunking, embeddings, and vector stores.",
   "source_repo": "Bisma474/rag-config-generator-mcp",
   "source_url": "https://github.com/Bisma474/rag-config-generator-mcp",
-  "install": "npx -y rag-config-generator-mcp"
+  "install": "# git clone --depth 1 https://github.com/Bisma474/rag-config-generator-mcp\n# See source for mcpServers config block"
 }

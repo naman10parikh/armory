@@ -3,5 +3,5 @@
   "description": "Enables product managers to create, edit, and export product requirements documents interactively within Claude's chat, with real-time completeness scoring and suggestions.",
   "source_repo": "benhedrington/prd-builder-mcp",
   "source_url": "https://github.com/benhedrington/prd-builder-mcp",
-  "install": "npx -y prd-builder-mcp"
+  "install": "# git clone --depth 1 https://github.com/benhedrington/prd-builder-mcp\n# See source for mcpServers config block"
 }

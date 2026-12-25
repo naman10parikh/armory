@@ -3,5 +3,5 @@
   "description": "Provides AI-powered subsurface scan analysis and plain-English bid drafting tools, helping certified technicians assess hazards and trades build estimates.",
   "source_repo": "Dranos-Bot/groundtruth-mcp",
   "source_url": "https://github.com/Dranos-Bot/groundtruth-mcp",
-  "install": "npx -y groundtruth-mcp"
+  "install": "# git clone --depth 1 https://github.com/Dranos-Bot/groundtruth-mcp\n# See source for mcpServers config block"
 }

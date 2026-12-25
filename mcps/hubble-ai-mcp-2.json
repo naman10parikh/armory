@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "adaHubble/hubble-ai-mcp",
   "source_url": "https://mcp.so/server/hubble-ai-mcp/adaHubble",
-  "install": "npx -y hubble-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/adaHubble/hubble-ai-mcp\n# See source for mcpServers config block"
 }

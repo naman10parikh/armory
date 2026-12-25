@@ -3,5 +3,5 @@
   "description": "Enables Bonus Pink sub-accounts to manage loyalty programs via AI agents, offering 84 tools for card issuance, points, stamps, visits, rewards, and communications.",
   "source_repo": "MK-Chan-MECACA/bonus-pink-mcp",
   "source_url": "https://github.com/MK-Chan-MECACA/bonus-pink-mcp",
-  "install": "npx -y bonus-pink-mcp"
+  "install": "# git clone --depth 1 https://github.com/MK-Chan-MECACA/bonus-pink-mcp\n# See source for mcpServers config block"
 }

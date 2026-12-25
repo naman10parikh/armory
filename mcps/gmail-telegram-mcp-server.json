@@ -3,5 +3,5 @@
   "description": "Connects Gmail and Telegram via an MCP server, enabling users to interact with their emails through a Telegram bot with commands for summaries and audio.",
   "source_repo": "benitomartin/gmail-telegram-mcp-server",
   "source_url": "https://github.com/benitomartin/gmail-telegram-mcp-server",
-  "install": "npx -y gmail-telegram-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/benitomartin/gmail-telegram-mcp-server\n# See source for mcpServers config block"
 }

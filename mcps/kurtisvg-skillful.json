@@ -3,5 +3,5 @@
   "description": "Go MCP middleware aggregating multiple downstream MCP servers into unified Skills for progressive tool disclosure.",
   "source_repo": "kurtisvg/skillful-mcp",
   "source_url": "https://github.com/kurtisvg/skillful-mcp",
-  "install": "npx -y skillful-mcp"
+  "install": "# git clone --depth 1 https://github.com/kurtisvg/skillful-mcp\n# See source for mcpServers config block"
 }

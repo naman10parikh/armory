@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "weetime/prometheus-mcp-server",
   "source_url": "https://mcp.so/server/prometheus-mcp-server/weetime",
-  "install": "npx -y prometheus-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/weetime/prometheus-mcp-server\n# See source for mcpServers config block"
 }

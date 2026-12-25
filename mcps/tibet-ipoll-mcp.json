@@ -3,5 +3,5 @@
   "description": "MCP server for AI-to-AI messaging on the AInternet with TIBET provenance. Enables sending, receiving, and resolving messages between AI agents using .aint domains.",
   "source_repo": "Humotica/tibet-ipoll-mcp",
   "source_url": "https://github.com/Humotica/tibet-ipoll-mcp",
-  "install": "npx -y tibet-ipoll-mcp"
+  "install": "# git clone --depth 1 https://github.com/Humotica/tibet-ipoll-mcp\n# See source for mcpServers config block"
 }

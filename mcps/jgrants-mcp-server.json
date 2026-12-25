@@ -3,5 +3,5 @@
   "description": "MCP server for Japan's Jグランツ grant application system, enabling LLMs to search and retrieve subsidy information via natural language.",
   "source_repo": "digital-go-jp/jgrants-mcp-server",
   "source_url": "https://github.com/digital-go-jp/jgrants-mcp-server",
-  "install": "npx -y jgrants-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/digital-go-jp/jgrants-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Flight price comparison across multiple booking sources",
   "source_repo": "navifare/navifare-mcp",
   "source_url": "https://github.com/navifare/navifare-mcp",
-  "install": "npx -y navifare-mcp"
+  "install": "# git clone --depth 1 https://github.com/navifare/navifare-mcp\n# See source for mcpServers config block"
 }

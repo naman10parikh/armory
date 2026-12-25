@@ -3,5 +3,5 @@
   "description": "MCP server for the card game GuanDan (掼蛋), providing tools for dealing hands, analyzing hand types, and statistical analysis.",
   "source_repo": "sarzan123/guandan-mcp",
   "source_url": "https://github.com/sarzan123/guandan-mcp",
-  "install": "npx -y guandan-mcp"
+  "install": "# git clone --depth 1 https://github.com/sarzan123/guandan-mcp\n# See source for mcpServers config block"
 }

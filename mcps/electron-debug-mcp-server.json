@@ -3,5 +3,5 @@
   "description": "Enables debugging of Electron applications through the Model Context Protocol, with deep integration of Chrome DevTools Protocol for process management and advanced debugging capabilities.",
   "source_repo": "amafjarkasi/electron-mcp-server",
   "source_url": "https://github.com/amafjarkasi/electron-mcp-server",
-  "install": "npx -y electron-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/amafjarkasi/electron-mcp-server\n# See source for mcpServers config block"
 }

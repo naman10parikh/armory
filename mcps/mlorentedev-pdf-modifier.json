@@ -3,5 +3,5 @@
   "description": "Read, edit, and redact PDF documents with font style and layout preservation.",
   "source_repo": "mlorentedev/pdf-modifier-mcp",
   "source_url": "https://github.com/mlorentedev/pdf-modifier-mcp",
-  "install": "npx -y pdf-modifier-mcp"
+  "install": "# git clone --depth 1 https://github.com/mlorentedev/pdf-modifier-mcp\n# See source for mcpServers config block"
 }

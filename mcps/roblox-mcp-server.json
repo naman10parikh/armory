@@ -3,5 +3,5 @@
   "description": "Enables real-time friend presence tracking and seamless game joining in Roblox.",
   "source_repo": "h053698/roblox-mcp-server",
   "source_url": "https://github.com/h053698/roblox-mcp-server",
-  "install": "npx -y roblox-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/h053698/roblox-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to create and edit diagrams in the draw.io desktop app through the Model Context Protocol.",
   "source_repo": "ArdaUzun/drawio-desktop-mcp",
   "source_url": "https://github.com/ArdaUzun/drawio-desktop-mcp",
-  "install": "npx -y drawio-desktop-mcp"
+  "install": "# git clone --depth 1 https://github.com/ArdaUzun/drawio-desktop-mcp\n# See source for mcpServers config block"
 }

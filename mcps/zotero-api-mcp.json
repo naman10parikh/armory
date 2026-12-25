@@ -3,5 +3,5 @@
   "description": "Enables managing Zotero reference libraries with full CRUD operations, collections, notes, annotations, and attachments via the Zotero API.",
   "source_repo": "siebert-julien/zotero-api-mcp",
   "source_url": "https://github.com/siebert-julien/zotero-api-mcp",
-  "install": "npx -y zotero-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/siebert-julien/zotero-api-mcp\n# See source for mcpServers config block"
 }

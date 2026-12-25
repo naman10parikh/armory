@@ -3,5 +3,5 @@
   "description": "Provides AI clients with local setup guidance, FAQ, and official links for the Video to Audio Converter website, enabling on-device video-to-audio conversion workflows.",
   "source_repo": "rocnubie/videotoaudioconverter-mcp",
   "source_url": "https://github.com/rocnubie/videotoaudioconverter-mcp",
-  "install": "npx -y videotoaudioconverter-mcp"
+  "install": "# git clone --depth 1 https://github.com/rocnubie/videotoaudioconverter-mcp\n# See source for mcpServers config block"
 }

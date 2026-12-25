@@ -3,5 +3,5 @@
   "description": "Enables querying and spatial analysis of City of San Diego GIS layers (zoning, habitats, land use, etc.) via ArcGIS REST services, with tools for search, metadata, and spatial queries.",
   "source_repo": "codeforanchorage/audubon-iba-mcp",
   "source_url": "https://github.com/codeforanchorage/audubon-iba-mcp",
-  "install": "npx -y audubon-iba-mcp"
+  "install": "# git clone --depth 1 https://github.com/codeforanchorage/audubon-iba-mcp\n# See source for mcpServers config block"
 }

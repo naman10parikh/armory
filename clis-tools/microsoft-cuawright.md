@@ -3,11 +3,11 @@ name: microsoft-cuawright
 type: clis-tools
 source_repo: microsoft/CUAWright
 source_url: https://github.com/microsoft/CUAWright
-license: unknown
+license: MIT
 ---
 # microsoft-cuawright
 
-A simple SWE style browser+desktop agent framework that achieves SOTA results on long horizon web tasks.
+Turn a repeated browser task into a Playwright script. Formerly Webwright.
 
 **Source:** https://github.com/microsoft/CUAWright
 

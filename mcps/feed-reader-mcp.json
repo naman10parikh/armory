@@ -3,5 +3,5 @@
   "description": "Fetches and reads RSS/Atom feeds, enabling MCP clients to pull latest items from blogs, news sites, and release feeds and build digests.",
   "source_repo": "tono628develop/feed-reader-mcp",
   "source_url": "https://github.com/tono628develop/feed-reader-mcp",
-  "install": "npx -y feed-reader-mcp"
+  "install": "# git clone --depth 1 https://github.com/tono628develop/feed-reader-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for persistent project knowledge management, enabling AI assistants to store, search, and reuse project analysis insights with freshness checking and impact analysis.",
   "source_repo": "Blues-web/roject-Analysis-MCP",
   "source_url": "https://github.com/Blues-web/roject-Analysis-MCP",
-  "install": "npx -y roject-Analysis-MCP"
+  "install": "# git clone --depth 1 https://github.com/Blues-web/roject-Analysis-MCP\n# See source for mcpServers config block"
 }

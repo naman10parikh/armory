@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to look up real estate agents, search MLS listings, submit buyer/seller leads, and access proprietary seller-intent signals in SC and GA.",
   "source_repo": "Flikah/scout-mcp",
   "source_url": "https://github.com/Flikah/scout-mcp",
-  "install": "npx -y scout-mcp"
+  "install": "# git clone --depth 1 https://github.com/Flikah/scout-mcp\n# See source for mcpServers config block"
 }

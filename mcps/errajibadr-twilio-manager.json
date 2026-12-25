@@ -3,5 +3,5 @@
   "description": "Manages Twilio resources through asynchronous API interactions, enabling efficient concurrent operations for subaccounts, phone numbers, addresses, and regulatory bundles with features like resource transfers and duplication.",
   "source_repo": "errajibadr/twilio_manager_mcp",
   "source_url": "https://github.com/errajibadr/twilio_manager_mcp",
-  "install": "npx -y twilio_manager_mcp"
+  "install": "# git clone --depth 1 https://github.com/errajibadr/twilio_manager_mcp\n# See source for mcpServers config block"
 }

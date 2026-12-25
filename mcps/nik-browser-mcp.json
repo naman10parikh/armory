@@ -3,5 +3,5 @@
   "description": "Локальный MCP-сервер, который предоставляет LLM собственный независимый Chromium для управления браузером, включая открытие сайтов, чтение страниц, нажатие кнопок, заполнение форм и создание скриншотов.",
   "source_repo": "Nikolay-3D/nik-browser-mcp",
   "source_url": "https://github.com/Nikolay-3D/nik-browser-mcp",
-  "install": "npx -y nik-browser-mcp"
+  "install": "# git clone --depth 1 https://github.com/Nikolay-3D/nik-browser-mcp\n# See source for mcpServers config block"
 }

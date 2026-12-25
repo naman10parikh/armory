@@ -3,5 +3,5 @@
   "description": "Enables Codex to offload expensive code reading, editing, and checking to a worker agent via Claude Code, supporting async jobs and long-running tasks.",
   "source_repo": "HuangYuan360/code-worker-mcp",
   "source_url": "https://github.com/HuangYuan360/code-worker-mcp",
-  "install": "npx -y code-worker-mcp"
+  "install": "# git clone --depth 1 https://github.com/HuangYuan360/code-worker-mcp\n# See source for mcpServers config block"
 }

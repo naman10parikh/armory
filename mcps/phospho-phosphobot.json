@@ -3,5 +3,5 @@
   "description": "Integrates with phosphobot automation service to replay recorded user interaction episodes from datasets, enabling testing scenarios and development workflows that require reproducible user behavior sequences.",
   "source_repo": "phospho-app/phospho-mcp-server",
   "source_url": "https://github.com/phospho-app/phospho-mcp-server",
-  "install": "npx -y phospho-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/phospho-app/phospho-mcp-server\n# See source for mcpServers config block"
 }

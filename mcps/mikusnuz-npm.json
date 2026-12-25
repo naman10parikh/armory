@@ -3,5 +3,5 @@
   "description": "Provides npm package management capabilities including publishing, versioning, dependency management, security audits, registry searches, and configuration control directly from AI assistants.",
   "source_repo": "mikusnuz/npm-mcp",
   "source_url": "https://github.com/mikusnuz/npm-mcp",
-  "install": "npx -y npm-mcp"
+  "install": "# git clone --depth 1 https://github.com/mikusnuz/npm-mcp\n# See source for mcpServers config block"
 }

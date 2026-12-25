@@ -3,7 +3,7 @@ name: runpod-runpod-plugins-official
 type: clis-tools
 source_repo: runpod/runpod-plugins-official
 source_url: https://github.com/runpod/runpod-plugins-official
-license: unknown
+license: Apache-2.0
 ---
 # runpod-runpod-plugins-official
 

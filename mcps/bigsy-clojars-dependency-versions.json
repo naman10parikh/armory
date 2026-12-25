@@ -3,5 +3,5 @@
   "description": "Retrieves information related to Clojure dependency management.",
   "source_repo": "bigsy/clojars-mcp-server",
   "source_url": "https://github.com/bigsy/clojars-mcp-server",
-  "install": "npx -y clojars-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/bigsy/clojars-mcp-server\n# See source for mcpServers config block"
 }

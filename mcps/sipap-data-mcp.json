@@ -3,5 +3,5 @@
   "description": "Provides read-only access to sports data, odds intelligence, and historical stats via 10 MCP tools, with fast response times through Redis caching.",
   "source_repo": "odirasamuel/sipap-data-mcp",
   "source_url": "https://github.com/odirasamuel/sipap-data-mcp",
-  "install": "npx -y sipap-data-mcp"
+  "install": "# git clone --depth 1 https://github.com/odirasamuel/sipap-data-mcp\n# See source for mcpServers config block"
 }

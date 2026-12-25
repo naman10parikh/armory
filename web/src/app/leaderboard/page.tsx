@@ -118,6 +118,7 @@ export default async function LeaderboardPage({ searchParams }: { searchParams: 
   const csv = `/api/rank.csv?${new URLSearchParams({
     ...(v.component ? { component: v.component } : {}),
     ...(v.domain ? { domain: v.domain } : {}),
+    ...(v.vertical ? { vertical: v.vertical } : {}),
     sort: v.sort,
     dir: v.dir,
   }).toString()}`;

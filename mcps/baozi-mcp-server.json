@@ -3,5 +3,5 @@
   "description": "Enables AI agents to trade Solana prediction markets, including market creation, betting, claims, and affiliate management, all without exposing private keys.",
   "source_repo": "bolivian-peru/baozi-mcp",
   "source_url": "https://github.com/bolivian-peru/baozi-mcp",
-  "install": "npx -y baozi-mcp"
+  "install": "# git clone --depth 1 https://github.com/bolivian-peru/baozi-mcp\n# See source for mcpServers config block"
 }

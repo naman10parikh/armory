@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "StuMason/get-mcp-keys",
   "source_url": "https://mcp.so/server/get-mcp-keys/StuMason",
-  "install": "# git clone --depth 1 https://mcp.so/server/get-mcp-keys/StuMason\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/StuMason/get-mcp-keys\n# See source for mcpServers config block"
 }

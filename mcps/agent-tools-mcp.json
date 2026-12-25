@@ -3,5 +3,5 @@
   "description": "Enables MCP-compatible agents to discover and call x402 paid services from a directory of over 2,000 APIs.",
   "source_repo": "JoursBleu/agent-tools-mcp",
   "source_url": "https://github.com/JoursBleu/agent-tools-mcp",
-  "install": "npx -y agent-tools-mcp"
+  "install": "# git clone --depth 1 https://github.com/JoursBleu/agent-tools-mcp\n# See source for mcpServers config block"
 }

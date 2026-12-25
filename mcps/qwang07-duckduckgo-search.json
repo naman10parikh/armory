@@ -3,5 +3,5 @@
   "description": "Integrates with DuckDuckGo's search engine to enable web searches for up-to-date information retrieval and fact-checking.",
   "source_repo": "qwang07/duck-duck-mcp",
   "source_url": "https://github.com/qwang07/duck-duck-mcp",
-  "install": "npx -y duck-duck-mcp"
+  "install": "# git clone --depth 1 https://github.com/qwang07/duck-duck-mcp\n# See source for mcpServers config block"
 }

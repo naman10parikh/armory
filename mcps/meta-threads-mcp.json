@@ -3,5 +3,5 @@
   "description": "Unofficial MCP server for Meta's Threads API. Enables LLMs like Claude to publish posts, manage replies, and track insights through the Model Context Protocol.",
   "source_repo": "MetaThreads/meta-threads-mcp",
   "source_url": "https://github.com/MetaThreads/meta-threads-mcp",
-  "install": "npx -y meta-threads-mcp"
+  "install": "# git clone --depth 1 https://github.com/MetaThreads/meta-threads-mcp\n# See source for mcpServers config block"
 }

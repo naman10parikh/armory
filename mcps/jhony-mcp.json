@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "joao-loker/jhony-mcp",
   "source_url": "https://mcp.so/server/jhony-mcp/joao-loker",
-  "install": "npx -y jhony-mcp"
+  "install": "# git clone --depth 1 https://github.com/joao-loker/jhony-mcp\n# See source for mcpServers config block"
 }

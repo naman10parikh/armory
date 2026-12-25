@@ -3,5 +3,5 @@
   "description": "The official MCP Server for Cylera. Brings context about device inventory, threats, risks and utilization powered by the Cylera Partner API into an LLM.",
   "source_repo": "Cylera/cylera-mcp-server",
   "source_url": "https://github.com/Cylera/cylera-mcp-server",
-  "install": "npx -y cylera-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Cylera/cylera-mcp-server\n# See source for mcpServers config block"
 }

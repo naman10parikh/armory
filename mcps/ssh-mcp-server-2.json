@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to execute SSH commands and perform token-efficient file operations on remote servers via the Model Context Protocol.",
   "source_repo": "idletoaster/ssh-mcp-server",
   "source_url": "https://github.com/idletoaster/ssh-mcp-server",
-  "install": "npx -y ssh-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/idletoaster/ssh-mcp-server\n# See source for mcpServers config block"
 }

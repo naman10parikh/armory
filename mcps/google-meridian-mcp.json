@@ -3,5 +3,5 @@
   "description": "Provides structured access to Google Meridian documentation and resources, enabling AI assistants to fetch docs, search topics, and list sources for Marketing Mix Modeling.",
   "source_repo": "muhammad1azmi/google-meridian-mcp",
   "source_url": "https://github.com/muhammad1azmi/google-meridian-mcp",
-  "install": "npx -y google-meridian-mcp"
+  "install": "# git clone --depth 1 https://github.com/muhammad1azmi/google-meridian-mcp\n# See source for mcpServers config block"
 }

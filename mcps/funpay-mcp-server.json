@@ -3,5 +3,5 @@
   "description": "Provides AI agents with full programmatic access to a FunPay account, enabling reading chats and orders, managing lots, processing refunds, and more via FunPay's web API.",
   "source_repo": "fakelag28/funpay-mcp-server",
   "source_url": "https://github.com/fakelag28/funpay-mcp-server",
-  "install": "npx -y funpay-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/fakelag28/funpay-mcp-server\n# See source for mcpServers config block"
 }

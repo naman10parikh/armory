@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Hashim9184/MCP_Server_Spotify",
   "source_url": "https://mcp.so/server/MCP_Server_Spotify/Hashim9184",
-  "install": "# git clone --depth 1 https://mcp.so/server/MCP_Server_Spotify/Hashim9184\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Hashim9184/MCP_Server_Spotify\n# See source for mcpServers config block"
 }

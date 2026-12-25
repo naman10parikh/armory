@@ -3,5 +3,5 @@
   "description": "Simulates dice rolls with configurable number and sides for tabletop gaming and random number generation",
   "source_repo": "atuinturtle/dice-thrower-mcp-server",
   "source_url": "https://github.com/atuinturtle/dice-thrower-mcp-server",
-  "install": "npx -y dice-thrower-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/atuinturtle/dice-thrower-mcp-server\n# See source for mcpServers config block"
 }

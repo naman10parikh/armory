@@ -3,5 +3,5 @@
   "description": "Calculates available calendar time slots, factoring in travel time between meetings and location data.",
   "source_repo": "taiki200504/voiceos-google-calendar-slots-mcp",
   "source_url": "https://github.com/taiki200504/voiceos-google-calendar-slots-mcp",
-  "install": "npx -y voiceos-google-calendar-slots-mcp"
+  "install": "# git clone --depth 1 https://github.com/taiki200504/voiceos-google-calendar-slots-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to query and export from the macOS Apple Photos library using natural language, backed by osxphotos.",
   "source_repo": "sweetrb/apple-photos-mcp",
   "source_url": "https://github.com/sweetrb/apple-photos-mcp",
-  "install": "npx -y apple-photos-mcp"
+  "install": "# git clone --depth 1 https://github.com/sweetrb/apple-photos-mcp\n# See source for mcpServers config block"
 }

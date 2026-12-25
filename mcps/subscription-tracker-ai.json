@@ -3,5 +3,5 @@
   "description": "Track SaaS subscriptions, renewal dates, spending, and find duplicate services.",
   "source_repo": "CSOAI-ORG/subscription-tracker-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/subscription-tracker-ai-mcp",
-  "install": "npx -y subscription-tracker-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/subscription-tracker-ai-mcp\n# See source for mcpServers config block"
 }

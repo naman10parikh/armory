@@ -3,5 +3,5 @@
   "description": "Integrates with Voximplant for call history, user management, and SMS.",
   "source_repo": "theyahia/voximplant-mcp",
   "source_url": "https://github.com/theyahia/voximplant-mcp",
-  "install": "npx -y voximplant-mcp"
+  "install": "# git clone --depth 1 https://github.com/theyahia/voximplant-mcp\n# See source for mcpServers config block"
 }

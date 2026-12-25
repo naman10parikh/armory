@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "lifinance/lifi-mcp",
   "source_url": "https://mcp.so/server/lifi-mcp/lifinance",
-  "install": "npx -y lifi-mcp"
+  "install": "# git clone --depth 1 https://github.com/lifinance/lifi-mcp\n# See source for mcpServers config block"
 }

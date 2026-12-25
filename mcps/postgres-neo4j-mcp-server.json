@@ -3,5 +3,5 @@
   "description": "Enables natural language queries to a Neo4j knowledge graph built from PostgreSQL data, integrating with Claude Desktop and REST API.",
   "source_repo": "faaizshah/Postgres-Neo4j-MCP",
   "source_url": "https://github.com/faaizshah/Postgres-Neo4j-MCP",
-  "install": "npx -y Postgres-Neo4j-MCP"
+  "install": "# git clone --depth 1 https://github.com/faaizshah/Postgres-Neo4j-MCP\n# See source for mcpServers config block"
 }

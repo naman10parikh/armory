@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage WhatsApp business operations including chatbots, broadcasts, campaigns, and contacts through 120+ MCP tools.",
   "source_repo": "conquext/neuron-mcp-server",
   "source_url": "https://github.com/conquext/neuron-mcp-server",
-  "install": "npx -y neuron-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/conquext/neuron-mcp-server\n# See source for mcpServers config block"
 }

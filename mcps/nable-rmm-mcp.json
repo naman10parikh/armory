@@ -3,5 +3,5 @@
   "description": "Enables interaction with N-able RMM (N-sight) API to manage clients, sites, devices, and retrieve monitoring data such as checks, patches, and performance history.",
   "source_repo": "MSPbotsAI/nable-rmm-mcp",
   "source_url": "https://github.com/MSPbotsAI/nable-rmm-mcp",
-  "install": "npx -y nable-rmm-mcp"
+  "install": "# git clone --depth 1 https://github.com/MSPbotsAI/nable-rmm-mcp\n# See source for mcpServers config block"
 }

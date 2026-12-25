@@ -1,0 +1,7 @@
+{
+  "name": "framejam",
+  "description": "Local review page for agent-made video. Click a frame, say what to change, and your coding agent gets the note over MCP.",
+  "source_repo": "moritzkremb/framejam",
+  "source_url": "https://github.com/moritzkremb/framejam",
+  "install": "# git clone --depth 1 https://github.com/moritzkremb/framejam\n# See source for mcpServers config block"
+}

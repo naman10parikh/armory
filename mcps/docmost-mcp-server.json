@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search, create, modify, and organize documentation pages and spaces in Docmost.",
   "source_repo": "MrMartiniMo/docmost-mcp",
   "source_url": "https://github.com/MrMartiniMo/docmost-mcp",
-  "install": "npx -y docmost-mcp"
+  "install": "# git clone --depth 1 https://github.com/MrMartiniMo/docmost-mcp\n# See source for mcpServers config block"
 }

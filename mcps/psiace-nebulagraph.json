@@ -3,5 +3,5 @@
   "description": "Provides a lightweight server for seamless access to NebulaGraph 3.x graph databases, enabling graph schema exploration, query execution, and advanced graph-based operations like path finding and neighbor discovery.",
   "source_repo": "nebula-contrib/nebulagraph-mcp-server",
   "source_url": "https://github.com/nebula-contrib/nebulagraph-mcp-server",
-  "install": "npx -y nebulagraph-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nebula-contrib/nebulagraph-mcp-server\n# See source for mcpServers config block"
 }

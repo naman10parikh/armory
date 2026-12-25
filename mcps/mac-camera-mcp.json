@@ -3,5 +3,5 @@
   "description": "MCP server for macOS that enables photo capture and video recording using the system camera via imagesnap and ffmpeg.",
   "source_repo": "McpService/Mac-Camera-MCP",
   "source_url": "https://github.com/McpService/Mac-Camera-MCP",
-  "install": "npx -y Mac-Camera-MCP"
+  "install": "# git clone --depth 1 https://github.com/McpService/Mac-Camera-MCP\n# See source for mcpServers config block"
 }

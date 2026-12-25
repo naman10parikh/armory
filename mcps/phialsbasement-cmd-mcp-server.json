@@ -3,5 +3,5 @@
   "description": "Cross-platform MCP server for executing command-line operations and SSH connections on Windows and Linux systems through a standardized interface.",
   "source_repo": "phialsbasement/cmd-mcp-server",
   "source_url": "https://github.com/phialsbasement/cmd-mcp-server",
-  "install": "npx -y cmd-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/phialsbasement/cmd-mcp-server\n# See source for mcpServers config block"
 }

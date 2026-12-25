@@ -3,5 +3,5 @@
   "description": "MCP server for ThinCMS that gives AI agents typed tool access to manage content, forms, templates, navigation, scripts, and more via 45 tools.",
   "source_repo": "pmccarroll-fuel/thincms-mcp",
   "source_url": "https://github.com/pmccarroll-fuel/thincms-mcp",
-  "install": "npx -y thincms-mcp"
+  "install": "# git clone --depth 1 https://github.com/pmccarroll-fuel/thincms-mcp\n# See source for mcpServers config block"
 }

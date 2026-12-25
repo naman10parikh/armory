@@ -3,5 +3,5 @@
   "description": "Stdio MCP server for QMS Wrapper that enables MCP-capable clients to manage tasks via HTTPS using a Personal Access Token.",
   "source_repo": "uvaresearch/qmswrapper-mcp",
   "source_url": "https://github.com/uvaresearch/qmswrapper-mcp",
-  "install": "npx -y qmswrapper-mcp"
+  "install": "# git clone --depth 1 https://github.com/uvaresearch/qmswrapper-mcp\n# See source for mcpServers config block"
 }

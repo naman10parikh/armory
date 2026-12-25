@@ -3,5 +3,5 @@
   "description": "An MCP server that lets an LLM agent drive a TeleportXR headless client: connect to Teleport servers, move an avatar, send input, and inspect geometry.",
   "source_repo": "teleportxr/teleport-mcp",
   "source_url": "https://github.com/teleportxr/teleport-mcp",
-  "install": "npx -y teleport-mcp"
+  "install": "# git clone --depth 1 https://github.com/teleportxr/teleport-mcp\n# See source for mcpServers config block"
 }

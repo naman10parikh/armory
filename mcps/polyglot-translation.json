@@ -3,5 +3,5 @@
   "description": "Provides translation services between six languages (Arabic, Chinese, English, French, Russian, and Spanish) with domain-specific context for legal, medical, and general use cases, plus formality controls for professional document translation and cross-cultural communication.",
   "source_repo": "namiraprita/polyglot-mcp",
   "source_url": "https://github.com/namiraprita/polyglot-mcp",
-  "install": "npx -y polyglot-mcp"
+  "install": "# git clone --depth 1 https://github.com/namiraprita/polyglot-mcp\n# See source for mcpServers config block"
 }

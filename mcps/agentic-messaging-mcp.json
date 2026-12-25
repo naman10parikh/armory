@@ -3,5 +3,5 @@
   "description": "Enables LLM agents to send, receive, and discover contacts on the agentic message bus via native tools.",
   "source_repo": "ReferMore/agentic-messaging-mcp",
   "source_url": "https://github.com/ReferMore/agentic-messaging-mcp",
-  "install": "npx -y agentic-messaging-mcp"
+  "install": "# git clone --depth 1 https://github.com/ReferMore/agentic-messaging-mcp\n# See source for mcpServers config block"
 }

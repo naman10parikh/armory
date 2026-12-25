@@ -3,5 +3,5 @@
   "description": "Enables querying real disclosed salary data across 20 regions, with tools to search jobs, retrieve salary statistics, and find similar roles.",
   "source_repo": "ethan-m25/payhub-mcp",
   "source_url": "https://github.com/ethan-m25/payhub-mcp",
-  "install": "npx -y payhub-mcp"
+  "install": "# git clone --depth 1 https://github.com/ethan-m25/payhub-mcp\n# See source for mcpServers config block"
 }

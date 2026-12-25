@@ -3,5 +3,5 @@
   "description": "Enables querying Mobile Legends: Bang Bang hero data including win rates, counters, synergies, and builds via natural language.",
   "source_repo": "cebarrett/mlbb-mcp",
   "source_url": "https://github.com/cebarrett/mlbb-mcp",
-  "install": "npx -y mlbb-mcp"
+  "install": "# git clone --depth 1 https://github.com/cebarrett/mlbb-mcp\n# See source for mcpServers config block"
 }

@@ -3,11 +3,11 @@ name: anthropics-financial-services
 type: clis-tools
 source_repo: anthropics/financial-services
 source_url: https://github.com/anthropics/financial-services
-license: unknown
+license: Apache-2.0
 ---
 # anthropics-financial-services
 
-Claude for Financial Services: cited by 1 practitioner note in the Sentinel brain.
+Anthropic's Claude Code plugins for banking, private equity and fund work.
 
 **Source:** https://github.com/anthropics/financial-services
 

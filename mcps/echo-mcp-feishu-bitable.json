@@ -3,5 +3,5 @@
   "description": "Read and write Feishu Bitable (Lark Base) spreadsheet data.",
   "source_repo": "echo-mcp/feishu-mcp",
   "source_url": "https://github.com/echo-mcp/feishu-mcp",
-  "install": "npx -y feishu-mcp"
+  "install": "# git clone --depth 1 https://github.com/echo-mcp/feishu-mcp\n# See source for mcpServers config block"
 }

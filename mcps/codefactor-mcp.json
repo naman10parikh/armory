@@ -3,5 +3,5 @@
   "description": "Enables reading and analyzing CodeFactor repository issue pages, providing normalized issue data, summaries, and prompts for code improvements.",
   "source_repo": "5656565566/codefactor_mcp",
   "source_url": "https://github.com/5656565566/codefactor_mcp",
-  "install": "npx -y codefactor_mcp"
+  "install": "# git clone --depth 1 https://github.com/5656565566/codefactor_mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes Mavis's coding tools (bash, edit, git, supabase) to Claude Code via the Model Context Protocol, enabling Claude to reason and execute commands in a sandboxed workspace.",
   "source_repo": "GiovanniCm157/mavis-mcp-server",
   "source_url": "https://github.com/GiovanniCm157/mavis-mcp-server",
-  "install": "npx -y mavis-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/GiovanniCm157/mavis-mcp-server\n# See source for mcpServers config block"
 }

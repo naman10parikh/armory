@@ -3,5 +3,5 @@
   "description": "MCP server that creates, edits and exports architecture diagrams as .fluyo.json files, operating through tools like create_diagram, edit_diagram, and export_diagram directly from Claude.",
   "source_repo": "itsnect/fluyo-mcp",
   "source_url": "https://github.com/itsnect/fluyo-mcp",
-  "install": "npx -y fluyo-mcp"
+  "install": "# git clone --depth 1 https://github.com/itsnect/fluyo-mcp\n# See source for mcpServers config block"
 }

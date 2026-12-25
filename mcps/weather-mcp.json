@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "nakamurau1/weather-mcp",
   "source_url": "https://mcp.so/server/weather-mcp/nakamurau1",
-  "install": "npx -y weather-mcp"
+  "install": "# git clone --depth 1 https://github.com/nakamurau1/weather-mcp\n# See source for mcpServers config block"
 }

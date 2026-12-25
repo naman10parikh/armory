@@ -3,5 +3,5 @@
   "description": "Remote control and automation for Windows desktops with tiered security, supporting screenshots, input control, file operations, PowerShell, OCR, and screen recording.",
   "source_repo": "dddabtc/winremote-mcp",
   "source_url": "https://github.com/dddabtc/winremote-mcp",
-  "install": "npx -y winremote-mcp"
+  "install": "# git clone --depth 1 https://github.com/dddabtc/winremote-mcp\n# See source for mcpServers config block"
 }

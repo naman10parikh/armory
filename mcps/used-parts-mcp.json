@@ -3,5 +3,5 @@
   "description": "Enables searching current used car, truck, and motorcycle parts in the US, resolving vehicles via VIN, and retrieving part listings with source attribution, through read-only MCP tools.",
   "source_repo": "neko-no-otoko/used-parts-mcp",
   "source_url": "https://github.com/neko-no-otoko/used-parts-mcp",
-  "install": "npx -y used-parts-mcp"
+  "install": "# git clone --depth 1 https://github.com/neko-no-otoko/used-parts-mcp\n# See source for mcpServers config block"
 }

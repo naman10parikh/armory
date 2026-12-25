@@ -3,5 +3,5 @@
   "description": "Enables asynchronous messaging and task handoff between Amazon Quick (local desktop) and Kiro (cloud DevSpaces) via an S3-backed message store.",
   "source_repo": "j-newcom/agent-bridge-mcp",
   "source_url": "https://github.com/j-newcom/agent-bridge-mcp",
-  "install": "npx -y agent-bridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/j-newcom/agent-bridge-mcp\n# See source for mcpServers config block"
 }

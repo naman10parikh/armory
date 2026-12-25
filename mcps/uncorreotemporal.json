@@ -3,5 +3,5 @@
   "description": "Temporary email for AI agents — create inboxes, wait for verification emails, extract OTPs, and automate signup flows.",
   "source_repo": "francofuji/uncorreotemporal-mcp-server",
   "source_url": "https://github.com/francofuji/uncorreotemporal-mcp-server",
-  "install": "npx -y uncorreotemporal-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/francofuji/uncorreotemporal-mcp-server\n# See source for mcpServers config block"
 }

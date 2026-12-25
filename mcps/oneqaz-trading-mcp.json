@@ -3,5 +3,5 @@
   "description": "Provides AI agents with real-time financial market intelligence including regime detection, adaptive signals, macro context chains, and cross-market analysis for crypto, US, and Korean stocks.",
   "source_repo": "oneqaz-trading/oneqaz-trading-mcp",
   "source_url": "https://github.com/oneqaz-trading/oneqaz-trading-mcp",
-  "install": "npx -y oneqaz-trading-mcp"
+  "install": "# git clone --depth 1 https://github.com/oneqaz-trading/oneqaz-trading-mcp\n# See source for mcpServers config block"
 }

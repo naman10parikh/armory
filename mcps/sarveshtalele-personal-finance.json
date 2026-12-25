@@ -3,5 +3,5 @@
   "description": "Financial calculators based on deterministic mathematical principles for budgeting and planning.",
   "source_repo": "sarveshtalele/personal-finance-mcp",
   "source_url": "https://github.com/sarveshtalele/personal-finance-mcp",
-  "install": "npx -y personal-finance-mcp"
+  "install": "# git clone --depth 1 https://github.com/sarveshtalele/personal-finance-mcp\n# See source for mcpServers config block"
 }

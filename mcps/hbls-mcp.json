@@ -3,5 +3,5 @@
   "description": "MCP server providing full-text search and structured access to the Historisches Biographisches Lexikon der Schweiz, including biographies, articles, and volume listings.",
   "source_repo": "thodel/hbls_mcp",
   "source_url": "https://github.com/thodel/hbls_mcp",
-  "install": "npx -y hbls_mcp"
+  "install": "# git clone --depth 1 https://github.com/thodel/hbls_mcp\n# See source for mcpServers config block"
 }

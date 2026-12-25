@@ -3,5 +3,5 @@
   "description": "Provides Oracle Cloud Infrastructure pricing data to AI assistants, enabling cost estimation, shape comparison, and real-time pricing queries.",
   "source_repo": "jasonwilbur/oci-pricing-mcp",
   "source_url": "https://github.com/jasonwilbur/oci-pricing-mcp",
-  "install": "npx -y oci-pricing-mcp"
+  "install": "# git clone --depth 1 https://github.com/jasonwilbur/oci-pricing-mcp\n# See source for mcpServers config block"
 }

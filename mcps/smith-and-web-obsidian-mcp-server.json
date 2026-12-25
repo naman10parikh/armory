@@ -3,5 +3,5 @@
   "description": "SSE-enabled MCP server for remote Obsidian vault management with 29 tools for notes, directories, frontmatter, tags, search, and link operations. Docker-ready with health monitoring.",
   "source_repo": "smith-and-web/obsidian-mcp-server",
   "source_url": "https://github.com/smith-and-web/obsidian-mcp-server",
-  "install": "npx -y obsidian-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/smith-and-web/obsidian-mcp-server\n# See source for mcpServers config block"
 }

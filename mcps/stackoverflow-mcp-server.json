@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search and access Stack Overflow content, including questions, answers, and error solutions.",
   "source_repo": "CodexVeritax/stackoverflow-mcp-server",
   "source_url": "https://github.com/CodexVeritax/stackoverflow-mcp-server",
-  "install": "npx -y stackoverflow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/CodexVeritax/stackoverflow-mcp-server\n# See source for mcpServers config block"
 }

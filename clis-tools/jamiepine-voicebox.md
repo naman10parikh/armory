@@ -3,7 +3,7 @@ name: jamiepine-voicebox
 type: clis-tools
 source_repo: jamiepine/voicebox
 source_url: https://github.com/jamiepine/voicebox
-license: unknown
+license: MIT
 ---
 # jamiepine-voicebox
 

@@ -3,5 +3,5 @@
   "description": "Enables searching and tracking Indian Railways trains, checking seat availability, live status, delays, and station/train codes.",
   "source_repo": "amith-vp/indian-railway-mcp",
   "source_url": "https://github.com/amith-vp/indian-railway-mcp",
-  "install": "npx -y indian-railway-mcp"
+  "install": "# git clone --depth 1 https://github.com/amith-vp/indian-railway-mcp\n# See source for mcpServers config block"
 }

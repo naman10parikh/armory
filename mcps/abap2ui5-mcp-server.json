@@ -3,5 +3,5 @@
   "description": "Provides AI coding agents a full abap2UI5 development loop—writing ABAP classes, validating views, deploying, and running apps headless with screenshots—all locally without an SAP system.",
   "source_repo": "abap2UI5/ai-mcp",
   "source_url": "https://github.com/abap2UI5/ai-mcp",
-  "install": "npx -y ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/abap2UI5/ai-mcp\n# See source for mcpServers config block"
 }

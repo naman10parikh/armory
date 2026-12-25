@@ -3,5 +3,5 @@
   "description": "Enables Vast.ai providers to manage hosted machines, update pricing, run self-tests, and automate host operations through natural language.",
   "source_repo": "Cogni-AI-OU/vastai-host-mcp",
   "source_url": "https://github.com/Cogni-AI-OU/vastai-host-mcp",
-  "install": "npx -y vastai-host-mcp"
+  "install": "# git clone --depth 1 https://github.com/Cogni-AI-OU/vastai-host-mcp\n# See source for mcpServers config block"
 }

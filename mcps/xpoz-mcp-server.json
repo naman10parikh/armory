@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search Twitter, Instagram, Reddit, and TikTok using natural language queries, with CSV exports up to 500K rows and no API keys needed.",
   "source_repo": "XPOZpublic/xpoz-mcp",
   "source_url": "https://github.com/XPOZpublic/xpoz-mcp",
-  "install": "npx -y xpoz-mcp"
+  "install": "# git clone --depth 1 https://github.com/XPOZpublic/xpoz-mcp\n# See source for mcpServers config block"
 }

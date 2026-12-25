@@ -35,7 +35,7 @@ export function GET(req: Request): NextResponse {
     vertical: sp.get("vertical") || null,
     sort: sp.get("sort") || "universal",
     dir: sp.get("dir") || "desc",
-    limit: Math.min(Number(sp.get("limit")) || 100, 500),
+    limit: Math.min(Math.max(Number(sp.get("limit")) || 100, 1), 500),
   }) as { items: { name: string; type: string | null; url: string | null }[] };
   // Whether `armory install` places each row, so a list never promises a command that installs nothing.
   const items = lb.items.map((it) => {

@@ -3,5 +3,5 @@
   "description": "Enables querying Bank of Korea ECOS economic statistics via Open API, including searching tables, retrieving time series data, and accessing key indicators.",
   "source_repo": "hlucent/korea-bok-stats-mcp",
   "source_url": "https://github.com/hlucent/korea-bok-stats-mcp",
-  "install": "npx -y korea-bok-stats-mcp"
+  "install": "# git clone --depth 1 https://github.com/hlucent/korea-bok-stats-mcp\n# See source for mcpServers config block"
 }

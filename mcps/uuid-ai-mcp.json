@@ -3,5 +3,5 @@
   "description": "Generates UUID, ULID, and NanoID identifiers via MCP protocol.",
   "source_repo": "CSOAI-ORG/uuid-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/uuid-ai-mcp",
-  "install": "npx -y uuid-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/uuid-ai-mcp\n# See source for mcpServers config block"
 }

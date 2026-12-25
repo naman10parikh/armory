@@ -3,5 +3,5 @@
   "description": "MCP server for ProxyLLM, the OpenAI-compatible LLM gateway, enabling live model catalogs, plan-savings calculations, routing key management, and autonomous account signup.",
   "source_repo": "proxyllm-ai/proxyllm-mcp",
   "source_url": "https://github.com/proxyllm-ai/proxyllm-mcp",
-  "install": "npx -y proxyllm-mcp"
+  "install": "# git clone --depth 1 https://github.com/proxyllm-ai/proxyllm-mcp\n# See source for mcpServers config block"
 }

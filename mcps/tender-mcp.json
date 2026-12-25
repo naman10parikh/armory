@@ -3,5 +3,5 @@
   "description": "Searches UK, EU, and US government procurement portals and scores tenders with AI analysis.",
   "source_repo": "ojaskord/tender-mcp",
   "source_url": "https://github.com/ojaskord/tender-mcp",
-  "install": "npx -y tender-mcp"
+  "install": "# git clone --depth 1 https://github.com/ojaskord/tender-mcp\n# See source for mcpServers config block"
 }

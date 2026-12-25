@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "jonator/osmosis-agent-toolkit",
   "source_url": "https://mcp.so/server/osmosis-agent-toolkit/jonator",
-  "install": "# git clone --depth 1 https://mcp.so/server/osmosis-agent-toolkit/jonator\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/jonator/osmosis-agent-toolkit\n# See source for mcpServers config block"
 }

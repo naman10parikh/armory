@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "danielmeppiel/mcp-db-context",
   "source_url": "https://mcp.so/server/mcp-db-context/danielmeppiel",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-db-context/danielmeppiel\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/danielmeppiel/mcp-db-context\n# See source for mcpServers config block"
 }

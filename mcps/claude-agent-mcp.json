@@ -3,5 +3,5 @@
   "description": "An MCP server that wraps the Claude Agent SDK, enabling Claude-powered queries, coding tasks, web search, and customizable agent execution using OAuth without an API key.",
   "source_repo": "j-token/claude-agent-mcp",
   "source_url": "https://github.com/j-token/claude-agent-mcp",
-  "install": "npx -y claude-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/j-token/claude-agent-mcp\n# See source for mcpServers config block"
 }

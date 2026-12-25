@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to read, search, and write Velog blog posts. Supports post management, trending, and series/profile retrieval.",
   "source_repo": "stoneHee99/velog-mcp",
   "source_url": "https://github.com/stoneHee99/velog-mcp",
-  "install": "npx -y velog-mcp"
+  "install": "# git clone --depth 1 https://github.com/stoneHee99/velog-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with local Power BI Desktop and .pbip projects, enabling DAX queries, model documentation, measure editing, and PBIR visual management via natural language.",
   "source_repo": "HorizunGroup/horizun-pbi-mcp",
   "source_url": "https://github.com/HorizunGroup/horizun-pbi-mcp",
-  "install": "npx -y horizun-pbi-mcp"
+  "install": "# git clone --depth 1 https://github.com/HorizunGroup/horizun-pbi-mcp\n# See source for mcpServers config block"
 }

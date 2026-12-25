@@ -3,5 +3,5 @@
   "description": "Evaluates KOL (influencer) performance metrics, generates outreach scripts, and manages campaign tracking.",
   "source_repo": "sz8887031-bot/kol-claw-mcp",
   "source_url": "https://github.com/sz8887031-bot/kol-claw-mcp",
-  "install": "npx -y kol-claw-mcp"
+  "install": "# git clone --depth 1 https://github.com/sz8887031-bot/kol-claw-mcp\n# See source for mcpServers config block"
 }

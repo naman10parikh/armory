@@ -3,5 +3,5 @@
   "description": "Logs learning prompts to help users develop metacognitive awareness of their knowledge gaps and learning patterns",
   "source_repo": "yujaeyun/learnlog-mcp",
   "source_url": "https://github.com/yujaeyun/learnlog-mcp",
-  "install": "npx -y learnlog-mcp"
+  "install": "# git clone --depth 1 https://github.com/yujaeyun/learnlog-mcp\n# See source for mcpServers config block"
 }

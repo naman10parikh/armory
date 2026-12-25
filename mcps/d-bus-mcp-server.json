@@ -3,5 +3,5 @@
   "description": "Bridges AI assistants to Linux D-Bus for system interaction, enabling clipboard, notifications, screenshots, and service discovery with configurable security levels.",
   "source_repo": "aaronsb/dbus-mcp",
   "source_url": "https://github.com/aaronsb/dbus-mcp",
-  "install": "npx -y dbus-mcp"
+  "install": "# git clone --depth 1 https://github.com/aaronsb/dbus-mcp\n# See source for mcpServers config block"
 }

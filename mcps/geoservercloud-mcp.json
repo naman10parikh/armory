@@ -3,5 +3,5 @@
   "description": "MCP server for managing GeoServer workspaces, datastores, layers, and styles",
   "source_repo": "ronitjadhav/geoservercloud-mcp",
   "source_url": "https://github.com/ronitjadhav/geoservercloud-mcp",
-  "install": "npx -y geoservercloud-mcp"
+  "install": "# git clone --depth 1 https://github.com/ronitjadhav/geoservercloud-mcp\n# See source for mcpServers config block"
 }

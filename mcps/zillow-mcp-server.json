@@ -3,5 +3,5 @@
   "description": "Provides real-time access to Zillow real estate data, enabling property search, details, Zestimates, market trends, and mortgage calculations via natural language.",
   "source_repo": "sap156/zillow-mcp-server",
   "source_url": "https://github.com/sap156/zillow-mcp-server",
-  "install": "npx -y zillow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sap156/zillow-mcp-server\n# See source for mcpServers config block"
 }

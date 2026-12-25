@@ -3,5 +3,5 @@
   "description": "MCP server for RunComfy's Serverless API (ComfyUI) that enables managing deployments, running inference, and retrieving results from AI assistants like Claude and Cursor.",
   "source_repo": "runcomfy-com/runcomfy-mcp",
   "source_url": "https://github.com/runcomfy-com/runcomfy-mcp",
-  "install": "npx -y runcomfy-mcp"
+  "install": "# git clone --depth 1 https://github.com/runcomfy-com/runcomfy-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search for German property listings (rent/buy) on immowelt.de with structured JSON output, no API key required.",
   "source_repo": "benthepythondev00/german-realestate-mcp",
   "source_url": "https://github.com/benthepythondev00/german-realestate-mcp",
-  "install": "npx -y german-realestate-mcp"
+  "install": "# git clone --depth 1 https://github.com/benthepythondev00/german-realestate-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for Japanese language learning with Anki, enabling vocabulary card creation, reMarkable handwritten note OCR, and full Anki deck management.",
   "source_repo": "johnhnguyen97/japanese-anki-mcp",
   "source_url": "https://github.com/johnhnguyen97/japanese-anki-mcp",
-  "install": "npx -y japanese-anki-mcp"
+  "install": "# git clone --depth 1 https://github.com/johnhnguyen97/japanese-anki-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search and triage LATAM tech job vacancies from the Get on Board public API, with tools for full-text search, filtering by category or company, and optional job detail retrieval.",
   "source_repo": "JRM-Global/getonbrd-mcp",
   "source_url": "https://github.com/JRM-Global/getonbrd-mcp",
-  "install": "npx -y getonbrd-mcp"
+  "install": "# git clone --depth 1 https://github.com/JRM-Global/getonbrd-mcp\n# See source for mcpServers config block"
 }

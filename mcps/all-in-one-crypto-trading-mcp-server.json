@@ -3,5 +3,5 @@
   "description": "Enables AI-powered cryptocurrency trading and analytics across multiple exchanges and blockchains, with integrated Telegram bot and live trading capabilities.",
   "source_repo": "cryptomcp/allinone-crypto-trading-mcp-server",
   "source_url": "https://github.com/cryptomcp/allinone-crypto-trading-mcp-server",
-  "install": "npx -y allinone-crypto-trading-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cryptomcp/allinone-crypto-trading-mcp-server\n# See source for mcpServers config block"
 }

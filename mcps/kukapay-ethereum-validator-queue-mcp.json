@@ -3,5 +3,5 @@
   "description": "An MCP server that tracks Ethereum’s validator activation and exit queues in real time.",
   "source_repo": "kukapay/ethereum-validator-queue-mcp",
   "source_url": "https://github.com/kukapay/ethereum-validator-queue-mcp",
-  "install": "npx -y ethereum-validator-queue-mcp"
+  "install": "# git clone --depth 1 https://github.com/kukapay/ethereum-validator-queue-mcp\n# See source for mcpServers config block"
 }

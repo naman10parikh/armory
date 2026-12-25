@@ -3,5 +3,5 @@
   "description": "Playwright MCP enables browser automation and interaction recording by capturing DOM interactions, screenshots, and page navigation events to generate reproducible test scripts through a visual, context-driven workflow.",
   "source_repo": "qabyai/playwright-mcp",
   "source_url": "https://github.com/qabyai/playwright-mcp",
-  "install": "npx -y playwright-mcp"
+  "install": "# git clone --depth 1 https://github.com/qabyai/playwright-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Connects Google AdSense to MCP clients like Claude and Cursor, enabling earnings summaries, detailed reports, site status checks, and more via natural language.",
   "source_repo": "AppsYogi-com/adsense-mcp-server",
   "source_url": "https://github.com/AppsYogi-com/adsense-mcp-server",
-  "install": "npx -y adsense-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/AppsYogi-com/adsense-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Read-only MCP server that enables consulting official account information from the Brazilian registry ARISP, with a single query tool and prepaid credit-based pricing.",
   "source_repo": "mcp-dir/registradores_info_conta-mcp",
   "source_url": "https://github.com/mcp-dir/registradores_info_conta-mcp",
-  "install": "npx -y registradores_info_conta-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/registradores_info_conta-mcp\n# See source for mcpServers config block"
 }

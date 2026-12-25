@@ -3,5 +3,5 @@
   "description": "Direct access to UART/serial interfaces for hardware devices, microcontrollers, and embedded systems",
   "source_repo": "donnel666/uart-mcp",
   "source_url": "https://github.com/donnel666/uart-mcp",
-  "install": "npx -y uart-mcp"
+  "install": "# git clone --depth 1 https://github.com/donnel666/uart-mcp\n# See source for mcpServers config block"
 }

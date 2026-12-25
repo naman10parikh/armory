@@ -3,5 +3,5 @@
   "description": "Enables searching and managing Spotify playlists, tracks, and user information through the Spotify Web API.",
   "source_repo": "abenke/spotify-mcp",
   "source_url": "https://github.com/abenke/spotify-mcp",
-  "install": "npx -y spotify-mcp"
+  "install": "# git clone --depth 1 https://github.com/abenke/spotify-mcp\n# See source for mcpServers config block"
 }

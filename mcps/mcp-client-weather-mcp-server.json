@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "trymeuj/MCP-client-weather-MCP-server",
   "source_url": "https://mcp.so/server/MCP-client-weather-MCP-server/trymeuj",
-  "install": "npx -y MCP-client-weather-MCP-server"
+  "install": "# git clone --depth 1 https://github.com/trymeuj/MCP-client-weather-MCP-server\n# See source for mcpServers config block"
 }

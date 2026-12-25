@@ -3,5 +3,5 @@
   "description": "Send physical mail worldwide using Solana cryptocurrency payments through AI agents.",
   "source_repo": "expertvagabond/solmail-mcp",
   "source_url": "https://github.com/expertvagabond/solmail-mcp",
-  "install": "npx -y solmail-mcp"
+  "install": "# git clone --depth 1 https://github.com/expertvagabond/solmail-mcp\n# See source for mcpServers config block"
 }

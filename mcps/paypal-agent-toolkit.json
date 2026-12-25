@@ -3,5 +3,5 @@
   "description": "AI agent integration with PayPal services.",
   "source_repo": "paypal/agent-toolkit",
   "source_url": "https://github.com/paypal/agent-toolkit/tree/HEAD/modelcontextprotocol",
-  "install": "# git clone --depth 1 https://github.com/paypal/agent-toolkit/tree/HEAD/modelcontextprotocol\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/paypal/agent-toolkit\n# See source for mcpServers config block"
 }

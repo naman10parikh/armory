@@ -3,5 +3,5 @@
   "description": "Exposes Marble's open skill taxonomy (ages 4-15) as queryable MCP tools, enabling AI agents to search topics, find prerequisites, and plan learning paths.",
   "source_repo": "kylelynch/taxonomy-mcp",
   "source_url": "https://github.com/kylelynch/taxonomy-mcp",
-  "install": "npx -y taxonomy-mcp"
+  "install": "# git clone --depth 1 https://github.com/kylelynch/taxonomy-mcp\n# See source for mcpServers config block"
 }

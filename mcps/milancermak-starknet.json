@@ -3,5 +3,5 @@
   "description": "Integrates with Starknet's JSON-RPC API to enable querying blockchain state, retrieving transaction data, and executing contract calls for blockchain analytics and smart contract interactions.",
   "source_repo": "milancermak/starknet-mcp",
   "source_url": "https://github.com/milancermak/starknet-mcp",
-  "install": "npx -y starknet-mcp"
+  "install": "# git clone --depth 1 https://github.com/milancermak/starknet-mcp\n# See source for mcpServers config block"
 }

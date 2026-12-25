@@ -3,5 +3,5 @@
   "description": "Enables access to Indian regulatory data including SEBI orders, RBI circulars, MCA company details, GST verification, and more, designed for fintech and legaltech applications.",
   "source_repo": "guptaprakhariitr/indian-regulatory-mcp",
   "source_url": "https://github.com/guptaprakhariitr/indian-regulatory-mcp",
-  "install": "npx -y indian-regulatory-mcp"
+  "install": "# git clone --depth 1 https://github.com/guptaprakhariitr/indian-regulatory-mcp\n# See source for mcpServers config block"
 }

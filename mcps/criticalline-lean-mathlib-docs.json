@@ -3,5 +3,5 @@
   "description": "Provides search capabilities for Lean Mathlib 4 documentation by downloading and parsing declaration data to find theorems, definitions, and mathematical constructs with regex-based search functionality.",
   "source_repo": "criticalline/lean-mathlib-docs-mcp",
   "source_url": "https://github.com/criticalline/lean-mathlib-docs-mcp",
-  "install": "npx -y lean-mathlib-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/criticalline/lean-mathlib-docs-mcp\n# See source for mcpServers config block"
 }

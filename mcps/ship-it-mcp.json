@@ -3,5 +3,5 @@
   "description": "Enables to interact with GitHub repositories directly from Claude, supporting actions like viewing repos, checking status, committing and pushing changes, and managing pull requests.",
   "source_repo": "jjm7271985/ship-it-mcp",
   "source_url": "https://github.com/jjm7271985/ship-it-mcp",
-  "install": "npx -y ship-it-mcp"
+  "install": "# git clone --depth 1 https://github.com/jjm7271985/ship-it-mcp\n# See source for mcpServers config block"
 }

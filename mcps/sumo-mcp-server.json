@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with Eclipse SUMO traffic simulations, automating tasks from data acquisition to signal optimization.",
   "source_repo": "HypaSMarty/SUMO-MCP-Server",
   "source_url": "https://github.com/HypaSMarty/SUMO-MCP-Server",
-  "install": "npx -y SUMO-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/HypaSMarty/SUMO-MCP-Server\n# See source for mcpServers config block"
 }

@@ -234,11 +234,13 @@ function openPr(staged, summaryLines) {
   run("node", ["ingest/promote.mjs", "--from", `incoming/${FEED_SOURCE}`, "--to", "brain/components", "--apply"]);
   run("node", ["ingest/catalog.mjs"]);
   // 4. Nothing changed in the committed tree? Then every stub was a dup at promote time — no PR to open.
-  try {
-    execFileSync("git", ["diff", "--quiet", "--", "brain/components", "catalog.json"], { cwd: ROOT });
+  //    Asked of the notes only: a rebuild always changes catalog.json (its generated_at). `git status`, not
+  //    `git diff`, because a promoted note is a new, untracked file.
+  const notes = execFileSync("git", ["status", "--porcelain", "--untracked-files=all", "--", "brain/components"], { cwd: ROOT, encoding: "utf8" });
+  if (!notes.trim()) {
     console.warn("--pr: promote produced no net-new catalog rows (all dups) — nothing to PR.");
     return;
-  } catch { /* non-zero exit = there IS a diff, proceed */ }
+  }
   // 5. Branch, commit the catalog diff, push, and open the PR.
   run("git", ["checkout", "-b", branch]);
   run("git", ["add", "brain/components", "catalog.json"]);

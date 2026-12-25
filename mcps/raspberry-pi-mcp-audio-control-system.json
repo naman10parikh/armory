@@ -3,5 +3,5 @@
   "description": "Enables remote control of audio playback and system volume on a Raspberry Pi via the Model Context Protocol (MCP).",
   "source_repo": "ChilindrinoBot/raspberry-pi-mcp",
   "source_url": "https://github.com/ChilindrinoBot/raspberry-pi-mcp",
-  "install": "npx -y raspberry-pi-mcp"
+  "install": "# git clone --depth 1 https://github.com/ChilindrinoBot/raspberry-pi-mcp\n# See source for mcpServers config block"
 }

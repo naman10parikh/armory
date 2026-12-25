@@ -3,5 +3,5 @@
   "description": "Lets AI agents accept payments in Malta via Stripe's hosted checkout, supporting cards, Apple Pay, and Google Pay.",
   "source_repo": "junter1989k-ai/malta-payments-mcp",
   "source_url": "https://github.com/junter1989k-ai/malta-payments-mcp",
-  "install": "npx -y malta-payments-mcp"
+  "install": "# git clone --depth 1 https://github.com/junter1989k-ai/malta-payments-mcp\n# See source for mcpServers config block"
 }

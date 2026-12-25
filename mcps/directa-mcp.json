@@ -3,5 +3,5 @@
   "description": "MCP server that connects Claude to Directa's Darwin trading API, enabling local account management, portfolio views, and order operations through natural language.",
   "source_repo": "simoneb/directa-mcp",
   "source_url": "https://github.com/simoneb/directa-mcp",
-  "install": "npx -y directa-mcp"
+  "install": "# git clone --depth 1 https://github.com/simoneb/directa-mcp\n# See source for mcpServers config block"
 }

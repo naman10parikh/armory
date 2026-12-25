@@ -3,5 +3,5 @@
   "description": "VAT validation for EU, UK, India, and Brazil including the 2026 Brazilian alphanumeric format.",
   "source_repo": "",
   "source_url": "https://www.pulsemcp.com/servers/bws1900-vat-validator",
-  "install": "# git clone --depth 1 https://www.pulsemcp.com/servers/bws1900-vat-validator\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://www.pulsemcp.com/servers/bws1900-vat-validator"
 }

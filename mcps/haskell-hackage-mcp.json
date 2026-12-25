@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "apenugon/haskell-hackage-mcp",
   "source_url": "https://mcp.so/server/haskell-hackage-mcp/apenugon",
-  "install": "npx -y haskell-hackage-mcp"
+  "install": "# git clone --depth 1 https://github.com/apenugon/haskell-hackage-mcp\n# See source for mcpServers config block"
 }

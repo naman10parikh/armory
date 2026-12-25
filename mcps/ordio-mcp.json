@@ -3,5 +3,5 @@
   "description": "MCP server for the Ordio restaurant operations platform, enabling AI assistants to manage inventory, orders, recipes, team, shifts, and reports.",
   "source_repo": "Abhilashachar/ordio-mcp",
   "source_url": "https://github.com/Abhilashachar/ordio-mcp",
-  "install": "npx -y ordio-mcp"
+  "install": "# git clone --depth 1 https://github.com/Abhilashachar/ordio-mcp\n# See source for mcpServers config block"
 }

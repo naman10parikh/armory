@@ -3,5 +3,5 @@
   "description": "Read-only MCP server exposing daily health facts, 7/28-day baselines, and deterministic daily pulse from Google Health API data.",
   "source_repo": "leo-pe2/google-health-hermes-agent-mcp",
   "source_url": "https://github.com/leo-pe2/google-health-hermes-agent-mcp",
-  "install": "npx -y google-health-hermes-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/leo-pe2/google-health-hermes-agent-mcp\n# See source for mcpServers config block"
 }

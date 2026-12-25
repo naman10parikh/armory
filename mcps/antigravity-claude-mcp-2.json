@@ -3,5 +3,5 @@
   "description": "Enables Claude Code to request independent code reviews and second opinions from other AI models (like Gemini, GPT-OSS) via the Antigravity CLI, directly from the chat.",
   "source_repo": "arjunthilakeros/antigravity-claude-mcp",
   "source_url": "https://github.com/arjunthilakeros/antigravity-claude-mcp",
-  "install": "npx -y antigravity-claude-mcp"
+  "install": "# git clone --depth 1 https://github.com/arjunthilakeros/antigravity-claude-mcp\n# See source for mcpServers config block"
 }

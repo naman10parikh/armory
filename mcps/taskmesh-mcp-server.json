@@ -3,5 +3,5 @@
   "description": "Enables AI IDEs to interact with TaskMesh task management and time tracking APIs through secure, scoped access tokens.",
   "source_repo": "Blueneon-Tech-Pvt-Ltd/task-mesh-mcp",
   "source_url": "https://github.com/Blueneon-Tech-Pvt-Ltd/task-mesh-mcp",
-  "install": "npx -y task-mesh-mcp"
+  "install": "# git clone --depth 1 https://github.com/Blueneon-Tech-Pvt-Ltd/task-mesh-mcp\n# See source for mcpServers config block"
 }

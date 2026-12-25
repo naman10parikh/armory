@@ -3,5 +3,5 @@
   "description": "Paid remote MCP server for monitoring AI agent runs, detecting failures, replaying tool-call incidents, issuing SLA receipts, and exporting client status.",
   "source_repo": "clauxel/agent-monitor-relay-mcp",
   "source_url": "https://github.com/clauxel/agent-monitor-relay-mcp",
-  "install": "npx -y agent-monitor-relay-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/agent-monitor-relay-mcp\n# See source for mcpServers config block"
 }

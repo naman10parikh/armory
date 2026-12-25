@@ -3,5 +3,5 @@
   "description": "Schedule and analyze social media posts from Claude, ChatGPT, or Cursor. Remote OAuth server, 17 tools across 9 platforms, free on every plan. Server URL: https://socialrobot.io/api/mcp",
   "source_repo": "socialrobot-io/socialrobot-mcp",
   "source_url": "https://github.com/socialrobot-io/socialrobot-mcp",
-  "install": "npx -y socialrobot-mcp"
+  "install": "# git clone --depth 1 https://github.com/socialrobot-io/socialrobot-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Clipboard image analysis and OCR for text-only AI models using Groq Llama-4 Scout vision.",
   "source_repo": "capetlevrai/clipboard-vision-mcp",
   "source_url": "https://github.com/capetlevrai/clipboard-vision-mcp",
-  "install": "npx -y clipboard-vision-mcp"
+  "install": "# git clone --depth 1 https://github.com/capetlevrai/clipboard-vision-mcp\n# See source for mcpServers config block"
 }

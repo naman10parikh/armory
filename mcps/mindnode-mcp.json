@@ -3,5 +3,5 @@
   "description": "Enables reading and writing MindNode mind maps directly by parsing their on-disk format, without AppleScript or Shortcuts.",
   "source_repo": "masamitsu-konya/mindnode-mcp",
   "source_url": "https://github.com/masamitsu-konya/mindnode-mcp",
-  "install": "npx -y mindnode-mcp"
+  "install": "# git clone --depth 1 https://github.com/masamitsu-konya/mindnode-mcp\n# See source for mcpServers config block"
 }

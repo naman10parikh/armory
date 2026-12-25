@@ -3,5 +3,5 @@
   "description": "Enables AI agents to securely access and query Prisma SD-WAN operational data for inventory, health checks, topology analysis, and policy verification through natural language.",
   "source_repo": "iamdheerajdubey/prisma-sdwan-mcp",
   "source_url": "https://github.com/iamdheerajdubey/prisma-sdwan-mcp",
-  "install": "npx -y prisma-sdwan-mcp"
+  "install": "# git clone --depth 1 https://github.com/iamdheerajdubey/prisma-sdwan-mcp\n# See source for mcpServers config block"
 }

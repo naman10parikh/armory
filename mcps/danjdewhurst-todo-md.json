@@ -3,5 +3,5 @@
   "description": "Provides todo list management with markdown file storage, offering CRUD operations for listing, adding, updating, and deleting tasks with persistent UUID tracking and human-readable checkbox format.",
   "source_repo": "danjdewhurst/todo-md-mcp",
   "source_url": "https://github.com/danjdewhurst/todo-md-mcp",
-  "install": "npx -y todo-md-mcp"
+  "install": "# git clone --depth 1 https://github.com/danjdewhurst/todo-md-mcp\n# See source for mcpServers config block"
 }

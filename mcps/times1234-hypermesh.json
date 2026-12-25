@@ -3,5 +3,5 @@
   "description": "Controls Altair HyperMesh meshing operations via AI-generated Tcl scripts for drag hex, spin hex, and tetrahedral meshing.",
   "source_repo": "times1234/hypermesh-mcp",
   "source_url": "https://github.com/times1234/hypermesh-mcp",
-  "install": "npx -y hypermesh-mcp"
+  "install": "# git clone --depth 1 https://github.com/times1234/hypermesh-mcp\n# See source for mcpServers config block"
 }

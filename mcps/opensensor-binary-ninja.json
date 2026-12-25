@@ -3,5 +3,5 @@
   "description": "Integrates with Binary Ninja for reverse engineering tasks by providing tools to retrieve binary metadata, list functions, disassemble code, and decompile functions to C.",
   "source_repo": "opensensor/bn_cline_mcp",
   "source_url": "https://github.com/opensensor/bn_cline_mcp",
-  "install": "npx -y bn_cline_mcp"
+  "install": "# git clone --depth 1 https://github.com/opensensor/bn_cline_mcp\n# See source for mcpServers config block"
 }

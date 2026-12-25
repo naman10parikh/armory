@@ -3,5 +3,5 @@
   "description": "Verifies whether a company has entered into a leniency agreement under the Brazilian Anti-Corruption Law by CNPJ, read-only, hosted without credentials, pay-per-query.",
   "source_repo": "mcp-dir/acordos_leniencia-mcp",
   "source_url": "https://github.com/mcp-dir/acordos_leniencia-mcp",
-  "install": "npx -y acordos_leniencia-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/acordos_leniencia-mcp\n# See source for mcpServers config block"
 }

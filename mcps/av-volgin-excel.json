@@ -3,5 +3,5 @@
   "description": "Reads, writes, and analyzes Excel files with formula-aware capabilities and structured batch operations.",
   "source_repo": "av-volgin/excel-mcp",
   "source_url": "https://github.com/av-volgin/excel-mcp",
-  "install": "npx -y excel-mcp"
+  "install": "# git clone --depth 1 https://github.com/av-volgin/excel-mcp\n# See source for mcpServers config block"
 }

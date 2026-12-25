@@ -3,5 +3,5 @@
   "description": "Python MCP server for mortgage calculations and loan analysis.",
   "source_repo": "csoai-org/mortgage-calculator-ai-mcp",
   "source_url": "https://github.com/csoai-org/mortgage-calculator-ai-mcp",
-  "install": "npx -y mortgage-calculator-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/mortgage-calculator-ai-mcp\n# See source for mcpServers config block"
 }

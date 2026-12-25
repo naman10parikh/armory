@@ -3,5 +3,5 @@
   "description": "Enables real-time manipulation of Three.js 3D scenes through WebSocket connections, allowing natural language control of object creation, movement, rotation, and scene state retrieval without direct code modification.",
   "source_repo": "locchung/three-js-mcp",
   "source_url": "https://github.com/locchung/three-js-mcp",
-  "install": "npx -y three-js-mcp"
+  "install": "# git clone --depth 1 https://github.com/locchung/three-js-mcp\n# See source for mcpServers config block"
 }

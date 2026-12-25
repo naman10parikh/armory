@@ -3,5 +3,5 @@
   "description": "Provides a unified context system for AI coding agents with memory, knowledge graph, specs, and code graph subsystems, all stored in SQLite. Enables persistent recall of decisions, conventions, errors, project knowledge, and code structure.",
   "source_repo": "skylarng89/cogmemory-mcp",
   "source_url": "https://github.com/skylarng89/cogmemory-mcp",
-  "install": "npx -y cogmemory-mcp"
+  "install": "# git clone --depth 1 https://github.com/skylarng89/cogmemory-mcp\n# See source for mcpServers config block"
 }

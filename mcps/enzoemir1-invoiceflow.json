@@ -3,5 +3,5 @@
   "description": "AI-powered invoice automation for creating invoices, tracking payments, and managing cash flow.",
   "source_repo": "enzoemir1/invoiceflow-mcp",
   "source_url": "https://github.com/enzoemir1/invoiceflow-mcp",
-  "install": "npx -y invoiceflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/enzoemir1/invoiceflow-mcp\n# See source for mcpServers config block"
 }

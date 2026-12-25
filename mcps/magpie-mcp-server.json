@@ -3,5 +3,5 @@
   "description": "Enables AI agents to access Magpie Payment Platform APIs for processing payments, creating checkout sessions, sending invoices, and managing payment links through natural conversation.",
   "source_repo": "domdanao/magpie-mcp-server",
   "source_url": "https://github.com/domdanao/magpie-mcp-server",
-  "install": "npx -y magpie-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/domdanao/magpie-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "emresahna/docker-container-mcp",
   "source_url": "https://mcp.so/server/docker-container-mcp/emresahna",
-  "install": "npx -y docker-container-mcp"
+  "install": "# git clone --depth 1 https://github.com/emresahna/docker-container-mcp\n# See source for mcpServers config block"
 }

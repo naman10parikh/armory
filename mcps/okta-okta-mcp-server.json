@@ -3,5 +3,5 @@
   "description": "Identity and access management automation for Okta systems",
   "source_repo": "okta/okta-mcp-server",
   "source_url": "https://github.com/okta/okta-mcp-server",
-  "install": "npx -y okta-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/okta/okta-mcp-server\n# See source for mcpServers config block"
 }

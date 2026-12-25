@@ -3,5 +3,5 @@
   "description": "Tracking the latest trending tokens on CoinGecko.",
   "source_repo": "kukapay/crypto-trending-mcp",
   "source_url": "https://github.com/kukapay/crypto-trending-mcp",
-  "install": "npx -y crypto-trending-mcp"
+  "install": "# git clone --depth 1 https://github.com/kukapay/crypto-trending-mcp\n# See source for mcpServers config block"
 }

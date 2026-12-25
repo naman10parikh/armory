@@ -3,5 +3,5 @@
   "description": "An MCP server for generating Pirate Borg NPCs with procedurally rolled stats, allowing LLMs to create stat-accurate characters using the rulebook's tables.",
   "source_repo": "samhooker/pirate-borg-mcp",
   "source_url": "https://github.com/samhooker/pirate-borg-mcp",
-  "install": "npx -y pirate-borg-mcp"
+  "install": "# git clone --depth 1 https://github.com/samhooker/pirate-borg-mcp\n# See source for mcpServers config block"
 }

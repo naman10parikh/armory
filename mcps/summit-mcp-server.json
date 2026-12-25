@@ -3,5 +3,5 @@
   "description": "Brings Summit's CRO audit insights into coding agents, enabling them to fetch audits, implement fixes, and manage A/B experiments directly from the editor.",
   "source_repo": "Antmind-ai/summit-mcp",
   "source_url": "https://github.com/Antmind-ai/summit-mcp",
-  "install": "npx -y summit-mcp"
+  "install": "# git clone --depth 1 https://github.com/Antmind-ai/summit-mcp\n# See source for mcpServers config block"
 }

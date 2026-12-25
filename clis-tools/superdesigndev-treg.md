@@ -7,7 +7,7 @@ license: unknown
 ---
 # superdesigndev-treg
 
-OpenRouter for agent tools. Join community here: https://discord.gg/6mQYYfFMAn
+Use when an agent needs paid data tools on one account, billed per call.
 
 **Source:** https://github.com/superdesigndev/treg
 

@@ -3,5 +3,5 @@
   "description": "Enables AI models to write, format, compile, lint, and structure modern Fortran code using best practices and industry design patterns.",
   "source_repo": "enkiEng/fortran-mcp",
   "source_url": "https://github.com/enkiEng/fortran-mcp",
-  "install": "npx -y fortran-mcp"
+  "install": "# git clone --depth 1 https://github.com/enkiEng/fortran-mcp\n# See source for mcpServers config block"
 }

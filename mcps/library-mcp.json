@@ -3,5 +3,5 @@
   "description": "Provides a 'library keeper' sub-agent that ingests PDF/EPUB books and answers questions grounded in them via local embedding search, with deterministic classification and knowledge gap logging.",
   "source_repo": "Leovilhena/library-mcp",
   "source_url": "https://github.com/Leovilhena/library-mcp",
-  "install": "npx -y library-mcp"
+  "install": "# git clone --depth 1 https://github.com/Leovilhena/library-mcp\n# See source for mcpServers config block"
 }

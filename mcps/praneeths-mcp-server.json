@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "praneethk-ai/praneeths_mcp_server",
   "source_url": "https://mcp.so/server/praneeths_mcp_server/praneethk-ai",
-  "install": "npx -y praneeths_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/praneethk-ai/praneeths_mcp_server\n# See source for mcpServers config block"
 }

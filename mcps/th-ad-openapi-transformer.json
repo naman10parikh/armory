@@ -3,5 +3,5 @@
   "description": "Transforms OpenAPI specifications into dynamic tool interfaces for REST API interactions, automatically handling parameter mapping, authentication, and request/response formatting without custom integration code.",
   "source_repo": "th-ad/oas-to-mcp",
   "source_url": "https://github.com/th-ad/oas-to-mcp",
-  "install": "npx -y oas-to-mcp"
+  "install": "# git clone --depth 1 https://github.com/th-ad/oas-to-mcp\n# See source for mcpServers config block"
 }

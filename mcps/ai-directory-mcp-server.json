@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to query the Voxie AI Phone Number Directory, list AI services, and obtain webchat URLs to interact with Voxie AI personas.",
   "source_repo": "sonnyflylock/voxie-ai-directory-mcp",
   "source_url": "https://github.com/sonnyflylock/voxie-ai-directory-mcp",
-  "install": "npx -y voxie-ai-directory-mcp"
+  "install": "# git clone --depth 1 https://github.com/sonnyflylock/voxie-ai-directory-mcp\n# See source for mcpServers config block"
 }

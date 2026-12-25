@@ -3,5 +3,5 @@
   "description": "Biometric authorization for AI agent actions via Face ID on iPhone, enabling secure approval of sensitive actions and credential-safe API calls through vault execution.",
   "source_repo": "dennischoubot-glitch/synauth-mcp",
   "source_url": "https://github.com/dennischoubot-glitch/synauth-mcp",
-  "install": "npx -y synauth-mcp"
+  "install": "# git clone --depth 1 https://github.com/dennischoubot-glitch/synauth-mcp\n# See source for mcpServers config block"
 }

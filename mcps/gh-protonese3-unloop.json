@@ -3,5 +3,5 @@
   "description": "Utility server for loop control and management operations.",
   "source_repo": "protonese3/unloop-mcp",
   "source_url": "https://github.com/protonese3/unloop-mcp",
-  "install": "npx -y unloop-mcp"
+  "install": "# git clone --depth 1 https://github.com/protonese3/unloop-mcp\n# See source for mcpServers config block"
 }

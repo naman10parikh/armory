@@ -3,5 +3,5 @@
   "description": "Integrates with PubChem chemical database to provide compound search, structure analysis, property calculation, bioassay data, safety information, and cross-references for drug discovery, chemical research, and regulatory compliance workflows.",
   "source_repo": "augmented-nature/pubchem-mcp-server",
   "source_url": "https://github.com/augmented-nature/pubchem-mcp-server",
-  "install": "npx -y pubchem-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/augmented-nature/pubchem-mcp-server\n# See source for mcpServers config block"
 }

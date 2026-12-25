@@ -3,5 +3,5 @@
   "description": "Provides a bridge between TickTick task management platform and conversational interfaces, enabling creation, updating, filtering, and completion of tasks without navigating the TickTick UI directly.",
   "source_repo": "jen6/ticktick-mcp",
   "source_url": "https://github.com/jen6/ticktick-mcp",
-  "install": "npx -y ticktick-mcp"
+  "install": "# git clone --depth 1 https://github.com/jen6/ticktick-mcp\n# See source for mcpServers config block"
 }

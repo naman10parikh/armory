@@ -3,5 +3,5 @@
   "description": "Provides access to Product Hunt data via the Product Hunt API v2, enabling queries for posts, collections, users, topics, comments, goals, and maker groups.",
   "source_repo": "Jing-yilin/producthunt-mcp-server",
   "source_url": "https://github.com/Jing-yilin/producthunt-mcp-server",
-  "install": "npx -y producthunt-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Jing-yilin/producthunt-mcp-server\n# See source for mcpServers config block"
 }

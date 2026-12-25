@@ -3,5 +3,5 @@
   "description": "Integrates with Mackerel server monitoring platform to retrieve host information, service details, metrics, and manage monitoring configurations through natural language conversations.",
   "source_repo": "ryuichi1208/mackerel-mcp-server",
   "source_url": "https://github.com/ryuichi1208/mackerel-mcp-server",
-  "install": "npx -y mackerel-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ryuichi1208/mackerel-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "API marketplace for AI agents with tool discovery, invocation, and quality scoring.",
   "source_repo": "invok-it/invokit-mcp",
   "source_url": "https://github.com/invok-it/invokit-mcp",
-  "install": "npx -y invokit-mcp"
+  "install": "# git clone --depth 1 https://github.com/invok-it/invokit-mcp\n# See source for mcpServers config block"
 }

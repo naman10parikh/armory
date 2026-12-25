@@ -5,7 +5,7 @@ description: >
   Open source alternative to Semrush and Ahrefs
 source_repo: every-app/open-seo
 source_url: https://github.com/every-app/open-seo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31395
@@ -21,10 +21,10 @@ pushed_at: "2026-12-24T21:58:56Z"
 Open source alternative to Semrush and Ahrefs
 
 ## When to use it
-See the source: https://github.com/every-app/open-seo
+When an agent needs live search data for a site.
 
 ## How to install / invoke
-See the source README: https://github.com/every-app/open-seo
+`claude mcp add --transport http openseo https://app.openseo.so/mcp` Hosted plans start at $10 a month.
 
 ## Notes
 Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-10-11.

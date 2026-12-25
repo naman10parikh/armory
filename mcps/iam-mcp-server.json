@@ -3,5 +3,5 @@
   "description": "Processes and manages applicant resumes, facilitates job searches, generates job-specific resumes, and creates tailored cover letters.",
   "source_repo": "alejandrogarcia-hub/iam-mcp-server",
   "source_url": "https://github.com/alejandrogarcia-hub/iam-mcp-server",
-  "install": "npx -y iam-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/alejandrogarcia-hub/iam-mcp-server\n# See source for mcpServers config block"
 }

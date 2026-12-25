@@ -3,5 +3,5 @@
   "description": "Task management system for complex multi-session workflows, structured as kanban boards with columns and tasks that maintain state between AI agent interactions.",
   "source_repo": "eyalzh/kanban-mcp",
   "source_url": "https://github.com/eyalzh/kanban-mcp",
-  "install": "npx -y kanban-mcp"
+  "install": "# git clone --depth 1 https://github.com/eyalzh/kanban-mcp\n# See source for mcpServers config block"
 }

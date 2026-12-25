@@ -3,5 +3,5 @@
   "description": "Enables searching products, browsing categories, checking gold rates, tracking orders, placing orders, and getting store info for Arham Jewellers through natural language.",
   "source_repo": "parthhimself0/arham-mcp-server",
   "source_url": "https://github.com/parthhimself0/arham-mcp-server",
-  "install": "npx -y arham-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/parthhimself0/arham-mcp-server\n# See source for mcpServers config block"
 }

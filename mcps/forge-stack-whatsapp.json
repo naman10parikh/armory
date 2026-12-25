@@ -3,5 +3,5 @@
   "description": "Self-hosted WhatsApp integration with QR code login, message history sync, contact management, and full-text search through a Next.js bridge and FastMCP server.",
   "source_repo": "forge-stack/whatsapp-mcp",
   "source_url": "https://github.com/forge-stack/whatsapp-mcp",
-  "install": "npx -y whatsapp-mcp"
+  "install": "# git clone --depth 1 https://github.com/forge-stack/whatsapp-mcp\n# See source for mcpServers config block"
 }

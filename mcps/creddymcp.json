@@ -3,5 +3,5 @@
   "description": "A credit-risk analytics MCP server enabling natural language queries over 30,000 real credit records, default risk prediction with an interpretable model, and live Turkish economic indicators.",
   "source_repo": "onatozmenn/creddy-mcp",
   "source_url": "https://github.com/onatozmenn/creddy-mcp",
-  "install": "npx -y creddy-mcp"
+  "install": "# git clone --depth 1 https://github.com/onatozmenn/creddy-mcp\n# See source for mcpServers config block"
 }

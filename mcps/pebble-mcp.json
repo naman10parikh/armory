@@ -3,5 +3,5 @@
   "description": "An MCP server for the Pebble smartwatch ecosystem, offering appstore search, a 64-color design toolkit, and build-emulator-screenshot development workflows as typed tools.",
   "source_repo": "dbonomo/pebble-mcp",
   "source_url": "https://github.com/dbonomo/pebble-mcp",
-  "install": "npx -y pebble-mcp"
+  "install": "# git clone --depth 1 https://github.com/dbonomo/pebble-mcp\n# See source for mcpServers config block"
 }

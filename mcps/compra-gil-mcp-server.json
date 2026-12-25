@@ -3,5 +3,5 @@
   "description": "Enables AI agents to query, filter, and audit Chilean government procurement processes by integrating with the Compra Ágil v2 and Purchase Orders APIs. Provides tools for searching tender opportunities, tracking high-value bids with zero bidders, and enriching purchase order details.",
   "source_repo": "ssolis-ti/compra-agil-mcp",
   "source_url": "https://github.com/ssolis-ti/compra-agil-mcp",
-  "install": "npx -y compra-agil-mcp"
+  "install": "# git clone --depth 1 https://github.com/ssolis-ti/compra-agil-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables meme generation through the ImgFlip API with a single tool that accepts template ID and text placeholder parameters for creating custom memes directly within conversations.",
   "source_repo": "haltakov/meme-mcp",
   "source_url": "https://github.com/haltakov/meme-mcp",
-  "install": "npx -y meme-mcp"
+  "install": "# git clone --depth 1 https://github.com/haltakov/meme-mcp\n# See source for mcpServers config block"
 }

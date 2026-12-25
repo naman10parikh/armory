@@ -3,5 +3,5 @@
   "description": "MCP server for Bar Assistant that enables searching cocktails, managing ingredients, shelves, shopping lists, and collections via natural language.",
   "source_repo": "talvola/bar-assistant-mcp",
   "source_url": "https://github.com/talvola/bar-assistant-mcp",
-  "install": "npx -y bar-assistant-mcp"
+  "install": "# git clone --depth 1 https://github.com/talvola/bar-assistant-mcp\n# See source for mcpServers config block"
 }

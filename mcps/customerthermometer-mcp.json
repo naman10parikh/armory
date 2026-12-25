@@ -3,5 +3,5 @@
   "description": "MCP server for Customer Thermometer, enabling email-based CSAT/NPS survey reporting and sending via MCP tools.",
   "source_repo": "MSPbotsAI/customerthermometer-mcp",
   "source_url": "https://github.com/MSPbotsAI/customerthermometer-mcp",
-  "install": "npx -y customerthermometer-mcp"
+  "install": "# git clone --depth 1 https://github.com/MSPbotsAI/customerthermometer-mcp\n# See source for mcpServers config block"
 }

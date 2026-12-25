@@ -3,7 +3,7 @@ name: heygen-com-hyperframes
 type: clis-tools
 source_repo: heygen-com/hyperframes
 source_url: https://github.com/heygen-com/hyperframes
-license: unknown
+license: Apache-2.0
 ---
 # heygen-com-hyperframes
 

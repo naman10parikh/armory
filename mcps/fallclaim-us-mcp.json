@@ -3,5 +3,5 @@
   "description": "MCP server wrapping the fallclaim-us SDK for sovereign, MIT-licensed, Ed25519 signed professional-service workflow automation.",
   "source_repo": "sjgant80-hub/fallclaim-us-mcp",
   "source_url": "https://github.com/sjgant80-hub/fallclaim-us-mcp",
-  "install": "npx -y fallclaim-us-mcp"
+  "install": "# git clone --depth 1 https://github.com/sjgant80-hub/fallclaim-us-mcp\n# See source for mcpServers config block"
 }

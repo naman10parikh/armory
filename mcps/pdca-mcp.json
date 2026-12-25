@@ -3,5 +3,5 @@
   "description": "Provides read-only query tools for PDCA dealer data (stores, sell-in/out, five-kit, meetings, targets) from production PostgreSQL for AI assistants, supporting stdio and authenticated HTTP transports.",
   "source_repo": "wfywfywfy01/pdca-mcp",
   "source_url": "https://github.com/wfywfywfy01/pdca-mcp",
-  "install": "npx -y pdca-mcp"
+  "install": "# git clone --depth 1 https://github.com/wfywfywfy01/pdca-mcp\n# See source for mcpServers config block"
 }

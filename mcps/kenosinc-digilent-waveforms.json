@@ -3,5 +3,5 @@
   "description": "Control Digilent WaveForms instruments including oscilloscope, AWG, and logic analyzer.",
   "source_repo": "kenosinc/dwf-mcp-server",
   "source_url": "https://github.com/kenosinc/dwf-mcp-server",
-  "install": "npx -y dwf-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kenosinc/dwf-mcp-server\n# See source for mcpServers config block"
 }

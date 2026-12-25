@@ -3,5 +3,5 @@
   "description": "MCP server that gives LLMs the power to convert PDFs to Markdown on the fly using a local Ollama vision model.",
   "source_repo": "JuliusPinsker/mdify-mcp",
   "source_url": "https://github.com/JuliusPinsker/mdify-mcp",
-  "install": "npx -y mdify-mcp"
+  "install": "# git clone --depth 1 https://github.com/JuliusPinsker/mdify-mcp\n# See source for mcpServers config block"
 }

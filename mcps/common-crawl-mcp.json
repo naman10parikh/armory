@@ -3,5 +3,5 @@
   "description": "MCP server and CLI for querying Common Crawl via AWS Athena, enabling users to check a domain's presence in crawls, analyze dynamics, compare domains, and inspect page text.",
   "source_repo": "nikolaymokh-dev/common-crawl-mcp",
   "source_url": "https://github.com/nikolaymokh-dev/common-crawl-mcp",
-  "install": "npx -y common-crawl-mcp"
+  "install": "# git clone --depth 1 https://github.com/nikolaymokh-dev/common-crawl-mcp\n# See source for mcpServers config block"
 }

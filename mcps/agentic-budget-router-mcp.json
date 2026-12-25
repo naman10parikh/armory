@@ -3,5 +3,5 @@
   "description": "Manages agentic workflow spend through budget quotes, policy gates, approvals, receipts, and cost evidence exports.",
   "source_repo": "clauxel/agentic-budget-router-mcp",
   "source_url": "https://github.com/clauxel/agentic-budget-router-mcp",
-  "install": "npx -y agentic-budget-router-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/agentic-budget-router-mcp\n# See source for mcpServers config block"
 }

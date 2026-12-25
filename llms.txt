@@ -21,7 +21,7 @@ Two things live in this repository: Armory's own harness (everything named `armo
 
 ## MCP tools
 
-- [Armory MCP server](armory-mcp/src/index.ts): search_components, get_component, rank_components, search_catalog, submit_component (run with `npx -y armory-mcp`)
+- [Armory MCP server](armory-mcp/src/index.ts): search_components, get_component, rank_components, submit_component (run with `npx -y armory-mcp`)
 - [Claude Code plugin](.claude-plugin/plugin.json): the MCP server, the skills, two sub-agents and a session reminder in one install
 - [Plugin guide for every harness](PLUGIN.md): Claude Code, Codex, OpenCode, Gemini CLI and Hermes
 

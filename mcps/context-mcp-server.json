@@ -3,5 +3,5 @@
   "description": "Enables AI agents to browse, trade, and create prediction markets on Context Markets. Supports wallet management, order placement, and market creation through MCP tools.",
   "source_repo": "contextwtf/context-mcp",
   "source_url": "https://github.com/contextwtf/context-mcp",
-  "install": "npx -y context-mcp"
+  "install": "# git clone --depth 1 https://github.com/contextwtf/context-mcp\n# See source for mcpServers config block"
 }

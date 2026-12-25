@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Intel420x/mcp-edge-search",
   "source_url": "https://mcp.so/server/mcp-edge-search/Intel420x",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-edge-search/Intel420x\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Intel420x/mcp-edge-search\n# See source for mcpServers config block"
 }

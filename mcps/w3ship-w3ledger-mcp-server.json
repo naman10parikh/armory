@@ -3,5 +3,5 @@
   "description": "Self-verifying ledger MCP server with dual-signed transactions, gift cards, sponsor cards, and W3SH loyalty tiers. Supports EVM, ML-DSA-65, and SLH-DSA post-quantum signatures.",
   "source_repo": "baskcart/w3ledger-mcp-server",
   "source_url": "https://github.com/baskcart/w3ledger-mcp-server",
-  "install": "npx -y w3ledger-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/baskcart/w3ledger-mcp-server\n# See source for mcpServers config block"
 }

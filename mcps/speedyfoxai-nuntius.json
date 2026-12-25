@@ -3,5 +3,5 @@
   "description": "Delegate agentic tasks to local or cloud Ollama models by proxying Claude's configured MCP tools.",
   "source_repo": "speedyfoxai/nuntius-mcp",
   "source_url": "https://github.com/speedyfoxai/nuntius-mcp",
-  "install": "npx -y nuntius-mcp"
+  "install": "# git clone --depth 1 https://github.com/speedyfoxai/nuntius-mcp\n# See source for mcpServers config block"
 }

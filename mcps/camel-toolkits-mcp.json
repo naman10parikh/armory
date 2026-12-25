@@ -3,5 +3,5 @@
   "description": "A lightweight server that exports CAMEL framework toolkits as MCP-compatible tools.",
   "source_repo": "camel-ai/camel-toolkits-mcp",
   "source_url": "https://github.com/camel-ai/camel-toolkits-mcp",
-  "install": "npx -y camel-toolkits-mcp"
+  "install": "# git clone --depth 1 https://github.com/camel-ai/camel-toolkits-mcp\n# See source for mcpServers config block"
 }

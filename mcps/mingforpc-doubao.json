@@ -3,5 +3,5 @@
   "description": "Integrates with ByteDance's Doubao AI model to generate images from text prompts with customizable sizing and watermarking options, plus image compression and format conversion capabilities.",
   "source_repo": "mingforpc/seedream_mcp",
   "source_url": "https://github.com/mingforpc/seedream_mcp",
-  "install": "npx -y seedream_mcp"
+  "install": "# git clone --depth 1 https://github.com/mingforpc/seedream_mcp\n# See source for mcpServers config block"
 }

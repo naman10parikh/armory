@@ -3,5 +3,5 @@
   "description": "Provides a bridge to memory forensics capabilities through MemProcFS for analyzing process attributes, registry hives, and keys from Windows memory dumps",
   "source_repo": "tokeii0/memprocfs-mcp-server",
   "source_url": "https://github.com/tokeii0/memprocfs-mcp-server",
-  "install": "npx -y memprocfs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tokeii0/memprocfs-mcp-server\n# See source for mcpServers config block"
 }

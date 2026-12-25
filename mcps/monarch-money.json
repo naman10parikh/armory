@@ -3,5 +3,5 @@
   "description": "Integrates with Monarch Money for accounts, transactions, budgets, cashflow, investments, and credit history.",
   "source_repo": "vargahis/monarch-mcp",
   "source_url": "https://github.com/vargahis/monarch-mcp",
-  "install": "npx -y monarch-mcp"
+  "install": "# git clone --depth 1 https://github.com/vargahis/monarch-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI-powered music generation and control of Sonic Pi through natural language requests using OSC.",
   "source_repo": "PranavPradhan/sonicpi-mcp",
   "source_url": "https://github.com/PranavPradhan/sonicpi-mcp",
-  "install": "npx -y sonicpi-mcp"
+  "install": "# git clone --depth 1 https://github.com/PranavPradhan/sonicpi-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides weather data from the Thai Meteorological Department (TMD) with tools for querying stations, weather by province, and summaries, deployable via Docker or remote server.",
   "source_repo": "Peemwsr/tmd-weather-mcp",
   "source_url": "https://github.com/Peemwsr/tmd-weather-mcp",
-  "install": "npx -y tmd-weather-mcp"
+  "install": "# git clone --depth 1 https://github.com/Peemwsr/tmd-weather-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A personal AI assistant that connects git history, Gmail, Google Calendar, and Google Drive into an intelligent daily briefing via function calling and MCP.",
   "source_repo": "rkpraveendev/contextcore-mcp",
   "source_url": "https://github.com/rkpraveendev/contextcore-mcp",
-  "install": "npx -y contextcore-mcp"
+  "install": "# git clone --depth 1 https://github.com/rkpraveendev/contextcore-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server for real-device Android reversing workflows, wrapping AlgorithmAide config writes, AppSwitch/logList sync, LSPosed scope sync, Frida script injection, and runtime log queries into a stable MCP toolset.",
   "source_repo": "vwww-droid/algorithmaide-mcp",
   "source_url": "https://github.com/vwww-droid/algorithmaide-mcp",
-  "install": "npx -y algorithmaide-mcp"
+  "install": "# git clone --depth 1 https://github.com/vwww-droid/algorithmaide-mcp\n# See source for mcpServers config block"
 }

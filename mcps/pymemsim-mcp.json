@@ -3,5 +3,5 @@
   "description": "Exposes membrane simulation capabilities through an MCP server, enabling gas hollow-fiber membrane simulations with dynamic thermodynamic model sources.",
   "source_repo": "sinagilassi/PyMemSim-MCP",
   "source_url": "https://github.com/sinagilassi/PyMemSim-MCP",
-  "install": "npx -y PyMemSim-MCP"
+  "install": "# git clone --depth 1 https://github.com/sinagilassi/PyMemSim-MCP\n# See source for mcpServers config block"
 }

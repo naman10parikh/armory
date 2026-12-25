@@ -3,5 +3,5 @@
   "description": "Integrates with Zoho CRM API for managing leads, contacts, deals, and records.",
   "source_repo": "asklokesh/zoho-crm-mcp-server",
   "source_url": "https://github.com/asklokesh/zoho-crm-mcp-server",
-  "install": "npx -y zoho-crm-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/asklokesh/zoho-crm-mcp-server\n# See source for mcpServers config block"
 }

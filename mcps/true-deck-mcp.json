@@ -3,5 +3,5 @@
   "description": "An MCP server that converts Markdown into True Corporation branded PowerPoint decks, offering tools for validation, generation, preview, and delivery of presentations.",
   "source_repo": "ramzpat/true-deck-mcp",
   "source_url": "https://github.com/ramzpat/true-deck-mcp",
-  "install": "npx -y true-deck-mcp"
+  "install": "# git clone --depth 1 https://github.com/ramzpat/true-deck-mcp\n# See source for mcpServers config block"
 }

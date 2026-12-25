@@ -3,5 +3,5 @@
   "description": "A local MCP server that helps AI agents recover missing historical developer context by capturing and indexing screenshots with OCR and embeddings into a local SQLite database, enabling grounded question-answering with inspectable event citations.",
   "source_repo": "vblearnstowritecode/worktrace-mcp",
   "source_url": "https://github.com/vblearnstowritecode/worktrace-mcp",
-  "install": "npx -y worktrace-mcp"
+  "install": "# git clone --depth 1 https://github.com/vblearnstowritecode/worktrace-mcp\n# See source for mcpServers config block"
 }

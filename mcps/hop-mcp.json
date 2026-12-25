@@ -3,5 +3,5 @@
   "description": "Manages parallel Git worktrees, enabling work on multiple branches simultaneously without stashing or context switching.",
   "source_repo": "maciej-w/hop-mcp",
   "source_url": "https://github.com/maciej-w/hop-mcp",
-  "install": "npx -y hop-mcp"
+  "install": "# git clone --depth 1 https://github.com/maciej-w/hop-mcp\n# See source for mcpServers config block"
 }

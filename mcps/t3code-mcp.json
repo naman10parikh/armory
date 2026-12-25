@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with a running T3 Code instance. Enables viewing agent threads, sending messages, and approving permission requests from Claude Code or voice-controlled models.",
   "source_repo": "ThomasCrund/t3code-mcp",
   "source_url": "https://github.com/ThomasCrund/t3code-mcp",
-  "install": "npx -y t3code-mcp"
+  "install": "# git clone --depth 1 https://github.com/ThomasCrund/t3code-mcp\n# See source for mcpServers config block"
 }

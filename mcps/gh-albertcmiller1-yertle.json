@@ -3,5 +3,5 @@
   "description": "Manage diagrams and nodes in the Yertle diagramming application.",
   "source_repo": "model-context/yertle-mcp",
   "source_url": "https://github.com/model-context/yertle-mcp",
-  "install": "npx -y yertle-mcp"
+  "install": "# git clone --depth 1 https://github.com/model-context/yertle-mcp\n# See source for mcpServers config block"
 }

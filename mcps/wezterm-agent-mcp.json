@@ -3,5 +3,5 @@
   "description": "Enables orchestration of multiple AI coding agents (Claude Code, Gemini CLI, etc.) in isolated Wezterm panes, allowing one agent to spawn, monitor, and communicate with others across projects.",
   "source_repo": "multiagentcognition/wezterm-agent-mcp",
   "source_url": "https://github.com/multiagentcognition/wezterm-agent-mcp",
-  "install": "npx -y wezterm-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/multiagentcognition/wezterm-agent-mcp\n# See source for mcpServers config block"
 }

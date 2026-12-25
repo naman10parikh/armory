@@ -3,5 +3,5 @@
   "description": "Provides read-only access to Make Bracket Online bracket maker features including editor workflows, official links, and FAQ for AI assistants.",
   "source_repo": "rocnubie/makebracket-mcp",
   "source_url": "https://github.com/rocnubie/makebracket-mcp",
-  "install": "npx -y makebracket-mcp"
+  "install": "# git clone --depth 1 https://github.com/rocnubie/makebracket-mcp\n# See source for mcpServers config block"
 }

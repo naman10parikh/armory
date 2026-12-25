@@ -3,5 +3,5 @@
   "description": "Wraps the Multica CLI to manage issues, agents, workflows, and autopilots from AI coding assistants.",
   "source_repo": "korkyzer/multica-mcp",
   "source_url": "https://github.com/korkyzer/multica-mcp",
-  "install": "npx -y multica-mcp"
+  "install": "# git clone --depth 1 https://github.com/korkyzer/multica-mcp\n# See source for mcpServers config block"
 }

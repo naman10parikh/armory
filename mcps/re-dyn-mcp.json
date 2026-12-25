@@ -3,5 +3,5 @@
   "description": "A dynamic-analysis MCP server for reverse-engineering the Broadcom BCM6726b0 WiFi driver, enabling live GDB debugging of the QEMU dhd harness with breakpoints, stepping, and memory inspection.",
   "source_repo": "nebuloss/re-dyn-mcp",
   "source_url": "https://github.com/nebuloss/re-dyn-mcp",
-  "install": "npx -y re-dyn-mcp"
+  "install": "# git clone --depth 1 https://github.com/nebuloss/re-dyn-mcp\n# See source for mcpServers config block"
 }

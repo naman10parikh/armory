@@ -3,5 +3,5 @@
   "description": "Search, Fetch and Clip Congressional Transcripts from all congressional hearings",
   "source_repo": "",
   "source_url": "https://rotunda.bullpenstrategygroup.com/mcp",
-  "install": "# git clone --depth 1 https://rotunda.bullpenstrategygroup.com/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://rotunda.bullpenstrategygroup.com/mcp"
 }

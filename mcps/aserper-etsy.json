@@ -3,5 +3,5 @@
   "description": "Provides full access to the Etsy Open API v3 for listings, orders, and payments.",
   "source_repo": "aserper/etsy-mcp",
   "source_url": "https://github.com/aserper/etsy-mcp",
-  "install": "npx -y etsy-mcp"
+  "install": "# git clone --depth 1 https://github.com/aserper/etsy-mcp\n# See source for mcpServers config block"
 }

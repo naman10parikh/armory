@@ -3,5 +3,5 @@
   "description": "Exposes Anthropic Claude Agent Skills as MCP tools for discovery, search, and reading skill guidance and assets.",
   "source_repo": "tsoernes/skills-mcp",
   "source_url": "https://github.com/tsoernes/skills-mcp",
-  "install": "npx -y skills-mcp"
+  "install": "# git clone --depth 1 https://github.com/tsoernes/skills-mcp\n# See source for mcpServers config block"
 }

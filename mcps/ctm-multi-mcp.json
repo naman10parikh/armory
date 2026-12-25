@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for extracting data across multiple CallTrackingMetrics sub-accounts using a single parent API key. Enables cross-account call data, reports, numbers, contacts, and configuration analysis for resellers and agencies via Claude.",
   "source_repo": "CTMJSON/ctm-multi-mcp",
   "source_url": "https://github.com/CTMJSON/ctm-multi-mcp",
-  "install": "npx -y ctm-multi-mcp"
+  "install": "# git clone --depth 1 https://github.com/CTMJSON/ctm-multi-mcp\n# See source for mcpServers config block"
 }

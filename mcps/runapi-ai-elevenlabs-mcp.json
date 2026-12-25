@@ -3,5 +3,5 @@
   "description": "Enables interaction with ElevenLabs AI models (audio isolation, speech-to-text, text-to-dialogue, sound effects, text-to-speech) through RunAPI, supporting task creation, status polling, and pricing checks.",
   "source_repo": "runapi-ai/elevenlabs-mcp",
   "source_url": "https://github.com/runapi-ai/elevenlabs-mcp",
-  "install": "npx -y elevenlabs-mcp"
+  "install": "# git clone --depth 1 https://github.com/runapi-ai/elevenlabs-mcp\n# See source for mcpServers config block"
 }

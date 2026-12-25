@@ -3,5 +3,5 @@
   "description": "Enables reading Medium articles via a local MCP server using a persistent Edge profile. Supports searching and fetching articles as Markdown after manual Google login.",
   "source_repo": "ycagraoglu/medium-mcp",
   "source_url": "https://github.com/ycagraoglu/medium-mcp",
-  "install": "npx -y medium-mcp"
+  "install": "# git clone --depth 1 https://github.com/ycagraoglu/medium-mcp\n# See source for mcpServers config block"
 }

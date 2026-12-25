@@ -3,5 +3,5 @@
   "description": "Provides a bridge to the GitLab API, enabling developers to interact with repositories through standardized tools for project listing, merge request management, file retrieval, pipeline analysis, and user event exploration.",
   "source_repo": "nguyenvanduocit/gitlab-mcp",
   "source_url": "https://github.com/nguyenvanduocit/gitlab-mcp",
-  "install": "npx -y gitlab-mcp"
+  "install": "# git clone --depth 1 https://github.com/nguyenvanduocit/gitlab-mcp\n# See source for mcpServers config block"
 }

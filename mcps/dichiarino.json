@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to help compile the Italian Modello 730 income tax return by providing IRPEF calculations, deduction tools, and tax rule guidance.",
   "source_repo": "gsaccardi/dichiarino-mcp",
   "source_url": "https://github.com/gsaccardi/dichiarino-mcp",
-  "install": "npx -y dichiarino-mcp"
+  "install": "# git clone --depth 1 https://github.com/gsaccardi/dichiarino-mcp\n# See source for mcpServers config block"
 }

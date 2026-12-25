@@ -3,5 +3,5 @@
   "description": "An MCP server for BitBucket Cloud operations that enables AI agents to manage repositories, branches, pull requests, and search code.",
   "source_repo": "clikader/bitbucket-python-mcp",
   "source_url": "https://github.com/clikader/bitbucket-python-mcp",
-  "install": "npx -y bitbucket-python-mcp"
+  "install": "# git clone --depth 1 https://github.com/clikader/bitbucket-python-mcp\n# See source for mcpServers config block"
 }

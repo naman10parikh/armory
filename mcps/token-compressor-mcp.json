@@ -3,5 +3,5 @@
   "description": "A remote MCP server that compresses long text contexts, stores compact reusable summaries, and retrieves relevant context by title/tag/query, helping reduce token usage.",
   "source_repo": "stopthegears/token-compressor-mcp",
   "source_url": "https://github.com/stopthegears/token-compressor-mcp",
-  "install": "npx -y token-compressor-mcp"
+  "install": "# git clone --depth 1 https://github.com/stopthegears/token-compressor-mcp\n# See source for mcpServers config block"
 }

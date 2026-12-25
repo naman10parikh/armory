@@ -3,5 +3,5 @@
   "description": "Tron blockchain tools for wallet management, TRX transfers, and smart contract interaction.",
   "source_repo": "hovsteder/powersun-tron-mcp",
   "source_url": "https://github.com/hovsteder/powersun-tron-mcp",
-  "install": "npx -y powersun-tron-mcp"
+  "install": "# git clone --depth 1 https://github.com/hovsteder/powersun-tron-mcp\n# See source for mcpServers config block"
 }

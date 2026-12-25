@@ -3,5 +3,5 @@
   "description": "A high-performance MCP server that bridges AI agents with Java codebases, providing professional-grade Java language intelligence via Eclipse JDT.LS.",
   "source_repo": "SachieWang/java-jdtls-mcp-server",
   "source_url": "https://github.com/SachieWang/java-jdtls-mcp-server",
-  "install": "npx -y java-jdtls-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/SachieWang/java-jdtls-mcp-server\n# See source for mcpServers config block"
 }

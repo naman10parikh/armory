@@ -3,5 +3,5 @@
   "description": "Configurable server environment for efficient memory-based operations with customizable settings and flexible limits for scalable applications.",
   "source_repo": "rmtech1/txtai-assistant-mcp",
   "source_url": "https://github.com/rmtech1/txtai-assistant-mcp",
-  "install": "npx -y txtai-assistant-mcp"
+  "install": "# git clone --depth 1 https://github.com/rmtech1/txtai-assistant-mcp\n# See source for mcpServers config block"
 }

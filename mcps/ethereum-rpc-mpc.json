@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Phillip-Kemper/ethereum-rpc-mpc",
   "source_url": "https://mcp.so/server/ethereum-rpc-mpc/Phillip-Kemper",
-  "install": "# git clone --depth 1 https://mcp.so/server/ethereum-rpc-mpc/Phillip-Kemper\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Phillip-Kemper/ethereum-rpc-mpc\n# See source for mcpServers config block"
 }

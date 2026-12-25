@@ -3,5 +3,5 @@
   "description": "Enables querying SAP Security Note metadata including Patch Day releases, CVSS scores, CVEs, affected components, and actively-exploited status via the Model Context Protocol.",
   "source_repo": "SYNTAAI/sap-security-notes-mcp",
   "source_url": "https://github.com/SYNTAAI/sap-security-notes-mcp",
-  "install": "npx -y sap-security-notes-mcp"
+  "install": "# git clone --depth 1 https://github.com/SYNTAAI/sap-security-notes-mcp\n# See source for mcpServers config block"
 }

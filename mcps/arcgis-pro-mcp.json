@@ -3,5 +3,5 @@
   "description": "Lets AI assistants control a live ArcGIS Pro session through arcpy, including layer management, attribute queries, geoprocessing, symbology, and export.",
   "source_repo": "Knight60/ArcGIS-MCP",
   "source_url": "https://github.com/Knight60/ArcGIS-MCP",
-  "install": "npx -y ArcGIS-MCP"
+  "install": "# git clone --depth 1 https://github.com/Knight60/ArcGIS-MCP\n# See source for mcpServers config block"
 }

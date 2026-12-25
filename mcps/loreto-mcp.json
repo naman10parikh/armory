@@ -3,5 +3,5 @@
   "description": "Turn any YouTube video, article, PDF, or image into a reusable Claude Code skill — without leaving your editor.",
   "source_repo": "kopias/loreto-mcp",
   "source_url": "https://github.com/kopias/loreto-mcp",
-  "install": "npx -y loreto-mcp"
+  "install": "# git clone --depth 1 https://github.com/kopias/loreto-mcp\n# See source for mcpServers config block"
 }

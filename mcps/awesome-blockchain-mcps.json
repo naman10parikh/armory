@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "royyannick/awesome-blockchain-mcps",
   "source_url": "https://mcp.so/server/awesome-blockchain-mcps/royyannick",
-  "install": "# git clone --depth 1 https://mcp.so/server/awesome-blockchain-mcps/royyannick\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/royyannick/awesome-blockchain-mcps\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables creating and managing UML diagrams in Sparx Systems Enterprise Architect via COM interface, supporting sequence, class, use case, and activity diagrams.",
   "source_repo": "Gonzapepe/ea_mcp",
   "source_url": "https://github.com/Gonzapepe/ea_mcp",
-  "install": "npx -y ea_mcp"
+  "install": "# git clone --depth 1 https://github.com/Gonzapepe/ea_mcp\n# See source for mcpServers config block"
 }

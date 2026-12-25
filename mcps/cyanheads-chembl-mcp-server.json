@@ -3,5 +3,5 @@
   "description": "Link compounds to protein targets, rank bioactivity (IC50/Ki/EC50), and look up drug mechanisms and indications over ChEMBL via MCP.",
   "source_repo": "cyanheads/chembl-mcp-server",
   "source_url": "https://github.com/cyanheads/chembl-mcp-server",
-  "install": "npx -y chembl-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/chembl-mcp-server\n# See source for mcpServers config block"
 }

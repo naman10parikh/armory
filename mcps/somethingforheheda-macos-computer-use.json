@@ -3,5 +3,5 @@
   "description": "Enables AI agents to control a macOS desktop via screenshots, mouse, and keyboard automation.",
   "source_repo": "somethingforheheda/computer-use-mac-mcp",
   "source_url": "https://github.com/somethingforheheda/computer-use-mac-mcp",
-  "install": "npx -y computer-use-mac-mcp"
+  "install": "# git clone --depth 1 https://github.com/somethingforheheda/computer-use-mac-mcp\n# See source for mcpServers config block"
 }

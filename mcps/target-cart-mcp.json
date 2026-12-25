@@ -3,5 +3,5 @@
   "description": "An MCP server for searching Target products and generating Shopping Cart Share links from a list of TCINs.",
   "source_repo": "Mattheinrichs/target-cart-mcp",
   "source_url": "https://github.com/Mattheinrichs/target-cart-mcp",
-  "install": "npx -y target-cart-mcp"
+  "install": "# git clone --depth 1 https://github.com/Mattheinrichs/target-cart-mcp\n# See source for mcpServers config block"
 }

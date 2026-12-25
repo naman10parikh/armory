@@ -3,5 +3,5 @@
   "description": "Bugfender MCP server for read access to logs, devices, crashes, and issues, with automatic token refresh.",
   "source_repo": "bugfender/bugfender-mcp",
   "source_url": "https://github.com/bugfender/bugfender-mcp",
-  "install": "npx -y bugfender-mcp"
+  "install": "# git clone --depth 1 https://github.com/bugfender/bugfender-mcp\n# See source for mcpServers config block"
 }

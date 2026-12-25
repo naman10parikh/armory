@@ -3,5 +3,5 @@
   "description": "MCP server that enables AI agents to search Chinese web platforms (Taobao, JD, Xiaohongshu, Zhihu, ZSXQ) without being blocked.",
   "source_repo": "goesByhc/cn-scraper-mcp",
   "source_url": "https://github.com/goesByhc/cn-scraper-mcp",
-  "install": "npx -y cn-scraper-mcp"
+  "install": "# git clone --depth 1 https://github.com/goesByhc/cn-scraper-mcp\n# See source for mcpServers config block"
 }

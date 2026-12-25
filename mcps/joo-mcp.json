@@ -3,5 +3,5 @@
   "description": "Enables natural language CRUD operations on notes by integrating FastAPI, Gemini, and MCP.",
   "source_repo": "marcjoo1209/joo_mcp",
   "source_url": "https://github.com/marcjoo1209/joo_mcp",
-  "install": "npx -y joo_mcp"
+  "install": "# git clone --depth 1 https://github.com/marcjoo1209/joo_mcp\n# See source for mcpServers config block"
 }

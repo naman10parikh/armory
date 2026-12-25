@@ -3,5 +3,5 @@
   "description": "Exposes GitHub Copilot premium request usage as an MCP tool, providing a breakdown by model and cost.",
   "source_repo": "pradeepjc/copilot-usage-mcp",
   "source_url": "https://github.com/pradeepjc/copilot-usage-mcp",
-  "install": "npx -y copilot-usage-mcp"
+  "install": "# git clone --depth 1 https://github.com/pradeepjc/copilot-usage-mcp\n# See source for mcpServers config block"
 }

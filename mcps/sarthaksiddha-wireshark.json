@@ -3,5 +3,5 @@
   "description": "Extracts, structures, and transmits network packet data from Wireshark for security analysis, anomaly detection, and network troubleshooting without manual formatting.",
   "source_repo": "sarthaksiddha/wireshark-mcp",
   "source_url": "https://github.com/sarthaksiddha/wireshark-mcp",
-  "install": "npx -y wireshark-mcp"
+  "install": "# git clone --depth 1 https://github.com/sarthaksiddha/wireshark-mcp\n# See source for mcpServers config block"
 }

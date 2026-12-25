@@ -3,5 +3,5 @@
   "description": "Search, read, and create speech-to-text transcripts on-device with the Whisper Notes Mac app. The MCP server is built into the app (macOS, Apple Silicon) and serves over a local Unix socket — 100% offline, no open ports.",
   "source_repo": "mazzzystar/whispernotes-mcp",
   "source_url": "https://github.com/mazzzystar/whispernotes-mcp",
-  "install": "npx -y whispernotes-mcp"
+  "install": "# git clone --depth 1 https://github.com/mazzzystar/whispernotes-mcp\n# See source for mcpServers config block"
 }

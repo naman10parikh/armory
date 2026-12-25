@@ -3,5 +3,5 @@
   "description": "Production-grade MCP server for autonomous web automation with stealth features, designed for complex booking workflows like tickets, tours, hotels, and transport.",
   "source_repo": "rithikanupam-hub/browser-agent-mcp",
   "source_url": "https://github.com/rithikanupam-hub/browser-agent-mcp",
-  "install": "npx -y browser-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/rithikanupam-hub/browser-agent-mcp\n# See source for mcpServers config block"
 }

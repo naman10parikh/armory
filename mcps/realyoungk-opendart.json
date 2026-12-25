@@ -3,5 +3,5 @@
   "description": "Retrieves corporate financial disclosures, periodic statements, shareholding reports, and securities registration documents from South Korea's DART electronic filing system.",
   "source_repo": "realyoungk/opendart-mcp",
   "source_url": "https://github.com/realyoungk/opendart-mcp",
-  "install": "npx -y opendart-mcp"
+  "install": "# git clone --depth 1 https://github.com/realyoungk/opendart-mcp\n# See source for mcpServers config block"
 }

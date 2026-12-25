@@ -1,0 +1,7 @@
+{
+  "name": "frame-io",
+  "description": "Official hosted Frame.io server. Search and manage video assets, versions and shares, and read or write review comments.",
+  "source_repo": "",
+  "source_url": "https://developer.frame.io/platform/docs/mcp/frame-io-mcp",
+  "install": "# No install command on file. See https://developer.frame.io/platform/docs/mcp/frame-io-mcp"
+}

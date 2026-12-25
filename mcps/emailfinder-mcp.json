@@ -3,5 +3,5 @@
   "description": "MCP server for emailfinder.dev that enables AI assistants to find verified professional email addresses via name/domain, LinkedIn URLs, company domains, roles, and email validation.",
   "source_repo": "xinxinhenaixin/emailfinder-mcp",
   "source_url": "https://github.com/xinxinhenaixin/emailfinder-mcp",
-  "install": "npx -y emailfinder-mcp"
+  "install": "# git clone --depth 1 https://github.com/xinxinhenaixin/emailfinder-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides search, retrieval, and validation of Lithuanian statutes and provisions, including EU law cross-references, enabling legal research and compliance checks through natural language.",
   "source_repo": "Ansvar-Systems/Lithuanian-law-mcp",
   "source_url": "https://github.com/Ansvar-Systems/Lithuanian-law-mcp",
-  "install": "npx -y Lithuanian-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ansvar-Systems/Lithuanian-law-mcp\n# See source for mcpServers config block"
 }

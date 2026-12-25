@@ -3,5 +3,5 @@
   "description": "250 MCP tools for agent-native control of openDAW",
   "source_repo": "AMEOBIUS/opendaw-mcp",
   "source_url": "https://github.com/AMEOBIUS/opendaw-mcp",
-  "install": "npx -y opendaw-mcp"
+  "install": "# git clone --depth 1 https://github.com/AMEOBIUS/opendaw-mcp\n# See source for mcpServers config block"
 }

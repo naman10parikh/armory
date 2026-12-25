@@ -3,5 +3,5 @@
   "description": "Enables querying official electronic certificates of labor actions (CEAT) from Tribunal Regional do Trabalho da 24ª Região via a hosted, read-only MCP server with pay-per-use credits.",
   "source_repo": "mcp-dir/tribunal_trt24_ceat-mcp",
   "source_url": "https://github.com/mcp-dir/tribunal_trt24_ceat-mcp",
-  "install": "npx -y tribunal_trt24_ceat-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/tribunal_trt24_ceat-mcp\n# See source for mcpServers config block"
 }

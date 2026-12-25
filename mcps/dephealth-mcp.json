@@ -3,5 +3,5 @@
   "description": "Dependency security & health auditing for AI agents with no account or API key required.",
   "source_repo": "hasarahman/dephealth-mcp",
   "source_url": "https://github.com/hasarahman/dephealth-mcp",
-  "install": "npx -y dephealth-mcp"
+  "install": "# git clone --depth 1 https://github.com/hasarahman/dephealth-mcp\n# See source for mcpServers config block"
 }

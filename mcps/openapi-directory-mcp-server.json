@@ -3,5 +3,5 @@
   "description": "Provides access to the APIs.guru directory of 3,000+ OpenAPI specs and supports custom spec import, enabling API discovery, analysis, and integration via natural language.",
   "source_repo": "rawveg/openapi-directory-mcp",
   "source_url": "https://github.com/rawveg/openapi-directory-mcp",
-  "install": "npx -y openapi-directory-mcp"
+  "install": "# git clone --depth 1 https://github.com/rawveg/openapi-directory-mcp\n# See source for mcpServers config block"
 }

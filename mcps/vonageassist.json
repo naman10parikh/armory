@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "micahman33/VonageAssist",
   "source_url": "https://mcp.so/server/VonageAssist/micahman33",
-  "install": "# git clone --depth 1 https://mcp.so/server/VonageAssist/micahman33\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/micahman33/VonageAssist\n# See source for mcpServers config block"
 }

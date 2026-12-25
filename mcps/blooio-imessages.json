@@ -3,5 +3,5 @@
   "description": "Send iMessages from anywhere.",
   "source_repo": "",
   "source_url": "https://www.pulsemcp.com/servers/blooio-imessages",
-  "install": "# git clone --depth 1 https://www.pulsemcp.com/servers/blooio-imessages\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://www.pulsemcp.com/servers/blooio-imessages"
 }

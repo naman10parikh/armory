@@ -3,5 +3,5 @@
   "description": "Search and discover movies and TV shows with torrent links, quality scoring, streaming availability, and cast/crew metadata.",
   "source_repo": "torrentclaw/torrentclaw-mcp",
   "source_url": "https://github.com/torrentclaw/torrentclaw-mcp",
-  "install": "npx -y torrentclaw-mcp"
+  "install": "# git clone --depth 1 https://github.com/torrentclaw/torrentclaw-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Azure Data Factory FinOps intelligence for pipeline cost ranking, waste detection, and optimization.",
   "source_repo": "harinarayn/adf-cost-intelligence-mcp",
   "source_url": "https://github.com/harinarayn/adf-cost-intelligence-mcp",
-  "install": "npx -y adf-cost-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/harinarayn/adf-cost-intelligence-mcp\n# See source for mcpServers config block"
 }

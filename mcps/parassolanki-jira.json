@@ -3,5 +3,5 @@
   "description": "Integrates with Jira API to enable issue tracking, sprint planning, and project management tasks directly within conversation interfaces using personal access tokens for authentication.",
   "source_repo": "parassolanki/jira-mcp-server",
   "source_url": "https://github.com/parassolanki/jira-mcp-server",
-  "install": "npx -y jira-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/parassolanki/jira-mcp-server\n# See source for mcpServers config block"
 }

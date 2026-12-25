@@ -3,5 +3,5 @@
   "description": "An MCP server enabling video processing via natural language: transcription with Whisper, segment cutting with FFmpeg, and file management.",
   "source_repo": "ZZtopBR/video-tools-mcp",
   "source_url": "https://github.com/ZZtopBR/video-tools-mcp",
-  "install": "npx -y video-tools-mcp"
+  "install": "# git clone --depth 1 https://github.com/ZZtopBR/video-tools-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Verifiable Korea-specific judgment for AI agents — Go/Conditional/Hold verdicts cross-checked by a human expert council, per-report audit endpoint (committee DIDs + signatures). x402/USDC per call ($1–$5), free preview.",
   "source_repo": "bitcard1-art/kpn-mcp",
   "source_url": "https://github.com/bitcard1-art/kpn-mcp",
-  "install": "npx -y kpn-mcp"
+  "install": "# git clone --depth 1 https://github.com/bitcard1-art/kpn-mcp\n# See source for mcpServers config block"
 }

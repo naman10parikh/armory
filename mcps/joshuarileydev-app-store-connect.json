@@ -3,5 +3,5 @@
   "description": "Manage iOS app distribution and testing workflows.",
   "source_repo": "joshuarileydev/app-store-connect-mcp-server",
   "source_url": "https://github.com/joshuarileydev/app-store-connect-mcp-server",
-  "install": "npx -y app-store-connect-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/joshuarileydev/app-store-connect-mcp-server\n# See source for mcpServers config block"
 }

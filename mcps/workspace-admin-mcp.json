@@ -3,5 +3,5 @@
   "description": "An admin-oriented Model Context Protocol server for Google Workspace that lets LLMs perform directory and user lifecycle operations with safety guardrails and audit logging.",
   "source_repo": "pizzacrustreviewer/workspace-admin-mcp",
   "source_url": "https://github.com/pizzacrustreviewer/workspace-admin-mcp",
-  "install": "npx -y workspace-admin-mcp"
+  "install": "# git clone --depth 1 https://github.com/pizzacrustreviewer/workspace-admin-mcp\n# See source for mcpServers config block"
 }

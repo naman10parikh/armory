@@ -3,5 +3,5 @@
   "description": "Provides a Model Context Protocol server with built-in timeline-based animation, GitHub integration, and filesystem tools for building Myanmar applications.",
   "source_repo": "amkyawdev/myanmar-mcp-server",
   "source_url": "https://github.com/amkyawdev/myanmar-mcp-server",
-  "install": "npx -y myanmar-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/amkyawdev/myanmar-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Connects Codex to the FoggyKitchen MCP endpoint, enabling use of FoggyKitchen tools within Codex.",
   "source_repo": "foggykitchen/foggykitchen-mcp",
   "source_url": "https://github.com/foggykitchen/foggykitchen-mcp",
-  "install": "npx -y foggykitchen-mcp"
+  "install": "# git clone --depth 1 https://github.com/foggykitchen/foggykitchen-mcp\n# See source for mcpServers config block"
 }

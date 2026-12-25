@@ -3,5 +3,5 @@
   "description": "Enables remote Linux server management via SSH, allowing command execution and system administration through natural language.",
   "source_repo": "InfraMCP/ssh-mcp-server",
   "source_url": "https://github.com/InfraMCP/ssh-mcp-server",
-  "install": "npx -y ssh-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/InfraMCP/ssh-mcp-server\n# See source for mcpServers config block"
 }

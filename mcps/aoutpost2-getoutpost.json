@@ -3,5 +3,5 @@
   "description": "Access real-time Indian options market data and volatility analytics",
   "source_repo": "aoutpost2-rgb/getoutpost-mcp-server",
   "source_url": "https://github.com/aoutpost2-rgb/getoutpost-mcp-server",
-  "install": "npx -y getoutpost-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/aoutpost2-rgb/getoutpost-mcp-server\n# See source for mcpServers config block"
 }

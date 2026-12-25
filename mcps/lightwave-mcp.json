@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to discover, connect to, and control LightWave3D Modeler and Layout programmatically via the Command Port.",
   "source_repo": "Kartaverse/lightwave-mcp",
   "source_url": "https://github.com/Kartaverse/lightwave-mcp",
-  "install": "npx -y lightwave-mcp"
+  "install": "# git clone --depth 1 https://github.com/Kartaverse/lightwave-mcp\n# See source for mcpServers config block"
 }

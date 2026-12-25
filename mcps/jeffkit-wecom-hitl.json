@@ -3,5 +3,5 @@
   "description": "Sends messages to WeCom (WeChat Work) chats and waits for human replies, enabling interactive human-in-the-loop workflows with configurable timeouts and reference-based reply matching.",
   "source_repo": "jeffkit/hitl-mcp",
   "source_url": "https://github.com/jeffkit/hitl-mcp",
-  "install": "npx -y hitl-mcp"
+  "install": "# git clone --depth 1 https://github.com/jeffkit/hitl-mcp\n# See source for mcpServers config block"
 }

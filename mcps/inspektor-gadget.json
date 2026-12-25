@@ -3,5 +3,5 @@
   "description": "Integrates with Kubernetes clusters using Inspektor Gadget to provide intelligent troubleshooting, network monitoring, system call tracing, and performance analysis through natural language commands without requiring eBPF expertise.",
   "source_repo": "inspektor-gadget/ig-mcp-server",
   "source_url": "https://github.com/inspektor-gadget/ig-mcp-server",
-  "install": "npx -y ig-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/inspektor-gadget/ig-mcp-server\n# See source for mcpServers config block"
 }

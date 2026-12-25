@@ -3,5 +3,5 @@
   "description": "Enables AI agents to send and receive messages, media, and files on Telegram, and manage chats via a bot token.",
   "source_repo": "tharindumendis/Agent_telegeam_mcp",
   "source_url": "https://github.com/tharindumendis/Agent_telegeam_mcp",
-  "install": "npx -y Agent_telegeam_mcp"
+  "install": "# git clone --depth 1 https://github.com/tharindumendis/Agent_telegeam_mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Controls Reachy Mini humanoid robots with dance choreography, emotional expressions, head movements, camera capture, and local text-to-speech with synchronized animations.",
   "source_repo": "pixelml/reachy-mini-mcp",
   "source_url": "https://github.com/pixelml/reachy-mini-mcp",
-  "install": "npx -y reachy-mini-mcp"
+  "install": "# git clone --depth 1 https://github.com/pixelml/reachy-mini-mcp\n# See source for mcpServers config block"
 }

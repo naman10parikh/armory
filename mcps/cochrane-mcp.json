@@ -3,5 +3,5 @@
   "description": "Turns the Cochrane Library into a tool for AI agents to search and retrieve clinical evidence, including systematic reviews, trials, and plain-language summaries.",
   "source_repo": "aliildan/cochrane-mcp",
   "source_url": "https://github.com/aliildan/cochrane-mcp",
-  "install": "npx -y cochrane-mcp"
+  "install": "# git clone --depth 1 https://github.com/aliildan/cochrane-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server to interact with the Cuéntica accounting API, allowing users to manage invoices, expenses, income, clients, providers, and bank accounts via natural language.",
   "source_repo": "dacmail/cuentica-mcp",
   "source_url": "https://github.com/dacmail/cuentica-mcp",
-  "install": "npx -y cuentica-mcp"
+  "install": "# git clone --depth 1 https://github.com/dacmail/cuentica-mcp\n# See source for mcpServers config block"
 }

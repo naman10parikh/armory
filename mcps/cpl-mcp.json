@@ -3,5 +3,5 @@
   "description": "MCP server that wraps the NY Senate OpenLegislation API to look up and search the New York Criminal Procedure Law by citation or keyword.",
   "source_repo": "njrenaissance/cpl-mcp",
   "source_url": "https://github.com/njrenaissance/cpl-mcp",
-  "install": "npx -y cpl-mcp"
+  "install": "# git clone --depth 1 https://github.com/njrenaissance/cpl-mcp\n# See source for mcpServers config block"
 }

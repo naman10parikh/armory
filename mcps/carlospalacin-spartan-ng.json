@@ -3,5 +3,5 @@
   "description": "Access Spartan Angular UI component APIs, documentation, and installation commands for 56 components and 17 page-level blocks.",
   "source_repo": "carlospalacin/spartan-ng-mcp",
   "source_url": "https://github.com/carlospalacin/spartan-ng-mcp",
-  "install": "npx -y spartan-ng-mcp"
+  "install": "# git clone --depth 1 https://github.com/carlospalacin/spartan-ng-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Cap Rate Signals — US Real Estate Investment Intelligence Identifies US real estate markets that are about to reprice upward, before consensus catches up. Tracks confirmed corporate investment — semiconductor fabs, pharma plants, defense campuses, data centers — and scores markets based on where wor",
   "source_repo": "",
   "source_url": "https://smithery.ai/servers/capratesignals/cap-rate-signals",
-  "install": "# git clone --depth 1 https://smithery.ai/servers/capratesignals/cap-rate-signals\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://smithery.ai/servers/capratesignals/cap-rate-signals"
 }

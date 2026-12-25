@@ -3,5 +3,5 @@
   "description": "Lightweight email search, attachment retrieval, and PDF extraction for AI agents via Gmail, exposing MCP tools to search, manage folders, and extract text from PDF attachments.",
   "source_repo": "Mohking1/maildoc-mcp",
   "source_url": "https://github.com/Mohking1/maildoc-mcp",
-  "install": "npx -y maildoc-mcp"
+  "install": "# git clone --depth 1 https://github.com/Mohking1/maildoc-mcp\n# See source for mcpServers config block"
 }

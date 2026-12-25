@@ -3,5 +3,5 @@
   "description": "MCP server for exploring Microsoft Fabric and Power BI workspaces. It provides tools to list workspaces and get detailed contents of a workspace.",
   "source_repo": "data-goblin/fabric-workspace-reader-mcp",
   "source_url": "https://github.com/data-goblin/fabric-workspace-reader-mcp",
-  "install": "npx -y fabric-workspace-reader-mcp"
+  "install": "# git clone --depth 1 https://github.com/data-goblin/fabric-workspace-reader-mcp\n# See source for mcpServers config block"
 }

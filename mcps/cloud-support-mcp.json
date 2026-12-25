@@ -3,5 +3,5 @@
   "description": "MCP server for Google Cloud Support API v2. Provides tools for managing Google Cloud support cases through AI assistants.",
   "source_repo": "polar3130/cloud-support-mcp",
   "source_url": "https://github.com/polar3130/cloud-support-mcp",
-  "install": "npx -y cloud-support-mcp"
+  "install": "# git clone --depth 1 https://github.com/polar3130/cloud-support-mcp\n# See source for mcpServers config block"
 }

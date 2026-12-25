@@ -3,5 +3,5 @@
   "description": "Creates a persistent mailbox system enabling asynchronous message passing between agents through send_to_agent and check_mail tools backed by SQLite storage.",
   "source_repo": "tkellogg/postal-mcp",
   "source_url": "https://github.com/tkellogg/postal-mcp",
-  "install": "npx -y postal-mcp"
+  "install": "# git clone --depth 1 https://github.com/tkellogg/postal-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Safe MCP server for Google Flow that opens a separate Chrome instance, handles authentication, and enables video generation and download, without affecting the main Chrome profile.",
   "source_repo": "shaekhovismagil-bit/google-flow-safe-mcp",
   "source_url": "https://github.com/shaekhovismagil-bit/google-flow-safe-mcp",
-  "install": "npx -y google-flow-safe-mcp"
+  "install": "# git clone --depth 1 https://github.com/shaekhovismagil-bit/google-flow-safe-mcp\n# See source for mcpServers config block"
 }

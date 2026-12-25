@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "juhemcp/jmobile-location-mcp-server",
   "source_url": "https://mcp.so/server/jmobile-location-mcp-server/juhemcp",
-  "install": "npx -y jmobile-location-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/juhemcp/jmobile-location-mcp-server\n# See source for mcpServers config block"
 }

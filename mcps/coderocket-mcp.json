@@ -3,5 +3,5 @@
   "description": "MCP server for CodeRocket Deploy providing AI-generated CI/CD workflows and AI code review as tools inside Claude Code.",
   "source_repo": "mlgraham/coderocket-mcp",
   "source_url": "https://github.com/mlgraham/coderocket-mcp",
-  "install": "npx -y coderocket-mcp"
+  "install": "# git clone --depth 1 https://github.com/mlgraham/coderocket-mcp\n# See source for mcpServers config block"
 }

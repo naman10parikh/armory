@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "bytedance/UI-TARS-desktop",
   "source_url": "https://mcp.so/server/UI-TARS-desktop/bytedance",
-  "install": "# git clone --depth 1 https://mcp.so/server/UI-TARS-desktop/bytedance\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/bytedance/UI-TARS-desktop\n# See source for mcpServers config block"
 }

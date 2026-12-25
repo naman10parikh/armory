@@ -3,5 +3,5 @@
   "description": "Invoke a single IBM Watson Orchestrate agent remotely via lightweight MCP integration.",
   "source_repo": "markusvankempen/wxo-agent-mcp",
   "source_url": "https://github.com/markusvankempen/wxo-agent-mcp",
-  "install": "npx -y wxo-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/markusvankempen/wxo-agent-mcp\n# See source for mcpServers config block"
 }

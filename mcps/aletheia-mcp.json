@@ -3,5 +3,5 @@
   "description": "Secure multi-agent runtime validation engine with Docker sandbox execution and real-time supervisor auditing for LLM-generated code.",
   "source_repo": "xenoroses/aletheia-mcp",
   "source_url": "https://github.com/xenoroses/aletheia-mcp",
-  "install": "npx -y aletheia-mcp"
+  "install": "# git clone --depth 1 https://github.com/xenoroses/aletheia-mcp\n# See source for mcpServers config block"
 }

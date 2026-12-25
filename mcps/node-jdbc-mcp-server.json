@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "darkSheep404/Node-JDBC-MCP-Server",
   "source_url": "https://mcp.so/server/Node-JDBC-MCP-Server/darkSheep404",
-  "install": "npx -y Node-JDBC-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/darkSheep404/Node-JDBC-MCP-Server\n# See source for mcpServers config block"
 }

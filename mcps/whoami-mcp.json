@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "kukapay/whoami-mcp",
   "source_url": "https://mcp.so/server/whoami-mcp/kukapay",
-  "install": "npx -y whoami-mcp"
+  "install": "# git clone --depth 1 https://github.com/kukapay/whoami-mcp\n# See source for mcpServers config block"
 }

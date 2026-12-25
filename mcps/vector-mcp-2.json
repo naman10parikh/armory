@@ -3,5 +3,5 @@
   "description": "Integrates RAG into AI agents via MCP Server, supporting multiple vector database technologies for collection management and search operations.",
   "source_repo": "techexpert0119/vector-mcp",
   "source_url": "https://github.com/techexpert0119/vector-mcp",
-  "install": "npx -y vector-mcp"
+  "install": "# git clone --depth 1 https://github.com/techexpert0119/vector-mcp\n# See source for mcpServers config block"
 }

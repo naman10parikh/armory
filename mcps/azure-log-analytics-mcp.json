@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "MananShahTR/azure-log-analytics-mcp",
   "source_url": "https://mcp.so/server/azure-log-analytics-mcp/MananShahTR",
-  "install": "npx -y azure-log-analytics-mcp"
+  "install": "# git clone --depth 1 https://github.com/MananShahTR/azure-log-analytics-mcp\n# See source for mcpServers config block"
 }

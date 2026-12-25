@@ -3,5 +3,5 @@
   "description": "MCP server for posting to Twitter/X, Reddit, LinkedIn, Instagram, and email via CLI or AI agents, with Telegram bot control and security confirmations.",
   "source_repo": "alessio-web-dev/social-cli-mcp",
   "source_url": "https://github.com/alessio-web-dev/social-cli-mcp",
-  "install": "npx -y social-cli-mcp"
+  "install": "# git clone --depth 1 https://github.com/alessio-web-dev/social-cli-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for sealing, verifying, and reading KNOBE Protocol v1 documents with human-confirmed authorship, ensuring document provenance and integrity.",
   "source_repo": "KnobeDev/knobe-mcp",
   "source_url": "https://github.com/KnobeDev/knobe-mcp",
-  "install": "npx -y knobe-mcp"
+  "install": "# git clone --depth 1 https://github.com/KnobeDev/knobe-mcp\n# See source for mcpServers config block"
 }

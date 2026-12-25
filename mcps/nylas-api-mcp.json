@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "nylas-samples/nylas-api-mcp",
   "source_url": "https://mcp.so/server/nylas-api-mcp/nylas-samples",
-  "install": "npx -y nylas-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/nylas-samples/nylas-api-mcp\n# See source for mcpServers config block"
 }

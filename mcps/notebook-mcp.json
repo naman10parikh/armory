@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with deep semantic and runtime understanding of Jupyter notebooks.",
   "source_repo": "akram-side-projects/notebook-mcp",
   "source_url": "https://github.com/akram-side-projects/notebook-mcp",
-  "install": "npx -y notebook-mcp"
+  "install": "# git clone --depth 1 https://github.com/akram-side-projects/notebook-mcp\n# See source for mcpServers config block"
 }

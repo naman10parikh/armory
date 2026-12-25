@@ -3,5 +3,5 @@
   "description": "Provides direct access to Airbnb's search and listing data through web scraping, enabling property research, price analysis, budget calculations, and listing comparisons for travel planning and market research.",
   "source_repo": "vedantparmar12/airbnb-mcp",
   "source_url": "https://github.com/vedantparmar12/airbnb-mcp",
-  "install": "npx -y airbnb-mcp"
+  "install": "# git clone --depth 1 https://github.com/vedantparmar12/airbnb-mcp\n# See source for mcpServers config block"
 }

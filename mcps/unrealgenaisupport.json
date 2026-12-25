@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "prajwalshettydev/UnrealGenAISupport",
   "source_url": "https://mcp.so/server/UnrealGenAISupport/prajwalshettydev",
-  "install": "# git clone --depth 1 https://mcp.so/server/UnrealGenAISupport/prajwalshettydev\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/prajwalshettydev/UnrealGenAISupport\n# See source for mcpServers config block"
 }

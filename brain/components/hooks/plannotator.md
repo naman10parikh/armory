@@ -2,15 +2,15 @@
 name: plannotator
 type: hooks
 description: >
-  Interactive plan review UI that intercepts ExitPlanMode via hooks, letting
-  users visually annotate plans with comments, deletions, and replacements
-  before approving or denying with detailed feedback.
+  Local review screen for coding agents. A hook opens each plan for you to
+  annotate, then approve or deny. It also reviews diffs and pull requests, and
+  its Inbox collects agent questions.
 source_repo: backnotprop/plannotator
 source_url: https://github.com/backnotprop/plannotator
 license: Apache-2.0
-cli_compat: [claude]
+cli_compat: [claude, codex, opencode, gemini]
 maturity: beta
-verified_at: 2026-05-26
+verified_at: 2026-12-25
 related: []
 tags: [hook]
 stars: 17777
@@ -19,10 +19,10 @@ pushed_at: "2026-12-25T07:33:14Z"
 mentions: 1
 ---
 ## What it is
-A community hook, catalogued in awesome-claude-code. Interactive plan review UI that intercepts ExitPlanMode via hooks, letting users visually annotate plans with comments, deletions, and replacements before approving or denying with detailed feedback.
+A community hook, catalogued in awesome-claude-code. It opens an agent's plan in your browser. You comment, delete or replace text, then approve or deny. It also reviews files, local diffs, and GitHub or GitLab pull requests. Its Inbox collects questions from many agents.
 
 ## When to use it
-Interactive plan review UI that intercepts ExitPlanMode via hooks, letting users visually annotate plans with comments, deletions, and replacements before approving or denying with detailed feedback.
+Use it to approve plans before work starts, or when several agents wait on one person. In remote mode it listens on every network interface with no login, so keep the port closed to untrusted networks.
 
 ## Source
 From [`backnotprop/plannotator`](https://github.com/backnotprop/plannotator) — see the linked resource for full implementation and usage.

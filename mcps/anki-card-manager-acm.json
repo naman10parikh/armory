@@ -3,5 +3,5 @@
   "description": "This MCP server connects Claude with Anki, allowing users to create flashcards conversationally and automatically deduplicates, classifies, and uploads them without manual copying and pasting. It runs locally with Ollama for embeddings and classification, ensuring privacy.",
   "source_repo": "Eduvent/Anki-MCP",
   "source_url": "https://github.com/Eduvent/Anki-MCP",
-  "install": "npx -y Anki-MCP"
+  "install": "# git clone --depth 1 https://github.com/Eduvent/Anki-MCP\n# See source for mcpServers config block"
 }

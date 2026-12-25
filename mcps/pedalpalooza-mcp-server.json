@@ -3,5 +3,5 @@
   "description": "Fetches bike ride events from the Pedalpalooza calendar and allows LLMs to query rides by date, pace, difficulty, and family-friendliness.",
   "source_repo": "nickcosmo/pedalpalooza-mcp-server",
   "source_url": "https://github.com/nickcosmo/pedalpalooza-mcp-server",
-  "install": "npx -y pedalpalooza-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nickcosmo/pedalpalooza-mcp-server\n# See source for mcpServers config block"
 }

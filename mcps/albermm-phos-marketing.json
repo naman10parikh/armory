@@ -3,5 +3,5 @@
   "description": "Content generation, competitor analysis, social publishing, and marketing strategy tools.",
   "source_repo": "",
   "source_url": "https://me.phos.nz/mcp/",
-  "install": "# git clone --depth 1 https://me.phos.nz/mcp/\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://me.phos.nz/mcp/"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to query cross-organizational best practices, learnings, publishers, and patterns from the OTP network.",
   "source_repo": "david-steel/otp-mcp-server",
   "source_url": "https://github.com/david-steel/otp-mcp-server",
-  "install": "npx -y otp-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/david-steel/otp-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables prospect research through semantic web search, webpage scraping, and batch search using multiple APIs.",
   "source_repo": "jzhang17/prospect-research-mcp",
   "source_url": "https://github.com/jzhang17/prospect-research-mcp",
-  "install": "npx -y prospect-research-mcp"
+  "install": "# git clone --depth 1 https://github.com/jzhang17/prospect-research-mcp\n# See source for mcpServers config block"
 }

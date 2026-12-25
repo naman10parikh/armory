@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "fredrikp999/mcp-sse-langchain-example",
   "source_url": "https://mcp.so/server/mcp-sse-langchain-example/fredrikp999",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-sse-langchain-example/fredrikp999\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/fredrikp999/mcp-sse-langchain-example\n# See source for mcpServers config block"
 }

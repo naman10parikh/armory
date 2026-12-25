@@ -3,5 +3,5 @@
   "description": "Enables discovering, fetching, validating, and converting Claude skills from the skills.sh marketplace and GitHub repositories.",
   "source_repo": "goldzulu/skill-loader-mcp-server",
   "source_url": "https://github.com/goldzulu/skill-loader-mcp-server",
-  "install": "npx -y skill-loader-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/goldzulu/skill-loader-mcp-server\n# See source for mcpServers config block"
 }

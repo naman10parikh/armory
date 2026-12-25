@@ -3,5 +3,5 @@
   "description": "Tools for searching and analyzing clinical trial data and outcomes.",
   "source_repo": "csoai-org/clinical-trials-ai-mcp",
   "source_url": "https://github.com/csoai-org/clinical-trials-ai-mcp",
-  "install": "npx -y clinical-trials-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/clinical-trials-ai-mcp\n# See source for mcpServers config block"
 }

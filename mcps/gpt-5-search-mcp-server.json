@@ -3,5 +3,5 @@
   "description": "Provides access to OpenAI's GPT-5 model with web search and advanced reasoning capabilities, enabling AI-powered search and analysis through MCP tools.",
   "source_repo": "hz1ulqu01gmnZH4/gpt5-search-mcp",
   "source_url": "https://github.com/hz1ulqu01gmnZH4/gpt5-search-mcp",
-  "install": "npx -y gpt5-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/hz1ulqu01gmnZH4/gpt5-search-mcp\n# See source for mcpServers config block"
 }

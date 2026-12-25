@@ -3,5 +3,5 @@
   "description": "Integrates Dify capabilities, enabling text generation and other AI services.",
   "source_repo": "ai-fe/dify-mcp-server",
   "source_url": "https://github.com/ai-fe/dify-mcp-server",
-  "install": "npx -y dify-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ai-fe/dify-mcp-server\n# See source for mcpServers config block"
 }

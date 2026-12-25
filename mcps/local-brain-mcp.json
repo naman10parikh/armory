@@ -3,5 +3,5 @@
   "description": "A local MCP server for AI assistants to store and retrieve personal memories on disk, with optional semantic search using embeddings.",
   "source_repo": "ejsinfuego/memory-mcp",
   "source_url": "https://github.com/ejsinfuego/memory-mcp",
-  "install": "npx -y memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/ejsinfuego/memory-mcp\n# See source for mcpServers config block"
 }

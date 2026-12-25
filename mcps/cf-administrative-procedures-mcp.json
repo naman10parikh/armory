@@ -3,5 +3,5 @@
   "description": "Remote MCP server for searching and aggregating Japan's administrative procedures survey data, powered by Cloudflare Workers and D1.",
   "source_repo": "ochanuco/cf-administrative-procedures-mcp",
   "source_url": "https://github.com/ochanuco/cf-administrative-procedures-mcp",
-  "install": "npx -y cf-administrative-procedures-mcp"
+  "install": "# git clone --depth 1 https://github.com/ochanuco/cf-administrative-procedures-mcp\n# See source for mcpServers config block"
 }

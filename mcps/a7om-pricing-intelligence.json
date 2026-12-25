@@ -3,5 +3,5 @@
   "description": "Global price benchmarking for AI inference across vendors, SKUs, and price indexes.",
   "source_repo": "a7om-ai/atom-mcp-server",
   "source_url": "https://github.com/a7om-ai/atom-mcp-server",
-  "install": "npx -y atom-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/a7om-ai/atom-mcp-server\n# See source for mcpServers config block"
 }

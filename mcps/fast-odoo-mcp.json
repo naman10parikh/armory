@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI assistants to interact with Odoo ERP systems, allowing natural language access to business data, CRUD operations, and instance management without requiring Odoo module installation.",
   "source_repo": "hjdhnx/fast-odoo-mcp",
   "source_url": "https://github.com/hjdhnx/fast-odoo-mcp",
-  "install": "npx -y fast-odoo-mcp"
+  "install": "# git clone --depth 1 https://github.com/hjdhnx/fast-odoo-mcp\n# See source for mcpServers config block"
 }

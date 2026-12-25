@@ -3,5 +3,5 @@
   "description": "Propstack CRM integration for contacts, properties, deals, and viewings.",
   "source_repo": "ashev87/propstack-mcp",
   "source_url": "https://github.com/ashev87/propstack-mcp",
-  "install": "npx -y propstack-mcp"
+  "install": "# git clone --depth 1 https://github.com/ashev87/propstack-mcp\n# See source for mcpServers config block"
 }

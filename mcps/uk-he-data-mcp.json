@@ -3,5 +3,5 @@
   "description": "MCP server to query UK higher-education open data including National Student Survey results, student outcomes, and graduate earnings. Data is downloaded locally from official sources and compared against benchmarks.",
   "source_repo": "wilgreeves-cmd/uk-he-data-mcp",
   "source_url": "https://github.com/wilgreeves-cmd/uk-he-data-mcp",
-  "install": "npx -y uk-he-data-mcp"
+  "install": "# git clone --depth 1 https://github.com/wilgreeves-cmd/uk-he-data-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Exposes SAP AI Core APIs as MCP tools, enabling AI assistants to manage AI Core lifecycle and administration through natural language.",
   "source_repo": "lemaiwo/ai-core-mcp-server",
   "source_url": "https://github.com/lemaiwo/ai-core-mcp-server",
-  "install": "npx -y ai-core-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/lemaiwo/ai-core-mcp-server\n# See source for mcpServers config block"
 }

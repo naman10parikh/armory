@@ -3,5 +3,5 @@
   "description": "VS Code extension exposing running language server features as MCP tools for definition lookup, references, diagnostics, and completions.",
   "source_repo": "theallenchou/lsp-mcp",
   "source_url": "https://github.com/theallenchou/lsp-mcp",
-  "install": "npx -y lsp-mcp"
+  "install": "# git clone --depth 1 https://github.com/theallenchou/lsp-mcp\n# See source for mcpServers config block"
 }

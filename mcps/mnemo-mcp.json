@@ -3,5 +3,5 @@
   "description": "Portable cognitive memory for AI agents with semantic search, decay, and deduplication.",
   "source_repo": "Skye-flyhigh/mnemo-mcp",
   "source_url": "https://github.com/Skye-flyhigh/mnemo-mcp",
-  "install": "npx -y mnemo-mcp"
+  "install": "# git clone --depth 1 https://github.com/Skye-flyhigh/mnemo-mcp\n# See source for mcpServers config block"
 }

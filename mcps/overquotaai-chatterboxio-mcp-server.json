@@ -3,5 +3,5 @@
   "description": "MCP server implementation for ChatterBox.io, enabling AI agents to send bots to online meetings (Zoom, Google Meet) and obtain transcripts and recordings.",
   "source_repo": "OverQuotaAI/chatterboxio-mcp-server",
   "source_url": "https://github.com/OverQuotaAI/chatterboxio-mcp-server",
-  "install": "npx -y chatterboxio-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/OverQuotaAI/chatterboxio-mcp-server\n# See source for mcpServers config block"
 }

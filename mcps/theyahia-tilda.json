@@ -3,5 +3,5 @@
   "description": "Integrates with Tilda website builder API for project, page, and content management.",
   "source_repo": "theyahia/tilda-mcp",
   "source_url": "https://github.com/theyahia/tilda-mcp",
-  "install": "npx -y tilda-mcp"
+  "install": "# git clone --depth 1 https://github.com/theyahia/tilda-mcp\n# See source for mcpServers config block"
 }

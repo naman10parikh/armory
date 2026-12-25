@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "madhurprash/aws-mcp-infra-helper",
   "source_url": "https://mcp.so/server/aws-mcp-infra-helper/madhurprash",
-  "install": "# git clone --depth 1 https://mcp.so/server/aws-mcp-infra-helper/madhurprash\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/madhurprash/aws-mcp-infra-helper\n# See source for mcpServers config block"
 }

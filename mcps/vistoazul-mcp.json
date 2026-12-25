@@ -3,5 +3,5 @@
   "description": "MCP server that enables AI agents to operate WhatsApp via Visto Azul API: send text, media, PIX charges, manage campaigns and contacts, and configure webhooks using natural language.",
   "source_repo": "useideia/vistoazul-mcp",
   "source_url": "https://github.com/useideia/vistoazul-mcp",
-  "install": "npx -y vistoazul-mcp"
+  "install": "# git clone --depth 1 https://github.com/useideia/vistoazul-mcp\n# See source for mcpServers config block"
 }

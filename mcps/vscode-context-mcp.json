@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that provides VSCode context and filesystem operations for AI assistants.",
   "source_repo": "vilasone455/vscode-context-mcp",
   "source_url": "https://github.com/vilasone455/vscode-context-mcp",
-  "install": "npx -y vscode-context-mcp"
+  "install": "# git clone --depth 1 https://github.com/vilasone455/vscode-context-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Send bulk SMS messages and manage campaigns directly from AI agents.",
   "source_repo": "git-acet/smsenmasse-mcp",
   "source_url": "https://github.com/git-acet/smsenmasse-mcp",
-  "install": "npx -y smsenmasse-mcp"
+  "install": "# git clone --depth 1 https://github.com/git-acet/smsenmasse-mcp\n# See source for mcpServers config block"
 }

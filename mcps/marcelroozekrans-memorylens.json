@@ -3,5 +3,5 @@
   "description": ".NET memory profiling with JetBrains dotMemory integration for AI-assisted analysis.",
   "source_repo": "marcelroozekrans/memorylens-mcp",
   "source_url": "https://github.com/marcelroozekrans/memorylens-mcp",
-  "install": "npx -y memorylens-mcp"
+  "install": "# git clone --depth 1 https://github.com/marcelroozekrans/memorylens-mcp\n# See source for mcpServers config block"
 }

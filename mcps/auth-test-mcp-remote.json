@@ -3,5 +3,5 @@
   "description": "Remote MCP server for verifying API key authentication header propagation and debugging inbound HTTP headers.",
   "source_repo": "S-Shreyas-10/Remote-MCP-Server",
   "source_url": "https://github.com/S-Shreyas-10/Remote-MCP-Server",
-  "install": "npx -y Remote-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/S-Shreyas-10/Remote-MCP-Server\n# See source for mcpServers config block"
 }

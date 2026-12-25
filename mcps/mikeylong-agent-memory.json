@@ -3,5 +3,5 @@
   "description": "Local-first cross-agent memory layer using SQLite with optional Ollama semantic embeddings for shared durable memory across Codex and Claude Code sessions.",
   "source_repo": "mikeylong/agent-memory-mcp",
   "source_url": "https://github.com/mikeylong/agent-memory-mcp",
-  "install": "npx -y agent-memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/mikeylong/agent-memory-mcp\n# See source for mcpServers config block"
 }

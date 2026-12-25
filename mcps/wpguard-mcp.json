@@ -3,5 +3,5 @@
   "description": "An MCP server that enables safe reconnaissance, mutation, and verification of WordPress sites through guarded, typed verbs with dry-run previews and change-packet audit records.",
   "source_repo": "cgallic/wpguard-mcp",
   "source_url": "https://github.com/cgallic/wpguard-mcp",
-  "install": "npx -y wpguard-mcp"
+  "install": "# git clone --depth 1 https://github.com/cgallic/wpguard-mcp\n# See source for mcpServers config block"
 }

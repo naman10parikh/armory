@@ -3,5 +3,5 @@
   "description": "A dated log of SaaS price changes across 494 tools: old price, new price and verification date for every move, plus category-level pulse and the biggest recorded increases.",
   "source_repo": "comparedge/price-watch-mcp",
   "source_url": "https://github.com/comparedge/price-watch-mcp",
-  "install": "npx -y price-watch-mcp"
+  "install": "# git clone --depth 1 https://github.com/comparedge/price-watch-mcp\n# See source for mcpServers config block"
 }

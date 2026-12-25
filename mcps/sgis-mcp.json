@@ -3,5 +3,5 @@
   "description": "Enables users to query Korean demographic statistics (population, households, housing) and view them as choropleth maps via MCP tools.",
   "source_repo": "nds12345-ko/sgis-mcp",
   "source_url": "https://github.com/nds12345-ko/sgis-mcp",
-  "install": "npx -y sgis-mcp"
+  "install": "# git clone --depth 1 https://github.com/nds12345-ko/sgis-mcp\n# See source for mcpServers config block"
 }

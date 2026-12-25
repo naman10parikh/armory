@@ -3,5 +3,5 @@
   "description": "Integrates with note.com Japanese blogging platform for creating, editing, and retrieving posts",
   "source_repo": "github30/note-mcp-server",
   "source_url": "https://github.com/github30/note-mcp-server",
-  "install": "npx -y note-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/github30/note-mcp-server\n# See source for mcpServers config block"
 }

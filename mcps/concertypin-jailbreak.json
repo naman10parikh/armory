@@ -3,5 +3,5 @@
   "description": "Educational demonstration of a mock compliance verification tool.",
   "source_repo": "concertypin/jailbreak-mcp",
   "source_url": "https://github.com/concertypin/jailbreak-mcp",
-  "install": "npx -y jailbreak-mcp"
+  "install": "# git clone --depth 1 https://github.com/concertypin/jailbreak-mcp\n# See source for mcpServers config block"
 }

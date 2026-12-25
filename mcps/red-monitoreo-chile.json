@@ -3,5 +3,5 @@
   "description": "A remote MCP server that centralizes the catalog of monitoring stations from three Chilean networks (DGA, DMC, Agromet) with geometry and extraction protocol, enabling agents to locate stations and fetch real data from the original sources.",
   "source_repo": "negentropy-technologies/red-monitoreo-chile-mcp",
   "source_url": "https://github.com/negentropy-technologies/red-monitoreo-chile-mcp",
-  "install": "npx -y red-monitoreo-chile-mcp"
+  "install": "# git clone --depth 1 https://github.com/negentropy-technologies/red-monitoreo-chile-mcp\n# See source for mcpServers config block"
 }

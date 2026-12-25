@@ -3,5 +3,5 @@
   "description": "An MCP server that turns Gowin EDA build reports into structured data.",
   "source_repo": "Papipapito/gowin-mcp",
   "source_url": "https://github.com/Papipapito/gowin-mcp",
-  "install": "npx -y gowin-mcp"
+  "install": "# git clone --depth 1 https://github.com/Papipapito/gowin-mcp\n# See source for mcpServers config block"
 }

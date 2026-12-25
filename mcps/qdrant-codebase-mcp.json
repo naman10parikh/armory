@@ -3,5 +3,5 @@
   "description": "Indexes codebases into Qdrant for semantic search, enabling AI assistants to find relevant code by meaning without re-exploring the repo.",
   "source_repo": "theepicsaxguy/qdrant-codebase-mcp",
   "source_url": "https://github.com/theepicsaxguy/qdrant-codebase-mcp",
-  "install": "npx -y qdrant-codebase-mcp"
+  "install": "# git clone --depth 1 https://github.com/theepicsaxguy/qdrant-codebase-mcp\n# See source for mcpServers config block"
 }

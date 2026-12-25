@@ -3,5 +3,5 @@
   "description": "Retrieves weather data from the National Weather Service API for US locations",
   "source_repo": "frsfahd/py-weather-mcp-server",
   "source_url": "https://github.com/frsfahd/py-weather-mcp-server",
-  "install": "npx -y py-weather-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/frsfahd/py-weather-mcp-server\n# See source for mcpServers config block"
 }

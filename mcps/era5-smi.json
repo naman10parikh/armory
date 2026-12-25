@@ -3,5 +3,5 @@
   "description": "Calculates soil moisture index (SMI) from ERA5-Land data, providing MCP tools to fetch and extract point time series.",
   "source_repo": "leandroavl/SMI_mcp",
   "source_url": "https://github.com/leandroavl/SMI_mcp",
-  "install": "npx -y SMI_mcp"
+  "install": "# git clone --depth 1 https://github.com/leandroavl/SMI_mcp\n# See source for mcpServers config block"
 }

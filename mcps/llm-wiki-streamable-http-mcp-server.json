@@ -3,5 +3,5 @@
   "description": "Exposes LLM Wiki desktop capabilities via Streamable HTTP transport for MCP clients, enabling project listing, file reading, search, and knowledge graph queries through a secure API.",
   "source_repo": "shinerio/llm-wiki-streamable-http-mcp",
   "source_url": "https://github.com/shinerio/llm-wiki-streamable-http-mcp",
-  "install": "npx -y llm-wiki-streamable-http-mcp"
+  "install": "# git clone --depth 1 https://github.com/shinerio/llm-wiki-streamable-http-mcp\n# See source for mcpServers config block"
 }

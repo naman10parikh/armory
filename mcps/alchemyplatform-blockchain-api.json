@@ -3,5 +3,5 @@
   "description": "Integrates with Alchemy's blockchain APIs to enable querying token prices, NFT ownership, transaction history, and token balances across multiple blockchain networks without writing code.",
   "source_repo": "alchemyplatform/alchemy-mcp-server",
   "source_url": "https://github.com/alchemyplatform/alchemy-mcp-server",
-  "install": "npx -y alchemy-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/alchemyplatform/alchemy-mcp-server\n# See source for mcpServers config block"
 }

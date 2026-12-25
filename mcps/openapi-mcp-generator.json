@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "harsha-iiiv/openapi-mcp-generator",
   "source_url": "https://mcp.so/server/openapi-mcp-generator/harsha-iiiv",
-  "install": "# git clone --depth 1 https://mcp.so/server/openapi-mcp-generator/harsha-iiiv\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/harsha-iiiv/openapi-mcp-generator\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides job search, local resume parsing, and resume-to-job matching via official APIs and local file processing.",
   "source_repo": "rohith-jpg/joblens-mcp",
   "source_url": "https://github.com/rohith-jpg/joblens-mcp",
-  "install": "npx -y joblens-mcp"
+  "install": "# git clone --depth 1 https://github.com/rohith-jpg/joblens-mcp\n# See source for mcpServers config block"
 }

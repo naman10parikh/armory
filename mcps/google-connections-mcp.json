@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with access to Google Workspace APIs including Sheets, Calendar, Gmail, Tasks, Drive, and Docs. Enables full CRUD operations and management of Google services through natural language.",
   "source_repo": "michaelzrork/google-connections-mcp",
   "source_url": "https://github.com/michaelzrork/google-connections-mcp",
-  "install": "npx -y google-connections-mcp"
+  "install": "# git clone --depth 1 https://github.com/michaelzrork/google-connections-mcp\n# See source for mcpServers config block"
 }

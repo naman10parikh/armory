@@ -3,5 +3,5 @@
   "description": "AI-powered ENS intelligence for autonomous agents, enabling search, valuation, trading, and management of ENS domains via the Model Context Protocol.",
   "source_repo": "eggybug42069/namewhisper-mcp",
   "source_url": "https://github.com/eggybug42069/namewhisper-mcp",
-  "install": "npx -y namewhisper-mcp"
+  "install": "# git clone --depth 1 https://github.com/eggybug42069/namewhisper-mcp\n# See source for mcpServers config block"
 }

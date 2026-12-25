@@ -3,5 +3,5 @@
   "description": "MCP server to search Mercari Japan listings with query, price range, and exclude keywords.",
   "source_repo": "msr2903/mercari-jp-mcp",
   "source_url": "https://github.com/msr2903/mercari-jp-mcp",
-  "install": "npx -y mercari-jp-mcp"
+  "install": "# git clone --depth 1 https://github.com/msr2903/mercari-jp-mcp\n# See source for mcpServers config block"
 }

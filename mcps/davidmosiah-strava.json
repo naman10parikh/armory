@@ -3,5 +3,5 @@
   "description": "Privacy-first MCP server for Strava activities, streams, routes and training.",
   "source_repo": "davidmosiah/strava-mcp",
   "source_url": "https://github.com/davidmosiah/strava-mcp",
-  "install": "npx -y strava-mcp"
+  "install": "# git clone --depth 1 https://github.com/davidmosiah/strava-mcp\n# See source for mcpServers config block"
 }

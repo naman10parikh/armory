@@ -3,5 +3,5 @@
   "description": "Enables interaction with SuperScalar Bitcoin Lightning channel factories, providing protocol overviews, savings estimations, and deep dives into components like invalidation trees and MuSig2.",
   "source_repo": "8144225309/superscalar-mcp",
   "source_url": "https://github.com/8144225309/superscalar-mcp",
-  "install": "npx -y superscalar-mcp"
+  "install": "# git clone --depth 1 https://github.com/8144225309/superscalar-mcp\n# See source for mcpServers config block"
 }

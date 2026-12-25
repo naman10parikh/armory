@@ -3,5 +3,5 @@
   "description": "Advisory MCP server for intelligent LLM model recommendations in Cursor. Provides tools for task analysis, repository analysis, and model selection guidance.",
   "source_repo": "MrSolution07/ModelRouter_MCP",
   "source_url": "https://github.com/MrSolution07/ModelRouter_MCP",
-  "install": "npx -y ModelRouter_MCP"
+  "install": "# git clone --depth 1 https://github.com/MrSolution07/ModelRouter_MCP\n# See source for mcpServers config block"
 }

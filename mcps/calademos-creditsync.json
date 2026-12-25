@@ -3,5 +3,5 @@
   "description": "MCP server for CreditSync credit card benefit tracking with 34 tools for managing accounts, transactions, and rewards.",
   "source_repo": "calademos/creditsync-mcp",
   "source_url": "https://github.com/calademos/creditsync-mcp",
-  "install": "npx -y creditsync-mcp"
+  "install": "# git clone --depth 1 https://github.com/calademos/creditsync-mcp\n# See source for mcpServers config block"
 }

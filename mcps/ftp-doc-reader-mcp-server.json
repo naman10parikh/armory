@@ -3,5 +3,5 @@
   "description": "Enables searching Word documents on remote FTP/FTPS servers by keyword, returning matching files with context snippets.",
   "source_repo": "hackerpl/doc-mcp-server",
   "source_url": "https://github.com/hackerpl/doc-mcp-server",
-  "install": "npx -y doc-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/hackerpl/doc-mcp-server\n# See source for mcpServers config block"
 }

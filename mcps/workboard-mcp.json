@@ -3,5 +3,5 @@
   "description": "Enables interaction with Workboard through MCP tools, with OAuth authentication, token management, and support for all 63 documented Workboard API operations.",
   "source_repo": "felixipraxis/workboard-mcp",
   "source_url": "https://github.com/felixipraxis/workboard-mcp",
-  "install": "npx -y workboard-mcp"
+  "install": "# git clone --depth 1 https://github.com/felixipraxis/workboard-mcp\n# See source for mcpServers config block"
 }

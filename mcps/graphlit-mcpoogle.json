@@ -3,5 +3,5 @@
   "description": "Search engine for discovering and exploring MCP servers, tools, and resources through Graphlit's knowledge API platform.",
   "source_repo": "",
   "source_url": "https://www.mcpoogle.com/",
-  "install": "# git clone --depth 1 https://www.mcpoogle.com/\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://www.mcpoogle.com/"
 }

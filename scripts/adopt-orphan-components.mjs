@@ -61,6 +61,7 @@ for (const c of orphans) {
   const fm = [
     "---",
     `name: ${c.name}`,
+    ...(c.title ? [`title: ${yamlStr(c.title)}`] : []),
     `type: ${cat}`,
     "description: >",
     `  ${yamlStr(c.description) || `${c.name} — verified by measurement.`}`,
@@ -72,6 +73,8 @@ for (const c of orphans) {
     `stars: ${typeof c.stars === "number" ? c.stars : "null"}`,
     `eval_score: ${typeof c.eval_score === "number" ? c.eval_score : "null"}`,
     `mentions: ${typeof c.mentions === "number" ? c.mentions : "null"}`,
+    ...(typeof c.forks === "number" ? [`forks: ${c.forks}`] : []),
+    ...(c.pushed_at ? [`pushed_at: ${JSON.stringify(c.pushed_at)}`] : []),
     `verified_at: ${yamlStr(c.verified_at)}`,
     `related: ${list(c.related)}`,
     `tags: ${list(c.tags)}`,

@@ -3,5 +3,5 @@
   "description": "Provides a bridge to the Ordnance Survey National Geographic Database, enabling queries of UK geographic data for applications like urban planning, transportation analysis, and location-based services.",
   "source_repo": "chriscarlon/os-mcp",
   "source_url": "https://github.com/chriscarlon/os-mcp",
-  "install": "npx -y os-mcp"
+  "install": "# git clone --depth 1 https://github.com/chriscarlon/os-mcp\n# See source for mcpServers config block"
 }

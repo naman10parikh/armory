@@ -3,5 +3,5 @@
   "description": "Provides AI coding agents with real-time visibility into local development runtime state, enabling them to tail application logs, inspect ports, monitor process metrics, and diagnose network errors.",
   "source_repo": "becketthayes/runtime-mcp-server",
   "source_url": "https://github.com/becketthayes/runtime-mcp-server",
-  "install": "npx -y runtime-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/becketthayes/runtime-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for searching and retrieving stock images from Unsplash, Pexels, and Pixabay, with support for concurrent searches, normalized metadata, and image downloads.",
   "source_repo": "Serbyte-Development/image-search-mcp",
   "source_url": "https://github.com/Serbyte-Development/image-search-mcp",
-  "install": "npx -y image-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/Serbyte-Development/image-search-mcp\n# See source for mcpServers config block"
 }

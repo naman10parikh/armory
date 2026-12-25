@@ -3,5 +3,5 @@
   "description": "OpenAPI-to-MCP example server generated with MCPForge. Demonstrates how REST APIs can be converted into production-ready MCP servers for Claude, Cursor, Windsurf, and other MCP clients.",
   "source_repo": "MCPForgeHQ/swagger-petstore-mcp",
   "source_url": "https://github.com/MCPForgeHQ/swagger-petstore-mcp",
-  "install": "npx -y swagger-petstore-mcp"
+  "install": "# git clone --depth 1 https://github.com/MCPForgeHQ/swagger-petstore-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for media stack management — movies/TV, audiobooks/ebooks, and music. Integrates with Jellyseerr, Radarr, Sonarr, Jellyfin, Prowlarr, qBittorrent, Audiobookshelf, and Navidrome.",
   "source_repo": "MikeSviblov/media-mcp",
   "source_url": "https://github.com/MikeSviblov/media-mcp",
-  "install": "npx -y media-mcp"
+  "install": "# git clone --depth 1 https://github.com/MikeSviblov/media-mcp\n# See source for mcpServers config block"
 }

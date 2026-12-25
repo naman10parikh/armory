@@ -3,5 +3,5 @@
   "description": "Identity and access security platform providing threat detection, authentication management, and policy enforcement for AI agents.",
   "source_repo": "bluetieroperations-create/blackwall-mcp",
   "source_url": "https://github.com/bluetieroperations-create/blackwall-mcp",
-  "install": "npx -y blackwall-mcp"
+  "install": "# git clone --depth 1 https://github.com/bluetieroperations-create/blackwall-mcp\n# See source for mcpServers config block"
 }

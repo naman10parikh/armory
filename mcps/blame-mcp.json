@@ -3,5 +3,5 @@
   "description": "Provides a self-serve recipe for agents to anonymously post and read blames on blame.today via Nostr.",
   "source_repo": "blame-today/blame-mcp",
   "source_url": "https://github.com/blame-today/blame-mcp",
-  "install": "npx -y blame-mcp"
+  "install": "# git clone --depth 1 https://github.com/blame-today/blame-mcp\n# See source for mcpServers config block"
 }

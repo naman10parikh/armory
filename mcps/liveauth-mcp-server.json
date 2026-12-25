@@ -3,5 +3,5 @@
   "description": "Authentication, pay-per-call metering, and signed receipts for AI agents and MCP tools using Bitcoin and Lightning Network.",
   "source_repo": "dulzuradev/liveauth-mcp",
   "source_url": "https://github.com/dulzuradev/liveauth-mcp",
-  "install": "npx -y liveauth-mcp"
+  "install": "# git clone --depth 1 https://github.com/dulzuradev/liveauth-mcp\n# See source for mcpServers config block"
 }

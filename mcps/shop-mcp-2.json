@@ -3,5 +3,5 @@
   "description": "Enables AI agents to safely explore and query a SQLite database in read-only mode, allowing them to inspect schema and run analytical SQL queries without risking data modification.",
   "source_repo": "stalexsm/shop-mcp",
   "source_url": "https://github.com/stalexsm/shop-mcp",
-  "install": "npx -y shop-mcp"
+  "install": "# git clone --depth 1 https://github.com/stalexsm/shop-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables searching PartsGeek for parts, retrieving product details, and obtaining cart estimates for price comparison, without placing orders or requiring a PartsGeek account.",
   "source_repo": "cozadizzle/partsgeek-mcp-server",
   "source_url": "https://github.com/cozadizzle/partsgeek-mcp-server",
-  "install": "npx -y partsgeek-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cozadizzle/partsgeek-mcp-server\n# See source for mcpServers config block"
 }

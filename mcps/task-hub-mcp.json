@@ -3,5 +3,5 @@
   "description": "A cross-AI-agent local task context sharing MCP server that allows clients like Codex, Claude Code, Hermes, and VS Code to read and write the same task state, enabling task tracking and context distillation.",
   "source_repo": "zjuphD/task-hub-mcp",
   "source_url": "https://github.com/zjuphD/task-hub-mcp",
-  "install": "npx -y task-hub-mcp"
+  "install": "# git clone --depth 1 https://github.com/zjuphD/task-hub-mcp\n# See source for mcpServers config block"
 }

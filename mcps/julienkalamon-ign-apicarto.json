@@ -3,5 +3,5 @@
   "description": "Access French geographic data including cadastral parcels, postal codes, agricultural land use, protected natural areas, urban planning documents, wine appellations, and administrative boundaries.",
   "source_repo": "julienkalamon/ign-apicarto-mcp-server",
   "source_url": "https://github.com/julienkalamon/ign-apicarto-mcp-server",
-  "install": "npx -y ign-apicarto-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/julienkalamon/ign-apicarto-mcp-server\n# See source for mcpServers config block"
 }

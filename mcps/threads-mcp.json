@@ -3,5 +3,5 @@
   "description": "MCP server for the Threads API, enabling profile management, content reading, publishing, replies, and discovery through 26 tools.",
   "source_repo": "griffinwork40/threads-mcp",
   "source_url": "https://github.com/griffinwork40/threads-mcp",
-  "install": "npx -y threads-mcp"
+  "install": "# git clone --depth 1 https://github.com/griffinwork40/threads-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP-native journaling server that prompts one question per day and captures your responses verbatim, with no AI rewriting or analysis. It integrates with Claude Desktop, Cline, or cron scripts, storing everything as markdown in your vault.",
   "source_repo": "stuartmhannon/grainjournal-mcp-server",
   "source_url": "https://github.com/stuartmhannon/grainjournal-mcp-server",
-  "install": "npx -y grainjournal-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/stuartmhannon/grainjournal-mcp-server\n# See source for mcpServers config block"
 }

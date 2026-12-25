@@ -8,8 +8,7 @@ read how to set it up.
 
 | Tool | What it does |
 |---|---|
-| `search_components` | Find components by name, description and tags |
-| `search_catalog` | The same search, returned as ranked JSON with each hit's score and strongest signal |
+| `search_components` | Find components by name, description and tags, each with its score and strongest signal |
 | `rank_components` | The top of one shelf or domain, ordered by the 0 to 100 score |
 | `get_component` | One component in full: source, license, how to install it, related components |
 | `submit_component` | Propose a new component; it lands in `incoming/` for review |

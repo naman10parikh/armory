@@ -3,5 +3,5 @@
   "description": "Enables Claude to query other LLMs like ChatGPT, Perplexity, and Gemini for verification and comparison, eliminating manual copy-pasting.",
   "source_repo": "keyhoffman/llm-handoff-from-claude-mcp",
   "source_url": "https://github.com/keyhoffman/llm-handoff-from-claude-mcp",
-  "install": "npx -y llm-handoff-from-claude-mcp"
+  "install": "# git clone --depth 1 https://github.com/keyhoffman/llm-handoff-from-claude-mcp\n# See source for mcpServers config block"
 }

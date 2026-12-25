@@ -3,5 +3,5 @@
   "description": "Persistent knowledge graph storage through Azure Functions and Table Storage with workspace isolation, entity management, and temporal event tracking",
   "source_repo": "mwg-logan/central-memory-mcp",
   "source_url": "https://github.com/mwg-logan/central-memory-mcp",
-  "install": "npx -y central-memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/mwg-logan/central-memory-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Web search via Synthetic API with page text extraction and truncation.",
   "source_repo": "baanish/synthetic-search-mcp",
   "source_url": "https://github.com/baanish/synthetic-search-mcp",
-  "install": "npx -y synthetic-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/baanish/synthetic-search-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that provides browser automation capabilities, specifically for capturing console output from web pages.",
   "source_repo": "stagas/browser-mcp-server",
   "source_url": "https://github.com/stagas/browser-mcp-server",
-  "install": "npx -y browser-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/stagas/browser-mcp-server\n# See source for mcpServers config block"
 }

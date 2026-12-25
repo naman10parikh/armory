@@ -3,5 +3,5 @@
   "description": "MCP server for BlueDart (DHL eCommerce India) shipping API enabling waybill creation, tracking, pickup scheduling, and transit time lookup via MCP tools.",
   "source_repo": "nidhiyashwanth/bluedart-mcp-server",
   "source_url": "https://github.com/nidhiyashwanth/bluedart-mcp-server",
-  "install": "npx -y bluedart-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nidhiyashwanth/bluedart-mcp-server\n# See source for mcpServers config block"
 }

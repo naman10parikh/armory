@@ -3,5 +3,5 @@
   "description": "Workflow orchestration platform for AI agents with scope-based permissions, real-time SSE streaming, and append-only audit logging.",
   "source_repo": "kaq6822/taskflow-mcp-server",
   "source_url": "https://github.com/kaq6822/taskflow-mcp-server",
-  "install": "npx -y taskflow-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kaq6822/taskflow-mcp-server\n# See source for mcpServers config block"
 }

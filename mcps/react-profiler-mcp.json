@@ -3,5 +3,5 @@
   "description": "Streams live React profiler data to AI agents, enabling them to analyze performance and suggest specific, actionable fixes for slow components.",
   "source_repo": "UmarHassanKhan929/react-profiler-mcp",
   "source_url": "https://github.com/UmarHassanKhan929/react-profiler-mcp",
-  "install": "npx -y react-profiler-mcp"
+  "install": "# git clone --depth 1 https://github.com/UmarHassanKhan929/react-profiler-mcp\n# See source for mcpServers config block"
 }

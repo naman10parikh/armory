@@ -3,5 +3,5 @@
   "description": "Integrates web browsing capabilities for realtime data retrieval, content extraction, and task automation using popular Python libraries.",
   "source_repo": "blazickjp/web-browser-mcp-server",
   "source_url": "https://github.com/blazickjp/web-browser-mcp-server",
-  "install": "npx -y web-browser-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/blazickjp/web-browser-mcp-server\n# See source for mcpServers config block"
 }

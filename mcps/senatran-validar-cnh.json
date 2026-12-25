@@ -3,5 +3,5 @@
   "description": "MCP server to validate Brazilian driver's licenses (CNH) via official SENATRAN source. Provides read-only, pay-per-query access to verify CNH status.",
   "source_repo": "mcp-dir/senatran_validar_cnh-mcp",
   "source_url": "https://github.com/mcp-dir/senatran_validar_cnh-mcp",
-  "install": "npx -y senatran_validar_cnh-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/senatran_validar_cnh-mcp\n# See source for mcpServers config block"
 }

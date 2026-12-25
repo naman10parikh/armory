@@ -3,5 +3,5 @@
   "description": "Enables Claude and other AI agents to query real-time construction management data from GOC, including employee info, attendance, orders, and projects, using natural language.",
   "source_repo": "Lalopa/goc_mcp",
   "source_url": "https://github.com/Lalopa/goc_mcp",
-  "install": "npx -y goc_mcp"
+  "install": "# git clone --depth 1 https://github.com/Lalopa/goc_mcp\n# See source for mcpServers config block"
 }

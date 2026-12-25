@@ -3,5 +3,5 @@
   "description": "Integrates with Luma AI's API to enable AI-driven video generation based on textual descriptions or parameters.",
   "source_repo": "sunwood-ai-labs/luma-mcp-server",
   "source_url": "https://github.com/sunwood-ai-labs/luma-mcp-server",
-  "install": "npx -y luma-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sunwood-ai-labs/luma-mcp-server\n# See source for mcpServers config block"
 }

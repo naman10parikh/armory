@@ -3,5 +3,5 @@
   "description": "MCP server for the Canton of Bern tax portal TaxMe/BE-Login that reads account statements and tax returns via Playwright browser automation.",
   "source_repo": "sapn95/taxme-mcp",
   "source_url": "https://github.com/sapn95/taxme-mcp",
-  "install": "npx -y taxme-mcp"
+  "install": "# git clone --depth 1 https://github.com/sapn95/taxme-mcp\n# See source for mcpServers config block"
 }

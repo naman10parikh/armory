@@ -3,5 +3,5 @@
   "description": "Integrates with Civitai's model marketplace for searching, browsing, and downloading AI models with prompt retrieval and ComfyUI directory support.",
   "source_repo": "yi-luo-hua/civitai-mcp-server",
   "source_url": "https://github.com/yi-luo-hua/civitai-mcp-server",
-  "install": "npx -y civitai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yi-luo-hua/civitai-mcp-server\n# See source for mcpServers config block"
 }

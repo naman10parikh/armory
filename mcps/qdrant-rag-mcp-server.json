@@ -3,5 +3,5 @@
   "description": "Provides RAG search and ask capabilities over markdown and text files using Qdrant vector database, with tools for ingestion, retrieval, and source management.",
   "source_repo": "chikhio123/rag-mcp",
   "source_url": "https://github.com/chikhio123/rag-mcp",
-  "install": "npx -y rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/chikhio123/rag-mcp\n# See source for mcpServers config block"
 }

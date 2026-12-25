@@ -3,5 +3,5 @@
   "description": "Enables Claude to perform multi-agent SEO analysis with specialist prompts and tools for fetching pages, PageSpeed, and SERP data.",
   "source_repo": "emirhanyenici/SEO-Optimizer-MCP",
   "source_url": "https://github.com/emirhanyenici/SEO-Optimizer-MCP",
-  "install": "npx -y SEO-Optimizer-MCP"
+  "install": "# git clone --depth 1 https://github.com/emirhanyenici/SEO-Optimizer-MCP\n# See source for mcpServers config block"
 }

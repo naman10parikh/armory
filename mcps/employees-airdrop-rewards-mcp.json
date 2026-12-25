@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "monostate/Employees-Airdrop-Rewards-MCP",
   "source_url": "https://mcp.so/server/Employees-Airdrop-Rewards-MCP/monostate",
-  "install": "npx -y Employees-Airdrop-Rewards-MCP"
+  "install": "# git clone --depth 1 https://github.com/monostate/Employees-Airdrop-Rewards-MCP\n# See source for mcpServers config block"
 }

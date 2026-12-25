@@ -3,5 +3,5 @@
   "description": "MCP server to query the official SABESP installation list (contas), providing read-only access to account data via a single tool with pay-per-use prepaid credits.",
   "source_repo": "mcp-dir/contas_sabesp_lista_instal-mcp",
   "source_url": "https://github.com/mcp-dir/contas_sabesp_lista_instal-mcp",
-  "install": "npx -y contas_sabesp_lista_instal-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/contas_sabesp_lista_instal-mcp\n# See source for mcpServers config block"
 }

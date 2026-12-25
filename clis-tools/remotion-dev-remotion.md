@@ -3,7 +3,7 @@ name: remotion-dev-remotion
 type: clis-tools
 source_repo: remotion-dev/remotion
 source_url: https://github.com/remotion-dev/remotion
-license: unknown
+license: custom
 ---
 # remotion-dev-remotion
 

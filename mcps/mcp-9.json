@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "6digit-studio/mcp",
   "source_url": "https://mcp.so/server/mcp/6digit-studio",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp/6digit-studio\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/6digit-studio/mcp\n# See source for mcpServers config block"
 }

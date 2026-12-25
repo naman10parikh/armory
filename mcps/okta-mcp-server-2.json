@@ -3,5 +3,5 @@
   "description": "Enables Claude to manage Okta organizations, including users, groups, and applications, via natural language.",
   "source_repo": "YiyangLi/okta-mcp-server",
   "source_url": "https://github.com/YiyangLi/okta-mcp-server",
-  "install": "npx -y okta-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/YiyangLi/okta-mcp-server\n# See source for mcpServers config block"
 }

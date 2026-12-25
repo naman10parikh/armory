@@ -3,5 +3,5 @@
   "description": "Local MCP server that provides current weather, forecast, summary, and weather comparison using Yandex Weather API with caching and validation.",
   "source_repo": "aleks-yustas/yandex-weather-mcp",
   "source_url": "https://github.com/aleks-yustas/yandex-weather-mcp",
-  "install": "npx -y yandex-weather-mcp"
+  "install": "# git clone --depth 1 https://github.com/aleks-yustas/yandex-weather-mcp\n# See source for mcpServers config block"
 }

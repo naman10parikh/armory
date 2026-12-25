@@ -3,5 +3,5 @@
   "description": "Remote MCP server for operating a LocalTry CRM with plain-language instructions, enforcing tenant isolation via OAuth-bound connections. Enables searching and managing customers, companies, contacts, leads, jobs, estimates, invoices, and workspace customizations.",
   "source_repo": "philly88r/localtry-mcp",
   "source_url": "https://github.com/philly88r/localtry-mcp",
-  "install": "npx -y localtry-mcp"
+  "install": "# git clone --depth 1 https://github.com/philly88r/localtry-mcp\n# See source for mcpServers config block"
 }

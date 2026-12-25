@@ -3,5 +3,5 @@
   "description": "Enables AI-assisted clan analysis for Clash of Clans by reading official API data and applying customizable rubrics for war grading, promotion screening, and carry-forward decisions.",
   "source_repo": "justinritchie/clash-of-clans-mcp",
   "source_url": "https://github.com/justinritchie/clash-of-clans-mcp",
-  "install": "npx -y clash-of-clans-mcp"
+  "install": "# git clone --depth 1 https://github.com/justinritchie/clash-of-clans-mcp\n# See source for mcpServers config block"
 }

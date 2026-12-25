@@ -3,5 +3,5 @@
   "description": "EUR settlement for AI agents via x402 protocol. Market data, AI tools, crypto analytics — pay-per-call in USDC on Base. SEPA Instant EUR off-ramp.",
   "source_repo": "timolein74/asterpay-mcp-server",
   "source_url": "https://github.com/timolein74/asterpay-mcp-server",
-  "install": "npx -y asterpay-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/timolein74/asterpay-mcp-server\n# See source for mcpServers config block"
 }

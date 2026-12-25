@@ -3,5 +3,5 @@
   "description": "An MCP server for Actual Budget that enables AI agents to read and manage budget data, including accounts, transactions, categories, payees, and budget envelopes, via a long-lived engine singleton.",
   "source_repo": "NightSquawk/actualbudget-mcp-server",
   "source_url": "https://github.com/NightSquawk/actualbudget-mcp-server",
-  "install": "npx -y actualbudget-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/NightSquawk/actualbudget-mcp-server\n# See source for mcpServers config block"
 }

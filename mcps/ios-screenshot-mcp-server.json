@@ -3,5 +3,5 @@
   "description": "MCP server for capturing iOS device screenshots using Appium, compatible with AI clients like Trae.",
   "source_repo": "xuxueyong1/ios-playwright-mcp",
   "source_url": "https://github.com/xuxueyong1/ios-playwright-mcp",
-  "install": "npx -y ios-playwright-mcp"
+  "install": "# git clone --depth 1 https://github.com/xuxueyong1/ios-playwright-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Mirascope/mcp-community",
   "source_url": "https://mcp.so/server/mcp-community/Mirascope",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-community/Mirascope\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Mirascope/mcp-community\n# See source for mcpServers config block"
 }

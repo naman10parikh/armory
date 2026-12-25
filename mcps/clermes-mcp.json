@@ -3,5 +3,5 @@
   "description": "Exposes a Clermes worker fleet as typed tools over HTTP and stdio, enabling a coordinator to drive the fleet with structured tool calls.",
   "source_repo": "canopy-workshop/clermes-mcp",
   "source_url": "https://github.com/canopy-workshop/clermes-mcp",
-  "install": "npx -y clermes-mcp"
+  "install": "# git clone --depth 1 https://github.com/canopy-workshop/clermes-mcp\n# See source for mcpServers config block"
 }

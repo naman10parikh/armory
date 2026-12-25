@@ -3,5 +3,5 @@
   "description": "Connect AI assistants to Obsidian vaults or any markdown folder for search, backlinks, graph traversal, and knowledge management.",
   "source_repo": "ngmeyer/librarian-mcp",
   "source_url": "https://github.com/ngmeyer/librarian-mcp",
-  "install": "npx -y librarian-mcp"
+  "install": "# git clone --depth 1 https://github.com/ngmeyer/librarian-mcp\n# See source for mcpServers config block"
 }

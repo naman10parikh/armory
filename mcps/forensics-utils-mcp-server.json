@@ -3,5 +3,5 @@
   "description": "Comprehensive forensic analysis MCP server enabling AI agents to analyze files, Chromium and Firefox browser artifacts, with VirusTotal, DIE, Binwalk integrations.",
   "source_repo": "jus1-c/forensics-utils-mcp-server",
   "source_url": "https://github.com/jus1-c/forensics-utils-mcp-server",
-  "install": "npx -y forensics-utils-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jus1-c/forensics-utils-mcp-server\n# See source for mcpServers config block"
 }

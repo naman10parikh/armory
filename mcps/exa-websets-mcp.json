@@ -3,5 +3,5 @@
   "description": "Unified gateway to Exa, Websets, and Deep Search for code search, deep research, and structured citations via any MCP client.",
   "source_repo": "kabirrgrover/exa-websets-mcp",
   "source_url": "https://github.com/kabirrgrover/exa-websets-mcp",
-  "install": "npx -y exa-websets-mcp"
+  "install": "# git clone --depth 1 https://github.com/kabirrgrover/exa-websets-mcp\n# See source for mcpServers config block"
 }

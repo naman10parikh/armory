@@ -3,5 +3,5 @@
   "description": "Exposes Indigo Protocol iAsset prices, CDP analytics, stability pool data, staking positions, governance, and DEX operations on the Cardano blockchain.",
   "source_repo": "indigoprotocol/indigo-mcp",
   "source_url": "https://github.com/indigoprotocol/indigo-mcp",
-  "install": "npx -y indigo-mcp"
+  "install": "# git clone --depth 1 https://github.com/indigoprotocol/indigo-mcp\n# See source for mcpServers config block"
 }

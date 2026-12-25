@@ -3,5 +3,5 @@
   "description": "Connects AI assistants to aNotepad online notes for reading, searching, writing, and organizing notes through natural conversation.",
   "source_repo": "vannet/anotepad-mcp",
   "source_url": "https://github.com/vannet/anotepad-mcp",
-  "install": "npx -y anotepad-mcp"
+  "install": "# git clone --depth 1 https://github.com/vannet/anotepad-mcp\n# See source for mcpServers config block"
 }

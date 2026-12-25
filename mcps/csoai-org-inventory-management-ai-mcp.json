@@ -3,5 +3,5 @@
   "description": "Python MCP server for inventory tracking and management automation.",
   "source_repo": "csoai-org/inventory-management-ai-mcp",
   "source_url": "https://github.com/csoai-org/inventory-management-ai-mcp",
-  "install": "npx -y inventory-management-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/inventory-management-ai-mcp\n# See source for mcpServers config block"
 }

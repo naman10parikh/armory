@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "rioriost/homebrew-age-mcp-server",
   "source_url": "https://mcp.so/server/homebrew-age-mcp-server/rioriost",
-  "install": "npx -y homebrew-age-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rioriost/homebrew-age-mcp-server\n# See source for mcpServers config block"
 }

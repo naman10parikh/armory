@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "RainbollD/mcp_server_get_dollars_news_news",
   "source_url": "https://mcp.so/server/mcp_server_get_dollars_news_news/RainbollD",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp_server_get_dollars_news_news/RainbollD\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/RainbollD/mcp_server_get_dollars_news_news\n# See source for mcpServers config block"
 }

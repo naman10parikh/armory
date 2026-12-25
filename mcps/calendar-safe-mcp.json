@@ -3,5 +3,5 @@
   "description": "Enables MCP clients to interact with Apple Calendar locally on macOS through EventKit, including listing calendars and events, creating events, and updating events with privacy-conscious safeguards.",
   "source_repo": "jasongibby/calendar-safe-mcp",
   "source_url": "https://github.com/jasongibby/calendar-safe-mcp",
-  "install": "npx -y calendar-safe-mcp"
+  "install": "# git clone --depth 1 https://github.com/jasongibby/calendar-safe-mcp\n# See source for mcpServers config block"
 }

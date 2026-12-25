@@ -3,5 +3,5 @@
   "description": "Secures software supply chains by pinning dependencies to immutable versions, resolving GitHub references to commit SHAs and Docker image tags to digests to prevent dependency substitution attacks.",
   "source_repo": "safedep/pinner-mcp",
   "source_url": "https://github.com/safedep/pinner-mcp",
-  "install": "npx -y pinner-mcp"
+  "install": "# git clone --depth 1 https://github.com/safedep/pinner-mcp\n# See source for mcpServers config block"
 }

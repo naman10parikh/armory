@@ -3,5 +3,5 @@
   "description": "An MCP server for U.S. public-records data, enabling AI agents to search business registrations, screen names against government watchlists, and pull federal awards.",
   "source_repo": "whetstone-tools/whetstone-mcp",
   "source_url": "https://github.com/whetstone-tools/whetstone-mcp",
-  "install": "npx -y whetstone-mcp"
+  "install": "# git clone --depth 1 https://github.com/whetstone-tools/whetstone-mcp\n# See source for mcpServers config block"
 }

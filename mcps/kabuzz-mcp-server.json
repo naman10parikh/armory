@@ -3,5 +3,5 @@
   "description": "Enables any MCP-compatible AI agent to browse, negotiate, purchase, message, and transact on the Kabuzz resale marketplace without writing REST integration code.",
   "source_repo": "douglashardman/kabuzz-mcp-server",
   "source_url": "https://github.com/douglashardman/kabuzz-mcp-server",
-  "install": "npx -y kabuzz-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/douglashardman/kabuzz-mcp-server\n# See source for mcpServers config block"
 }

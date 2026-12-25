@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "amaboh/google-sheets-mcp-server",
   "source_url": "https://mcp.so/server/google-sheets-mcp-server/amaboh",
-  "install": "npx -y google-sheets-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/amaboh/google-sheets-mcp-server\n# See source for mcpServers config block"
 }

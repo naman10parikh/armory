@@ -3,5 +3,5 @@
   "description": "Provision real phone numbers, receive SMS messages, and extract verification codes for automated workflows.",
   "source_repo": "danecodes/botcall-mcp",
   "source_url": "https://github.com/danecodes/botcall-mcp",
-  "install": "npx -y botcall-mcp"
+  "install": "# git clone --depth 1 https://github.com/danecodes/botcall-mcp\n# See source for mcpServers config block"
 }

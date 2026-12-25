@@ -3,5 +3,5 @@
   "description": "Enables Claude Code to read and write issues on the Testing Platform via natural language, including listing projects, filtering issues, creating and updating issues, and adding comments.",
   "source_repo": "naft3r-101/testing-platform-mcp",
   "source_url": "https://github.com/naft3r-101/testing-platform-mcp",
-  "install": "npx -y testing-platform-mcp"
+  "install": "# git clone --depth 1 https://github.com/naft3r-101/testing-platform-mcp\n# See source for mcpServers config block"
 }

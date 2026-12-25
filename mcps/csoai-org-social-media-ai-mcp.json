@@ -3,5 +3,5 @@
   "description": "Python MCP server for social media management and analytics.",
   "source_repo": "csoai-org/social-media-ai-mcp",
   "source_url": "https://github.com/csoai-org/social-media-ai-mcp",
-  "install": "npx -y social-media-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/social-media-ai-mcp\n# See source for mcpServers config block"
 }

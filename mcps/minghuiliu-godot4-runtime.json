@@ -3,5 +3,5 @@
   "description": "Bridges Godot 4 C# projects with development tools through HTTP API communication, enabling real-time scene manipulation, script management, property inspection, signal handling, and resource operations during active game development sessions.",
   "source_repo": "minghuiliu/godot4-runtime-mcp",
   "source_url": "https://github.com/minghuiliu/godot4-runtime-mcp",
-  "install": "npx -y godot4-runtime-mcp"
+  "install": "# git clone --depth 1 https://github.com/minghuiliu/godot4-runtime-mcp\n# See source for mcpServers config block"
 }

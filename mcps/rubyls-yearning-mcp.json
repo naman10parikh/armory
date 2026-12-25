@@ -3,5 +3,5 @@
   "description": "MCP server for Yearning SQL review platform, enabling read-only queries, ticket management (submit, audit, undo, rollback), query applications, comments, and data source/table exploration via REST/WebSocket APIs.",
   "source_repo": "rubyLs/yearning_mcp",
   "source_url": "https://github.com/rubyLs/yearning_mcp",
-  "install": "npx -y yearning_mcp"
+  "install": "# git clone --depth 1 https://github.com/rubyLs/yearning_mcp\n# See source for mcpServers config block"
 }

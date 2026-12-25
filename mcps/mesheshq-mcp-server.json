@@ -3,5 +3,5 @@
   "description": "Enables emitting product events, managing workspaces, routing rules, and integration connections for the Meshes universal integration layer.",
   "source_repo": "mesheshq/meshes-mcp-server",
   "source_url": "https://github.com/mesheshq/meshes-mcp-server",
-  "install": "npx -y meshes-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mesheshq/meshes-mcp-server\n# See source for mcpServers config block"
 }

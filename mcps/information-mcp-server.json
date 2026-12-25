@@ -3,5 +3,5 @@
   "description": "HandaaS的MCP服务器，提供全域资讯搜索、企业新闻、行业资讯、主题跟踪和企业动态监控能力，帮助用户开展行业研究和舆情分析。",
   "source_repo": "handaas/information-mcp-server",
   "source_url": "https://github.com/handaas/information-mcp-server",
-  "install": "npx -y information-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/handaas/information-mcp-server\n# See source for mcpServers config block"
 }

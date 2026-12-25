@@ -3,5 +3,5 @@
   "description": "An MCP server that provides intelligent access to CRC/OpenShift Local documentation by fetching, caching, and searching official docs.",
   "source_repo": "praveenkumar/crc-doc-mcp",
   "source_url": "https://github.com/praveenkumar/crc-doc-mcp",
-  "install": "npx -y crc-doc-mcp"
+  "install": "# git clone --depth 1 https://github.com/praveenkumar/crc-doc-mcp\n# See source for mcpServers config block"
 }

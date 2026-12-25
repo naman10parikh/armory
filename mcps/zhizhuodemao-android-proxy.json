@@ -3,5 +3,5 @@
   "description": "Captures and analyzes Android device network traffic through mitmproxy integration for HTTP/HTTPS interception and mobile app debugging.",
   "source_repo": "zhizhuodemao/android_proxy_mcp",
   "source_url": "https://github.com/zhizhuodemao/android_proxy_mcp",
-  "install": "npx -y android_proxy_mcp"
+  "install": "# git clone --depth 1 https://github.com/zhizhuodemao/android_proxy_mcp\n# See source for mcpServers config block"
 }

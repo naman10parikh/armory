@@ -3,5 +3,5 @@
   "description": "Track and manage issues via Linear's project management API.",
   "source_repo": "jerhadf/linear-mcp-server",
   "source_url": "https://github.com/jerhadf/linear-mcp-server",
-  "install": "npx -y linear-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jerhadf/linear-mcp-server\n# See source for mcpServers config block"
 }

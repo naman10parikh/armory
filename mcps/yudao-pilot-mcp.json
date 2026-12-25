@@ -3,5 +3,5 @@
   "description": "Workspace-aware MCP server for the yudao/ruoyi-vue-pro ecosystem that helps AI coding tools identify backend, frontend, and database configurations so generated code lands in the right project structure.",
   "source_repo": "chanshawoh/yudao-pilot-mcp",
   "source_url": "https://github.com/chanshawoh/yudao-pilot-mcp",
-  "install": "npx -y yudao-pilot-mcp"
+  "install": "# git clone --depth 1 https://github.com/chanshawoh/yudao-pilot-mcp\n# See source for mcpServers config block"
 }

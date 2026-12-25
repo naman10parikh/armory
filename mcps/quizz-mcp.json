@@ -3,5 +3,5 @@
   "description": "Enables Claude to generate interactive quizzes from conversations to test understanding and reinforce learning.",
   "source_repo": "ThoBustos/quizz-mcp",
   "source_url": "https://github.com/ThoBustos/quizz-mcp",
-  "install": "npx -y quizz-mcp"
+  "install": "# git clone --depth 1 https://github.com/ThoBustos/quizz-mcp\n# See source for mcpServers config block"
 }

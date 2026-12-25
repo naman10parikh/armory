@@ -3,5 +3,5 @@
   "description": "Enables querying US compliance regulations including HIPAA, CCPA, SOX, and more directly from AI assistants and MCP-compatible clients.",
   "source_repo": "hhannis/US_Compliance_MCP",
   "source_url": "https://github.com/hhannis/US_Compliance_MCP",
-  "install": "npx -y US_Compliance_MCP"
+  "install": "# git clone --depth 1 https://github.com/hhannis/US_Compliance_MCP\n# See source for mcpServers config block"
 }

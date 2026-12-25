@@ -3,5 +3,5 @@
   "description": "Provides documentation search, code generation, and code review for Minecraft China Edition (NetEase) ModSDK development.",
   "source_repo": "mcneteasedevs/modsdk_mcp_server",
   "source_url": "https://github.com/mcneteasedevs/modsdk_mcp_server",
-  "install": "npx -y modsdk_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/mcneteasedevs/modsdk_mcp_server\n# See source for mcpServers config block"
 }

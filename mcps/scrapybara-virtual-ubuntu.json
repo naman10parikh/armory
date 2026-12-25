@@ -3,5 +3,5 @@
   "description": "Provides a bridge to virtual Ubuntu desktops for browsing the web, running code, and automating tasks through a sandboxed environment with bash command execution and natural language control.",
   "source_repo": "scrapybara/scrapybara-mcp",
   "source_url": "https://github.com/scrapybara/scrapybara-mcp",
-  "install": "npx -y scrapybara-mcp"
+  "install": "# git clone --depth 1 https://github.com/scrapybara/scrapybara-mcp\n# See source for mcpServers config block"
 }

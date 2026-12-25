@@ -3,5 +3,5 @@
   "description": "Provides tools to query the Internet Archive, including enumerating historical captures, listing revisions, reading snapshots as clean text, diffing captures, and searching archived items.",
   "source_repo": "Cyphid-Academy/Wayback-Machine-MCP",
   "source_url": "https://github.com/Cyphid-Academy/Wayback-Machine-MCP",
-  "install": "npx -y Wayback-Machine-MCP"
+  "install": "# git clone --depth 1 https://github.com/Cyphid-Academy/Wayback-Machine-MCP\n# See source for mcpServers config block"
 }

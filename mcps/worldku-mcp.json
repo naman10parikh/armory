@@ -3,5 +3,5 @@
   "description": "The official MCP server for Worldku memory. Save AI conversations into your Worldku memory and recall them back from any MCP client.",
   "source_repo": "mnemosics/worldku-mcp",
   "source_url": "https://github.com/mnemosics/worldku-mcp",
-  "install": "npx -y worldku-mcp"
+  "install": "# git clone --depth 1 https://github.com/mnemosics/worldku-mcp\n# See source for mcpServers config block"
 }

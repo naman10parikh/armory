@@ -3,5 +3,5 @@
   "description": "Enables LLMs to query structured statistical data from the Swiss Federal Archives' Linked Data platform (LINDAS) by translating natural language questions into SPARQL queries against RDF data cubes.",
   "source_repo": "BFH-JTF/lindas-mcp",
   "source_url": "https://github.com/BFH-JTF/lindas-mcp",
-  "install": "npx -y lindas-mcp"
+  "install": "# git clone --depth 1 https://github.com/BFH-JTF/lindas-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying scored and classified Russian and English news via MCP clients, offering filtered feeds, keyword search, breaking news, and coverage stats.",
   "source_repo": "newsagentdata/newsagent-mcp",
   "source_url": "https://github.com/newsagentdata/newsagent-mcp",
-  "install": "npx -y newsagent-mcp"
+  "install": "# git clone --depth 1 https://github.com/newsagentdata/newsagent-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Bridges Apache DolphinScheduler's workflow management platform with AI systems, enabling automated project management, workflow execution, task monitoring, and resource orchestration through REST API tools.",
   "source_repo": "ocean-zhc/dolphinscheduler-mcp",
   "source_url": "https://github.com/ocean-zhc/dolphinscheduler-mcp",
-  "install": "npx -y dolphinscheduler-mcp"
+  "install": "# git clone --depth 1 https://github.com/ocean-zhc/dolphinscheduler-mcp\n# See source for mcpServers config block"
 }

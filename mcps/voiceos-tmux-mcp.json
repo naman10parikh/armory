@@ -3,5 +3,5 @@
   "description": "Enables voice control of local Claude Code sessions running in tmux, allowing users to list, read, send messages to, and manage sessions via nine MCP tools.",
   "source_repo": "seanchiuai/voiceos-tmux-mcp",
   "source_url": "https://github.com/seanchiuai/voiceos-tmux-mcp",
-  "install": "npx -y voiceos-tmux-mcp"
+  "install": "# git clone --depth 1 https://github.com/seanchiuai/voiceos-tmux-mcp\n# See source for mcpServers config block"
 }

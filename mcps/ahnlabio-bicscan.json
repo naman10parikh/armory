@@ -3,5 +3,5 @@
   "description": "Provides a bridge to the BICScan API for assessing blockchain risk and analyzing digital assets through risk scoring and detailed holdings information",
   "source_repo": "ahnlabio/bicscan-mcp",
   "source_url": "https://github.com/ahnlabio/bicscan-mcp",
-  "install": "npx -y bicscan-mcp"
+  "install": "# git clone --depth 1 https://github.com/ahnlabio/bicscan-mcp\n# See source for mcpServers config block"
 }

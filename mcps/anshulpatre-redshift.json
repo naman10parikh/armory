@@ -3,5 +3,5 @@
   "description": "Provides secure Amazon Redshift database access with configurable permission modes (readonly, readwrite, admin) that enforce SQL operation restrictions, featuring automatic connection management, schema discovery, query execution, and built-in command filtering to prevent dangerous operations.",
   "source_repo": "anshulpatre/my-redshift-mcp",
   "source_url": "https://github.com/anshulpatre/my-redshift-mcp",
-  "install": "npx -y my-redshift-mcp"
+  "install": "# git clone --depth 1 https://github.com/anshulpatre/my-redshift-mcp\n# See source for mcpServers config block"
 }

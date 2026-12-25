@@ -3,5 +3,5 @@
   "description": "Enables searching and retrieving Godot documentation pages using fuzzy search, with support for multiple documentation versions.",
   "source_repo": "dachnikrus/godot-docs-mcp",
   "source_url": "https://github.com/dachnikrus/godot-docs-mcp",
-  "install": "npx -y godot-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/dachnikrus/godot-docs-mcp\n# See source for mcpServers config block"
 }

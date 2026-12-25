@@ -3,5 +3,5 @@
   "description": "MCP server for searching and recommending Korean public resources (rooms, facilities, parking, etc.) using a static snapshot of the eShare OPEN API, with read-only tools for filtered search, detail, recommendation, and filter options.",
   "source_repo": "wineny/eshare-mcp",
   "source_url": "https://github.com/wineny/eshare-mcp",
-  "install": "npx -y eshare-mcp"
+  "install": "# git clone --depth 1 https://github.com/wineny/eshare-mcp\n# See source for mcpServers config block"
 }

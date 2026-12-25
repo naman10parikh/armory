@@ -3,5 +3,5 @@
   "description": "Enables text-to-image generation through the Flux API on Cloudflare Workers with customizable parameters for dimensions, aspect ratio, and inference steps.",
   "source_repo": "duoduohe/flux-cloudfare-mcp",
   "source_url": "https://github.com/duoduohe/flux-cloudfare-mcp",
-  "install": "npx -y flux-cloudfare-mcp"
+  "install": "# git clone --depth 1 https://github.com/duoduohe/flux-cloudfare-mcp\n# See source for mcpServers config block"
 }

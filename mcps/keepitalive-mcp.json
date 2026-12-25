@@ -3,5 +3,5 @@
   "description": "MCP server for KEEPitALIVE monitoring, enabling AI agents to read and manage monitors, incidents, triggers, and notification routing via the v1 API, with scope-based tool filtering and safety modes.",
   "source_repo": "salab3rt/keepitalive-mcp",
   "source_url": "https://github.com/salab3rt/keepitalive-mcp",
-  "install": "npx -y keepitalive-mcp"
+  "install": "# git clone --depth 1 https://github.com/salab3rt/keepitalive-mcp\n# See source for mcpServers config block"
 }

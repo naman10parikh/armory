@@ -3,5 +3,5 @@
   "description": "Provides persistent memory for AI coding agents across sessions by saving and loading session context like tasks, decisions, and blockers.",
   "source_repo": "alphaelements/handoff-mcp",
   "source_url": "https://github.com/alphaelements/handoff-mcp",
-  "install": "npx -y handoff-mcp"
+  "install": "# git clone --depth 1 https://github.com/alphaelements/handoff-mcp\n# See source for mcpServers config block"
 }

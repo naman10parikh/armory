@@ -3,5 +3,5 @@
   "description": "An MCP server that audits LLM-as-judge evaluations, detecting judge drift across runs, measuring bias through controlled probes, and comparing judge agreement with human raters.",
   "source_repo": "asif786ka/judge-audit-mcp",
   "source_url": "https://github.com/asif786ka/judge-audit-mcp",
-  "install": "npx -y judge-audit-mcp"
+  "install": "# git clone --depth 1 https://github.com/asif786ka/judge-audit-mcp\n# See source for mcpServers config block"
 }

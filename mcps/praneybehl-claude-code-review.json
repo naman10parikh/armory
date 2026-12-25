@@ -3,5 +3,5 @@
   "description": "Provides a server for obtaining structured and freeform code reviews from OpenAI, Google, and Anthropic models with support for project context, related files, and language detection.",
   "source_repo": "praneybehl/code-review-mcp",
   "source_url": "https://github.com/praneybehl/code-review-mcp",
-  "install": "npx -y code-review-mcp"
+  "install": "# git clone --depth 1 https://github.com/praneybehl/code-review-mcp\n# See source for mcpServers config block"
 }

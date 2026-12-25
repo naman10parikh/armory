@@ -3,5 +3,5 @@
   "description": "A proof-of-concept MCP server that enables LLMs to read local text files and fetch real-time weather data through external tools.",
   "source_repo": "SarahOtmane/POC-MCP",
   "source_url": "https://github.com/SarahOtmane/POC-MCP",
-  "install": "npx -y POC-MCP"
+  "install": "# git clone --depth 1 https://github.com/SarahOtmane/POC-MCP\n# See source for mcpServers config block"
 }

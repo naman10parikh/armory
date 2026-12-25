@@ -3,5 +3,5 @@
   "description": "MCP server to attach PDF status reports to file columns on Monday.com items.",
   "source_repo": "guilhermeoguri/monday-upload-status-report-mcp",
   "source_url": "https://github.com/guilhermeoguri/monday-upload-status-report-mcp",
-  "install": "npx -y monday-upload-status-report-mcp"
+  "install": "# git clone --depth 1 https://github.com/guilhermeoguri/monday-upload-status-report-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "StelaSpace is an HTML-first knowledge base for the artifacts AI agents create. This MCP server lets Claude Code, Claude Desktop, and Codex publish HTML files straight from your editor — it takes a file path and uploads from disk, so even large data-heavy reports work. Free tier available.",
   "source_repo": "StelaSpace/stelaspace-mcp",
   "source_url": "https://github.com/StelaSpace/stelaspace-mcp",
-  "install": "npx -y stelaspace-mcp"
+  "install": "# git clone --depth 1 https://github.com/StelaSpace/stelaspace-mcp\n# See source for mcpServers config block"
 }

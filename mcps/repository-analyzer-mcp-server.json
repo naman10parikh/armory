@@ -3,5 +3,5 @@
   "description": "Provides tools for analyzing code repositories, including structure, dependencies, and git history, with special support for Nostr-related projects.",
   "source_repo": "DocNR/repo-analyzer-mcp",
   "source_url": "https://github.com/DocNR/repo-analyzer-mcp",
-  "install": "npx -y repo-analyzer-mcp"
+  "install": "# git clone --depth 1 https://github.com/DocNR/repo-analyzer-mcp\n# See source for mcpServers config block"
 }

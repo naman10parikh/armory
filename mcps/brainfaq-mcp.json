@@ -3,5 +3,5 @@
   "description": "Interprets and debugs BrainFuck programs with step-by-step execution, memory inspection, and input handling.",
   "source_repo": "labarilem/brainfaq-mcp",
   "source_url": "https://github.com/labarilem/brainfaq-mcp",
-  "install": "npx -y brainfaq-mcp"
+  "install": "# git clone --depth 1 https://github.com/labarilem/brainfaq-mcp\n# See source for mcpServers config block"
 }

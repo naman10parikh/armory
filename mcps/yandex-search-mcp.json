@@ -3,5 +3,5 @@
   "description": "Enables Yandex search with advanced content extraction, analysis, and LLM-context formatting through a Model Context Protocol server.",
   "source_repo": "bpawnzZ/yandex-search-mcp",
   "source_url": "https://github.com/bpawnzZ/yandex-search-mcp",
-  "install": "npx -y yandex-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/bpawnzZ/yandex-search-mcp\n# See source for mcpServers config block"
 }

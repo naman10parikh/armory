@@ -3,5 +3,5 @@
   "description": "Role-aware long-term Agent memory with cross-session recall, durable writes, and multi-Agent project scope.",
   "source_repo": "reshuibuduo/TMCRA-MCP-Server",
   "source_url": "https://github.com/reshuibuduo/TMCRA-MCP-Server",
-  "install": "npx -y TMCRA-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/reshuibuduo/TMCRA-MCP-Server\n# See source for mcpServers config block"
 }

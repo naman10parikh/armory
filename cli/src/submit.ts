@@ -47,7 +47,7 @@ export function validateAndCopy(filePath: string): SubmitResult {
     // A folded scalar (`description: >`) is valid even though the value is empty
     // on this line, so only flag truly-missing keys.
     if (val === undefined) errors.push(`missing required field: ${key}`);
-    else if (val === "" && key !== "description") errors.push(`field "${key}" is empty.`);
+    else if (val === '""' || val === "''" || (val === "" && key !== "description")) errors.push(`field "${key}" is empty.`);
   }
 
   const name = (fields.name ?? "").replace(/^["']|["']$/g, "");

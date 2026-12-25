@@ -3,5 +3,5 @@
   "description": "Analyzes government support program announcements and business profiles to determine eligibility, identify missing information, detect risks, and generate application plans for small business owners.",
   "source_repo": "wjd0ha/moneyfit-mcp",
   "source_url": "https://github.com/wjd0ha/moneyfit-mcp",
-  "install": "npx -y moneyfit-mcp"
+  "install": "# git clone --depth 1 https://github.com/wjd0ha/moneyfit-mcp\n# See source for mcpServers config block"
 }

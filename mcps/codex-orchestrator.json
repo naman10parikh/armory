@@ -3,5 +3,5 @@
   "description": "Enables safe, isolated Codex implementation runs with planning approval, verification, and bounded fixes, without merging or pushing code automatically.",
   "source_repo": "bedOnWeekends/codex-mcp",
   "source_url": "https://github.com/bedOnWeekends/codex-mcp",
-  "install": "npx -y codex-mcp"
+  "install": "# git clone --depth 1 https://github.com/bedOnWeekends/codex-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A multi-project design system MCP server that manages design tokens, component specs, and validation with parent-child inheritance, accessible via REST API and JSON-RPC.",
   "source_repo": "nouhouari/mods-mcp",
   "source_url": "https://github.com/nouhouari/mods-mcp",
-  "install": "npx -y mods-mcp"
+  "install": "# git clone --depth 1 https://github.com/nouhouari/mods-mcp\n# See source for mcpServers config block"
 }

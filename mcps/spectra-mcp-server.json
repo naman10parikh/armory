@@ -3,5 +3,5 @@
   "description": "Spectra Finance MCP server: yield discovery, PT/YT, looping, Morpho, 10 chains",
   "source_repo": "finanzgoblin/spectra-mcp-server",
   "source_url": "https://github.com/finanzgoblin/spectra-mcp-server",
-  "install": "npx -y spectra-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/finanzgoblin/spectra-mcp-server\n# See source for mcpServers config block"
 }

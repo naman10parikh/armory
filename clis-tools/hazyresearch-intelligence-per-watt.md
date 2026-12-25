@@ -3,7 +3,7 @@ name: hazyresearch-intelligence-per-watt
 type: clis-tools
 source_repo: HazyResearch/intelligence-per-watt
 source_url: https://github.com/HazyResearch/intelligence-per-watt
-license: unknown
+license: Apache-2.0
 ---
 # hazyresearch-intelligence-per-watt
 

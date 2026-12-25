@@ -3,5 +3,5 @@
   "description": "Create and deliver personalized video gifts (photos + an original song) from any Model Context Protocol client.",
   "source_repo": "CryptoLibertus/myvideogift-mcp",
   "source_url": "https://github.com/CryptoLibertus/myvideogift-mcp",
-  "install": "npx -y myvideogift-mcp"
+  "install": "# git clone --depth 1 https://github.com/CryptoLibertus/myvideogift-mcp\n# See source for mcpServers config block"
 }

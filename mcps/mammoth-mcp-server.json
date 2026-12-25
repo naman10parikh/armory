@@ -3,5 +3,5 @@
   "description": "Enables LLM agents to interact with the Mammoth Protocol on Solana for discovering cycles, getting quotes, and executing buys via bounded-curve mechanics.",
   "source_repo": "kelvinsinferno/mammoth-mcp-server",
   "source_url": "https://github.com/kelvinsinferno/mammoth-mcp-server",
-  "install": "npx -y mammoth-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kelvinsinferno/mammoth-mcp-server\n# See source for mcpServers config block"
 }

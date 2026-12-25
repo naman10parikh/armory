@@ -3,5 +3,5 @@
   "description": "AI-powered security tools for scanning MCP servers, validating agentic delegation chains, and auditing release artifacts for secrets and license issues.",
   "source_repo": "helixar-ai/helixar-mcp",
   "source_url": "https://github.com/helixar-ai/helixar-mcp",
-  "install": "npx -y helixar-mcp"
+  "install": "# git clone --depth 1 https://github.com/helixar-ai/helixar-mcp\n# See source for mcpServers config block"
 }

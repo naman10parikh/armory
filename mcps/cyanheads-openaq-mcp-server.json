@@ -3,5 +3,5 @@
   "description": "Find air-quality monitoring stations, read latest sensor values, and pull historical pollutant series via MCP.",
   "source_repo": "cyanheads/openaq-mcp-server",
   "source_url": "https://github.com/cyanheads/openaq-mcp-server",
-  "install": "npx -y openaq-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/openaq-mcp-server\n# See source for mcpServers config block"
 }

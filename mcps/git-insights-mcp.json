@@ -3,5 +3,5 @@
   "description": "A local-only MCP server that exposes git repository history, diffs, and status as tools for LLM clients, working entirely against a local git repo on disk.",
   "source_repo": "sanyam-jain-simform/git-insights-mcp",
   "source_url": "https://github.com/sanyam-jain-simform/git-insights-mcp",
-  "install": "npx -y git-insights-mcp"
+  "install": "# git clone --depth 1 https://github.com/sanyam-jain-simform/git-insights-mcp\n# See source for mcpServers config block"
 }

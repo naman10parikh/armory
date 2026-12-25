@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "niledatabase/nile-mcp",
   "source_url": "https://mcp.so/server/nile-mcp/niledatabase",
-  "install": "npx -y nile-mcp"
+  "install": "# git clone --depth 1 https://github.com/niledatabase/nile-mcp\n# See source for mcpServers config block"
 }

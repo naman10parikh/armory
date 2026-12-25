@@ -3,5 +3,5 @@
   "description": "Transcribes audio files by referencing them in chat, using OpenAI's speech-to-text models locally without uploading audio, and supports speaker diarization.",
   "source_repo": "jack-ai-net/stt-mcp",
   "source_url": "https://github.com/jack-ai-net/stt-mcp",
-  "install": "npx -y stt-mcp"
+  "install": "# git clone --depth 1 https://github.com/jack-ai-net/stt-mcp\n# See source for mcpServers config block"
 }

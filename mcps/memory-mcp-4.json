@@ -3,5 +3,5 @@
   "description": "Provides AI agents with persistent, searchable memory using semantic search, auto-linking, and categorization, with zero-config local setup or production-ready external providers.",
   "source_repo": "aalokjha-gits/memory-mcp",
   "source_url": "https://github.com/aalokjha-gits/memory-mcp",
-  "install": "npx -y memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/aalokjha-gits/memory-mcp\n# See source for mcpServers config block"
 }

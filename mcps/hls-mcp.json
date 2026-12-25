@@ -3,5 +3,5 @@
   "description": "MCP server for the Historical Dictionary of Switzerland (HLS), enabling full-text search and retrieval of biographical, geographical, and topical articles.",
   "source_repo": "thodel/hls_mcp",
   "source_url": "https://github.com/thodel/hls_mcp",
-  "install": "npx -y hls_mcp"
+  "install": "# git clone --depth 1 https://github.com/thodel/hls_mcp\n# See source for mcpServers config block"
 }

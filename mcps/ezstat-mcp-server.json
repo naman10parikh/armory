@@ -3,5 +3,5 @@
   "description": "Enables AI agents to push and read metrics from EzStat, track counters/gauges, and ask natural-language questions about telemetry.",
   "source_repo": "clira-dev/ezstat-mcp-server",
   "source_url": "https://github.com/clira-dev/ezstat-mcp-server",
-  "install": "npx -y ezstat-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/clira-dev/ezstat-mcp-server\n# See source for mcpServers config block"
 }

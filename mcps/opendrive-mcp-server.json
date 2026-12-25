@@ -3,5 +3,5 @@
   "description": "Enables querying OpenDRIVE road network files through structured MCP tools for summarizing maps, listing roads and lanes, converting coordinates, and validating files.",
   "source_repo": "Dvorak/opendrive-mcp",
   "source_url": "https://github.com/Dvorak/opendrive-mcp",
-  "install": "npx -y opendrive-mcp"
+  "install": "# git clone --depth 1 https://github.com/Dvorak/opendrive-mcp\n# See source for mcpServers config block"
 }

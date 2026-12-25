@@ -3,5 +3,5 @@
   "description": "Enables checking domain availability across 600+ TLDs on Namecheap with purchase links.",
   "source_repo": "ziggythebot/namecheap-mcp",
   "source_url": "https://github.com/ziggythebot/namecheap-mcp",
-  "install": "npx -y namecheap-mcp"
+  "install": "# git clone --depth 1 https://github.com/ziggythebot/namecheap-mcp\n# See source for mcpServers config block"
 }

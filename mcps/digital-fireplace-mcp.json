@@ -3,5 +3,5 @@
   "description": "MCP server for 34 embeddable pixel-art digital fireplaces. Enables listing fireplace styles, retrieving HTML/embed codes, and getting recommendations based on mood or tags.",
   "source_repo": "mhoydich/digital-fireplace-mcp",
   "source_url": "https://github.com/mhoydich/digital-fireplace-mcp",
-  "install": "npx -y digital-fireplace-mcp"
+  "install": "# git clone --depth 1 https://github.com/mhoydich/digital-fireplace-mcp\n# See source for mcpServers config block"
 }

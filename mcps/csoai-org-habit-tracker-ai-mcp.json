@@ -3,5 +3,5 @@
   "description": "Tools for tracking personal habits, building routines, and monitoring progress.",
   "source_repo": "csoai-org/habit-tracker-ai-mcp",
   "source_url": "https://github.com/csoai-org/habit-tracker-ai-mcp",
-  "install": "npx -y habit-tracker-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/habit-tracker-ai-mcp\n# See source for mcpServers config block"
 }

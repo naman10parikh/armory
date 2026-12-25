@@ -3,5 +3,5 @@
   "description": "Enables AI-powered code analysis by loading entire codebases into Gemini's large context window, allowing developers to query and understand complex repositories through natural language interactions.",
   "source_repo": "ai-1st/deepview-mcp",
   "source_url": "https://github.com/ai-1st/deepview-mcp",
-  "install": "npx -y deepview-mcp"
+  "install": "# git clone --depth 1 https://github.com/ai-1st/deepview-mcp\n# See source for mcpServers config block"
 }

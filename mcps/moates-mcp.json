@@ -3,5 +3,5 @@
   "description": "Enables answering questions about Marcus Oates, a Sydney-based senior software engineer, by exposing structured data about his profile, projects, experience, skills, and interests via MCP tools, resources, and prompts.",
   "source_repo": "moates695/moates_mcp",
   "source_url": "https://github.com/moates695/moates_mcp",
-  "install": "npx -y moates_mcp"
+  "install": "# git clone --depth 1 https://github.com/moates695/moates_mcp\n# See source for mcpServers config block"
 }

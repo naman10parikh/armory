@@ -3,5 +3,5 @@
   "description": "Enables querying OpenStreetMap data (buildings, roads, amenities, etc.) via Overpass API and converts them to GeoJSON format for GIS analysis and visualization.",
   "source_repo": "shimizu/OSM-GeoJSON-MCP-Server",
   "source_url": "https://github.com/shimizu/OSM-GeoJSON-MCP-Server",
-  "install": "npx -y OSM-GeoJSON-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/shimizu/OSM-GeoJSON-MCP-Server\n# See source for mcpServers config block"
 }

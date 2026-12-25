@@ -3,5 +3,5 @@
   "description": "Provides deep Ideal Customer Profile analysis with pattern detection, scoring models, gap analysis, and market sizing for B2B targeting.",
   "source_repo": "shashwatgtm/icp-intelligence-mcp",
   "source_url": "https://github.com/shashwatgtm/icp-intelligence-mcp",
-  "install": "npx -y icp-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/shashwatgtm/icp-intelligence-mcp\n# See source for mcpServers config block"
 }

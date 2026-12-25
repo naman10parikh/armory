@@ -3,5 +3,5 @@
   "description": "Provides AI coding agents with version-aware StencilJS API references, decorator signatures, lifecycle hooks, and best practices to help them write idiomatic Stencil code.",
   "source_repo": "Arul1998/stencil-mcp",
   "source_url": "https://github.com/Arul1998/stencil-mcp",
-  "install": "npx -y stencil-mcp"
+  "install": "# git clone --depth 1 https://github.com/Arul1998/stencil-mcp\n# See source for mcpServers config block"
 }

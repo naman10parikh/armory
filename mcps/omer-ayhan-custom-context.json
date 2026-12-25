@@ -3,5 +3,5 @@
   "description": "Transforms unstructured text into structured JSON data using customizable templates with placeholders for extracting key information and generating structured outputs for downstream processing.",
   "source_repo": "omer-ayhan/custom-context-mcp",
   "source_url": "https://github.com/omer-ayhan/custom-context-mcp",
-  "install": "npx -y custom-context-mcp"
+  "install": "# git clone --depth 1 https://github.com/omer-ayhan/custom-context-mcp\n# See source for mcpServers config block"
 }

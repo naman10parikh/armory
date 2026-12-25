@@ -3,5 +3,5 @@
   "description": "Local MCP server providing Gmail tools (search, read, draft, send, trash) via Google's official API, integrated with GitHub Copilot CLI.",
   "source_repo": "Evyatar108/gmail-mcp",
   "source_url": "https://github.com/Evyatar108/gmail-mcp",
-  "install": "npx -y gmail-mcp"
+  "install": "# git clone --depth 1 https://github.com/Evyatar108/gmail-mcp\n# See source for mcpServers config block"
 }

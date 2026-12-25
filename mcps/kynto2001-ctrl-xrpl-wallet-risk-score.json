@@ -3,5 +3,5 @@
   "description": "XRPL wallet risk scoring with behavioral tags, sub-scores, graph analysis, and pay-per-call in XRP.",
   "source_repo": "kynto2001-ctrl/xrplriskscore-mcp",
   "source_url": "https://github.com/kynto2001-ctrl/xrplriskscore-mcp",
-  "install": "npx -y xrplriskscore-mcp"
+  "install": "# git clone --depth 1 https://github.com/kynto2001-ctrl/xrplriskscore-mcp\n# See source for mcpServers config block"
 }

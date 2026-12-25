@@ -3,5 +3,5 @@
   "description": "Enables querying etracker analytics reports via natural language. Provides tools to list reports, get metadata, and retrieve report data with filtering, sorting, and period comparison.",
   "source_repo": "mittwald/etracker-mcp",
   "source_url": "https://github.com/mittwald/etracker-mcp",
-  "install": "npx -y etracker-mcp"
+  "install": "# git clone --depth 1 https://github.com/mittwald/etracker-mcp\n# See source for mcpServers config block"
 }

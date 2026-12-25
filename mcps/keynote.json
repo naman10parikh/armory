@@ -3,5 +3,5 @@
   "description": "Automates Keynote presentation creation and management through AppleScript integration, enabling slide manipulation, content insertion, image integration via Unsplash API, and export to various formats for streamlined presentation workflows.",
   "source_repo": "easychen/keynote-mcp",
   "source_url": "https://github.com/easychen/keynote-mcp",
-  "install": "npx -y keynote-mcp"
+  "install": "# git clone --depth 1 https://github.com/easychen/keynote-mcp\n# See source for mcpServers config block"
 }

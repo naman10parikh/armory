@@ -3,5 +3,5 @@
   "description": "MCP server to interact with the UCSC Genome Browser API, letting you find genomes, chromosomes, and more.",
   "source_repo": "hlydecker/ucsc-genome-mcp",
   "source_url": "https://github.com/hlydecker/ucsc-genome-mcp",
-  "install": "npx -y ucsc-genome-mcp"
+  "install": "# git clone --depth 1 https://github.com/hlydecker/ucsc-genome-mcp\n# See source for mcpServers config block"
 }

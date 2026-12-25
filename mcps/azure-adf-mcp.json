@@ -3,5 +3,5 @@
   "description": "An MCP server that exposes Azure Data Factory operations as tools any LLM can call — trigger pipelines, monitor runs, inspect datasets, and get factory health summaries through natural language.",
   "source_repo": "nachiketap11/azure-adf-mcp",
   "source_url": "https://github.com/nachiketap11/azure-adf-mcp",
-  "install": "npx -y azure-adf-mcp"
+  "install": "# git clone --depth 1 https://github.com/nachiketap11/azure-adf-mcp\n# See source for mcpServers config block"
 }

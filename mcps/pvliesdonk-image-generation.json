@@ -3,5 +3,5 @@
   "description": "Multi-provider image generation supporting OpenAI, Stable Diffusion WebUI, and placeholder providers.",
   "source_repo": "pvliesdonk/image-generation-mcp",
   "source_url": "https://github.com/pvliesdonk/image-generation-mcp",
-  "install": "npx -y image-generation-mcp"
+  "install": "# git clone --depth 1 https://github.com/pvliesdonk/image-generation-mcp\n# See source for mcpServers config block"
 }

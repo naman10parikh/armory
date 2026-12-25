@@ -3,5 +3,5 @@
   "description": "An MCP server that lets Claude Code generate videos using BytePlus ModelArk Dreamina Seedance 2.5, handling task submission, polling, and file downloads through plain language prompts.",
   "source_repo": "skeetmtp/byteplus-seedance-mcp",
   "source_url": "https://github.com/skeetmtp/byteplus-seedance-mcp",
-  "install": "npx -y byteplus-seedance-mcp"
+  "install": "# git clone --depth 1 https://github.com/skeetmtp/byteplus-seedance-mcp\n# See source for mcpServers config block"
 }

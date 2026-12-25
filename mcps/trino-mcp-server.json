@@ -3,5 +3,5 @@
   "description": "Enables executing SQL queries on Trino clusters via MCP, supporting multiple authentication methods and read/write operations with safety controls.",
   "source_repo": "weijie-tan3/trino-mcp",
   "source_url": "https://github.com/weijie-tan3/trino-mcp",
-  "install": "npx -y trino-mcp"
+  "install": "# git clone --depth 1 https://github.com/weijie-tan3/trino-mcp\n# See source for mcpServers config block"
 }

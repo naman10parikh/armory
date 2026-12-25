@@ -3,5 +3,5 @@
   "description": "Integrate with Mia-Platform Console APIs for platform engineering and cloud operations",
   "source_repo": "mia-platform/console-mcp-server",
   "source_url": "https://github.com/mia-platform/console-mcp-server",
-  "install": "npx -y console-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mia-platform/console-mcp-server\n# See source for mcpServers config block"
 }

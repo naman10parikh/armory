@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "OwenQian/mcp-server-manager",
   "source_url": "https://mcp.so/server/mcp-server-manager/OwenQian",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-server-manager/OwenQian\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/OwenQian/mcp-server-manager\n# See source for mcpServers config block"
 }

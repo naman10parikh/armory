@@ -3,5 +3,5 @@
   "description": "Interact with Apple's App Store Connect API",
   "source_repo": "gjeltep/app-store-connect-mcp",
   "source_url": "https://github.com/gjeltep/app-store-connect-mcp",
-  "install": "npx -y app-store-connect-mcp"
+  "install": "# git clone --depth 1 https://github.com/gjeltep/app-store-connect-mcp\n# See source for mcpServers config block"
 }

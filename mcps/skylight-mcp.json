@@ -3,5 +3,5 @@
   "description": "MCP server for Skylight Calendar family hub, providing over 100 tools to manage events, lists, chores, meals, messages, albums, and device settings.",
   "source_repo": "chrischall/skylight-mcp",
   "source_url": "https://github.com/chrischall/skylight-mcp",
-  "install": "npx -y skylight-mcp"
+  "install": "# git clone --depth 1 https://github.com/chrischall/skylight-mcp\n# See source for mcpServers config block"
 }

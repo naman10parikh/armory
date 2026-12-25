@@ -3,5 +3,5 @@
   "description": "Personal finance management with SQLite-backed data storage and SSE transport for tracking financial records.",
   "source_repo": "egon89/finance-control-mcp-server",
   "source_url": "https://github.com/egon89/finance-control-mcp-server",
-  "install": "npx -y finance-control-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/egon89/finance-control-mcp-server\n# See source for mcpServers config block"
 }

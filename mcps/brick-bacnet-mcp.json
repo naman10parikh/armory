@@ -3,5 +3,5 @@
   "description": "A read-only BACnet/IP gateway that exposes building automation point databases to LLM agents via MCP, with Brick + Project Haystack semantic tagging at ingest time.",
   "source_repo": "Yveshby27/brick-bacnet-mcp",
   "source_url": "https://github.com/Yveshby27/brick-bacnet-mcp",
-  "install": "npx -y brick-bacnet-mcp"
+  "install": "# git clone --depth 1 https://github.com/Yveshby27/brick-bacnet-mcp\n# See source for mcpServers config block"
 }

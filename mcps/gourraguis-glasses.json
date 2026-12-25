@@ -3,5 +3,5 @@
   "description": "Captures website screenshots using headless Chrome automation with configurable device emulation, output formats, and full-page or viewport-only options for web development workflows and content auditing.",
   "source_repo": "gourraguis/glasses-mcp",
   "source_url": "https://github.com/gourraguis/glasses-mcp",
-  "install": "npx -y glasses-mcp"
+  "install": "# git clone --depth 1 https://github.com/gourraguis/glasses-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server implementing a 7-stage agentic frontend workflow—from design audit to PR review—including AI-driven component generation, browser validation, E2E testing, and CI self-healing.",
   "source_repo": "Josephjyinn516/kiro-frontend-engineer-mcp",
   "source_url": "https://github.com/Josephjyinn516/kiro-frontend-engineer-mcp",
-  "install": "npx -y kiro-frontend-engineer-mcp"
+  "install": "# git clone --depth 1 https://github.com/Josephjyinn516/kiro-frontend-engineer-mcp\n# See source for mcpServers config block"
 }

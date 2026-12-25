@@ -3,5 +3,5 @@
   "description": "An intentionally vulnerable MCP server for security education, demonstrating flaws like missing auth, SSRF, SQLi, and file system abuse.",
   "source_repo": "toxicaj/vuln_mcp_server",
   "source_url": "https://github.com/toxicaj/vuln_mcp_server",
-  "install": "npx -y vuln_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/toxicaj/vuln_mcp_server\n# See source for mcpServers config block"
 }

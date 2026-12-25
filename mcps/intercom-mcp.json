@@ -3,5 +3,5 @@
   "description": "Enables to search, view, and interact with Intercom contacts and conversations, including sending customer-visible replies and internal notes.",
   "source_repo": "chenzhaoxuan0/intercom-mcp",
   "source_url": "https://github.com/chenzhaoxuan0/intercom-mcp",
-  "install": "npx -y intercom-mcp"
+  "install": "# git clone --depth 1 https://github.com/chenzhaoxuan0/intercom-mcp\n# See source for mcpServers config block"
 }

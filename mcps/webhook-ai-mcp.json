@@ -3,5 +3,5 @@
   "description": "Webhook management and debugging. Validate signatures, log events, replay, and analyze webhook traffic.",
   "source_repo": "CSOAI-ORG/webhook-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/webhook-ai-mcp",
-  "install": "npx -y webhook-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/webhook-ai-mcp\n# See source for mcpServers config block"
 }

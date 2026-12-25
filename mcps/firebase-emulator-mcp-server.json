@@ -3,5 +3,5 @@
   "description": "Exposes Firebase emulator data (Firestore, Auth, Realtime Database, and logs) to AI coding assistants for local development inspection.",
   "source_repo": "LaishGlenberg/firebase-emulator-mcp",
   "source_url": "https://github.com/LaishGlenberg/firebase-emulator-mcp",
-  "install": "npx -y firebase-emulator-mcp"
+  "install": "# git clone --depth 1 https://github.com/LaishGlenberg/firebase-emulator-mcp\n# See source for mcpServers config block"
 }

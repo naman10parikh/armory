@@ -3,5 +3,5 @@
   "description": "Document parsing API for PDFs, images, DOCX, PPTX with OCR.",
   "source_repo": "linxule/mineru-mcp",
   "source_url": "https://github.com/linxule/mineru-mcp",
-  "install": "npx -y mineru-mcp"
+  "install": "# git clone --depth 1 https://github.com/linxule/mineru-mcp\n# See source for mcpServers config block"
 }

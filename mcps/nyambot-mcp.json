@@ -3,5 +3,5 @@
   "description": "A French administration MCP server that enables AI agents to access official public data including communes, geocoding, property risks, and energy performance certificates (DPE) for real estate evaluation.",
   "source_repo": "GabMJ23/nyambot-mcp",
   "source_url": "https://github.com/GabMJ23/nyambot-mcp",
-  "install": "npx -y nyambot-mcp"
+  "install": "# git clone --depth 1 https://github.com/GabMJ23/nyambot-mcp\n# See source for mcpServers config block"
 }

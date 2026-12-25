@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server for the Pingera monitoring service, providing seamless integration between AI models and monitoring data.",
   "source_repo": "pingera/pingera-mcp",
   "source_url": "https://github.com/pingera/pingera-mcp",
-  "install": "npx -y pingera-mcp"
+  "install": "# git clone --depth 1 https://github.com/pingera/pingera-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "MediFinderBot/medifinder-mcp",
   "source_url": "https://mcp.so/server/medifinder-mcp/MediFinderBot",
-  "install": "npx -y medifinder-mcp"
+  "install": "# git clone --depth 1 https://github.com/MediFinderBot/medifinder-mcp\n# See source for mcpServers config block"
 }

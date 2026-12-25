@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that exposes NetBox IPAM data over HTTP, allowing engineers to query subnets, IPs, and VLANs using natural language through AI assistants.",
   "source_repo": "msemino/netbox-mcp",
   "source_url": "https://github.com/msemino/netbox-mcp",
-  "install": "npx -y netbox-mcp"
+  "install": "# git clone --depth 1 https://github.com/msemino/netbox-mcp\n# See source for mcpServers config block"
 }

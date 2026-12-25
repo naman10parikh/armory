@@ -3,5 +3,5 @@
   "description": "Syncs Confluence spaces to local files for efficient editing by coding agents, with tools for reading, writing, searching, and managing Confluence pages and attachments.",
   "source_repo": "twinity1/better-confluence-mcp",
   "source_url": "https://github.com/twinity1/better-confluence-mcp",
-  "install": "npx -y better-confluence-mcp"
+  "install": "# git clone --depth 1 https://github.com/twinity1/better-confluence-mcp\n# See source for mcpServers config block"
 }

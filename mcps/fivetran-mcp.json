@@ -3,5 +3,5 @@
   "description": "An MCP server for controlling Fivetran data pipelines. Enables AI assistants to manage syncs, monitor connection status, and control pipelines through natural language.",
   "source_repo": "YimingYAN/fivetran-mcp",
   "source_url": "https://github.com/YimingYAN/fivetran-mcp",
-  "install": "npx -y fivetran-mcp"
+  "install": "# git clone --depth 1 https://github.com/YimingYAN/fivetran-mcp\n# See source for mcpServers config block"
 }

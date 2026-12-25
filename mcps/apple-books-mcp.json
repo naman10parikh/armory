@@ -3,5 +3,5 @@
   "description": "Enables AI clients to read and write local Apple Books library, collections, and annotations. Supports searching, exporting, and modifying books and highlights via MCP tools.",
   "source_repo": "ragmha/apple-books-mcp",
   "source_url": "https://github.com/ragmha/apple-books-mcp",
-  "install": "npx -y apple-books-mcp"
+  "install": "# git clone --depth 1 https://github.com/ragmha/apple-books-mcp\n# See source for mcpServers config block"
 }

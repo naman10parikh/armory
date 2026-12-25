@@ -3,5 +3,5 @@
   "description": "Enables AI agents to discover, subscribe to, and call paid agent services from the AgentStorefront marketplace directly within MCP-aware clients like Claude or Cursor.",
   "source_repo": "lmaniraruta/agentstorefront-mcp",
   "source_url": "https://github.com/lmaniraruta/agentstorefront-mcp",
-  "install": "npx -y agentstorefront-mcp"
+  "install": "# git clone --depth 1 https://github.com/lmaniraruta/agentstorefront-mcp\n# See source for mcpServers config block"
 }

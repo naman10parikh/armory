@@ -3,5 +3,5 @@
   "description": "Provides public real estate consultation from an official source, with pay-per-query using prepaid credits.",
   "source_repo": "mcp-dir/sncr_imoveis-mcp",
   "source_url": "https://github.com/mcp-dir/sncr_imoveis-mcp",
-  "install": "npx -y sncr_imoveis-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sncr_imoveis-mcp\n# See source for mcpServers config block"
 }

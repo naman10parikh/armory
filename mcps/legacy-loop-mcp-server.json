@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to create, manage, and discover family gift registries. Users can add links from Amazon, Target, and more through natural language.",
   "source_repo": "ucsdsu/legacyloop-mcp",
   "source_url": "https://github.com/ucsdsu/legacyloop-mcp",
-  "install": "npx -y legacyloop-mcp"
+  "install": "# git clone --depth 1 https://github.com/ucsdsu/legacyloop-mcp\n# See source for mcpServers config block"
 }

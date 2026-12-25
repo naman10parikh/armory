@@ -3,5 +3,5 @@
   "description": "Enables reading, searching, creating, and safely modifying Brewfather recipes via the Brewfather API, with local credential storage and confirmation-based writes.",
   "source_repo": "plane636/brewfather-mcp",
   "source_url": "https://github.com/plane636/brewfather-mcp",
-  "install": "npx -y brewfather-mcp"
+  "install": "# git clone --depth 1 https://github.com/plane636/brewfather-mcp\n# See source for mcpServers config block"
 }

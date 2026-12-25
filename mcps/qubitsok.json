@@ -3,5 +3,5 @@
   "description": "Quantum computing job search, arXiv paper discovery, and researcher profiles from qubitsok.com.",
   "source_repo": "",
   "source_url": "https://qubitsok.com/mcp",
-  "install": "# git clone --depth 1 https://qubitsok.com/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://qubitsok.com/mcp"
 }

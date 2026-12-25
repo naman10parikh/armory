@@ -3,5 +3,5 @@
   "description": "Summarizes a user's Reddit frontpage, subreddits, and post comments, with optional comment analysis and sorting options.",
   "source_repo": "sinanefeozler/reddit-summarizer-mcp",
   "source_url": "https://github.com/sinanefeozler/reddit-summarizer-mcp",
-  "install": "npx -y reddit-summarizer-mcp"
+  "install": "# git clone --depth 1 https://github.com/sinanefeozler/reddit-summarizer-mcp\n# See source for mcpServers config block"
 }

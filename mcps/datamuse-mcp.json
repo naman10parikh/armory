@@ -3,5 +3,5 @@
   "description": "MCP server for the Datamuse API that enables word finding like synonyms, rhymes, autocomplete, and more.",
   "source_repo": "lacausecrypto/datamuse-mcp",
   "source_url": "https://github.com/lacausecrypto/datamuse-mcp",
-  "install": "npx -y datamuse-mcp"
+  "install": "# git clone --depth 1 https://github.com/lacausecrypto/datamuse-mcp\n# See source for mcpServers config block"
 }

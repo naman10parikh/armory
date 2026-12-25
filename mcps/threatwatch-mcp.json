@@ -3,5 +3,5 @@
   "description": "AI-powered threat intelligence server with real-time alert monitoring and multi-source IOC analysis, enabling security investigations directly in Claude Desktop.",
   "source_repo": "Abraar02/threatwatch-mcp",
   "source_url": "https://github.com/Abraar02/threatwatch-mcp",
-  "install": "npx -y threatwatch-mcp"
+  "install": "# git clone --depth 1 https://github.com/Abraar02/threatwatch-mcp\n# See source for mcpServers config block"
 }

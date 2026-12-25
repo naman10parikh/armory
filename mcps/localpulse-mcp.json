@@ -3,5 +3,5 @@
   "description": "MCP server for value-first cold outreach to local service businesses, enabling personalized cold email generation and lead scoring.",
   "source_repo": "aithx/localpulse-mcp",
   "source_url": "https://github.com/aithx/localpulse-mcp",
-  "install": "npx -y localpulse-mcp"
+  "install": "# git clone --depth 1 https://github.com/aithx/localpulse-mcp\n# See source for mcpServers config block"
 }

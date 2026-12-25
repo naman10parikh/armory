@@ -3,5 +3,5 @@
   "description": "sharedoc-mcp is an MCP stdio server that lets AI agents publish, update, search, and revoke shareable Markdown documents as secret GitHub gists or self-hosted password-protected links with expiry, through eight MCP tools and a single interface.",
   "source_repo": "AugustusW/sharedoc-mcp",
   "source_url": "https://github.com/AugustusW/sharedoc-mcp",
-  "install": "npx -y sharedoc-mcp"
+  "install": "# git clone --depth 1 https://github.com/AugustusW/sharedoc-mcp\n# See source for mcpServers config block"
 }

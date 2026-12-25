@@ -3,5 +3,5 @@
   "description": "MCP server for Google NotebookLM that lets AI agents chat with notebooks, add sources, generate audio overviews, and extract citations via a real Chrome browser.",
   "source_repo": "abderrahim-lectures/gemini-notebook-mcp",
   "source_url": "https://github.com/abderrahim-lectures/gemini-notebook-mcp",
-  "install": "npx -y gemini-notebook-mcp"
+  "install": "# git clone --depth 1 https://github.com/abderrahim-lectures/gemini-notebook-mcp\n# See source for mcpServers config block"
 }

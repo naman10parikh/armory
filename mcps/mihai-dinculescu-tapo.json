@@ -3,5 +3,5 @@
   "description": "Controls TP-Link Tapo smart devices including light bulbs, plugs, power strips, hubs, switches, and sensors.",
   "source_repo": "mihai-dinculescu/tapo",
   "source_url": "https://github.com/mihai-dinculescu/tapo/tree/HEAD/tapo-mcp",
-  "install": "# git clone --depth 1 https://github.com/mihai-dinculescu/tapo/tree/HEAD/tapo-mcp\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/mihai-dinculescu/tapo\n# See source for mcpServers config block"
 }

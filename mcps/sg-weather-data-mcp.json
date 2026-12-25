@@ -3,5 +3,5 @@
   "description": "sg-weather-data-mcp",
   "source_repo": "",
   "source_url": "https://smithery.ai/servers/vdineshk/sg-weather-data-mcp",
-  "install": "# git clone --depth 1 https://smithery.ai/servers/vdineshk/sg-weather-data-mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://smithery.ai/servers/vdineshk/sg-weather-data-mcp"
 }

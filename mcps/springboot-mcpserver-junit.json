@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "dreamcenter/springboot-MCPserver-JUnit",
   "source_url": "https://mcp.so/server/springboot-MCPserver-JUnit/dreamcenter",
-  "install": "# git clone --depth 1 https://mcp.so/server/springboot-MCPserver-JUnit/dreamcenter\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/dreamcenter/springboot-MCPserver-JUnit\n# See source for mcpServers config block"
 }

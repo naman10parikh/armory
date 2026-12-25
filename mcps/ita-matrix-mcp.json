@@ -3,5 +3,5 @@
   "description": "MCP server that searches ITA Matrix for complex flight itineraries, supporting multi-city trips and custom routing codes, to help plan intricate travel plans.",
   "source_repo": "Filip-Kin/ita-matrix-mcp",
   "source_url": "https://github.com/Filip-Kin/ita-matrix-mcp",
-  "install": "npx -y ita-matrix-mcp"
+  "install": "# git clone --depth 1 https://github.com/Filip-Kin/ita-matrix-mcp\n# See source for mcpServers config block"
 }

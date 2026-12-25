@@ -3,5 +3,5 @@
   "description": "Integrates Playwright browser automation with AI models to enable intelligent web interactions, testing, and data extraction.",
   "source_repo": "showfive/playwright-mcp-server",
   "source_url": "https://github.com/showfive/playwright-mcp-server",
-  "install": "npx -y playwright-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/showfive/playwright-mcp-server\n# See source for mcpServers config block"
 }

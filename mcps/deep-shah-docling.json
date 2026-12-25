@@ -3,5 +3,5 @@
   "description": "Integrates IBM's Docling software to parse and convert various document formats into standardized Markdown, enabling efficient document processing and analysis workflows.",
   "source_repo": "deep070203/docling-mcp",
   "source_url": "https://github.com/deep070203/docling-mcp",
-  "install": "npx -y docling-mcp"
+  "install": "# git clone --depth 1 https://github.com/deep070203/docling-mcp\n# See source for mcpServers config block"
 }

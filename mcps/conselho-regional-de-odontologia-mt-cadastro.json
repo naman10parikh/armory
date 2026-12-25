@@ -3,5 +3,5 @@
   "description": "Enables querying official registration data from the Regional Council of Dentistry of Mato Grosso (Brazil) via a single read-only tool, using prepaid credits.",
   "source_repo": "mcp-dir/cro_mt_cadastro-mcp",
   "source_url": "https://github.com/mcp-dir/cro_mt_cadastro-mcp",
-  "install": "npx -y cro_mt_cadastro-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/cro_mt_cadastro-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Converts OpenAPI V3 specifications into MCP server implementations, dynamically generating tools from API endpoint definitions in JSON or YAML format.",
   "source_repo": "jmerelnyc/openapi-mcp",
   "source_url": "https://github.com/jmerelnyc/openapi-mcp",
-  "install": "npx -y openapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/jmerelnyc/openapi-mcp\n# See source for mcpServers config block"
 }

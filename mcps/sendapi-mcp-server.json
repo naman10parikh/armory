@@ -3,5 +3,5 @@
   "description": "Enables any MCP-compatible AI agent to send WhatsApp messages, SMS, OTP codes, and email through a single REST API.",
   "source_repo": "SendAPI-co/sendapi-mcp",
   "source_url": "https://github.com/SendAPI-co/sendapi-mcp",
-  "install": "npx -y sendapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/SendAPI-co/sendapi-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates computer vision and automation libraries to enable AI-assisted control of desktop applications through visual analysis and GUI interactions.",
   "source_repo": "non906/omniparser-autogui-mcp",
   "source_url": "https://github.com/non906/omniparser-autogui-mcp",
-  "install": "npx -y omniparser-autogui-mcp"
+  "install": "# git clone --depth 1 https://github.com/non906/omniparser-autogui-mcp\n# See source for mcpServers config block"
 }

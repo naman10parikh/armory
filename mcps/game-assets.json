@@ -3,5 +3,5 @@
   "description": "Generate game assets with AI including sprites, 3D models, animations, sound effects, music, and voices.",
   "source_repo": "ludo-ai/ludo-mcp",
   "source_url": "https://github.com/ludo-ai/ludo-mcp",
-  "install": "npx -y ludo-mcp"
+  "install": "# git clone --depth 1 https://github.com/ludo-ai/ludo-mcp\n# See source for mcpServers config block"
 }

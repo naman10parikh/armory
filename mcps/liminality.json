@@ -3,5 +3,5 @@
   "description": "A hosted MCP server that breaks hard questions or decisions into sub-questions grounded in real tools, returning a verifiable answer.",
   "source_repo": "jaybro2042-alt/liminality-mcp",
   "source_url": "https://github.com/jaybro2042-alt/liminality-mcp",
-  "install": "npx -y liminality-mcp"
+  "install": "# git clone --depth 1 https://github.com/jaybro2042-alt/liminality-mcp\n# See source for mcpServers config block"
 }

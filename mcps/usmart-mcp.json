@@ -3,5 +3,5 @@
   "description": "A local-first MCP server that provides read-only access to uSMART Singapore account, positions, orders, market quotes, historical K-lines, and health checks.",
   "source_repo": "liusheldon238/usmart-mcp",
   "source_url": "https://github.com/liusheldon238/usmart-mcp",
-  "install": "npx -y usmart-mcp"
+  "install": "# git clone --depth 1 https://github.com/liusheldon238/usmart-mcp\n# See source for mcpServers config block"
 }

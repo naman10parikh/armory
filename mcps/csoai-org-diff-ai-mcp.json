@@ -3,5 +3,5 @@
   "description": "Tools for computing, visualizing, and analyzing code and text differences.",
   "source_repo": "csoai-org/diff-ai-mcp",
   "source_url": "https://github.com/csoai-org/diff-ai-mcp",
-  "install": "npx -y diff-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/diff-ai-mcp\n# See source for mcpServers config block"
 }

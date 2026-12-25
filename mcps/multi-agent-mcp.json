@@ -3,5 +3,5 @@
   "description": "Transforms your IDE into an autonomous multi-agent coding assistant that orchestrates complex codebase refactoring using LangGraph and LiteLLM.",
   "source_repo": "R-Mabasha/Multi-Agent-Mcp",
   "source_url": "https://github.com/R-Mabasha/Multi-Agent-Mcp",
-  "install": "npx -y Multi-Agent-Mcp"
+  "install": "# git clone --depth 1 https://github.com/R-Mabasha/Multi-Agent-Mcp\n# See source for mcpServers config block"
 }

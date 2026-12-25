@@ -3,5 +3,5 @@
   "description": "Single-tenant MCP server for Polish KSeF e-invoice workflows, supporting local stdio testing, draft management, and invoice submission with safety gates.",
   "source_repo": "olegtyshcneko/ksef-mcp",
   "source_url": "https://github.com/olegtyshcneko/ksef-mcp",
-  "install": "npx -y ksef-mcp"
+  "install": "# git clone --depth 1 https://github.com/olegtyshcneko/ksef-mcp\n# See source for mcpServers config block"
 }

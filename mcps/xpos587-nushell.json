@@ -3,5 +3,5 @@
   "description": "Provides direct access to Nushell's modern shell environment with structured data processing, command execution, background process management, and fast code editing capabilities.",
   "source_repo": "xpos587/nu-mcp",
   "source_url": "https://github.com/xpos587/nu-mcp",
-  "install": "npx -y nu-mcp"
+  "install": "# git clone --depth 1 https://github.com/xpos587/nu-mcp\n# See source for mcpServers config block"
 }

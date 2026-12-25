@@ -3,5 +3,5 @@
   "description": "Enables IT helpdesk automation by classifying support tickets, estimating priority, generating troubleshooting steps, and predicting resolution times through MCP tools.",
   "source_repo": "shreeshail07/IT-HelpDesk-MCP",
   "source_url": "https://github.com/shreeshail07/IT-HelpDesk-MCP",
-  "install": "npx -y IT-HelpDesk-MCP"
+  "install": "# git clone --depth 1 https://github.com/shreeshail07/IT-HelpDesk-MCP\n# See source for mcpServers config block"
 }

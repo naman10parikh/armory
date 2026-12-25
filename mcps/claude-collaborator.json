@@ -3,5 +3,5 @@
   "description": "Enables multi-AI collaboration with Claude and GLM for C# codebases, providing auto-learning, persistent memory, and creative brainstorming to assist development.",
   "source_repo": "coreeye/claude-collaborator-learning-mcp",
   "source_url": "https://github.com/coreeye/claude-collaborator-learning-mcp",
-  "install": "npx -y claude-collaborator-learning-mcp"
+  "install": "# git clone --depth 1 https://github.com/coreeye/claude-collaborator-learning-mcp\n# See source for mcpServers config block"
 }

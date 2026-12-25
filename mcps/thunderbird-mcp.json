@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that lets Claude read and search emails from Thunderbird accounts and access contacts, working directly with profile files.",
   "source_repo": "elphiene/thunderbird-mcp",
   "source_url": "https://github.com/elphiene/thunderbird-mcp",
-  "install": "npx -y thunderbird-mcp"
+  "install": "# git clone --depth 1 https://github.com/elphiene/thunderbird-mcp\n# See source for mcpServers config block"
 }

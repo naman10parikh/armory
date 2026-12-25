@@ -3,5 +3,5 @@
   "description": "MCP server to drive a local JDownloader 2 instance through its entire download lifecycle, including adding links/containers, linkgrabber management, queue control, priority, force-start, progress tracking, and cleanup.",
   "source_repo": "swe-sanad/jdownloader-mcp",
   "source_url": "https://github.com/swe-sanad/jdownloader-mcp",
-  "install": "npx -y jdownloader-mcp"
+  "install": "# git clone --depth 1 https://github.com/swe-sanad/jdownloader-mcp\n# See source for mcpServers config block"
 }

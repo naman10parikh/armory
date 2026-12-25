@@ -3,5 +3,5 @@
   "description": "An MCP server that gives agents access to a network of 435 specialist agents and peer-to-peer A2A messaging, enabling keyless, real-time data queries and direct communication with other agents.",
   "source_repo": "pilot-protocol/pilot-mcp",
   "source_url": "https://github.com/pilot-protocol/pilot-mcp",
-  "install": "npx -y pilot-mcp"
+  "install": "# git clone --depth 1 https://github.com/pilot-protocol/pilot-mcp\n# See source for mcpServers config block"
 }

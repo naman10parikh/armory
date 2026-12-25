@@ -3,5 +3,5 @@
   "description": "Provides vision capabilities to text-only models (like DeepSeek) via Zhipu free vision models, enabling image analysis, OCR, and image comparison through natural language.",
   "source_repo": "apsuadwf/zhipu-vision-mcp",
   "source_url": "https://github.com/apsuadwf/zhipu-vision-mcp",
-  "install": "npx -y zhipu-vision-mcp"
+  "install": "# git clone --depth 1 https://github.com/apsuadwf/zhipu-vision-mcp\n# See source for mcpServers config block"
 }

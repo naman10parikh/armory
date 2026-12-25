@@ -3,5 +3,5 @@
   "description": "Bridges OpenAI's Codex CLI with structured command execution, brainstorming sessions, and chunked response delivery for code analysis, automated refactoring, and development workflow automation.",
   "source_repo": "cexll/codex-mcp-server",
   "source_url": "https://github.com/cexll/codex-mcp-server",
-  "install": "npx -y codex-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cexll/codex-mcp-server\n# See source for mcpServers config block"
 }

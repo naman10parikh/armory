@@ -3,5 +3,5 @@
   "description": "MCP server enabling Claude to consult Codex (GPT-5.x) mid-task for second opinions, plan/diff review, brainstorming, and codebase exploration via structured debates and permission-controlled interactions.",
   "source_repo": "Tritlo/codex-fusion-mcp",
   "source_url": "https://github.com/Tritlo/codex-fusion-mcp",
-  "install": "npx -y codex-fusion-mcp"
+  "install": "# git clone --depth 1 https://github.com/Tritlo/codex-fusion-mcp\n# See source for mcpServers config block"
 }

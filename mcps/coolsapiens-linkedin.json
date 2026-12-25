@@ -3,5 +3,5 @@
   "description": "Provides AI tools with secure access to a LinkedIn network, connections, and direct messages.",
   "source_repo": "coolsapiens/linkedin-mcp",
   "source_url": "https://github.com/coolsapiens/linkedin-mcp",
-  "install": "npx -y linkedin-mcp"
+  "install": "# git clone --depth 1 https://github.com/coolsapiens/linkedin-mcp\n# See source for mcpServers config block"
 }

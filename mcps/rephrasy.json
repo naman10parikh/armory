@@ -3,5 +3,5 @@
   "description": "Enables humanizing AI-generated text and checking AI-detection scores directly from MCP-compatible clients like Claude and Cursor using the Rephrasy API.",
   "source_repo": "rephrasyai/rephrasy-mcp",
   "source_url": "https://github.com/rephrasyai/rephrasy-mcp",
-  "install": "npx -y rephrasy-mcp"
+  "install": "# git clone --depth 1 https://github.com/rephrasyai/rephrasy-mcp\n# See source for mcpServers config block"
 }

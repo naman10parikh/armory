@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "aldrin-labs/marginfi-mcp-server",
   "source_url": "https://mcp.so/server/marginfi-mcp-server/aldrin-labs",
-  "install": "npx -y marginfi-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/aldrin-labs/marginfi-mcp-server\n# See source for mcpServers config block"
 }

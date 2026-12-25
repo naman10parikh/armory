@@ -3,5 +3,5 @@
   "description": "Enables searching outdoor trails by name or place, retrieving route details, elevation profiles, and optional weather forecasts via Windy.",
   "source_repo": "chiraggahujaa/trails-mcp",
   "source_url": "https://github.com/chiraggahujaa/trails-mcp",
-  "install": "npx -y trails-mcp"
+  "install": "# git clone --depth 1 https://github.com/chiraggahujaa/trails-mcp\n# See source for mcpServers config block"
 }

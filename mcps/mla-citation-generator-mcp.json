@@ -3,5 +3,5 @@
   "description": "Provides read-only access to the MLA Citation Generator's site overview, FAQs, and official links for AI clients to fetch canonical information about the free MLA 9th edition citation tool.",
   "source_repo": "rocnubie/mla-citation-generator-mcp",
   "source_url": "https://github.com/rocnubie/mla-citation-generator-mcp",
-  "install": "npx -y mla-citation-generator-mcp"
+  "install": "# git clone --depth 1 https://github.com/rocnubie/mla-citation-generator-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with the Serper API to perform web searches, enabling efficient retrieval and processing of up-to-date web content for applications.",
   "source_repo": "muka/web-search-mcp",
   "source_url": "https://github.com/muka/web-search-mcp",
-  "install": "npx -y web-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/muka/web-search-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Comparison intelligence tool with live evidence from 20 sources using PESTLE, VS, and Deep Research frameworks.",
   "source_repo": "nadine302324-commits/lexicon-mcp-server",
   "source_url": "https://github.com/nadine302324-commits/lexicon-mcp-server",
-  "install": "npx -y lexicon-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/nadine302324-commits/lexicon-mcp-server\n# See source for mcpServers config block"
 }

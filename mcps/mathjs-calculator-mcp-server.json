@@ -3,5 +3,5 @@
   "description": "Provides mathematical calculation capabilities using MathJS, enabling expression evaluation and derivative calculation.",
   "source_repo": "edwardpwtsoi/mathjs-mcp",
   "source_url": "https://github.com/edwardpwtsoi/mathjs-mcp",
-  "install": "npx -y mathjs-mcp"
+  "install": "# git clone --depth 1 https://github.com/edwardpwtsoi/mathjs-mcp\n# See source for mcpServers config block"
 }

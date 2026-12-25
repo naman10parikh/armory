@@ -3,5 +3,5 @@
   "description": "Integrates with Folderr's API to enable management and communication with Folderr Assistants, facilitating tasks like listing assistants and sending questions.",
   "source_repo": "folderr-tech/folderr-mcp-server",
   "source_url": "https://github.com/folderr-tech/folderr-mcp-server",
-  "install": "npx -y folderr-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/folderr-tech/folderr-mcp-server\n# See source for mcpServers config block"
 }

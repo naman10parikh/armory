@@ -3,5 +3,5 @@
   "description": "Institutional-grade quantitative stock analysis and research signals for AI agents via the Model Context Protocol (MCP).",
   "source_repo": "haiyunsky/hpsilab-mcp-server",
   "source_url": "https://github.com/haiyunsky/hpsilab-mcp-server",
-  "install": "npx -y hpsilab-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/haiyunsky/hpsilab-mcp-server\n# See source for mcpServers config block"
 }

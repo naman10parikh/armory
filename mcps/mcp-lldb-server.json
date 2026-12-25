@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to start and manage LLDB debugging sessions, including loading programs, setting breakpoints, stepping through code, and examining memory.",
   "source_repo": "ankur106/LLDB_MCP",
   "source_url": "https://github.com/ankur106/LLDB_MCP",
-  "install": "npx -y LLDB_MCP"
+  "install": "# git clone --depth 1 https://github.com/ankur106/LLDB_MCP\n# See source for mcpServers config block"
 }

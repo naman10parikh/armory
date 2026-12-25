@@ -3,5 +3,5 @@
   "description": "A vector-DB MCP server that gives Claude conversational memory by storing solved problems and solutions as vectors and retrieving relevant ones when a new request resembles a past solution.",
   "source_repo": "Ak1Ena/vector-db-mcp",
   "source_url": "https://github.com/Ak1Ena/vector-db-mcp",
-  "install": "npx -y vector-db-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ak1Ena/vector-db-mcp\n# See source for mcpServers config block"
 }

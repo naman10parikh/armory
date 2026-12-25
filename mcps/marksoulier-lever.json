@@ -3,5 +3,5 @@
   "description": "Connects to the Lever financial planning app for accessing and managing personal financial plans.",
   "source_repo": "marksoulier/lever-mcp",
   "source_url": "https://github.com/marksoulier/lever-mcp",
-  "install": "npx -y lever-mcp"
+  "install": "# git clone --depth 1 https://github.com/marksoulier/lever-mcp\n# See source for mcpServers config block"
 }

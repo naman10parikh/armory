@@ -3,5 +3,5 @@
   "description": "Manage UniFi network devices, clients, and settings through the official UniFi API.",
   "source_repo": "enuno/unifi-mcp-server",
   "source_url": "https://github.com/enuno/unifi-mcp-server",
-  "install": "npx -y unifi-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/enuno/unifi-mcp-server\n# See source for mcpServers config block"
 }

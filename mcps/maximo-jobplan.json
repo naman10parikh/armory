@@ -3,5 +3,5 @@
   "description": "Enables natural language interactions for creating, querying, updating, and deleting job plans in IBM Maximo.",
   "source_repo": "ibm-self-serve-assets/Bob-driven-Integration-for-Maximo-via-MCP",
   "source_url": "https://github.com/ibm-self-serve-assets/Bob-driven-Integration-for-Maximo-via-MCP",
-  "install": "npx -y Bob-driven-Integration-for-Maximo-via-MCP"
+  "install": "# git clone --depth 1 https://github.com/ibm-self-serve-assets/Bob-driven-Integration-for-Maximo-via-MCP\n# See source for mcpServers config block"
 }

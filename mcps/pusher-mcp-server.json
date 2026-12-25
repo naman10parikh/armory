@@ -3,5 +3,5 @@
   "description": "Trigger events and manage realtime messaging on Pusher.",
   "source_repo": "crashbytes/pusher-mcp-server",
   "source_url": "https://github.com/crashbytes/pusher-mcp-server",
-  "install": "npx -y pusher-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/crashbytes/pusher-mcp-server\n# See source for mcpServers config block"
 }

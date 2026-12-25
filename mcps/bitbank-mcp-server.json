@@ -3,5 +3,5 @@
   "description": "MCP server for bitbank cryptocurrency exchange enabling ticker, candlestick, order book, and transaction data retrieval.",
   "source_repo": "bitbankinc/bitbank-mcp-server",
   "source_url": "https://github.com/bitbankinc/bitbank-mcp-server",
-  "install": "npx -y bitbank-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/bitbankinc/bitbank-mcp-server\n# See source for mcpServers config block"
 }

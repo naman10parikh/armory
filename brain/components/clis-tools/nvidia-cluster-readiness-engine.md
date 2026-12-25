@@ -5,7 +5,7 @@ description: >
   NVIDIA Cluster Readiness Engine
 source_repo: NVIDIA/cluster-readiness-engine
 source_url: https://github.com/NVIDIA/cluster-readiness-engine
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 102
@@ -21,7 +21,7 @@ pushed_at: "2026-12-21T19:24:30Z"
 NVIDIA Cluster Readiness Engine
 
 ## When to use it
-See the source: https://github.com/NVIDIA/cluster-readiness-engine
+Use it to prove a Kubernetes GPU cluster is ready before work lands on it. It needs the NVIDIA GPU Operator.
 
 ## How to install / invoke
 See the source README: https://github.com/NVIDIA/cluster-readiness-engine

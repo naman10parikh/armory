@@ -3,5 +3,5 @@
   "description": "A lightweight Postgres MCP server for safe database exploration and query analysis, read-only by default, with multi-database support.",
   "source_repo": "andre-c-andersen/pg-mcp",
   "source_url": "https://github.com/andre-c-andersen/pg-mcp",
-  "install": "npx -y pg-mcp"
+  "install": "# git clone --depth 1 https://github.com/andre-c-andersen/pg-mcp\n# See source for mcpServers config block"
 }

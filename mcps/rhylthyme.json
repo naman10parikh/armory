@@ -3,5 +3,5 @@
   "description": "Creates interactive schedule visualizations with parallel tracks, dependencies, and live timers.",
   "source_repo": "rhylthyme/rhylthyme-mcp",
   "source_url": "https://github.com/rhylthyme/rhylthyme-mcp",
-  "install": "npx -y rhylthyme-mcp"
+  "install": "# git clone --depth 1 https://github.com/rhylthyme/rhylthyme-mcp\n# See source for mcpServers config block"
 }

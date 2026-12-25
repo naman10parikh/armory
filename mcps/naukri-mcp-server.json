@@ -3,5 +3,5 @@
   "description": "MCP server for scraping and managing Naukri job postings, with tracking, filtering, and Excel export capabilities.",
   "source_repo": "pcsuper50/Naukri-mcp-server",
   "source_url": "https://github.com/pcsuper50/Naukri-mcp-server",
-  "install": "npx -y Naukri-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/pcsuper50/Naukri-mcp-server\n# See source for mcpServers config block"
 }

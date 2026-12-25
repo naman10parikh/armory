@@ -3,5 +3,5 @@
   "description": "Provides SQLite database analytics operations through MCP, enabling AI assistants to connect, query, explore schema, and export data from SQLite databases.",
   "source_repo": "khuyentran1401/database-analytics-mcp",
   "source_url": "https://github.com/khuyentran1401/database-analytics-mcp",
-  "install": "npx -y database-analytics-mcp"
+  "install": "# git clone --depth 1 https://github.com/khuyentran1401/database-analytics-mcp\n# See source for mcpServers config block"
 }

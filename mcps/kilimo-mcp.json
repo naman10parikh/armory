@@ -3,5 +3,5 @@
   "description": "Provides Kenya precision agriculture tools via MCP, including crop calendar, fertilizer guide, pest alerts, and KALRO crop variety recommendations.",
   "source_repo": "gabrielmahia/kilimo-mcp",
   "source_url": "https://github.com/gabrielmahia/kilimo-mcp",
-  "install": "npx -y kilimo-mcp"
+  "install": "# git clone --depth 1 https://github.com/gabrielmahia/kilimo-mcp\n# See source for mcpServers config block"
 }

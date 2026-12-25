@@ -3,5 +3,5 @@
   "description": "Enables LLMs and MCP clients to interact programmatically with Flux, Volt, and Mesh simulation web applications via WebSocket relay.",
   "source_repo": "physbox-io/physbox-mcp",
   "source_url": "https://github.com/physbox-io/physbox-mcp",
-  "install": "npx -y physbox-mcp"
+  "install": "# git clone --depth 1 https://github.com/physbox-io/physbox-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Connects multiple AI agents (Codex, Claude Code, Grok, etc.) into a coordinated, auditable team with shared memory, task ownership, and human oversight, enabling parallel collaboration without conflicts.",
   "source_repo": "Hoylon/peerbridge-mcp",
   "source_url": "https://github.com/Hoylon/peerbridge-mcp",
-  "install": "npx -y peerbridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/Hoylon/peerbridge-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Search 47,000+ marketing agencies and get AI-matched with fitted agencies, from Pick an Agency.",
   "source_repo": "Natden444/pickanagency-mcp",
   "source_url": "https://github.com/Natden444/pickanagency-mcp",
-  "install": "npx -y pickanagency-mcp"
+  "install": "# git clone --depth 1 https://github.com/Natden444/pickanagency-mcp\n# See source for mcpServers config block"
 }

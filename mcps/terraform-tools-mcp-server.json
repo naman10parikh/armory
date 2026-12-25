@@ -3,5 +3,5 @@
   "description": "Exposes Terraform/Terragrunt tooling as Claude Code tools for generating variables.tf and mock outputs automatically from input files.",
   "source_repo": "iqnupe/terraform-tools-mcp-server",
   "source_url": "https://github.com/iqnupe/terraform-tools-mcp-server",
-  "install": "npx -y terraform-tools-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/iqnupe/terraform-tools-mcp-server\n# See source for mcpServers config block"
 }

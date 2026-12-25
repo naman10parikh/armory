@@ -3,5 +3,5 @@
   "description": "MCP server to send physical letters and faxes via PixelLetter, including registered mail, order cancellation, and account balance checks.",
   "source_repo": "bitterdev/pixelletter-mcp",
   "source_url": "https://github.com/bitterdev/pixelletter-mcp",
-  "install": "npx -y pixelletter-mcp"
+  "install": "# git clone --depth 1 https://github.com/bitterdev/pixelletter-mcp\n# See source for mcpServers config block"
 }

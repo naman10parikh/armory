@@ -3,5 +3,5 @@
   "description": "Cited product-review verdicts from real user voices across Reddit, Hacker News, YouTube, and Trustpilot.",
   "source_repo": "patheras/gyibb-mcp",
   "source_url": "https://github.com/patheras/gyibb-mcp",
-  "install": "npx -y gyibb-mcp"
+  "install": "# git clone --depth 1 https://github.com/patheras/gyibb-mcp\n# See source for mcpServers config block"
 }

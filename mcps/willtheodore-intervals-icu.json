@@ -3,5 +3,5 @@
   "description": "Integrates with Intervals.icu training data for querying activities, managing workouts, and tracking fitness metrics.",
   "source_repo": "willtheodore/intervals-icu-mcp",
   "source_url": "https://github.com/willtheodore/intervals-icu-mcp",
-  "install": "npx -y intervals-icu-mcp"
+  "install": "# git clone --depth 1 https://github.com/willtheodore/intervals-icu-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with HireBase Job API to enable job searching with extensive filtering options and detailed job information retrieval for career exploration and job seeking",
   "source_repo": "jhgaylor/hirebase-mcp",
   "source_url": "https://github.com/jhgaylor/hirebase-mcp",
-  "install": "npx -y hirebase-mcp"
+  "install": "# git clone --depth 1 https://github.com/jhgaylor/hirebase-mcp\n# See source for mcpServers config block"
 }

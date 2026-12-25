@@ -3,5 +3,5 @@
   "description": "Data privacy analysis and compliance tools for handling sensitive information.",
   "source_repo": "csoai-org/dataprivacy-ai-mcp",
   "source_url": "https://github.com/csoai-org/dataprivacy-ai-mcp",
-  "install": "npx -y dataprivacy-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/dataprivacy-ai-mcp\n# See source for mcpServers config block"
 }

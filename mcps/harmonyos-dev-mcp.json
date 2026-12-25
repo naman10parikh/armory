@@ -3,5 +3,5 @@
   "description": "Enables HarmonyOS device discovery, app build and deployment, UI automation, E2E inspection, and log validation through MCP tools.",
   "source_repo": "Deslord319/harmonyos-dev-mcp",
   "source_url": "https://github.com/Deslord319/harmonyos-dev-mcp",
-  "install": "npx -y harmonyos-dev-mcp"
+  "install": "# git clone --depth 1 https://github.com/Deslord319/harmonyos-dev-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides live Formula 1 data such as driver standings, race results, and schedule for the current season, enabling users to ask about F1 without stale training data.",
   "source_repo": "TommyKisly/f1-mcp",
   "source_url": "https://github.com/TommyKisly/f1-mcp",
-  "install": "npx -y f1-mcp"
+  "install": "# git clone --depth 1 https://github.com/TommyKisly/f1-mcp\n# See source for mcpServers config block"
 }

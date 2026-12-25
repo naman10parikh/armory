@@ -3,5 +3,5 @@
   "description": "Manage Instagram and Threads content, analytics, and engagement through Meta's Graph API v25.0.",
   "source_repo": "mikusnuz/meta-mcp",
   "source_url": "https://github.com/mikusnuz/meta-mcp",
-  "install": "npx -y meta-mcp"
+  "install": "# git clone --depth 1 https://github.com/mikusnuz/meta-mcp\n# See source for mcpServers config block"
 }

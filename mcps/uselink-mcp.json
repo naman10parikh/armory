@@ -3,5 +3,5 @@
   "description": "MCP server to publish HTML/Markdown docs, upload assets, and reply to stakeholder comments on uselink.app directly from AI tools like Claude and Cursor.",
   "source_repo": "c0x12c/uselink-mcp",
   "source_url": "https://github.com/c0x12c/uselink-mcp",
-  "install": "npx -y uselink-mcp"
+  "install": "# git clone --depth 1 https://github.com/c0x12c/uselink-mcp\n# See source for mcpServers config block"
 }

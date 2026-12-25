@@ -3,5 +3,5 @@
   "description": "Email platform integration with 18 tools for sending, templates, campaigns, and contact management.",
   "source_repo": "sendwithxmit/xmit-mcp",
   "source_url": "https://github.com/sendwithxmit/xmit-mcp",
-  "install": "npx -y xmit-mcp"
+  "install": "# git clone --depth 1 https://github.com/sendwithxmit/xmit-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying Turkish economic data (inflation, FX rates, policy rates, etc.) from TCMB EVDS via curated tools, preventing LLM hallucination.",
   "source_repo": "denizcakiroglu322/evds-mcp-server",
   "source_url": "https://github.com/denizcakiroglu322/evds-mcp-server",
-  "install": "npx -y evds-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/denizcakiroglu322/evds-mcp-server\n# See source for mcpServers config block"
 }

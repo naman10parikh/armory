@@ -3,5 +3,5 @@
   "description": "MCP server for mobile device testing with iOS simulators, Android emulators, and USB devices, managing Maestro flows, device diagnostics, screenshots, logs, and React Native/Expo development plumbing.",
   "source_repo": "anthonysbr/mobile-agent-mcp",
   "source_url": "https://github.com/anthonysbr/mobile-agent-mcp",
-  "install": "npx -y mobile-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/anthonysbr/mobile-agent-mcp\n# See source for mcpServers config block"
 }

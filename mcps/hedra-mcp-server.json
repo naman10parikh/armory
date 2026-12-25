@@ -3,5 +3,5 @@
   "description": "Enables browsing Hedra's model catalog and managing AI generation jobs, including submitting, polling, and uploading files, through MCP clients.",
   "source_repo": "HemanthDonga/hedra-mcp-server",
   "source_url": "https://github.com/HemanthDonga/hedra-mcp-server",
-  "install": "npx -y hedra-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/HemanthDonga/hedra-mcp-server\n# See source for mcpServers config block"
 }

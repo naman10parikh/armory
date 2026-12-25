@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for searching, comparing, and recommending UK gyms using the public LocalGym Agent API.",
   "source_repo": "lo-nau/localgym-mcp-server",
   "source_url": "https://github.com/lo-nau/localgym-mcp-server",
-  "install": "npx -y localgym-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/lo-nau/localgym-mcp-server\n# See source for mcpServers config block"
 }

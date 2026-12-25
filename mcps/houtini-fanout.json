@@ -3,5 +3,5 @@
   "description": "Content gap analysis tool that identifies which user queries your content answers and which it misses",
   "source_repo": "houtini-ai/fanout-mcp",
   "source_url": "https://github.com/houtini-ai/fanout-mcp",
-  "install": "npx -y fanout-mcp"
+  "install": "# git clone --depth 1 https://github.com/houtini-ai/fanout-mcp\n# See source for mcpServers config block"
 }

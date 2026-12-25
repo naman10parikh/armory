@@ -3,5 +3,5 @@
   "description": "An MCP server for scraping product data from Taobao/Tmall and JD.com, providing 8 tools for scraping, task management, notifications, and system control.",
   "source_repo": "jhongjun1981/taobao-scraper-mcp",
   "source_url": "https://github.com/jhongjun1981/taobao-scraper-mcp",
-  "install": "npx -y taobao-scraper-mcp"
+  "install": "# git clone --depth 1 https://github.com/jhongjun1981/taobao-scraper-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Query Lithuanian cybersecurity data — regulations, decisions, and requirements from NKSC — directly from AI assistants.",
   "source_repo": "Ansvar-Systems/lithuanian-cybersecurity-mcp",
   "source_url": "https://github.com/Ansvar-Systems/lithuanian-cybersecurity-mcp",
-  "install": "npx -y lithuanian-cybersecurity-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ansvar-Systems/lithuanian-cybersecurity-mcp\n# See source for mcpServers config block"
 }

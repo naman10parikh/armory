@@ -3,5 +3,5 @@
   "description": "Seedream image generation API integration for AI-powered visual content creation",
   "source_repo": "wearzdk/seedream-image-mcp",
   "source_url": "https://github.com/wearzdk/seedream-image-mcp",
-  "install": "npx -y seedream-image-mcp"
+  "install": "# git clone --depth 1 https://github.com/wearzdk/seedream-image-mcp\n# See source for mcpServers config block"
 }

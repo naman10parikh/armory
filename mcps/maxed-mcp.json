@@ -3,5 +3,5 @@
   "description": "MCP server providing deterministic accounting tools for AI agents, including bank statement parsing, document classification, money math, and webhook verification.",
   "source_repo": "Maxed-OSS/maxed-mcp",
   "source_url": "https://github.com/Maxed-OSS/maxed-mcp",
-  "install": "npx -y maxed-mcp"
+  "install": "# git clone --depth 1 https://github.com/Maxed-OSS/maxed-mcp\n# See source for mcpServers config block"
 }

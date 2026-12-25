@@ -3,5 +3,5 @@
   "description": "Enables deploying sites, managing databases, and troubleshooting deployments on Hostwares from AI assistants.",
   "source_repo": "iammaksudul/hostwares-mcp",
   "source_url": "https://github.com/iammaksudul/hostwares-mcp",
-  "install": "npx -y hostwares-mcp"
+  "install": "# git clone --depth 1 https://github.com/iammaksudul/hostwares-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables semantic and keyword search across AI work sessions, learnings, reflections, failures, research, and relationships stored in PAI's MEMORY directory.",
   "source_repo": "srieg/pai-memory-mcp",
   "source_url": "https://github.com/srieg/pai-memory-mcp",
-  "install": "npx -y pai-memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/srieg/pai-memory-mcp\n# See source for mcpServers config block"
 }

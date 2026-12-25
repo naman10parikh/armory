@@ -3,5 +3,5 @@
   "description": "MCP server for automated compliance analysis of Basic Projects and Terms of Reference against SERPRO's checklist. Send a PDF and get a compliance index, prioritized findings, and reports in multiple formats.",
   "source_repo": "charlesmmorais/conformidade-pbtr-mcp",
   "source_url": "https://github.com/charlesmmorais/conformidade-pbtr-mcp",
-  "install": "npx -y conformidade-pbtr-mcp"
+  "install": "# git clone --depth 1 https://github.com/charlesmmorais/conformidade-pbtr-mcp\n# See source for mcpServers config block"
 }

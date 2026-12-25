@@ -3,5 +3,5 @@
   "description": "Bridges AI models with the ARC enterprise framework, enabling documentation search, API integration, code generation, and deployment assistance for cloud-native application development.",
   "source_repo": "maxmurphySF/arc-mcp-server",
   "source_url": "https://github.com/maxmurphySF/arc-mcp-server",
-  "install": "npx -y arc-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/maxmurphySF/arc-mcp-server\n# See source for mcpServers config block"
 }

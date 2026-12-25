@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "SouravKumarBarman/twitter-mcp-server",
   "source_url": "https://mcp.so/server/twitter-mcp-server/SouravKumarBarman",
-  "install": "npx -y twitter-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/SouravKumarBarman/twitter-mcp-server\n# See source for mcpServers config block"
 }

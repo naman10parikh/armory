@@ -3,5 +3,5 @@
   "description": "A local MCP server that lets Claude use your Facebook account through the normal website in a real Chrome window, with read-only tools and staged, confirmable write actions.",
   "source_repo": "Mrshahidali420/facebook-web-mcp",
   "source_url": "https://github.com/Mrshahidali420/facebook-web-mcp",
-  "install": "npx -y facebook-web-mcp"
+  "install": "# git clone --depth 1 https://github.com/Mrshahidali420/facebook-web-mcp\n# See source for mcpServers config block"
 }

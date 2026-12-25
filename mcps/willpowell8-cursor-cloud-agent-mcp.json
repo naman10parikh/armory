@@ -3,5 +3,5 @@
   "description": "Enables programmatic control of Cursor's cloud-based AI agents for automated code generation and repository management via standardized MCP tools.",
   "source_repo": "willpowell8/cursor-cloud-agent-mcp",
   "source_url": "https://github.com/willpowell8/cursor-cloud-agent-mcp",
-  "install": "npx -y cursor-cloud-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/willpowell8/cursor-cloud-agent-mcp\n# See source for mcpServers config block"
 }

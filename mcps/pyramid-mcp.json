@@ -3,5 +3,5 @@
   "description": "Exposes Pyramid web application endpoints as Model Context Protocol (MCP) tools, enabling AI assistants to interact with Pyramid apps via natural language.",
   "source_repo": "cartaorobbin/pyramid-mcp",
   "source_url": "https://github.com/cartaorobbin/pyramid-mcp",
-  "install": "npx -y pyramid-mcp"
+  "install": "# git clone --depth 1 https://github.com/cartaorobbin/pyramid-mcp\n# See source for mcpServers config block"
 }

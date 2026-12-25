@@ -3,5 +3,5 @@
   "description": "Lets AI assistants send and inspect transactional email via the CamelMailer platform.",
   "source_repo": "camelmailer/camelmailer-mcp",
   "source_url": "https://github.com/camelmailer/camelmailer-mcp",
-  "install": "npx -y camelmailer-mcp"
+  "install": "# git clone --depth 1 https://github.com/camelmailer/camelmailer-mcp\n# See source for mcpServers config block"
 }

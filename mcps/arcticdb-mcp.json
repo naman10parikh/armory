@@ -3,5 +3,5 @@
   "description": "An MCP server for structured read/write access to ArcticDB, enabling AI assistants to automate symbol updates, batch jobs, and time-series queries with built-in versioning.",
   "source_repo": "YMuskrat/arcticdb_mcp",
   "source_url": "https://github.com/YMuskrat/arcticdb_mcp",
-  "install": "npx -y arcticdb_mcp"
+  "install": "# git clone --depth 1 https://github.com/YMuskrat/arcticdb_mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Bridges a Matrix room with Claude Code's claude/channel feature, enabling chat from Matrix to interact with a running Claude Code session.",
   "source_repo": "jouve/matrix-channel-mcp",
   "source_url": "https://github.com/jouve/matrix-channel-mcp",
-  "install": "npx -y matrix-channel-mcp"
+  "install": "# git clone --depth 1 https://github.com/jouve/matrix-channel-mcp\n# See source for mcpServers config block"
 }

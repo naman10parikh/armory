@@ -3,5 +3,5 @@
   "description": "Automates job applications using a real browser to fill forms on Greenhouse, Lever, Workday, and LinkedIn.",
   "source_repo": "preetrajdeo/autoapply-mcp",
   "source_url": "https://github.com/preetrajdeo/autoapply-mcp",
-  "install": "npx -y autoapply-mcp"
+  "install": "# git clone --depth 1 https://github.com/preetrajdeo/autoapply-mcp\n# See source for mcpServers config block"
 }

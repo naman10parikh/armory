@@ -3,5 +3,5 @@
   "description": "Convert currencies, get FX rates, and query historical ECB exchange rate data via MCP.",
   "source_repo": "cyanheads/exchange-rates-mcp-server",
   "source_url": "https://github.com/cyanheads/exchange-rates-mcp-server",
-  "install": "npx -y exchange-rates-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/exchange-rates-mcp-server\n# See source for mcpServers config block"
 }

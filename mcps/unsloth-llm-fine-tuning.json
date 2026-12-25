@@ -3,5 +3,5 @@
   "description": "Unsloth's MCP server optimizes large language model fine-tuning by reducing VRAM usage and training time, supporting 4-bit quantization and extended context length for models like Llama, Mistral, and Phi.",
   "source_repo": "ototao/unsloth-mcp-server",
   "source_url": "https://github.com/ototao/unsloth-mcp-server",
-  "install": "npx -y unsloth-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ototao/unsloth-mcp-server\n# See source for mcpServers config block"
 }

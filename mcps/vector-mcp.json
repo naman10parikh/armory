@@ -3,5 +3,5 @@
   "description": "A production-grade MCP server for integrating RAG into AI agents, supporting multiple vector databases with enterprise security and dynamic tool selection.",
   "source_repo": "Knuckles-Team/vector-mcp",
   "source_url": "https://github.com/Knuckles-Team/vector-mcp",
-  "install": "npx -y vector-mcp"
+  "install": "# git clone --depth 1 https://github.com/Knuckles-Team/vector-mcp\n# See source for mcpServers config block"
 }

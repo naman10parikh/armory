@@ -3,5 +3,5 @@
   "description": "Enables querying official electronic service invoice (NFS-e) data from the Recife city government through a read-only, hosted MCP server with pay-per-use prepaid credits.",
   "source_repo": "mcp-dir/pref_pe_recife_nfs-mcp",
   "source_url": "https://github.com/mcp-dir/pref_pe_recife_nfs-mcp",
-  "install": "npx -y pref_pe_recife_nfs-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/pref_pe_recife_nfs-mcp\n# See source for mcpServers config block"
 }

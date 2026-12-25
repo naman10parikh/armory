@@ -3,5 +3,5 @@
   "description": "MCP server for Fanqie novel author backend, enabling multi-novel management, reading statistics analysis, and chapter publishing with scheduling.",
   "source_repo": "fuhei/tomato-writer-mcp",
   "source_url": "https://github.com/fuhei/tomato-writer-mcp",
-  "install": "npx -y tomato-writer-mcp"
+  "install": "# git clone --depth 1 https://github.com/fuhei/tomato-writer-mcp\n# See source for mcpServers config block"
 }

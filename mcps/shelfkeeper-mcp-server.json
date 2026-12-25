@@ -3,5 +3,5 @@
   "description": "MCP server for Amazon FBA sellers providing tools for profit calculation, inventory health analysis, COGS breakdown, tax deduction guidance, reorder point calculation, and FBA fee reference.",
   "source_repo": "arnold-commits/shelfkeeper-mcp-server",
   "source_url": "https://github.com/arnold-commits/shelfkeeper-mcp-server",
-  "install": "npx -y shelfkeeper-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/arnold-commits/shelfkeeper-mcp-server\n# See source for mcpServers config block"
 }

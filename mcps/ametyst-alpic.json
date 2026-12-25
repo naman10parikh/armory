@@ -3,5 +3,5 @@
   "description": "Service marketplace integration for browsing, purchasing, and running services via Ametyst.",
   "source_repo": "kkkpeckkk/alpic-mcp",
   "source_url": "https://github.com/kkkpeckkk/alpic-mcp",
-  "install": "npx -y alpic-mcp"
+  "install": "# git clone --depth 1 https://github.com/kkkpeckkk/alpic-mcp\n# See source for mcpServers config block"
 }

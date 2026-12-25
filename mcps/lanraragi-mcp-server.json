@@ -3,5 +3,5 @@
   "description": "Wraps all LANraragi APIs into 51 MCP tools, enabling AI agents to browse, search, upload, tag, and manage manga archives.",
   "source_repo": "bomomoQWQ/LANraragi-mcp",
   "source_url": "https://github.com/bomomoQWQ/LANraragi-mcp",
-  "install": "npx -y LANraragi-mcp"
+  "install": "# git clone --depth 1 https://github.com/bomomoQWQ/LANraragi-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "usrrname/worldtime-mcp-server",
   "source_url": "https://mcp.so/server/worldtime-mcp-server/usrrname",
-  "install": "npx -y worldtime-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/usrrname/worldtime-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server that gives AI assistants direct access to insurer labor rates, parts approval policies, claim status, and the ability to submit estimates and supplements, enabling streamlined estimate drafting and reconciliation.",
   "source_repo": "johnrose0312-dev/High-Gear-MCP",
   "source_url": "https://github.com/johnrose0312-dev/High-Gear-MCP",
-  "install": "npx -y High-Gear-MCP"
+  "install": "# git clone --depth 1 https://github.com/johnrose0312-dev/High-Gear-MCP\n# See source for mcpServers config block"
 }

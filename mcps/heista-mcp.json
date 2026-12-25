@@ -3,5 +3,5 @@
   "description": "Decode any video ad, load brand information, and generate ad scripts from inside MCP-compatible clients like Claude and ChatGPT.",
   "source_repo": "Heista-co/heista-mcp",
   "source_url": "https://github.com/Heista-co/heista-mcp",
-  "install": "npx -y heista-mcp"
+  "install": "# git clone --depth 1 https://github.com/Heista-co/heista-mcp\n# See source for mcpServers config block"
 }

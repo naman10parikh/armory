@@ -3,5 +3,5 @@
   "description": "Provides access to Croatian law via MCP, enabling full-text search across 4,531 statutes and 157,667 provisions, citation validation, and EU directive cross-references from official sources.",
   "source_repo": "Ansvar-Systems/Croatian-law-mcp",
   "source_url": "https://github.com/Ansvar-Systems/Croatian-law-mcp",
-  "install": "npx -y Croatian-law-mcp"
+  "install": "# git clone --depth 1 https://github.com/Ansvar-Systems/Croatian-law-mcp\n# See source for mcpServers config block"
 }

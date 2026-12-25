@@ -3,5 +3,5 @@
   "description": "Generate, validate, and parse UUID v7 identifiers.",
   "source_repo": "yushi-a/uuid-mcp",
   "source_url": "https://github.com/yushi-a/uuid-mcp",
-  "install": "npx -y uuid-mcp"
+  "install": "# git clone --depth 1 https://github.com/yushi-a/uuid-mcp\n# See source for mcpServers config block"
 }

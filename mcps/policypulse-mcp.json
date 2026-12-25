@@ -3,5 +3,5 @@
   "description": "PolicyPulse connects your AI assistant directly to your Kubernetes policy engines. Instead of switching between three dashboards and two CLIs, you ask in plain English and get answers enriched with CIS Kubernetes, PCI-DSS, NIST 800-53, and SOC 2 framework references.",
   "source_repo": "raviteja-pegata/policy-pulse-mcp",
   "source_url": "https://github.com/raviteja-pegata/policy-pulse-mcp",
-  "install": "npx -y policy-pulse-mcp"
+  "install": "# git clone --depth 1 https://github.com/raviteja-pegata/policy-pulse-mcp\n# See source for mcpServers config block"
 }

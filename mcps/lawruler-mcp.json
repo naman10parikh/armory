@@ -3,5 +3,5 @@
   "description": "MCP server for LawRuler Legal CRM. Provides 15 tools for lead/intake creation, retrieval, and management.",
   "source_repo": "RosenAdvertising/lawruler-mcp",
   "source_url": "https://github.com/RosenAdvertising/lawruler-mcp",
-  "install": "npx -y lawruler-mcp"
+  "install": "# git clone --depth 1 https://github.com/RosenAdvertising/lawruler-mcp\n# See source for mcpServers config block"
 }

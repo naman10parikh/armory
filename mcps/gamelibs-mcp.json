@@ -3,5 +3,5 @@
   "description": "An MCP server that exposes your Steam, Epic Games Store, and IGDB game data as tools, enabling game library queries, install status checks, and metadata enrichment.",
   "source_repo": "AliSoftware/gamelibs-mcp",
   "source_url": "https://github.com/AliSoftware/gamelibs-mcp",
-  "install": "npx -y gamelibs-mcp"
+  "install": "# git clone --depth 1 https://github.com/AliSoftware/gamelibs-mcp\n# See source for mcpServers config block"
 }

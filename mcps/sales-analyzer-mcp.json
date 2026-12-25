@@ -3,5 +3,5 @@
   "description": "Sales anomaly detection for a sample café dataset. Enables analyzing weekly sales, product history, and detecting anomalies like closures or pricing glitches.",
   "source_repo": "sakqo/sales-analyzer-mcp",
   "source_url": "https://github.com/sakqo/sales-analyzer-mcp",
-  "install": "npx -y sales-analyzer-mcp"
+  "install": "# git clone --depth 1 https://github.com/sakqo/sales-analyzer-mcp\n# See source for mcpServers config block"
 }

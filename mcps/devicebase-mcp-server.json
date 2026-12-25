@@ -3,5 +3,5 @@
   "description": "Enables remote control of mobile devices via the Devicebase API, including touch gestures, app management, and UI inspection.",
   "source_repo": "devicebase/devicebase-mcp",
   "source_url": "https://github.com/devicebase/devicebase-mcp",
-  "install": "npx -y devicebase-mcp"
+  "install": "# git clone --depth 1 https://github.com/devicebase/devicebase-mcp\n# See source for mcpServers config block"
 }

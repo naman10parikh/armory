@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that enables searching and listing ServiceNow configuration items, reading direct CI relationships, and traversing the relationship graph up to a controlled depth.",
   "source_repo": "vinayulli/ServiceNow-MCP-Server",
   "source_url": "https://github.com/vinayulli/ServiceNow-MCP-Server",
-  "install": "npx -y ServiceNow-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/vinayulli/ServiceNow-MCP-Server\n# See source for mcpServers config block"
 }

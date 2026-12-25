@@ -3,5 +3,5 @@
   "description": "Generate AI images, videos, and music using Fal.ai models (FLUX, Stable Diffusion, MusicGen) directly in Claude Desktop",
   "source_repo": "raveenb/fal-mcp-server",
   "source_url": "https://github.com/raveenb/fal-mcp-server",
-  "install": "npx -y fal-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/raveenb/fal-mcp-server\n# See source for mcpServers config block"
 }

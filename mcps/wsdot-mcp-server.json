@@ -3,5 +3,5 @@
   "description": "Query WA highway conditions, ferry schedules, vessel locations, toll rates, border waits, and alerts via MCP.",
   "source_repo": "cyanheads/wsdot-mcp-server",
   "source_url": "https://github.com/cyanheads/wsdot-mcp-server",
-  "install": "npx -y wsdot-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/cyanheads/wsdot-mcp-server\n# See source for mcpServers config block"
 }

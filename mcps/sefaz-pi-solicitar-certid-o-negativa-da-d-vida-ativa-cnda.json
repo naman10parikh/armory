@@ -3,5 +3,5 @@
   "description": "MCP server to request negative certificate of active debt (CNDA) from SEFAZ PI, using official sources.",
   "source_repo": "mcp-dir/sefaz_pi_cnda-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_pi_cnda-mcp",
-  "install": "npx -y sefaz_pi_cnda-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_pi_cnda-mcp\n# See source for mcpServers config block"
 }

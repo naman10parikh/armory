@@ -3,5 +3,5 @@
   "description": "An MCP server that gives an agent product data, feedback, metrics, sandbox analysis, and gated Jira tickets — so it can investigate drops, write PRDs, and file work with evidence.",
   "source_repo": "TaranpalSingh18/pmos-mcp",
   "source_url": "https://github.com/TaranpalSingh18/pmos-mcp",
-  "install": "npx -y pmos-mcp"
+  "install": "# git clone --depth 1 https://github.com/TaranpalSingh18/pmos-mcp\n# See source for mcpServers config block"
 }

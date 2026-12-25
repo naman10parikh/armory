@@ -3,5 +3,5 @@
   "description": "Helps users choose which Steam games to play or buy by analyzing their library, playtime, discounts, and reviews.",
   "source_repo": "roxasventus/Steam-gamepick_MCP",
   "source_url": "https://github.com/roxasventus/Steam-gamepick_MCP",
-  "install": "npx -y Steam-gamepick_MCP"
+  "install": "# git clone --depth 1 https://github.com/roxasventus/Steam-gamepick_MCP\n# See source for mcpServers config block"
 }

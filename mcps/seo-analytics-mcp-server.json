@@ -3,5 +3,5 @@
   "description": "Enables querying Google Analytics 4 traffic, engagement, and conversions, as well as Google Search Console performance, index status, and sitemap management.",
   "source_repo": "atmarcday/seo-mcp",
   "source_url": "https://github.com/atmarcday/seo-mcp",
-  "install": "npx -y seo-mcp"
+  "install": "# git clone --depth 1 https://github.com/atmarcday/seo-mcp\n# See source for mcpServers config block"
 }

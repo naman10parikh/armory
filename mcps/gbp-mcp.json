@@ -3,5 +3,5 @@
   "description": "An MCP server for Google Business Profile that enables managing accounts, locations, reviews, posts, media, Q&A, and insights through simple JSON tools.",
   "source_repo": "marcusbtc/gbp-mcp",
   "source_url": "https://github.com/marcusbtc/gbp-mcp",
-  "install": "npx -y gbp-mcp"
+  "install": "# git clone --depth 1 https://github.com/marcusbtc/gbp-mcp\n# See source for mcpServers config block"
 }

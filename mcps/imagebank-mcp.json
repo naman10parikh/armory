@@ -3,5 +3,5 @@
   "description": "MCP server that allows AI coding agents to search, download, and convert stock photos from Pexels, Unsplash, and Pixabay into WebP format for direct use in web development projects.",
   "source_repo": "romulorasec/imagebank-mcp",
   "source_url": "https://github.com/romulorasec/imagebank-mcp",
-  "install": "npx -y imagebank-mcp"
+  "install": "# git clone --depth 1 https://github.com/romulorasec/imagebank-mcp\n# See source for mcpServers config block"
 }

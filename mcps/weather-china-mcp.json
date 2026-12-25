@@ -3,5 +3,5 @@
   "description": "Provides real-time weather and 3-day forecast for Chinese cities using the QWeather API, working with any MCP-compatible client.",
   "source_repo": "killerfirst/weather-china-mcp",
   "source_url": "https://github.com/killerfirst/weather-china-mcp",
-  "install": "npx -y weather-china-mcp"
+  "install": "# git clone --depth 1 https://github.com/killerfirst/weather-china-mcp\n# See source for mcpServers config block"
 }

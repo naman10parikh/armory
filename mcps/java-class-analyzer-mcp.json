@@ -3,5 +3,5 @@
   "description": "MCP server that scans Maven project dependencies, decompiles Java class files, and provides class structure analysis to LLMs for accurate code generation.",
   "source_repo": "ETHAN0430/java-class-analyzer-mcp",
   "source_url": "https://github.com/ETHAN0430/java-class-analyzer-mcp",
-  "install": "npx -y java-class-analyzer-mcp"
+  "install": "# git clone --depth 1 https://github.com/ETHAN0430/java-class-analyzer-mcp\n# See source for mcpServers config block"
 }

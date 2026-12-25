@@ -28,7 +28,7 @@ import { parseFrontmatter } from "./catalog.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const INCOMING = join(ROOT, "incoming");
-const VERIFIED_AT = "2026-05-27";
+const VERIFIED_AT = new Date().toISOString().slice(0, 10); // the UTC day of this crawl
 const SITEMAP_BASE = "https://mcp.so";
 const SITEMAP_INDEX = `${SITEMAP_BASE}/sitemap.xml`;
 const MAX_SERVERS = 1500;
@@ -235,7 +235,9 @@ function mcpsoAdapter() {
 
     toComponent(url) {
       const rec = normaliseUrl(url);
-      const base = slugify(rec.name);
+      const slug = slugify(rec.name);
+      // The frontmatter parser reads a bare 12306, true or null as a value, not a name, and that stopped the crawl.
+      const base = /^(\d+|true|false|null)$/.test(slug) ? `mcp-${slug}` : slug;
       const uname = uniqueName(base, seen);
 
       // No live page scrape, to stay bounded, so the name is all we have and the page shows it beside
@@ -248,7 +250,8 @@ function mcpsoAdapter() {
       // mcp.so URL uses author as GitHub username in most cases.
       const ghRepo = rec.sourceRepo;
 
-      const mcpsoPageUrl = `https://mcp.so/server/${rec.name}${rec.author ? "/" + rec.author : ""}`;
+      // The page the sitemap lists. Rebuilding it as /server/<slug> gave dead links for /servers/<slug> pages.
+      const mcpsoPageUrl = rec.sourceUrl;
 
       return {
         frontmatter: {

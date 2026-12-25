@@ -3,5 +3,5 @@
   "description": "MCP server for npm login, publishing, and viewing package operations.",
   "source_repo": "LxyMp/npm-publish-mcp",
   "source_url": "https://github.com/LxyMp/npm-publish-mcp",
-  "install": "npx -y npm-publish-mcp"
+  "install": "# git clone --depth 1 https://github.com/LxyMp/npm-publish-mcp\n# See source for mcpServers config block"
 }

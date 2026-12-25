@@ -3,5 +3,5 @@
   "description": "Enables Kubernetes cluster introspection via MCP tools, such as listing pods, namespaces, nodes, and events.",
   "source_repo": "ddjain/kubernetics-mcp-server",
   "source_url": "https://github.com/ddjain/kubernetics-mcp-server",
-  "install": "npx -y kubernetics-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ddjain/kubernetics-mcp-server\n# See source for mcpServers config block"
 }

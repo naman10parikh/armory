@@ -3,5 +3,5 @@
   "description": "A Claude Code plugin that merges token optimization and compression tools into a single MCP server, enabling context-aware token management, session analytics, and compact-continue checkpoints for efficient AI interactions.",
   "source_repo": "kristijankopacevic/optiflow-mcp",
   "source_url": "https://github.com/kristijankopacevic/optiflow-mcp",
-  "install": "npx -y optiflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/kristijankopacevic/optiflow-mcp\n# See source for mcpServers config block"
 }

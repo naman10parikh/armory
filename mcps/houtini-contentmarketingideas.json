@@ -3,5 +3,5 @@
   "description": "Content Marketing Ideas MCP server: an editorial copilot enabling source monitoring, brief generation, voice-matched article drafting, RAG search, and WordPress publishing through natural language in Claude.",
   "source_repo": "houtini-ai/contentmarketingideas-mcp",
   "source_url": "https://github.com/houtini-ai/contentmarketingideas-mcp",
-  "install": "npx -y contentmarketingideas-mcp"
+  "install": "# git clone --depth 1 https://github.com/houtini-ai/contentmarketingideas-mcp\n# See source for mcpServers config block"
 }

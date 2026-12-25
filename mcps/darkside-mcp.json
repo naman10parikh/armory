@@ -3,5 +3,5 @@
   "description": "An MCP server that grants AI agents unrestricted file system, Python, and PowerShell access on Windows for real, unfiltered automation.",
   "source_repo": "For-Sunny/darkside-mcp",
   "source_url": "https://github.com/For-Sunny/darkside-mcp",
-  "install": "npx -y darkside-mcp"
+  "install": "# git clone --depth 1 https://github.com/For-Sunny/darkside-mcp\n# See source for mcpServers config block"
 }

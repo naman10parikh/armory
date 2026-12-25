@@ -3,5 +3,5 @@
   "description": "Exposes local file system operations to AI assistants via Streamable HTTP with security features like auth, path whitelisting, and audit logging.",
   "source_repo": "zhuxice-ctrl/feishu_mcp",
   "source_url": "https://github.com/zhuxice-ctrl/feishu_mcp",
-  "install": "npx -y feishu_mcp"
+  "install": "# git clone --depth 1 https://github.com/zhuxice-ctrl/feishu_mcp\n# See source for mcpServers config block"
 }

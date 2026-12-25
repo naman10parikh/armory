@@ -3,5 +3,5 @@
   "description": "Generate, edit, and export AI presentations to PDF, PPTX, or a shareable link.",
   "source_repo": "getalai/alai-mcp-server",
   "source_url": "https://github.com/getalai/alai-mcp-server",
-  "install": "npx -y alai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/getalai/alai-mcp-server\n# See source for mcpServers config block"
 }

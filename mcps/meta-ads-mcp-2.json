@@ -3,5 +3,5 @@
   "description": "Manage Facebook and Instagram ad campaigns directly from Claude Code, enabling performance viewing, budget adjustments, and campaign control without opening Ads Manager.",
   "source_repo": "SamPlayz6/meta-ads-mcp",
   "source_url": "https://github.com/SamPlayz6/meta-ads-mcp",
-  "install": "npx -y meta-ads-mcp"
+  "install": "# git clone --depth 1 https://github.com/SamPlayz6/meta-ads-mcp\n# See source for mcpServers config block"
 }

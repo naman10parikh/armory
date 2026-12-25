@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "johnyquest7/Medical_calculator_MCP",
   "source_url": "https://mcp.so/server/Medical_calculator_MCP/johnyquest7",
-  "install": "npx -y Medical_calculator_MCP"
+  "install": "# git clone --depth 1 https://github.com/johnyquest7/Medical_calculator_MCP\n# See source for mcpServers config block"
 }

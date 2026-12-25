@@ -3,5 +3,5 @@
   "description": "Inspects documents for tampering, ineffective redactions, and text aimed at language models before they enter an agent's context, and compares documents to confirm whether they are unchanged.",
   "source_repo": "haruodev/tamperlens-mcp",
   "source_url": "https://github.com/haruodev/tamperlens-mcp",
-  "install": "npx -y tamperlens-mcp"
+  "install": "# git clone --depth 1 https://github.com/haruodev/tamperlens-mcp\n# See source for mcpServers config block"
 }

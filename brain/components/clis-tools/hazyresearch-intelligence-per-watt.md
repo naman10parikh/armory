@@ -5,7 +5,7 @@ description: >
   Benchmarking Intelligence Efficiency of LM Inference
 source_repo: HazyResearch/intelligence-per-watt
 source_url: https://github.com/HazyResearch/intelligence-per-watt
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 124
@@ -21,7 +21,7 @@ pushed_at: "2026-12-01T00:41:45Z"
 Benchmarking Intelligence Efficiency of LM Inference
 
 ## When to use it
-See the source: https://github.com/HazyResearch/intelligence-per-watt
+Use it to compare a small local model with a larger one on accuracy per unit of energy, not only price.
 
 ## How to install / invoke
 See the source README: https://github.com/HazyResearch/intelligence-per-watt

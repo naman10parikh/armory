@@ -3,5 +3,5 @@
   "description": "Provides LLMs with access to the DoiT API for managing cloud resources, analyzing costs, and handling support tickets via natural language.",
   "source_repo": "doitintl/doit-mcp-server",
   "source_url": "https://github.com/doitintl/doit-mcp-server",
-  "install": "npx -y doit-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/doitintl/doit-mcp-server\n# See source for mcpServers config block"
 }

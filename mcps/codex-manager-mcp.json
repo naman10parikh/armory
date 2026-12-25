@@ -3,5 +3,5 @@
   "description": "Manages local Codex CLI sessions from Claude Code, enabling starting, monitoring, messaging, stopping, and adopting codex tasks.",
   "source_repo": "SinCircle/codex-manager-mcp",
   "source_url": "https://github.com/SinCircle/codex-manager-mcp",
-  "install": "npx -y codex-manager-mcp"
+  "install": "# git clone --depth 1 https://github.com/SinCircle/codex-manager-mcp\n# See source for mcpServers config block"
 }

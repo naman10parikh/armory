@@ -3,5 +3,5 @@
   "description": "An MCP server for Dell Unity storage arrays that automatically generates tools from OpenAPI specifications, enabling AI assistants like Claude and n8n to interact with Unity storage systems without storing credentials.",
   "source_repo": "sachdev27/dell-unity-mcp-server",
   "source_url": "https://github.com/sachdev27/dell-unity-mcp-server",
-  "install": "npx -y dell-unity-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sachdev27/dell-unity-mcp-server\n# See source for mcpServers config block"
 }

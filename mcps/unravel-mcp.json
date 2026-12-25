@@ -3,5 +3,5 @@
   "description": "A deterministic AST evidence engine that forces AI agents to debug using verified execution facts instead of pattern-matching symptoms, enabling hallucination-free debugging for MCP-compatible agents.",
   "source_repo": "EruditeCoder108/Unravel-MCP",
   "source_url": "https://github.com/EruditeCoder108/Unravel-MCP",
-  "install": "npx -y Unravel-MCP"
+  "install": "# git clone --depth 1 https://github.com/EruditeCoder108/Unravel-MCP\n# See source for mcpServers config block"
 }

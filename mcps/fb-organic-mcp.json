@@ -3,5 +3,5 @@
   "description": "MCP server for managing organic Facebook Page content: create and schedule posts, read posts and comments, view page insights, and delete posts.",
   "source_repo": "Green-pep/fb-organic-mcp",
   "source_url": "https://github.com/Green-pep/fb-organic-mcp",
-  "install": "npx -y fb-organic-mcp"
+  "install": "# git clone --depth 1 https://github.com/Green-pep/fb-organic-mcp\n# See source for mcpServers config block"
 }

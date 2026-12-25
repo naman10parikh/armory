@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage Seedbox torrents, unlock premium download links, and create transcoding streams via the Debrid-Link API v2.",
   "source_repo": "sigmundwei-sys/debrid-link-mcp-server",
   "source_url": "https://github.com/sigmundwei-sys/debrid-link-mcp-server",
-  "install": "npx -y debrid-link-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sigmundwei-sys/debrid-link-mcp-server\n# See source for mcpServers config block"
 }

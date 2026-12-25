@@ -3,5 +3,5 @@
   "description": "MCP wrapper for AgentIAM's agent safety, intelligence, and identity verification endpoints on Base.",
   "source_repo": "achilliesbot/agentiam-mcp",
   "source_url": "https://github.com/achilliesbot/agentiam-mcp",
-  "install": "npx -y agentiam-mcp"
+  "install": "# git clone --depth 1 https://github.com/achilliesbot/agentiam-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Cookie-based MCP server for Grok Imagine experiments, enabling image generation and media post creation using your own Grok.com cookies.",
   "source_repo": "WormAlien/grok-cookie-mcp",
   "source_url": "https://github.com/WormAlien/grok-cookie-mcp",
-  "install": "npx -y grok-cookie-mcp"
+  "install": "# git clone --depth 1 https://github.com/WormAlien/grok-cookie-mcp\n# See source for mcpServers config block"
 }

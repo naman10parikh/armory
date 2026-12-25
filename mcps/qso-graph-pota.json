@@ -3,5 +3,5 @@
   "description": "Live activator spots, park info, activator/hunter stats, and scheduled activations.",
   "source_repo": "qso-graph/pota-mcp",
   "source_url": "https://github.com/qso-graph/pota-mcp",
-  "install": "npx -y pota-mcp"
+  "install": "# git clone --depth 1 https://github.com/qso-graph/pota-mcp\n# See source for mcpServers config block"
 }

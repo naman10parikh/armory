@@ -3,5 +3,5 @@
   "description": "Automates tennis court bookings on San Francisco Recreation websites using browser automation, with tools to check availability, initiate booking with SMS verification, and complete bookings.",
   "source_repo": "elizabethsiegle/rec-us-mcp-server",
   "source_url": "https://github.com/elizabethsiegle/rec-us-mcp-server",
-  "install": "npx -y rec-us-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/elizabethsiegle/rec-us-mcp-server\n# See source for mcpServers config block"
 }

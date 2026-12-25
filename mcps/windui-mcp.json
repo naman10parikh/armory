@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with offline, deterministic access to WindUI's structured metadata for component, theme, and icon lookup, enabling accurate UI generation without relying on the AI's internal training.",
   "source_repo": "TokyoZK/Windui-mcp",
   "source_url": "https://github.com/TokyoZK/Windui-mcp",
-  "install": "npx -y Windui-mcp"
+  "install": "# git clone --depth 1 https://github.com/TokyoZK/Windui-mcp\n# See source for mcpServers config block"
 }

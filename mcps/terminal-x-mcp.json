@@ -3,5 +3,5 @@
   "description": "Terminal\\[X]MCP is a Model Context Provider (MCP) server that enables intelligent terminal automation through a multi-agent system with distributed specialized roles for command execution, security validation, and real-time monitoring.",
   "source_repo": "rnd-pro/terminal-x-mcp",
   "source_url": "https://github.com/rnd-pro/terminal-x-mcp",
-  "install": "npx -y terminal-x-mcp"
+  "install": "# git clone --depth 1 https://github.com/rnd-pro/terminal-x-mcp\n# See source for mcpServers config block"
 }

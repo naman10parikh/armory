@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server for ASAM ODS with odsbox Jaquel query tools, ODS connection management, and measurement data access.",
   "source_repo": "totonga/odsbox-jaquel-mcp",
   "source_url": "https://github.com/totonga/odsbox-jaquel-mcp",
-  "install": "npx -y odsbox-jaquel-mcp"
+  "install": "# git clone --depth 1 https://github.com/totonga/odsbox-jaquel-mcp\n# See source for mcpServers config block"
 }

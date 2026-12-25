@@ -3,5 +3,5 @@
   "description": "Provides weather reports for Zhongshan District, Taipei, Taiwan and other Taiwanese cities using the Open-Meteo API, enabling AI assistants to answer weather queries in natural language.",
   "source_repo": "duncanhuang-5124/weather-taipei-mcp",
   "source_url": "https://github.com/duncanhuang-5124/weather-taipei-mcp",
-  "install": "npx -y weather-taipei-mcp"
+  "install": "# git clone --depth 1 https://github.com/duncanhuang-5124/weather-taipei-mcp\n# See source for mcpServers config block"
 }

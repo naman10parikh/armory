@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "itaico82/ACC_MCP_V0.2",
   "source_url": "https://mcp.so/server/ACC_MCP_V0.2/itaico82",
-  "install": "# git clone --depth 1 https://mcp.so/server/ACC_MCP_V0.2/itaico82\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/itaico82/ACC_MCP_V0.2\n# See source for mcpServers config block"
 }

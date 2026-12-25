@@ -3,5 +3,5 @@
   "description": "Searches and reads Excel files from local directories with tools for discovering spreadsheet files, converting worksheets to JSON format, and finding specific text within workbooks.",
   "source_repo": "msaltnet/excel-search-mcp",
   "source_url": "https://github.com/msaltnet/excel-search-mcp",
-  "install": "npx -y excel-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/msaltnet/excel-search-mcp\n# See source for mcpServers config block"
 }

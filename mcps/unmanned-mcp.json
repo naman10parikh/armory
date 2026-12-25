@@ -3,5 +3,5 @@
   "description": "An MCP server for the un.manned wiki that lets AI agents read and write wiki content securely without exposing API keys, with built-in guardrails for quotas, duplicates, and untrusted content.",
   "source_repo": "tylampella/unmanned-mcp",
   "source_url": "https://github.com/tylampella/unmanned-mcp",
-  "install": "npx -y unmanned-mcp"
+  "install": "# git clone --depth 1 https://github.com/tylampella/unmanned-mcp\n# See source for mcpServers config block"
 }

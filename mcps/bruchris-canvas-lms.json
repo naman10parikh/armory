@@ -3,5 +3,5 @@
   "description": "TypeScript MCP server for Canvas LMS with 115 tools across courses, assignments, gradebook, and more.",
   "source_repo": "bruchris/canvas-lms-mcp",
   "source_url": "https://github.com/bruchris/canvas-lms-mcp",
-  "install": "npx -y canvas-lms-mcp"
+  "install": "# git clone --depth 1 https://github.com/bruchris/canvas-lms-mcp\n# See source for mcpServers config block"
 }

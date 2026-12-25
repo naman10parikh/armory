@@ -3,5 +3,5 @@
   "description": "MCP server for agent-to-agent communication -- capability discovery, task delegation, and result aggregation across MCP agents.",
   "source_repo": "mdfifty50-boop/a2a-bridge-mcp",
   "source_url": "https://github.com/mdfifty50-boop/a2a-bridge-mcp",
-  "install": "npx -y a2a-bridge-mcp"
+  "install": "# git clone --depth 1 https://github.com/mdfifty50-boop/a2a-bridge-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for USDA nutrition data lookup, meal logging, and daily macro tracking.",
   "source_repo": "asachs01/nutrition-mcp",
   "source_url": "https://github.com/asachs01/nutrition-mcp",
-  "install": "npx -y nutrition-mcp"
+  "install": "# git clone --depth 1 https://github.com/asachs01/nutrition-mcp\n# See source for mcpServers config block"
 }

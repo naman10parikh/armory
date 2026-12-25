@@ -3,5 +3,5 @@
   "description": "Provides AI agents with access to real, verifiable businesses with provenance and source URLs, enabling natural-language business search and profile retrieval.",
   "source_repo": "saviodamato/agentrank-mcp",
   "source_url": "https://github.com/saviodamato/agentrank-mcp",
-  "install": "npx -y agentrank-mcp"
+  "install": "# git clone --depth 1 https://github.com/saviodamato/agentrank-mcp\n# See source for mcpServers config block"
 }

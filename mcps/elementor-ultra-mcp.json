@@ -3,5 +3,5 @@
   "description": "Enables AI agents to read, build, refactor, and govern Elementor websites through a Model Context Protocol server and companion WordPress plugin with atomic validation, backups, and rollback.",
   "source_repo": "Algorismus-io/elementor-ultra-mcp",
   "source_url": "https://github.com/Algorismus-io/elementor-ultra-mcp",
-  "install": "npx -y elementor-ultra-mcp"
+  "install": "# git clone --depth 1 https://github.com/Algorismus-io/elementor-ultra-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides crypto market intelligence including price quotes, momentum analysis, trending coins, and a composite scored verdict, using the free CoinGecko API.",
   "source_repo": "cstamigo-droid/crypto-intel-mcp",
   "source_url": "https://github.com/cstamigo-droid/crypto-intel-mcp",
-  "install": "npx -y crypto-intel-mcp"
+  "install": "# git clone --depth 1 https://github.com/cstamigo-droid/crypto-intel-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides read-only consultation of negative debt certificates (Certidão Negativa de Débitos) from the Juatuba city prefecture in Minas Gerais, Brazil, through a single official tool.",
   "source_repo": "mcp-dir/pref_mg_juatuba_cnd-mcp",
   "source_url": "https://github.com/mcp-dir/pref_mg_juatuba_cnd-mcp",
-  "install": "npx -y pref_mg_juatuba_cnd-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/pref_mg_juatuba_cnd-mcp\n# See source for mcpServers config block"
 }

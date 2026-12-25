@@ -3,5 +3,5 @@
   "description": "Enables querying Mexican federal legislation (316 laws indexed) through natural language, with tools for legal consultation, pricing, and law catalog browsing.",
   "source_repo": "Volpsmx/lexmex-mcp-server",
   "source_url": "https://github.com/Volpsmx/lexmex-mcp-server",
-  "install": "npx -y lexmex-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Volpsmx/lexmex-mcp-server\n# See source for mcpServers config block"
 }

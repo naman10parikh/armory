@@ -3,5 +3,5 @@
   "description": "Search and download icons from The Noun Project directly in AI assistants",
   "source_repo": "alisaitteke/noun-mcp",
   "source_url": "https://github.com/alisaitteke/noun-mcp",
-  "install": "npx -y noun-mcp"
+  "install": "# git clone --depth 1 https://github.com/alisaitteke/noun-mcp\n# See source for mcpServers config block"
 }

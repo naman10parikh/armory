@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "unifai-network/unifai-mcp-server",
   "source_url": "https://mcp.so/server/unifai-mcp-server/unifai-network",
-  "install": "npx -y unifai-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/unifai-network/unifai-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "AI-powered hotel search and booking for 8,000+ Marriott Bonvoy properties worldwide.",
   "source_repo": "kit2552/marriott-hotel-booking-mcp",
   "source_url": "https://github.com/kit2552/marriott-hotel-booking-mcp",
-  "install": "npx -y marriott-hotel-booking-mcp"
+  "install": "# git clone --depth 1 https://github.com/kit2552/marriott-hotel-booking-mcp\n# See source for mcpServers config block"
 }

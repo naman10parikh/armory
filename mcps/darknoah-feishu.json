@@ -3,5 +3,5 @@
   "description": "Feishu/Lark messaging platform integration.",
   "source_repo": "darknoah/feishu-mcp",
   "source_url": "https://github.com/darknoah/feishu-mcp",
-  "install": "npx -y feishu-mcp"
+  "install": "# git clone --depth 1 https://github.com/darknoah/feishu-mcp\n# See source for mcpServers config block"
 }

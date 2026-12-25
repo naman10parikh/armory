@@ -3,5 +3,5 @@
   "description": "An MCP server that enables deterministic supplier quality engineer review of PPAP cases through structured state management, tools, and an interactive workbench UI within Langdock, with human approval authority.",
   "source_repo": "AdarshRajDS/ppap-review-mcp",
   "source_url": "https://github.com/AdarshRajDS/ppap-review-mcp",
-  "install": "npx -y ppap-review-mcp"
+  "install": "# git clone --depth 1 https://github.com/AdarshRajDS/ppap-review-mcp\n# See source for mcpServers config block"
 }

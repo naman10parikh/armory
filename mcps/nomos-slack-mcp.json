@@ -3,5 +3,5 @@
   "description": "An MCP server that enables AI agents to read and write Slack messages as the user, not as a bot, using Slack user tokens for authentic actions across multiple workspaces.",
   "source_repo": "project-nomos/nomos-slack-mcp",
   "source_url": "https://github.com/project-nomos/nomos-slack-mcp",
-  "install": "npx -y nomos-slack-mcp"
+  "install": "# git clone --depth 1 https://github.com/project-nomos/nomos-slack-mcp\n# See source for mcpServers config block"
 }

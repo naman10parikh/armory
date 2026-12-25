@@ -3,5 +3,5 @@
   "description": "MCP server for consulting SEFAZ CE DEC Caixa Postal (official Brazilian tax mailbox) via a hosted official API, with a single query tool. Works with any MCP client over HTTP using prepaid credits.",
   "source_repo": "mcp-dir/sefaz_ce_dec_caixa_postal-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_ce_dec_caixa_postal-mcp",
-  "install": "npx -y sefaz_ce_dec_caixa_postal-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_ce_dec_caixa_postal-mcp\n# See source for mcpServers config block"
 }

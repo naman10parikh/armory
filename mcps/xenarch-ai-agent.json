@@ -3,5 +3,5 @@
   "description": "Make x402 micropayments in USDC on Base from AI coding environments.",
   "source_repo": "xenarch-ai/xenarch-mcp",
   "source_url": "https://github.com/xenarch-ai/xenarch-mcp",
-  "install": "npx -y xenarch-mcp"
+  "install": "# git clone --depth 1 https://github.com/xenarch-ai/xenarch-mcp\n# See source for mcpServers config block"
 }

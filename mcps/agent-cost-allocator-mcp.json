@@ -3,5 +3,5 @@
   "description": "Multi-tenant LLM cost attribution for chargeback billing.",
   "source_repo": "CSOAI-ORG/agent-cost-allocator-mcp",
   "source_url": "https://github.com/CSOAI-ORG/agent-cost-allocator-mcp",
-  "install": "npx -y agent-cost-allocator-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/agent-cost-allocator-mcp\n# See source for mcpServers config block"
 }

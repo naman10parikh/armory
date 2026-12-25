@@ -3,5 +3,5 @@
   "description": "Tools for validating email addresses, checking formats, and verifying deliverability.",
   "source_repo": "csoai-org/email-validator-ai-mcp",
   "source_url": "https://github.com/csoai-org/email-validator-ai-mcp",
-  "install": "npx -y email-validator-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/email-validator-ai-mcp\n# See source for mcpServers config block"
 }

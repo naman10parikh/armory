@@ -3,5 +3,5 @@
   "description": "A remote MCP server for personal finance management enabling expense tracking, budget monitoring, income management, savings analysis, and financial reporting through tools, resources, and prompts.",
   "source_repo": "priyansu12345/fintrack-mcp-server",
   "source_url": "https://github.com/priyansu12345/fintrack-mcp-server",
-  "install": "npx -y fintrack-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/priyansu12345/fintrack-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Unified MCP server integrating NIST and OWASP security frameworks with live vulnerability data, enabling security searches, compliance mapping, threat modeling, and checklist generation.",
   "source_repo": "zer0-kr/security-framework-mcp",
   "source_url": "https://github.com/zer0-kr/security-framework-mcp",
-  "install": "npx -y security-framework-mcp"
+  "install": "# git clone --depth 1 https://github.com/zer0-kr/security-framework-mcp\n# See source for mcpServers config block"
 }

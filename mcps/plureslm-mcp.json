@@ -3,5 +3,5 @@
   "description": "Provides persistent vector memory with semantic search and P2P synchronization across devices for AI assistants.",
   "source_repo": "plures/pluresLM-mcp",
   "source_url": "https://github.com/plures/pluresLM-mcp",
-  "install": "npx -y pluresLM-mcp"
+  "install": "# git clone --depth 1 https://github.com/plures/pluresLM-mcp\n# See source for mcpServers config block"
 }

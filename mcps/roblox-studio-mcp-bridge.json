@@ -3,5 +3,5 @@
   "description": "Connects AI coding assistants to Roblox Studio, enabling direct manipulation of the DataModel through natural language commands with undo support.",
   "source_repo": "Justice219/roblox-studio-mcp",
   "source_url": "https://github.com/Justice219/roblox-studio-mcp",
-  "install": "npx -y roblox-studio-mcp"
+  "install": "# git clone --depth 1 https://github.com/Justice219/roblox-studio-mcp\n# See source for mcpServers config block"
 }

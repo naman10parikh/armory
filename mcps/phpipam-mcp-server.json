@@ -3,5 +3,5 @@
   "description": "Enables interaction with phpIPAM IP address management (IPAM) system, providing tools to manage IP sections, subnets, addresses, VLANs, and more through natural language.",
   "source_repo": "InfraMCP/phpipam-mcp-server",
   "source_url": "https://github.com/InfraMCP/phpipam-mcp-server",
-  "install": "npx -y phpipam-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/InfraMCP/phpipam-mcp-server\n# See source for mcpServers config block"
 }

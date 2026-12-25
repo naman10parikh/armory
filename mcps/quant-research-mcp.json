@@ -3,5 +3,5 @@
   "description": "An MCP server exposing a registry of paper-backed quantitative trading methods plus a deterministic, no-LLM decision helper for reproducible trading research.",
   "source_repo": "FlawlessByte/quant-research-mcp",
   "source_url": "https://github.com/FlawlessByte/quant-research-mcp",
-  "install": "npx -y quant-research-mcp"
+  "install": "# git clone --depth 1 https://github.com/FlawlessByte/quant-research-mcp\n# See source for mcpServers config block"
 }

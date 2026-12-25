@@ -3,5 +3,5 @@
   "description": "Implements a jury-based memory validation system that extracts semantic triples from conversations, validates them through multi-judge architecture, and stores approved facts in persistent memory graphs with conflict resolution, personality synthesis, and temporal decay.",
   "source_repo": "alby2007/pltm-mcp",
   "source_url": "https://github.com/alby2007/pltm-mcp",
-  "install": "npx -y pltm-mcp"
+  "install": "# git clone --depth 1 https://github.com/alby2007/pltm-mcp\n# See source for mcpServers config block"
 }

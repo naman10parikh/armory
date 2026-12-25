@@ -3,5 +3,5 @@
   "description": "Website scanner that evaluates any URL for AI agent readiness, payment protocol support, and MCP endpoint availability.",
   "source_repo": "",
   "source_url": "https://agentgrade.com",
-  "install": "# git clone --depth 1 https://agentgrade.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://agentgrade.com"
 }

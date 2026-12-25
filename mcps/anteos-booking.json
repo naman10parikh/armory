@@ -3,5 +3,5 @@
   "description": "Book medical appointments with French doctors by specialty and city via AI agents.",
   "source_repo": "anteos-health/anteos-mcp",
   "source_url": "https://github.com/anteos-health/anteos-mcp",
-  "install": "npx -y anteos-mcp"
+  "install": "# git clone --depth 1 https://github.com/anteos-health/anteos-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A set of MCP servers that allow AI assistants to control a Minecraft server and client, including running commands, managing plugins, taking screenshots, and calling arbitrary API methods via reflection.",
   "source_repo": "InventivetalentDev/minecraft-mcp",
   "source_url": "https://github.com/InventivetalentDev/minecraft-mcp",
-  "install": "npx -y minecraft-mcp"
+  "install": "# git clone --depth 1 https://github.com/InventivetalentDev/minecraft-mcp\n# See source for mcpServers config block"
 }

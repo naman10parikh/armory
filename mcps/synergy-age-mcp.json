@@ -3,5 +3,5 @@
   "description": "MCP server providing structured access to the SynergyAge database of synergistic genetic interventions affecting lifespan, enabling AI assistants to query longevity research data via SQL.",
   "source_repo": "longevity-genie/synergy-age-mcp",
   "source_url": "https://github.com/longevity-genie/synergy-age-mcp",
-  "install": "npx -y synergy-age-mcp"
+  "install": "# git clone --depth 1 https://github.com/longevity-genie/synergy-age-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying Indian mutual fund NAV analytics via DuckDB, offering tools for fund search, point-to-point returns, category rankings, and more, using local or Azure parquet data.",
   "source_repo": "Tech-Armstrong/MF-SIF-MCP",
   "source_url": "https://github.com/Tech-Armstrong/MF-SIF-MCP",
-  "install": "npx -y MF-SIF-MCP"
+  "install": "# git clone --depth 1 https://github.com/Tech-Armstrong/MF-SIF-MCP\n# See source for mcpServers config block"
 }

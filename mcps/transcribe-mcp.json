@@ -3,5 +3,5 @@
   "description": "Transcribe audio/video URLs and detect silence for cutting, with pay-per-call billing in USDC via x402, no account or API key required.",
   "source_repo": "Soboljem/transcribe-mcp",
   "source_url": "https://github.com/Soboljem/transcribe-mcp",
-  "install": "npx -y transcribe-mcp"
+  "install": "# git clone --depth 1 https://github.com/Soboljem/transcribe-mcp\n# See source for mcpServers config block"
 }

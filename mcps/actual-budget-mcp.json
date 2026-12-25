@@ -3,5 +3,5 @@
   "description": "An MCP server that connects Actual Budget to Claude, enabling users to manage budgets, transactions, and spending insights through natural language.",
   "source_repo": "henfrydls/actual-budget-mcp",
   "source_url": "https://github.com/henfrydls/actual-budget-mcp",
-  "install": "npx -y actual-budget-mcp"
+  "install": "# git clone --depth 1 https://github.com/henfrydls/actual-budget-mcp\n# See source for mcpServers config block"
 }

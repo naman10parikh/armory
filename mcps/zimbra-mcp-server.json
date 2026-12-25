@@ -3,5 +3,5 @@
   "description": "Enables to manage Zimbra emails, tags, calendar, and contacts through natural language. Supports searching, sending, drafting emails, managing contacts, tags, and calendar events.",
   "source_repo": "jeremie-lesage/zimbra-mcp",
   "source_url": "https://github.com/jeremie-lesage/zimbra-mcp",
-  "install": "npx -y zimbra-mcp"
+  "install": "# git clone --depth 1 https://github.com/jeremie-lesage/zimbra-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Connects AI models to GROWI wikis for search and retrieval, enabling context-aware responses from an organization's knowledge base.",
   "source_repo": "growilabs/growi-mcp-server",
   "source_url": "https://github.com/growilabs/growi-mcp-server",
-  "install": "npx -y growi-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/growilabs/growi-mcp-server\n# See source for mcpServers config block"
 }

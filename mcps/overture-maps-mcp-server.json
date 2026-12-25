@@ -3,5 +3,5 @@
   "description": "An MCP server that provides AI agents with geospatial analytics by querying Overture Maps data directly from S3, enabling place analytics, building composition, land use classification, and transportation analysis.",
   "source_repo": "srivinod1/overture-mcp-server",
   "source_url": "https://github.com/srivinod1/overture-mcp-server",
-  "install": "npx -y overture-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/srivinod1/overture-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates with Dradis Pro to manage projects, vulnerabilities, content blocks, and document properties through MCP-enabled tools.",
   "source_repo": "LiterallyBlah/Dradis-MCP",
   "source_url": "https://github.com/LiterallyBlah/Dradis-MCP",
-  "install": "npx -y Dradis-MCP"
+  "install": "# git clone --depth 1 https://github.com/LiterallyBlah/Dradis-MCP\n# See source for mcpServers config block"
 }

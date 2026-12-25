@@ -3,5 +3,5 @@
   "description": "MCP server to query legal process information from Brazil's Tribunal Regional Federal da 1ª Região (TRF1), providing a read-only consultation tool using official sources.",
   "source_repo": "mcp-dir/tribunal_trf1_processo-mcp",
   "source_url": "https://github.com/mcp-dir/tribunal_trf1_processo-mcp",
-  "install": "npx -y tribunal_trf1_processo-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/tribunal_trf1_processo-mcp\n# See source for mcpServers config block"
 }

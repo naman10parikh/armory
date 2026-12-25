@@ -3,5 +3,5 @@
   "description": "AI-powered Mermaid diagram generation with 22+ diagram types including flowcharts, sequence diagrams, class diagrams, ER diagrams, architecture diagrams, state machines, and more. Features 50+ pre-built templates, advanced layout engines, SVG/PNG/PDF exports, and seamless integration with GitHub Copilot, Claude, and any MCP-compatible client. Install via NPM: `npm install -g @narasimhaponnada/mermaid-mcp-server`",
   "source_repo": "Narasimhaponnada/mermaid-mcp",
   "source_url": "https://github.com/Narasimhaponnada/mermaid-mcp",
-  "install": "npx -y mermaid-mcp"
+  "install": "# git clone --depth 1 https://github.com/Narasimhaponnada/mermaid-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for consulting negative debt certificates (Certidão Negativa de Débitos) from the Curitiba city government.",
   "source_repo": "mcp-dir/pref_pr_curitiba_cnd-mcp",
   "source_url": "https://github.com/mcp-dir/pref_pr_curitiba_cnd-mcp",
-  "install": "npx -y pref_pr_curitiba_cnd-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/pref_pr_curitiba_cnd-mcp\n# See source for mcpServers config block"
 }

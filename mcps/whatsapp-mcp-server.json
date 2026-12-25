@@ -3,5 +3,5 @@
   "description": "Manages WhatsApp conversations, contacts, templates, campaigns, and channels through AI assistants like Claude using the Wati API v3.",
   "source_repo": "wati-io/wati-mcp-server",
   "source_url": "https://github.com/wati-io/wati-mcp-server",
-  "install": "npx -y wati-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/wati-io/wati-mcp-server\n# See source for mcpServers config block"
 }

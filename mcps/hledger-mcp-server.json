@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with direct access to HLedger accounting data and functionality, enabling natural language queries for balances, reports, journal entries, and financial analysis.",
   "source_repo": "iiAtlas/hledger-mcp",
   "source_url": "https://github.com/iiAtlas/hledger-mcp",
-  "install": "npx -y hledger-mcp"
+  "install": "# git clone --depth 1 https://github.com/iiAtlas/hledger-mcp\n# See source for mcpServers config block"
 }

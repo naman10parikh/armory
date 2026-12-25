@@ -3,5 +3,5 @@
   "description": "High-performance OCR MCP server supporting multiple input modes (path, base64, URL, upload), batch processing, and output formats like plain, JSON, and Markdown.",
   "source_repo": "bitfarer/rapidocr-mcp",
   "source_url": "https://github.com/bitfarer/rapidocr-mcp",
-  "install": "npx -y rapidocr-mcp"
+  "install": "# git clone --depth 1 https://github.com/bitfarer/rapidocr-mcp\n# See source for mcpServers config block"
 }

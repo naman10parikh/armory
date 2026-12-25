@@ -3,5 +3,5 @@
   "description": "Manage Google Drive files with OAuth2 multi-user authentication.",
   "source_repo": "himanshu231204/google-drive-mcp",
   "source_url": "https://github.com/himanshu231204/google-drive-mcp",
-  "install": "npx -y google-drive-mcp"
+  "install": "# git clone --depth 1 https://github.com/himanshu231204/google-drive-mcp\n# See source for mcpServers config block"
 }

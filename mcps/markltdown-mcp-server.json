@@ -3,5 +3,5 @@
   "description": "Converts files (PDF, Word, images, etc.) to Markdown within Claude Desktop to reduce token usage.",
   "source_repo": "guido1967-lab/markletdown-mcp",
   "source_url": "https://github.com/guido1967-lab/markletdown-mcp",
-  "install": "npx -y markletdown-mcp"
+  "install": "# git clone --depth 1 https://github.com/guido1967-lab/markletdown-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables fetching current weather forecast for cities in Israel by scraping weather2day.co.il using Playwright.",
   "source_repo": "RivkiRotenberg/weather-israel-mcp",
   "source_url": "https://github.com/RivkiRotenberg/weather-israel-mcp",
-  "install": "npx -y weather-israel-mcp"
+  "install": "# git clone --depth 1 https://github.com/RivkiRotenberg/weather-israel-mcp\n# See source for mcpServers config block"
 }

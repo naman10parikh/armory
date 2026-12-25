@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage resale operations, including onboarding sellers, creating listings, publishing sale pages, and managing buyers via the ClearList API.",
   "source_repo": "Cuneiform-LLC/clearlist-mcp",
   "source_url": "https://github.com/Cuneiform-LLC/clearlist-mcp",
-  "install": "npx -y clearlist-mcp"
+  "install": "# git clone --depth 1 https://github.com/Cuneiform-LLC/clearlist-mcp\n# See source for mcpServers config block"
 }

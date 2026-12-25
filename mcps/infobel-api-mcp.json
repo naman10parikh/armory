@@ -3,5 +3,5 @@
   "description": "MCP server for the Infobel GetData API, enabling AI agents to search businesses, retrieve records, and browse categories and locations.",
   "source_repo": "techinfobel/infobel-getdata-api-mcp",
   "source_url": "https://github.com/techinfobel/infobel-getdata-api-mcp",
-  "install": "npx -y infobel-getdata-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/techinfobel/infobel-getdata-api-mcp\n# See source for mcpServers config block"
 }

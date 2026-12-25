@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server for GitLab integration, enabling AI assistants to manage projects, merge requests, pipelines, issues, releases, and more.",
   "source_repo": "qodevai/gitlab-mcp",
   "source_url": "https://github.com/qodevai/gitlab-mcp",
-  "install": "npx -y gitlab-mcp"
+  "install": "# git clone --depth 1 https://github.com/qodevai/gitlab-mcp\n# See source for mcpServers config block"
 }

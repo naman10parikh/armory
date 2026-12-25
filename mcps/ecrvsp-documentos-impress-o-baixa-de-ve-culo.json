@@ -3,5 +3,5 @@
   "description": "Provides a read-only tool to query official vehicle documentation for printing low vehicle certificates, with pay-per-use prepaid credits and no platform credentials required.",
   "source_repo": "mcp-dir/ecrvsp_docs_imprimir_baixa-mcp",
   "source_url": "https://github.com/mcp-dir/ecrvsp_docs_imprimir_baixa-mcp",
-  "install": "npx -y ecrvsp_docs_imprimir_baixa-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/ecrvsp_docs_imprimir_baixa-mcp\n# See source for mcpServers config block"
 }

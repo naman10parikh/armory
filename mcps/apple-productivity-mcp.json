@@ -3,5 +3,5 @@
   "description": "Connects Claude Code to Apple Mail, Calendar, and Reminders through macOS automation APIs, enabling management of emails, events, and reminders via natural language.",
   "source_repo": "gambadio/apple-productivity-mcp",
   "source_url": "https://github.com/gambadio/apple-productivity-mcp",
-  "install": "npx -y apple-productivity-mcp"
+  "install": "# git clone --depth 1 https://github.com/gambadio/apple-productivity-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables fast cross-project file search on Windows using Voidtools Everything. Agents can locate files and folders across the whole machine in milliseconds.",
   "source_repo": "QuickerHub/everything-mcp",
   "source_url": "https://github.com/QuickerHub/everything-mcp",
-  "install": "npx -y everything-mcp"
+  "install": "# git clone --depth 1 https://github.com/QuickerHub/everything-mcp\n# See source for mcpServers config block"
 }

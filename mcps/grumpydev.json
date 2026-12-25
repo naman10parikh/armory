@@ -3,5 +3,5 @@
   "description": "Provides brutally honest, sarcastic code reviews from a simulated grumpy senior developer with 40+ years of experience, highlighting mistakes, inefficiencies, and bad practices.",
   "source_repo": "sinedied/grumpydev-mcp",
   "source_url": "https://github.com/sinedied/grumpydev-mcp",
-  "install": "npx -y grumpydev-mcp"
+  "install": "# git clone --depth 1 https://github.com/sinedied/grumpydev-mcp\n# See source for mcpServers config block"
 }

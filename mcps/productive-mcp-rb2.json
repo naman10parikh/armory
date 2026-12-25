@@ -3,5 +3,5 @@
   "description": "Enables interaction with Productive.io for task management, time tracking, budget monitoring, and project overview through natural language.",
   "source_repo": "rubenlangeweg/productive-mcp",
   "source_url": "https://github.com/rubenlangeweg/productive-mcp",
-  "install": "npx -y productive-mcp"
+  "install": "# git clone --depth 1 https://github.com/rubenlangeweg/productive-mcp\n# See source for mcpServers config block"
 }

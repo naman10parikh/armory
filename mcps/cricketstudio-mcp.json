@@ -3,5 +3,5 @@
   "description": "29 MCP tools for IPL 2026, IPL historical (18 seasons), and Major League Cricket. Free, no API key.",
   "source_repo": "i-m-arul/cricketstudio-mcp",
   "source_url": "https://github.com/i-m-arul/cricketstudio-mcp",
-  "install": "npx -y cricketstudio-mcp"
+  "install": "# git clone --depth 1 https://github.com/i-m-arul/cricketstudio-mcp\n# See source for mcpServers config block"
 }

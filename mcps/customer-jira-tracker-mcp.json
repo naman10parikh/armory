@@ -3,5 +3,5 @@
   "description": "Enables tracking customer-specific JIRA tickets with full CRUD operations, comments, and Markdown export, integrated with Cursor IDE via MCP.",
   "source_repo": "mmayeras/customer-jira-tracker-mcp",
   "source_url": "https://github.com/mmayeras/customer-jira-tracker-mcp",
-  "install": "npx -y customer-jira-tracker-mcp"
+  "install": "# git clone --depth 1 https://github.com/mmayeras/customer-jira-tracker-mcp\n# See source for mcpServers config block"
 }

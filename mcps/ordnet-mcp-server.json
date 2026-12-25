@@ -3,5 +3,5 @@
   "description": "ORDnet MCP Server enables AI agents to create permanent, censorship-resistant Web3 content on the Bitcoin SV blockchain using 1SatOrdinals. It provides tools for inscriptions, domain registration, payments, and agent identity management.",
   "source_repo": "ORDNET/ORDnet-MCP-Server",
   "source_url": "https://github.com/ORDNET/ORDnet-MCP-Server",
-  "install": "npx -y ORDnet-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/ORDNET/ORDnet-MCP-Server\n# See source for mcpServers config block"
 }

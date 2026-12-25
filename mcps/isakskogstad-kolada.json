@@ -3,5 +3,5 @@
   "description": "Access Swedish municipality statistics and KPIs for all 290 municipalities and 21 regions",
   "source_repo": "isakskogstad/kolada-mcp",
   "source_url": "https://github.com/isakskogstad/kolada-mcp",
-  "install": "npx -y kolada-mcp"
+  "install": "# git clone --depth 1 https://github.com/isakskogstad/kolada-mcp\n# See source for mcpServers config block"
 }

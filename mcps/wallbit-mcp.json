@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to interact with Wallbit's API for financial operations like checking balances, trading stocks, and managing accounts.",
   "source_repo": "Wallbit/wallbit-mcp",
   "source_url": "https://github.com/Wallbit/wallbit-mcp",
-  "install": "npx -y wallbit-mcp"
+  "install": "# git clone --depth 1 https://github.com/Wallbit/wallbit-mcp\n# See source for mcpServers config block"
 }

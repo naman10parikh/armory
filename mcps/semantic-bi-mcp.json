@@ -3,5 +3,5 @@
   "description": "Model Context Protocol (MCP) server that gives AI assistants a safe, correct data-analyst capability over business metrics - without raw SQL improvisation.",
   "source_repo": "LovroBubanic/Semantic-BI-MCP",
   "source_url": "https://github.com/LovroBubanic/Semantic-BI-MCP",
-  "install": "npx -y Semantic-BI-MCP"
+  "install": "# git clone --depth 1 https://github.com/LovroBubanic/Semantic-BI-MCP\n# See source for mcpServers config block"
 }

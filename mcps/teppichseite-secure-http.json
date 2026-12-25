@@ -3,5 +3,5 @@
   "description": "Secure HTTP request executor that enforces whitelist-based access control through configurable JavaScript middleware files, enabling safe delegation of API operations with granular validation, authentication, and authorization policies.",
   "source_repo": "teppichseite/secure-http-mcp",
   "source_url": "https://github.com/teppichseite/secure-http-mcp",
-  "install": "npx -y secure-http-mcp"
+  "install": "# git clone --depth 1 https://github.com/teppichseite/secure-http-mcp\n# See source for mcpServers config block"
 }

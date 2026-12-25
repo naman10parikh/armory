@@ -3,5 +3,5 @@
   "description": "Build and manage Magic: The Gathering decks using Scryfall card data, Archidekt deck sync, and combo detection via Commander Spellbook.",
   "source_repo": "nccurry/mtg-mcp",
   "source_url": "https://github.com/nccurry/mtg-mcp",
-  "install": "npx -y mtg-mcp"
+  "install": "# git clone --depth 1 https://github.com/nccurry/mtg-mcp\n# See source for mcpServers config block"
 }

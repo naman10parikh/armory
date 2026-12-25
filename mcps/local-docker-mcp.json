@@ -3,5 +3,5 @@
   "description": "Enables Docker container management and test execution via MCP tools, supporting image building, container operations, and automated test runs.",
   "source_repo": "Jatin-Gurwani/local-docker-mcp",
   "source_url": "https://github.com/Jatin-Gurwani/local-docker-mcp",
-  "install": "npx -y local-docker-mcp"
+  "install": "# git clone --depth 1 https://github.com/Jatin-Gurwani/local-docker-mcp\n# See source for mcpServers config block"
 }

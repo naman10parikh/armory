@@ -3,5 +3,5 @@
   "description": "MCP server for Evomi's proxy and web scraping APIs, providing tools for managing proxy credentials, geo targeting, usage, sessions, browser profiles, and a full scraping toolkit including crawling, URL discovery, AI-powered extraction, and scheduled jobs.",
   "source_repo": "evomi/evomi-mcp",
   "source_url": "https://github.com/evomi/evomi-mcp",
-  "install": "npx -y evomi-mcp"
+  "install": "# git clone --depth 1 https://github.com/evomi/evomi-mcp\n# See source for mcpServers config block"
 }

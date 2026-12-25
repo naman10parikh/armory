@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with structured access to metadata for 76+ AI models across Ollama, Claude, and OpenRouter, enabling capability queries, compatibility checks, model comparisons, and task-based recommendations.",
   "source_repo": "barrymister/ai-model-selector-mcp",
   "source_url": "https://github.com/barrymister/ai-model-selector-mcp",
-  "install": "npx -y ai-model-selector-mcp"
+  "install": "# git clone --depth 1 https://github.com/barrymister/ai-model-selector-mcp\n# See source for mcpServers config block"
 }

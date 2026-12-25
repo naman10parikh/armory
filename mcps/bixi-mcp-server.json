@@ -3,5 +3,5 @@
   "description": "Provides real-time access to Montreal's Bixi bike-sharing data through the GBFS API. Enables querying station information, availability, nearby stations, and system alerts.",
   "source_repo": "sevesogit/bixi-mcp",
   "source_url": "https://github.com/sevesogit/bixi-mcp",
-  "install": "npx -y bixi-mcp"
+  "install": "# git clone --depth 1 https://github.com/sevesogit/bixi-mcp\n# See source for mcpServers config block"
 }

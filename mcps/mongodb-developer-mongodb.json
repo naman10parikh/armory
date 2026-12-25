@@ -3,5 +3,5 @@
   "description": "Integrates with MongoDB to enable read-only querying, aggregation, and schema inspection for data exploration and analysis workflows.",
   "source_repo": "mongodb-developer/mongodb-mcp-server",
   "source_url": "https://github.com/mongodb-developer/mongodb-mcp-server",
-  "install": "npx -y mongodb-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mongodb-developer/mongodb-mcp-server\n# See source for mcpServers config block"
 }

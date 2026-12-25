@@ -3,5 +3,5 @@
   "description": "Unified access to global medical terminologies: ICD-11, SNOMED CT, LOINC, RxNorm, MeSH, ATC, CID-10.",
   "source_repo": "sidneybissoli/medical-terminologies-mcp",
   "source_url": "https://github.com/sidneybissoli/medical-terminologies-mcp",
-  "install": "npx -y medical-terminologies-mcp"
+  "install": "# git clone --depth 1 https://github.com/sidneybissoli/medical-terminologies-mcp\n# See source for mcpServers config block"
 }

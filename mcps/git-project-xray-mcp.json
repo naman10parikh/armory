@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with progressive code intelligence to explore repository structure, find symbols, and assess the impact of changes using ast-grep.",
   "source_repo": "Jamie-BitFlight/git-project-xray-mcp",
   "source_url": "https://github.com/Jamie-BitFlight/git-project-xray-mcp",
-  "install": "npx -y git-project-xray-mcp"
+  "install": "# git clone --depth 1 https://github.com/Jamie-BitFlight/git-project-xray-mcp\n# See source for mcpServers config block"
 }

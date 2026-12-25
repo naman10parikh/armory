@@ -3,5 +3,5 @@
   "description": "Enables LLMs to securely manage Virtual Private Servers via SSH, with features including command execution, file operations, system monitoring, and service management.",
   "source_repo": "ARMeeru/vps-mcp",
   "source_url": "https://github.com/ARMeeru/vps-mcp",
-  "install": "npx -y vps-mcp"
+  "install": "# git clone --depth 1 https://github.com/ARMeeru/vps-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates ddddocr Python library through TypeScript interface to automatically solve text-based verification codes, click-to-select object challenges, and sliding puzzle CAPTCHAs for web scraping automation and accessibility workflows.",
   "source_repo": "ymeng98/ddddocr-captcha-mcp",
   "source_url": "https://github.com/ymeng98/ddddocr-captcha-mcp",
-  "install": "npx -y ddddocr-captcha-mcp"
+  "install": "# git clone --depth 1 https://github.com/ymeng98/ddddocr-captcha-mcp\n# See source for mcpServers config block"
 }

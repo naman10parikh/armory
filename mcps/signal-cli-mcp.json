@@ -3,5 +3,5 @@
   "description": "An MCP server that lets AI assistants propose sending Signal messages, but nothing is ever sent without explicit human approval.",
   "source_repo": "jiridudekusy/signal-cli-mcp",
   "source_url": "https://github.com/jiridudekusy/signal-cli-mcp",
-  "install": "npx -y signal-cli-mcp"
+  "install": "# git clone --depth 1 https://github.com/jiridudekusy/signal-cli-mcp\n# See source for mcpServers config block"
 }

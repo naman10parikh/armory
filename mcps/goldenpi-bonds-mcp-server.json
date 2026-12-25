@@ -3,5 +3,5 @@
   "description": "Provides tools to list and search bonds from GoldenPi via reverse-engineered API endpoints.",
   "source_repo": "hackbansu/goldenpi-mcp",
   "source_url": "https://github.com/hackbansu/goldenpi-mcp",
-  "install": "npx -y goldenpi-mcp"
+  "install": "# git clone --depth 1 https://github.com/hackbansu/goldenpi-mcp\n# See source for mcpServers config block"
 }

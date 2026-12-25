@@ -3,5 +3,5 @@
   "description": "Barcode lookup, nutrition search, and product comparison for 3M+ crowd-sourced food products.",
   "source_repo": "",
   "source_url": "https://openfoodfacts.caseyjhand.com/mcp",
-  "install": "# git clone --depth 1 https://openfoodfacts.caseyjhand.com/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://openfoodfacts.caseyjhand.com/mcp"
 }

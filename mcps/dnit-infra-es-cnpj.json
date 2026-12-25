@@ -3,5 +3,5 @@
   "description": "Consult DNIT traffic fines for companies by CNPJ from official source. Provides a read-only tool to query vehicle infractions registered against a CNPJ.",
   "source_repo": "mcp-dir/dnit_infracoes_cnpj-mcp",
   "source_url": "https://github.com/mcp-dir/dnit_infracoes_cnpj-mcp",
-  "install": "npx -y dnit_infracoes_cnpj-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/dnit_infracoes_cnpj-mcp\n# See source for mcpServers config block"
 }

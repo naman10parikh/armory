@@ -265,15 +265,17 @@ export async function askCatalog(q: string, limit = 12): Promise<AskResult> {
     : qTokens;
   const filters: Filters = { component: interp.component, domain: interp.domain, vertical: interp.vertical };
   let items = runSearch(keywords, filters, limit);
+  let applied: Interpretation = interp;
   // If the facets over-filtered to nothing, retry once without them so the user still sees the best matches.
   if (items.length === 0 && (filters.component || filters.domain || filters.vertical)) {
     items = runSearch(keywords, {}, limit);
+    applied = { keywords: interp.keywords }; // never name a filter the answer dropped; Gemini's summary may, so it goes too
   }
 
   const interpretation: Interpretation = { keywords };
-  if (interp.component) interpretation.component = interp.component;
-  if (interp.domain) interpretation.domain = interp.domain;
-  if (interp.vertical) interpretation.vertical = interp.vertical;
+  if (applied.component) interpretation.component = applied.component;
+  if (applied.domain) interpretation.domain = applied.domain;
+  if (applied.vertical) interpretation.vertical = applied.vertical;
 
-  return { ok: true, interpretation, summary: interp.summary?.trim() || generatedSummary(items.length, interp), items };
+  return { ok: true, interpretation, summary: applied.summary?.trim() || generatedSummary(items.length, applied), items };
 }

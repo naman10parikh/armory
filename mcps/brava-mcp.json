@@ -3,5 +3,5 @@
   "description": "Enables querying rare-variant, gene-based association results across ~1.2M individuals from 10 global biobanks, supporting phenome-wide scans, replication screens across ancestries, and candidate list evaluation for 44 harmonized traits.",
   "source_repo": "plemio/brava-mcp",
   "source_url": "https://github.com/plemio/brava-mcp",
-  "install": "npx -y brava-mcp"
+  "install": "# git clone --depth 1 https://github.com/plemio/brava-mcp\n# See source for mcpServers config block"
 }

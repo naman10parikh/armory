@@ -3,5 +3,5 @@
   "description": "An MCP server for Xiaohongshu (xiaohongshu.com) that provides login, publishing, search, recommendations, and other automation capabilities via Puppeteer.",
   "source_repo": "tongxin929/xhs-mcp",
   "source_url": "https://github.com/tongxin929/xhs-mcp",
-  "install": "npx -y xhs-mcp"
+  "install": "# git clone --depth 1 https://github.com/tongxin929/xhs-mcp\n# See source for mcpServers config block"
 }

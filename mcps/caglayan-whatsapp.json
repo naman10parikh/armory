@@ -3,5 +3,5 @@
   "description": "Local-first WhatsApp integration for searching chats, reading history, downloading media, and sending messages via HTTP transport.",
   "source_repo": "caglayan/whatsapp-mcp-server",
   "source_url": "https://github.com/caglayan/whatsapp-mcp-server",
-  "install": "npx -y whatsapp-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/caglayan/whatsapp-mcp-server\n# See source for mcpServers config block"
 }

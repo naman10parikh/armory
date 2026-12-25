@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, clis-tools]
 forks: 2252
 pushed_at: "2026-12-25T00:52:03Z"
+folded_into: infrastructure/lightpanda
 ---
 ## What it is
 Lightpanda: the headless browser designed for AI and automation

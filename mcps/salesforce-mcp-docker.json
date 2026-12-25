@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "Yusful33/salesforce-mcp-docker",
   "source_url": "https://mcp.so/server/salesforce-mcp-docker/Yusful33",
-  "install": "# git clone --depth 1 https://mcp.so/server/salesforce-mcp-docker/Yusful33\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/Yusful33/salesforce-mcp-docker\n# See source for mcpServers config block"
 }

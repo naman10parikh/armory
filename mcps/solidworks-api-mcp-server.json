@@ -3,5 +3,5 @@
   "description": "Enables search and lookup of SolidWorks API documentation, including methods, interfaces, enums, and examples, via natural language queries.",
   "source_repo": "kilwizac/solidworks-api-mcp",
   "source_url": "https://github.com/kilwizac/solidworks-api-mcp",
-  "install": "npx -y solidworks-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/kilwizac/solidworks-api-mcp\n# See source for mcpServers config block"
 }

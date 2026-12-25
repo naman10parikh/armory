@@ -3,5 +3,5 @@
   "description": "Market knowledge layer for AI agents. Aim monitors millions of sources — news, podcasts, social, competitor moves and regulatory filings — and surfaces the signal shaping your market. Hosted remote MCP server (streamable HTTP, OAuth).",
   "source_repo": "aim-company/aim-mcp",
   "source_url": "https://github.com/aim-company/aim-mcp",
-  "install": "npx -y aim-mcp"
+  "install": "# git clone --depth 1 https://github.com/aim-company/aim-mcp\n# See source for mcpServers config block"
 }

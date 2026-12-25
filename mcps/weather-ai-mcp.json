@@ -3,5 +3,5 @@
   "description": "A weather intelligence MCP server providing current conditions, forecasts, historical data, agricultural alerts, and severe warnings.",
   "source_repo": "CSOAI-ORG/weather-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/weather-ai-mcp",
-  "install": "npx -y weather-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/weather-ai-mcp\n# See source for mcpServers config block"
 }

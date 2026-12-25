@@ -35,7 +35,7 @@ echo "▸ vercel deploy ${prod:-(preview)} (archive=tgz)"
 # CLI 59 streams the build log and prints the deployment URL among it, on either stream — take the
 # last deployment URL it mentions rather than trusting "the last line of stdout".
 (cd "$WT/web" && vercel deploy $prod --yes --archive=tgz > /tmp/armory-deploy.out 2>&1) || true
-url="$(grep -oE 'https://armory-[a-z0-9]+-darwain\.vercel\.app' /tmp/armory-deploy.out | tail -1)"
+url="$(grep -oE 'https://armory-[a-z0-9]+-darwain\.vercel\.app' /tmp/armory-deploy.out | tail -1 || true)"  # no link: the next line says why
 [[ "$url" == https://* ]] || { echo "deploy failed:"; tail -40 /tmp/armory-deploy.out; exit 1; }
 echo "  deployment: $url"
 

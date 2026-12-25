@@ -3,5 +3,5 @@
   "description": "Enables AI applications to interact with MetaTrader 5 terminals via WebSocket MCP protocol for trading operations and account management.",
   "source_repo": "geekjapan/metatrader5-mcp-server",
   "source_url": "https://github.com/geekjapan/metatrader5-mcp-server",
-  "install": "npx -y metatrader5-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/geekjapan/metatrader5-mcp-server\n# See source for mcpServers config block"
 }

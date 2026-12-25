@@ -3,5 +3,5 @@
   "description": "Enables intelligent access to AL-Go documentation, workflows, and domain expertise for Business Central development automation through specialized personas and cross-source semantic search.",
   "source_repo": "louagej/al-go-mcp-server",
   "source_url": "https://github.com/louagej/al-go-mcp-server",
-  "install": "npx -y al-go-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/louagej/al-go-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Find available reservation slots, book, cancel, and manage OpenTable reservations and favorites.",
   "source_repo": "chrischall/opentable-mcp",
   "source_url": "https://github.com/chrischall/opentable-mcp",
-  "install": "npx -y opentable-mcp"
+  "install": "# git clone --depth 1 https://github.com/chrischall/opentable-mcp\n# See source for mcpServers config block"
 }

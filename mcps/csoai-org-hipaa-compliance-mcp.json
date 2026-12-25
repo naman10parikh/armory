@@ -3,5 +3,5 @@
   "description": "Tools for HIPAA compliance assessment, documentation, and audit preparation.",
   "source_repo": "csoai-org/hipaa-compliance-mcp",
   "source_url": "https://github.com/csoai-org/hipaa-compliance-mcp",
-  "install": "npx -y hipaa-compliance-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/hipaa-compliance-mcp\n# See source for mcpServers config block"
 }

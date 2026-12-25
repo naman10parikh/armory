@@ -3,5 +3,5 @@
   "description": "A MCP tool to fetch Bilibili hot list videos, supporting configurable top-K results via async HTTP requests.",
   "source_repo": "xspadex/bilibili-mcp",
   "source_url": "https://github.com/xspadex/bilibili-mcp",
-  "install": "npx -y bilibili-mcp"
+  "install": "# git clone --depth 1 https://github.com/xspadex/bilibili-mcp\n# See source for mcpServers config block"
 }

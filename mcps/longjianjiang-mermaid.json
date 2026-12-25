@@ -3,5 +3,5 @@
   "description": "Provides a bridge to mermaid.js for generating flowcharts, sequence diagrams, and other visualizations through natural language",
   "source_repo": "longjianjiang/mermaid-mcp-server",
   "source_url": "https://github.com/longjianjiang/mermaid-mcp-server",
-  "install": "npx -y mermaid-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/longjianjiang/mermaid-mcp-server\n# See source for mcpServers config block"
 }

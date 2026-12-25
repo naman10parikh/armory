@@ -3,5 +3,5 @@
   "description": "Enables interaction with Sber's GigaChat API through the Model Context Protocol, allowing natural language processing and conversation in applications like opencode on Windows.",
   "source_repo": "GavrSU/Gigachat_MCP_server",
   "source_url": "https://github.com/GavrSU/Gigachat_MCP_server",
-  "install": "npx -y Gigachat_MCP_server"
+  "install": "# git clone --depth 1 https://github.com/GavrSU/Gigachat_MCP_server\n# See source for mcpServers config block"
 }

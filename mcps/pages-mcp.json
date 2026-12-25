@@ -3,5 +3,5 @@
   "description": "Enables uploading and serving static websites via MCP tools, with automatic path prefix injection for multi-file sites.",
   "source_repo": "RobertDWhite/pages-mcp",
   "source_url": "https://github.com/RobertDWhite/pages-mcp",
-  "install": "npx -y pages-mcp"
+  "install": "# git clone --depth 1 https://github.com/RobertDWhite/pages-mcp\n# See source for mcpServers config block"
 }

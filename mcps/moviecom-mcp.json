@@ -3,5 +3,5 @@
   "description": "MCP server for querying movie schedules and seat availability from Moviecom.",
   "source_repo": "Santosl2/moviecom-mcp",
   "source_url": "https://github.com/Santosl2/moviecom-mcp",
-  "install": "npx -y moviecom-mcp"
+  "install": "# git clone --depth 1 https://github.com/Santosl2/moviecom-mcp\n# See source for mcpServers config block"
 }

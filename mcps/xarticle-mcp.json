@@ -3,5 +3,5 @@
   "description": "Enables saving X (Twitter) Articles as Obsidian-faithful Markdown files with locally downloaded images and videos.",
   "source_repo": "aniirude/xarticle-mcp",
   "source_url": "https://github.com/aniirude/xarticle-mcp",
-  "install": "npx -y xarticle-mcp"
+  "install": "# git clone --depth 1 https://github.com/aniirude/xarticle-mcp\n# See source for mcpServers config block"
 }

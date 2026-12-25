@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "oalles/spring-ai-mcp-test",
   "source_url": "https://mcp.so/server/spring-ai-mcp-test/oalles",
-  "install": "# git clone --depth 1 https://mcp.so/server/spring-ai-mcp-test/oalles\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/oalles/spring-ai-mcp-test\n# See source for mcpServers config block"
 }

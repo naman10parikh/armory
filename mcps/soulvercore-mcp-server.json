@@ -3,5 +3,5 @@
   "description": "A comprehensive MCP server that integrates SoulverCore with Claude Desktop, enabling natural language mathematical calculations, unit conversions, date arithmetic, and financial computations.",
   "source_repo": "amotivv/soulver-mcp-server",
   "source_url": "https://github.com/amotivv/soulver-mcp-server",
-  "install": "npx -y soulver-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/amotivv/soulver-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides access to FedRAMP documentation and compliance data, enabling search through security requirements, control mappings, and guidance documents with specialized functions for tracking Key Security Indicators, Methods and Assessment Standards, and NIST control references.",
   "source_repo": "hackidle/fedramp-docs-mcp",
   "source_url": "https://github.com/hackidle/fedramp-docs-mcp",
-  "install": "npx -y fedramp-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/hackidle/fedramp-docs-mcp\n# See source for mcpServers config block"
 }

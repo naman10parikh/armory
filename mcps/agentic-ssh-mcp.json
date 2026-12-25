@@ -3,5 +3,5 @@
   "description": "Enables secure SSH command execution and log retrieval with intelligent summarization using local LLM (Ollama) and Model Context Protocol (MCP) standards.",
   "source_repo": "MSelcukAkbas/agentic-ssh-mcp",
   "source_url": "https://github.com/MSelcukAkbas/agentic-ssh-mcp",
-  "install": "npx -y agentic-ssh-mcp"
+  "install": "# git clone --depth 1 https://github.com/MSelcukAkbas/agentic-ssh-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides real-time cryptocurrency market data across multiple blockchain networks, including DEX listings, liquidity pools, token details, and price analytics without requiring API keys.",
   "source_repo": "coinpaprika/dexpaprika-mcp",
   "source_url": "https://github.com/coinpaprika/dexpaprika-mcp",
-  "install": "npx -y dexpaprika-mcp"
+  "install": "# git clone --depth 1 https://github.com/coinpaprika/dexpaprika-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides Last.fm listening analytics and recommendations by combining Last.fm and MusicBrainz metadata, maintaining a local listening index, and recording explicit preferences. Enables queries for listening summaries, taste profiles, artist context, and evidence-backed recommendations via MCP tools.",
   "source_repo": "sptmru/lastfm-mcp",
   "source_url": "https://github.com/sptmru/lastfm-mcp",
-  "install": "npx -y lastfm-mcp"
+  "install": "# git clone --depth 1 https://github.com/sptmru/lastfm-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables natural language interaction with Django REST Framework APIs by auto-discovering ViewSets and providing CRUD tools, requiring minimal setup.",
   "source_repo": "Joel-hanson/django-drf-mcp",
   "source_url": "https://github.com/Joel-hanson/django-drf-mcp",
-  "install": "npx -y django-drf-mcp"
+  "install": "# git clone --depth 1 https://github.com/Joel-hanson/django-drf-mcp\n# See source for mcpServers config block"
 }

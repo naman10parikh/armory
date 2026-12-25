@@ -3,5 +3,5 @@
   "description": "Validate EU VAT numbers via VIES, check VAT rates, and perform format validation for EU member states.",
   "source_repo": "vatnode/vatnode-mcp",
   "source_url": "https://github.com/vatnode/vatnode-mcp",
-  "install": "npx -y vatnode-mcp"
+  "install": "# git clone --depth 1 https://github.com/vatnode/vatnode-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying Renfe train schedules, checking prices, and finding stations across Spain using official GTFS data.",
   "source_repo": "belgrano9/renfe_mcp_server",
   "source_url": "https://github.com/belgrano9/renfe_mcp_server",
-  "install": "npx -y renfe_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/belgrano9/renfe_mcp_server\n# See source for mcpServers config block"
 }

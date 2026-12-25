@@ -3,5 +3,5 @@
   "description": "Provides MCP tools to interact with a running League of Legends client, including REST API calls, live event streaming, and DOM/JavaScript access.",
   "source_repo": "Triggered0/lcu-mcp",
   "source_url": "https://github.com/Triggered0/lcu-mcp",
-  "install": "npx -y lcu-mcp"
+  "install": "# git clone --depth 1 https://github.com/Triggered0/lcu-mcp\n# See source for mcpServers config block"
 }

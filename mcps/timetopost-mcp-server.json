@@ -3,5 +3,5 @@
   "description": "MCP server for TimeToPost that lets AI agents list accounts, schedule/publish/cancel posts, manage drafts and approvals, run AutoSEO, and read analytics via 32 tools.",
   "source_repo": "MelMayssonOwen/timetopost-mcp",
   "source_url": "https://github.com/MelMayssonOwen/timetopost-mcp",
-  "install": "npx -y timetopost-mcp"
+  "install": "# git clone --depth 1 https://github.com/MelMayssonOwen/timetopost-mcp\n# See source for mcpServers config block"
 }

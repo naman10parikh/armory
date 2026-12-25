@@ -3,5 +3,5 @@
   "description": "A simple MCP server built with MCPize providing hello and echo tools for demonstration purposes.",
   "source_repo": "shadid06/github-issue-tracker-mcp",
   "source_url": "https://github.com/shadid06/github-issue-tracker-mcp",
-  "install": "npx -y github-issue-tracker-mcp"
+  "install": "# git clone --depth 1 https://github.com/shadid06/github-issue-tracker-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for the Othos platform that enables AI agents to manage organizations, projects, columns, and tickets via OAuth or bearer token authentication.",
   "source_repo": "othos-io/othos-mcp-server",
   "source_url": "https://github.com/othos-io/othos-mcp-server",
-  "install": "npx -y othos-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/othos-io/othos-mcp-server\n# See source for mcpServers config block"
 }

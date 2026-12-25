@@ -3,5 +3,5 @@
   "description": "MCP server for Xendit payment gateway (Indonesia/Philippines) that provides tools to create invoices, disbursements, virtual accounts, QR codes, e-wallet charges, and check balances.",
   "source_repo": "theYahia/xendit-mcp",
   "source_url": "https://github.com/theYahia/xendit-mcp",
-  "install": "npx -y xendit-mcp"
+  "install": "# git clone --depth 1 https://github.com/theYahia/xendit-mcp\n# See source for mcpServers config block"
 }

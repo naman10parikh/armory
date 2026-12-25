@@ -3,5 +3,5 @@
   "description": "Integrates with Confluence's API to execute CQL queries and retrieve page content, enabling efficient search and access of wiki information.",
   "source_repo": "ks-gen-ai/confluence-mcp-server",
   "source_url": "https://github.com/ks-gen-ai/confluence-mcp-server",
-  "install": "npx -y confluence-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ks-gen-ai/confluence-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "tmstack/mcp-store",
   "source_url": "https://mcp.so/server/mcp-store/tmstack",
-  "install": "# git clone --depth 1 https://mcp.so/server/mcp-store/tmstack\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/tmstack/mcp-store\n# See source for mcpServers config block"
 }

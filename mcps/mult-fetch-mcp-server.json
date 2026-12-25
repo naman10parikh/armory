@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "lmcc-dev/mult-fetch-mcp-server",
   "source_url": "https://mcp.so/server/mult-fetch-mcp-server/lmcc-dev",
-  "install": "npx -y mult-fetch-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/lmcc-dev/mult-fetch-mcp-server\n# See source for mcpServers config block"
 }

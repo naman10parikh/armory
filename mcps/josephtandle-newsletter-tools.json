@@ -3,5 +3,5 @@
   "description": "Provides text processing, subject line generation, and content analysis tools for newsletter workflows.",
   "source_repo": "josephtandle/beehiiv-mcp-mcp",
   "source_url": "https://github.com/josephtandle/beehiiv-mcp-mcp",
-  "install": "npx -y beehiiv-mcp-mcp"
+  "install": "# git clone --depth 1 https://github.com/josephtandle/beehiiv-mcp-mcp\n# See source for mcpServers config block"
 }

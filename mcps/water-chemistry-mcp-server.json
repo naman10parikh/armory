@@ -3,5 +3,5 @@
   "description": "An advanced MCP server powered by PHREEQC for industrial wastewater treatment modeling, offering 17 tools for chemical equilibrium, kinetic reactions, and optimization like lime softening and phosphorus removal.",
   "source_repo": "puran-water/water-chemistry-mcp",
   "source_url": "https://github.com/puran-water/water-chemistry-mcp",
-  "install": "npx -y water-chemistry-mcp"
+  "install": "# git clone --depth 1 https://github.com/puran-water/water-chemistry-mcp\n# See source for mcpServers config block"
 }

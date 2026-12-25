@@ -3,5 +3,5 @@
   "description": "An agent-agnostic MCP server that lets any AI agent drive a local JupyterLab session via the Model Context Protocol.",
   "source_repo": "nils-holmberg/ipynb-mcp",
   "source_url": "https://github.com/nils-holmberg/ipynb-mcp",
-  "install": "npx -y ipynb-mcp"
+  "install": "# git clone --depth 1 https://github.com/nils-holmberg/ipynb-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol server for prompt template management, enabling storage, versioning, search, and rendering of prompt templates via MCP tools.",
   "source_repo": "RozuniFix72/promptflow-mcp",
   "source_url": "https://github.com/RozuniFix72/promptflow-mcp",
-  "install": "npx -y promptflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/RozuniFix72/promptflow-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server that wraps the NASA Space-Track API to provide tools for TLE lookup, conjunction query, and satellite catalog search.",
   "source_repo": "kaushik701/spacetrack-mcp",
   "source_url": "https://github.com/kaushik701/spacetrack-mcp",
-  "install": "npx -y spacetrack-mcp"
+  "install": "# git clone --depth 1 https://github.com/kaushik701/spacetrack-mcp\n# See source for mcpServers config block"
 }

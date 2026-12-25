@@ -3,5 +3,5 @@
   "description": "Provides read-only consultation of the Tribunal TJSP Selo Digital from official sources, enabling users to query this data through natural language in any MCP-compatible client.",
   "source_repo": "mcp-dir/tribunal_tjsp_selo_digital-mcp",
   "source_url": "https://github.com/mcp-dir/tribunal_tjsp_selo_digital-mcp",
-  "install": "npx -y tribunal_tjsp_selo_digital-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/tribunal_tjsp_selo_digital-mcp\n# See source for mcpServers config block"
 }

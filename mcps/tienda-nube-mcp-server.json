@@ -3,5 +3,5 @@
   "description": "Integrates with the Tienda Nube/Nuvemshop API to manage products, orders, customers, categories, coupons, and webhooks through MCP tools.",
   "source_repo": "PedroHSGuimaraes/nuvem-shop-mcp-server",
   "source_url": "https://github.com/PedroHSGuimaraes/nuvem-shop-mcp-server",
-  "install": "npx -y nuvem-shop-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/PedroHSGuimaraes/nuvem-shop-mcp-server\n# See source for mcpServers config block"
 }

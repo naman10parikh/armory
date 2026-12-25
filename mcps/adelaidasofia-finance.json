@@ -3,5 +3,5 @@
   "description": "Personal finance management via Plaid integration for account balances and transaction history.",
   "source_repo": "adelaidasofia/finance-mcp",
   "source_url": "https://github.com/adelaidasofia/finance-mcp",
-  "install": "npx -y finance-mcp"
+  "install": "# git clone --depth 1 https://github.com/adelaidasofia/finance-mcp\n# See source for mcpServers config block"
 }

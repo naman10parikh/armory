@@ -3,5 +3,5 @@
   "description": "Portable AI memory vault — save memories, skills, and configs to a local database and share them across Claude Desktop, Claude Code, Cursor, Cline, and more.",
   "source_repo": "stoicsoft/1AIVault-MCP-Server",
   "source_url": "https://github.com/stoicsoft/1AIVault-MCP-Server",
-  "install": "npx -y 1AIVault-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/stoicsoft/1AIVault-MCP-Server\n# See source for mcpServers config block"
 }

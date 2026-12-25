@@ -3,5 +3,5 @@
   "description": "Enables web crawling and content extraction from web pages, supporting multiple output formats like text, markdown, XML, and JSON, with robots.txt compliance and rate limiting.",
   "source_repo": "elchika-inc/open-crawler-mcp-server",
   "source_url": "https://github.com/elchika-inc/open-crawler-mcp-server",
-  "install": "npx -y open-crawler-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/elchika-inc/open-crawler-mcp-server\n# See source for mcpServers config block"
 }

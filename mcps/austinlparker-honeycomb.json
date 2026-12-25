@@ -3,5 +3,5 @@
   "description": "Integrates with the Honeycomb API to enable direct querying and analysis of observability data for automated performance monitoring and troubleshooting.",
   "source_repo": "honeycombio/honeycomb-mcp",
   "source_url": "https://github.com/honeycombio/honeycomb-mcp",
-  "install": "npx -y honeycomb-mcp"
+  "install": "# git clone --depth 1 https://github.com/honeycombio/honeycomb-mcp\n# See source for mcpServers config block"
 }

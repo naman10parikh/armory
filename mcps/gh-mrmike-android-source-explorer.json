@@ -3,5 +3,5 @@
   "description": "Explore AOSP framework internals and Jetpack library source code with on-demand access to actual Android source files.",
   "source_repo": "mrmike/android-source-explorer-mcp",
   "source_url": "https://github.com/mrmike/android-source-explorer-mcp",
-  "install": "npx -y android-source-explorer-mcp"
+  "install": "# git clone --depth 1 https://github.com/mrmike/android-source-explorer-mcp\n# See source for mcpServers config block"
 }

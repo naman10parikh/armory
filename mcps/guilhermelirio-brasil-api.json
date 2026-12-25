@@ -3,5 +3,5 @@
   "description": "Integrates with Brasil API to provide access to Brazilian data services including postal codes, company information, banking data, geographic information, and domain registration checks.",
   "source_repo": "guilhermelirio/brasil-api-mcp",
   "source_url": "https://github.com/guilhermelirio/brasil-api-mcp",
-  "install": "npx -y brasil-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/guilhermelirio/brasil-api-mcp\n# See source for mcpServers config block"
 }

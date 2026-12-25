@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with access to WordPress Design System component information and design guidance.",
   "source_repo": "Automattic/wpds-mcp",
   "source_url": "https://github.com/Automattic/wpds-mcp",
-  "install": "npx -y wpds-mcp"
+  "install": "# git clone --depth 1 https://github.com/Automattic/wpds-mcp\n# See source for mcpServers config block"
 }

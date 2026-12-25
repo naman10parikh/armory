@@ -3,5 +3,5 @@
   "description": "Multi-perspective code analysis using Claude Code, Codex, and Antigravity CLI agents to provide direct, honest technical feedback on code, architecture, and ideas.",
   "source_repo": "ejmockler/brutalist-mcp",
   "source_url": "https://github.com/ejmockler/brutalist-mcp",
-  "install": "npx -y brutalist-mcp"
+  "install": "# git clone --depth 1 https://github.com/ejmockler/brutalist-mcp\n# See source for mcpServers config block"
 }

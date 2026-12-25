@@ -18,7 +18,7 @@ tags: [google-workspace, workflows]
 gws CLI: Shared patterns for authentication, global flags, and output formatting.
 
 ## When to use it
-gws CLI: Shared patterns for authentication, global flags, and output formatting.
+Use this if you already work with `gws`, a community project. Google supports a separate tool built for agents, [`gwscli`](https://developers.google.com/workspace/guides/workspace-cli), and encourages `gws` users to move to it. In `gws`, `--sanitize` only warns by default; it does not block.
 
 ## How to install / invoke
 ```bash

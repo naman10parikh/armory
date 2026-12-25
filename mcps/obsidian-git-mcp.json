@@ -3,5 +3,5 @@
   "description": "This MCP server enables AI collaborators to read and write to a git-backed Obsidian vault with transactional integrity, ensuring every write is a validated, attributed commit pushed to the remote.",
   "source_repo": "CTristan/obsidian-git-mcp",
   "source_url": "https://github.com/CTristan/obsidian-git-mcp",
-  "install": "npx -y obsidian-git-mcp"
+  "install": "# git clone --depth 1 https://github.com/CTristan/obsidian-git-mcp\n# See source for mcpServers config block"
 }

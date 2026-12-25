@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for querying Cloudera Manager metrics (CPU, memory, disk, health) for CDP Public Cloud DataHubs via natural language, using workload credentials and Knox.",
   "source_repo": "zz22394/datahub-cm-mcp",
   "source_url": "https://github.com/zz22394/datahub-cm-mcp",
-  "install": "npx -y datahub-cm-mcp"
+  "install": "# git clone --depth 1 https://github.com/zz22394/datahub-cm-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI agents to administrate WHMCS installations through the External API, providing ~50 tools for clients, billing, orders, services, domains, support, and aggregators with safety features and governance.",
   "source_repo": "yashodhank/whmcs-mcp-server",
   "source_url": "https://github.com/yashodhank/whmcs-mcp-server",
-  "install": "npx -y whmcs-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/yashodhank/whmcs-mcp-server\n# See source for mcpServers config block"
 }

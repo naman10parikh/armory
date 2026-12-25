@@ -3,5 +3,5 @@
   "description": "An open source MCP server empowering SREs with intelligent observability, predictive analytics, and AI-driven automation across Kubernetes, OpenShift, and Tekton environments.",
   "source_repo": "spre-sre/lumino-mcp-server",
   "source_url": "https://github.com/spre-sre/lumino-mcp-server",
-  "install": "npx -y lumino-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/spre-sre/lumino-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for searching and analyzing 1C enterprise metadata and BSL code using a SQLite backend. Enables querying configuration structure, code routines, and performing compliance checks via natural language.",
   "source_repo": "gsbelarus/1c-meta-mcp",
   "source_url": "https://github.com/gsbelarus/1c-meta-mcp",
-  "install": "npx -y 1c-meta-mcp"
+  "install": "# git clone --depth 1 https://github.com/gsbelarus/1c-meta-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying open data platforms like CKAN via natural language. Provides a configurable MCP server with plugins for different data sources.",
   "source_repo": "codeforanchorage/anchorage-ecode-mcp",
   "source_url": "https://github.com/codeforanchorage/anchorage-ecode-mcp",
-  "install": "npx -y anchorage-ecode-mcp"
+  "install": "# git clone --depth 1 https://github.com/codeforanchorage/anchorage-ecode-mcp\n# See source for mcpServers config block"
 }

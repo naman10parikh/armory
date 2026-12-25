@@ -3,5 +3,5 @@
   "description": "MCP server for consulting SINTEGRA (MA) tax registration data from official sources, read-only.",
   "source_repo": "mcp-dir/sintegra_ma-mcp",
   "source_url": "https://github.com/mcp-dir/sintegra_ma-mcp",
-  "install": "npx -y sintegra_ma-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sintegra_ma-mcp\n# See source for mcpServers config block"
 }

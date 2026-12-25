@@ -3,5 +3,5 @@
   "description": "Converts Markdown content into beautifully designed knowledge cards with customizable styles and sizes. Also supports fetching and converting WeChat public account articles to Markdown.",
   "source_repo": "maqi1520/md2card-mcp-server",
   "source_url": "https://github.com/maqi1520/md2card-mcp-server",
-  "install": "npx -y md2card-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/maqi1520/md2card-mcp-server\n# See source for mcpServers config block"
 }

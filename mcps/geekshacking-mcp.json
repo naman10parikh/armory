@@ -3,5 +3,5 @@
   "description": "Manages #TODO comments in source code files, enabling you to add and query TODOs via MCP.",
   "source_repo": "JiaweiLin/geekshacking-mcp",
   "source_url": "https://github.com/JiaweiLin/geekshacking-mcp",
-  "install": "npx -y geekshacking-mcp"
+  "install": "# git clone --depth 1 https://github.com/JiaweiLin/geekshacking-mcp\n# See source for mcpServers config block"
 }

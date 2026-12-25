@@ -3,5 +3,5 @@
   "description": "Enables sending web push notifications and managing Pushpad resources (notifications, subscriptions, projects, and senders) through natural language, using the Pushpad API.",
   "source_repo": "pushpad/pushpad-mcp",
   "source_url": "https://github.com/pushpad/pushpad-mcp",
-  "install": "npx -y pushpad-mcp"
+  "install": "# git clone --depth 1 https://github.com/pushpad/pushpad-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for the foldkit SDK, exposing tools for fold state manipulation, kappa band classification, and fold operations, along with resources for the prime spine, bands, ops, and constants.",
   "source_repo": "sjgant80-hub/smbaios-mcp",
   "source_url": "https://github.com/sjgant80-hub/smbaios-mcp",
-  "install": "npx -y smbaios-mcp"
+  "install": "# git clone --depth 1 https://github.com/sjgant80-hub/smbaios-mcp\n# See source for mcpServers config block"
 }

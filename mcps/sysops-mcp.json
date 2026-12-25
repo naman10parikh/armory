@@ -3,5 +3,5 @@
   "description": "An MCP server that gives AI assistants safe, read-only visibility into a host: CPU, memory, disk, processes, network, ports, and logs.",
   "source_repo": "Enrique-S-J/sysops-mcp",
   "source_url": "https://github.com/Enrique-S-J/sysops-mcp",
-  "install": "npx -y sysops-mcp"
+  "install": "# git clone --depth 1 https://github.com/Enrique-S-J/sysops-mcp\n# See source for mcpServers config block"
 }

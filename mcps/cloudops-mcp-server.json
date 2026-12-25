@@ -3,5 +3,5 @@
   "description": "Enables AI agents to perform full-stack cloud operations across Alibaba Cloud and Tencent Cloud, including server management, project deployment, database queries, file operations, instance lookups, and DNS/CDN management through 26 tools.",
   "source_repo": "rowanlin-dev/cloud-ops-mcp",
   "source_url": "https://github.com/rowanlin-dev/cloud-ops-mcp",
-  "install": "npx -y cloud-ops-mcp"
+  "install": "# git clone --depth 1 https://github.com/rowanlin-dev/cloud-ops-mcp\n# See source for mcpServers config block"
 }

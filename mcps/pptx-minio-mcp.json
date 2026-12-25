@@ -3,5 +3,5 @@
   "description": "Enables PowerPoint presentation generation and uploading to MinIO storage, returning presigned download links.",
   "source_repo": "DaiShuaishuai/pptx-minio-mcp",
   "source_url": "https://github.com/DaiShuaishuai/pptx-minio-mcp",
-  "install": "npx -y pptx-minio-mcp"
+  "install": "# git clone --depth 1 https://github.com/DaiShuaishuai/pptx-minio-mcp\n# See source for mcpServers config block"
 }

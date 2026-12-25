@@ -3,5 +3,5 @@
   "description": "Provides advanced web crawling and RAG capabilities through Crawl4AI with semantic search, knowledge graph integration, and hallucination detection for intelligent content analysis and automated documentation discovery.",
   "source_repo": "chillbruhhh/crawl4ai-mcp",
   "source_url": "https://github.com/chillbruhhh/crawl4ai-mcp",
-  "install": "npx -y crawl4ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/chillbruhhh/crawl4ai-mcp\n# See source for mcpServers config block"
 }

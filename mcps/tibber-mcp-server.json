@@ -3,5 +3,5 @@
   "description": "Enables querying Tibber electricity prices, forecasts, consumption data, cheapest hours, and live Pulse measurements through natural language.",
   "source_repo": "Schimmilab/tibber-mcp-server",
   "source_url": "https://github.com/Schimmilab/tibber-mcp-server",
-  "install": "npx -y tibber-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Schimmilab/tibber-mcp-server\n# See source for mcpServers config block"
 }

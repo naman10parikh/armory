@@ -3,5 +3,5 @@
   "description": "Integrates with the Kentik network observability platform to query flow data, manage devices and interfaces, monitor synthetic tests, and analyze traffic patterns.",
   "source_repo": "awlx/kentik-mcp",
   "source_url": "https://github.com/awlx/kentik-mcp",
-  "install": "npx -y kentik-mcp"
+  "install": "# git clone --depth 1 https://github.com/awlx/kentik-mcp\n# See source for mcpServers config block"
 }

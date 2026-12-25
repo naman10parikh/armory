@@ -3,5 +3,5 @@
   "description": "MCP server for persistent, compounding memory that automatically captures corrections and insights across AI sessions, enabling agents to learn and improve over time.",
   "source_repo": "Goldentrii/AgentRecall-MCP",
   "source_url": "https://github.com/Goldentrii/AgentRecall-MCP",
-  "install": "npx -y AgentRecall-MCP"
+  "install": "# git clone --depth 1 https://github.com/Goldentrii/AgentRecall-MCP\n# See source for mcpServers config block"
 }

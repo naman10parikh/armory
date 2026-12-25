@@ -3,5 +3,5 @@
   "description": "Manages leads and sends emails directly from Claude chat, with tools to add, search, filter, and update leads, plus email capabilities.",
   "source_repo": "aadarshlodhi/Lead-Details-MCP",
   "source_url": "https://github.com/aadarshlodhi/Lead-Details-MCP",
-  "install": "npx -y Lead-Details-MCP"
+  "install": "# git clone --depth 1 https://github.com/aadarshlodhi/Lead-Details-MCP\n# See source for mcpServers config block"
 }

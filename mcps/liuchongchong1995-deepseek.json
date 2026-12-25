@@ -3,5 +3,5 @@
   "description": "Provides a bridge between AI assistants and DeepSeek's language models, enabling chat completion with automatic model fallback and context preservation through the DeepSeek API.",
   "source_repo": "liuchongchong1995/deepseek-mcp-server",
   "source_url": "https://github.com/liuchongchong1995/deepseek-mcp-server",
-  "install": "npx -y deepseek-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/liuchongchong1995/deepseek-mcp-server\n# See source for mcpServers config block"
 }

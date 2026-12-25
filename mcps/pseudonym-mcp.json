@@ -3,5 +3,5 @@
   "description": "Local pseudonymisation MCP server that detects PII in text, replaces it with opaque tokens before sending to cloud LLMs, and restores tokens afterward.",
   "source_repo": "woladi/pseudonym-mcp",
   "source_url": "https://github.com/woladi/pseudonym-mcp",
-  "install": "npx -y pseudonym-mcp"
+  "install": "# git clone --depth 1 https://github.com/woladi/pseudonym-mcp\n# See source for mcpServers config block"
 }

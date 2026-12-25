@@ -3,5 +3,5 @@
   "description": "An MCP server that helps AI agents find public shelters in Israel. Currently supports Jerusalem with 198 shelters.",
   "source_repo": "danielrosehill/Miklat-MCP",
   "source_url": "https://github.com/danielrosehill/Miklat-MCP",
-  "install": "npx -y Miklat-MCP"
+  "install": "# git clone --depth 1 https://github.com/danielrosehill/Miklat-MCP\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Captures screenshots from ScreenStream Android screen mirroring app via MJPEG feed for visual analysis.",
   "source_repo": "tkoyama010/screenstream-mcp",
   "source_url": "https://github.com/tkoyama010/screenstream-mcp",
-  "install": "npx -y screenstream-mcp"
+  "install": "# git clone --depth 1 https://github.com/tkoyama010/screenstream-mcp\n# See source for mcpServers config block"
 }

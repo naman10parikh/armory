@@ -3,5 +3,5 @@
   "description": "Automatically generates MCP tools from OpenAPI specifications, enabling direct access to third-party REST APIs with authentication, validation, and error handling capabilities.",
   "source_repo": "gujord/openapi-mcp",
   "source_url": "https://github.com/gujord/openapi-mcp",
-  "install": "npx -y openapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/gujord/openapi-mcp\n# See source for mcpServers config block"
 }

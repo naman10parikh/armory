@@ -3,5 +3,5 @@
   "description": "Provides structured access to Dolibarr ERP/CRM API endpoints via the Model Context Protocol, supporting CRUD operations on resources like thirdparties, products, and orders.",
   "source_repo": "ivanmartin33/dolibarr-mcp-server",
   "source_url": "https://github.com/ivanmartin33/dolibarr-mcp-server",
-  "install": "npx -y dolibarr-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/ivanmartin33/dolibarr-mcp-server\n# See source for mcpServers config block"
 }

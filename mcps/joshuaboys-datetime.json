@@ -3,5 +3,5 @@
   "description": "Provides date and time utilities with timezone support, date parsing, and monotonic time tracking for reliable timestamp generation across different timezones.",
   "source_repo": "joshuaboys/datetime-mcp",
   "source_url": "https://github.com/joshuaboys/datetime-mcp",
-  "install": "npx -y datetime-mcp"
+  "install": "# git clone --depth 1 https://github.com/joshuaboys/datetime-mcp\n# See source for mcpServers config block"
 }

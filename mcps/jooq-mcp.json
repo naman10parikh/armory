@@ -3,5 +3,5 @@
   "description": "Provides AI models with access to jOOQ documentation, enabling querying of features, SQL examples, code generation, database support, and advanced topics.",
   "source_repo": "martinellich/jooq-mcp",
   "source_url": "https://github.com/martinellich/jooq-mcp",
-  "install": "npx -y jooq-mcp"
+  "install": "# git clone --depth 1 https://github.com/martinellich/jooq-mcp\n# See source for mcpServers config block"
 }

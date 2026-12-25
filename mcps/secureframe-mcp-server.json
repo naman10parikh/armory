@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with read-only access to Secureframe's compliance data, enabling querying of security controls, tests, users, vendors, and more across frameworks like SOC 2 and ISO 27001.",
   "source_repo": "secureframe/secureframe-mcp-server",
   "source_url": "https://github.com/secureframe/secureframe-mcp-server",
-  "install": "npx -y secureframe-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/secureframe/secureframe-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Audits any MCP server against the official spec, providing HMAC-signed conformity reports.",
   "source_repo": "CSOAI-ORG/mcp-spec-compliance-mcp",
   "source_url": "https://github.com/CSOAI-ORG/mcp-spec-compliance-mcp",
-  "install": "npx -y mcp-spec-compliance-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/mcp-spec-compliance-mcp\n# See source for mcpServers config block"
 }

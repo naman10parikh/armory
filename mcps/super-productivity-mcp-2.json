@@ -3,5 +3,5 @@
   "description": "An MCP server that connects ChatGPT Desktop or Codex to Super Productivity's local REST API, enabling explicit task selection, planning, timer control, and completion via natural language.",
   "source_repo": "Amorem/super-productivity-mcp",
   "source_url": "https://github.com/Amorem/super-productivity-mcp",
-  "install": "npx -y super-productivity-mcp"
+  "install": "# git clone --depth 1 https://github.com/Amorem/super-productivity-mcp\n# See source for mcpServers config block"
 }

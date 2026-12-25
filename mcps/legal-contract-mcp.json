@@ -3,5 +3,5 @@
   "description": "MCP server for first-pass legal contract review. It loads txt/docx/pdf contracts, detects standard clauses, flags heuristic risks, summarizes, and compares agreements.",
   "source_repo": "Rajasrikondaveeti/legal-contract-mcp",
   "source_url": "https://github.com/Rajasrikondaveeti/legal-contract-mcp",
-  "install": "npx -y legal-contract-mcp"
+  "install": "# git clone --depth 1 https://github.com/Rajasrikondaveeti/legal-contract-mcp\n# See source for mcpServers config block"
 }

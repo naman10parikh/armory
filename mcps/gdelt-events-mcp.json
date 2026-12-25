@@ -3,5 +3,5 @@
   "description": "Enables macro/geopolitical event detection by wrapping the GDELT 2.0 API, providing tools for searching events, trending actors, and sentiment timeseries from global news.",
   "source_repo": "guptaprakhariitr/gdelt-events-mcp",
   "source_url": "https://github.com/guptaprakhariitr/gdelt-events-mcp",
-  "install": "npx -y gdelt-events-mcp"
+  "install": "# git clone --depth 1 https://github.com/guptaprakhariitr/gdelt-events-mcp\n# See source for mcpServers config block"
 }

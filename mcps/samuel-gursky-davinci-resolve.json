@@ -3,5 +3,5 @@
   "description": "Enables developers and video editors to automate complex workflows in DaVinci Resolve by providing a flexible Python-based scripting interface for timeline manipulation, clip analysis, color correction, and media pool management.",
   "source_repo": "samuelgursky/davinci-resolve-mcp",
   "source_url": "https://github.com/samuelgursky/davinci-resolve-mcp",
-  "install": "npx -y davinci-resolve-mcp"
+  "install": "# git clone --depth 1 https://github.com/samuelgursky/davinci-resolve-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "ivanuser/open-webui-mcp-connector",
   "source_url": "https://mcp.so/server/open-webui-mcp-connector/ivanuser",
-  "install": "# git clone --depth 1 https://mcp.so/server/open-webui-mcp-connector/ivanuser\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/ivanuser/open-webui-mcp-connector\n# See source for mcpServers config block"
 }

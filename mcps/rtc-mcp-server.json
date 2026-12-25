@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "gnuhpc/rtc-mcp-server",
   "source_url": "https://mcp.so/server/rtc-mcp-server/gnuhpc",
-  "install": "npx -y rtc-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/gnuhpc/rtc-mcp-server\n# See source for mcpServers config block"
 }

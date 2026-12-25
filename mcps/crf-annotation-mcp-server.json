@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to query SDTM annotations from annotated CRF PDFs.",
   "source_repo": "vikasgaddu1/crf-annotation-mcp",
   "source_url": "https://github.com/vikasgaddu1/crf-annotation-mcp",
-  "install": "npx -y crf-annotation-mcp"
+  "install": "# git clone --depth 1 https://github.com/vikasgaddu1/crf-annotation-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server for Kickserv field service management that enables AI agents to read and manage customers, jobs, and invoices through natural language.",
   "source_repo": "Willbrownfield007/kickserv-mcp",
   "source_url": "https://github.com/Willbrownfield007/kickserv-mcp",
-  "install": "npx -y kickserv-mcp"
+  "install": "# git clone --depth 1 https://github.com/Willbrownfield007/kickserv-mcp\n# See source for mcpServers config block"
 }

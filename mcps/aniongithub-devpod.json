@@ -3,5 +3,5 @@
   "description": "Manages development containers via DevPod, Docker, and GitHub Codespaces with 45 MCP tools for AI agents.",
   "source_repo": "aniongithub/devcontainer-mcp",
   "source_url": "https://github.com/aniongithub/devcontainer-mcp",
-  "install": "npx -y devcontainer-mcp"
+  "install": "# git clone --depth 1 https://github.com/aniongithub/devcontainer-mcp\n# See source for mcpServers config block"
 }

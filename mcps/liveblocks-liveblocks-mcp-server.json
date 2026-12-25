@@ -3,5 +3,5 @@
   "description": "Create, modify, and delete different aspects of [Liveblocks](https://liveblocks.io) such as rooms, threads, comments, notifications, and more. Additionally, it has read access to Storage and Yjs.",
   "source_repo": "liveblocks/liveblocks-mcp-server",
   "source_url": "https://github.com/liveblocks/liveblocks-mcp-server",
-  "install": "npx -y liveblocks-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/liveblocks/liveblocks-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates Google's PageSpeed Insights API to provide detailed web performance metrics and optimization recommendations for websites.",
   "source_repo": "phialsbasement/pagespeed-mcp-server",
   "source_url": "https://github.com/phialsbasement/pagespeed-mcp-server",
-  "install": "npx -y pagespeed-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/phialsbasement/pagespeed-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "실시간 수원역 지하철 도착정보를 조회하는 MCP 서버로, 1호선과 수인분당선의 도착정보를 제공합니다.",
   "source_repo": "Sungsanmerrygoround/subway-mcp",
   "source_url": "https://github.com/Sungsanmerrygoround/subway-mcp",
-  "install": "npx -y subway-mcp"
+  "install": "# git clone --depth 1 https://github.com/Sungsanmerrygoround/subway-mcp\n# See source for mcpServers config block"
 }

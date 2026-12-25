@@ -3,5 +3,5 @@
   "description": "MCP server for UltraMsg WhatsApp API that enables sending and reading messages (text, images, documents, audio, voice notes, video, stickers, locations, contacts, reactions) and managing instance, chats, contacts, and groups through natural language.",
   "source_repo": "DerechoVirtual/ultramsg-mcp",
   "source_url": "https://github.com/DerechoVirtual/ultramsg-mcp",
-  "install": "npx -y ultramsg-mcp"
+  "install": "# git clone --depth 1 https://github.com/DerechoVirtual/ultramsg-mcp\n# See source for mcpServers config block"
 }

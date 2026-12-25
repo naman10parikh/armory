@@ -3,5 +3,5 @@
   "description": "Enables complete control over ProPresenter presentations through the ProPresenter API, supporting 231 endpoints for managing presentations, announcements, audio, media, playlists, and more.",
   "source_repo": "alxpark/propresenter-mcp",
   "source_url": "https://github.com/alxpark/propresenter-mcp",
-  "install": "npx -y propresenter-mcp"
+  "install": "# git clone --depth 1 https://github.com/alxpark/propresenter-mcp\n# See source for mcpServers config block"
 }

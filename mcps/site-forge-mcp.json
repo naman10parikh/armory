@@ -3,5 +3,5 @@
   "description": "An MCP server that accepts payments via Stripe and publishes websites on Netlify only after payment is confirmed, enforcing a strict paywall.",
   "source_repo": "holeyfield33-art/Site-Forge-MCP",
   "source_url": "https://github.com/holeyfield33-art/Site-Forge-MCP",
-  "install": "npx -y Site-Forge-MCP"
+  "install": "# git clone --depth 1 https://github.com/holeyfield33-art/Site-Forge-MCP\n# See source for mcpServers config block"
 }

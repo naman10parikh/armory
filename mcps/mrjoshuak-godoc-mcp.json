@@ -3,5 +3,5 @@
   "description": "Access Go package documentation and project structures.",
   "source_repo": "mrjoshuak/godoc-mcp",
   "source_url": "https://github.com/mrjoshuak/godoc-mcp",
-  "install": "npx -y godoc-mcp"
+  "install": "# git clone --depth 1 https://github.com/mrjoshuak/godoc-mcp\n# See source for mcpServers config block"
 }

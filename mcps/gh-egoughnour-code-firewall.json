@@ -3,5 +3,5 @@
   "description": "Structural similarity-based code filter that blocks malicious patterns before execution.",
   "source_repo": "egoughnour/code-firewall-mcp",
   "source_url": "https://github.com/egoughnour/code-firewall-mcp",
-  "install": "npx -y code-firewall-mcp"
+  "install": "# git clone --depth 1 https://github.com/egoughnour/code-firewall-mcp\n# See source for mcpServers config block"
 }

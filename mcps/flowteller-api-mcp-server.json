@@ -3,5 +3,5 @@
   "description": "Enables AI clients to search trips, find locations, and manage bookings through the Flowteller backend.",
   "source_repo": "flowteller-io/flow-mcp",
   "source_url": "https://github.com/flowteller-io/flow-mcp",
-  "install": "npx -y flow-mcp"
+  "install": "# git clone --depth 1 https://github.com/flowteller-io/flow-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Tracks upstream repository changes for Git forks with intelligent priority-based categorization, dependency analysis, and integration planning to help developers maintain synchronization with parent repositories.",
   "source_repo": "moikas-code/fork-parity-mcp",
   "source_url": "https://github.com/moikas-code/fork-parity-mcp",
-  "install": "npx -y fork-parity-mcp"
+  "install": "# git clone --depth 1 https://github.com/moikas-code/fork-parity-mcp\n# See source for mcpServers config block"
 }

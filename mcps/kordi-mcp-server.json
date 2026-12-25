@@ -3,5 +3,5 @@
   "description": "Track, analyze, and act on your streaming & SaaS subscriptions from any AI agent.",
   "source_repo": "kordi-labs/kordi-mcp-server",
   "source_url": "https://github.com/kordi-labs/kordi-mcp-server",
-  "install": "npx -y kordi-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kordi-labs/kordi-mcp-server\n# See source for mcpServers config block"
 }

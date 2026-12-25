@@ -3,5 +3,5 @@
   "description": "Enables direct interaction with WordPress sites for creating, retrieving, and updating posts through the WordPress REST API",
   "source_repo": "leonelberio/the-wordpress-mcp-server",
   "source_url": "https://github.com/leonelberio/the-wordpress-mcp-server",
-  "install": "npx -y the-wordpress-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/leonelberio/the-wordpress-mcp-server\n# See source for mcpServers config block"
 }

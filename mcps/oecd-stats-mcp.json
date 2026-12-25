@@ -3,5 +3,5 @@
   "description": "Provides OECD statistical data (employment, wages, etc.) through SDMX API, supporting Korean-language queries. Enables listing indicators, retrieving stats, trends, comparisons, and rankings among OECD countries.",
   "source_repo": "seongapark/oecd_mcp",
   "source_url": "https://github.com/seongapark/oecd_mcp",
-  "install": "npx -y oecd_mcp"
+  "install": "# git clone --depth 1 https://github.com/seongapark/oecd_mcp\n# See source for mcpServers config block"
 }

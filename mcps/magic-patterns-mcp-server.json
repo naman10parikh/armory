@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to generate UI components and web interfaces from natural language descriptions using the Magic Patterns API.",
   "source_repo": "ryanleecode/magic-patterns-mcp",
   "source_url": "https://github.com/ryanleecode/magic-patterns-mcp",
-  "install": "npx -y magic-patterns-mcp"
+  "install": "# git clone --depth 1 https://github.com/ryanleecode/magic-patterns-mcp\n# See source for mcpServers config block"
 }

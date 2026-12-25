@@ -3,5 +3,5 @@
   "description": "MCP server providing read-only access to Monarch Money financial data, enabling AI assistants to analyze transactions, budgets, accounts, and cashflow data with MFA support.",
   "source_repo": "carsol/monarch-mcp-server",
   "source_url": "https://github.com/carsol/monarch-mcp-server",
-  "install": "npx -y monarch-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/carsol/monarch-mcp-server\n# See source for mcpServers config block"
 }

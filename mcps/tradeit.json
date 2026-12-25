@@ -3,5 +3,5 @@
   "description": "Execute stock, crypto, and options trades through natural language commands",
   "source_repo": "trade-it-inc/trade-it-mcp",
   "source_url": "https://github.com/trade-it-inc/trade-it-mcp",
-  "install": "npx -y trade-it-mcp"
+  "install": "# git clone --depth 1 https://github.com/trade-it-inc/trade-it-mcp\n# See source for mcpServers config block"
 }

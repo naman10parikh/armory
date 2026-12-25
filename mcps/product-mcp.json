@@ -3,5 +3,5 @@
   "description": "MCP server for ERP product operations that enables AI agents to precheck product packages, upload files, and create products automatically without manual token copying.",
   "source_repo": "Bohaohao/product-mcp",
   "source_url": "https://github.com/Bohaohao/product-mcp",
-  "install": "npx -y product-mcp"
+  "install": "# git clone --depth 1 https://github.com/Bohaohao/product-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that gives AI coding agents the ability to analyze a Python repository's test health: coverage, flaky tests, and ML-based pull-request risk prediction.",
   "source_repo": "shreyasKaturi2004/test-intelligence-mcp",
   "source_url": "https://github.com/shreyasKaturi2004/test-intelligence-mcp",
-  "install": "npx -y test-intelligence-mcp"
+  "install": "# git clone --depth 1 https://github.com/shreyasKaturi2004/test-intelligence-mcp\n# See source for mcpServers config block"
 }

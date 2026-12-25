@@ -3,5 +3,5 @@
   "description": "The official MCP server for Nahook. Manage webhook endpoints, inspect deliveries and delivery attempts, retry failed deliveries, and list environments — directly from Claude, Cursor, Cline, or any MCP-compatible client.",
   "source_repo": "getnahook/nahook-mcp",
   "source_url": "https://github.com/getnahook/nahook-mcp",
-  "install": "npx -y nahook-mcp"
+  "install": "# git clone --depth 1 https://github.com/getnahook/nahook-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A Model Context Protocol (MCP) server that exposes GitHub tools for repository management, code search, issue creation, and pull request operations.",
   "source_repo": "EduardKuun/gooseworks-mcp",
   "source_url": "https://github.com/EduardKuun/gooseworks-mcp",
-  "install": "npx -y gooseworks-mcp"
+  "install": "# git clone --depth 1 https://github.com/EduardKuun/gooseworks-mcp\n# See source for mcpServers config block"
 }

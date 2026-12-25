@@ -3,5 +3,5 @@
   "description": "MCP server for Google Gemini Antigravity Agent, enabling autonomous code execution, web browsing, and GitHub PR workflows in remote sandboxes.",
   "source_repo": "bgembalczyk/agent-antigravity-mcp",
   "source_url": "https://github.com/bgembalczyk/agent-antigravity-mcp",
-  "install": "npx -y agent-antigravity-mcp"
+  "install": "# git clone --depth 1 https://github.com/bgembalczyk/agent-antigravity-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables Claude AI to control an Engwe N1 Air e-bike via Bluetooth and IoT API, including speed limit adjustment, lock/unlock, find bike, and real-time stats.",
   "source_repo": "SafaAslan/engwe-n1air-mcp",
   "source_url": "https://github.com/SafaAslan/engwe-n1air-mcp",
-  "install": "npx -y engwe-n1air-mcp"
+  "install": "# git clone --depth 1 https://github.com/SafaAslan/engwe-n1air-mcp\n# See source for mcpServers config block"
 }

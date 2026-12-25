@@ -3,5 +3,5 @@
   "description": "Exposes the full Asana REST API via an MCP server, enabling operations like task management and workspace queries, with configurable safety guardrails.",
   "source_repo": "AlexDay3000/asana-full-mcp",
   "source_url": "https://github.com/AlexDay3000/asana-full-mcp",
-  "install": "npx -y asana-full-mcp"
+  "install": "# git clone --depth 1 https://github.com/AlexDay3000/asana-full-mcp\n# See source for mcpServers config block"
 }

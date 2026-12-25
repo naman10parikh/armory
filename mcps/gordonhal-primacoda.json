@@ -3,5 +3,5 @@
   "description": "AI transaction coordinator for real estate and legal workflows, automating contract tracking and deadline management.",
   "source_repo": "gordonhal/primacoda-mcp",
   "source_url": "https://github.com/gordonhal/primacoda-mcp",
-  "install": "npx -y primacoda-mcp"
+  "install": "# git clone --depth 1 https://github.com/gordonhal/primacoda-mcp\n# See source for mcpServers config block"
 }

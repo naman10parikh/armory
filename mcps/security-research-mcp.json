@@ -3,5 +3,5 @@
   "description": "Aggregates and summarizes security research from IEEE, NIST, CISA, and blogs with a live-streaming web UI.",
   "source_repo": "ramkumarnn84/security-research-mcp",
   "source_url": "https://github.com/ramkumarnn84/security-research-mcp",
-  "install": "npx -y security-research-mcp"
+  "install": "# git clone --depth 1 https://github.com/ramkumarnn84/security-research-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that provides Nmap scanning tools such as ping, port scans, service discovery, and SMB share enumeration, running inside a Docker container for isolation.",
   "source_repo": "jarrodcoulter/nmap-mcp-server",
   "source_url": "https://github.com/jarrodcoulter/nmap-mcp-server",
-  "install": "npx -y nmap-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jarrodcoulter/nmap-mcp-server\n# See source for mcpServers config block"
 }

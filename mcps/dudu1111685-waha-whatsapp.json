@@ -3,5 +3,5 @@
   "description": "Integrates with WhatsApp through WAHA platform to enable complete messaging automation including sending and receiving media files, managing contacts and groups, handling QR code authentication, and controlling chat operations like archiving and reactions.",
   "source_repo": "dudu1111685/waha-mcp",
   "source_url": "https://github.com/dudu1111685/waha-mcp",
-  "install": "npx -y waha-mcp"
+  "install": "# git clone --depth 1 https://github.com/dudu1111685/waha-mcp\n# See source for mcpServers config block"
 }

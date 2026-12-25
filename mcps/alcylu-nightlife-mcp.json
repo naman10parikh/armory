@@ -3,5 +3,5 @@
   "description": "MCP server for Tokyo nightlife event discovery, venue search, performer info, AI recommendations, and VIP table booking.",
   "source_repo": "alcylu/nightlife-mcp",
   "source_url": "https://github.com/alcylu/nightlife-mcp",
-  "install": "npx -y nightlife-mcp"
+  "install": "# git clone --depth 1 https://github.com/alcylu/nightlife-mcp\n# See source for mcpServers config block"
 }

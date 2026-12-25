@@ -3,5 +3,5 @@
   "description": "All-in-one tool for Polkadot development enabling ink! smart contract creation, parachain development, pallet building, and cross-chain operations",
   "source_repo": "r0gue-io/pop-mcp",
   "source_url": "https://github.com/r0gue-io/pop-mcp",
-  "install": "npx -y pop-mcp"
+  "install": "# git clone --depth 1 https://github.com/r0gue-io/pop-mcp\n# See source for mcpServers config block"
 }

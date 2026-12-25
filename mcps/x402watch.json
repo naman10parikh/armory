@@ -3,5 +3,5 @@
   "description": "Wash-filtered intelligence layer for x402 — read-only access to category stats, service details, wash analysis aggregate, service search, and 24h trends.",
   "source_repo": "",
   "source_url": "https://x402.printmoneylab.com",
-  "install": "# git clone --depth 1 https://x402.printmoneylab.com\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://x402.printmoneylab.com"
 }

@@ -3,5 +3,5 @@
   "description": "Converts IFC building files to efficient fragment format and enables querying of BIM elements by category with configurable attributes and relations for architectural and construction workflows.",
   "source_repo": "helenkwok/openbim-mcp",
   "source_url": "https://github.com/helenkwok/openbim-mcp",
-  "install": "npx -y openbim-mcp"
+  "install": "# git clone --depth 1 https://github.com/helenkwok/openbim-mcp\n# See source for mcpServers config block"
 }

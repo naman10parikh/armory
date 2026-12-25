@@ -3,5 +3,5 @@
   "description": "Enables sending messages, managing templates, uploading media, and configuring webhooks for WhatsApp Business via the MCP protocol.",
   "source_repo": "mattcoatsworth/Whatsapp-MCP-Server",
   "source_url": "https://github.com/mattcoatsworth/Whatsapp-MCP-Server",
-  "install": "npx -y Whatsapp-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/mattcoatsworth/Whatsapp-MCP-Server\n# See source for mcpServers config block"
 }

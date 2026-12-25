@@ -3,5 +3,5 @@
   "description": "MCP server for IBM Technology Zone: manage reservations end-to-end and search the catalog from Claude.",
   "source_repo": "zm-gh-ibm/techzone-mcp",
   "source_url": "https://github.com/zm-gh-ibm/techzone-mcp",
-  "install": "npx -y techzone-mcp"
+  "install": "# git clone --depth 1 https://github.com/zm-gh-ibm/techzone-mcp\n# See source for mcpServers config block"
 }

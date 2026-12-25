@@ -3,5 +3,5 @@
   "description": "Enables interaction with Buildkite CI/CD to list organizations, pipelines, builds, jobs, and logs, as well as retry jobs.",
   "source_repo": "Drew-Goddyn/buildkite-mcp",
   "source_url": "https://github.com/Drew-Goddyn/buildkite-mcp",
-  "install": "npx -y buildkite-mcp"
+  "install": "# git clone --depth 1 https://github.com/Drew-Goddyn/buildkite-mcp\n# See source for mcpServers config block"
 }

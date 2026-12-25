@@ -3,5 +3,5 @@
   "description": "A tiny MCP server that lets text-only coding models analyze images via vision relay APIs, supporting single image analysis and side-by-side comparison.",
   "source_repo": "zhoucoolboy/vision-relay-mcp",
   "source_url": "https://github.com/zhoucoolboy/vision-relay-mcp",
-  "install": "npx -y vision-relay-mcp"
+  "install": "# git clone --depth 1 https://github.com/zhoucoolboy/vision-relay-mcp\n# See source for mcpServers config block"
 }

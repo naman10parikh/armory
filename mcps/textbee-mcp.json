@@ -3,5 +3,5 @@
   "description": "Send and read SMS through your own Android phone via textbee.dev, the open-source SMS gateway. Three tools for Claude, Cursor, and any MCP client: send_sms, get_messages (replies, verification codes, delivery status), list_devices. Self-hosted friendly.",
   "source_repo": "textbee/textbee-mcp",
   "source_url": "https://github.com/textbee/textbee-mcp",
-  "install": "npx -y textbee-mcp"
+  "install": "# git clone --depth 1 https://github.com/textbee/textbee-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Open-source AI agent toolkit providing code analysis, security scanning, web search, and persistent memory tools.",
   "source_repo": "agenticstore/agentic-store-mcp",
   "source_url": "https://github.com/agenticstore/agentic-store-mcp",
-  "install": "npx -y agentic-store-mcp"
+  "install": "# git clone --depth 1 https://github.com/agenticstore/agentic-store-mcp\n# See source for mcpServers config block"
 }

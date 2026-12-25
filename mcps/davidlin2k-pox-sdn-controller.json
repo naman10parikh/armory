@@ -3,5 +3,5 @@
   "description": "Bridges to the POX SDN controller, enabling network topology management and configuration of OpenFlow-based networks through specialized tools for datapath management, flow statistics, and table configuration.",
   "source_repo": "davidlin2k/pox-mcp-server",
   "source_url": "https://github.com/davidlin2k/pox-mcp-server",
-  "install": "npx -y pox-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/davidlin2k/pox-mcp-server\n# See source for mcpServers config block"
 }

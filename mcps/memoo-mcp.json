@@ -3,5 +3,5 @@
   "description": "MCP server for Memoo knowledge graph RAG, enabling search, Q&A, graph traversal, and episode management via the Memoo REST API.",
   "source_repo": "hinha/memoo-mcp",
   "source_url": "https://github.com/hinha/memoo-mcp",
-  "install": "npx -y memoo-mcp"
+  "install": "# git clone --depth 1 https://github.com/hinha/memoo-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "A production-ready admin bundle for the n8n-mcp server, featuring a web GUI, token-authenticated reverse proxy, and tool management to let AI assistants interact with n8n workflows.",
   "source_repo": "WOOWTECH/woow_n8n_mcp_server",
   "source_url": "https://github.com/WOOWTECH/woow_n8n_mcp_server",
-  "install": "npx -y woow_n8n_mcp_server"
+  "install": "# git clone --depth 1 https://github.com/WOOWTECH/woow_n8n_mcp_server\n# See source for mcpServers config block"
 }

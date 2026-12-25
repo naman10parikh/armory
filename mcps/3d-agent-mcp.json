@@ -3,5 +3,5 @@
   "description": "MCP server for generating print-ready 3D models from text descriptions via a multi-agent pipeline, enabling AI assistants to create and optimize STL files.",
   "source_repo": "teslaproduuction/3d-agent-mcp",
   "source_url": "https://github.com/teslaproduuction/3d-agent-mcp",
-  "install": "npx -y 3d-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/teslaproduuction/3d-agent-mcp\n# See source for mcpServers config block"
 }

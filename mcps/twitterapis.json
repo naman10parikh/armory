@@ -3,5 +3,5 @@
   "description": "MCP server for the Twitter/X read API, enabling search, user profiles, tweets, followers, and more via natural language.",
   "source_repo": "TwitterAPIs/twitterapis-mcp",
   "source_url": "https://github.com/TwitterAPIs/twitterapis-mcp",
-  "install": "npx -y twitterapis-mcp"
+  "install": "# git clone --depth 1 https://github.com/TwitterAPIs/twitterapis-mcp\n# See source for mcpServers config block"
 }

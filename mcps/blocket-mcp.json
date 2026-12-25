@@ -3,5 +3,5 @@
   "description": "Enables searching and retrieving listings from Sweden's Blocket marketplace, including cars, boats, motorcycles, and general items, without requiring an API key.",
   "source_repo": "Thunberg087/blocket-mcp",
   "source_url": "https://github.com/Thunberg087/blocket-mcp",
-  "install": "npx -y blocket-mcp"
+  "install": "# git clone --depth 1 https://github.com/Thunberg087/blocket-mcp\n# See source for mcpServers config block"
 }

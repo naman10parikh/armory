@@ -3,5 +3,5 @@
   "description": "Enables querying official ARISP property registry data for viewing requests, with prepaid credits and read-only access, usable from any MCP client.",
   "source_repo": "mcp-dir/registradores_matric_pedido-mcp",
   "source_url": "https://github.com/mcp-dir/registradores_matric_pedido-mcp",
-  "install": "npx -y registradores_matric_pedido-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/registradores_matric_pedido-mcp\n# See source for mcpServers config block"
 }

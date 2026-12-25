@@ -3,5 +3,5 @@
   "description": "Agent-first web hosting driven entirely through a remote MCP server, enabling full hosting management via natural language with OAuth or token authentication.",
   "source_repo": "AgenthostEU/agenthost-mcp",
   "source_url": "https://github.com/AgenthostEU/agenthost-mcp",
-  "install": "npx -y agenthost-mcp"
+  "install": "# git clone --depth 1 https://github.com/AgenthostEU/agenthost-mcp\n# See source for mcpServers config block"
 }

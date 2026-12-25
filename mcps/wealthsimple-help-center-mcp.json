@@ -3,5 +3,5 @@
   "description": "Enables AI agents to search, browse, and retrieve articles from the Wealthsimple Help Center via 7 typed tools (search, taxonomy, article retrieval) using the public Zendesk API.",
   "source_repo": "tatianathevisionary/wealthsimple-mcp",
   "source_url": "https://github.com/tatianathevisionary/wealthsimple-mcp",
-  "install": "npx -y wealthsimple-mcp"
+  "install": "# git clone --depth 1 https://github.com/tatianathevisionary/wealthsimple-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Bridges Anthropic's Model Control Protocol with Basilisp's nREPL server, enabling direct execution of Basilisp code, documentation retrieval, namespace exploration, and Python interoperability.",
   "source_repo": "cat-state/nrepl-mcp",
   "source_url": "https://github.com/cat-state/nrepl-mcp",
-  "install": "npx -y nrepl-mcp"
+  "install": "# git clone --depth 1 https://github.com/cat-state/nrepl-mcp\n# See source for mcpServers config block"
 }

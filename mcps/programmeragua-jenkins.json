@@ -3,5 +3,5 @@
   "description": "Make Jenkins REST API calls to provide common operation interfaces for Jenkins jobs.",
   "source_repo": "programmeragua/jenkins-mcp-server",
   "source_url": "https://github.com/programmeragua/jenkins-mcp-server",
-  "install": "npx -y jenkins-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/programmeragua/jenkins-mcp-server\n# See source for mcpServers config block"
 }

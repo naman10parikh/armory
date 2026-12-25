@@ -3,5 +3,5 @@
   "description": "Enables interaction with Yandex advertising and analytics APIs (Direct, Metrika, Audience, Webmaster, AdMetrica) through MCP tools, resources, and prompts for campaign management and data retrieval.",
   "source_repo": "mlenkov/yandex-mcp-server",
   "source_url": "https://github.com/mlenkov/yandex-mcp-server",
-  "install": "npx -y yandex-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/mlenkov/yandex-mcp-server\n# See source for mcpServers config block"
 }

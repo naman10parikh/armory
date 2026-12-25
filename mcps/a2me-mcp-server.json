@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that provides family-context tools for the A2Me platform, enabling AI assistants to answer family-related questions and help write messages by securely accessing family member profiles, upcoming events, and recent activity.",
   "source_repo": "Kinnectd/a2me-mcp-server",
   "source_url": "https://github.com/Kinnectd/a2me-mcp-server",
-  "install": "npx -y a2me-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Kinnectd/a2me-mcp-server\n# See source for mcpServers config block"
 }

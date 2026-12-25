@@ -3,5 +3,5 @@
   "description": "MCP server for generating slides from natural language, with interactive preview and export to PDF, PPTX, and Markdown.",
   "source_repo": "iwamot/marp-agent-mcp",
   "source_url": "https://github.com/iwamot/marp-agent-mcp",
-  "install": "npx -y marp-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/iwamot/marp-agent-mcp\n# See source for mcpServers config block"
 }

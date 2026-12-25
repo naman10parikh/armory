@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "husqvaluna/spike-symbol-mcp-server",
   "source_url": "https://mcp.so/server/spike-symbol-mcp-server/husqvaluna",
-  "install": "npx -y spike-symbol-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/husqvaluna/spike-symbol-mcp-server\n# See source for mcpServers config block"
 }

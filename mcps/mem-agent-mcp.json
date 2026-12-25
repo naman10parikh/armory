@@ -3,5 +3,5 @@
   "description": "MCP server for the driaforall/mem-agent model that enables interaction with an obsidian-like memory system through apps like Claude Desktop or LM Studio.",
   "source_repo": "firstbatchxyz/mem-agent-mcp",
   "source_url": "https://github.com/firstbatchxyz/mem-agent-mcp",
-  "install": "npx -y mem-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/firstbatchxyz/mem-agent-mcp\n# See source for mcpServers config block"
 }

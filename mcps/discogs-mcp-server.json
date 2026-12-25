@@ -3,5 +3,5 @@
   "description": "A powerful Model Context Protocol (MCP) server that enables AI assistants to interact with your personal Discogs music collection.",
   "source_repo": "rianvdm/discogs-mcp",
   "source_url": "https://github.com/rianvdm/discogs-mcp",
-  "install": "npx -y discogs-mcp"
+  "install": "# git clone --depth 1 https://github.com/rianvdm/discogs-mcp\n# See source for mcpServers config block"
 }

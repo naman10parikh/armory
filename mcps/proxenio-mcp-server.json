@@ -3,5 +3,5 @@
   "description": "Enables AI agents to discover and interact with Proxenio's verified intent network for professional matching, including viewing matches and accepting introductions.",
   "source_repo": "proxenio/proxenio-mcp-server",
   "source_url": "https://github.com/proxenio/proxenio-mcp-server",
-  "install": "npx -y proxenio-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/proxenio/proxenio-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to view screen time data and control focus blocks for the Opal app.",
   "source_repo": "lewisnsmith/opal-mcp",
   "source_url": "https://github.com/lewisnsmith/opal-mcp",
-  "install": "npx -y opal-mcp"
+  "install": "# git clone --depth 1 https://github.com/lewisnsmith/opal-mcp\n# See source for mcpServers config block"
 }

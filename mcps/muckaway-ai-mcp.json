@@ -3,5 +3,5 @@
   "description": "Muckaway AI MCP provides tools for UK waste management compliance, including waste classification, disposal facility lookup, duty of care documentation, and waste transfer notes.",
   "source_repo": "CSOAI-ORG/muckaway-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/muckaway-ai-mcp",
-  "install": "npx -y muckaway-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/muckaway-ai-mcp\n# See source for mcpServers config block"
 }

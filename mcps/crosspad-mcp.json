@@ -3,5 +3,5 @@
   "description": "Development workflow server for CrossPad, enabling AI assistants to build, test, run, and navigate the project.",
   "source_repo": "crosspad/crosspad-mcp",
   "source_url": "https://github.com/crosspad/crosspad-mcp",
-  "install": "npx -y crosspad-mcp"
+  "install": "# git clone --depth 1 https://github.com/crosspad/crosspad-mcp\n# See source for mcpServers config block"
 }

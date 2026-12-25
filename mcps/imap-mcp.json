@@ -3,5 +3,5 @@
   "description": "Enables email management via IMAP and SMTP with multi-account support, safe sending with confirmation, and read-only modes.",
   "source_repo": "agimenez-dev/imap-mcp",
   "source_url": "https://github.com/agimenez-dev/imap-mcp",
-  "install": "npx -y imap-mcp"
+  "install": "# git clone --depth 1 https://github.com/agimenez-dev/imap-mcp\n# See source for mcpServers config block"
 }

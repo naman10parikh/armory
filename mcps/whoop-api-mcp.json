@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "RyanLisse/whoop-api-mcp",
   "source_url": "https://mcp.so/server/whoop-api-mcp/RyanLisse",
-  "install": "npx -y whoop-api-mcp"
+  "install": "# git clone --depth 1 https://github.com/RyanLisse/whoop-api-mcp\n# See source for mcpServers config block"
 }

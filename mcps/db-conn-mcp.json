@@ -3,5 +3,5 @@
   "description": "A dead-simple, self-hosted MCP server for querying your databases with AI agents.",
   "source_repo": "Idle-Sync/db-conn-mcp",
   "source_url": "https://github.com/Idle-Sync/db-conn-mcp",
-  "install": "npx -y db-conn-mcp"
+  "install": "# git clone --depth 1 https://github.com/Idle-Sync/db-conn-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "NFL fantasy football data over MCP. Compare any two players head to head, pull position rankings in PPR, half-PPR or standard, check positional scarcity and bye-week conflicts.",
   "source_repo": "evanatpizzarobot/draftcall-mcp",
   "source_url": "https://github.com/evanatpizzarobot/draftcall-mcp",
-  "install": "npx -y draftcall-mcp"
+  "install": "# git clone --depth 1 https://github.com/evanatpizzarobot/draftcall-mcp\n# See source for mcpServers config block"
 }

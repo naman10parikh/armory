@@ -3,5 +3,5 @@
   "description": "MCP server to list and get events from Evento's public API using an API key.",
   "source_repo": "sevenlabsxyz/evento-public-mcp",
   "source_url": "https://github.com/sevenlabsxyz/evento-public-mcp",
-  "install": "npx -y evento-public-mcp"
+  "install": "# git clone --depth 1 https://github.com/sevenlabsxyz/evento-public-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Automates Shufersal supermarket shopping by converting recipe links into shopping lists, searching the product catalog with personalized results for logged-in users, and adding items directly to the cart through browser automation.",
   "source_repo": "matipojo/shufersal-mcp",
   "source_url": "https://github.com/matipojo/shufersal-mcp",
-  "install": "npx -y shufersal-mcp"
+  "install": "# git clone --depth 1 https://github.com/matipojo/shufersal-mcp\n# See source for mcpServers config block"
 }

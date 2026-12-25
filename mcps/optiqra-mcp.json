@@ -3,5 +3,5 @@
   "description": "Exposes OptiQra's full SEO/GEO/AEO audit and AI-fix/insight tools as MCP tools for AI clients like Claude, Cursor, and Windsurf. Use natural language to crawl URLs, analyze performance/a11y/security, and generate AI-driven fixes and strategy insights.",
   "source_repo": "armin5872/optiqra-mcp",
   "source_url": "https://github.com/armin5872/optiqra-mcp",
-  "install": "npx -y optiqra-mcp"
+  "install": "# git clone --depth 1 https://github.com/armin5872/optiqra-mcp\n# See source for mcpServers config block"
 }

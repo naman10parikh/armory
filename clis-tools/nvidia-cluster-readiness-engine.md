@@ -3,7 +3,7 @@ name: nvidia-cluster-readiness-engine
 type: clis-tools
 source_repo: NVIDIA/cluster-readiness-engine
 source_url: https://github.com/NVIDIA/cluster-readiness-engine
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-cluster-readiness-engine
 

@@ -3,5 +3,5 @@
   "description": "Hand off conversation context between Claude Desktop projects and across MCP clients. Memory-based, no file clutter.",
   "source_repo": "trust-delta/conversation-handoff-mcp",
   "source_url": "https://github.com/trust-delta/conversation-handoff-mcp",
-  "install": "npx -y conversation-handoff-mcp"
+  "install": "# git clone --depth 1 https://github.com/trust-delta/conversation-handoff-mcp\n# See source for mcpServers config block"
 }

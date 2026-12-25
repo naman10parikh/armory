@@ -3,5 +3,5 @@
   "description": "Captures real Godot UI screenshots and node metadata to enable a browser-annotatable workflow for game UI development.",
   "source_repo": "jxqxn/godot-ui-feedback-mcp",
   "source_url": "https://github.com/jxqxn/godot-ui-feedback-mcp",
-  "install": "npx -y godot-ui-feedback-mcp"
+  "install": "# git clone --depth 1 https://github.com/jxqxn/godot-ui-feedback-mcp\n# See source for mcpServers config block"
 }

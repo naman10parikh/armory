@@ -3,5 +3,5 @@
   "description": "MCP server that implements Karpathy's LLM Wiki pattern for Obsidian vaults, enabling persistent knowledge storage and BM25 search across AI sessions.",
   "source_repo": "aud1ence/obsidian-wiki-mcp",
   "source_url": "https://github.com/aud1ence/obsidian-wiki-mcp",
-  "install": "npx -y obsidian-wiki-mcp"
+  "install": "# git clone --depth 1 https://github.com/aud1ence/obsidian-wiki-mcp\n# See source for mcpServers config block"
 }

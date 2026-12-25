@@ -3,5 +3,5 @@
   "description": "A local MCP server for governed support-ticket triage that reads synthetic tickets and knowledge articles, prepares evidence-backed recommendations, and records local audit events.",
   "source_repo": "MatiasLaukka/Support-Ticket-Triage-MCP",
   "source_url": "https://github.com/MatiasLaukka/Support-Ticket-Triage-MCP",
-  "install": "npx -y Support-Ticket-Triage-MCP"
+  "install": "# git clone --depth 1 https://github.com/MatiasLaukka/Support-Ticket-Triage-MCP\n# See source for mcpServers config block"
 }

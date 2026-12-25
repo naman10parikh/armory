@@ -3,5 +3,5 @@
   "description": "Integrates with Perforce P4 version control system",
   "source_repo": "perforce/p4mcp-server",
   "source_url": "https://github.com/perforce/p4mcp-server",
-  "install": "npx -y p4mcp-server"
+  "install": "# git clone --depth 1 https://github.com/perforce/p4mcp-server\n# See source for mcpServers config block"
 }

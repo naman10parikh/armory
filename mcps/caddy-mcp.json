@@ -3,5 +3,5 @@
   "description": "MCP server for safely inspecting and operating a local Caddy admin API. Provides read-only tools and dry-run mutations for config management.",
   "source_repo": "euisuh/caddy-mcp",
   "source_url": "https://github.com/euisuh/caddy-mcp",
-  "install": "npx -y caddy-mcp"
+  "install": "# git clone --depth 1 https://github.com/euisuh/caddy-mcp\n# See source for mcpServers config block"
 }

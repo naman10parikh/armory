@@ -3,5 +3,5 @@
   "description": "Enables querying ERC-8004 AI agent identities from on-chain and IPFS metadata. Supports search, listing, details, feedback, stats, and full metadata retrieval.",
   "source_repo": "wpank/erc-8004-mcp-server",
   "source_url": "https://github.com/wpank/erc-8004-mcp-server",
-  "install": "npx -y erc-8004-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/wpank/erc-8004-mcp-server\n# See source for mcpServers config block"
 }

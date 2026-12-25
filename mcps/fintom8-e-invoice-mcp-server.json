@@ -3,5 +3,5 @@
   "description": "Enables autonomous agents to validate, audit, and correct e-invoices against European standards (EN16931) and Peppol regulations.",
   "source_repo": "NikolaienkoIgor/Fintom8-E-invoice-MCP-server",
   "source_url": "https://github.com/NikolaienkoIgor/Fintom8-E-invoice-MCP-server",
-  "install": "npx -y Fintom8-E-invoice-MCP-server"
+  "install": "# git clone --depth 1 https://github.com/NikolaienkoIgor/Fintom8-E-invoice-MCP-server\n# See source for mcpServers config block"
 }

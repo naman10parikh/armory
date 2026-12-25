@@ -3,5 +3,5 @@
   "description": "Add persistent memory to AI assistants",
   "source_repo": "memphora/memphora-mcp",
   "source_url": "https://github.com/memphora/memphora-mcp",
-  "install": "npx -y memphora-mcp"
+  "install": "# git clone --depth 1 https://github.com/memphora/memphora-mcp\n# See source for mcpServers config block"
 }

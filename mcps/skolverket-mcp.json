@@ -3,5 +3,5 @@
   "description": "Enables easy access to open data from the Swedish National Agency for Education, allowing querying and integration of educational statistics and facts through large language models.",
   "source_repo": "mimanshaherbals-bot/Skolverket-MCP",
   "source_url": "https://github.com/mimanshaherbals-bot/Skolverket-MCP",
-  "install": "npx -y Skolverket-MCP"
+  "install": "# git clone --depth 1 https://github.com/mimanshaherbals-bot/Skolverket-MCP\n# See source for mcpServers config block"
 }

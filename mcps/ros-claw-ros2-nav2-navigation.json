@@ -3,5 +3,5 @@
   "description": "Enables LLMs to control autonomous robot navigation via ROS 2 Nav2 with MuJoCo safety validation, semantic waypoints, and multi-robot support.",
   "source_repo": "ros-claw/rosclaw-nav2-mcp",
   "source_url": "https://github.com/ros-claw/rosclaw-nav2-mcp",
-  "install": "npx -y rosclaw-nav2-mcp"
+  "install": "# git clone --depth 1 https://github.com/ros-claw/rosclaw-nav2-mcp\n# See source for mcpServers config block"
 }

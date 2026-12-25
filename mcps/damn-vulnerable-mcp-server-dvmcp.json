@@ -3,5 +3,5 @@
   "description": "An intentionally vulnerable MCP server for security training, enabling users to practice attacking and defending AI agents through realistic scenarios.",
   "source_repo": "Kyze-Labs/damn-vulnerable-MCP-Server",
   "source_url": "https://github.com/Kyze-Labs/damn-vulnerable-MCP-Server",
-  "install": "npx -y damn-vulnerable-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Kyze-Labs/damn-vulnerable-MCP-Server\n# See source for mcpServers config block"
 }

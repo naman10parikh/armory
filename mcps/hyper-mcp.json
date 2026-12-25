@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "tuananh/hyper-mcp",
   "source_url": "https://mcp.so/server/hyper-mcp/tuananh",
-  "install": "npx -y hyper-mcp"
+  "install": "# git clone --depth 1 https://github.com/tuananh/hyper-mcp\n# See source for mcpServers config block"
 }

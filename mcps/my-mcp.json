@@ -3,5 +3,5 @@
   "description": "TO DO microsoft",
   "source_repo": "jordanburke/microsoft-todo-mcp-server",
   "source_url": "https://github.com/jordanburke/microsoft-todo-mcp-server",
-  "install": "npx -y microsoft-todo-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/jordanburke/microsoft-todo-mcp-server\n# See source for mcpServers config block"
 }

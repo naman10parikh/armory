@@ -3,5 +3,5 @@
   "description": "Hosted proxy for CoinGecko cryptocurrency data APIs with 1 auto-generated tool for market data.",
   "source_repo": "junct-bot/coingecko-mcp",
   "source_url": "https://github.com/junct-bot/coingecko-mcp",
-  "install": "npx -y coingecko-mcp"
+  "install": "# git clone --depth 1 https://github.com/junct-bot/coingecko-mcp\n# See source for mcpServers config block"
 }

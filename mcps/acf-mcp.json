@@ -3,5 +3,5 @@
   "description": "Enables AI agents to reason about the ACF governance standard for autonomous AI agents, providing structured assessments, regulatory compliance checks, and doctrine-based tools via MCP.",
   "source_repo": "aiconsulting06000-tech/acf-mcp",
   "source_url": "https://github.com/aiconsulting06000-tech/acf-mcp",
-  "install": "npx -y acf-mcp"
+  "install": "# git clone --depth 1 https://github.com/aiconsulting06000-tech/acf-mcp\n# See source for mcpServers config block"
 }

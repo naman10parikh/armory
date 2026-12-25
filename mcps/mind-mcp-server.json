@@ -3,5 +3,5 @@
   "description": "Enables AI agents to persist and retrieve memories via a personal knowledge graph, with tools for emotional intelligence, CRM, life management, social features, self-training, and autonomous insights.",
   "source_repo": "theastraway/mind-mcp-server",
   "source_url": "https://github.com/theastraway/mind-mcp-server",
-  "install": "npx -y mind-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/theastraway/mind-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Manage Kubernetes clusters with pod listing, log retrieval, and deployment operations.",
   "source_repo": "rmishracloud/kubernetes-mcp-server",
   "source_url": "https://github.com/rmishracloud/kubernetes-mcp-server",
-  "install": "npx -y kubernetes-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/rmishracloud/kubernetes-mcp-server\n# See source for mcpServers config block"
 }

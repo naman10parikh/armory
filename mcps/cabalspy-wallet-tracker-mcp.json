@@ -3,5 +3,5 @@
   "description": "KOL, smart money & whale wallets API on Solana, BNB, Base, ETH: Wallet tracker, Leaderboard",
   "source_repo": "CabalSpy/CabalSpy-MCP-Server",
   "source_url": "https://github.com/CabalSpy/CabalSpy-MCP-Server",
-  "install": "npx -y CabalSpy-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/CabalSpy/CabalSpy-MCP-Server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Chat with your Skald knowledge base, add and update new knowledge, and search through memos.",
   "source_repo": "skaldlabs/skald-mcp",
   "source_url": "https://github.com/skaldlabs/skald-mcp",
-  "install": "npx -y skald-mcp"
+  "install": "# git clone --depth 1 https://github.com/skaldlabs/skald-mcp\n# See source for mcpServers config block"
 }

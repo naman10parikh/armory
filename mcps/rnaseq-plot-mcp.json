@@ -3,5 +3,5 @@
   "description": "MCP server for RNA-seq downstream analysis, wrapping R scripts to generate plots and perform analyses like PCA, volcano, heatmap, enrichment, and WGCNA.",
   "source_repo": "Presisitence/rnaseq-plot-mcp",
   "source_url": "https://github.com/Presisitence/rnaseq-plot-mcp",
-  "install": "npx -y rnaseq-plot-mcp"
+  "install": "# git clone --depth 1 https://github.com/Presisitence/rnaseq-plot-mcp\n# See source for mcpServers config block"
 }

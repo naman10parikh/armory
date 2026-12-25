@@ -3,5 +3,5 @@
   "description": "Integrates GROMACS molecular dynamics simulations with VMD visualization, enabling setup, execution, analysis, and 3D visualization of molecular dynamics workflows through natural language.",
   "source_repo": "egtai/gmx-vmd-mcp",
   "source_url": "https://github.com/egtai/gmx-vmd-mcp",
-  "install": "npx -y gmx-vmd-mcp"
+  "install": "# git clone --depth 1 https://github.com/egtai/gmx-vmd-mcp\n# See source for mcpServers config block"
 }

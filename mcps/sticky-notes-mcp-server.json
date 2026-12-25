@@ -3,5 +3,5 @@
   "description": "Enables creating, reading, updating, and deleting sticky notes with persistent text file storage through the MCP protocol.",
   "source_repo": "vedantparmar12/Sticky-notes-MCP",
   "source_url": "https://github.com/vedantparmar12/Sticky-notes-MCP",
-  "install": "npx -y Sticky-notes-MCP"
+  "install": "# git clone --depth 1 https://github.com/vedantparmar12/Sticky-notes-MCP\n# See source for mcpServers config block"
 }

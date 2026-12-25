@@ -3,5 +3,5 @@
   "description": "Integrates with Cloudflare Workers to provide code explanation services, including architecture diagram generation, core functionality identification, and component breakdown across multiple programming languages.",
   "source_repo": "billduke13/code-explainer-mcp",
   "source_url": "https://github.com/billduke13/code-explainer-mcp",
-  "install": "npx -y code-explainer-mcp"
+  "install": "# git clone --depth 1 https://github.com/billduke13/code-explainer-mcp\n# See source for mcpServers config block"
 }

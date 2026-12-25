@@ -3,5 +3,5 @@
   "description": "Provides authenticated, read-only access to SuperOps data via MCP, supporting stdio and HTTP transports with privacy-safe redaction.",
   "source_repo": "RPMC-Marco/rpmc-superops-mcp",
   "source_url": "https://github.com/RPMC-Marco/rpmc-superops-mcp",
-  "install": "npx -y rpmc-superops-mcp"
+  "install": "# git clone --depth 1 https://github.com/RPMC-Marco/rpmc-superops-mcp\n# See source for mcpServers config block"
 }

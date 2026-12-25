@@ -3,5 +3,5 @@
   "description": "Exposes J-STAGE WebAPI as four tools for searching articles, issues, journals, and resolving DOIs, returning bilingual JSON with attribution.",
   "source_repo": "ckgerteis/jstage-mcp",
   "source_url": "https://github.com/ckgerteis/jstage-mcp",
-  "install": "npx -y jstage-mcp"
+  "install": "# git clone --depth 1 https://github.com/ckgerteis/jstage-mcp\n# See source for mcpServers config block"
 }

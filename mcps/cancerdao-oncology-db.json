@@ -3,5 +3,5 @@
   "description": "Queries precision oncology databases including CIViC, OpenFDA, and ClinicalTrials.gov for clinical evidence and drug data.",
   "source_repo": "cancerdao/oncology-db-mcp",
   "source_url": "https://github.com/cancerdao/oncology-db-mcp",
-  "install": "npx -y oncology-db-mcp"
+  "install": "# git clone --depth 1 https://github.com/cancerdao/oncology-db-mcp\n# See source for mcpServers config block"
 }

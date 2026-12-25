@@ -3,5 +3,5 @@
   "description": "An MCP server for querying the Qianxin Hunter network asset mapping platform, enabling asset search, batch queries, and export tasks.",
   "source_repo": "PiggyHurry/hunter-mcp",
   "source_url": "https://github.com/PiggyHurry/hunter-mcp",
-  "install": "npx -y hunter-mcp"
+  "install": "# git clone --depth 1 https://github.com/PiggyHurry/hunter-mcp\n# See source for mcpServers config block"
 }

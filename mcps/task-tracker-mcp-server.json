@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage tasks with tools for adding, completing, and deleting tasks, and resources for viewing all or pending tasks.",
   "source_repo": "azamafridi23/task-tracker-mcp",
   "source_url": "https://github.com/azamafridi23/task-tracker-mcp",
-  "install": "npx -y task-tracker-mcp"
+  "install": "# git clone --depth 1 https://github.com/azamafridi23/task-tracker-mcp\n# See source for mcpServers config block"
 }

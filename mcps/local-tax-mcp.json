@@ -3,5 +3,5 @@
   "description": "Korean local tax MCP server providing access to local tax laws, precedents, interpretations, reduction ordinances, and operational rules for legal research and citation verification.",
   "source_repo": "seunguk3/local-tax-mcp",
   "source_url": "https://github.com/seunguk3/local-tax-mcp",
-  "install": "npx -y local-tax-mcp"
+  "install": "# git clone --depth 1 https://github.com/seunguk3/local-tax-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Gemini model upgrade evaluation with prompt regression testing, output diffs, and eval receipts.",
   "source_repo": "clauxel/gemini-upgrade-qa-mcp",
   "source_url": "https://github.com/clauxel/gemini-upgrade-qa-mcp",
-  "install": "npx -y gemini-upgrade-qa-mcp"
+  "install": "# git clone --depth 1 https://github.com/clauxel/gemini-upgrade-qa-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Controls Microsoft Edge to search X.com using an authenticated session, with validation to avoid returning stale content.",
   "source_repo": "joaovfnandes/x-search-mcp",
   "source_url": "https://github.com/joaovfnandes/x-search-mcp",
-  "install": "npx -y x-search-mcp"
+  "install": "# git clone --depth 1 https://github.com/joaovfnandes/x-search-mcp\n# See source for mcpServers config block"
 }

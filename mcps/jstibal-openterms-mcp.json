@@ -3,5 +3,5 @@
   "description": "Ed25519-signed consent receipts and programmable policy engine for AI agents. Spending caps, action whitelists, escalation thresholds, and JWKS-backed provider verification. Independently verifiable.",
   "source_repo": "jstibal/openterms-mcp",
   "source_url": "https://github.com/jstibal/openterms-mcp",
-  "install": "npx -y openterms-mcp"
+  "install": "# git clone --depth 1 https://github.com/jstibal/openterms-mcp\n# See source for mcpServers config block"
 }

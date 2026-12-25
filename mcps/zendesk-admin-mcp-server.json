@@ -3,5 +3,5 @@
   "description": "Enables full CRUD operations on Zendesk admin configurations like triggers, automations, macros, views, SLA policies, groups, ticket fields, forms, and webhooks, with a preview-confirm guard for destructive changes.",
   "source_repo": "sniebauer/zendesk-admin-mcp",
   "source_url": "https://github.com/sniebauer/zendesk-admin-mcp",
-  "install": "npx -y zendesk-admin-mcp"
+  "install": "# git clone --depth 1 https://github.com/sniebauer/zendesk-admin-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI clients to search and analyze SEC filings, financial statements, insider trades, and institutional holdings through natural language tools.",
   "source_repo": "secapi-dev/secapi-mcp",
   "source_url": "https://github.com/secapi-dev/secapi-mcp",
-  "install": "npx -y secapi-mcp"
+  "install": "# git clone --depth 1 https://github.com/secapi-dev/secapi-mcp\n# See source for mcpServers config block"
 }

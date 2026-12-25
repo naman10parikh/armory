@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that connects to Proton Mail via Proton Bridge, enabling AI assistants to search, list, and read emails securely without leaving your machine.",
   "source_repo": "de-Blanck/protonmail-mcp-server",
   "source_url": "https://github.com/de-Blanck/protonmail-mcp-server",
-  "install": "npx -y protonmail-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/de-Blanck/protonmail-mcp-server\n# See source for mcpServers config block"
 }

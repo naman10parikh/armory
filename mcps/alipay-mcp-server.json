@@ -3,5 +3,5 @@
   "description": "An MCP server that exposes Alipay AI Pay capabilities to AI agents, enabling skill discovery, payment integration guides, and merchant onboarding workflows via Alipay's payment APIs.",
   "source_repo": "Chromatic0618/alipay-mcp-server",
   "source_url": "https://github.com/Chromatic0618/alipay-mcp-server",
-  "install": "npx -y alipay-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Chromatic0618/alipay-mcp-server\n# See source for mcpServers config block"
 }

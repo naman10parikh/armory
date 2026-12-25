@@ -3,5 +3,5 @@
   "description": "Integrates with Together AI's Flux.1 Schnell model to provide high-quality image generation with customizable dimensions, clear error handling, and optional image saving.",
   "source_repo": "manascb1344/together-mcp-server",
   "source_url": "https://github.com/manascb1344/together-mcp-server",
-  "install": "npx -y together-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/manascb1344/together-mcp-server\n# See source for mcpServers config block"
 }

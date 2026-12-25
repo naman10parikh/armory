@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for Favro, providing tools to list organizations, collections, boards, cards, comments, checklists, and search cards via the Favro API.",
   "source_repo": "tecbay/favro-mcp",
   "source_url": "https://github.com/tecbay/favro-mcp",
-  "install": "npx -y favro-mcp"
+  "install": "# git clone --depth 1 https://github.com/tecbay/favro-mcp\n# See source for mcpServers config block"
 }

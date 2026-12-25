@@ -3,5 +3,5 @@
   "description": "Enables creating professional documents (invoices, contracts, certificates, proposals, reports) via the DocuQueue API, with tools for template management, filling, previewing, and PDF generation.",
   "source_repo": "docuqueue/docuqueue-mcp",
   "source_url": "https://github.com/docuqueue/docuqueue-mcp",
-  "install": "npx -y docuqueue-mcp"
+  "install": "# git clone --depth 1 https://github.com/docuqueue/docuqueue-mcp\n# See source for mcpServers config block"
 }

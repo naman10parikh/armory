@@ -3,5 +3,5 @@
   "description": "Provides structured access to LS-DYNA R13 keyword manuals via MCP, enabling AI agents to retrieve card syntax, field info, and search within sections for writing and verifying LS-DYNA input files.",
   "source_repo": "JimmyZhou226/lsdyna-r13-keyword-mcp",
   "source_url": "https://github.com/JimmyZhou226/lsdyna-r13-keyword-mcp",
-  "install": "npx -y lsdyna-r13-keyword-mcp"
+  "install": "# git clone --depth 1 https://github.com/JimmyZhou226/lsdyna-r13-keyword-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables users to ask questions in Portuguese about marketing metrics (ROI, CAC, LTV, pipeline, channel attribution) by querying a marketing data warehouse through MCP tools.",
   "source_repo": "rogan297/roi-agent-mcp",
   "source_url": "https://github.com/rogan297/roi-agent-mcp",
-  "install": "npx -y roi-agent-mcp"
+  "install": "# git clone --depth 1 https://github.com/rogan297/roi-agent-mcp\n# See source for mcpServers config block"
 }

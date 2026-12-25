@@ -3,5 +3,5 @@
   "description": "An MCP server and CLI for hosting pages, sharing files, creating short links, running Postgres databases, and managing API keys through a single shebang.pro account key.",
   "source_repo": "New-Kringster/shebang-mcp",
   "source_url": "https://github.com/New-Kringster/shebang-mcp",
-  "install": "npx -y shebang-mcp"
+  "install": "# git clone --depth 1 https://github.com/New-Kringster/shebang-mcp\n# See source for mcpServers config block"
 }

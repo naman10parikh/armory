@@ -3,5 +3,5 @@
   "description": "Enables AI agents to make instant calls, manage CEMAS emergency notifications, pick Edge TTS voices, manage agents, leads, scheduled calls, and query call history via the CallRemind REST API.",
   "source_repo": "callremind/cemas-mcp",
   "source_url": "https://github.com/callremind/cemas-mcp",
-  "install": "npx -y cemas-mcp"
+  "install": "# git clone --depth 1 https://github.com/callremind/cemas-mcp\n# See source for mcpServers config block"
 }

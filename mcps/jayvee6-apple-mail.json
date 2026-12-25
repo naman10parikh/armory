@@ -3,5 +3,5 @@
   "description": "Reads, searches, composes, replies to, flags, and deletes Apple Mail and iCloud messages via AppleScript.",
   "source_repo": "jayvee6/apple-mail-mcp",
   "source_url": "https://github.com/jayvee6/apple-mail-mcp",
-  "install": "npx -y apple-mail-mcp"
+  "install": "# git clone --depth 1 https://github.com/jayvee6/apple-mail-mcp\n# See source for mcpServers config block"
 }

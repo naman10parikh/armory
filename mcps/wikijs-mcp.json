@@ -3,5 +3,5 @@
   "description": "MCP server for accessing Wiki.js through its GraphQL API, enabling page management, search, tags, and system info operations.",
   "source_repo": "andhit-r/wikijs-mcp",
   "source_url": "https://github.com/andhit-r/wikijs-mcp",
-  "install": "npx -y wikijs-mcp"
+  "install": "# git clone --depth 1 https://github.com/andhit-r/wikijs-mcp\n# See source for mcpServers config block"
 }

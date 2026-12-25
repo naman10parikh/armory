@@ -3,5 +3,5 @@
   "description": "Local MCP server that indexes folders of documents into a hybrid vector + keyword search index for Claude Desktop, with support for PDFs, Office files, and images via OCR.",
   "source_repo": "jameslovespancakes/Vectorised-Embedding-MCP",
   "source_url": "https://github.com/jameslovespancakes/Vectorised-Embedding-MCP",
-  "install": "npx -y Vectorised-Embedding-MCP"
+  "install": "# git clone --depth 1 https://github.com/jameslovespancakes/Vectorised-Embedding-MCP\n# See source for mcpServers config block"
 }

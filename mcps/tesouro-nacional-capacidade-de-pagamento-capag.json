@@ -3,5 +3,5 @@
   "description": "Enables consulting the Brazilian Treasury's Payment Capacity (CAPAG) data through an MCP server, providing official information via natural language.",
   "source_repo": "mcp-dir/tesouro_nacional_capag-mcp",
   "source_url": "https://github.com/mcp-dir/tesouro_nacional_capag-mcp",
-  "install": "npx -y tesouro_nacional_capag-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/tesouro_nacional_capag-mcp\n# See source for mcpServers config block"
 }

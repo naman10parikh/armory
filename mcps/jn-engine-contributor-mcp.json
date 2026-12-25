@@ -3,5 +3,5 @@
   "description": "A read-only MCP gateway for contributors to JN Engine, exposing immutable repository snapshots via REST and Streamable HTTP for ChatGPT, Claude, and coding agents.",
   "source_repo": "alexscott2718-gif/jn-engine-contributor-mcp",
   "source_url": "https://github.com/alexscott2718-gif/jn-engine-contributor-mcp",
-  "install": "npx -y jn-engine-contributor-mcp"
+  "install": "# git clone --depth 1 https://github.com/alexscott2718-gif/jn-engine-contributor-mcp\n# See source for mcpServers config block"
 }

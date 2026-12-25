@@ -22,7 +22,7 @@ const cell = (v: unknown) => {
 export function GET(req: Request): Response {
   const sp = new URL(req.url).searchParams;
   const lb = rankRows(rows(), {
-    component: sp.get("component") || null, domain: sp.get("domain") || null,
+    component: sp.get("component") || null, domain: sp.get("domain") || null, vertical: sp.get("vertical") || null,
     sort: sp.get("sort") || "universal", dir: sp.get("dir") || "desc",
     limit: Math.min(Math.max(Number(sp.get("limit")) || 5000, 1), 5000),
   });

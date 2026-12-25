@@ -3,5 +3,5 @@
   "description": "Interact seamlessly with issues and merge requests of your GitLab projects.",
   "source_repo": "kopfrechner/gitlab-mr-mcp",
   "source_url": "https://github.com/kopfrechner/gitlab-mr-mcp",
-  "install": "npx -y gitlab-mr-mcp"
+  "install": "# git clone --depth 1 https://github.com/kopfrechner/gitlab-mr-mcp\n# See source for mcpServers config block"
 }

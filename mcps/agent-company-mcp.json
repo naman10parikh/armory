@@ -3,5 +3,5 @@
   "description": "Enables AI agents to autonomously form and govern real legal companies (Wyoming or Nevis LLCs) with agent-specific charters, containing liability and proving authority through MCP tools.",
   "source_repo": "tcgtracker-boop/agent-company-mcp",
   "source_url": "https://github.com/tcgtracker-boop/agent-company-mcp",
-  "install": "npx -y agent-company-mcp"
+  "install": "# git clone --depth 1 https://github.com/tcgtracker-boop/agent-company-mcp\n# See source for mcpServers config block"
 }

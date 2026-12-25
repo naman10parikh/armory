@@ -3,5 +3,5 @@
   "description": "An unofficial MCP server that integrates Freelo project management with AI assistants (e.g., Cline, Claude) via the Freelo API, enabling task, project, and comment management through natural language.",
   "source_repo": "m-HLPR/freelo-mcp",
   "source_url": "https://github.com/m-HLPR/freelo-mcp",
-  "install": "npx -y freelo-mcp"
+  "install": "# git clone --depth 1 https://github.com/m-HLPR/freelo-mcp\n# See source for mcpServers config block"
 }

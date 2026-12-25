@@ -3,5 +3,5 @@
   "description": "Provides real-time cryptocurrency trading signals and technical analysis via Binance, supporting multiple timeframes and indicators.",
   "source_repo": "tripolskypetr/trading-signals-mcp",
   "source_url": "https://github.com/tripolskypetr/trading-signals-mcp",
-  "install": "npx -y trading-signals-mcp"
+  "install": "# git clone --depth 1 https://github.com/tripolskypetr/trading-signals-mcp\n# See source for mcpServers config block"
 }

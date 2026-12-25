@@ -3,5 +3,5 @@
   "description": "MCP adapter for the Obscura Rust headless browser for web scraping with anti-detection.",
   "source_repo": "metadrama/obscura-mcp",
   "source_url": "https://github.com/metadrama/obscura-mcp",
-  "install": "npx -y obscura-mcp"
+  "install": "# git clone --depth 1 https://github.com/metadrama/obscura-mcp\n# See source for mcpServers config block"
 }

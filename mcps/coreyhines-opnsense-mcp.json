@@ -3,5 +3,5 @@
   "description": "OPNsense firewall operations via API. Query ARP, DHCP, firewall rules, logs, interfaces, system status, and packet capture via STDIO or SSE.",
   "source_repo": "coreyhines/opnsense-mcp",
   "source_url": "https://github.com/coreyhines/opnsense-mcp",
-  "install": "npx -y opnsense-mcp"
+  "install": "# git clone --depth 1 https://github.com/coreyhines/opnsense-mcp\n# See source for mcpServers config block"
 }

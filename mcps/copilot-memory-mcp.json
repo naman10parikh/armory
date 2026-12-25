@@ -3,5 +3,5 @@
   "description": "Cross-session memory layer for GitHub Copilot agent mode that stores fixes/decisions in SQLite and provides tools for save, search, and recall via MCP.",
   "source_repo": "pradeeps/copilot-mem-mcp",
   "source_url": "https://github.com/pradeeps/copilot-mem-mcp",
-  "install": "npx -y copilot-mem-mcp"
+  "install": "# git clone --depth 1 https://github.com/pradeeps/copilot-mem-mcp\n# See source for mcpServers config block"
 }

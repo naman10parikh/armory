@@ -3,5 +3,5 @@
   "description": "Analyze stocks with financial ratios, comparisons, and sector performance data.",
   "source_repo": "CSOAI-ORG/stock-analyzer-ai-mcp",
   "source_url": "https://github.com/CSOAI-ORG/stock-analyzer-ai-mcp",
-  "install": "npx -y stock-analyzer-ai-mcp"
+  "install": "# git clone --depth 1 https://github.com/CSOAI-ORG/stock-analyzer-ai-mcp\n# See source for mcpServers config block"
 }

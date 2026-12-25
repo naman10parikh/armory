@@ -3,5 +3,5 @@
   "description": "Sales intelligence platform for prospect research, lead generation, and outreach drafting.",
   "source_repo": "",
   "source_url": "https://dealsurface.com/docs/mcp",
-  "install": "# git clone --depth 1 https://dealsurface.com/docs/mcp\n# See source for mcpServers config block"
+  "install": "# No install command on file. See https://dealsurface.com/docs/mcp"
 }

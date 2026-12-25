@@ -3,5 +3,5 @@
   "description": "A retrieval-first prompt engine for commercial advertising that curates, ranks, and composes visual ad prompts for image generation models like GPT Image, Midjourney, and Flux without generating images itself.",
   "source_repo": "edivianika/indoads-prompt-mcp",
   "source_url": "https://github.com/edivianika/indoads-prompt-mcp",
-  "install": "npx -y indoads-prompt-mcp"
+  "install": "# git clone --depth 1 https://github.com/edivianika/indoads-prompt-mcp\n# See source for mcpServers config block"
 }

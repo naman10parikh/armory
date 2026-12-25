@@ -3,5 +3,5 @@
   "description": "Wraps the four public endpoints on api.pytheum.com as MCP tools so AI agents can ask which markets a news article moves without writing their own retrieval layer.",
   "source_repo": "pytheum/pytheum-mcp",
   "source_url": "https://github.com/pytheum/pytheum-mcp",
-  "install": "npx -y pytheum-mcp"
+  "install": "# git clone --depth 1 https://github.com/pytheum/pytheum-mcp\n# See source for mcpServers config block"
 }

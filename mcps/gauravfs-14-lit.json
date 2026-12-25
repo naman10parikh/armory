@@ -3,5 +3,5 @@
   "description": "Academic literature search across arXiv and DBLP databases",
   "source_repo": "gauravfs-14/lit-mcp",
   "source_url": "https://github.com/gauravfs-14/lit-mcp",
-  "install": "npx -y lit-mcp"
+  "install": "# git clone --depth 1 https://github.com/gauravfs-14/lit-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "MCP server to fetch transcripts for YouTube videos, enabling users to retrieve and summarize video content via natural language.",
   "source_repo": "cottongeeks/ytt-mcp",
   "source_url": "https://github.com/cottongeeks/ytt-mcp",
-  "install": "npx -y ytt-mcp"
+  "install": "# git clone --depth 1 https://github.com/cottongeeks/ytt-mcp\n# See source for mcpServers config block"
 }

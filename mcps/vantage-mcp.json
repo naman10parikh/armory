@@ -3,5 +3,5 @@
   "description": "Checks whether ChatGPT, Perplexity, and Gemini cite your brand for a given keyword, and who's winning the citation battle for it instead.",
   "source_repo": "vantagemcp/vantage-mcp",
   "source_url": "https://github.com/vantagemcp/vantage-mcp",
-  "install": "npx -y vantage-mcp"
+  "install": "# git clone --depth 1 https://github.com/vantagemcp/vantage-mcp\n# See source for mcpServers config block"
 }

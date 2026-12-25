@@ -3,5 +3,5 @@
   "description": "Read-only MCP server for consulting Certidão Eletrônica de Ações Trabalhistas (CEAT) from TRT15, providing official labor court certificate queries.",
   "source_repo": "mcp-dir/tribunal_trt15_ceat-mcp",
   "source_url": "https://github.com/mcp-dir/tribunal_trt15_ceat-mcp",
-  "install": "npx -y tribunal_trt15_ceat-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/tribunal_trt15_ceat-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables searching academic papers on arXiv and retrieving detailed information such as title, authors, summary, and PDF link.",
   "source_repo": "win4r/arxiv-search-MCP-Server",
   "source_url": "https://github.com/win4r/arxiv-search-MCP-Server",
-  "install": "npx -y arxiv-search-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/win4r/arxiv-search-MCP-Server\n# See source for mcpServers config block"
 }

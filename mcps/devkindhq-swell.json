@@ -3,5 +3,5 @@
   "description": "Manage Swell e-commerce products, orders, and customers via AI assistants.",
   "source_repo": "devkindhq/swell-mcp",
   "source_url": "https://github.com/devkindhq/swell-mcp",
-  "install": "npx -y swell-mcp"
+  "install": "# git clone --depth 1 https://github.com/devkindhq/swell-mcp\n# See source for mcpServers config block"
 }

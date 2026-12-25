@@ -3,5 +3,5 @@
   "description": "A production-ready MCP server for Google Tag Manager, GA4 Measurement Protocol, DataLayer schema validation, Meta CAPI auditing, and tracking code snippet generation.",
   "source_repo": "webanalyticsprobd-maker/tracking-mcp-server",
   "source_url": "https://github.com/webanalyticsprobd-maker/tracking-mcp-server",
-  "install": "npx -y tracking-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/webanalyticsprobd-maker/tracking-mcp-server\n# See source for mcpServers config block"
 }

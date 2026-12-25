@@ -3,5 +3,5 @@
   "description": "Discovers and manages installed games on Windows PC from platforms like Steam, Epic Games, GOG, and more. Provides tools to list, get details, and launch games via MCP.",
   "source_repo": "moonolgerd/game-mcp",
   "source_url": "https://github.com/moonolgerd/game-mcp",
-  "install": "npx -y game-mcp"
+  "install": "# git clone --depth 1 https://github.com/moonolgerd/game-mcp\n# See source for mcpServers config block"
 }

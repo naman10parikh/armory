@@ -3,5 +3,5 @@
   "description": "Control SketchUp for AI-driven 3D modeling with 21 tools via an HTTP bridge to a SketchUp Ruby plugin.",
   "source_repo": "tarkiin/sketchup-mcp",
   "source_url": "https://github.com/tarkiin/sketchup-mcp",
-  "install": "npx -y sketchup-mcp"
+  "install": "# git clone --depth 1 https://github.com/tarkiin/sketchup-mcp\n# See source for mcpServers config block"
 }

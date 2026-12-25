@@ -2,10 +2,10 @@
 name: addyosmani-agent-skills
 type: skills
 description: >
-  Production-grade engineering skills for AI coding agents.
+  Use when a coding agent skips steps or calls work done without proof.
 source_repo: addyosmani/agent-skills
 source_url: https://github.com/addyosmani/agent-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 126663
@@ -18,13 +18,13 @@ forks: 13176
 pushed_at: "2026-12-23T22:32:00Z"
 ---
 ## What it is
-Production-grade engineering skills for AI coding agents.
+26 skills from spec to ship. Each lists excuses for skipping steps and ends with required evidence.
 
 ## When to use it
-See the source: https://github.com/addyosmani/agent-skills
+An agent says work is done without showing proof.
 
 ## How to install / invoke
-See the source README: https://github.com/addyosmani/agent-skills
+Any agent: `npx skills add addyosmani/agent-skills`
 
 ## Notes
-Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25. Install command not yet run.

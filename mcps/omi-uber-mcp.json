@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "maximilien/omi-uber-mcp",
   "source_url": "https://mcp.so/server/omi-uber-mcp/maximilien",
-  "install": "npx -y omi-uber-mcp"
+  "install": "# git clone --depth 1 https://github.com/maximilien/omi-uber-mcp\n# See source for mcpServers config block"
 }

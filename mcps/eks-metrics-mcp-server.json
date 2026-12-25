@@ -3,5 +3,5 @@
   "description": "Enables querying Amazon EKS cluster metrics from the Kubernetes API server, with filtering by metric name and labels, supporting both exact and regex patterns.",
   "source_repo": "normalzzz/eks-metrics-mcp-server",
   "source_url": "https://github.com/normalzzz/eks-metrics-mcp-server",
-  "install": "npx -y eks-metrics-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/normalzzz/eks-metrics-mcp-server\n# See source for mcpServers config block"
 }

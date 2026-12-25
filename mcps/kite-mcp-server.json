@@ -3,5 +3,5 @@
   "description": "Enables natural language trading on Zerodha via Claude, providing tools for market data, orders, positions, and GTTs through the Kite Connect API.",
   "source_repo": "jahangeershaik997-dev/kite-mcp",
   "source_url": "https://github.com/jahangeershaik997-dev/kite-mcp",
-  "install": "npx -y kite-mcp"
+  "install": "# git clone --depth 1 https://github.com/jahangeershaik997-dev/kite-mcp\n# See source for mcpServers config block"
 }

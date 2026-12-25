@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "OpenWorkspace-o1/aws-ow-pgvector-mcp",
   "source_url": "https://mcp.so/server/aws-ow-pgvector-mcp/OpenWorkspace-o1",
-  "install": "npx -y aws-ow-pgvector-mcp"
+  "install": "# git clone --depth 1 https://github.com/OpenWorkspace-o1/aws-ow-pgvector-mcp\n# See source for mcpServers config block"
 }

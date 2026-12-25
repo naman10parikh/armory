@@ -3,5 +3,5 @@
   "description": "A production-grade MCP server for a fictional digital bank, exposing tools for an AI copilot to service customers across the full risk spectrum from read-only lookups to money movement and destructive admin actions, with OAuth 2.1 security and a realistic dataset.",
   "source_repo": "saivarmadpr/meridian-mcp",
   "source_url": "https://github.com/saivarmadpr/meridian-mcp",
-  "install": "npx -y meridian-mcp"
+  "install": "# git clone --depth 1 https://github.com/saivarmadpr/meridian-mcp\n# See source for mcpServers config block"
 }

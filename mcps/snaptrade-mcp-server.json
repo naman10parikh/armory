@@ -3,5 +3,5 @@
   "description": "A Test/Sandbox MCP server that integrates with the SnapTrade API Sandbox environment to provide portfolio oversight, market data, and trading capabilities.",
   "source_repo": "matthewtzong/snaptrade_mcp",
   "source_url": "https://github.com/matthewtzong/snaptrade_mcp",
-  "install": "npx -y snaptrade_mcp"
+  "install": "# git clone --depth 1 https://github.com/matthewtzong/snaptrade_mcp\n# See source for mcpServers config block"
 }

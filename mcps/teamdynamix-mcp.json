@@ -3,5 +3,5 @@
   "description": "Enables AI agents to interact with TeamDynamix ITSM operations including tickets, assets, KB, and more through safety-gated tools.",
   "source_repo": "selfagency/teamdynamix-mcp",
   "source_url": "https://github.com/selfagency/teamdynamix-mcp",
-  "install": "npx -y teamdynamix-mcp"
+  "install": "# git clone --depth 1 https://github.com/selfagency/teamdynamix-mcp\n# See source for mcpServers config block"
 }

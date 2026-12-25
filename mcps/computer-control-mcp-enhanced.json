@@ -3,5 +3,5 @@
   "description": "Enhanced MCP server for full computer control: mouse, keyboard, screenshots, OCR, deep UI automation, semantic element actions, process management, filesystem watching, and accessibility-aware app launching.",
   "source_repo": "gzmagyari/computer-control-mcp",
   "source_url": "https://github.com/gzmagyari/computer-control-mcp",
-  "install": "npx -y computer-control-mcp"
+  "install": "# git clone --depth 1 https://github.com/gzmagyari/computer-control-mcp\n# See source for mcpServers config block"
 }

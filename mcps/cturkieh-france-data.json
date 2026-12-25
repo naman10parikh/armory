@@ -3,5 +3,5 @@
   "description": "Cross-references French public health, business, and geographic registries including INSEE SIRENE, FINESS, RPPS, Ameli, IGN, and DINUM.",
   "source_repo": "cturkieh/france-data-mcp",
   "source_url": "https://github.com/cturkieh/france-data-mcp",
-  "install": "npx -y france-data-mcp"
+  "install": "# git clone --depth 1 https://github.com/cturkieh/france-data-mcp\n# See source for mcpServers config block"
 }

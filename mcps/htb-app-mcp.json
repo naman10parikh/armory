@@ -3,5 +3,5 @@
   "description": "Enables interaction with Hack The Box App services including machines, challenges, sherlocks, and more through the HTB API v4.",
   "source_repo": "AeonDave/htb-app-mcp",
   "source_url": "https://github.com/AeonDave/htb-app-mcp",
-  "install": "npx -y htb-app-mcp"
+  "install": "# git clone --depth 1 https://github.com/AeonDave/htb-app-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Indexes and analyzes code repositories to enable file navigation, pattern searching, and complexity assessment across multiple programming languages through persistent project settings and efficient dependency management.",
   "source_repo": "johnhuang316/code-index-mcp",
   "source_url": "https://github.com/johnhuang316/code-index-mcp",
-  "install": "npx -y code-index-mcp"
+  "install": "# git clone --depth 1 https://github.com/johnhuang316/code-index-mcp\n# See source for mcpServers config block"
 }

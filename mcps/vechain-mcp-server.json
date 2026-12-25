@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to search VeChain documentation, query blockchain data (blocks, transactions, accounts), and interact with tokens, NFTs, and VeBetterDAO tools through the Model Context Protocol.",
   "source_repo": "vechain/vechain-mcp-server",
   "source_url": "https://github.com/vechain/vechain-mcp-server",
-  "install": "npx -y vechain-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/vechain/vechain-mcp-server\n# See source for mcpServers config block"
 }

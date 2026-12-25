@@ -3,5 +3,5 @@
   "description": "Integrates with YouTube to enable subtitle retrieval and analysis for content summarization, translation, or accessibility enhancement.",
   "source_repo": "setkyar/youtube-subtitles-mcp",
   "source_url": "https://github.com/setkyar/youtube-subtitles-mcp",
-  "install": "npx -y youtube-subtitles-mcp"
+  "install": "# git clone --depth 1 https://github.com/setkyar/youtube-subtitles-mcp\n# See source for mcpServers config block"
 }

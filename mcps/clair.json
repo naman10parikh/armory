@@ -3,5 +3,5 @@
   "description": "An MCP server that reduces token usage by lazily loading skills and tools only when needed, and routing repetitive subtasks to ML backends instead of the LLM.",
   "source_repo": "concensure/clair-mcp-server",
   "source_url": "https://github.com/concensure/clair-mcp-server",
-  "install": "npx -y clair-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/concensure/clair-mcp-server\n# See source for mcpServers config block"
 }

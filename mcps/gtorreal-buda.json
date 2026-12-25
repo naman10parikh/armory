@@ -3,5 +3,5 @@
   "description": "Live cryptocurrency exchange data from Buda.com for Chile, Colombia, and Peru.",
   "source_repo": "gtorreal/buda-mcp",
   "source_url": "https://github.com/gtorreal/buda-mcp",
-  "install": "npx -y buda-mcp"
+  "install": "# git clone --depth 1 https://github.com/gtorreal/buda-mcp\n# See source for mcpServers config block"
 }

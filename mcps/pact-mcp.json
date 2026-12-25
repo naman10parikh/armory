@@ -3,5 +3,5 @@
   "description": "Enables MCP-capable agents to create, fund, and settle pacts with escrow, using an LLM evaluator for dispute resolution.",
   "source_repo": "learners-superpumped/pact-mcp",
   "source_url": "https://github.com/learners-superpumped/pact-mcp",
-  "install": "npx -y pact-mcp"
+  "install": "# git clone --depth 1 https://github.com/learners-superpumped/pact-mcp\n# See source for mcpServers config block"
 }

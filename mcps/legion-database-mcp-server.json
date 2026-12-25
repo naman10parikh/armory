@@ -3,5 +3,5 @@
   "description": "A unified MCP server for querying and managing multiple database types (PostgreSQL, MySQL, SQL Server, etc.) via natural language through AI assistants.",
   "source_repo": "fastmcp-me/legion-mcp",
   "source_url": "https://github.com/fastmcp-me/legion-mcp",
-  "install": "npx -y legion-mcp"
+  "install": "# git clone --depth 1 https://github.com/fastmcp-me/legion-mcp\n# See source for mcpServers config block"
 }

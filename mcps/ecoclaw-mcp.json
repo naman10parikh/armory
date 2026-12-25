@@ -3,5 +3,5 @@
   "description": "Manages local AI skills for Claude Desktop, enabling listing, running, tuning, forking, contributing, and updating skills stored as markdown files. Customizations are persistent and survive updates.",
   "source_repo": "ecoclaw/ecoclaw-mcp",
   "source_url": "https://github.com/ecoclaw/ecoclaw-mcp",
-  "install": "npx -y ecoclaw-mcp"
+  "install": "# git clone --depth 1 https://github.com/ecoclaw/ecoclaw-mcp\n# See source for mcpServers config block"
 }

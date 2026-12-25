@@ -3,5 +3,5 @@
   "description": "MCP server for interacting with Realm MinistryPlatform data, enabling queries, record creation, and updates from any MCP client.",
   "source_repo": "sanjibani/realm-mp-mcp",
   "source_url": "https://github.com/sanjibani/realm-mp-mcp",
-  "install": "npx -y realm-mp-mcp"
+  "install": "# git clone --depth 1 https://github.com/sanjibani/realm-mp-mcp\n# See source for mcpServers config block"
 }

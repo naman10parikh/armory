@@ -3,5 +3,5 @@
   "description": "Enables AI-powered AIOps management of Juniper SSR/128T networks through natural language, providing 22 tools for router management, alarms, traffic analysis, and more.",
   "source_repo": "lotsonlu/ssr-mcp-server",
   "source_url": "https://github.com/lotsonlu/ssr-mcp-server",
-  "install": "npx -y ssr-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/lotsonlu/ssr-mcp-server\n# See source for mcpServers config block"
 }

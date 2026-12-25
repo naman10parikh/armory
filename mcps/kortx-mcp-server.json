@@ -3,5 +3,5 @@
   "description": "A lightweight MCP server that provides coding copilots with access to GPT-5, Perplexity Sonar, and GPT Image models, offering tools for planning, debugging, research, and image generation.",
   "source_repo": "effatico/kortx-mcp",
   "source_url": "https://github.com/effatico/kortx-mcp",
-  "install": "npx -y kortx-mcp"
+  "install": "# git clone --depth 1 https://github.com/effatico/kortx-mcp\n# See source for mcpServers config block"
 }

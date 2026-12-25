@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "redmorestudio/claude-mcp-marketing",
   "source_url": "https://mcp.so/server/claude-mcp-marketing/redmorestudio",
-  "install": "# git clone --depth 1 https://mcp.so/server/claude-mcp-marketing/redmorestudio\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/redmorestudio/claude-mcp-marketing\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Provides structured competitive intelligence profiles and listing capabilities through natural language prompts, enabling on-demand sales collateral from a single source of truth.",
   "source_repo": "ed-lin12/Competitive-MCP",
   "source_url": "https://github.com/ed-lin12/Competitive-MCP",
-  "install": "npx -y Competitive-MCP"
+  "install": "# git clone --depth 1 https://github.com/ed-lin12/Competitive-MCP\n# See source for mcpServers config block"
 }

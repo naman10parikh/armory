@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "amotivv/cloudflare-browser-rendering-mcp",
   "source_url": "https://mcp.so/server/cloudflare-browser-rendering-mcp/amotivv",
-  "install": "npx -y cloudflare-browser-rendering-mcp"
+  "install": "# git clone --depth 1 https://github.com/amotivv/cloudflare-browser-rendering-mcp\n# See source for mcpServers config block"
 }

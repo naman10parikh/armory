@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to debug ARM Cortex-M targets via GDB and OpenOCD, supporting attach, breakpoints, stepping, register/memory inspection, and SVD peripheral decoding.",
   "source_repo": "soundbytelabs/sbl-debugger-mcp",
   "source_url": "https://github.com/soundbytelabs/sbl-debugger-mcp",
-  "install": "npx -y sbl-debugger-mcp"
+  "install": "# git clone --depth 1 https://github.com/soundbytelabs/sbl-debugger-mcp\n# See source for mcpServers config block"
 }

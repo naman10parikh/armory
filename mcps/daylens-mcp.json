@@ -3,5 +3,5 @@
   "description": "Connects AI assistants like Cursor and Claude to your local Daylens timeline so they can answer questions about your past work sessions, no cloud or API keys needed.",
   "source_repo": "irachrist1/daylens-mcp",
   "source_url": "https://github.com/irachrist1/daylens-mcp",
-  "install": "npx -y daylens-mcp"
+  "install": "# git clone --depth 1 https://github.com/irachrist1/daylens-mcp\n# See source for mcpServers config block"
 }

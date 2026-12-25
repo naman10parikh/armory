@@ -3,5 +3,5 @@
   "description": "Manages cognitive biases for AI agents with configurable bias profiles and preset templates.",
   "source_repo": "kagioneko/bias-engine-mcp",
   "source_url": "https://github.com/kagioneko/bias-engine-mcp",
-  "install": "npx -y bias-engine-mcp"
+  "install": "# git clone --depth 1 https://github.com/kagioneko/bias-engine-mcp\n# See source for mcpServers config block"
 }

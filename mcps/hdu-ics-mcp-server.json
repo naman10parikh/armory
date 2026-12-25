@@ -3,5 +3,5 @@
   "description": "Enables querying of Hangzhou Dianzi University course schedules, exams, and campus events by accessing the HDUHelp ICS calendar subscription. Supports getting today's and upcoming events, as well as keyword search.",
   "source_repo": "wzy4163/hdu-ics-mcp-server",
   "source_url": "https://github.com/wzy4163/hdu-ics-mcp-server",
-  "install": "npx -y hdu-ics-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/wzy4163/hdu-ics-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "MankowskiNick/jira-mcp",
   "source_url": "https://mcp.so/server/jira-mcp/MankowskiNick",
-  "install": "npx -y jira-mcp"
+  "install": "# git clone --depth 1 https://github.com/MankowskiNick/jira-mcp\n# See source for mcpServers config block"
 }

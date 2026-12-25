@@ -3,5 +3,5 @@
   "description": "MCP server for querying professional certificate registrations from an official source, supporting read-only operations via HTTP across various MCP clients.",
   "source_repo": "mcp-dir/crcp_certificado-mcp",
   "source_url": "https://github.com/mcp-dir/crcp_certificado-mcp",
-  "install": "npx -y crcp_certificado-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/crcp_certificado-mcp\n# See source for mcpServers config block"
 }

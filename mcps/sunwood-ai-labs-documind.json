@@ -3,5 +3,5 @@
   "description": "Parses through README documentation/project files on your local filesystem to guide development workflows.",
   "source_repo": "sunwood-ai-labs/documind-mcp-server",
   "source_url": "https://github.com/sunwood-ai-labs/documind-mcp-server",
-  "install": "npx -y documind-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sunwood-ai-labs/documind-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables natural language querying of the Turkish Manuscript Institution's catalog of 674,000+ manuscripts, allowing AI-assisted browsing and discovery.",
   "source_repo": "Egecakir1/yek-mcp",
   "source_url": "https://github.com/Egecakir1/yek-mcp",
-  "install": "npx -y yek-mcp"
+  "install": "# git clone --depth 1 https://github.com/Egecakir1/yek-mcp\n# See source for mcpServers config block"
 }

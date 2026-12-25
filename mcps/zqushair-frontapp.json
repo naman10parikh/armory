@@ -3,5 +3,5 @@
   "description": "Integrates Claude with Front customer communication platform, enabling AI to manage conversations, contacts, and accounts directly through the Front API with webhook support for real-time event handling.",
   "source_repo": "zqushair/frontapp-mcp",
   "source_url": "https://github.com/zqushair/frontapp-mcp",
-  "install": "npx -y frontapp-mcp"
+  "install": "# git clone --depth 1 https://github.com/zqushair/frontapp-mcp\n# See source for mcpServers config block"
 }

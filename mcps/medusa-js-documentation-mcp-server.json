@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with instant access to comprehensive Medusa.js v2 documentation, enabling smart search, precise section retrieval, and complete browsing through 2,105+ documentation sections.",
   "source_repo": "Alexcs24/Medusa.js-Documentation-MCP-Server",
   "source_url": "https://github.com/Alexcs24/Medusa.js-Documentation-MCP-Server",
-  "install": "npx -y Medusa.js-Documentation-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Alexcs24/Medusa.js-Documentation-MCP-Server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Integrates xAI's Grok vision model with Tesseract OCR to provide image analysis and text extraction from URLs or local files, processing multiple formats temporarily in memory for content analysis and document digitization workflows.",
   "source_repo": "7etsuo/image-description-mcp_server",
   "source_url": "https://github.com/7etsuo/image-description-mcp_server",
-  "install": "npx -y image-description-mcp_server"
+  "install": "# git clone --depth 1 https://github.com/7etsuo/image-description-mcp_server\n# See source for mcpServers config block"
 }

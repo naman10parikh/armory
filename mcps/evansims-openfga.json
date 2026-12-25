@@ -3,5 +3,5 @@
   "description": "Enables large language models to interact with OpenFGA authorization stores by providing tools to read, search, and manipulate fine-grained access control policies with support for checking permissions and generating access decision explanations.",
   "source_repo": "evansims/openfga-mcp",
   "source_url": "https://github.com/evansims/openfga-mcp",
-  "install": "npx -y openfga-mcp"
+  "install": "# git clone --depth 1 https://github.com/evansims/openfga-mcp\n# See source for mcpServers config block"
 }

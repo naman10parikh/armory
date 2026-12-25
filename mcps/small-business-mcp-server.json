@@ -3,5 +3,5 @@
   "description": "Enables LLMs to interact with small business data systems through tools for document processing, data queries, and report generation, using MCP primitives for structured context.",
   "source_repo": "Joe-Spencer/small-business-mcp",
   "source_url": "https://github.com/Joe-Spencer/small-business-mcp",
-  "install": "npx -y small-business-mcp"
+  "install": "# git clone --depth 1 https://github.com/Joe-Spencer/small-business-mcp\n# See source for mcpServers config block"
 }

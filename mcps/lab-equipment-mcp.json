@@ -3,5 +3,5 @@
   "description": "An MCP server for controlling lab instruments (oscilloscopes, signal generators, etc.) via standardized interfaces like USBTMC, RS-232, and LAN.",
   "source_repo": "1622352030/lab-equipment-mcp",
   "source_url": "https://github.com/1622352030/lab-equipment-mcp",
-  "install": "npx -y lab-equipment-mcp"
+  "install": "# git clone --depth 1 https://github.com/1622352030/lab-equipment-mcp\n# See source for mcpServers config block"
 }

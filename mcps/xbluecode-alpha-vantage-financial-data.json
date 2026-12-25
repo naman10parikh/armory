@@ -3,5 +3,5 @@
   "description": "Integrates with Alpha Vantage API to provide stock quotes and historical data for financial analysis and market research tasks.",
   "source_repo": "xbluecode/findata-mcp-server",
   "source_url": "https://github.com/xbluecode/findata-mcp-server",
-  "install": "npx -y findata-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/xbluecode/findata-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "An MCP server that turns Yandex Music into tools an AI agent can call directly — search, queue, play, build playlists — with no browser involved.",
   "source_repo": "aramvr/yandex-music-mcp",
   "source_url": "https://github.com/aramvr/yandex-music-mcp",
-  "install": "npx -y yandex-music-mcp"
+  "install": "# git clone --depth 1 https://github.com/aramvr/yandex-music-mcp\n# See source for mcpServers config block"
 }

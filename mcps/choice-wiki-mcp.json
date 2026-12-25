@@ -3,5 +3,5 @@
   "description": "Provides Claude with a knowledge base about the Choice restaurant platform, enabling natural language queries about products, pricing, integrations, and features.",
   "source_repo": "choice-hub/choice-wiki-mcp",
   "source_url": "https://github.com/choice-hub/choice-wiki-mcp",
-  "install": "npx -y choice-wiki-mcp"
+  "install": "# git clone --depth 1 https://github.com/choice-hub/choice-wiki-mcp\n# See source for mcpServers config block"
 }

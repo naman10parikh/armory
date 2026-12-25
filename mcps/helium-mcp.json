@@ -3,5 +3,5 @@
   "description": "Real-time news with bias scoring, live market data, and AI-powered options pricing",
   "source_repo": "connerlambden/helium-mcp",
   "source_url": "https://github.com/connerlambden/helium-mcp",
-  "install": "npx -y helium-mcp"
+  "install": "# git clone --depth 1 https://github.com/connerlambden/helium-mcp\n# See source for mcpServers config block"
 }

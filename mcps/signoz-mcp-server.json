@@ -3,5 +3,5 @@
   "description": "Enables AI assistants and LLMs to query SigNoz observability data (metrics, traces, logs, alerts, dashboards) using natural language.",
   "source_repo": "SigNoz/signoz-mcp-server",
   "source_url": "https://github.com/SigNoz/signoz-mcp-server",
-  "install": "npx -y signoz-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/SigNoz/signoz-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Signal analysis and hardware debugging via the sigrok open-source measurement suite.",
   "source_repo": "kenosinc/sigrok-mcp-server",
   "source_url": "https://github.com/kenosinc/sigrok-mcp-server",
-  "install": "npx -y sigrok-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/kenosinc/sigrok-mcp-server\n# See source for mcpServers config block"
 }

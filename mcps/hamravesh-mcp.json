@@ -3,5 +3,5 @@
   "description": "MCP server to manage Hamravesh (Darkube) apps via the console's internal API, supporting read and write operations like listing apps, viewing logs, restarting, scaling, and updating environment variables.",
   "source_repo": "bakhtarimohammad/hamravesh-mcp",
   "source_url": "https://github.com/bakhtarimohammad/hamravesh-mcp",
-  "install": "npx -y hamravesh-mcp"
+  "install": "# git clone --depth 1 https://github.com/bakhtarimohammad/hamravesh-mcp\n# See source for mcpServers config block"
 }

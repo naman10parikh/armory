@@ -3,5 +3,5 @@
   "description": "Enables AI agents to manage spa/wellness operations via Zenoti API, including appointments, guests, services, and billing.",
   "source_repo": "tacit-code/zenoti-mcp-server",
   "source_url": "https://github.com/tacit-code/zenoti-mcp-server",
-  "install": "npx -y zenoti-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/tacit-code/zenoti-mcp-server\n# See source for mcpServers config block"
 }

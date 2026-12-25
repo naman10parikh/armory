@@ -3,5 +3,5 @@
   "description": "MCP server for AI agents to automate Windows WPF apps with semantic UI Automation selectors, screenshots, recording, and FlaUI test generation.",
   "source_repo": "skuzadev/wpfpilot-mcp",
   "source_url": "https://github.com/skuzadev/wpfpilot-mcp",
-  "install": "npx -y wpfpilot-mcp"
+  "install": "# git clone --depth 1 https://github.com/skuzadev/wpfpilot-mcp\n# See source for mcpServers config block"
 }

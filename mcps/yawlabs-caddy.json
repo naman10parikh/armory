@@ -3,5 +3,5 @@
   "description": "Manages Caddy web servers via the admin API with full coverage of config, routes, reverse proxies, TLS, PKI, metrics, and snapshots.",
   "source_repo": "yawlabs/caddy-mcp",
   "source_url": "https://github.com/yawlabs/caddy-mcp",
-  "install": "npx -y caddy-mcp"
+  "install": "# git clone --depth 1 https://github.com/yawlabs/caddy-mcp\n# See source for mcpServers config block"
 }

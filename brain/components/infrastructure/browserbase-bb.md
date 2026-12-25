@@ -11,7 +11,7 @@ cli_compat: [claude, codex]
 maturity: stable
 stars: 26413
 eval_score: null
-verified_at: 2026-05-26
+verified_at: 2026-12-25
 related: [e2b-sandbox, firecrawl-mcp, browser-agent-security]
 tags: [browser, web-automation, stagehand, browserbase, act-extract-observe]
 forks: 1892
@@ -29,8 +29,9 @@ When the task requires interacting with a page (clicking, filling forms, navigat
 reading static content. For read-only content extraction at scale, a scraping MCP is lighter.
 
 ## How to install / invoke
-Use the Stagehand SDK (or the CLI built on it) and point it at the cloud browser. The same Stagehand code runs
-against a local Chromium when you want an OSS, no-vendor-lock-in path.
+Use the Stagehand SDK and point it at the cloud browser. The same code runs against a local Chromium (OSS, no
+vendor lock-in). CLI: `npm install -g browse` (Node 22.18+; replaces the deprecated `bb`), then
+`browse open https://example.com --local`. Without `--local` it goes remote if `BROWSERBASE_API_KEY` is set.
 
 ## Notes
 Browser agents touch live authenticated sessions, the highest-risk surface. Block mutating requests at the network

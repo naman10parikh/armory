@@ -3,5 +3,5 @@
   "description": "A thin MCP adapter that connects an LLM to the ros2_medkit SOVD HTTP API, enabling discovery, data retrieval, operation execution, and configuration management for ROS 2 systems.",
   "source_repo": "selfpatch/ros2_medkit_mcp",
   "source_url": "https://github.com/selfpatch/ros2_medkit_mcp",
-  "install": "npx -y ros2_medkit_mcp"
+  "install": "# git clone --depth 1 https://github.com/selfpatch/ros2_medkit_mcp\n# See source for mcpServers config block"
 }

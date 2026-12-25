@@ -3,5 +3,5 @@
   "description": "Enables AI interaction with the Oraichain blockchain for querying wallet balances, executing transactions, and retrieving blockchain data through a TypeScript implementation using CosmJS and Server-Sent Events.",
   "source_repo": "oraichain/orai-mcp",
   "source_url": "https://github.com/oraichain/orai-mcp",
-  "install": "npx -y orai-mcp"
+  "install": "# git clone --depth 1 https://github.com/oraichain/orai-mcp\n# See source for mcpServers config block"
 }

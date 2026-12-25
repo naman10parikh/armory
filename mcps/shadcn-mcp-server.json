@@ -3,5 +3,5 @@
   "description": "Provides AI assistants with direct access to shadcn/ui components and blocks, enabling real-time fetching of component source code, documentation, and implementation examples.",
   "source_repo": "magnusrodseth/shadcn-mcp-server",
   "source_url": "https://github.com/magnusrodseth/shadcn-mcp-server",
-  "install": "npx -y shadcn-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/magnusrodseth/shadcn-mcp-server\n# See source for mcpServers config block"
 }

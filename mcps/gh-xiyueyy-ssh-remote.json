@@ -3,5 +3,5 @@
   "description": "Executes remote commands and transfers files over SSH with configurable authentication, whitelisting, and AstrBot admin validation.",
   "source_repo": "xiyueyy/ssh-mcp",
   "source_url": "https://github.com/xiyueyy/ssh-mcp",
-  "install": "npx -y ssh-mcp"
+  "install": "# git clone --depth 1 https://github.com/xiyueyy/ssh-mcp\n# See source for mcpServers config block"
 }

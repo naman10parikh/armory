@@ -3,5 +3,5 @@
   "description": "Todoist REST API integration with 35 tools for task and project management.",
   "source_repo": "larspnw/lars-todoist-mcp",
   "source_url": "https://github.com/larspnw/lars-todoist-mcp",
-  "install": "npx -y lars-todoist-mcp"
+  "install": "# git clone --depth 1 https://github.com/larspnw/lars-todoist-mcp\n# See source for mcpServers config block"
 }

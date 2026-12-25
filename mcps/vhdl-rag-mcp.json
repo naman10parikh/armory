@@ -3,5 +3,5 @@
   "description": "Provides coding agents with hybrid semantic and exact-identifier search across VHDL source, documentation, and general code, with cross-referencing and exact source attribution.",
   "source_repo": "ru551n/vhdl-rag-mcp",
   "source_url": "https://github.com/ru551n/vhdl-rag-mcp",
-  "install": "npx -y vhdl-rag-mcp"
+  "install": "# git clone --depth 1 https://github.com/ru551n/vhdl-rag-mcp\n# See source for mcpServers config block"
 }

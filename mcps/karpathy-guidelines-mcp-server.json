@@ -3,5 +3,5 @@
   "description": "Provides code review and guideline loading based on Andrej Karpathy's coding principles, helping LLMs avoid common pitfalls like over-engineering and unnecessary changes.",
   "source_repo": "Yangleduo00337788/Karpathy-Guidelines-MCP-Server",
   "source_url": "https://github.com/Yangleduo00337788/Karpathy-Guidelines-MCP-Server",
-  "install": "npx -y Karpathy-Guidelines-MCP-Server"
+  "install": "# git clone --depth 1 https://github.com/Yangleduo00337788/Karpathy-Guidelines-MCP-Server\n# See source for mcpServers config block"
 }

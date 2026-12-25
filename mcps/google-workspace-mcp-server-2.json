@@ -3,5 +3,5 @@
   "description": "Comprehensive MCP server for Google Workspace with 95+ tools to manage Docs, Sheets, Drive, Gmail, Calendar, Slides, and Forms.",
   "source_repo": "pm990320/google-workspace-mcp",
   "source_url": "https://github.com/pm990320/google-workspace-mcp",
-  "install": "npx -y google-workspace-mcp"
+  "install": "# git clone --depth 1 https://github.com/pm990320/google-workspace-mcp\n# See source for mcpServers config block"
 }

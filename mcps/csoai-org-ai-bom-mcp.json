@@ -3,5 +3,5 @@
   "description": "Bill of materials generation and dependency tracking tools for AI systems.",
   "source_repo": "csoai-org/ai-bom-mcp",
   "source_url": "https://github.com/csoai-org/ai-bom-mcp",
-  "install": "npx -y ai-bom-mcp"
+  "install": "# git clone --depth 1 https://github.com/csoai-org/ai-bom-mcp\n# See source for mcpServers config block"
 }

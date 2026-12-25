@@ -3,5 +3,5 @@
   "description": "MCP server that helps resolve Robocop static code analysis errors and warnings via LLM, providing tools to get reports and run format.",
   "source_repo": "aaltat/robocop-mcp",
   "source_url": "https://github.com/aaltat/robocop-mcp",
-  "install": "npx -y robocop-mcp"
+  "install": "# git clone --depth 1 https://github.com/aaltat/robocop-mcp\n# See source for mcpServers config block"
 }

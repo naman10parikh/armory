@@ -3,5 +3,5 @@
   "description": "Enables searching Turkish patent, trademark, and industrial design data via the TÜRKPATENT database using the MCP protocol.",
   "source_repo": "Andrianagnostic63/markapatent-mcp",
   "source_url": "https://github.com/Andrianagnostic63/markapatent-mcp",
-  "install": "npx -y markapatent-mcp"
+  "install": "# git clone --depth 1 https://github.com/Andrianagnostic63/markapatent-mcp\n# See source for mcpServers config block"
 }

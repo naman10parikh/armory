@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "luis1232023/nest-llm-argent",
   "source_url": "https://mcp.so/server/nest-llm-argent/luis1232023",
-  "install": "# git clone --depth 1 https://mcp.so/server/nest-llm-argent/luis1232023\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/luis1232023/nest-llm-argent\n# See source for mcpServers config block"
 }

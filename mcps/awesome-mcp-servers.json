@@ -3,5 +3,5 @@
   "description": "Listed on mcp.so; Armory has only its name so far.",
   "source_repo": "theriseunion/awesome-mcp-servers",
   "source_url": "https://mcp.so/server/awesome-mcp-servers/theriseunion",
-  "install": "# git clone --depth 1 https://mcp.so/server/awesome-mcp-servers/theriseunion\n# See source for mcpServers config block"
+  "install": "# git clone --depth 1 https://github.com/theriseunion/awesome-mcp-servers\n# See source for mcpServers config block"
 }

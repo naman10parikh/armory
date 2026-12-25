@@ -3,5 +3,5 @@
   "description": "CNCF release intelligence: typed, quoted facts (security fixes, breaking changes, deprecations) from every graduated/incubating project's release notes, updated daily. check_stack compares running versions locally — versions never leave your process.",
   "source_repo": "garlicKim21/ratatosk-mcp",
   "source_url": "https://github.com/garlicKim21/ratatosk-mcp",
-  "install": "npx -y ratatosk-mcp"
+  "install": "# git clone --depth 1 https://github.com/garlicKim21/ratatosk-mcp\n# See source for mcpServers config block"
 }

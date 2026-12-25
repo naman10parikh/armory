@@ -5,7 +5,7 @@ description: >
   🎥 Make videos programmatically with React
 source_repo: remotion-dev/remotion
 source_url: https://github.com/remotion-dev/remotion
-license: unknown
+license: custom
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 81295
@@ -21,10 +21,10 @@ pushed_at: "2026-12-24T13:41:39Z"
 🎥      Make videos programmatically with React
 
 ## When to use it
-See the source: https://github.com/remotion-dev/remotion
+To make videos from React code.
 
 ## How to install / invoke
-See the source README: https://github.com/remotion-dev/remotion
+New project: `npx create-video@latest --skills`. In a project: `npx remotion skills add`.
 
 ## Notes
-Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-10-11.
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-10-11. For-profit firms over 3 staff need a paid licence.

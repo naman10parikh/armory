@@ -3,5 +3,5 @@
   "description": "Search current remote / work-from-home jobs by category, region, perk, or company — with ready-to-apply links.",
   "source_repo": "mdwells/remotejobscenter-mcp",
   "source_url": "https://github.com/mdwells/remotejobscenter-mcp",
-  "install": "npx -y remotejobscenter-mcp"
+  "install": "# git clone --depth 1 https://github.com/mdwells/remotejobscenter-mcp\n# See source for mcpServers config block"
 }

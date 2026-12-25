@@ -3,5 +3,5 @@
   "description": "A unified MCP server for US transit systems, supporting Washington DC Metro and NYC Subway with real-time predictions, station info, and service alerts.",
   "source_repo": "Aarekaz/metro-mcp",
   "source_url": "https://github.com/Aarekaz/metro-mcp",
-  "install": "npx -y metro-mcp"
+  "install": "# git clone --depth 1 https://github.com/Aarekaz/metro-mcp\n# See source for mcpServers config block"
 }

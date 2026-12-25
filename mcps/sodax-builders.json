@@ -3,5 +3,5 @@
   "description": "Live cross-network DeFi API data and SDK docs for 17+ blockchain networks.",
   "source_repo": "gosodax/builders-sodax-mcp-server",
   "source_url": "https://github.com/gosodax/builders-sodax-mcp-server",
-  "install": "npx -y builders-sodax-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/gosodax/builders-sodax-mcp-server\n# See source for mcpServers config block"
 }

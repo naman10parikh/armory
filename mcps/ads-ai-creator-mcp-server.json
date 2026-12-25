@@ -3,5 +3,5 @@
   "description": "Read-only MCP server exposing Ads AI Creator's image styles, pricing, and FAQ for AI clients to generate ad knowledge.",
   "source_repo": "rocnubie/ads-ai-creator-mcp",
   "source_url": "https://github.com/rocnubie/ads-ai-creator-mcp",
-  "install": "npx -y ads-ai-creator-mcp"
+  "install": "# git clone --depth 1 https://github.com/rocnubie/ads-ai-creator-mcp\n# See source for mcpServers config block"
 }

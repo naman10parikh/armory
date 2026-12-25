@@ -3,5 +3,5 @@
   "description": "MCP server for managing long-running interactive processes like SSH sessions, REPLs, and installers with PTY support.",
   "source_repo": "userb1ank/interactive-process-mcp",
   "source_url": "https://github.com/userb1ank/interactive-process-mcp",
-  "install": "npx -y interactive-process-mcp"
+  "install": "# git clone --depth 1 https://github.com/userb1ank/interactive-process-mcp\n# See source for mcpServers config block"
 }

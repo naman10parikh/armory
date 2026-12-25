@@ -3,5 +3,5 @@
   "description": "AI-powered website feedback and visual bug reporting MCP server that lets AI coding assistants access Vynix projects, annotations, and create GitHub issues with rich debugging context.",
   "source_repo": "UseVynix/vynix-mcp",
   "source_url": "https://github.com/UseVynix/vynix-mcp",
-  "install": "npx -y vynix-mcp"
+  "install": "# git clone --depth 1 https://github.com/UseVynix/vynix-mcp\n# See source for mcpServers config block"
 }

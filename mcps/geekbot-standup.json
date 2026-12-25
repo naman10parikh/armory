@@ -3,5 +3,5 @@
   "description": "Integrates with Geekbot API to fetch standup meeting data and generate structured reports with filtering capabilities by date ranges and users, enabling automated team activity summaries and pattern analysis.",
   "source_repo": "geekbot-com/geekbot-mcp",
   "source_url": "https://github.com/geekbot-com/geekbot-mcp",
-  "install": "npx -y geekbot-mcp"
+  "install": "# git clone --depth 1 https://github.com/geekbot-com/geekbot-mcp\n# See source for mcpServers config block"
 }

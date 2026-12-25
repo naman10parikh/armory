@@ -3,5 +3,5 @@
   "description": "Brazilian Central Bank time series data — economic indicators, exchange rates, and financial data.",
   "source_repo": "sidneybissoli/bcb-br-mcp",
   "source_url": "https://github.com/sidneybissoli/bcb-br-mcp",
-  "install": "npx -y bcb-br-mcp"
+  "install": "# git clone --depth 1 https://github.com/sidneybissoli/bcb-br-mcp\n# See source for mcpServers config block"
 }

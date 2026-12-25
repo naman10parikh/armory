@@ -3,5 +3,5 @@
   "description": "Audits public websites for AI crawler access, public technical signals, and deployment readiness. Includes a focused path to the full readiness report when deeper remediation guidance is needed.",
   "source_repo": "unitedideas/actablesite-mcp",
   "source_url": "https://github.com/unitedideas/actablesite-mcp",
-  "install": "npx -y actablesite-mcp"
+  "install": "# git clone --depth 1 https://github.com/unitedideas/actablesite-mcp\n# See source for mcpServers config block"
 }

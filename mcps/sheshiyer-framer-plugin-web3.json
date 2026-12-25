@@ -3,5 +3,5 @@
   "description": "Integrates web3 capabilities into Framer plugins, enabling blockchain functionality like wallet connections and NFT displays in interactive prototypes and UI components.",
   "source_repo": "sheshiyer/framer-plugin-mcp",
   "source_url": "https://github.com/sheshiyer/framer-plugin-mcp",
-  "install": "npx -y framer-plugin-mcp"
+  "install": "# git clone --depth 1 https://github.com/sheshiyer/framer-plugin-mcp\n# See source for mcpServers config block"
 }

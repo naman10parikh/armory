@@ -3,5 +3,5 @@
   "description": "Controls Philips Hue smart lights directly via Bluetooth Low Energy without requiring a Hue Bridge or internet connection.",
   "source_repo": "jonnyblankinship/hue-ble-mcp",
   "source_url": "https://github.com/jonnyblankinship/hue-ble-mcp",
-  "install": "npx -y hue-ble-mcp"
+  "install": "# git clone --depth 1 https://github.com/jonnyblankinship/hue-ble-mcp\n# See source for mcpServers config block"
 }

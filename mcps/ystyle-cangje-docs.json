@@ -3,5 +3,5 @@
   "description": "Document scanning and search capabilities for indexing and querying large documentation repositories",
   "source_repo": "ystyle/cangjie-docs-mcp",
   "source_url": "https://github.com/ystyle/cangjie-docs-mcp",
-  "install": "npx -y cangjie-docs-mcp"
+  "install": "# git clone --depth 1 https://github.com/ystyle/cangjie-docs-mcp\n# See source for mcpServers config block"
 }

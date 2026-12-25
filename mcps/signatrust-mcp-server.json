@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage document signing workflows via natural language, including creating envelopes, uploading documents, analyzing contracts, and verifying blockchain anchors.",
   "source_repo": "SignaTrustDev/signatrust-mcp",
   "source_url": "https://github.com/SignaTrustDev/signatrust-mcp",
-  "install": "npx -y signatrust-mcp"
+  "install": "# git clone --depth 1 https://github.com/SignaTrustDev/signatrust-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables querying Keypup engineering analytics (delivery, quality, team workload) using natural language through MCP-compatible AI assistants.",
   "source_repo": "keypup-io/engineering-analytics-mcp-server",
   "source_url": "https://github.com/keypup-io/engineering-analytics-mcp-server",
-  "install": "npx -y engineering-analytics-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/keypup-io/engineering-analytics-mcp-server\n# See source for mcpServers config block"
 }

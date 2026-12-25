@@ -3,5 +3,5 @@
   "description": "Integrates with Power BI REST APIs to query workspaces, datasets, and execute DAX queries.",
   "source_repo": "gurvinder-dhillon/powerbi-mcp",
   "source_url": "https://github.com/gurvinder-dhillon/powerbi-mcp",
-  "install": "npx -y powerbi-mcp"
+  "install": "# git clone --depth 1 https://github.com/gurvinder-dhillon/powerbi-mcp\n# See source for mcpServers config block"
 }

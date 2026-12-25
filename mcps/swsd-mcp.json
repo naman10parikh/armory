@@ -3,5 +3,5 @@
   "description": "MCP server for SolarWinds Service Desk (SWSD/Samanage) enabling reading and modifying tickets, comments, knowledge-base articles, and more via each user's own API token.",
   "source_repo": "mikimatsub/swsd-mcp",
   "source_url": "https://github.com/mikimatsub/swsd-mcp",
-  "install": "npx -y swsd-mcp"
+  "install": "# git clone --depth 1 https://github.com/mikimatsub/swsd-mcp\n# See source for mcpServers config block"
 }

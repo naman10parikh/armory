@@ -3,5 +3,5 @@
   "description": "Enables AI agents to store, retrieve, and self-improve procedural memories (lessons learned) based on relevance to the current task, pruning unused memories to reduce context load and prevent repetition of past mistakes.",
   "source_repo": "ashleyevz89-hue/recall-memory-mcp",
   "source_url": "https://github.com/ashleyevz89-hue/recall-memory-mcp",
-  "install": "npx -y recall-memory-mcp"
+  "install": "# git clone --depth 1 https://github.com/ashleyevz89-hue/recall-memory-mcp\n# See source for mcpServers config block"
 }

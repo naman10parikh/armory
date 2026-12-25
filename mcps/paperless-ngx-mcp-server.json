@@ -3,5 +3,5 @@
   "description": "Enables managing Paperless-NGX documents, tags, correspondents, and document types via natural language. Supports document searching, downloading, uploading, and bulk editing.",
   "source_repo": "MephistoJB/paperless-mcp",
   "source_url": "https://github.com/MephistoJB/paperless-mcp",
-  "install": "npx -y paperless-mcp"
+  "install": "# git clone --depth 1 https://github.com/MephistoJB/paperless-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables parsing and analysis of React component structures, props, and state management patterns for code review, debugging, and understanding complex React codebases",
   "source_repo": "azer/react-analyzer-mcp",
   "source_url": "https://github.com/azer/react-analyzer-mcp",
-  "install": "npx -y react-analyzer-mcp"
+  "install": "# git clone --depth 1 https://github.com/azer/react-analyzer-mcp\n# See source for mcpServers config block"
 }

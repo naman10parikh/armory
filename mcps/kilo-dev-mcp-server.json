@@ -3,5 +3,5 @@
   "description": "An MCP server for internationalization (i18n) tasks, providing tools to translate, move, list, and remove translation keys in JSON files for the Kilo Code extension.",
   "source_repo": "Kilo-Org/kilo-dev-mcp-server",
   "source_url": "https://github.com/Kilo-Org/kilo-dev-mcp-server",
-  "install": "npx -y kilo-dev-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/Kilo-Org/kilo-dev-mcp-server\n# See source for mcpServers config block"
 }

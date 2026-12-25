@@ -3,5 +3,5 @@
   "description": "A minimal MCP server template for learning NitroStack, providing calculator-focused tools, resources, and prompts with TypeScript and Zod validation.",
   "source_repo": "anshux1/health-care-mcp",
   "source_url": "https://github.com/anshux1/health-care-mcp",
-  "install": "npx -y health-care-mcp"
+  "install": "# git clone --depth 1 https://github.com/anshux1/health-care-mcp\n# See source for mcpServers config block"
 }

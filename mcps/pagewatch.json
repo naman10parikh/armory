@@ -3,5 +3,5 @@
   "description": "Gives an agent a real browser. Turns any url into clean markdown, takes a screenshot of a url, and converts a url or raw html to pdf. It runs javascript, so it works on pages that a plain fetch returns empty. Respects robots.txt and refuses sites that block automation instead of trying to defeat the",
   "source_repo": "toolshedlabs-hash/pagewatch-mcp",
   "source_url": "https://github.com/toolshedlabs-hash/pagewatch-mcp",
-  "install": "npx -y pagewatch-mcp"
+  "install": "# git clone --depth 1 https://github.com/toolshedlabs-hash/pagewatch-mcp\n# See source for mcpServers config block"
 }

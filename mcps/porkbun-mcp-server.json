@@ -3,5 +3,5 @@
   "description": "Enables management of Porkbun domains, DNS records, SSL certificates, URL forwarding, and DNSSEC through MCP-compatible clients.",
   "source_repo": "miraclebakelaser/porkbun-mcp-server",
   "source_url": "https://github.com/miraclebakelaser/porkbun-mcp-server",
-  "install": "npx -y porkbun-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/miraclebakelaser/porkbun-mcp-server\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables SEO analysis via Ahrefs API v3, providing tools for domain rating, backlinks stats, top organic keywords, and top pages with SQLite caching and Lite plan budget tracking.",
   "source_repo": "Raffaele86/ahrefs-mcp",
   "source_url": "https://github.com/Raffaele86/ahrefs-mcp",
-  "install": "npx -y ahrefs-mcp"
+  "install": "# git clone --depth 1 https://github.com/Raffaele86/ahrefs-mcp\n# See source for mcpServers config block"
 }

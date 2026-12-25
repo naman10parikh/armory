@@ -3,5 +3,5 @@
   "description": "Integrates with Microsoft Excel to enable reading and writing of text data in xlsx files for spreadsheet manipulation and analysis tasks.",
   "source_repo": "negokaz/excel-mcp-server",
   "source_url": "https://github.com/negokaz/excel-mcp-server",
-  "install": "npx -y excel-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/negokaz/excel-mcp-server\n# See source for mcpServers config block"
 }

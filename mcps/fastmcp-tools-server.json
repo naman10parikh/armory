@@ -3,5 +3,5 @@
   "description": "FastMCP server providing health check, greeting, and UUID generation tools.",
   "source_repo": "satheeshkondaveni/KS_MCP_Server",
   "source_url": "https://github.com/satheeshkondaveni/KS_MCP_Server",
-  "install": "npx -y KS_MCP_Server"
+  "install": "# git clone --depth 1 https://github.com/satheeshkondaveni/KS_MCP_Server\n# See source for mcpServers config block"
 }

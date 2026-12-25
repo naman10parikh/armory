@@ -3,5 +3,5 @@
   "description": "Enables users to search and analyze academic papers from multiple sources, fetch metadata and full text, and build structured outputs like literature maps and paper comparisons.",
   "source_repo": "LalwaniPalash/trove-mcp",
   "source_url": "https://github.com/LalwaniPalash/trove-mcp",
-  "install": "npx -y trove-mcp"
+  "install": "# git clone --depth 1 https://github.com/LalwaniPalash/trove-mcp\n# See source for mcpServers config block"
 }

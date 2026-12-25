@@ -3,5 +3,5 @@
   "description": "Telegram Bot API integration for AI agent messaging automation.",
   "source_repo": "jjrpf/telegram-bot-mcp",
   "source_url": "https://github.com/jjrpf/telegram-bot-mcp",
-  "install": "npx -y telegram-bot-mcp"
+  "install": "# git clone --depth 1 https://github.com/jjrpf/telegram-bot-mcp\n# See source for mcpServers config block"
 }

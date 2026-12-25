@@ -3,5 +3,5 @@
   "description": "Integrates with macOS native Apple applications including Notes, Messages, Contacts, Mail, Reminders, Calendar, and Maps through AppleScript automation.",
   "source_repo": "griches/apple-mcp",
   "source_url": "https://github.com/griches/apple-mcp",
-  "install": "npx -y apple-mcp"
+  "install": "# git clone --depth 1 https://github.com/griches/apple-mcp\n# See source for mcpServers config block"
 }

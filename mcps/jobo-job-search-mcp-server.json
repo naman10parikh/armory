@@ -3,5 +3,5 @@
   "description": "Enables LLM clients to search Jobo's live job index and fetch detailed job postings, with canonical search and fetch tools for ChatGPT Deep Research compatibility. Supports OAuth 2.1 authentication, structured filters, and self-hosting.",
   "source_repo": "JoboAI/jobo-mcp",
   "source_url": "https://github.com/JoboAI/jobo-mcp",
-  "install": "npx -y jobo-mcp"
+  "install": "# git clone --depth 1 https://github.com/JoboAI/jobo-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Helps migrate projects from AI SDK 4.x to 5.0 by generating a migration checklist and searching the official migration guide for code and data changes.",
   "source_repo": "vercel-labs/ai-sdk-5-migration-mcp-server",
   "source_url": "https://github.com/vercel-labs/ai-sdk-5-migration-mcp-server",
-  "install": "npx -y ai-sdk-5-migration-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/vercel-labs/ai-sdk-5-migration-mcp-server\n# See source for mcpServers config block"
 }

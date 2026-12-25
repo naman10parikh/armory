@@ -3,5 +3,5 @@
   "description": "Integrates with the PRTS wiki to provide detailed Arknights game data including operator stats, abilities, and enemy information through web scraping for players and content creators.",
   "source_repo": "tonybotni/doctah-mcp",
   "source_url": "https://github.com/tonybotni/doctah-mcp",
-  "install": "npx -y doctah-mcp"
+  "install": "# git clone --depth 1 https://github.com/tonybotni/doctah-mcp\n# See source for mcpServers config block"
 }

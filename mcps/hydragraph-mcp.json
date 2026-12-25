@@ -3,5 +3,5 @@
   "description": "Serves graph-native code questions from a TypeScript codebase as an MCP server. It extracts structural graphs via tree-sitter and HydraDB to answer callers, impact, and context queries.",
   "source_repo": "sayan365/hydragraph-mcp",
   "source_url": "https://github.com/sayan365/hydragraph-mcp",
-  "install": "npx -y hydragraph-mcp"
+  "install": "# git clone --depth 1 https://github.com/sayan365/hydragraph-mcp\n# See source for mcpServers config block"
 }

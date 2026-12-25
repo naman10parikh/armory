@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to read portfolio and place orders on BIST and US markets via Midas brokerage.",
   "source_repo": "ahmetdenizyilmaz/midas-mcp",
   "source_url": "https://github.com/ahmetdenizyilmaz/midas-mcp",
-  "install": "npx -y midas-mcp"
+  "install": "# git clone --depth 1 https://github.com/ahmetdenizyilmaz/midas-mcp\n# See source for mcpServers config block"
 }

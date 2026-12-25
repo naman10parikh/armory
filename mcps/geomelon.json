@@ -3,5 +3,5 @@
   "description": "Geographic data API providing cities, countries, regions, and languages with multilingual support.",
   "source_repo": "930m310n/geomelon-mcp",
   "source_url": "https://github.com/930m310n/geomelon-mcp",
-  "install": "npx -y geomelon-mcp"
+  "install": "# git clone --depth 1 https://github.com/930m310n/geomelon-mcp\n# See source for mcpServers config block"
 }

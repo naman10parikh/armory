@@ -3,5 +3,5 @@
   "description": "A read-only MCP server that provides AI coding agents with a queryable contract for design system tokens, components, patterns, and anti-patterns.",
   "source_repo": "aestheticfunction/ds-mcp",
   "source_url": "https://github.com/aestheticfunction/ds-mcp",
-  "install": "npx -y ds-mcp"
+  "install": "# git clone --depth 1 https://github.com/aestheticfunction/ds-mcp\n# See source for mcpServers config block"
 }

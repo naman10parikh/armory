@@ -3,5 +3,5 @@
   "description": "Course syllabus search for Keio University's Shonan Fujisawa Campus with tools for searching, filtering, and retrieving course details.",
   "source_repo": "koyach/sfc-syllabus-mcp",
   "source_url": "https://github.com/koyach/sfc-syllabus-mcp",
-  "install": "npx -y sfc-syllabus-mcp"
+  "install": "# git clone --depth 1 https://github.com/koyach/sfc-syllabus-mcp\n# See source for mcpServers config block"
 }

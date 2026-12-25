@@ -3,5 +3,5 @@
   "description": "Search Google Scholar for academic papers, citations, author profiles, and abstracts.",
   "source_repo": "johnisanerd/google-scholar-mcp",
   "source_url": "https://github.com/johnisanerd/google-scholar-mcp",
-  "install": "npx -y google-scholar-mcp"
+  "install": "# git clone --depth 1 https://github.com/johnisanerd/google-scholar-mcp\n# See source for mcpServers config block"
 }

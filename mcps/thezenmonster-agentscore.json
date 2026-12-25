@@ -3,5 +3,5 @@
   "description": "Scan software packages for security vulnerabilities with AI agent support.",
   "source_repo": "thezenmonster/agentscore-mcp-server",
   "source_url": "https://github.com/thezenmonster/agentscore-mcp-server",
-  "install": "npx -y agentscore-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/thezenmonster/agentscore-mcp-server\n# See source for mcpServers config block"
 }

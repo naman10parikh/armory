@@ -32,7 +32,7 @@ from GitHub with `npx -y -p github:naman10parikh/armory armory <command>`. Every
 | `runs` | The audit trail of install, submit and sandbox-run (`logs/runs.jsonl` in a clone) |
 
 **MCP server** (`armory-mcp`, stdio): `npx -y armory-mcp`. Tools: `search_components`, `get_component`,
-`rank_components`, `search_catalog`, `submit_component`.
+`rank_components`, `submit_component`.
 
 **Skills:** [`armory-skill/`](./armory-skill/SKILL.md) (find and install the right component),
 [`armory-vet-component`](./skills/armory-vet-component/SKILL.md) (check one before installing),

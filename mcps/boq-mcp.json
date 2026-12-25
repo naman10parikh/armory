@@ -3,5 +3,5 @@
   "description": "Enables natural language management of BOQ/Tendix project data, including hierarchy, pricing, and contractor handling via the BOQ REST API.",
   "source_repo": "jehadbaniodeh/boq-mcp",
   "source_url": "https://github.com/jehadbaniodeh/boq-mcp",
-  "install": "npx -y boq-mcp"
+  "install": "# git clone --depth 1 https://github.com/jehadbaniodeh/boq-mcp\n# See source for mcpServers config block"
 }

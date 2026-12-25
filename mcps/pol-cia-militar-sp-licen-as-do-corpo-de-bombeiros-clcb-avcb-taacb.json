@@ -3,5 +3,5 @@
   "description": "MCP server to query São Paulo Military Police Fire Department licenses (CLCB, AVCB, TAACB) from official sources. Enables read-only consultation of license data through natural language in MCP-compatible clients.",
   "source_repo": "mcp-dir/pm_sp_licenca_bombeiros-mcp",
   "source_url": "https://github.com/mcp-dir/pm_sp_licenca_bombeiros-mcp",
-  "install": "npx -y pm_sp_licenca_bombeiros-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/pm_sp_licenca_bombeiros-mcp\n# See source for mcpServers config block"
 }

@@ -3,5 +3,5 @@
   "description": "Enables AI assistants to manage a real estate pipeline by adding, listing, getting, and updating leads through KPI DealFlow.",
   "source_repo": "ssaffhauser-web/kpi-dealflow-mcp",
   "source_url": "https://github.com/ssaffhauser-web/kpi-dealflow-mcp",
-  "install": "npx -y kpi-dealflow-mcp"
+  "install": "# git clone --depth 1 https://github.com/ssaffhauser-web/kpi-dealflow-mcp\n# See source for mcpServers config block"
 }

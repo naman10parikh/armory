@@ -3,5 +3,5 @@
   "description": "Hosted MCP server that gives AI agents real-time access to SEC EDGAR filings search, 10-K/8-K reading, XBRL financial facts, and insider-trade (Form 4) alerts.",
   "source_repo": "guptaprakhariitr/sec-edgar-mcp",
   "source_url": "https://github.com/guptaprakhariitr/sec-edgar-mcp",
-  "install": "npx -y sec-edgar-mcp"
+  "install": "# git clone --depth 1 https://github.com/guptaprakhariitr/sec-edgar-mcp\n# See source for mcpServers config block"
 }

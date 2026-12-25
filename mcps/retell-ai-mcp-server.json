@@ -3,5 +3,5 @@
   "description": "Provides complete programmatic access to the Retell AI platform, enabling autonomous management of voice and text agents, telephony, and monitoring.",
   "source_repo": "sunnysingh100/retell-mcp-server",
   "source_url": "https://github.com/sunnysingh100/retell-mcp-server",
-  "install": "npx -y retell-mcp-server"
+  "install": "# git clone --depth 1 https://github.com/sunnysingh100/retell-mcp-server\n# See source for mcpServers config block"
 }

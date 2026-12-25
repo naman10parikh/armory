@@ -74,6 +74,8 @@ function AskContent() {
       .catch((e) => setTopErr(String(e)));
   }, []);
 
+  // The number of the newest request: an earlier query's late answer never replaces a later one's.
+  const latest = useRef(0);
   const ask = useCallback(
     (query: string) => {
       const trimmed = query.trim();
@@ -85,6 +87,7 @@ function AskContent() {
         setData(null);
         return;
       }
+      const turn = ++latest.current;
       setLoading(true);
       setErr("");
       fetch("/api/ask", {
@@ -93,9 +96,15 @@ function AskContent() {
         body: JSON.stringify({ q: trimmed }),
       })
         .then((r) => r.json())
-        .then((d: AskResponse) => setData(d))
-        .catch((e) => setErr(String(e)))
-        .finally(() => setLoading(false));
+        .then((d: AskResponse) => {
+          if (turn === latest.current) setData(d);
+        })
+        .catch((e) => {
+          if (turn === latest.current) setErr(String(e));
+        })
+        .finally(() => {
+          if (turn === latest.current) setLoading(false);
+        });
     },
     [pathname, router],
   );

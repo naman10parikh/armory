@@ -3,5 +3,5 @@
   "description": "Enables taking screenshots of the entire desktop or specific windows, with automatic clipboard integration and support for Windows, macOS, and Linux.",
   "source_repo": "Kynlos/desktop-window-screenshot-mcp",
   "source_url": "https://github.com/Kynlos/desktop-window-screenshot-mcp",
-  "install": "npx -y desktop-window-screenshot-mcp"
+  "install": "# git clone --depth 1 https://github.com/Kynlos/desktop-window-screenshot-mcp\n# See source for mcpServers config block"
 }

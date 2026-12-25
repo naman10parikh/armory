@@ -3,5 +3,5 @@
   "description": "Provides SQL-queryable access to Taiwan's healthcare open data (NHI and Ministry of Health and Welfare procurement) via MCP tools, enabling natural language queries and data analysis.",
   "source_repo": "trionnemesis/healthcare-opendata-mcp",
   "source_url": "https://github.com/trionnemesis/healthcare-opendata-mcp",
-  "install": "npx -y healthcare-opendata-mcp"
+  "install": "# git clone --depth 1 https://github.com/trionnemesis/healthcare-opendata-mcp\n# See source for mcpServers config block"
 }

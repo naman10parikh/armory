@@ -3,5 +3,5 @@
   "description": "MCP server for consulting IPVA (vehicle tax) information from the official SEFAZ PR source in Brazil, featuring a single read-only tool, pay-per-use credits, and easy installation across various MCP clients.",
   "source_repo": "mcp-dir/sefaz_pr_ipva-mcp",
   "source_url": "https://github.com/mcp-dir/sefaz_pr_ipva-mcp",
-  "install": "npx -y sefaz_pr_ipva-mcp"
+  "install": "# git clone --depth 1 https://github.com/mcp-dir/sefaz_pr_ipva-mcp\n# See source for mcpServers config block"
 }
