@@ -15,7 +15,7 @@ verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
 forks: 25
-pushed_at: "2026-12-18T08:50:13Z"
+pushed_at: "2026-12-25T06:32:21Z"
 ---
 ## What it is
 Use when non-human identities need the same lifecycle a workforce IAM gives people — issue, authorize, audit, revoke.

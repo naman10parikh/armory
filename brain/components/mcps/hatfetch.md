@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T16:08:58Z"
+pushed_at: "2026-12-19T15:14:21Z"
 ---
 ## What it is
 Enables LLM agents to read any website by scraping and crawling into clean Markdown, automatically bypassing bot detection with residential proxies.

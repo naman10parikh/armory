@@ -8,13 +8,13 @@ source_url: https://github.com/dynamics365ninja/d365fo-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 186
+stars: 187
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 73
-pushed_at: "2026-12-17T19:58:50Z"
+pushed_at: "2026-12-22T12:34:44Z"
 ---
 ## What it is
 Enables AI-assisted X++ development for Dynamics 365 Finance and Operations by pre-indexing the entire codebase and providing 54 specialized tools for metadata lookup, code generation, and best practice validation.

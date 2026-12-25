@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-05T05:38:43Z"
+pushed_at: "2026-12-23T06:03:57Z"
 ---
 ## What it is
 Provides tools to query Zoho Apptics analytics data (crashes, devices, etc.) and automate iOS SDK integration into Xcode projects.

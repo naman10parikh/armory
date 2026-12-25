@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-29T17:03:10Z"
+pushed_at: "2026-12-20T14:57:27Z"
 ---
 ## What it is
 Enables querying logs and metrics with plain SQL from any MCP client via pooml's read-only query API.

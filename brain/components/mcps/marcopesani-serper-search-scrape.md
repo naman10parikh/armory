@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 24
-pushed_at: "2026-12-14T22:55:37Z"
+pushed_at: "2026-12-21T20:46:39Z"
 ---
 ## What it is
 MCP server `Serper Search and Scrape`, catalogued on PulseMCP. Integrates with the Serper API to enable web searches and webpage content extraction, supporting research, content aggregation, and data mining tasks.

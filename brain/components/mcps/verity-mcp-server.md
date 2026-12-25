@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T20:52:20Z"
+pushed_at: "2026-12-20T21:20:04Z"
 ---
 ## What it is
 Enables AI agents to invoke six pre-trade integrity check skills: detect coordinated activity, score market subjects, cross-check claims, and flag disinformation patterns.

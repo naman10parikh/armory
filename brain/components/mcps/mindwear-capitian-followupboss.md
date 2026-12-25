@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-12-10T00:16:21Z"
+pushed_at: "2026-12-23T04:39:47Z"
 ---
 ## What it is
 MCP server `Follow Up Boss`, catalogued on PulseMCP. Integrates with Follow Up Boss CRM providing 157 tools covering all official API endpoints for contacts, deals, tasks, communication, and pipeline management.

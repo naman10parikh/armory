@@ -8,13 +8,13 @@ source_url: https://github.com/DeHor-Labs/mcp-fiscal-brasil
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 469
+stars: 475
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 99
-pushed_at: "2026-12-18T11:31:53Z"
+forks: 100
+pushed_at: "2026-12-23T12:58:14Z"
 ---
 ## What it is
 Connects AI agents to Brazilian tax compliance data (CNPJ, CPF, NFe, SPED, eSocial) and provides tools for due diligence, risk scoring, and tax regime comparison.

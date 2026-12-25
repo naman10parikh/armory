@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-07T13:00:30Z"
+pushed_at: "2026-12-21T02:01:55Z"
 ---
 ## What it is
 Provides persistent, local-first AI memory across sessions via MCP tools for storing, searching, and retrieving context from past interactions.

@@ -8,12 +8,12 @@ source_url: https://github.com/drolosoft/go-docs-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-16T07:06:05Z"
+pushed_at: "2026-12-20T04:05:17Z"
 ---
 ## What it is
 MCP server `Go Docs`, catalogued on PulseMCP. Reads and processes PDF, TXT, Markdown, DOCX, CSV, and image files through 12 tools delivered as a single dependency-free Go binary.

@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/clawhub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9596
+stars: 9604
 eval_score: null
-mentions: 1
+mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1496
-pushed_at: "2026-12-18T11:19:56Z"
+forks: 1498
+pushed_at: "2026-12-25T07:34:41Z"
 ---
 ## What it is
 Skill + Plugin Registry for OpenClaw

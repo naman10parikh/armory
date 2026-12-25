@@ -8,7 +8,7 @@ source_url: https://github.com/midea-ai/SemaPLC
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 138
+stars: 140
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10

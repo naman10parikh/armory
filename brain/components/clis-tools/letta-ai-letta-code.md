@@ -8,14 +8,14 @@ source_url: https://github.com/letta-ai/letta-code
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4027
+stars: 4071
 eval_score: null
 mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 502
-pushed_at: "2026-12-18T07:26:17Z"
+forks: 505
+pushed_at: "2026-12-25T01:59:50Z"
 ---
 ## What it is
 Stateful agents that are like people, with memory, identity, and the ability to learn and adapt

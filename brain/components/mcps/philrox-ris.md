@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-17T14:23:21Z"
+pushed_at: "2026-12-24T12:49:08Z"
 ---
 ## What it is
 MCP server `Austrian Legal Information (RIS)`, catalogued on PulseMCP. Searches and retrieves Austrian federal laws, state laws, court decisions, law gazettes, and government bills from the official Rechtsinformationssystem (RIS) Open Government Data API.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-10T10:38:11Z"
+pushed_at: "2026-12-24T03:05:16Z"
 ---
 ## What it is
 Local-first MCP server that connects AI agents to your Polar training, sleep, Nightly Recharge and continuous-sample data.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T03:22:16Z"
+pushed_at: "2026-12-21T01:52:17Z"
 ---
 ## What it is
 Aggregates personal events from multiple sources into a unified timeline and exposes them via MCP for AI assistant retrieval.

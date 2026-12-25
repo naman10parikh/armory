@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-17T10:00:47Z"
+pushed_at: "2026-12-23T21:26:39Z"
 ---
 ## What it is
 MCP server `Crypto APIs Simulate`, catalogued on PulseMCP. Dry-run EVM transaction simulation for testing before on-chain execution via Crypto APIs.

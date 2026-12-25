@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-17T00:06:36Z"
+pushed_at: "2026-12-23T17:39:48Z"
 ---
 ## What it is
 MCP server `Tickadoo`, catalogued on PulseMCP. Discover and book theatre, shows, events, and experiences in 700+ cities worldwide.

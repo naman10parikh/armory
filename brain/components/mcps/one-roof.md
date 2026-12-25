@@ -8,12 +8,12 @@ source_url: https://github.com/vedzilla/one-roof
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 97
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 7
 pushed_at: "2026-08-14T16:34:51Z"
 ---
 ## What it is

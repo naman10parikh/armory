@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-18T12:52:29Z"
+pushed_at: "2026-12-24T12:23:16Z"
 ---
 ## What it is
 MCP server `DataDoe`, catalogued on PulseMCP. Connects to Amazon Seller Central, Vendor Central, and Amazon Ads APIs with managed authentication and rate limiting.

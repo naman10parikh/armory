@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T13:03:49Z"
+pushed_at: "2026-12-22T13:43:13Z"
 ---
 ## What it is
 Real-time GitHub webhook notifications for Claude via Cloudflare Worker + Durable Object, enabling AI to monitor and manage GitHub events.

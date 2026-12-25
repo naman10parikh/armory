@@ -1,0 +1,7 @@
+{
+  "name": "linq-team-claude-code-imessage-channel",
+  "description": "Claude Code iMessage MCP channel. Text with blue bubble, Apple-native iMessage to work on your Claude Code sessions. Open source for developers, purpose-built on top of the Claude docs \"Channels reference\" guide.",
+  "source_repo": "linq-team/claude-code-imessage-channel",
+  "source_url": "https://github.com/linq-team/claude-code-imessage-channel",
+  "install": "# git clone --depth 1 https://github.com/linq-team/claude-code-imessage-channel\n# See source for mcpServers config block"
+}

@@ -8,13 +8,13 @@ source_url: https://github.com/hexingyuofficial/streetlight-reaper-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T09:48:39Z"
+pushed_at: "2026-12-25T06:46:18Z"
 ---
 ## What it is
 Enables MCP-capable agents to control REAPER through safe, typed operations for game audio workflows such as creating variations and rendering WAV files.

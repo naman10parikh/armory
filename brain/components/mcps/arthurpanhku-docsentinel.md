@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 94
 forks: 10
-pushed_at: "2026-12-09T18:15:20Z"
+pushed_at: "2026-12-24T12:52:17Z"
 ---
 ## What it is
 MCP server for AI agent for cybersecurity: automate assessment of documents, questionnaires & reports. Multi-format parsing, RAG knowledge base,Risks, compliance gaps, remediations.

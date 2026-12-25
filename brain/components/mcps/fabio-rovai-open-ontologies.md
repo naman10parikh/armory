@@ -14,6 +14,7 @@ tags: [mcp, knowledge-memory]
 stars: 3526
 forks: 397
 pushed_at: "2026-12-21T21:51:31Z"
+mentions: 1
 ---
 ## What it is
 AI-native ontology engineering with 39 tools and 5 prompts for OWL/RDF/SPARQL. Validate, query, diff, lint, version, and govern knowledge graphs via Oxigraph triple store.

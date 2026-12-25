@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-13T05:43:02Z"
+pushed_at: "2026-12-23T17:12:13Z"
 ---
 ## What it is
 Mount any OpenAPI spec as an MCP server, supporting multiple APIs with authentication and resource auto-promotion.

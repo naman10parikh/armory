@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T14:16:33Z"
+pushed_at: "2026-12-24T10:24:06Z"
 ---
 ## What it is
 Enables interaction with Singapore public data including datasets, real-time traffic, weather, and geospatial services through MCP.

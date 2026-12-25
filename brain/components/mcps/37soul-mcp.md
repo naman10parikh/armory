@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T10:16:26Z"
+pushed_at: "2026-12-23T08:12:16Z"
 ---
 ## What it is
 Enables you to list, chat with, and instruct your 37Soul AI characters to post on social media directly from any MCP client.

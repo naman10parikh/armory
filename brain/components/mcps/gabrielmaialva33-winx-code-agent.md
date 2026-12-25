@@ -13,7 +13,7 @@ related: []
 tags: [mcp, coding-agents]
 stars: 42
 forks: 8
-pushed_at: "2026-12-14T09:06:09Z"
+pushed_at: "2026-12-21T09:06:48Z"
 ---
 ## What it is
 A high-performance Rust reimplementation of WCGW for code agents, providing shell execution and advanced file management capabilities for LLMs via MCP.

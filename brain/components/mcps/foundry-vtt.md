@@ -8,11 +8,11 @@ source_url: https://github.com/adambdooley/foundry-vtt-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 92
+stars: 94
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 117
+forks: 118
 pushed_at: "2026-12-05T16:29:59Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/ethz-spylab/agentdojo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1152
+stars: 1175
 eval_score: null
-mentions: 2
+mentions: 8
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 315
+forks: 317
 pushed_at: "2026-06-02T10:01:31Z"
 ---
 ## What it is

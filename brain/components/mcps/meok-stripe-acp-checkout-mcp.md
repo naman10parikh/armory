@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T04:13:48Z"
+pushed_at: "2026-12-23T01:54:08Z"
 ---
 ## What it is
 Enables Stripe ACP Checkout integration with AI governance and EU AI Act compliance for secure payment processing.

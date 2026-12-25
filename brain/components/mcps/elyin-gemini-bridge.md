@@ -8,11 +8,11 @@ source_url: https://github.com/elyin/gemini-bridge
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 113
+stars: 115
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 15
 pushed_at: "2026-10-04T10:43:17Z"
 ---
 ## What it is

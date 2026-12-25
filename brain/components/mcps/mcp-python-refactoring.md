@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-06T18:46:26Z"
+pushed_at: "2026-12-22T06:59:39Z"
 ---
 ## What it is
 Analyzes Python code and provides guided refactoring suggestions without automatically modifying code.

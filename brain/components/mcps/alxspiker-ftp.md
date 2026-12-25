@@ -12,8 +12,8 @@ stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
-pushed_at: "2026-12-10T01:24:59Z"
+forks: 15
+pushed_at: "2026-12-24T01:24:27Z"
 ---
 ## What it is
 MCP server `FTP Server Manager`, catalogued on PulseMCP. Enables direct FTP and FTPS server management through natural language commands for remote file operations including directory listing, file transfers, and folder creation.

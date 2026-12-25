@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 20
 pushed_at: "2026-10-19T08:37:05Z"
+mentions: 1
 ---
 ## What it is
 Reference implementation of the Operational Ontology pattern: MCP tools are generated from a typed business domain model (objects, links, actions) — one tool per query shape and per action, deliberately no raw SQL tool. Writes pass business-rule preconditions, are audited, and write back to the syst

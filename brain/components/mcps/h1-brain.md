@@ -8,12 +8,12 @@ source_url: https://github.com/PatrikFehrenbach/h1-brain
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 366
+stars: 371
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 50
+forks: 53
 pushed_at: "2026-11-20T23:10:43Z"
 ---
 ## What it is

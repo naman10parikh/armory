@@ -8,14 +8,14 @@ source_url: https://github.com/xlang-ai/OSWorld
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3318
+stars: 3338
 eval_score: null
-mentions: 9
+mentions: 18
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 599
-pushed_at: "2026-12-14T18:13:20Z"
+forks: 614
+pushed_at: "2026-12-22T22:30:18Z"
 ---
 ## What it is
 [NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments

@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [workflow, guide]
-stars: 8515
-forks: 839
+stars: 8522
+forks: 835
 pushed_at: "2026-11-04T13:13:23Z"
 ---
 ## What it is

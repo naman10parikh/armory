@@ -8,12 +8,12 @@ source_url: https://github.com/domdomegg/airtable-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 456
+stars: 455
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 131
-pushed_at: "2026-12-16T23:21:56Z"
+pushed_at: "2026-12-23T16:22:08Z"
 ---
 ## What it is
 MCP server `Airtable`, catalogued on PulseMCP. Provides read and write access to Airtable databases.

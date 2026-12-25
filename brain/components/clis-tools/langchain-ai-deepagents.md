@@ -8,14 +8,14 @@ source_url: https://github.com/langchain-ai/deepagents
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 32093
+stars: 32237
 eval_score: null
 mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 4566
-pushed_at: "2026-12-18T09:08:28Z"
+forks: 4592
+pushed_at: "2026-12-25T07:33:09Z"
 ---
 ## What it is
 The batteries-included agent harness.

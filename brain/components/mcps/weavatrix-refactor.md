@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T00:19:43Z"
+pushed_at: "2026-12-22T15:15:16Z"
 ---
 ## What it is
 Provides read-only code analysis and safe, reversible code refactoring with proven edit plans, previews, and rollback.

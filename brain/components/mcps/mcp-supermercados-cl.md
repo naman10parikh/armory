@@ -8,7 +8,7 @@ source_url: https://github.com/NLACE-COM/mcp-supermercados-cl
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 71
+stars: 72
 eval_score: null
 verified_at: 2026-05-27
 related: []

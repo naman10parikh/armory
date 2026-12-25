@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T07:41:47Z"
+pushed_at: "2026-12-22T16:06:47Z"
 ---
 ## What it is
 Enables AI coding agents to securely access 70+ SQL and NoSQL databases via dockit and sqlkit, using plain language queries. It provides a three-tier permission model and never exposes credentials to the LLM.

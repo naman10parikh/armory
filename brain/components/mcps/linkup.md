@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-13T04:49:25Z"
+pushed_at: "2026-12-22T23:14:46Z"
 ---
 ## What it is
 MCP server `Linkup`, catalogued on PulseMCP. Provides real-time web search and content extraction through Linkup SDK with configurable search depth and JavaScript rendering for retrieving current information, breaking news, and up-to-date data.

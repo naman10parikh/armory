@@ -8,13 +8,13 @@ source_url: https://github.com/Arize-ai/openinference
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 1367
+stars: 1380
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, opentelemetry, tracing]
-forks: 424
-pushed_at: "2026-12-18T07:30:10Z"
+forks: 436
+pushed_at: "2026-12-25T02:39:24Z"
 mentions: 1
 ---
 ## What it is

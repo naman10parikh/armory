@@ -8,12 +8,12 @@ source_url: https://github.com/claude-world/trend-pulse
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 71
+stars: 72
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
+forks: 16
 pushed_at: "2026-12-01T11:06:02Z"
 ---
 ## What it is

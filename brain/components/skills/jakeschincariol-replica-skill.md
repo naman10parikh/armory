@@ -8,13 +8,13 @@ source_url: https://github.com/Jakeschincariol/replica-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12537
+stars: 12922
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, skills]
-forks: 2285
+forks: 2365
 pushed_at: "2026-10-03T12:07:53Z"
 ---
 ## What it is

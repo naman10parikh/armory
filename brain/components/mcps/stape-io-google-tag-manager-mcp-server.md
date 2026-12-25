@@ -13,7 +13,7 @@ related: []
 tags: [mcp, marketing]
 stars: 259
 forks: 68
-pushed_at: "2026-12-17T20:14:19Z"
+pushed_at: "2026-12-23T02:43:53Z"
 ---
 ## What it is
 This server supports remote MCP connections, includes built-in Google OAuth, and provide an interface to the Google Tag Manager API.

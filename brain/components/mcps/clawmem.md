@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 41
-pushed_at: "2026-11-25T08:05:54Z"
+pushed_at: "2026-12-24T21:25:08Z"
 ---
 ## What it is
 On-device memory layer with retrieval-augmented search, hooks, and MCP server for AI agents to persist and recall context across sessions without cloud dependencies.

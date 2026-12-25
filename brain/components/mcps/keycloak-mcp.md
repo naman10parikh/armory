@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T19:04:59Z"
+pushed_at: "2026-12-23T19:05:09Z"
 ---
 ## What it is
 An MCP server for Keycloak Admin REST API, enabling user, group, event, and security management through service account authentication.

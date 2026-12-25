@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-12-18T13:16:48Z"
+pushed_at: "2026-12-25T06:06:09Z"
 ---
 ## What it is
 MCP server `Hubitat Elevation`, catalogued on PulseMCP. Native Hubitat Elevation smart home hub integration that provides device control, automation management, and comprehensive hub administration.

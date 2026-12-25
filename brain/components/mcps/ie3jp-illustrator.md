@@ -8,12 +8,12 @@ source_url: https://github.com/ie3jp/illustrator-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 282
+stars: 292
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 38
-pushed_at: "2026-12-04T07:29:58Z"
+forks: 39
+pushed_at: "2026-12-22T00:44:50Z"
 ---
 ## What it is
 MCP server `Adobe Illustrator (ie3jp)`, catalogued on PulseMCP. Read, manipulate, and export Adobe Illustrator design data on macOS via ExtendScript.

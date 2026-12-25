@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:05Z"
+pushed_at: "2026-12-24T02:35:44Z"
 ---
 ## What it is
 MCP server `Recipe Finder AI`, catalogued on PulseMCP. Python MCP server for recipe search and culinary guidance tools.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T18:12:55Z"
+pushed_at: "2026-12-18T16:59:53Z"
 ---
 ## What it is
 Enables looking up Ethereum address mappings to Twitter/X and Farcaster identities, with tools for checking and retrieving identity data.

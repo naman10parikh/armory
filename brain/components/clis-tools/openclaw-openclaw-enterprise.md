@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/openclaw-enterprise
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 518
+stars: 526
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 149
-pushed_at: "2026-12-18T09:44:39Z"
+forks: 153
+pushed_at: "2026-12-24T23:49:15Z"
 ---
 ## What it is
 The Enterprise-grade Control Plane for modern agentic workloads

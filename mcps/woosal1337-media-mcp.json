@@ -1,0 +1,7 @@
+{
+  "name": "woosal1337-media-mcp",
+  "description": "MCP server for social media — fetch tweets, transcribe videos, extract frames, download Instagram posts. 29 tools across Twitter/X, YouTube, Instagram, and any video URL. Local Whisper transcription.",
+  "source_repo": "woosal1337/media-mcp",
+  "source_url": "https://github.com/woosal1337/media-mcp",
+  "install": "npx -y media-mcp"
+}

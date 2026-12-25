@@ -8,13 +8,13 @@ source_url: https://github.com/awdr74100/figwright
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1769
+stars: 1816
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 112
-pushed_at: "2026-12-17T19:41:05Z"
+forks: 113
+pushed_at: "2026-12-25T00:03:25Z"
 ---
 ## What it is
 Open-source, bidirectional Figma agent for MCP clients — a free alternative to Figma's Dev Mode MCP. Reads designs with high-fidelity grounding and writes back to the canvas: frames, text, auto-layout, styles, variables, and components. 92 tools, no API token, no paid Figma seat.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-18T11:11:28Z"
+pushed_at: "2026-12-25T06:07:31Z"
 ---
 ## What it is
 MCP server `Pronounce`, catalogued on PulseMCP. Developer pronunciation dictionary with 544+ entries for tech jargon (kubectl, nginx, GIF, JSON) providing audio pronunciations sourced from creator interviews and official documentation.

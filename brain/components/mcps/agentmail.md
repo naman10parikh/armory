@@ -14,8 +14,8 @@ related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
 mentions: null
-forks: 20
-pushed_at: "2026-12-18T13:04:57Z"
+forks: 21
+pushed_at: "2026-12-25T03:38:26Z"
 ---
 ## What it is
 MCP server `AgentMail`, catalogued on PulseMCP. Provides dedicated email inboxes for AI agents to send, receive, and query messages

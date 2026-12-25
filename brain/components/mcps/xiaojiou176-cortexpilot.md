@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 32
-pushed_at: "2026-07-15T23:33:35Z"
+pushed_at: "2026-12-24T13:37:38Z"
 ---
 ## What it is
 MCP server `CortexPilot`, catalogued on PulseMCP. Read-only MCP for CortexPilot workflows, queue state, proof, replay, and incident summaries.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-25T09:47:13Z"
+pushed_at: "2026-12-22T12:41:32Z"
 ---
 ## What it is
 MCP server `CloudQuery`, catalogued on PulseMCP. Query cloud asset inventory data across AWS, Azure, GCP, and 70+ sources

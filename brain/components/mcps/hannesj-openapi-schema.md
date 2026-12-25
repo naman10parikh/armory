@@ -8,11 +8,11 @@ source_url: https://github.com/hannesj/mcp-openapi-schema
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 50
+stars: 51
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 15
 pushed_at: "2025-03-13T13:50:01Z"
 ---
 ## What it is

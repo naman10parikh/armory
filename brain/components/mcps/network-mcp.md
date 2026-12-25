@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T21:48:28Z"
+pushed_at: "2026-12-24T20:09:30Z"
 ---
 ## What it is
 Enables supervised web form assistance with ChatGPT, opening pages visibly, discovering opportunities, and requiring user approval before any fill actions.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-16T13:11:10Z"
+pushed_at: "2026-12-23T15:40:11Z"
 ---
 ## What it is
 MCP server `VMware Monitor`, catalogued on PulseMCP. Read-only VMware vCenter and ESXi monitoring with code-level enforced safety.

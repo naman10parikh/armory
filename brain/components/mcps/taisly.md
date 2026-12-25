@@ -8,12 +8,12 @@ source_url: https://github.com/taisly/agent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 214
+stars: 216
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 8
 pushed_at: "2026-12-16T06:18:02Z"
 ---
 ## What it is

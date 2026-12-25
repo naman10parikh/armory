@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, location-services]
-stars: 156
+stars: 157
 forks: 29
-pushed_at: "2026-12-18T03:22:36Z"
+pushed_at: "2026-12-25T03:23:18Z"
 ---
 ## What it is
 AI-powered 3D globe control via MCP. Connect any MCP-compatible AI agent to CesiumJS — camera flight, GeoJSON/3D Tiles layers, markers, spatial analysis, heatmaps, and more through 19 natural language tools.

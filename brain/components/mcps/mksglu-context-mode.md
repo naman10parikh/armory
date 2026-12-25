@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 2916
 pushed_at: "2026-12-24T07:37:58Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Context Mode`, catalogued on PulseMCP. Reduces context consumption by 98% through sandboxed code execution and SQLite-based session continuity with FTS5 search.

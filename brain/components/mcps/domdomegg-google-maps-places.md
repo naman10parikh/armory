@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-16T23:46:10Z"
+pushed_at: "2026-12-23T16:22:08Z"
 ---
 ## What it is
 MCP server `Google Maps Places`, catalogued on PulseMCP. Search for places and retrieve business information and photos via Google Maps Places API

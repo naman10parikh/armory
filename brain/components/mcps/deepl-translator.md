@@ -12,8 +12,8 @@ stars: 125
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
-pushed_at: "2026-12-17T16:04:08Z"
+forks: 21
+pushed_at: "2026-12-24T21:32:23Z"
 ---
 ## What it is
 MCP server `DeepL Translator`, catalogued on PulseMCP. Integrates with DeepL to provide high-quality text translation and rephrasing between numerous languages with formality controls for supported language pairs.

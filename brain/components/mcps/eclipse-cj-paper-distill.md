@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-22T22:50:08Z"
+pushed_at: "2026-12-19T09:20:04Z"
 ---
 ## What it is
 MCP server `Paper Distill`, catalogued on PulseMCP. Automated academic paper discovery and curation across nine research databases with AI-powered filtering, Zotero and Obsidian integration, and multi-platform notifications.

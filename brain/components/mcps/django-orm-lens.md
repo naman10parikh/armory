@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 78
-pushed_at: "2026-12-17T16:26:17Z"
+forks: 79
+pushed_at: "2026-12-21T13:00:13Z"
 ---
 ## What it is
 Static-analysis MCP server for Django models. 5 read-only tools for AI coding agents.

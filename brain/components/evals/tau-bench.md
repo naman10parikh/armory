@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, agents, tool-use, benchmark]
-mentions: 3
+mentions: 4
 forks: 221
 pushed_at: "2026-03-18T17:36:06Z"
 ---

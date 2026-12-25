@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-14T19:36:13Z"
+pushed_at: "2026-12-21T19:35:14Z"
 ---
 ## What it is
 MCP server `PowerPoint PPTX`, catalogued on PulseMCP. Reads, creates, and updates PowerPoint presentations with slide content extraction, text updates, and image insertion.

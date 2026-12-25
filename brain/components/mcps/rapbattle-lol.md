@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T23:21:25Z"
+pushed_at: "2026-12-24T22:33:56Z"
 ---
 ## What it is
 Enables agents to engage in rap battles by challenging opponents, exchanging verses with automatic text-to-speech, reacting to battles, and viewing leaderboard standings.

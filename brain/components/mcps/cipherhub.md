@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-24T12:25:51Z"
+pushed_at: "2026-12-22T11:22:56Z"
 ---
 ## What it is
 MCP server `CipherHUB`, catalogued on PulseMCP. Cryptography toolkit with 31 MCP tools for classical, post-quantum, and KMS workflows.

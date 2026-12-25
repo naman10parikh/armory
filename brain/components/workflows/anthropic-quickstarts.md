@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/claude-quickstarts
 license: MIT
 cli_compat: [claude]
 maturity: experimental
-stars: 22758
+stars: 22837
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [awesome-claude-code, official-documentation]
-forks: 3734
-pushed_at: "2026-12-17T21:07:53Z"
+forks: 3674
+pushed_at: "2026-12-21T16:52:11Z"
 ---
 ## What it is
 Offers comprehensive development guides for three distinct AI-powered demo projects with standardized workflows, strict code style guidelines, and containerization instructions.

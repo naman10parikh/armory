@@ -8,12 +8,12 @@ source_url: https://github.com/mcp-telegram/mcp-telegram
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 85
+stars: 87
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
-pushed_at: "2026-12-17T00:02:25Z"
+forks: 33
+pushed_at: "2026-12-25T07:18:29Z"
 ---
 ## What it is
 MCP server `Telegram`, catalogued on PulseMCP. Full Telegram access via MTProto protocol with messaging, chat management, and media tools.

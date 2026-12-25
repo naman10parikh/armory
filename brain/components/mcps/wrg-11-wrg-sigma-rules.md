@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 2
 forks: 0
-pushed_at: "2026-12-17T20:47:58Z"
+pushed_at: "2026-12-24T10:53:17Z"
 ---
 ## What it is
 Sigma detection rule writing, validation, and conversion (Splunk/Elastic/Kibana/Wazuh) via 3 MCP tools (`draft_rule`, `validate_rule`, `convert_rule`) backed by a 61-rule production corpus across 11 MITRE ATT&CK tactic categories. Standalone server + Claude Code plugin distribution.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, agent-skills]
-stars: 9029
-forks: 802
-pushed_at: "2026-12-17T16:36:14Z"
+stars: 9140
+forks: 812
+pushed_at: "2026-12-23T13:44:49Z"
 ---
 ## What it is
 A very professional collection of over a dozen security-focused skills for code auditing and vulnerability detection. Includes skills for static analysis with CodeQL and Semgrep, variant analysis across codebases, fix verification, and differential code review.

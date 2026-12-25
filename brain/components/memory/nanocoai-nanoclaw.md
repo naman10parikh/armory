@@ -8,14 +8,14 @@ source_url: https://github.com/nanocoai/nanoclaw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31309
+stars: 31350
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, memory]
-forks: 12551
-pushed_at: "2026-12-18T13:26:55Z"
+forks: 12532
+pushed_at: "2026-12-24T18:23:26Z"
 ---
 ## What it is
 A lightweight alternative to OpenClaw that runs in containers for security. Connects to WhatsApp, Telegram, Slack, Discord, Gmail and other messaging apps,, has memory, scheduled jobs, and runs directly on Anthropic's Agents SDK

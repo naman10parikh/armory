@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T16:36:28Z"
+pushed_at: "2026-12-24T04:01:11Z"
 ---
 ## What it is
 Enables AI agents to create and edit Whimsical diagrams and documents, including flowcharts, mind maps, sequence diagrams, and wireframes, and to search and read workspace content.

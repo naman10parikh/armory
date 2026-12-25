@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-04T19:36:10Z"
+pushed_at: "2026-12-25T06:01:27Z"
 ---
 ## What it is
 An MCP server for searching the ERIC education research database, enabling keyword search, record retrieval, thesaurus lookup, author search, and citation export.

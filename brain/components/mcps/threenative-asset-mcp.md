@@ -8,13 +8,13 @@ source_url: https://github.com/jonit-dev/threenative-asset-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-05T04:32:12Z"
+pushed_at: "2026-12-24T20:36:18Z"
 ---
 ## What it is
 An MCP server for discovering and downloading 3D assets, textures, HDRIs, animations, and game audio from multiple sources like Fab, Poly Haven, ambientCG, and others, with structured search, metadata, and guarded direct downloads.

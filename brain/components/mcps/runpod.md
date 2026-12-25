@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 23
 pushed_at: "2026-10-30T18:04:42Z"
+mentions: 1
 ---
 ## What it is
 MCP server `RunPod`, catalogued on PulseMCP. Enables programmatic control of RunPod cloud GPU resources and serverless deployments through a TypeScript interface to the RunPod REST API.

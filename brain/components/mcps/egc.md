@@ -8,13 +8,13 @@ source_url: https://github.com/Fmarzochi/EGC
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 75
+stars: 77
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 52
-pushed_at: "2026-12-16T16:05:39Z"
+pushed_at: "2026-12-24T23:19:11Z"
 ---
 ## What it is
 Local MCP runtime that gives persistent cross-session memory to 12 AI coding agents (Claude Code, Cursor, Codex, Gemini CLI, Windsurf, Amp, and more). SQLite-backed state survives context resets. Install: npm install -g @egchq/egc

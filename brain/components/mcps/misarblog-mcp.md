@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-17T11:55:53Z"
+forks: 1
+pushed_at: "2026-12-23T21:48:04Z"
 ---
 ## What it is
 Enables AI assistants to publish and manage blog posts on Misar.Blog, including drafts, series, AI content generation, and analytics.

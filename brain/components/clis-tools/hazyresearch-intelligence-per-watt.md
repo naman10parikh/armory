@@ -1,0 +1,30 @@
+---
+name: hazyresearch-intelligence-per-watt
+type: clis-tools
+description: >
+  Benchmarking Intelligence Efficiency of LM Inference
+source_repo: HazyResearch/intelligence-per-watt
+source_url: https://github.com/HazyResearch/intelligence-per-watt
+license: unknown
+cli_compat: [claude, codex, cursor, gemini, opencode]
+maturity: experimental
+stars: 124
+eval_score: null
+mentions: 1
+verified_at: 2026-12-25
+related: []
+tags: [sentinel-feed, clis-tools]
+forks: 19
+pushed_at: "2026-12-01T00:41:45Z"
+---
+## What it is
+Benchmarking Intelligence Efficiency of LM Inference
+
+## When to use it
+See the source: https://github.com/HazyResearch/intelligence-per-watt
+
+## How to install / invoke
+See the source README: https://github.com/HazyResearch/intelligence-per-watt
+
+## Notes
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

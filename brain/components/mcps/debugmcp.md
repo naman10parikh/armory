@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 66
-pushed_at: "2026-12-09T02:05:07Z"
+pushed_at: "2026-12-23T04:10:33Z"
 ---
 ## What it is
 Enables AI agents to debug code inside VS Code by setting breakpoints, stepping through execution, inspecting variables, and evaluating expressions across multiple languages.

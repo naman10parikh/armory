@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T22:42:19Z"
+pushed_at: "2026-12-23T00:37:40Z"
 ---
 ## What it is
 Provides a read-only MCP server for searching and retrieving cryptographically verified AI agents from the AbsoluteJS public agent registry.

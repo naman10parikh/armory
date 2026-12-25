@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [evals, hallucination, observability, sdk]
 forks: 12
-pushed_at: "2026-12-18T01:54:15Z"
+pushed_at: "2026-12-23T13:38:56Z"
 ---
 ## What it is
 Galileo evaluation and observability SDK for detecting hallucinations, data errors, and model weaknesses in LLM pipelines.

@@ -1,6 +1,6 @@
-# clis-tools/: 556 components (catalog view)
+# clis-tools/: 734 components (catalog view)
 
-**Last updated:** 2026-12-24T14:46:28.526Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-25T07:38:38.769Z (UTC), when `catalog.json` was last generated.
 
 Each `<slug>.md` is a slim install card generated from `brain/components/clis-tools/`.
 

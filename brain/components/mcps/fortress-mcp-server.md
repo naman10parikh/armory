@@ -8,12 +8,12 @@ source_url: https://github.com/tiliondev/fortress
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 840
+stars: 842
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 59
+forks: 61
 pushed_at: "2026-11-03T15:34:23Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T22:34:38Z"
+pushed_at: "2026-12-24T22:34:27Z"
 ---
 ## What it is
 Enables AI assistants to interact with the ReliaQuest GreyMatter platform via 146 tools across 22 domains for incident response, playbooks, cases, and more, including a generic graphql_query escape hatch.

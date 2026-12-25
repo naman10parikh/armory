@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-12-14T08:13:36Z"
+pushed_at: "2026-12-25T03:03:54Z"
 ---
 ## What it is
 MCP server `Music Studio`, catalogued on PulseMCP. Creative music composition tool with multi-instrument playback, style presets, visual sheet music, and ABC notation support.

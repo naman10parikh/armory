@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 2
 pushed_at: "2026-07-16T21:21:03Z"
+mentions: 1
 ---
 ## What it is
 Forwards Instagram reels to Claude with timestamped transcripts and video frames, enabling Claude to watch, research, and build based on shared content.

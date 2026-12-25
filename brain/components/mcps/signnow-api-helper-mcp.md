@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-16T15:35:06Z"
+pushed_at: "2026-12-22T16:12:00Z"
 ---
 ## What it is
 Enables developers to interact with SignNow API for document signing workflows, providing documentation access, code examples, and authentication help.

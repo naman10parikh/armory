@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, workflows-knowledge-guides]
-stars: 2184
-forks: 180
-pushed_at: "2026-12-18T13:37:54Z"
+stars: 2191
+forks: 181
+pushed_at: "2026-12-24T04:21:01Z"
 ---
 ## What it is
 A development environment for Claude Code with a spec-driven workflow, TDD enforcement, cross-session memory, semantic search, quality hooks and modular rules. Large, with wide coverage.

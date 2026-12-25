@@ -8,12 +8,12 @@ source_url: https://github.com/shlokkhemani/rabbithole
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 338
+stars: 341
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 48
+forks: 47
 pushed_at: "2026-10-27T06:14:28Z"
 ---
 ## What it is

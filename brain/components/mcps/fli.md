@@ -8,12 +8,12 @@ source_url: https://github.com/punitarani/fli
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3580
+stars: 3702
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 442
+forks: 457
 pushed_at: "2026-11-25T22:59:19Z"
 ---
 ## What it is

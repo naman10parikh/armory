@@ -8,11 +8,11 @@ source_url: https://github.com/alleybo55/gocode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 49
+stars: 50
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 26
 pushed_at: "2026-12-15T14:30:00Z"
 ---
 ## What it is

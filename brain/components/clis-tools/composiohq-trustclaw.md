@@ -8,13 +8,13 @@ source_url: https://github.com/ComposioHQ/trustclaw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 928
+stars: 931
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 208
+forks: 209
 pushed_at: "2026-11-17T05:15:01Z"
 ---
 ## What it is

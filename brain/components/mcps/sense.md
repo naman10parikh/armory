@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-17T18:12:10Z"
+pushed_at: "2026-12-24T19:22:52Z"
 ---
 ## What it is
 MCP server `Sense`, catalogued on PulseMCP. Codebase intelligence for AI coding agents: symbol graph, blast-radius analysis, and semantic search across large repositories.

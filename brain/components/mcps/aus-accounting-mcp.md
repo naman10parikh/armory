@@ -8,13 +8,13 @@ source_url: https://github.com/ryanduguid/JohnKenley
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-18T13:16:15Z"
+pushed_at: "2026-12-25T06:43:11Z"
 ---
 ## What it is
 Enables Australian computational accounting, including ATO small business benchmarks, Payday Super 2026 compliance, and Division 7A loan repayment calculations.

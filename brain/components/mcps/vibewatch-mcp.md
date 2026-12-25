@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T05:08:00Z"
+pushed_at: "2026-12-24T04:41:49Z"
 ---
 ## What it is
 MCP server that connects to Vibewatch community-sentiment data, providing read-only tools for sentiment overview, message search, daily insights, weekly reports, market context, and organization details.

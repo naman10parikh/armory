@@ -8,14 +8,14 @@ source_url: https://github.com/vitest-dev/vitest
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17630
+stars: 17682
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2343
-pushed_at: "2026-12-18T12:05:41Z"
+forks: 2302
+pushed_at: "2026-12-24T10:01:41Z"
 ---
 ## What it is
 Next generation testing framework powered by Vite.

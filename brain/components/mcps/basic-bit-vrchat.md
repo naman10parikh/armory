@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-17T19:06:25Z"
+pushed_at: "2026-12-21T09:16:58Z"
 ---
 ## What it is
 MCP server `VRChat`, catalogued on PulseMCP. VRChat friends, worlds, groups, events, notifications, and VRCX history via the VRChat API.

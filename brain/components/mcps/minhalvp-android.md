@@ -8,11 +8,11 @@ source_url: https://github.com/minhalvp/android-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 822
+stars: 825
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 93
+forks: 91
 pushed_at: "2026-12-04T11:06:23Z"
 ---
 ## What it is

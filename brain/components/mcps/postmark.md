@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-11-10T18:41:23Z"
+pushed_at: "2026-12-21T17:41:16Z"
 ---
 ## What it is
 MCP server `Postmark`, catalogued on PulseMCP. Integrates with Postmark's email delivery service to send transactional emails with template support, track delivery status, and manage bounces for reliable email operations.

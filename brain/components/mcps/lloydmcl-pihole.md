@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-13T13:19:16Z"
+pushed_at: "2026-12-21T00:11:44Z"
 ---
 ## What it is
 MCP server `Pi-hole`, catalogued on PulseMCP. Production-grade MCP server for comprehensive Pi-hole v6 DNS filtering management with 55 tools.

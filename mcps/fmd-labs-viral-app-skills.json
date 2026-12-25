@@ -1,0 +1,7 @@
+{
+  "name": "fmd-labs-viral-app-skills",
+  "description": "viral.app MCP: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "fmd-labs/viral-app-skills",
+  "source_url": "https://github.com/fmd-labs/viral-app-skills",
+  "install": "# git clone --depth 1 https://github.com/fmd-labs/viral-app-skills\n# See source for mcpServers config block"
+}

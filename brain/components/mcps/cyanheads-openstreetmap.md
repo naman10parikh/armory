@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-23T23:59:54Z"
+pushed_at: "2026-12-24T03:13:49Z"
 ---
 ## What it is
 MCP server `OpenStreetMap`, catalogued on PulseMCP. Geocode addresses, reverse geocode coordinates, and run Overpass spatial queries on OpenStreetMap data.

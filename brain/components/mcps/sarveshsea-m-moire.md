@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 51
 forks: 6
-pushed_at: "2026-12-02T02:21:21Z"
+pushed_at: "2026-12-23T20:31:04Z"
 ---
 ## What it is
 Design system MCP server. 20 tools: extract design tokens from any URL, pull from Figma (REST or WebSocket) and Penpot, generate React + shadcn/ui components from specs, run WCAG audits, sync tokens bidirectionally.

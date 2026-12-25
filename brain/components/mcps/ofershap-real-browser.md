@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-12-14T13:05:41Z"
+pushed_at: "2026-12-22T06:55:43Z"
 ---
 ## What it is
 MCP server `Real Browser`, catalogued on PulseMCP. Connects to the user's actual Chrome browser via extension for real-session automation, inspection, and verification.

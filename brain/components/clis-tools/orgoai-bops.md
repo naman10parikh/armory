@@ -8,13 +8,13 @@ source_url: https://github.com/OrgoAI/bops
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 643
+stars: 649
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 285
+forks: 287
 pushed_at: "2026-12-16T01:46:15Z"
 ---
 ## What it is

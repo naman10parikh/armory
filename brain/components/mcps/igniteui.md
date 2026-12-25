@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-12-17T15:44:33Z"
+pushed_at: "2026-12-23T06:44:20Z"
 ---
 ## What it is
 MCP server `Ignite UI`, catalogued on PulseMCP. Official MCP server for Ignite UI providing documentation access, GitHub API integration, and CLI component scaffolding.

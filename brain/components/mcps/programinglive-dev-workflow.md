@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-18T07:36:42Z"
+pushed_at: "2026-12-22T15:22:55Z"
 ---
 ## What it is
 MCP server `Dev Workflow`, catalogued on PulseMCP. Enforces development workflow discipline through structured stages

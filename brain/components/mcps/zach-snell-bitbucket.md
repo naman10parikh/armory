@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-24T14:16:00Z"
+pushed_at: "2026-12-24T02:24:36Z"
 ---
 ## What it is
 MCP server `Bitbucket`, catalogued on PulseMCP. Go-based Bitbucket Cloud integration with dual CLI and server modes for managing repositories, pull requests, pipelines, and source code.

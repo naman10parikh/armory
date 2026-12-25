@@ -8,13 +8,13 @@ source_url: https://github.com/leancoderkavy/premiere-pro-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 672
+stars: 701
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 108
-pushed_at: "2026-12-18T11:15:13Z"
+forks: 113
+pushed_at: "2026-12-25T00:07:09Z"
 ---
 ## What it is
 Enables AI assistants to fully control Adobe Premiere Pro through 269 tools across 28 modules for video editing tasks like importing media, editing timelines, applying effects, and exporting.

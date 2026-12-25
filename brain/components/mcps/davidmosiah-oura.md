@@ -8,12 +8,12 @@ source_url: https://github.com/davidmosiah/ouramcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-10T11:06:58Z"
+pushed_at: "2026-12-24T03:01:40Z"
 ---
 ## What it is
 MCP server `Oura`, catalogued on PulseMCP. Privacy-first Oura Ring integration for sleep, activity, and heart rate data analysis.

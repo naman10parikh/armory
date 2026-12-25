@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-16T05:27:17Z"
+pushed_at: "2026-12-22T02:41:48Z"
 ---
 ## What it is
 MCP server `Sentiment Analysis AI`, catalogued on PulseMCP. Python MCP server for sentiment analysis and text emotion detection.

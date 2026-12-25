@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 16
-pushed_at: "2026-12-11T13:37:52Z"
+pushed_at: "2026-12-23T13:58:55Z"
 ---
 ## What it is
 MCP server `Zulip Chat`, catalogued on PulseMCP. Connect AI to Zulip with 60+ tools for messaging, streams, events, and analytics.

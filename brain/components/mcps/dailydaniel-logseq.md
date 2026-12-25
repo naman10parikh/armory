@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-12-17T22:19:23Z"
+pushed_at: "2026-12-23T07:27:48Z"
 ---
 ## What it is
 MCP server `LogSeq`, catalogued on PulseMCP. Integrates with LogSeq API to enable automated note-taking, knowledge graph analysis, and workflow automation for developers and knowledge workers.

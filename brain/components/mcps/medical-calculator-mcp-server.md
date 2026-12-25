@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T03:46:28Z"
+pushed_at: "2026-12-24T04:33:45Z"
 ---
 ## What it is
 Provides validated clinical scoring tools for AI agents via MCP, with evidence-based calculators and smart tool discovery.

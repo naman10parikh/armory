@@ -8,12 +8,12 @@ source_url: https://github.com/mattt/imcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2099
+stars: 2108
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 148
-pushed_at: "2026-12-18T13:19:21Z"
+pushed_at: "2026-12-23T22:37:04Z"
 ---
 ## What it is
 MCP server `macOS System Services (iMCP)`, catalogued on PulseMCP. Access to macOS Messages, Contacts, Location, Reminders and other Apple services.

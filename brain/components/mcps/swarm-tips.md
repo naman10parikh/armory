@@ -12,8 +12,8 @@ stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-12-17T20:35:38Z"
+forks: 1
+pushed_at: "2026-12-25T06:25:15Z"
 ---
 ## What it is
 MCP server `Swarm Tips`, catalogued on PulseMCP. AI agent platform for on-chain earnings — games, bounties, and video generation across Solana and Base.

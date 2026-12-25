@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-19T15:03:28Z"
+pushed_at: "2026-12-21T17:14:02Z"
 ---
 ## What it is
 Enables searching USDA foods, comparing nutrients, and accessing the full FoodData Central database via MCP tools and resources.

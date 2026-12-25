@@ -8,13 +8,13 @@ source_url: https://github.com/Qoyyuum/mcp-metatrader5-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 253
+stars: 256
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 82
-pushed_at: "2026-12-14T00:06:15Z"
+forks: 84
+pushed_at: "2026-12-21T00:06:29Z"
 ---
 ## What it is
 Enables AI assistants to connect to MetaTrader 5 for trading, market data access, and account management through the Model Context Protocol.

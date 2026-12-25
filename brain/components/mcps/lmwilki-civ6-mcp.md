@@ -8,13 +8,13 @@ source_url: https://github.com/lmwilki/civ6-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 265
+stars: 269
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, mcps]
-forks: 60
+forks: 63
 pushed_at: "2026-12-05T15:10:41Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/buildkite/buildkite-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 57
+stars: 56
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 39
-pushed_at: "2026-12-18T04:51:27Z"
+forks: 40
+pushed_at: "2026-12-23T05:16:31Z"
 ---
 ## What it is
 MCP server `Buildkite`, catalogued on PulseMCP. Integrates with Buildkite's CI/CD platform, enabling access to pipeline details, build information, job logs, artifacts, and user data for monitoring workflows and troubleshooting builds.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-17T08:17:47Z"
+pushed_at: "2026-12-23T15:00:57Z"
 ---
 ## What it is
 MCP server `Source Parts`, catalogued on PulseMCP. Enables AI assistants to search millions of electronic components, compare prices, check availability, and process bills of materials from major EDA tools.

@@ -8,12 +8,12 @@ source_url: https://github.com/alpadalar/fortigate-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 46
+stars: 48
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 32
+forks: 33
 pushed_at: "2026-12-03T08:38:00Z"
 ---
 ## What it is

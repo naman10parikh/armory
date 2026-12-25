@@ -14,7 +14,7 @@ mentions: 5
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 53
+forks: 52
 pushed_at: "2026-06-17T08:45:02Z"
 ---
 ## What it is

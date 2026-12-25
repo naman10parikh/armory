@@ -12,8 +12,8 @@ stars: 81
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 34
-pushed_at: "2026-12-17T04:06:01Z"
+forks: 36
+pushed_at: "2026-12-24T04:05:35Z"
 ---
 ## What it is
 MCP server `DNS AID`, catalogued on PulseMCP. Discover and publish AI agents via DNS using SVCB records per RFC 9460.

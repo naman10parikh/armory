@@ -8,12 +8,12 @@ source_url: https://github.com/shuotao/revit_mcp_study
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 117
+stars: 123
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 148
-pushed_at: "2026-12-16T07:57:44Z"
+forks: 153
+pushed_at: "2026-12-22T08:55:55Z"
 ---
 ## What it is
 MCP server `Revit`, catalogued on PulseMCP. Educational implementation bridging Autodesk Revit with AI assistants through dual-component architecture for model control and building information extraction.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T08:53:26Z"
+pushed_at: "2026-12-22T17:35:33Z"
 ---
 ## What it is
 Enables AI to search, read, save, and manage reminders in your personal MarkIt library.

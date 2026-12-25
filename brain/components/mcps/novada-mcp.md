@@ -8,13 +8,13 @@ source_url: https://github.com/NovadaLabs/novada-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-18T13:18:31Z"
+pushed_at: "2026-12-25T06:55:18Z"
 ---
 ## What it is
 One MCP server. All web data. Search, scrape, crawl, proxy, and AI research — in a single npx command.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-17T23:38:45Z"
+pushed_at: "2026-12-19T16:24:17Z"
 ---
 ## What it is
 MCP server for the Beds24 API, providing semantic search over documentation and schema validation for API payloads.
