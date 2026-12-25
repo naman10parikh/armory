@@ -8,13 +8,13 @@ source_url: https://github.com/vitemcp/server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 29
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-20T16:59:34Z"
+forks: 4
+pushed_at: "2026-12-24T23:12:52Z"
 ---
 ## What it is
 A TypeScript framework for building stateless MCP servers, simplifying tool, resource, and prompt definitions with built-in auth, streaming, and edge deployment support.

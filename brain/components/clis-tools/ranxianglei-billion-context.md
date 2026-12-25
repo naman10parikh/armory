@@ -8,14 +8,14 @@ source_url: https://github.com/ranxianglei/billion-context
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9719
+stars: 9736
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 779
-pushed_at: "2026-12-25T07:26:55Z"
+forks: 780
+pushed_at: "2026-12-25T19:43:27Z"
 ---
 ## What it is
 A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .

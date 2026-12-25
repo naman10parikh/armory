@@ -1,0 +1,7 @@
+{
+  "name": "samyama-ai-jansetu-graph-bharatgen-2026",
+  "description": "JanSetu-Graph (जनसेतु): Zero-LLM Graph-Routed MCP & 5,640-Record Multilingual Civic/Legal Knowledge Graph in Pure-Rust Samyama Graph (arXiv:2612.29724)",
+  "source_repo": "samyama-ai/jansetu-graph-bharatgen-2026",
+  "source_url": "https://github.com/samyama-ai/jansetu-graph-bharatgen-2026",
+  "install": "# git clone --depth 1 https://github.com/samyama-ai/jansetu-graph-bharatgen-2026\n# See source for mcpServers config block"
+}

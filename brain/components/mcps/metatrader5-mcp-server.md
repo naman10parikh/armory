@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2025-06-23T13:23:37Z"
+pushed_at: "2026-10-22T20:02:47Z"
 ---
 ## What it is
 Enables AI applications to interact with MetaTrader 5 terminals via WebSocket MCP protocol for trading operations and account management.

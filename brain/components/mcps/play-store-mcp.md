@@ -8,13 +8,13 @@ source_url: https://github.com/lusky3/play-store-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
-pushed_at: "2026-10-21T12:04:04Z"
+forks: 18
+pushed_at: "2026-12-23T20:16:26Z"
 ---
 ## What it is
 An MCP server that connects to the Google Play Developer API to deploy apps, manage releases, respond to reviews, and monitor app health through an AI assistant.

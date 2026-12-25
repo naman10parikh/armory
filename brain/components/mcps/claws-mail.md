@@ -8,13 +8,13 @@ source_url: https://github.com/it-atelier-gn/claws-mail-mcp-plugin
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-04T21:13:34Z"
+pushed_at: "2026-12-07T21:44:34Z"
 ---
 ## What it is
 Enables AI tools to read, search, compose, reply, forward, and manage Claws Mail folders and messages through the user's already-configured email accounts via a local MCP server.

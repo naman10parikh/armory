@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-17T23:12:56Z"
+forks: 1
+pushed_at: "2026-12-20T02:31:01Z"
 ---
 ## What it is
 Search fossil occurrences, resolve taxon fossil ranges, plot diversity through deep time, and look up the geologic time scale via MCP.

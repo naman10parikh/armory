@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-09-30T16:36:06Z"
+forks: 4
+pushed_at: "2026-12-23T14:45:03Z"
 ---
 ## What it is
 MCP Server for the Mattermost API, enabling Claude and other MCP clients to interact with Mattermost workspaces.

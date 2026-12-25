@@ -8,12 +8,12 @@ source_url: https://github.com/freema/openclaw-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 188
+stars: 186
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
-pushed_at: "2026-09-19T11:39:28Z"
+forks: 28
+pushed_at: "2026-12-23T04:58:42Z"
 ---
 ## What it is
 MCP server `OpenClaw`, catalogued on PulseMCP. Provides tools for interacting with the OpenClaw open-source game engine.

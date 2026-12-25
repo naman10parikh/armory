@@ -8,11 +8,11 @@ source_url: https://github.com/jagan-shanmugam/open-streetmap-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 230
+stars: 238
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
+forks: 55
 pushed_at: "2025-07-12T21:55:20Z"
 ---
 ## What it is

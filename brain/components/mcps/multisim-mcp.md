@@ -8,13 +8,13 @@ source_url: https://github.com/yxy050208/multisim-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 80
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-08T22:01:35Z"
+forks: 8
+pushed_at: "2026-12-16T14:48:02Z"
 ---
 ## What it is
 Enables AI agents to automatically generate Multisim circuits, run simulations, extract experimental data, and export circuit diagrams, CSV, waveforms, and lab reports.

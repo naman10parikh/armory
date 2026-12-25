@@ -8,12 +8,12 @@ source_url: https://github.com/kryptobaseddev/cleo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 159
+stars: 161
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-10-19T20:01:00Z"
+forks: 28
+pushed_at: "2026-12-25T20:40:41Z"
 ---
 ## What it is
 MCP server `Cleo`, catalogued on PulseMCP. Task management protocol for solo developers and AI coding agents with CQRS pattern.

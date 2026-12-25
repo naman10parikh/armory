@@ -8,13 +8,13 @@ source_url: https://github.com/7tg/django-admin-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 36
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-20T10:32:35Z"
+forks: 8
+pushed_at: "2026-12-25T17:53:56Z"
 ---
 ## What it is
 Expose Django admin models to MCP clients for CRUD, admin actions, model introspection, and more via HTTP with token authentication.

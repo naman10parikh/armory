@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 20
-pushed_at: "2026-02-28T03:48:49Z"
+pushed_at: "2026-12-12T02:12:10Z"
 ---
 ## What it is
 Summarizes GitHub discussions, issues, and pull requests by storing data locally for fast, token-efficient responses.

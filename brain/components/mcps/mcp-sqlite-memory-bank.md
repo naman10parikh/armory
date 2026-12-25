@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-10-11T11:33:33Z"
+pushed_at: "2026-11-28T22:41:29Z"
 ---
 ## What it is
 Dynamic SQLite memory bank with semantic search, table management, and knowledge graphs for LLM agents.

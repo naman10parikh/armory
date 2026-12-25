@@ -8,12 +8,12 @@ source_url: https://github.com/kky42/codex-as-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 176
+stars: 175
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 23
+forks: 22
 pushed_at: "2026-06-29T11:24:21Z"
 ---
 ## What it is

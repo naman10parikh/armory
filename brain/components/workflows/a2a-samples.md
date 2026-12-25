@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, tutorials-learning-resources]
-forks: 71
+forks: 70
 pushed_at: "2025-11-17T12:10:49Z"
 ---
 ## What it is

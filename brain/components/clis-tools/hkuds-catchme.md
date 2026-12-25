@@ -8,13 +8,13 @@ source_url: https://github.com/HKUDS/CatchMe
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 517
+stars: 532
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 81
+forks: 82
 pushed_at: "2026-09-26T18:15:43Z"
 ---
 ## What it is

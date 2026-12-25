@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-03-06T21:06:22Z"
+pushed_at: "2026-11-20T09:12:42Z"
 ---
 ## What it is
 Enables performing web searches and fetching web page content via Ollama's hosted APIs, providing search results and raw page data.

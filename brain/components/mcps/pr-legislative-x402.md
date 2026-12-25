@@ -8,13 +8,13 @@ source_url: https://github.com/kushaim/pr-legislative-x402
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-17T19:09:00Z"
+pushed_at: "2026-11-04T12:06:39Z"
 ---
 ## What it is
 MCP server that enables AI agents to search and read Puerto Rico legislative measures with pay-per-call in USDC on Base, using the x402 agent-payment standard.

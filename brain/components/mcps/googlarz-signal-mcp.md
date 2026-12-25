@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, communication]
-stars: 10
-forks: 8
-pushed_at: "2026-10-18T18:48:38Z"
+stars: 25
+forks: 10
+pushed_at: "2026-12-18T18:22:41Z"
 ---
 ## What it is
 Full Signal messenger MCP server and CLI. Send/receive messages, manage groups and contacts, search history, handle attachments and reactions. Runs locally via signal-cli — no third-party servers.

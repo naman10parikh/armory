@@ -8,12 +8,12 @@ source_url: https://github.com/himalayas-app/himalayas-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-10-21T08:04:26Z"
+pushed_at: "2026-12-04T10:24:15Z"
 ---
 ## What it is
 MCP server `Himalayas Remote Jobs`, catalogued on PulseMCP. Access tens of thousands of remote job listings and company information.

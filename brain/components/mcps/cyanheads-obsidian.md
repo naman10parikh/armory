@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/obsidian-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 699
+stars: 734
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 107
-pushed_at: "2026-10-06T05:59:34Z"
+forks: 110
+pushed_at: "2026-12-15T07:36:15Z"
 ---
 ## What it is
 MCP server `Obsidian Vault`, catalogued on PulseMCP. Enables interaction with Obsidian vaults for file operations, content search, and metadata management, facilitating note-taking and knowledge base organization.

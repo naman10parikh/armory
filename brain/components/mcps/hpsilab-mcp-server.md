@@ -8,13 +8,13 @@ source_url: https://github.com/haiyunsky/hpsilab-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-13T05:02:27Z"
+pushed_at: "2026-11-22T06:10:52Z"
 ---
 ## What it is
 Institutional-grade quantitative stock analysis and research signals for AI agents via the Model Context Protocol (MCP).

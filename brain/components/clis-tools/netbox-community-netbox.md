@@ -8,13 +8,13 @@ source_url: https://github.com/netbox-community/netbox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 22199
+stars: 22210
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3221
+forks: 3222
 pushed_at: "2026-12-24T15:33:05Z"
 ---
 ## What it is

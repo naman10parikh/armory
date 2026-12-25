@@ -8,13 +8,13 @@ source_url: https://github.com/JacobJandon/Sicry
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-07-01T23:07:55Z"
+forks: 2
+pushed_at: "2026-11-12T21:31:02Z"
 ---
 ## What it is
 Enables AI agents to access Tor hidden services and the dark web through tools for search, fetch, and analysis over Tor.

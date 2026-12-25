@@ -8,13 +8,13 @@ source_url: https://github.com/potsawee/selfcheckgpt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 635
+stars: 633
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 71
+forks: 73
 pushed_at: "2024-06-26T16:17:02Z"
 ---
 ## What it is

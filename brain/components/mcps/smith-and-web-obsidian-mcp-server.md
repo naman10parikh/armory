@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 19
+stars: 20
 forks: 3
-pushed_at: "2026-10-19T19:08:52Z"
+pushed_at: "2026-12-18T20:02:41Z"
 ---
 ## What it is
 SSE-enabled MCP server for remote Obsidian vault management with 29 tools for notes, directories, frontmatter, tags, search, and link operations. Docker-ready with health monitoring.

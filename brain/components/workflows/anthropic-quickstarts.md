@@ -15,6 +15,7 @@ related: []
 tags: [awesome-claude-code, official-documentation]
 forks: 3674
 pushed_at: "2026-12-21T16:52:11Z"
+mentions: 2
 ---
 ## What it is
 Offers comprehensive development guides for three distinct AI-powered demo projects with standardized workflows, strict code style guidelines, and containerization instructions.

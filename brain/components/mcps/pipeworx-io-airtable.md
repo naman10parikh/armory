@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-19T03:50:33Z"
+pushed_at: "2026-11-16T20:15:15Z"
 ---
 ## What it is
 MCP server `Airtable`, catalogued on PulseMCP. Airtable database integration for listing, reading, and creating records across bases and tables.

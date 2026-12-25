@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 2
 pushed_at: "2025-06-24T21:37:13Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Opentrons`, catalogued on PulseMCP. Integrates with Opentrons laboratory robots to enable natural language control of protocol upload, run management, hardware operations, and system monitoring for both OT-2 and Flex platforms.

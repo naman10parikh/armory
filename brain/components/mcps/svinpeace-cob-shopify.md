@@ -8,12 +8,12 @@ source_url: https://github.com/callobuzz/cob-shopify-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-10-16T23:06:53Z"
+forks: 7
+pushed_at: "2026-11-13T14:30:40Z"
 ---
 ## What it is
 MCP server `COB Shopify`, catalogued on PulseMCP. Comprehensive Shopify store management with 64 tools covering products, orders, customers, and inventory.

@@ -8,13 +8,13 @@ source_url: https://github.com/Zessi-C/jiuyan-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-09-11T04:37:54Z"
+forks: 3
+pushed_at: "2026-12-25T01:32:17Z"
 ---
 ## What it is
 Enables retrieving data from 韭研公社 (jiuyangongshe.com) including timelines, hot rankings, article search, and community feeds, with optional login-protected features like stock movements and follow feeds, all without a browser.

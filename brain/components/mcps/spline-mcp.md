@@ -8,13 +8,13 @@ source_url: https://github.com/lesleslie/spline-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-27T01:53:00Z"
+pushed_at: "2026-12-19T08:29:44Z"
 ---
 ## What it is
 MCP server for Spline.design code generation and asset management.

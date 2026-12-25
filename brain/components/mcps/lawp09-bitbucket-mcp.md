@@ -8,12 +8,12 @@ source_url: https://github.com/lawp09/bitbucket-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-09T04:33:29Z"
+forks: 2
+pushed_at: "2026-10-26T17:38:59Z"
 ---
 ## What it is
 MCP server `Bitbucket MCP`, catalogued on PulseMCP. Bitbucket API integration for repositories and pull requests.

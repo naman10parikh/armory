@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, slash-commands]
-stars: 54
-forks: 8
+stars: 57
+forks: 10
 pushed_at: "2026-01-14T10:29:46Z"
 ---
 ## What it is

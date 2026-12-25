@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-18T06:18:10Z"
+pushed_at: "2026-10-23T08:07:47Z"
 ---
 ## What it is
 Provides tools for managing vcluster instances, enabling AI assistants to list, describe, create, delete, pause, resume, and execute commands inside virtual clusters.

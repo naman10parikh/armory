@@ -8,11 +8,11 @@ source_url: https://github.com/mrnitro360/react-native-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 66
+stars: 68
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2025-08-13T13:24:41Z"
 ---
 ## What it is

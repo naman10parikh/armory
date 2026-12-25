@@ -8,13 +8,13 @@ source_url: https://github.com/oisee/vibing-steampunk
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 508
+stars: 559
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 132
-pushed_at: "2026-10-20T15:23:25Z"
+forks: 147
+pushed_at: "2026-12-16T18:34:25Z"
 ---
 ## What it is
 Enables AI assistants to access SAP ADT APIs for reading, writing, debugging, deploying, and testing ABAP code through natural language or DSL automation.

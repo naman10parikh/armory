@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-23T13:00:37Z"
+pushed_at: "2026-12-11T03:29:59Z"
 ---
 ## What it is
 MCP server for the RegIntel API — structured regulatory data across 41 jurisdictions and 212 regulations

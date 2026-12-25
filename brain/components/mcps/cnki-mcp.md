@@ -8,12 +8,12 @@ source_url: https://github.com/wuruiqi/cnki-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 41
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
+forks: 3
 pushed_at: "2026-10-01T02:11:12Z"
 ---
 ## What it is

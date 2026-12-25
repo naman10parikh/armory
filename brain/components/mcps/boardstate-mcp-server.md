@@ -8,13 +8,13 @@ source_url: https://github.com/100yenadmin/boardstate
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 75
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T00:26:57Z"
+pushed_at: "2026-11-14T19:12:07Z"
 ---
 ## What it is
 Enables AI agents to compose and edit dashboards through MCP tools, allowing them to manage tabs, widgets, layout, and data bindings via a unified control plane.

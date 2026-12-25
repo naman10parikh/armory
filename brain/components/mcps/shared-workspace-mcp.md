@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-12T11:34:16Z"
+pushed_at: "2026-11-23T19:02:57Z"
 ---
 ## What it is
 Local-first memory, pipelines, learning, feedback, and safe code tools for AI coding agents.

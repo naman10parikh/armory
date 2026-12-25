@@ -8,12 +8,12 @@ source_url: https://github.com/appwrite/mcp-for-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 73
+stars: 72
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
-pushed_at: "2026-10-21T00:27:53Z"
+forks: 22
+pushed_at: "2026-12-25T00:14:15Z"
 ---
 ## What it is
 MCP server `Appwrite`, catalogued on PulseMCP. Backend-as-a-service platform integration for database, user, storage, and function management

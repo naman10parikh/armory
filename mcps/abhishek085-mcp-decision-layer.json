@@ -1,0 +1,7 @@
+{
+  "name": "abhishek085-mcp-decision-layer",
+  "description": "Beyond Plain MCP: Do Decision Models and Code Mode Make Tool Use Cheaper and Faster?",
+  "source_repo": "abhishek085/mcp-decision-layer",
+  "source_url": "https://github.com/abhishek085/mcp-decision-layer",
+  "install": "# git clone --depth 1 https://github.com/abhishek085/mcp-decision-layer\n# See source for mcpServers config block"
+}

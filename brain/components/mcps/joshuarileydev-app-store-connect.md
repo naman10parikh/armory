@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 59
 pushed_at: "2025-09-02T10:27:03Z"
+mentions: 1
 ---
 ## What it is
 MCP server `App Store Connect`, catalogued on PulseMCP. Manage iOS app distribution and testing workflows.

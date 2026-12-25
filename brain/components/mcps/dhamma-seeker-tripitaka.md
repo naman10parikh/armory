@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-20T15:06:44Z"
+pushed_at: "2026-12-20T07:25:15Z"
 ---
 ## What it is
 MCP server `Tripitaka`, catalogued on PulseMCP. Search and cite the full Pāli Canon across 444,000 segments with hybrid keyword and semantic search.

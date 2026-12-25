@@ -14,9 +14,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-code-ide-el, claude-code-nvim]
 tags: [tooling, cli]
-stars: 1538
-forks: 167
-pushed_at: "2026-10-21T12:27:50Z"
+stars: 1771
+forks: 199
+pushed_at: "2026-12-25T19:57:21Z"
 ---
 ## What it is
 A community CLI tool by dyoshikawa, catalogued in awesome-claude-code. A Node.js CLI tool that automatically generates configs (rules, ignore files, MCP servers, commands, and subagents) for various AI coding agents. Rulesync can convert configs between Claude Code and other AI agents in both directions.

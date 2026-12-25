@@ -8,12 +8,12 @@ source_url: https://github.com/golf-mcp/golf
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 841
+stars: 849
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 75
+forks: 76
 pushed_at: "2026-09-09T14:44:23Z"
 ---
 ## What it is

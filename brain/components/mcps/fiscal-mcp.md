@@ -8,13 +8,13 @@ source_url: https://github.com/JoseTorquato/fiscal-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-27T11:49:13Z"
+pushed_at: "2026-12-17T23:57:40Z"
 ---
 ## What it is
 MCP server to validate Brazilian fiscal documents (NF-e and NFS-e) locally before transmission, offering actionable feedback without requiring certificates or sending data anywhere.

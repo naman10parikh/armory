@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 28260
-forks: 2617
-pushed_at: "2026-04-28T13:27:12Z"
+stars: 28666
+forks: 2646
+pushed_at: "2026-12-15T09:10:57Z"
 ---
 ## What it is
 A task management system for AI-driven development with Claude, designed to work seamlessly with Cursor AI.

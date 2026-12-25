@@ -8,13 +8,13 @@ source_url: https://github.com/bluemoonfoundry/daz-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 34
+stars: 51
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-09-12T03:16:50Z"
+forks: 10
+pushed_at: "2026-12-08T15:41:58Z"
 ---
 ## What it is
 MCP server that enables Claude to control DAZ Studio for scene manipulation, morph discovery, animation, and rendering.

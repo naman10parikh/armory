@@ -8,11 +8,11 @@ source_url: https://github.com/ogmatrix/mcmodding-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 68
+stars: 73
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 6
 pushed_at: "2026-08-28T22:23:28Z"
 ---
 ## What it is

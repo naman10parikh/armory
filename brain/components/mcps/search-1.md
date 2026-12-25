@@ -8,11 +8,11 @@ source_url: https://github.com/airweave-ai/airweave
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6556
+stars: 6539
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 821
+forks: 814
 pushed_at: "2026-06-05T09:52:19Z"
 ---
 ## What it is

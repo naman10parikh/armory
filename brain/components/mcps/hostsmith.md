@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-20T19:59:31Z"
+pushed_at: "2026-12-24T23:55:25Z"
 ---
 ## What it is
 MCP server `Hostsmith`, catalogued on PulseMCP. Managed hosting service that provides infrastructure management and deployment tools via MCP.

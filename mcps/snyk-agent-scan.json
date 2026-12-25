@@ -1,0 +1,7 @@
+{
+  "name": "snyk-agent-scan",
+  "description": "Security scanner for AI agents, MCP servers and agent skills.",
+  "source_repo": "snyk/agent-scan",
+  "source_url": "https://github.com/snyk/agent-scan",
+  "install": "# git clone --depth 1 https://github.com/snyk/agent-scan\n# See source for mcpServers config block"
+}

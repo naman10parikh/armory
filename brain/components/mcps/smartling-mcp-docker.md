@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-20T04:44:12Z"
+pushed_at: "2026-10-29T18:53:04Z"
 ---
 ## What it is
 A Docker-based MCP server wrapping the Smartling CLI, enabling natural language management of translation projects, files, and glossaries.

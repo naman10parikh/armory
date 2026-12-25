@@ -15,7 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 2315
 pushed_at: "2026-12-23T22:41:22Z"
-mentions: 1
+mentions: 6
 ---
 ## What it is
 OpenShorts turns long videos into vertical clips readys for Social Media posting

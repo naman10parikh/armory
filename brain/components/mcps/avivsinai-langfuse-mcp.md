@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, monitoring]
-stars: 113
-forks: 29
-pushed_at: "2026-10-11T06:09:38Z"
+stars: 112
+forks: 30
+pushed_at: "2026-12-25T13:16:24Z"
 ---
 ## What it is
 Query Langfuse traces, debug exceptions, analyze sessions, and manage prompts. Full observability toolkit for LLM applications.

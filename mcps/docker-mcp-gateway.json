@@ -1,0 +1,7 @@
+{
+  "name": "docker-mcp-gateway",
+  "description": "docker mcp CLI plugin / MCP Gateway",
+  "source_repo": "docker/mcp-gateway",
+  "source_url": "https://github.com/docker/mcp-gateway",
+  "install": "# git clone --depth 1 https://github.com/docker/mcp-gateway\n# See source for mcpServers config block"
+}

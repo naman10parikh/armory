@@ -8,12 +8,12 @@ source_url: https://github.com/just-every/mcp-read-website-fast
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 163
+stars: 164
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 27
-pushed_at: "2026-09-29T21:11:24Z"
+pushed_at: "2026-12-25T13:50:05Z"
 ---
 ## What it is
 MCP server `Read Website Fast`, catalogued on PulseMCP. Extracts web content and converts it to clean Markdown format using Mozilla Readability for intelligent article detection, with disk-based caching, robots.txt compliance, and concurrent crawling capabilities for fast content processing workflows.

@@ -8,14 +8,14 @@ source_url: https://github.com/Osmantic/ODS
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7616
+stars: 8327
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1072
-pushed_at: "2026-10-21T12:51:04Z"
+forks: 1180
+pushed_at: "2026-12-24T08:35:06Z"
 ---
 ## What it is
 ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.

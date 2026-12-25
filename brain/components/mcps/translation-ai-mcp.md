@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T04:34:12Z"
+pushed_at: "2026-11-16T02:47:24Z"
 ---
 ## What it is
 AI-powered translation MCP server with EU AI Act compliance, enabling automated translation workflows via the MCP protocol.

@@ -8,13 +8,13 @@ source_url: https://github.com/getsentry/sentry
 license: FSL-1.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 45619
+stars: 46051
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, errors, apm]
-forks: 4940
-pushed_at: "2026-10-21T12:55:40Z"
+forks: 5024
+pushed_at: "2026-12-25T20:16:30Z"
 mentions: 15
 ---
 ## What it is

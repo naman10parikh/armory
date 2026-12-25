@@ -8,11 +8,11 @@ source_url: https://github.com/mario-andreschak/mcp-veo2
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
+forks: 20
 pushed_at: "2026-09-24T04:51:15Z"
 ---
 ## What it is

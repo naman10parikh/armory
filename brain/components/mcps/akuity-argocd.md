@@ -8,12 +8,12 @@ source_url: https://github.com/argoproj-labs/mcp-for-argocd
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 591
+stars: 625
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 112
-pushed_at: "2026-10-16T05:15:58Z"
+forks: 135
+pushed_at: "2026-12-24T01:09:11Z"
 ---
 ## What it is
 MCP server `Argo CD`, catalogued on PulseMCP. Integrates with Argo CD to enable natural language management of Kubernetes GitOps applications, resources, and deployments without switching context from your assistant.

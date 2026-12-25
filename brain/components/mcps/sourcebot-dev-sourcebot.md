@@ -8,12 +8,12 @@ source_url: https://github.com/sourcebot-dev/sourcebot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4003
+stars: 4068
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 371
-pushed_at: "2026-10-20T19:04:28Z"
+forks: 386
+pushed_at: "2026-12-23T23:02:10Z"
 ---
 ## What it is
 MCP server `Sourcebot`, catalogued on PulseMCP. Enables code search across multiple repository hosts including GitHub, GitLab, Gitea, Gerrit, and Bitbucket with advanced filtering options for exploring large codebases through natural language queries.

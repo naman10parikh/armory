@@ -8,12 +8,12 @@ source_url: https://github.com/mockzilla/mockzilla-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-09T21:35:52Z"
+pushed_at: "2026-12-24T17:56:07Z"
 ---
 ## What it is
 MCP server `Mockzilla`, catalogued on PulseMCP. Deploy AI-managed API mocks from an OpenAPI spec or one endpoint at a time.

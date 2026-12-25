@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-07-22T01:58:20Z"
+pushed_at: "2026-12-20T00:12:02Z"
 ---
 ## What it is
 Bridges disconnected AI sessions with persistent project memory and automatic session handoff, integrating GitHub workflows for context-aware development.

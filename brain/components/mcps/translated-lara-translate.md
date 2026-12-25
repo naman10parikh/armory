@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-10-15T07:48:47Z"
+pushed_at: "2026-12-16T08:23:42Z"
 ---
 ## What it is
 MCP server `Lara Translate`, catalogued on PulseMCP. Bridges to the Lara Translation API for accurate, context-aware text translations between languages with automatic language detection capabilities.

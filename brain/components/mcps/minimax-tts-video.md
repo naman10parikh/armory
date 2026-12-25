@@ -8,12 +8,12 @@ source_url: https://github.com/minimax-ai/minimax-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1593
+stars: 1622
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 285
-pushed_at: "2026-08-20T12:06:49Z"
+forks: 294
+pushed_at: "2026-11-10T09:49:32Z"
 mentions: 1
 ---
 ## What it is

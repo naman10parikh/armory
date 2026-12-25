@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 157
-forks: 133
-pushed_at: "2026-10-21T11:31:56Z"
+stars: 183
+forks: 148
+pushed_at: "2026-12-25T19:21:35Z"
 ---
 ## What it is
 Making enterprise AI infrastructure universally accessible. Edge-first platform unifying 12 providers and 100+ models with multi-agent orchestration, HITL workflows, guardrails middleware, and context summarization.

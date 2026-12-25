@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T22:06:12Z"
+pushed_at: "2026-11-09T14:50:25Z"
 ---
 ## What it is
 Enables natural language queries about UK Health Security Agency (UKHSA) data through the Pipeworx MCP gateway, with no API key required.

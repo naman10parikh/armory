@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/devops-status-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-17T23:13:18Z"
+pushed_at: "2026-12-13T18:31:49Z"
 ---
 ## What it is
 Checks vendor status pages, inspects SSL/TLS certificates, verifies DNS propagation, and provides incident-response playbooks. Includes 7 tools for DevOps health monitoring.

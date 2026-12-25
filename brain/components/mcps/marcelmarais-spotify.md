@@ -8,12 +8,12 @@ source_url: https://github.com/marcelmarais/spotify-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 484
+stars: 542
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 159
-pushed_at: "2026-10-19T21:22:45Z"
+forks: 183
+pushed_at: "2026-12-21T11:33:23Z"
 ---
 ## What it is
 MCP server `Spotify`, catalogued on PulseMCP. Integrates with Spotify to enable music playback control, playlist management, and track searching through OAuth authentication and a lightweight stdio server.

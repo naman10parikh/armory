@@ -8,13 +8,13 @@ source_url: https://github.com/IcaroBichir/lorcana-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T00:20:42Z"
+pushed_at: "2026-12-23T19:48:26Z"
 ---
 ## What it is
 Connects Claude to Disney Lorcana card data to enrich collections, search cards, find song synergies, and analyze decks.

@@ -8,12 +8,12 @@ source_url: https://github.com/carterlasalle/mac_messages_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 333
+stars: 350
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 53
-pushed_at: "2026-10-19T20:33:27Z"
+forks: 62
+pushed_at: "2026-12-23T18:24:05Z"
 ---
 ## What it is
 MCP server `Mac Messages`, catalogued on PulseMCP. Bridges Claude Desktop with macOS Messages app, enabling reading and sending iMessages through direct database access with contact lookup and group chat support.

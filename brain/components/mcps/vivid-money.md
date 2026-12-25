@@ -12,8 +12,8 @@ stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-02-24T16:30:29Z"
+forks: 3
+pushed_at: "2026-12-16T23:03:05Z"
 ---
 ## What it is
 MCP server `Vivid Money`, catalogued on PulseMCP. Open a Vivid Business account from your AI chat.

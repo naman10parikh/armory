@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T06:19:09Z"
+pushed_at: "2026-10-22T16:25:57Z"
 ---
 ## What it is
 Manage your wine cellar through natural language with your AI agent, including adding wines from label or receipt photos, updating inventory, logging consumption with ratings, and exporting data.

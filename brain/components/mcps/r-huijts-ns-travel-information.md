@@ -8,11 +8,11 @@ source_url: https://github.com/r-huijts/ns-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 62
+stars: 66
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
+forks: 20
 pushed_at: "2025-08-26T08:45:18Z"
 ---
 ## What it is

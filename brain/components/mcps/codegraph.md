@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 5371
 pushed_at: "2026-12-13T02:27:45Z"
+mentions: 2
 ---
 ## What it is
 Supercharges AI coding agents with a pre-indexed semantic code graph, enabling instant symbol relationships, impact analysis, and context retrieval across 20+ languages.

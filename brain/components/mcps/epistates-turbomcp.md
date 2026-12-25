@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, frameworks]
-stars: 98
-forks: 22
-pushed_at: "2026-10-17T06:13:04Z"
+stars: 101
+forks: 21
+pushed_at: "2026-12-24T02:03:56Z"
 ---
 ## What it is
 TurboMCP SDK: Enterprise MCP SDK in Rust

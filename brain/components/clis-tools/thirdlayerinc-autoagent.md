@@ -8,14 +8,14 @@ source_url: https://github.com/thirdlayerinc/autoagent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4570
+stars: 4578
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 495
-pushed_at: "2026-04-03T21:11:51Z"
+forks: 491
+pushed_at: "2026-11-25T18:48:41Z"
 ---
 ## What it is
 autonomous harness engineering

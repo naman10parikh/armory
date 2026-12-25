@@ -8,12 +8,12 @@ source_url: https://github.com/silenceper/mcp-k8s
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 151
+stars: 152
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 28
-pushed_at: "2026-10-20T23:00:13Z"
+pushed_at: "2026-12-23T21:38:29Z"
 ---
 ## What it is
 MCP server `Kubernetes`, catalogued on PulseMCP. Enables natural language interaction with Kubernetes clusters for resource querying and CRUD operations with configurable write permissions.

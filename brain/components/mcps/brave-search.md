@@ -8,14 +8,14 @@ source_url: https://github.com/brave/brave-search-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1515
+stars: 1662
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 212
-pushed_at: "2026-10-21T11:48:12Z"
-mentions: null
+forks: 249
+pushed_at: "2026-12-20T01:10:00Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Brave Search`, catalogued on PulseMCP. Integrates Brave's Search API to provide web search, local business search, image search, video search, news search, and summarization capabilities with advanced filtering options and content safety controls.

@@ -8,13 +8,13 @@ source_url: https://github.com/CitiesSkylinesModding/coherent-gameface-agent-plu
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-20T16:12:42Z"
+forks: 4
+pushed_at: "2026-12-23T00:49:27Z"
 ---
 ## What it is
 An MCP server that lets AI models drive any Coherent Gameface UI over Chrome DevTools Protocol, enabling JavaScript evaluation, screenshots, DOM inspection, console capture, and breakpoint debugging.

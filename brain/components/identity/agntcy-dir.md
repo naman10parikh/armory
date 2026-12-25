@@ -8,14 +8,14 @@ source_url: https://github.com/agntcy/dir
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 199
+stars: 219
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
-forks: 61
-pushed_at: "2026-10-21T12:50:09Z"
+forks: 75
+pushed_at: "2026-12-23T12:11:26Z"
 ---
 ## What it is
 Use when agents and multi-agent systems need to announce themselves and be found across organisations rather than hardcoded.

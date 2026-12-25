@@ -8,13 +8,13 @@ source_url: https://github.com/getpapi/papi
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-15T19:24:50Z"
+forks: 1
+pushed_at: "2026-11-18T01:19:05Z"
 ---
 ## What it is
 A structured project memory MCP server that persists plans, builds, reviews, and decisions across AI coding sessions and tools, enabling continuous project management with a dashboard.

@@ -8,13 +8,13 @@ source_url: https://github.com/chienchuanw/gma2-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-06-29T08:07:02Z"
+forks: 8
+pushed_at: "2026-11-13T15:37:55Z"
 ---
 ## What it is
 An MCP server that lets AI assistants control grandMA2 lighting consoles via Telnet, exposing 41 high-level tools for cue management, fixture control, preset management, executor control, macro editing, appearance assignment, bulk operations, console state queries, show file management, read-back ve

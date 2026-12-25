@@ -8,11 +8,11 @@ source_url: https://github.com/zilongxue/claude-post
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 114
+stars: 113
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
+forks: 26
 pushed_at: "2026-06-01T19:34:39Z"
 ---
 ## What it is

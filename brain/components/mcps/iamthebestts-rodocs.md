@@ -8,12 +8,12 @@ source_url: https://github.com/iamthebestts/rodocs-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-24T02:47:58Z"
+pushed_at: "2026-12-09T20:01:27Z"
 ---
 ## What it is
 MCP server `Roblox Creator Docs`, catalogued on PulseMCP. Search Roblox Creator Hub API references and development guides.

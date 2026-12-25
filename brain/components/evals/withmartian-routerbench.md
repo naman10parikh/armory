@@ -8,13 +8,13 @@ source_url: https://github.com/withmartian/routerbench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 187
+stars: 195
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 35
+forks: 36
 pushed_at: "2024-06-13T05:12:11Z"
 ---
 ## What it is

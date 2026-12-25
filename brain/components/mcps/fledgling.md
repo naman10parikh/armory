@@ -8,13 +8,13 @@ source_url: https://github.com/teaguesterling/fledgling
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T22:42:16Z"
+pushed_at: "2026-11-03T14:09:07Z"
 ---
 ## What it is
 Provides MCP tools that help AI agents get their bearings in a codebase with unified SQL views over code, git, docs, and conversations, powered by DuckDB.

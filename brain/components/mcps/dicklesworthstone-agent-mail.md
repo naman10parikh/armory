@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 228
 pushed_at: "2026-12-03T05:16:03Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Agent Mail`, catalogued on PulseMCP. Coordinates multiple agents through structured messaging, exclusive file path claims, and persistent Git-based project archives with full-text search and conflict prevention for collaborative development workflows.

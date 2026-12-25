@@ -8,13 +8,13 @@ source_url: https://github.com/imMamdouhaboammar/pymc-marketing-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-17T06:19:36Z"
+forks: 1
+pushed_at: "2026-12-03T11:06:40Z"
 ---
 ## What it is
 Provides a controlled interface for Bayesian Marketing Mix Modeling, letting AI agents validate datasets, fit and diagnose MMMs, analyze channel contributions and ROI, simulate and optimize budgets, calibrate with lift tests, and cross-validate models—all with statistical verification, uncertainty r

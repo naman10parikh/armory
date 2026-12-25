@@ -9,7 +9,7 @@ cli_compat: []
 maturity: stable
 stars: 956
 eval_score: 1
-mentions: null
+mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [identity]

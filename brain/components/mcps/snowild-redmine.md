@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-07-11T08:05:30Z"
+pushed_at: "2026-10-30T13:58:21Z"
 ---
 ## What it is
 MCP server `Redmine`, catalogued on PulseMCP. Integrates with Redmine project management systems through REST API to enable issue creation, updates, querying, and project coordination through conversational interfaces.

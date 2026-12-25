@@ -1,0 +1,7 @@
+{
+  "name": "ibm-mcp-context-forge",
+  "description": "An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins.",
+  "source_repo": "IBM/mcp-context-forge",
+  "source_url": "https://github.com/IBM/mcp-context-forge",
+  "install": "# git clone --depth 1 https://github.com/IBM/mcp-context-forge\n# See source for mcpServers config block"
+}

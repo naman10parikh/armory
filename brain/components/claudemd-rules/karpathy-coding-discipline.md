@@ -16,6 +16,7 @@ related: [socratic-thinking, simplicity-first, surgical-changes, goal-driven-exe
 tags: [discipline, coding, constitution, behavior-norm, four-things]
 forks: 22728
 pushed_at: "2026-04-20T10:05:04Z"
+mentions: 3
 ---
 
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/razvangirgiz/wazap
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 24
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-21T11:32:13Z"
+forks: 2
+pushed_at: "2026-12-22T01:54:58Z"
 ---
 ## What it is
 An MCP server that lets AI agents access and manage a WhatsApp account, offering 22 tools for chats, messages, media, contacts, groups, and more, with pairing-code login and optional read-only or HTTP modes.

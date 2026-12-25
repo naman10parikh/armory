@@ -8,13 +8,13 @@ source_url: https://github.com/qiankunli/qiankunli.github.io
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 94
+stars: 93
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
-forks: 50
-pushed_at: "2026-10-15T13:09:50Z"
+forks: 49
+pushed_at: "2026-12-19T08:56:21Z"
 ---
 ## What it is
 Personal blog

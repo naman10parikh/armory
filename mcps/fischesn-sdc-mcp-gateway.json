@@ -1,0 +1,7 @@
+{
+  "name": "fischesn-sdc-mcp-gateway",
+  "description": "sdc-mcp-gateway: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "fischesn/sdc-mcp-gateway",
+  "source_url": "https://github.com/fischesn/sdc-mcp-gateway",
+  "install": "# git clone --depth 1 https://github.com/fischesn/sdc-mcp-gateway\n# See source for mcpServers config block"
+}

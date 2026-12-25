@@ -8,12 +8,12 @@ source_url: https://github.com/stippi/code-assistant
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 183
+stars: 192
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 34
-pushed_at: "2026-10-21T12:47:09Z"
+forks: 37
+pushed_at: "2026-12-24T11:50:13Z"
 ---
 ## What it is
 MCP server `Code Assistant`, catalogued on PulseMCP. Rust-based code exploration server that enables reading, writing, and understanding codebases through autonomous navigation, file summarization, and multi-provider LLM support.

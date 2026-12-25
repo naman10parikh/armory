@@ -8,12 +8,12 @@ source_url: https://github.com/Show2Instruct/ifc-bonsai-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 67
+stars: 76
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 15
+forks: 17
 pushed_at: "2026-07-10T10:19:24Z"
 ---
 ## What it is

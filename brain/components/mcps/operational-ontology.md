@@ -8,13 +8,13 @@ source_url: https://github.com/gura105/operational-ontology
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 190
+stars: 241
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
-pushed_at: "2026-10-19T08:37:05Z"
+forks: 24
+pushed_at: "2026-12-21T10:14:10Z"
 mentions: 1
 ---
 ## What it is

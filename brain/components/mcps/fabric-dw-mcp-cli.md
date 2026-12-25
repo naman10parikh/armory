@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-11T21:39:25Z"
+pushed_at: "2026-12-06T21:36:36Z"
 ---
 ## What it is
 CLI and MCP server for administering Microsoft Fabric Data Warehouses and SQL Analytics Endpoints.

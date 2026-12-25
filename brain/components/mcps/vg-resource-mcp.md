@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-08T12:55:32Z"
+pushed_at: "2026-12-15T20:42:33Z"
 ---
 ## What it is
 An MCP server for searching, browsing, and downloading game sprites, models, textures, and sounds from The VG Resource network, covering 100k+ assets across 50+ consoles.

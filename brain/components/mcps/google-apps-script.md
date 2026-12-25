@@ -8,11 +8,11 @@ source_url: https://github.com/mohalmah/google-appscript-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 57
+stars: 61
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
+forks: 21
 pushed_at: "2026-04-28T05:59:31Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/winninghealth/medcalcmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 4
 pushed_at: "2026-03-11T09:35:20Z"
 ---
 ## What it is

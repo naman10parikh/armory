@@ -8,14 +8,14 @@ source_url: https://github.com/plausible/analytics
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 29584
+stars: 30224
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1913
-pushed_at: "2026-10-21T10:19:04Z"
+forks: 1987
+pushed_at: "2026-12-25T04:53:02Z"
 ---
 ## What it is
 Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.

@@ -1,6 +1,6 @@
-# evals/: 91 components (catalog view)
+# evals/: 189 components (catalog view)
 
-**Last updated:** 2026-12-25T13:27:46.174Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-25T20:44:48.490Z (UTC), when `catalog.json` was last generated.
 
 Each `<slug>.md` is a slim install card generated from `brain/components/evals/`.
 

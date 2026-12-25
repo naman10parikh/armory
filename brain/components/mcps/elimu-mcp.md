@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T15:39:36Z"
+pushed_at: "2026-12-09T19:50:48Z"
 ---
 ## What it is
 MCP server for Kenya education — school registry, KCSE/KCPE results, HELB student loans, TVET programs, literacy resources.

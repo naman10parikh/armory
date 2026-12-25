@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-10T02:50:42Z"
+forks: 1
+pushed_at: "2026-10-30T21:27:13Z"
 ---
 ## What it is
 Connects a local Codex session to SMS so users can check and acknowledge inbound messages and send concise updates from a phone.

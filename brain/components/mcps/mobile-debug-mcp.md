@@ -8,13 +8,13 @@ source_url: https://github.com/clivejefferies/mobile-debug-tools
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-10-09T15:08:23Z"
+pushed_at: "2026-12-22T14:49:12Z"
 ---
 ## What it is
 A minimal, secure MCP server for AI-assisted mobile development, enabling build, install, interact, and inspect Android/iOS apps.

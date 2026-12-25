@@ -8,13 +8,13 @@ source_url: https://github.com/DavidFuchs/mcp-uptime-kuma
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 59
+stars: 79
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
-pushed_at: "2026-10-21T03:05:07Z"
+forks: 26
+pushed_at: "2026-12-23T23:34:48Z"
 ---
 ## What it is
 MCP server for Uptime Kuma that enables monitoring and management of uptime monitors, heartbeats, notifications, tags, and maintenance windows via natural language.

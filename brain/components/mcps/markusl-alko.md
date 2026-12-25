@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-03-09T07:41:57Z"
+pushed_at: "2026-12-20T08:05:11Z"
 ---
 ## What it is
 MCP server `Alko`, catalogued on PulseMCP. Integrates with Finland's Alko alcohol monopoly catalog to provide product search, store availability, opening hours, and wine ratings for wine recommendations, inventory checking, and food pairing suggestions.

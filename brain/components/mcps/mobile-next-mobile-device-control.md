@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 915
 pushed_at: "2026-10-30T16:38:40Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Mobile Device Control`, catalogued on PulseMCP. Enables remote control of Android and iOS devices through commands for screenshots, app management, screen interactions, and UI navigation, ideal for automated testing and demonstrations.

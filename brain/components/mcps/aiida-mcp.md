@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-24T20:40:37Z"
+pushed_at: "2026-11-20T10:25:29Z"
 ---
 ## What it is
 Control plane for AiiDA projects, managing project bindings and worker lifecycles, and exposing an MCP endpoint for the AiiDA ChatGPT plugin.

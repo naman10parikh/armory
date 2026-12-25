@@ -8,13 +8,13 @@ source_url: https://github.com/nirholas/cryptocurrency.cv
 license: Sleepycat License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 322
+stars: 343
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 48
-pushed_at: "2026-10-21T09:52:33Z"
+forks: 49
+pushed_at: "2026-12-23T04:58:11Z"
 ---
 ## What it is
 Free, no-auth crypto news API with 200+ sources for fetching real-time and historical crypto news.

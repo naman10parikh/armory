@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2025-05-21T06:33:00Z"
+pushed_at: "2026-11-05T03:38:06Z"
 ---
 ## What it is
 MCP server `Amazon Ads (MarketplaceAdPros)`, catalogued on PulseMCP. Integrates with MarketplaceAdPros' Amazon Advertising platform to access Sponsored Products, Sponsored Brands, and Sponsored Display campaign data, ad groups, keywords, and targeting information for advertising performance analysis and recommendations.

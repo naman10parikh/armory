@@ -8,13 +8,13 @@ source_url: https://github.com/mcity/mcity_data_agent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-13T10:43:42Z"
+pushed_at: "2026-12-22T05:31:45Z"
 ---
 ## What it is
 Enables natural language interaction with complex computer vision workflows such as auto-labeling, class mapping, and embedding selection through an LLM-agnostic MCP orchestration layer.

@@ -16,7 +16,7 @@ tags: [hook]
 stars: 17777
 forks: 1336
 pushed_at: "2026-12-25T07:33:14Z"
-mentions: 1
+mentions: 2
 ---
 ## What it is
 A community hook, catalogued in awesome-claude-code. It opens an agent's plan in your browser. You comment, delete or replace text, then approve or deny. It also reviews files, local diffs, and GitHub or GitLab pull requests. Its Inbox collects questions from many agents.

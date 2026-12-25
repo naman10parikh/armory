@@ -8,13 +8,13 @@ source_url: https://github.com/Unagi-cq/cdp-bridge-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 305
+stars: 309
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 38
-pushed_at: "2026-10-07T06:38:08Z"
+forks: 37
+pushed_at: "2026-12-19T08:27:23Z"
 ---
 ## What it is
 Connects MCP clients to real browser sessions via a Chromium plugin, enabling LLMs to read, scan, automate, and navigate web pages using the user's existing browser state.

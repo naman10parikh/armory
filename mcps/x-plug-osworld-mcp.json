@@ -1,0 +1,7 @@
+{
+  "name": "x-plug-osworld-mcp",
+  "description": "OSWorld-MCP: cited by 2 practitioner notes in the Sentinel brain.",
+  "source_repo": "x-plug/osworld-mcp",
+  "source_url": "https://github.com/x-plug/osworld-mcp",
+  "install": "# git clone --depth 1 https://github.com/x-plug/osworld-mcp\n# See source for mcpServers config block"
+}

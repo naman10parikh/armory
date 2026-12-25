@@ -1,0 +1,7 @@
+{
+  "name": "flame-stream-mcp-annotation-census",
+  "description": "mcp-annotation-census: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "flame-stream/mcp-annotation-census",
+  "source_url": "https://github.com/flame-stream/mcp-annotation-census",
+  "install": "# git clone --depth 1 https://github.com/flame-stream/mcp-annotation-census\n# See source for mcpServers config block"
+}

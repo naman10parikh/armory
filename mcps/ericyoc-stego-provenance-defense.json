@@ -1,0 +1,7 @@
+{
+  "name": "ericyoc-stego-provenance-defense",
+  "description": "Steganographic prompt-injection defense for agentic AI using decode-time provenance binding, HMAC authentication, and MCP trust enforcement.",
+  "source_repo": "ericyoc/stego_provenance_defense",
+  "source_url": "https://github.com/ericyoc/stego_provenance_defense",
+  "install": "# git clone --depth 1 https://github.com/ericyoc/stego_provenance_defense\n# See source for mcpServers config block"
+}

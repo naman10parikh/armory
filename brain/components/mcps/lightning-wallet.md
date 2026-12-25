@@ -8,12 +8,12 @@ source_url: https://github.com/lightningfaucet/lightning-wallet-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-10-17T15:23:36Z"
+pushed_at: "2026-12-23T20:52:00Z"
 ---
 ## What it is
 MCP server `Lightning Wallet`, catalogued on PulseMCP. Provides Bitcoin Lightning Network wallet capabilities with L402 protocol support for payments, invoicing, and agent budget management.

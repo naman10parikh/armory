@@ -8,12 +8,12 @@ source_url: https://github.com/cvrt-jh/wordpress-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-10T10:01:06Z"
+pushed_at: "2026-11-22T20:05:45Z"
 ---
 ## What it is
 MCP server `WordPress`, catalogued on PulseMCP. Integrates with the WordPress REST API to provide token-optimized site management including posts, pages, media, users, comments, taxonomies, plugins, themes, and settings through streamlined responses designed for efficient AI interactions.

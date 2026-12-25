@@ -8,12 +8,12 @@ source_url: https://github.com/jagoff/memo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 29
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
-pushed_at: "2026-10-21T01:12:10Z"
+forks: 9
+pushed_at: "2026-12-25T06:08:51Z"
 ---
 ## What it is
 MCP server `Memo`, catalogued on PulseMCP. Persistent local semantic memory for AI agents using MLX on Apple Silicon, with Obsidian-compatible markdown storage.

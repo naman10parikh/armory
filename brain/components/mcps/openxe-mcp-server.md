@@ -8,13 +8,13 @@ source_url: https://github.com/Avatarsia/openxe-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-07-06T09:33:16Z"
+forks: 1
+pushed_at: "2026-12-23T20:59:50Z"
 ---
 ## What it is
 Connects OpenXE ERP with AI assistants via MCP, enabling natural language queries to read and write ERP data locally.

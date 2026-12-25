@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T10:50:17Z"
+pushed_at: "2026-12-14T06:05:12Z"
 ---
 ## What it is
 MCP server for Gmail, Google Drive, and Google Calendar — search, read, send, and manage threads, files, and events.

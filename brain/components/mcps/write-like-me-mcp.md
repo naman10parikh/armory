@@ -8,13 +8,13 @@ source_url: https://github.com/gwicho38/write-like-me-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T12:49:59Z"
+pushed_at: "2026-12-08T18:12:17Z"
 ---
 ## What it is
 Enables Claude to write in your personal style by learning from your local documents. It provides statistical style context for natural language rewriting, all without any data leaving your machine.

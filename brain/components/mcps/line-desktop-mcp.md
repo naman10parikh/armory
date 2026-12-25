@@ -8,12 +8,12 @@ source_url: https://github.com/dtwang/line-desktop-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 125
+stars: 139
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 57
+forks: 61
 pushed_at: "2026-05-25T13:16:07Z"
 ---
 ## What it is

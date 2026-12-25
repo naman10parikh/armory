@@ -8,11 +8,11 @@ source_url: https://github.com/cyproxio/mcp-for-security
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 629
+stars: 634
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 103
+forks: 106
 pushed_at: "2026-03-30T17:37:45Z"
 ---
 ## What it is

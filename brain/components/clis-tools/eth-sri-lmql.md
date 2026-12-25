@@ -8,13 +8,13 @@ source_url: https://github.com/eth-sri/lmql
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4223
+stars: 4232
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 221
+forks: 225
 pushed_at: "2025-05-22T07:32:31Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/yotsuda/MarkdownPointer
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-10T04:00:05Z"
+pushed_at: "2026-12-12T08:46:52Z"
 ---
 ## What it is
 Enables AI to open, navigate, and export Markdown documents, and to import/export PPTX files.

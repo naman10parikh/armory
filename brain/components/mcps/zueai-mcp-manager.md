@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, other-tools-and-integrations]
-stars: 295
-forks: 42
-pushed_at: "2026-06-24T20:34:42Z"
+stars: 297
+forks: 43
+pushed_at: "2026-10-24T01:37:27Z"
 ---
 ## What it is
 Simple Web UI to install and manage MCP servers for Claude Desktop App.

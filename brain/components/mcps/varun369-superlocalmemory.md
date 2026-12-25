@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 41
 pushed_at: "2026-12-18T19:21:42Z"
+mentions: 1
 ---
 ## What it is
 MCP server `SuperLocalMemory`, catalogued on PulseMCP. Local-first AI memory with knowledge graphs and hybrid search.

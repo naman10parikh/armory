@@ -8,7 +8,7 @@ source_url: https://github.com/JoeYing1019/UltraTool
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 71
+stars: 70
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-10

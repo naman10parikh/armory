@@ -1,0 +1,7 @@
+{
+  "name": "nuance-it-nuance-mcp",
+  "description": "NUANCE-MCP: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "NUANCE-IT/nuance-mcp",
+  "source_url": "https://github.com/NUANCE-IT/nuance-mcp",
+  "install": "# git clone --depth 1 https://github.com/NUANCE-IT/nuance-mcp\n# See source for mcpServers config block"
+}

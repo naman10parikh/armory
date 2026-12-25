@@ -8,13 +8,13 @@ source_url: https://github.com/dinglebear-ai/rtailscale
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-01T05:35:29Z"
+pushed_at: "2026-11-02T01:20:08Z"
 ---
 ## What it is
 MCP server and CLI for Tailscale that lets agents inspect and manage tailnet devices, routes, users, keys, DNS, and ACL policy over stdio or streamable HTTP.

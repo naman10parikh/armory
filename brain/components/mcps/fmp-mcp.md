@@ -8,13 +8,13 @@ source_url: https://github.com/henrysouchien/fmp-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-16T13:37:04Z"
+pushed_at: "2026-11-19T20:26:30Z"
 ---
 ## What it is
 Enables AI agents to analyze stocks, screen markets, compare peers, read earnings calls, and track sector rotations using live financial data from Financial Modeling Prep.

@@ -8,13 +8,13 @@ source_url: https://github.com/GerritCodeReview/gerrit-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 26
-pushed_at: "2026-10-19T13:56:53Z"
+forks: 28
+pushed_at: "2026-12-03T03:12:07Z"
 ---
 ## What it is
 Enables interaction with Gerrit code review system via REST API, allowing language models to query changes, retrieve details, and manage reviews.

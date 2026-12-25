@@ -8,13 +8,13 @@ source_url: https://github.com/davidmosiah/short-video-agent-kit
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-17T18:33:02Z"
+pushed_at: "2026-12-25T11:23:51Z"
 ---
 ## What it is
 Provider-neutral short-form AI video toolkit for agents: Sora, Gemini Veo, xAI/Grok and Seedance.

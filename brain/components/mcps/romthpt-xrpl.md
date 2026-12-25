@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-08-25T10:41:43Z"
+pushed_at: "2026-12-02T00:03:54Z"
 ---
 ## What it is
 MCP server `XRP Ledger`, catalogued on PulseMCP. Integrates with XRP Ledger blockchain to enable XRP transfers, token operations, NFT management, DID creation, AMM interactions, escrow services, payment channels, and oracle operations across mainnet and testnet environments.

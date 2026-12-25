@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-28T19:37:45Z"
+pushed_at: "2026-12-15T21:43:08Z"
 ---
 ## What it is
 Enables searching, reading, and watching Hacker News topics, including item retrieval, feed listing, and persistent topic watches with watermarks.

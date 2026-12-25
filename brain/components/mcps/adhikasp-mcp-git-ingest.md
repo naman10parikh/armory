@@ -8,12 +8,12 @@ source_url: https://github.com/adhikasp/mcp-git-ingest
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 314
+stars: 315
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 43
-pushed_at: "2025-01-26T10:32:13Z"
+forks: 42
+pushed_at: "2026-12-14T05:01:10Z"
 ---
 ## What it is
 MCP server `Git Ingest`, catalogued on PulseMCP. Fetch and analyze git repository structures and contents.

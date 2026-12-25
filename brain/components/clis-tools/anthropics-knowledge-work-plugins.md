@@ -10,7 +10,7 @@ cli_compat: [claude]
 maturity: experimental
 stars: 38599
 eval_score: null
-mentions: 2
+mentions: 7
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools, plugin, sales, marketing]

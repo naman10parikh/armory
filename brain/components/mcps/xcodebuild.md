@@ -15,6 +15,7 @@ tags: [mcp]
 eval_score: 1
 forks: 335
 pushed_at: "2026-12-17T02:18:23Z"
+mentions: 1
 ---
 
 ## What it is

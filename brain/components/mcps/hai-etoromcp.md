@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-30T09:27:47Z"
+pushed_at: "2026-11-13T23:56:13Z"
 ---
 ## What it is
 Provides a containerised MCP interface for Etoro trading, enabling secure SSH-authenticated interactions.

@@ -8,12 +8,12 @@ source_url: https://github.com/jamesanz/us-legal-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 38
+stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-10-15T22:49:47Z"
+forks: 12
+pushed_at: "2026-12-10T23:34:29Z"
 ---
 ## What it is
 MCP server `US Legal`, catalogued on PulseMCP. Integrates with multiple US government legal databases including Congress.gov, Federal Register, US Code, CourtListener, and Regulations.gov to provide intelligent search and retrieval of bills, votes, regulatory documents, court opinions, and public comments with relevance scoring for legal research, policy analysis, and compliance monitoring.

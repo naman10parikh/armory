@@ -8,13 +8,13 @@ source_url: https://github.com/oliverames/sprout-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-21T07:39:55Z"
+forks: 3
+pushed_at: "2026-12-24T11:32:34Z"
 ---
 ## What it is
 Provides full Sprout Social API coverage for AI-powered social media management, enabling analytics, inbox messages, listening, publishing, media uploads, and support cases through natural language.

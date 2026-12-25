@@ -8,12 +8,12 @@ source_url: https://github.com/hhopke/intervals-icu-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 102
+stars: 127
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 56
-pushed_at: "2026-10-18T11:41:33Z"
+forks: 71
+pushed_at: "2026-11-22T13:40:26Z"
 ---
 ## What it is
 MCP server `Intervals.icu`, catalogued on PulseMCP. Access Intervals.icu training, wellness, and performance data from AI assistants.

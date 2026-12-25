@@ -8,13 +8,13 @@ source_url: https://github.com/MrLesk/agents-council
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 73
+stars: 78
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 24
-pushed_at: "2026-02-22T17:25:37Z"
+forks: 26
+pushed_at: "2026-12-25T18:57:47Z"
 ---
 ## What it is
 The simplest way to bridge and collaborate across AI Agent sessions like Claude Code, Codex, Gemini, or Cursor. It allows your agents to combine their strengths to solve your most difficult tasks without leaving their current context.

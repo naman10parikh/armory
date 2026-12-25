@@ -8,12 +8,12 @@ source_url: https://github.com/laelluo/mi_note_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2025-10-24T06:28:10Z"
+forks: 2
+pushed_at: "2026-12-09T17:57:55Z"
 ---
 ## What it is
 MCP server `Xiaomi Notes`, catalogued on PulseMCP. Integrates with Xiaomi's cloud-based note-taking service to provide complete note and folder management, content searching, image uploads, and automated organization workflows with persistent authentication and session handling.

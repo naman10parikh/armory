@@ -16,7 +16,7 @@ related: [e2b-sandbox, firecrawl-mcp, browser-agent-security]
 tags: [browser, web-automation, stagehand, browserbase, act-extract-observe]
 forks: 1892
 pushed_at: "2026-12-23T21:04:38Z"
-mentions: 3
+mentions: 4
 ---
 
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T04:00:56Z"
+pushed_at: "2026-11-09T13:48:46Z"
 ---
 ## What it is
 Enables searching the Oakland Open Data catalog and querying datasets with Socrata SoQL. Provides access to metadata and rows from over 1000 live data sources via Pipeworx.

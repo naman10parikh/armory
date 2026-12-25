@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T19:57:20Z"
+pushed_at: "2026-11-24T06:11:41Z"
 ---
 ## What it is
 Enables LLMs to query IP addresses against free MaxMind GeoLite2 geolocation databases.

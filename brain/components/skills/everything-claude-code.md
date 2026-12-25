@@ -14,7 +14,7 @@ tags: [claude-code, agent-skills]
 stars: 294552
 forks: 43606
 pushed_at: "2026-10-30T03:06:42Z"
-mentions: 1
+mentions: 5
 ---
 ## What it is
 A large collection of resources for Claude Code across core engineering domains. Most resources stand alone, and the author's own workflow is optional.

@@ -1,0 +1,7 @@
+{
+  "name": "simular-ai-box-plugin",
+  "description": "box by Simular: plugins that add box (a cloud computer your agent drives over MCP) to Claude Code, DeepSeek Harness and other agents",
+  "source_repo": "simular-ai/box-plugin",
+  "source_url": "https://github.com/simular-ai/box-plugin",
+  "install": "# git clone --depth 1 https://github.com/simular-ai/box-plugin\n# See source for mcpServers config block"
+}

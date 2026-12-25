@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-09-08T11:12:07Z"
+pushed_at: "2026-11-11T12:02:40Z"
 ---
 ## What it is
 An MCP server for Apple Notes that enables semantic search and full CRUD operations through natural language.

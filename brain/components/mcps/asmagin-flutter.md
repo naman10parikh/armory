@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2025-02-20T03:12:41Z"
+pushed_at: "2026-11-10T09:30:40Z"
 ---
 ## What it is
 MCP server `Flutter`, catalogued on PulseMCP. Enables Flutter applications to communicate with MCP-compatible models, facilitating AI-driven features in mobile apps.

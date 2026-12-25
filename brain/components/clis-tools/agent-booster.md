@@ -15,7 +15,7 @@ verified_at: 2026-05-26
 related: [batch-operations, claude-harness]
 tags: [code-transform, deterministic, zero-llm, tooling, efficiency]
 forks: 0
-pushed_at: "2026-10-21T04:07:05Z"
+pushed_at: "2026-12-25T20:26:05Z"
 ---
 
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/phil65/mcp-server-llmling
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2025-11-25T00:23:06Z"
+pushed_at: "2026-12-10T15:15:39Z"
 ---
 ## What it is
 MCP server `LLMling`, catalogued on PulseMCP. Provides a YAML-based configuration system for LLM applications, enabling declarative setup of custom environments with resource management, tool execution, and prompt handling capabilities.

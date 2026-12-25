@@ -8,12 +8,12 @@ source_url: https://github.com/gauraviitkgp/news-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-21T05:18:07Z"
+pushed_at: "2026-12-25T10:32:33Z"
 ---
 ## What it is
 MCP server `NewzAI`, catalogued on PulseMCP. Real-time headlines and custom news search across 7 regions, free with Google sign-in.

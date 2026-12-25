@@ -8,12 +8,12 @@ source_url: https://github.com/rhel-lightspeed/linux-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 315
+stars: 337
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 66
-pushed_at: "2026-10-21T00:06:55Z"
+forks: 73
+pushed_at: "2026-12-21T20:06:23Z"
 ---
 ## What it is
 MCP server `Linux Admin`, catalogued on PulseMCP. Performs read-only Linux system administration, diagnostics, and troubleshooting on RHEL-based systems via SSH.

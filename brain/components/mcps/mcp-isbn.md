@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-25T00:26:39Z"
+pushed_at: "2026-11-09T14:12:11Z"
 ---
 ## What it is
 Validates and converts ISBN-10 and ISBN-13 numbers offline, checking check digits and supporting conversion between formats.

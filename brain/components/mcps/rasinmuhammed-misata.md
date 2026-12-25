@@ -8,12 +8,12 @@ source_url: https://github.com/rasinmuhammed/misata
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 70
+stars: 80
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-15T07:53:30Z"
+pushed_at: "2026-12-04T05:58:10Z"
 ---
 ## What it is
 MCP server `Misata`, catalogued on PulseMCP. Generates realistic, multi-table synthetic datasets from natural language descriptions, YAML schemas, or existing databases with referential integrity.

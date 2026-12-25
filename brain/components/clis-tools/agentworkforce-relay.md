@@ -1,0 +1,30 @@
+---
+name: agentworkforce-relay
+type: clis-tools
+description: >
+  Infrastructure for coding agents
+source_repo: AgentWorkforce/relay
+source_url: https://github.com/AgentWorkforce/relay
+license: unknown
+cli_compat: [claude, codex, cursor, gemini, opencode]
+maturity: experimental
+stars: 1216
+eval_score: null
+mentions: 3
+verified_at: 2026-12-25
+related: []
+tags: [sentinel-feed, clis-tools]
+forks: 123
+pushed_at: "2026-12-25T19:00:29Z"
+---
+## What it is
+Infrastructure for coding agents
+
+## When to use it
+See the source: https://github.com/AgentWorkforce/relay
+
+## How to install / invoke
+See the source README: https://github.com/AgentWorkforce/relay
+
+## Notes
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

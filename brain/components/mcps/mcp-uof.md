@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-30T05:27:51Z"
+pushed_at: "2026-12-15T08:42:50Z"
 ---
 ## What it is
 Wraps UOF (U-Office Force) SOAP/ASMX WebServices as MCP tools, enabling AI agents to perform enterprise workflow tasks like form query, application, approval, and case closure via Model Context Protocol.

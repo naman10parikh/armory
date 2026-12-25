@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, data-platforms]
 stars: 2
-forks: 0
+forks: 1
 pushed_at: "2026-04-19T13:21:40Z"
 ---
 ## What it is

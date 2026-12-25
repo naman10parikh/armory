@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 7
 forks: 1
-pushed_at: "2026-10-14T18:15:42Z"
+pushed_at: "2026-12-22T08:44:53Z"
 ---
 ## What it is
 Zero-config session continuity for Claude Code. Auto-captures context via Claude Hooks, provides 25 tools for memory, tasks, solutions, and knowledge graph. Multilingual semantic search (94+ languages) with cross-language retrieval.

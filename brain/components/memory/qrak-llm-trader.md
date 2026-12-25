@@ -8,14 +8,14 @@ source_url: https://github.com/qrak/LLM_trader
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 135
+stars: 143
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, memory]
-forks: 45
-pushed_at: "2026-10-21T01:08:47Z"
+forks: 49
+pushed_at: "2026-12-24T20:45:40Z"
 ---
 ## What it is
 LLM-powered Crypto Trading Framework with Vision AI chart analysis, real-time Neural Engine, and a live monitoring dashboard at semanticsignal.qrak.org. Features memory-augmented reasoning and professional risk metrics.

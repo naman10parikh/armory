@@ -8,11 +8,11 @@ source_url: https://github.com/killop/codedb-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 95
+stars: 92
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 7
 pushed_at: "2026-07-24T12:21:32Z"
 ---
 ## What it is

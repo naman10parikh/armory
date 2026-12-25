@@ -12,8 +12,8 @@ stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-09-30T02:14:56Z"
+forks: 2
+pushed_at: "2026-12-23T02:14:09Z"
 ---
 ## What it is
 MCP server `Trilium Notes`, catalogued on PulseMCP. Connects to Trilium Notes through its ETAPI for creating, editing, and searching notes, managing hierarchical relationships, adding metadata, and organizing content with calendar-based structures.

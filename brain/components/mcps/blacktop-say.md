@@ -8,12 +8,12 @@ source_url: https://github.com/blacktop/mcp-tts
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 74
+stars: 76
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-10-19T20:53:42Z"
+pushed_at: "2026-12-23T11:22:53Z"
 ---
 ## What it is
 MCP server `Say (Text-to-Speech)`, catalogued on PulseMCP. Provides text-to-speech capabilities through both native system voices and ElevenLabs integration, enabling vocalization of responses without leaving the conversation interface.

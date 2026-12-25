@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 1
 pushed_at: "2026-06-25T12:21:29Z"
+mentions: 1
 ---
 ## What it is
 MCP server wrapping the Explee B2B data API, enabling AI agents to search companies and people, enrich contact data, run AI agents, and manage deduplication lists.

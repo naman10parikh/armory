@@ -1,0 +1,30 @@
+---
+name: mit-han-lab-pear
+type: clis-tools
+description: >
+  Training Reasoning Models in Simulation to Natively Use Real Robots
+source_repo: mit-han-lab/pear
+source_url: https://github.com/mit-han-lab/pear
+license: unknown
+cli_compat: [claude, codex, cursor, gemini, opencode]
+maturity: experimental
+stars: 1500
+eval_score: null
+mentions: 2
+verified_at: 2026-12-25
+related: []
+tags: [sentinel-feed, clis-tools]
+forks: 87
+pushed_at: "2026-12-24T01:56:50Z"
+---
+## What it is
+Training Reasoning Models in Simulation to Natively Use Real Robots
+
+## When to use it
+See the source: https://github.com/mit-han-lab/pear
+
+## How to install / invoke
+See the source README: https://github.com/mit-han-lab/pear
+
+## Notes
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

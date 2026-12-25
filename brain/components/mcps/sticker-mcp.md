@@ -8,12 +8,12 @@ source_url: https://github.com/asashiki/sticker-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
+forks: 11
 pushed_at: "2026-09-19T08:05:09Z"
 ---
 ## What it is

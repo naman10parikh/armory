@@ -12,7 +12,7 @@ stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [crypto, mcp]
-forks: 9
+forks: 8
 pushed_at: "2025-04-01T03:34:38Z"
 ---
 

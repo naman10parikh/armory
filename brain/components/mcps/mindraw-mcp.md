@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-23T17:56:09Z"
+pushed_at: "2026-10-24T10:29:23Z"
 ---
 ## What it is
 A project-scoped MCP server that opens a Mindraw canvas from the active Codex workspace, with local sidebar preview and desktop app handoff.

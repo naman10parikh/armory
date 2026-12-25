@@ -8,14 +8,14 @@ source_url: https://github.com/snap-stanford/Biomni
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4001
+stars: 4164
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 728
-pushed_at: "2026-10-19T19:21:56Z"
+forks: 762
+pushed_at: "2026-12-21T19:27:48Z"
 ---
 ## What it is
 Biomni: a general-purpose biomedical AI agent

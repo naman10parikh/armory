@@ -8,13 +8,13 @@ source_url: https://github.com/RaphaelRegnier/vibe-annotations
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 185
+stars: 219
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 26
-pushed_at: "2026-10-06T10:34:47Z"
+forks: 32
+pushed_at: "2026-10-29T01:45:15Z"
 ---
 ## What it is
 MCP server that exposes web page annotations to AI coding agents, enabling automated implementation of visual feedback and design tweaks.

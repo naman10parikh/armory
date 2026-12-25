@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-10T12:11:48Z"
+pushed_at: "2026-12-24T20:13:57Z"
 ---
 ## What it is
 MCP server `Linggen`, catalogued on PulseMCP. Local-first memory layer for AI assistants with semantic codebase search

@@ -8,12 +8,12 @@ source_url: https://github.com/cupofowls/kroger-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 76
+stars: 86
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
-pushed_at: "2026-09-06T22:09:49Z"
+forks: 35
+pushed_at: "2026-10-23T22:55:14Z"
 ---
 ## What it is
 MCP server `Kroger`, catalogued on PulseMCP. Integrates with Kroger's grocery shopping API to enable store location management, product search with pricing and aisle information, cart operations, and order history management through OAuth2 authentication and local cart tracking.

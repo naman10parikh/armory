@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T23:25:00Z"
+pushed_at: "2026-12-16T09:27:19Z"
 ---
 ## What it is
 Enables Claude to access and manage your law firm's MyCase account, including cases, clients, tasks, invoices, and more.

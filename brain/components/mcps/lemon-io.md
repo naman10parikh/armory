@@ -8,13 +8,13 @@ source_url: https://github.com/lemon-io/lemon-io-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 54
+stars: 43
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 44
-pushed_at: "2026-09-10T15:06:34Z"
+forks: 33
+pushed_at: "2026-12-04T10:29:45Z"
 ---
 ## What it is
 Generate tailored job descriptions, hire senior developers and pull technical interview questions without leaving the conversation.

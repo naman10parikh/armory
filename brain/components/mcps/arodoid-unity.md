@@ -8,11 +8,11 @@ source_url: https://github.com/jackwrichards/unitymcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 526
+stars: 528
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 58
+forks: 59
 pushed_at: "2025-03-18T18:47:38Z"
 ---
 ## What it is

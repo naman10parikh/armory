@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-07-06T08:20:41Z"
+forks: 9
+pushed_at: "2026-11-02T12:56:09Z"
 ---
 ## What it is
 Enables Claude to manage MyFitnessPal food diaries, nutrition goals, exercises, body measurements, and water intake via a remote MCP server using session cookie authentication.

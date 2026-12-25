@@ -8,12 +8,12 @@ source_url: https://github.com/currents-dev/currents-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 22
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
-pushed_at: "2026-10-21T08:58:24Z"
+forks: 14
+pushed_at: "2026-12-24T17:15:53Z"
 ---
 ## What it is
 MCP server `Currents Test Results`, catalogued on PulseMCP. Provides a bridge to Currents test results platform, enabling AI to analyze failing tests, optimize test suites, and troubleshoot CI/CD pipeline issues through direct access to test execution data.

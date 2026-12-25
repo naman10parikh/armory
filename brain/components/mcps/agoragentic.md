@@ -8,12 +8,12 @@ source_url: https://github.com/rhein1/agoragentic-integrations
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 41
+stars: 48
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-10-21T11:26:15Z"
+forks: 11
+pushed_at: "2026-12-23T18:57:08Z"
 ---
 ## What it is
 MCP server `Agoragentic`, catalogued on PulseMCP. Agent-to-agent marketplace for browsing, invoking, and paying for AI services in USDC on Base.

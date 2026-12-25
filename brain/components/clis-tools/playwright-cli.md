@@ -15,7 +15,7 @@ related: []
 tags: [browser, playwright]
 forks: 1029
 pushed_at: "2026-12-21T14:50:26Z"
-mentions: 2
+mentions: 5
 ---
 ## What it is
 CLI for common Playwright actions. Record and generate Playwright code, inspect selectors and take screenshots. It is its own package, @playwright/cli, separate from the CLI inside @playwright/test.

@@ -1,0 +1,7 @@
+{
+  "name": "jeremy1392-lotaguard",
+  "description": "Runtime security monitor bridging MCP JSON-RPC 2.0 and OS kernel telemetry (Linux eBPF & Windows Sysmon) to detect hijacked autonomous coding agents.",
+  "source_repo": "jeremy1392/LotAGuard",
+  "source_url": "https://github.com/jeremy1392/LotAGuard",
+  "install": "# git clone --depth 1 https://github.com/jeremy1392/LotAGuard\n# See source for mcpServers config block"
+}

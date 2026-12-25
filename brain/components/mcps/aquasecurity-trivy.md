@@ -8,11 +8,11 @@ source_url: https://github.com/aquasecurity/trivy-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 53
+stars: 65
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 12
 pushed_at: "2025-12-17T16:02:32Z"
 ---
 ## What it is

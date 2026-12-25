@@ -8,13 +8,13 @@ source_url: https://github.com/malfoyslastname/character-card-spec-v2
 license: NOASSERTION
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 199
+stars: 208
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
-forks: 31
+forks: 33
 pushed_at: "2023-06-22T09:46:19Z"
 ---
 ## What it is

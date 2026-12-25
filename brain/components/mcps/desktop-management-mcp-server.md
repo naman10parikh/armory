@@ -8,13 +8,13 @@ source_url: https://github.com/rcobb2/desktop-management-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-15T20:23:52Z"
+pushed_at: "2026-12-21T19:38:48Z"
 ---
 ## What it is
 MCP server for managing devices via JAMF Pro and Microsoft Intune APIs, enabling AI assistants to query and control device management tasks.

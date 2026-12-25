@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-21T08:15:39Z"
+pushed_at: "2026-12-23T16:21:14Z"
 ---
 ## What it is
 MCP server `Google Docs`, catalogued on PulseMCP. Read, create, and edit Google Docs through OAuth-authenticated integration

@@ -8,13 +8,13 @@ source_url: https://github.com/Code-MonkeyZhang/cloud-music-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 44
+stars: 60
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-07-02T12:27:07Z"
+forks: 7
+pushed_at: "2026-12-15T14:18:02Z"
 ---
 ## What it is
 Enables AI agents to control NetEase Cloud Music playback, login, search, and get personalized recommendations through official APIs.

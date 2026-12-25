@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-08-14T17:17:31Z"
+pushed_at: "2026-12-15T20:21:51Z"
 ---
 ## What it is
 MCP server `WordPress`, catalogued on PulseMCP. Manages WordPress sites via the REST API, including posts, pages, media, and users.

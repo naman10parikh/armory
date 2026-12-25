@@ -8,13 +8,13 @@ source_url: https://github.com/danielmeint/todo-txt-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-01-20T20:58:27Z"
+pushed_at: "2026-12-05T13:49:54Z"
 ---
 ## What it is
 Connects AI assistants to todo.txt files, enabling task management through natural language while preserving plain text simplicity.

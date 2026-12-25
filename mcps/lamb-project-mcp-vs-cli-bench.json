@@ -1,0 +1,7 @@
+{
+  "name": "lamb-project-mcp-vs-cli-bench",
+  "description": "An open benchmark comparing MCP tool use against CLI tool use across agent scaffoldings and models.",
+  "source_repo": "Lamb-Project/mcp-vs-cli-bench",
+  "source_url": "https://github.com/Lamb-Project/mcp-vs-cli-bench",
+  "install": "# git clone --depth 1 https://github.com/Lamb-Project/mcp-vs-cli-bench\n# See source for mcpServers config block"
+}

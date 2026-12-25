@@ -11,7 +11,7 @@ maturity: experimental
 stars: 166380
 forks: 17434
 eval_score: null
-mentions: null
+mentions: 2
 pushed_at: "2026-12-21T16:04:47Z"
 verified_at: 2026-09-07
 related: []

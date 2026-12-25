@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-20T14:12:04Z"
+pushed_at: "2026-12-06T10:03:00Z"
 ---
 ## What it is
 MCP server `Dredd`, catalogued on PulseMCP. Pre-flight security checks for MCP agents: blocks compromised dependencies and tool drift with HMAC signing.

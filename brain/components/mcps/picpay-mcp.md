@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-30T19:39:01Z"
+pushed_at: "2026-11-20T23:14:24Z"
 ---
 ## What it is
 Connect your PicPay account to Claude, ChatGPT, and AI agents via Open Finance Brazil to query balances, statements, credit card bills, and investments in natural language. Read-only.

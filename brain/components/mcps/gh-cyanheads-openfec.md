@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-09T04:55:11Z"
+pushed_at: "2026-12-25T09:32:23Z"
 ---
 ## What it is
 MCP server `OpenFEC Campaign Finance`, catalogued on PulseMCP. Query U.S. Federal Election Commission campaign finance data.

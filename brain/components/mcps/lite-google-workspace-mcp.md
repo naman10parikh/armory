@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-13T16:08:18Z"
+pushed_at: "2026-11-23T02:55:33Z"
 ---
 ## What it is
 Lightweight MCP server for Gmail and Google Calendar, enabling email and calendar management via natural language with per-account processes.

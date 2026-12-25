@@ -8,13 +8,13 @@ source_url: https://github.com/GuangminJu/mellos-mapping
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 113
+stars: 121
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-10-13T08:40:42Z"
+pushed_at: "2026-12-04T22:41:57Z"
 ---
 ## What it is
 MCP server that provides a live, terminal-native layered dependency map for AI coding assistants, with tools to track and visualize development progress in real time.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T23:01:11Z"
+pushed_at: "2026-11-09T13:31:17Z"
 ---
 ## What it is
 Enables querying and searching City of Puyallup GIS open geospatial datasets (parcels, zoning, public works) using natural language or direct tool calls.

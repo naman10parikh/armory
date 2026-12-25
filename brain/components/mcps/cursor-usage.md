@@ -8,13 +8,13 @@ source_url: https://github.com/ofershap/cursor-usage-plugin
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-02-20T08:21:30Z"
+pushed_at: "2026-12-15T16:07:46Z"
 ---
 ## What it is
 MCP server that wraps Cursor Enterprise API to enable AI agents to answer questions about team spending, usage, and model adoption.

@@ -8,13 +8,13 @@ source_url: https://github.com/datalattice/mcp-chainladder
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-14T22:23:27Z"
+pushed_at: "2026-11-22T18:34:04Z"
 ---
 ## What it is
 Enables to perform actuarial chain-ladder reserving calculations, including IBNR estimation, ultimate projections, Mack stochastic error estimates, and diagnostic tests, through natural language conversation with Claude.

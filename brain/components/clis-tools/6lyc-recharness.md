@@ -8,14 +8,14 @@ source_url: https://github.com/6lyc/RecHarness
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14
+stars: 22
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1
-pushed_at: "2026-09-21T09:30:46Z"
+forks: 2
+pushed_at: "2026-12-16T07:36:00Z"
 ---
 ## What it is
 RecHarness: A Bandit-Routed Agentic Harness for Self-Evolving Recommender Systems

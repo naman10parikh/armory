@@ -8,12 +8,12 @@ source_url: https://github.com/regenrek/deepwiki-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1385
+stars: 1398
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 81
-pushed_at: "2026-03-20T22:38:26Z"
+forks: 79
+pushed_at: "2026-11-22T16:24:25Z"
 ---
 ## What it is
 MCP server `DeepWiki Markdown Converter`, catalogued on PulseMCP. Converts DeepWiki repositories into well-formatted Markdown, maintaining links between pages while removing headers, footers, navigation elements, and ads for clean documentation extraction.

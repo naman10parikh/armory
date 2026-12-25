@@ -8,12 +8,12 @@ source_url: https://github.com/hotricenoodles/crosslink
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 481
+stars: 565
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 35
-pushed_at: "2026-10-21T03:12:22Z"
+forks: 43
+pushed_at: "2026-12-25T11:33:42Z"
 ---
 ## What it is
 MCP server `Crosslink`, catalogued on PulseMCP. Open-source LLM proxy gateway with integrated MCP gateway, supporting multi-provider routing, load balancing, rate limiting, caching, and HTTP/SSE transport.

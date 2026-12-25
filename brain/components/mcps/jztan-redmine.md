@@ -8,12 +8,12 @@ source_url: https://github.com/jztan/redmine-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 86
+stars: 101
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 41
-pushed_at: "2026-10-19T21:14:02Z"
+forks: 49
+pushed_at: "2026-12-25T17:07:34Z"
 ---
 ## What it is
 MCP server `Redmine`, catalogued on PulseMCP. Integrates with Redmine project management systems for issue tracking, project coordination, and file management

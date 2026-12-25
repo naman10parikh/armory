@@ -8,13 +8,13 @@ source_url: https://github.com/mysleekdesigns/crawlforge-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-20T22:19:02Z"
+forks: 2
+pushed_at: "2026-12-23T21:16:40Z"
 ---
 ## What it is
 Provides 27 MCP-native tools for web scraping, crawling, deep research, and autonomous extraction, delivering clean Markdown and structured JSON from any website.

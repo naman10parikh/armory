@@ -8,13 +8,13 @@ source_url: https://github.com/HasData/booking-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-12T14:33:48Z"
+forks: 1
+pushed_at: "2026-12-08T07:02:11Z"
 ---
 ## What it is
 Enables MCP clients to search stays by destination and dates with rich filters and read full property details as structured JSON, without needing a Booking.com account or self-hosting.

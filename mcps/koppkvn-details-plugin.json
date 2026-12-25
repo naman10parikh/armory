@@ -1,0 +1,7 @@
+{
+  "name": "koppkvn-details-plugin",
+  "description": "Details MCP: cited by 1 practitioner note in the Sentinel brain.",
+  "source_repo": "koppkvn/details-plugin",
+  "source_url": "https://github.com/koppkvn/details-plugin",
+  "install": "# git clone --depth 1 https://github.com/koppkvn/details-plugin\n# See source for mcpServers config block"
+}

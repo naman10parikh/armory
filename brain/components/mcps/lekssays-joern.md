@@ -8,12 +8,12 @@ source_url: https://github.com/lekssays/codebadger
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 176
+stars: 196
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-08-31T11:38:23Z"
+forks: 26
+pushed_at: "2026-12-13T09:37:48Z"
 ---
 ## What it is
 MCP server `Joern`, catalogued on PulseMCP. Provides static code analysis capabilities using Joern's Code Property Graph technology in Docker environments, automatically detecting programming languages and executing security vulnerability detection, code quality assessment, and metrics calculation queries.

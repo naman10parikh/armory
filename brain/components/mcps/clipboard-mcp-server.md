@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/clipboard-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-07T13:11:18Z"
+pushed_at: "2026-12-25T19:36:52Z"
 ---
 ## What it is
 Read, write, and inspect the system clipboard across macOS, Linux (X11/Wayland), and Windows via MCP.

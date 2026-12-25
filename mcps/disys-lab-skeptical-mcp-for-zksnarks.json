@@ -1,0 +1,7 @@
+{
+  "name": "disys-lab-skeptical-mcp-for-zksnarks",
+  "description": "LLM agent that runs zero-knowledge proofs in plain English, with skeptical MCP tools that check, fill in or override the model's tool arguments. +23 points task completion across 3 model families. Code, data, paper.",
+  "source_repo": "disys-lab/Skeptical-MCP-For-zkSNARKs",
+  "source_url": "https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs",
+  "install": "# git clone --depth 1 https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs\n# See source for mcpServers config block"
+}

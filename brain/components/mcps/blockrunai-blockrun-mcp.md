@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 391
-forks: 41
-pushed_at: "2026-10-20T19:26:50Z"
+stars: 392
+forks: 42
+pushed_at: "2026-12-21T15:36:33Z"
 ---
 ## What it is
 Access 30+ AI models (GPT-5, Claude, Gemini, Grok, DeepSeek) without API keys. Pay-per-use via x402 micropayments with USDC on Base.

@@ -8,12 +8,12 @@ source_url: https://github.com/VikashLoomba/MCP-Server-Playwright
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 297
+stars: 298
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 51
+forks: 53
 pushed_at: "2025-06-05T21:48:28Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/pinchtab/pinchtab
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10417
+stars: 10670
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 779
-pushed_at: "2026-10-16T17:32:31Z"
+forks: 788
+pushed_at: "2026-12-22T22:43:58Z"
 ---
 ## What it is
 High-performance browser automation bridge and multi-instance orchestrator with advanced stealth injection and real-time dashboard.

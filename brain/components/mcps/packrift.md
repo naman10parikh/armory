@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-27T20:09:09Z"
+pushed_at: "2026-11-24T13:58:37Z"
 ---
 ## What it is
 MCP server `Packrift`, catalogued on PulseMCP. Enables AI agents to search packaging inventory, check pricing, recommend boxes, estimate shipping, and generate checkout links for Packrift.

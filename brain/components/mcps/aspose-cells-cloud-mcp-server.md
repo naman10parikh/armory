@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-12T00:13:54Z"
+pushed_at: "2026-12-02T00:04:55Z"
 ---
 ## What it is
 Automates Microsoft Excel spreadsheet creation and editing via MCP tools for any MCP-compatible client.

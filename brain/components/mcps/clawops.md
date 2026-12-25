@@ -8,13 +8,13 @@ source_url: https://github.com/dfridkin/clawops
 license: Mozilla Public License 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T03:47:50Z"
+pushed_at: "2026-12-15T19:54:18Z"
 ---
 ## What it is
 MCP-native infrastructure ops for deploying and managing self-hosted OpenClaw instances across cloud providers or local VMs, with read-only mode, destructive-action confirmation, and audit logs.

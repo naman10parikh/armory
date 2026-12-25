@@ -12,8 +12,8 @@ stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-04-17T21:14:07Z"
+forks: 8
+pushed_at: "2026-11-02T03:30:01Z"
 ---
 ## What it is
 MCP server `Google Flights`, catalogued on PulseMCP. Google Flights integration with 12 tools — search flights, track prices, compare cabins, analyze layovers, and view carbon emissions.

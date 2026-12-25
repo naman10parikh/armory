@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T21:43:56Z"
+pushed_at: "2026-11-09T14:43:58Z"
 ---
 ## What it is
 MCP server for Statistics Norway (SSB) PxWebApi, enabling table metadata queries via a single tool.

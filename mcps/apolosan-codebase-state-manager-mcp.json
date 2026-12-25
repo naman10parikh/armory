@@ -1,0 +1,7 @@
+{
+  "name": "apolosan-codebase-state-manager-mcp",
+  "description": "Codebase State Manager MCP - A sophisticated Model Context Protocol (MCP) server for managing codebase states with version control, graph database tracking, and containerized execution environments.",
+  "source_repo": "apolosan/codebase_state_manager_mcp",
+  "source_url": "https://github.com/apolosan/codebase_state_manager_mcp",
+  "install": "# git clone --depth 1 https://github.com/apolosan/codebase_state_manager_mcp\n# See source for mcpServers config block"
+}

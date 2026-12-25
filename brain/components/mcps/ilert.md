@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2025-09-04T08:38:27Z"
+pushed_at: "2026-12-16T17:57:07Z"
 ---
 ## What it is
 MCP server `ilert`, catalogued on PulseMCP. Integrates with ilert's alerting and incident management platform to provide direct access to alerting workflows, incident data, and on-call management through a remote HTTP transport requiring only API key authentication.

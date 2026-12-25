@@ -8,11 +8,11 @@ source_url: https://github.com/jackkuo666/biorxiv-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 26
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 11
 pushed_at: "2025-03-18T13:21:12Z"
 ---
 ## What it is

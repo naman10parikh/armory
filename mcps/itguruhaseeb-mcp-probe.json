@@ -1,0 +1,7 @@
+{
+  "name": "itguruhaseeb-mcp-probe",
+  "description": "Lint and health-check any Model Context Protocol (MCP) server over stdio — handshake, tools/list, JSON Schema validation, latency, safe round-trips.",
+  "source_repo": "itguruhaseeb/mcp-probe",
+  "source_url": "https://github.com/itguruhaseeb/mcp-probe",
+  "install": "# git clone --depth 1 https://github.com/itguruhaseeb/mcp-probe\n# See source for mcpServers config block"
+}

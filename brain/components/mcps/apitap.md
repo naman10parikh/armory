@@ -8,12 +8,12 @@ source_url: https://github.com/n1byn1kt/apitap
 license: Business Source License 1.1
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 130
+stars: 132
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
+forks: 13
 pushed_at: "2026-10-21T00:46:59Z"
 ---
 ## What it is

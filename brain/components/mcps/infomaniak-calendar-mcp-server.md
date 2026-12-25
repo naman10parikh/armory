@@ -8,13 +8,13 @@ source_url: https://github.com/Infomaniak/mcp-server-calendar
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-21T08:26:22Z"
+pushed_at: "2026-12-23T12:52:01Z"
 ---
 ## What it is
 Enables calendar management via Infomaniak's API, allowing users to list calendars, search events, and create events.

@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 3691
 pushed_at: "2026-12-23T11:09:49Z"
+mentions: 1
 ---
 ## What it is
 MCP server `n8n`, catalogued on PulseMCP. Integrates with n8n workflow automation platform to provide conversational access to 525+ nodes including AI-capable nodes and triggers, enabling natural language workflow creation, validation, and management without requiring direct platform knowledge.

@@ -8,12 +8,12 @@ source_url: https://github.com/fr0ster/mcp-calm-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 8
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-17T13:10:14Z"
+forks: 2
+pushed_at: "2026-12-24T11:45:16Z"
 ---
 ## What it is
 MCP server `SAP Cloud ALM`, catalogued on PulseMCP. Provides AI agents access to SAP Cloud ALM through 54 tools spanning features, tasks, test cases, documents, projects, hierarchy, analytics, logs, and process monitoring.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-10T20:53:32Z"
+pushed_at: "2026-12-06T18:34:02Z"
 ---
 ## What it is
 MCP server `GTM Alpha Consultant`, catalogued on PulseMCP. Professional Go-To-Market strategy consultation with EPIC framework analysis

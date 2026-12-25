@@ -8,14 +8,14 @@ source_url: https://github.com/Mercor-Intelligence/ApexAgents-SkyRL-Recipe
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 217
+stars: 231
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 17
-pushed_at: "2026-09-01T18:55:50Z"
+forks: 20
+pushed_at: "2026-12-22T01:49:52Z"
 ---
 ## What it is
 RL-training knowledge-work agents on APEX-Agents data with SkyRL + Harbor

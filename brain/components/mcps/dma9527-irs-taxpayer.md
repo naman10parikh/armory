@@ -8,12 +8,12 @@ source_url: https://github.com/dma9527/irs-taxpayer-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-09-18T14:39:24Z"
+pushed_at: "2026-12-23T14:34:16Z"
 ---
 ## What it is
 MCP server `IRS Taxpayer`, catalogued on PulseMCP. 39 US tax calculation tools covering federal, state, credits, deductions, and retirement planning.

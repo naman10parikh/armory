@@ -8,11 +8,11 @@ source_url: https://github.com/danialadzhar/mcp-whatsapp-claude-desktop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-04-23T08:36:27Z"
 ---
 ## What it is

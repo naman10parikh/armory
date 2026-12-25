@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-03-12T12:44:42Z"
+pushed_at: "2026-12-23T00:48:52Z"
 ---
 ## What it is
 MCP server that wraps any REST API with an OpenAPI spec, dynamically creating MCP tools at runtime without code generation.

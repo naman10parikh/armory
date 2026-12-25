@@ -8,11 +8,11 @@ source_url: https://github.com/omega-memory/omega-memory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 225
+stars: 234
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
+forks: 36
 pushed_at: "2026-10-09T16:23:33Z"
 ---
 ## What it is

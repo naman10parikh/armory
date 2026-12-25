@@ -10,7 +10,7 @@ cli_compat: []
 maturity: stable
 stars: 1732
 eval_score: 1
-mentions: null
+mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [deploy-infra]

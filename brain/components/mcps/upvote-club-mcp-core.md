@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-12T15:00:56Z"
+pushed_at: "2026-11-11T03:36:05Z"
 ---
 ## What it is
 Provides tools to interact with the Upvote.club Public API, including creating tasks, checking task status, listing platforms, and more.

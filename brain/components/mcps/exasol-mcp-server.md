@@ -8,13 +8,13 @@ source_url: https://github.com/exasol/mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 19
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-10-20T05:45:35Z"
+forks: 5
+pushed_at: "2026-12-23T14:43:05Z"
 ---
 ## What it is
 Provides an LLM access to the Exasol database via MCP tools, enabling reading of database metadata and execution of data reading queries.

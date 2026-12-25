@@ -8,13 +8,13 @@ source_url: https://github.com/timaliev/mcp_ocr
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-08T21:42:14Z"
+pushed_at: "2026-11-09T18:02:38Z"
 ---
 ## What it is
 Modular OCR MCP server supporting Apple Vision, PaddleOCR, and PaddleOCR-VL backends. Enables text, layout, table, formula, and chart extraction from images via natural language.

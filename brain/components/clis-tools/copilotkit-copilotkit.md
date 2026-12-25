@@ -8,14 +8,14 @@ source_url: https://github.com/CopilotKit/CopilotKit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 38155
+stars: 39409
 eval_score: null
-mentions: 4
+mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 4755
-pushed_at: "2026-10-21T10:48:30Z"
+forks: 4929
+pushed_at: "2026-12-23T19:28:06Z"
 ---
 ## What it is
 The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more.  Makers of the AG-UI Protocol

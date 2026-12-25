@@ -8,13 +8,14 @@ source_url: https://github.com/opus-pro/opusclip-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-09-20T07:10:06Z"
+forks: 4
+pushed_at: "2026-11-23T06:06:54Z"
+mentions: 1
 ---
 ## What it is
 Turn long videos into AI-curated short clips. Submit a video file or URL and OpusClip finds the best moments, adds captions, reframes to vertical, and returns ready-to-post clips.

@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/faa-aircraft-registry-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-17T23:01:51Z"
+pushed_at: "2026-12-25T15:59:05Z"
 ---
 ## What it is
 Enables offline lookup and search of the US civil aircraft registry by N-number, owner, type, or state, returning detailed aircraft and ownership information.

@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, communication]
 stars: 87
-forks: 15
+forks: 16
 pushed_at: "2026-01-27T15:00:41Z"
 ---
 ## What it is

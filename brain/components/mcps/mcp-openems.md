@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 3
 pushed_at: "2026-11-21T20:09:18Z"
+mentions: 1
 ---
 ## What it is
 Enables AI-assisted design of antennas and electromagnetic structures using openEMS FDTD simulation, with analytical dimension calculators and full-wave script generation.

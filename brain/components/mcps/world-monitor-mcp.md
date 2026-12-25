@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 14643
 pushed_at: "2026-12-19T13:00:20Z"
+mentions: 1
 ---
 ## What it is
 MCP server for real-time global intelligence, AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking, enabling agents and scripts to access curated news feeds, country instability indices, and market data.

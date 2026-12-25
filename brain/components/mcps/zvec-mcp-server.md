@@ -8,13 +8,13 @@ source_url: https://github.com/zvec-ai/zvec-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-04-15T09:17:28Z"
+forks: 2
+pushed_at: "2026-12-23T03:21:49Z"
 ---
 ## What it is
 Enables LLMs to interact with Zvec vector database through tools for collection management, document operations, vector search, and AI-powered embeddings.

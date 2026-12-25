@@ -8,13 +8,13 @@ source_url: https://github.com/IshaanDugar/waveq
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-13T20:48:45Z"
+pushed_at: "2026-12-06T14:19:39Z"
 ---
 ## What it is
 Local MCP server for querying VCD waveform files via SQLite; enables AI agents to ask precise questions about signal values, transitions, and clock cycles without dumping raw VCD text.

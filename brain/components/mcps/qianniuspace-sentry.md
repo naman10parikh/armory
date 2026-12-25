@@ -8,11 +8,11 @@ source_url: https://github.com/mcp-100/mcp-sentry
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 22
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 8
 pushed_at: "2025-07-18T09:02:32Z"
 ---
 ## What it is

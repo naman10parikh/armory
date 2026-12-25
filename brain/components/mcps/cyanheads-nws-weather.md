@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/nws-weather-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-17T23:12:42Z"
+pushed_at: "2026-12-15T14:37:06Z"
 ---
 ## What it is
 MCP server `NWS Weather`, catalogued on PulseMCP. Real-time US weather data via the National Weather Service API — forecasts, alerts, and observations.

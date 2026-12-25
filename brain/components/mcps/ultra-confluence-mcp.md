@@ -8,13 +8,13 @@ source_url: https://github.com/criblio/ultra-confluence-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-16T00:23:55Z"
+pushed_at: "2026-12-18T00:23:09Z"
 ---
 ## What it is
 A Model Context Protocol server for Confluence Cloud that aggressively trims API responses to reduce token usage, with features like disk offload and tunable tool surface.

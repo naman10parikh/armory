@@ -8,11 +8,11 @@ source_url: https://github.com/honeybluesky/mcp-unipile
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2025-01-07T07:39:31Z"
 ---
 ## What it is

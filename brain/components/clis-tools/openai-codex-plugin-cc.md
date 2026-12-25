@@ -10,7 +10,7 @@ cli_compat: [claude]
 maturity: experimental
 stars: 36166
 eval_score: null
-mentions: 1
+mentions: 5
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools, plugin, code-review]

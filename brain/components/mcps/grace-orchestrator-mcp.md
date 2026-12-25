@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-28T13:36:41Z"
+pushed_at: "2026-12-02T11:57:33Z"
 ---
 ## What it is
 MCP server orchestrating local multi-agent workflows with gated lifecycle, handoff events, and host-level continuation.

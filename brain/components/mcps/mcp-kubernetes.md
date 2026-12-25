@@ -8,13 +8,13 @@ source_url: https://github.com/dockndevai/mcp-kubernetes
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T03:55:41Z"
+pushed_at: "2026-12-21T03:42:18Z"
 ---
 ## What it is
 Enables MCP clients to inspect and operate Kubernetes clusters across multiple contexts, with read-only/read-write/admin access modes and security flags controlling namespaces, contexts, deletes, applies, and exec.

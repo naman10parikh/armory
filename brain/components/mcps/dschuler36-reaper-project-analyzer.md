@@ -8,12 +8,12 @@ source_url: https://github.com/dschuler36/reaper-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 131
+stars: 139
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
-pushed_at: "2026-10-16T00:09:22Z"
+forks: 15
+pushed_at: "2026-10-31T01:20:19Z"
 ---
 ## What it is
 MCP server `Reaper`, catalogued on PulseMCP. Integrates with Reaper digital audio workstation to extract structured data from project files, enabling analysis and interaction with audio production elements.

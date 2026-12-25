@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-19T18:55:27Z"
+pushed_at: "2026-12-22T13:26:03Z"
 ---
 ## What it is
 MCP server `Abnormal Security`, catalogued on PulseMCP. Community MCP integration for Abnormal Security, enabling AI agents to access email threat cases and trigger remediation.

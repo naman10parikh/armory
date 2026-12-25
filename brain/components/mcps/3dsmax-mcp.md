@@ -8,13 +8,13 @@ source_url: https://github.com/cl0nazepamm/3dsmax-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 326
+stars: 481
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 49
-pushed_at: "2026-10-15T22:17:42Z"
+forks: 66
+pushed_at: "2026-12-22T22:07:49Z"
 ---
 ## What it is
 Connect AI agents to Autodesk 3ds Max through the Model Context Protocol, enabling natural language control of scene creation, materials, modifiers, rendering, and plugin workflows.

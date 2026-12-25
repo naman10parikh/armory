@@ -8,13 +8,13 @@ source_url: https://github.com/AIops-tools/TrueNAS-AIops
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-15T09:17:21Z"
+pushed_at: "2026-10-30T01:36:40Z"
 ---
 ## What it is
 AI-powered MCP server for TrueNAS SCALE storage operations with governance and safety features, enabling management of pools, datasets, snapshots, disks, alerts, and services.

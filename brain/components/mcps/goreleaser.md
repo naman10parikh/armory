@@ -8,12 +8,12 @@ source_url: https://github.com/goreleaser/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-10-20T02:40:54Z"
+forks: 6
+pushed_at: "2026-12-14T10:04:36Z"
 ---
 ## What it is
 MCP server `GoReleaser`, catalogued on PulseMCP. Integrates with GoReleaser's configuration engine to provide validation, deprecation fixes, and documentation access for maintaining and modernizing release pipeline configurations.

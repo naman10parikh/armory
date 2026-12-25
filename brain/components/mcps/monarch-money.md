@@ -12,8 +12,8 @@ stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-09-15T04:35:00Z"
+forks: 10
+pushed_at: "2026-11-28T23:55:10Z"
 ---
 ## What it is
 MCP server `Monarch Money`, catalogued on PulseMCP. Integrates with Monarch Money for accounts, transactions, budgets, cashflow, investments, and credit history.

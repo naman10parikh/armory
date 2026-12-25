@@ -8,13 +8,13 @@ source_url: https://github.com/healthchainai/HealthChain
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 229
+stars: 235
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 44
-pushed_at: "2026-10-19T18:26:45Z"
+forks: 47
+pushed_at: "2026-12-22T05:26:06Z"
 ---
 ## What it is
 Typed, validated FHIR tools for healthcare AI agents — build, read, validate, and code FHIR resources from a patient bundle, with terminology lookup and machine-readable validation reports built for fix-and-retry.

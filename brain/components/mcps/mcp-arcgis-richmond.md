@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T23:01:35Z"
+pushed_at: "2026-11-09T13:31:23Z"
 ---
 ## What it is
 Enables searching and querying City of Richmond GIS open geospatial datasets such as parcels, zoning, and public works via ArcGIS services.

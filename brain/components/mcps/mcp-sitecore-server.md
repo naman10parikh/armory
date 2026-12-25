@@ -8,13 +8,13 @@ source_url: https://github.com/Antonytm/mcp-sitecore-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 52
+stars: 53
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
-pushed_at: "2026-10-13T20:19:12Z"
+forks: 22
+pushed_at: "2026-11-13T14:54:49Z"
 ---
 ## What it is
 MCP server for Sitecore that provides tools to interact with Sitecore via GraphQL, Item Service API, and Sitecore PowerShell Extensions, enabling content and security management.

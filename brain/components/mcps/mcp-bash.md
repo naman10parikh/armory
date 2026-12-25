@@ -8,12 +8,12 @@ source_url: https://github.com/patrickomatik/mcp-bash
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 36
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
+forks: 17
 pushed_at: "2025-04-14T17:22:56Z"
 ---
 ## What it is

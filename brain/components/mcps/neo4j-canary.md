@@ -12,8 +12,8 @@ stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-20T20:30:04Z"
+forks: 2
+pushed_at: "2026-12-16T00:22:53Z"
 ---
 ## What it is
 MCP server `Neo4j Canary`, catalogued on PulseMCP. Experimental Neo4j graph database MCP integration with Cypher query support, providing early access to features ahead of the official release.

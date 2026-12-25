@@ -8,12 +8,12 @@ source_url: https://github.com/joshuayoes/ios-simulator-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2193
+stars: 2249
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 99
-pushed_at: "2026-08-13T16:39:55Z"
+forks: 101
+pushed_at: "2026-12-13T17:52:13Z"
 ---
 ## What it is
 MCP server `iOS Simulator`, catalogued on PulseMCP. Enables Claude to control iOS simulators for testing and debugging applications by providing tools for UI interaction, element inspection, and device information retrieval through Facebook's IDB tool.

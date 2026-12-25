@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T04:25:41Z"
+pushed_at: "2026-12-24T02:36:10Z"
 ---
 ## What it is
 Text summarization and extraction MCP server by MEOK AI Labs, featuring EU AI Act compliance and easy installation.

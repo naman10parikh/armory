@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-21T11:53:06Z"
+forks: 1
+pushed_at: "2026-12-25T04:35:48Z"
 ---
 ## What it is
 Enables AI agents to query cryptographically verified facts with zero-knowledge proofs, selective disclosure, and tamper-evident provenance.

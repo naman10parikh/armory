@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 28
 pushed_at: "2026-12-16T18:26:00Z"
+mentions: 1
 ---
 ## What it is
 Self improving QA agent for software teams

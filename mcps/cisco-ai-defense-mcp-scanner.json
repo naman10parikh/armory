@@ -1,0 +1,7 @@
+{
+  "name": "cisco-ai-defense-mcp-scanner",
+  "description": "Scan MCP servers for potential threats & security findings.",
+  "source_repo": "cisco-ai-defense/mcp-scanner",
+  "source_url": "https://github.com/cisco-ai-defense/mcp-scanner",
+  "install": "# git clone --depth 1 https://github.com/cisco-ai-defense/mcp-scanner\n# See source for mcpServers config block"
+}

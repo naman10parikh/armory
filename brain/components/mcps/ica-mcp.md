@@ -8,13 +8,13 @@ source_url: https://github.com/kanylbullen/ica-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-07-31T13:55:02Z"
+forks: 2
+pushed_at: "2026-12-07T16:42:15Z"
 ---
 ## What it is
 Enables AI agents to read and edit ICA shopping lists in natural language, using an unofficial interface to ICA's private API.

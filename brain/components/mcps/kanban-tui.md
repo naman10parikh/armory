@@ -8,13 +8,13 @@ source_url: https://github.com/Zaloog/kanban-tui
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 286
+stars: 293
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 21
-pushed_at: "2026-08-28T15:46:54Z"
+pushed_at: "2026-11-29T12:53:25Z"
 ---
 ## What it is
 MCP server for kanban-tui, a terminal-based task manager, that exposes task, board, and column management commands for AI agents to interact with.

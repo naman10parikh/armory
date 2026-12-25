@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
-stars: 58
+stars: 61
 forks: 16
-pushed_at: "2026-10-21T11:12:30Z"
+pushed_at: "2026-12-11T15:14:19Z"
 ---
 ## What it is
 Embeds Snyk's security engines into agentic workflows. Secures AI-generated code in real-time and accelerates the fixing vulnerability backlogs.

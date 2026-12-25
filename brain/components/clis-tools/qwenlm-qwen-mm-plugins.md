@@ -8,14 +8,14 @@ source_url: https://github.com/QwenLM/Qwen-MM-Plugins
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3146
+stars: 3255
 eval_score: 1
 mentions: 1
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 214
-pushed_at: "2026-10-11T05:16:53Z"
+forks: 241
+pushed_at: "2026-12-08T10:09:56Z"
 ---
 ## What it is
 Make any agent harness multimodal-native.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-15T04:10:27Z"
+pushed_at: "2026-12-24T04:08:01Z"
 ---
 ## What it is
 Enables AI agents to access and manage project guidelines, documentation, and context through a structured content system with template support and workflow management.

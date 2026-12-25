@@ -8,12 +8,12 @@ source_url: https://github.com/harusame64/desktop-touch-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 22
+stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-21T12:41:06Z"
+pushed_at: "2026-12-23T06:15:48Z"
 ---
 ## What it is
 MCP server `Desktop Touch`, catalogued on PulseMCP. Windows desktop automation MCP server — screenshots, mouse/keyboard, Windows UI Automation, Chrome DevTools Protocol, and workflow batching across 57 tools.

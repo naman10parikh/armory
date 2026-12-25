@@ -1,0 +1,7 @@
+{
+  "name": "vercel-mcp-handler",
+  "description": "Easily spin up an MCP Server on Next.js, Nuxt, Svelte, and more",
+  "source_repo": "vercel/mcp-handler",
+  "source_url": "https://github.com/vercel/mcp-handler",
+  "install": "# git clone --depth 1 https://github.com/vercel/mcp-handler\n# See source for mcpServers config block"
+}

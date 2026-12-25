@@ -8,13 +8,13 @@ source_url: https://github.com/RavioleLabs/predmcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-10T23:10:30Z"
+pushed_at: "2026-11-30T12:26:46Z"
 ---
 ## What it is
 Safe, read-only market data for AI trading agents, offering 44 tools to query prediction markets, perpetuals, and cross-venue signals without the ability to execute trades.

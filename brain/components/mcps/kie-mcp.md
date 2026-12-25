@@ -8,13 +8,13 @@ source_url: https://github.com/elibarnett/kie-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-19T15:37:02Z"
+forks: 6
+pushed_at: "2026-12-21T14:06:59Z"
 ---
 ## What it is
 A comprehensive Model Context Protocol server for the kie.ai generation API, providing access to 47+ image models, 86+ video models, and 20+ audio tools with deep model intelligence.

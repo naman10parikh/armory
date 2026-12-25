@@ -8,13 +8,13 @@ source_url: https://github.com/openfate-ai/bazi-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 159
+stars: 178
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 23
-pushed_at: "2026-09-20T21:41:19Z"
+forks: 27
+pushed_at: "2026-12-03T06:54:29Z"
 ---
 ## What it is
 Enables AI agents to calculate deterministic Bazi (Four Pillars) charts with True Solar Time and Earthly Branch interactions, avoiding LLM hallucination of calendrical math.

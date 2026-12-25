@@ -8,13 +8,13 @@ source_url: https://github.com/ehs208/TimeTree-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 27
+stars: 46
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-10-18T13:34:11Z"
+forks: 12
+pushed_at: "2026-12-20T10:46:05Z"
 ---
 ## What it is
 Unofficial MCP server for accessing and managing TimeTree calendar data, including events, memos, and comments, with secure email/password authentication.

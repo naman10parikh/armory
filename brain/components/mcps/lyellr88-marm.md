@@ -8,12 +8,12 @@ source_url: https://github.com/lyellr88/marm-systems
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 422
+stars: 441
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 94
-pushed_at: "2026-10-21T02:55:14Z"
+forks: 95
+pushed_at: "2026-12-24T01:24:06Z"
 ---
 ## What it is
 MCP server `MARM Systems`, catalogued on PulseMCP. Persistent memory system with semantic search for AI agents

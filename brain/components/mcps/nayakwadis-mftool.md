@@ -8,12 +8,12 @@ source_url: https://github.com/nayakwadis/mftool-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-09-22T09:00:27Z"
+pushed_at: "2026-11-18T05:48:35Z"
 ---
 ## What it is
 MCP server `mftool`, catalogued on PulseMCP. Publicly available Indian mutual funds data via the mftool Python library.

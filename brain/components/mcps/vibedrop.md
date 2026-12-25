@@ -8,11 +8,11 @@ source_url: https://github.com/themez/vibedrop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 26
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-07-31T06:29:38Z"
 ---
 ## What it is

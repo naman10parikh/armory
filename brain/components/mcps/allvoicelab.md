@@ -8,11 +8,11 @@ source_url: https://github.com/allvoicelab/allvoicelab-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 62
+stars: 66
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
+forks: 21
 pushed_at: "2025-08-05T09:22:36Z"
 ---
 ## What it is

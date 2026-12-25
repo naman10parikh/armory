@@ -8,12 +8,12 @@ source_url: https://github.com/luckypipewrench/pipelock
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 949
+stars: 1070
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 111
-pushed_at: "2026-10-21T12:36:41Z"
+forks: 123
+pushed_at: "2026-12-25T20:36:07Z"
 ---
 ## What it is
 MCP server `Pipelock`, catalogued on PulseMCP. Security harness that wraps MCP servers as stdio proxies with credential exfiltration prevention, DLP pattern matching, and SSRF protection.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T04:18:46Z"
+pushed_at: "2026-11-22T07:08:20Z"
 ---
 ## What it is
 MCP server `Regex AI`, catalogued on PulseMCP. Python MCP server for regular expression generation and pattern matching tools.

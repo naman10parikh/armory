@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
-stars: 31
+stars: 32
 forks: 8
-pushed_at: "2025-09-21T03:12:45Z"
+pushed_at: "2026-12-25T05:53:33Z"
 ---
 ## What it is
 Reddit integration to analyze content on WallStreetBets community

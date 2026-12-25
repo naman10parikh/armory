@@ -8,13 +8,13 @@ source_url: https://github.com/SkillfulAgents/dialmcp-connector
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-05T16:02:22Z"
+forks: 2
+pushed_at: "2026-12-07T23:53:24Z"
 ---
 ## What it is
 A hosted MCP server that enables AI agents to place real phone calls from a verified caller ID, with async call management and built-in safety controls.

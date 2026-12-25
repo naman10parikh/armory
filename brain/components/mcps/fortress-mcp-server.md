@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 61
 pushed_at: "2026-11-03T15:34:23Z"
+mentions: 1
 ---
 ## What it is
 Provides 29 stealth-browsing tools for AI agents, enabling undetected web automation and scraping through a patched Chromium engine.

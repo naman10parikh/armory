@@ -8,12 +8,12 @@ source_url: https://github.com/apollographql/apollo-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 315
+stars: 323
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 80
-pushed_at: "2026-10-20T21:55:00Z"
+forks: 85
+pushed_at: "2026-12-23T15:43:15Z"
 ---
 ## What it is
 MCP server `Apollo GraphQL`, catalogued on PulseMCP. Enables AI agents to interact with GraphQL APIs by exposing operations as tools, supporting both local schema files and Apollo GraphOS integration with features for introspection and custom scalar mapping.

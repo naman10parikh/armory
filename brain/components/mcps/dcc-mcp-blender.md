@@ -8,13 +8,13 @@ source_url: https://github.com/loonghao/dcc-mcp-blender
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 49
+stars: 94
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-10-21T12:09:54Z"
+forks: 19
+pushed_at: "2026-12-25T19:08:23Z"
 ---
 ## What it is
 Enables AI clients to control Blender's 3D workflow via an embedded MCP server.

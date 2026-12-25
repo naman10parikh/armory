@@ -8,13 +8,13 @@ source_url: https://github.com/openwong2kim/wmux
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 433
+stars: 487
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 74
-pushed_at: "2026-10-21T12:53:50Z"
+forks: 82
+pushed_at: "2026-12-25T20:41:13Z"
 ---
 ## What it is
 A native Windows terminal multiplexer with MCP bridge for AI agents, enabling browser automation, multi-agent coordination, and terminal control.

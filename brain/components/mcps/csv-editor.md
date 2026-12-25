@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-07-14T09:49:34Z"
+pushed_at: "2026-12-08T11:57:37Z"
 ---
 ## What it is
 MCP server `CSV Editor`, catalogued on PulseMCP. Provides pandas-powered CSV file operations including data loading, filtering, transformation, statistical analysis, and quality validation through a session-based architecture with auto-save capabilities and support for multiple formats.

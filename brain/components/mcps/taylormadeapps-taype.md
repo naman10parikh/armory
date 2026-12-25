@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-20T16:07:45Z"
+pushed_at: "2026-12-25T19:06:40Z"
 ---
 ## What it is
 MCP server `Taype`, catalogued on PulseMCP. MCP-native digital audio workstation for macOS built for musicians, with modelled console tone, VST3 plugin hosting, and accessibility compliance.

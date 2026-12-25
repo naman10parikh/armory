@@ -8,14 +8,14 @@ source_url: https://github.com/shap/shap
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 25823
+stars: 25950
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3777
-pushed_at: "2026-10-21T12:08:37Z"
+forks: 3854
+pushed_at: "2026-12-25T15:51:21Z"
 ---
 ## What it is
 A game theoretic approach to explain the output of any machine learning model.

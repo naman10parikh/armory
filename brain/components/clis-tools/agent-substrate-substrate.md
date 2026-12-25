@@ -8,13 +8,13 @@ source_url: https://github.com/agent-substrate/substrate
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9321
+stars: 9336
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1075
+forks: 1077
 pushed_at: "2026-12-23T21:40:27Z"
 ---
 ## What it is

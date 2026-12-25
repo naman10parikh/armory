@@ -8,13 +8,13 @@ source_url: https://github.com/ReyemTech/mcp-canada
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 61
+stars: 65
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-08-24T15:57:37Z"
+forks: 9
+pushed_at: "2026-12-19T16:59:19Z"
 ---
 ## What it is
 MCP server giving AI agents structured access to Canadian federal, provincial, and municipal government data.

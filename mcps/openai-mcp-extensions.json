@@ -1,0 +1,7 @@
+{
+  "name": "openai-mcp-extensions",
+  "description": "Build plugins that feel like native, first-class features of ChatGPT.",
+  "source_repo": "openai/mcp-extensions",
+  "source_url": "https://github.com/openai/mcp-extensions",
+  "install": "# git clone --depth 1 https://github.com/openai/mcp-extensions\n# See source for mcpServers config block"
+}

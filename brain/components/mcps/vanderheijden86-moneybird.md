@@ -8,11 +8,11 @@ source_url: https://github.com/vanderheijden86/moneybird-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 13
 pushed_at: "2026-10-11T05:57:07Z"
 ---
 ## What it is

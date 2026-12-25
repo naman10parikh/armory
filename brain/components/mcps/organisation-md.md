@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-05T13:30:06Z"
+pushed_at: "2026-10-25T05:18:33Z"
 ---
 ## What it is
 Turns any GitHub repository into your organisation's persistent context layer, enabling AI agents to read, search, and propose updates via pull requests.

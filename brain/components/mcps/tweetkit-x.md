@@ -8,13 +8,13 @@ source_url: https://github.com/nsozturk/tweetkit-x
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-09-30T20:42:39Z"
+forks: 9
+pushed_at: "2026-11-21T00:45:22Z"
 ---
 ## What it is
 MCP server that allows posting, deleting, and reading X (Twitter) tweets using your own browser session cookie, bypassing the official paid API. Includes tools for auth setup, tweet creation, deletion, timeline reading, and regex search.

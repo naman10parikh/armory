@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 33
 pushed_at: "2026-10-26T19:34:55Z"
+mentions: 1
 ---
 ## What it is
 MCP server `QuantConnect`, catalogued on PulseMCP. Integrates with QuantConnect's algorithmic trading platform to enable complete trading algorithm development lifecycle including project management, backtesting, optimization, live deployment, and code assistance across 40+ specialized tools.

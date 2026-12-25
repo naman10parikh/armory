@@ -8,12 +8,12 @@ source_url: https://github.com/cmendezs/mcp-fattura-elettronica-it
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-12T09:16:47Z"
+pushed_at: "2026-12-08T13:03:30Z"
 ---
 ## What it is
 MCP server `FatturaPA`, catalogued on PulseMCP. Generate, validate, and analyze Italian FatturaPA XML electronic invoices using 21 MCP tools.

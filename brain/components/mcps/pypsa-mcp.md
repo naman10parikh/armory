@@ -8,12 +8,12 @@ source_url: https://github.com/open-energy-transition/pypsa-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 73
+stars: 75
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
+forks: 11
 pushed_at: "2026-03-20T03:26:31Z"
 ---
 ## What it is

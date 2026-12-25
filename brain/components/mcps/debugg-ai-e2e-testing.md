@@ -8,12 +8,12 @@ source_url: https://github.com/debugg-ai/debugg-ai-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 68
+stars: 70
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-10-19T01:46:42Z"
+forks: 9
+pushed_at: "2026-12-24T19:58:45Z"
 ---
 ## What it is
 MCP server `DebuggAI`, catalogued on PulseMCP. Provides zero-configuration end-to-end testing for web applications by creating secure tunnels to local development servers and spawning testing agents that interact with web interfaces through natural language descriptions, returning detailed test results with execution recordings and screenshots.

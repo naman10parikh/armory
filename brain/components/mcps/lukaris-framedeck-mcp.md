@@ -13,7 +13,7 @@ related: []
 tags: [mcp, product-management]
 stars: 1
 forks: 0
-pushed_at: "2026-04-08T11:27:35Z"
+pushed_at: "2026-11-20T21:32:00Z"
 ---
 ## What it is
 [Framedeck](https://framedeck.app) is a Kanban content production manager for YouTube, Instagram, TikTok and Podcast creators. 32 tools for managing productions, stages, frames (cards), checklists, comments, and labels. Ideas land in an Idea Pool and graduate into full productions with stages (Idea → Scripting → Filming → Editing → Published). All tools ship with MCP safety annotations. `npx framedeck-mcp`

@@ -8,12 +8,12 @@ source_url: https://github.com/fidgetcoding/morgen-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-21T03:25:43Z"
+forks: 3
+pushed_at: "2026-11-13T01:01:20Z"
 ---
 ## What it is
 MCP server `Morgen`, catalogued on PulseMCP. Manage Morgen Calendar events and tasks through natural language.

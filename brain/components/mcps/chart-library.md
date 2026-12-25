@@ -8,12 +8,12 @@ source_url: https://github.com/grahammccain/chart-library-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 22
+stars: 26
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-10T20:43:49Z"
+pushed_at: "2026-12-12T16:44:35Z"
 ---
 ## What it is
 MCP server `Chart Library`, catalogued on PulseMCP. Pattern intelligence API for searching 24 million historical chart patterns with forward returns and regime analysis.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-09T19:03:30Z"
+forks: 1
+pushed_at: "2026-12-21T23:14:48Z"
 ---
 ## What it is
 FastMCP server for tracking seed raise investor pipelines from Claude Code, syncing with Obsidian vault CRM files.

@@ -8,11 +8,11 @@ source_url: https://github.com/appvisionos/apple-search-ads-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2026-05-03T14:18:00Z"
 ---
 ## What it is

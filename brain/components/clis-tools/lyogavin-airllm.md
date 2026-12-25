@@ -8,14 +8,14 @@ source_url: https://github.com/lyogavin/airllm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 40045
+stars: 44627
 eval_score: null
-mentions: 1
+mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4083
-pushed_at: "2026-10-21T06:20:42Z"
+forks: 4624
+pushed_at: "2026-12-25T06:13:21Z"
 ---
 ## What it is
 AirLLM 70B inference with single 4GB GPU

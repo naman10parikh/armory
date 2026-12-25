@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 4
 forks: 1
-pushed_at: "2026-10-20T22:04:55Z"
+pushed_at: "2026-12-17T15:45:47Z"
 ---
 ## What it is
 Search and discover AI agents, skills, prompts, bundles and MCP connectors from a curated catalog of 4500+ assets.

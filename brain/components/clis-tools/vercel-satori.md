@@ -8,14 +8,14 @@ source_url: https://github.com/vercel/satori
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14118
+stars: 14327
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 392
-pushed_at: "2026-10-20T09:08:20Z"
+forks: 429
+pushed_at: "2026-12-18T06:01:15Z"
 ---
 ## What it is
 Enlightened library to convert HTML and CSS to SVG

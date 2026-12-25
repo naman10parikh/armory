@@ -8,13 +8,13 @@ source_url: https://github.com/eclipsesource/review-guard
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T17:15:20Z"
+pushed_at: "2026-12-16T10:31:49Z"
 ---
 ## What it is
 Enables AI agents to safely work on GitHub PR reviews behind a safety boundary, creating draft reviews and optionally submitting them with fixed guardrails, without exposing write tokens.

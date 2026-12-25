@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T06:37:39Z"
+pushed_at: "2026-12-25T12:57:00Z"
 ---
 ## What it is
 Deterministic pre-execution audit for trading agents. PASS/WAIT/FAIL, reproducible verdict_hash.

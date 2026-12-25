@@ -8,13 +8,13 @@ source_url: https://github.com/opendatahub-io/rhoai-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 24
-pushed_at: "2026-10-21T09:39:43Z"
+forks: 27
+pushed_at: "2026-12-24T05:24:15Z"
 ---
 ## What it is
 An MCP server that enables AI agents to interact with Red Hat OpenShift AI environments, providing tools for project management, workbench operations, model serving, and more.

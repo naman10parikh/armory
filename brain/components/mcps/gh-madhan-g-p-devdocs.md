@@ -8,11 +8,11 @@ source_url: https://github.com/madhan-g-p/devdocs-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
+forks: 6
 pushed_at: "2026-05-10T07:42:42Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/madguyevans-creator/resale-agent-skill-hub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 95
+stars: 89
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 10
 pushed_at: "2026-09-12T15:13:42Z"
 ---
 ## What it is

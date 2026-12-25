@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T22:31:56Z"
+pushed_at: "2026-11-09T13:45:25Z"
 ---
 ## What it is
 Enables querying electric vehicle registration data in Connecticut, aggregated by town, make, model, model year, or body type.

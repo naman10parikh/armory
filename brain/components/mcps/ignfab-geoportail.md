@@ -8,12 +8,12 @@ source_url: https://github.com/ignfab/geocontext
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
-pushed_at: "2026-10-13T14:25:15Z"
+forks: 8
+pushed_at: "2026-12-15T15:50:34Z"
 ---
 ## What it is
 MCP server `Géoportail`, catalogued on PulseMCP. Integrates with French Géoportail services to provide geocoding, altitude lookup, administrative boundaries, cadastral data, and urban planning information for spatial analysis and geographic context within France.

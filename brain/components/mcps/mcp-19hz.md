@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T03:45:59Z"
+pushed_at: "2026-11-09T13:19:43Z"
 ---
 ## What it is
 Enables querying electronic/dance music events from 19hz.info by region, with tools to list available regions and retrieve events data.

@@ -8,12 +8,12 @@ source_url: https://github.com/jsconiers/quiver-quant-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 2
 pushed_at: "2026-06-19T20:37:04Z"
 ---
 ## What it is

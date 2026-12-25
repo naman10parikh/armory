@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, cloud-platforms]
-stars: 19
+stars: 20
 forks: 11
-pushed_at: "2026-05-11T11:10:57Z"
+pushed_at: "2026-12-08T06:20:49Z"
 ---
 ## What it is
 Create, modify, and delete different aspects of [Liveblocks](https://liveblocks.io) such as rooms, threads, comments, notifications, and more. Additionally, it has read access to Storage and Yjs.

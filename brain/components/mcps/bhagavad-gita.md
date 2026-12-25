@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T03:59:18Z"
+pushed_at: "2026-11-09T13:34:43Z"
 ---
 ## What it is
 Enables access to the Bhagavad Gita, a Hindu scripture, through natural language queries and integration with the Pipeworx MCP gateway.

@@ -10,7 +10,7 @@ cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32279
 eval_score: null
-mentions: 12
+mentions: 13
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]

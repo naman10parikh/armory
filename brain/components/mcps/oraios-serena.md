@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 2240
 pushed_at: "2026-12-14T21:40:42Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Serena`, catalogued on PulseMCP. Provides intelligent code analysis and manipulation across multiple programming languages through language server protocols, enabling developers to explore, understand, and refactor complex codebases.

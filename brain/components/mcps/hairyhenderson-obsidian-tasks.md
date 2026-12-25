@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-21T00:17:41Z"
+pushed_at: "2026-12-22T00:36:41Z"
 ---
 ## What it is
 MCP server `Obsidian Tasks`, catalogued on PulseMCP. Parses Obsidian task data directly from markdown files with support for status filters, due date comparisons, tag inclusion and exclusion, path filtering, and description matching.

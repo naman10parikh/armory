@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-09-17T10:02:29Z"
+pushed_at: "2026-12-21T21:27:45Z"
 ---
 ## What it is
 MCP server `ScreenshotOne`, catalogued on PulseMCP. Integrates with ScreenshotOne's API to enable rendering of website screenshots for visual testing, content monitoring, and creating web page references.

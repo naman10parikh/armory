@@ -15,6 +15,7 @@ related: []
 tags: [evals, red-teaming, ci, cli]
 forks: 3130
 pushed_at: "2026-12-24T06:20:35Z"
+mentions: 1
 ---
 ## What it is
 CLI and library for testing, comparing, and red-teaming LLM prompts and agents with assertions and CI integration.

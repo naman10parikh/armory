@@ -15,7 +15,7 @@ verified_at: 2026-05-26
 related: []
 tags: [skill]
 stars: 149
-forks: 15
+forks: 14
 pushed_at: "2026-06-28T16:02:19Z"
 ---
 ## What it is

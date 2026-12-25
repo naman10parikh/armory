@@ -8,13 +8,13 @@ source_url: https://github.com/klarlabs-studio/coverctl
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T13:13:36Z"
+pushed_at: "2026-12-25T13:52:36Z"
 ---
 ## What it is
 Agent-loop coverage governance that provides coverage feedback to AI coding agents before commit, preventing regressions from reaching CI.

@@ -8,14 +8,14 @@ source_url: https://github.com/NangoHQ/nango
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12914
+stars: 13554
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1465
-pushed_at: "2026-10-21T12:31:41Z"
+forks: 1642
+pushed_at: "2026-12-24T13:17:06Z"
 ---
 ## What it is
 Connect your agents & product to 1,000 APIs.

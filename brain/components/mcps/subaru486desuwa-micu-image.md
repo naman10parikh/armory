@@ -8,12 +8,12 @@ source_url: https://github.com/subaru486desuwa/micu-image-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 185
+stars: 285
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
-pushed_at: "2026-10-16T14:15:14Z"
+forks: 18
+pushed_at: "2026-12-22T01:57:52Z"
 ---
 ## What it is
 MCP server `Micu Image`, catalogued on PulseMCP. MCP server wrapping the Micu image generation API for text-to-image, editing, batch processing, and multi-reference fusion.

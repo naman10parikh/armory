@@ -11,7 +11,7 @@ cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
 stars: 31395
 eval_score: null
-mentions: 1
+mentions: 2
 verified_at: 2026-12-25
 related: [dataforseo, seo-audit]
 tags: [sentinel-feed, clis-tools, seo, keyword-research, rank-tracking, backlinks, marketing]

@@ -1,0 +1,7 @@
+{
+  "name": "rabqatab-llm-in-mcp-matters",
+  "description": "Do client LLMs use what MCP servers tell them? Measuring instruction bypass in the Model Context Protocol. AgentSearch @ SIGIR 2026",
+  "source_repo": "rabqatab/llm-in-mcp-matters",
+  "source_url": "https://github.com/rabqatab/llm-in-mcp-matters",
+  "install": "# git clone --depth 1 https://github.com/rabqatab/llm-in-mcp-matters\n# See source for mcpServers config block"
+}

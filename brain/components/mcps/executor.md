@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 473
 pushed_at: "2026-12-22T14:26:11Z"
+mentions: 1
 ---
 ## What it is
 An integration layer for AI agents that provides a catalog of tools from various sources (OpenAPI, GraphQL, MCP, etc.) and can be used as an MCP server for compatible agents.

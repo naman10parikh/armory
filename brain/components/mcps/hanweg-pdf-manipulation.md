@@ -12,8 +12,8 @@ stars: 76
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2024-12-22T21:17:48Z"
+forks: 10
+pushed_at: "2026-10-22T01:35:07Z"
 ---
 ## What it is
 MCP server `PDF Manipulation`, catalogued on PulseMCP. Integrates PDF manipulation capabilities using Python libraries to enable merging, extraction, and content-based document retrieval tasks.

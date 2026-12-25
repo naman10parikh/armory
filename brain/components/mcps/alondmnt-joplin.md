@@ -8,12 +8,12 @@ source_url: https://github.com/alondmnt/joplin-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 174
+stars: 178
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-09-12T08:34:20Z"
+forks: 21
+pushed_at: "2026-12-19T14:06:33Z"
 ---
 ## What it is
 MCP server `Joplin`, catalogued on PulseMCP. Integrates with Joplin note-taking application via the joppy Python API

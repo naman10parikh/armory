@@ -8,13 +8,13 @@ source_url: https://github.com/AgentPhone-AI/agentphone-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 124
+stars: 161
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
-pushed_at: "2026-10-21T03:15:32Z"
+forks: 37
+pushed_at: "2026-12-21T09:15:56Z"
 ---
 ## What it is
 Enables AI agents to manage phone numbers, send/receive SMS, and place voice calls through natural language, connecting to the phone network via the AgentPhone API.

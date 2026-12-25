@@ -8,13 +8,13 @@ source_url: https://github.com/alevizio/globestudio
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 30
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-18T15:20:31Z"
+forks: 1
+pushed_at: "2026-12-10T02:13:19Z"
 ---
 ## What it is
 MCP server for GlobeStudio.

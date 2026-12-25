@@ -1,0 +1,7 @@
+{
+  "name": "modelcontextprotocol-modelcontextprotocol",
+  "description": "Specification and documentation for the Model Context Protocol",
+  "source_repo": "modelcontextprotocol/modelcontextprotocol",
+  "source_url": "https://github.com/modelcontextprotocol/modelcontextprotocol",
+  "install": "# git clone --depth 1 https://github.com/modelcontextprotocol/modelcontextprotocol\n# See source for mcpServers config block"
+}

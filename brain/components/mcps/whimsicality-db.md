@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-27T05:20:48Z"
+pushed_at: "2026-12-22T08:27:43Z"
 ---
 ## What it is
 Enables persistent, full-text-searchable context for AI agents, including session tracking, event logging, todo management, and tagged context retrieval.

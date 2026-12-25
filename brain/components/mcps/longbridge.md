@@ -8,13 +8,13 @@ source_url: https://github.com/longbridge/longbridge-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 19
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 4
-pushed_at: "2026-10-16T11:39:56Z"
+forks: 6
+pushed_at: "2026-12-25T11:05:57Z"
 ---
 ## What it is
 MCP server `Longbridge`, catalogued on PulseMCP. Official Longbridge brokerage MCP for US and HK market data, trading, and portfolio analytics.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-29T11:18:49Z"
+pushed_at: "2026-12-25T06:48:55Z"
 ---
 ## What it is
 SkyGlance is an MCP server that enables natural language queries about live aircraft overhead, flight tracking, aircraft identification, and personal sighting history using free ADS-B data.

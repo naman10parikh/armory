@@ -10,7 +10,7 @@ cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2366
 eval_score: 0
-mentions: 3
+mentions: 6
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]

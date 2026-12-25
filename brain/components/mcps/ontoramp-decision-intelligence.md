@@ -8,13 +8,13 @@ source_url: https://github.com/MatthewDavisAIArchitect/ontoramp-decision-intelli
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-07T18:33:30Z"
+pushed_at: "2026-12-25T06:11:29Z"
 ---
 ## What it is
 Enables AI agents to log, evaluate, and ground consequential decisions against an organization's authority graph, creating a traceable audit trail for governance.

@@ -8,13 +8,13 @@ source_url: https://github.com/thebtf/netcoredbg-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-19T10:49:20Z"
+forks: 2
+pushed_at: "2026-12-13T20:17:50Z"
 ---
 ## What it is
 Enables AI coding agents to debug .NET applications with breakpoints, stepping, variable inspection, and GUI automation for WPF, WinForms, and Avalonia apps.

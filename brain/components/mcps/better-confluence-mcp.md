@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-27T08:09:25Z"
+pushed_at: "2026-10-23T05:43:56Z"
 ---
 ## What it is
 Syncs Confluence spaces to local files for efficient editing by coding agents, with tools for reading, writing, searching, and managing Confluence pages and attachments.

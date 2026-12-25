@@ -1,0 +1,7 @@
+{
+  "name": "mardi4nfdi-mathmoddb-mcp",
+  "description": "Repo for the MCP development for MathModDB",
+  "source_repo": "MaRDI4NFDI/MathModDB-MCP",
+  "source_url": "https://github.com/MaRDI4NFDI/MathModDB-MCP",
+  "install": "# git clone --depth 1 https://github.com/MaRDI4NFDI/MathModDB-MCP\n# See source for mcpServers config block"
+}

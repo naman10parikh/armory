@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-07-23T19:40:22Z"
+forks: 1
+pushed_at: "2026-12-18T19:09:27Z"
 ---
 ## What it is
 Bifrost MCP is a server for managing persistent interactive SSH sessions, enabling AI agents to execute commands, interact with terminals, manage sudo caches, and transfer files via SFTP.

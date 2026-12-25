@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 412
 pushed_at: "2026-11-30T06:07:31Z"
+mentions: 1
 ---
 ## What it is
 MCP server `PostgreSQL`, catalogued on PulseMCP. Helps you and your AI agents throughout the entire development process—from writing SQL to tuning performance safely.

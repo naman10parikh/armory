@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-25T23:39:27Z"
+pushed_at: "2026-11-09T13:54:03Z"
 ---
 ## What it is
 MCP server `DummyJSON`, catalogued on PulseMCP. DummyJSON mock REST API: products, users, posts, recipes, todos, and test data. No authentication required.

@@ -8,11 +8,11 @@ source_url: https://github.com/sudowealth/schwab-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 82
+stars: 89
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 45
+forks: 46
 pushed_at: "2025-06-02T23:51:26Z"
 ---
 ## What it is

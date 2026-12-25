@@ -8,13 +8,13 @@ source_url: https://github.com/Nam088/mcp-database-server-v2
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 81
+stars: 78
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 85
-pushed_at: "2026-09-04T03:33:49Z"
+forks: 78
+pushed_at: "2026-12-21T07:59:53Z"
 ---
 ## What it is
 A universal MCP server enabling AI assistants to query and manage six database engines (Postgres, Redis, Elasticsearch, MySQL, MongoDB, LDAP) through 113+ tools with read-only safety and fault tolerance.

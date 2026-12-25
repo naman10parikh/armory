@@ -8,13 +8,13 @@ source_url: https://github.com/svnscha/mcp-windbg
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1628
+stars: 1699
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 165
-pushed_at: "2026-10-20T16:15:16Z"
+forks: 177
+pushed_at: "2026-12-04T12:13:58Z"
 ---
 ## What it is
 Bridges AI models with WinDbg for crash dump analysis and remote debugging.

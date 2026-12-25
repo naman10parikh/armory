@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 4
 pushed_at: "2026-12-23T15:16:07Z"
+mentions: 1
 ---
 ## What it is
 MCP server `YADE`, catalogued on PulseMCP. Browse YADE discrete element method API documentation, run simulations, and manage async tasks via natural conversation.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T23:03:03Z"
+pushed_at: "2026-11-09T13:31:44Z"
 ---
 ## What it is
 Enables searching and querying San Joaquin County open geospatial data (parcels, addresses, zoning, public works) through ArcGIS Feature Services, allowing users to discover datasets and retrieve layer schemas and attribute records.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-04-21T20:53:32Z"
+pushed_at: "2026-11-08T14:11:20Z"
 ---
 ## What it is
 MCP server `Auphonic`, catalogued on PulseMCP. Podcast production workflows through Auphonic API with show-specific presets.

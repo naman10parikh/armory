@@ -8,13 +8,13 @@ source_url: https://github.com/lulin70/carrymem
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-17T05:54:44Z"
+pushed_at: "2026-12-24T03:51:11Z"
 ---
 ## What it is
 Your portable AI memory layer. Classify, store, and recall what matters across models, tools, and devices.

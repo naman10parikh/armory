@@ -8,11 +8,11 @@ source_url: https://github.com/arikusi/nakkas
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 5
 pushed_at: "2026-07-14T12:30:12Z"
 ---
 ## What it is

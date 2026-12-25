@@ -8,13 +8,13 @@ source_url: https://github.com/moiri-gamboni/image-reader-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2025-05-04T14:37:04Z"
+pushed_at: "2026-10-31T20:22:55Z"
 ---
 ## What it is
 Enables listing image files in a directory and reading their content as base64 for display.

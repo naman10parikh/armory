@@ -1,0 +1,7 @@
+{
+  "name": "pcfvw-gtpyhop",
+  "description": "This pip branch is a refactoring of Dana Nau's GTPyhop to pip install gtpyhop; iterative seek_plan added (greedy and fully bactracking), thread-safe sessions, (psutil) memory monitoring and tracking, unified new examples (ipc-2020, bio_automation mcp orchestration, memory tracking, poetry, and cybersecurity)",
+  "source_repo": "PCfVW/GTPyhop",
+  "source_url": "https://github.com/PCfVW/GTPyhop",
+  "install": "# git clone --depth 1 https://github.com/PCfVW/GTPyhop\n# See source for mcpServers config block"
+}

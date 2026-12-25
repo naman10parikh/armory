@@ -8,12 +8,12 @@ source_url: https://github.com/siddhant-k-code/memory-journal-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2025-01-28T14:15:32Z"
+pushed_at: "2026-11-01T05:02:23Z"
 ---
 ## What it is
 MCP server `iCloud Photos`, catalogued on PulseMCP. Integrates with local iCloud Photos libraries on macOS to enable efficient searching and retrieval of photo metadata based on various criteria like dates, locations, people, and labels.

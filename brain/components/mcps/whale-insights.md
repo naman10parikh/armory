@@ -8,13 +8,13 @@ source_url: https://github.com/cryptowhaleinsights-ux/whale-insights
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-03T08:45:34Z"
+pushed_at: "2026-12-22T22:42:02Z"
 ---
 ## What it is
 Real-time crypto whale intelligence MCP server with 55 tools across 14 blockchains. Free, no auth required.

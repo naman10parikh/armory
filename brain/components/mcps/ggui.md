@@ -8,13 +8,13 @@ source_url: https://github.com/ggui-ai/ggui
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 42
+stars: 44
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-21T04:18:37Z"
+forks: 5
+pushed_at: "2026-12-12T04:29:13Z"
 ---
 ## What it is
 Enables AI agents to generate and serve ephemeral, interactive user interfaces over MCP through natural language descriptions.

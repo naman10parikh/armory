@@ -8,11 +8,11 @@ source_url: https://github.com/connorbritain/mssql-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2026-08-04T21:36:17Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/kvalen-code/zxkol-skill
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-06-25T11:16:22Z"
+forks: 2
+pushed_at: "2026-12-08T02:06:11Z"
 ---
 ## What it is
 ZXKOL transforms tasks like "finding Douyin beauty influencers with 100k–500k followers" into simple tool calls—eliminating the need to write web scrapers or integrate platform-specific SDKs.

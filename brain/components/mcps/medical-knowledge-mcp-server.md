@@ -8,13 +8,13 @@ source_url: https://github.com/handaas/medical-knowledge-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-22T08:03:35Z"
+pushed_at: "2026-12-07T13:35:39Z"
 ---
 ## What it is
 Enables searching and retrieving detailed medical knowledge on diseases, vaccines, medical examinations, and treatments, supporting health-related queries and medical concept understanding.

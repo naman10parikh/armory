@@ -8,13 +8,13 @@ source_url: https://github.com/nazmiefearmutcu/Crocodile
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-16T19:08:40Z"
+pushed_at: "2026-11-30T10:07:40Z"
 ---
 ## What it is
 Enables querying and replaying deterministic market data for crypto and US equities from a local Parquet lake via natural language.

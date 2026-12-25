@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-19T01:53:18Z"
+pushed_at: "2026-11-10T04:52:39Z"
 ---
 ## What it is
 Evaluates employment status exemption for corporate directors, family workers, and non-registered executives using registry and employment data, and calculates refund periods considering statute of limitations.

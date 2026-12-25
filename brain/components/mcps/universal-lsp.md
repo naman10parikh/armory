@@ -8,13 +8,13 @@ source_url: https://github.com/developerz-ai/universal-lsp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-22T15:35:56Z"
+pushed_at: "2026-12-25T20:42:48Z"
 ---
 ## What it is
 Enables AI agents to query language intelligence over MCP, including definitions, references, symbols, and code relationship graphs across many languages, all in one native process with no external language servers.

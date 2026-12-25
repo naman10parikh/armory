@@ -8,7 +8,7 @@ source_url: https://github.com/Shalin-Shah-2002/Yt-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []

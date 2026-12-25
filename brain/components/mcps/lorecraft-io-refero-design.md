@@ -8,12 +8,12 @@ source_url: https://github.com/fidgetcoding/refero-design-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-21T03:03:02Z"
+pushed_at: "2026-12-23T05:02:52Z"
 ---
 ## What it is
 MCP server `Refero Design`, catalogued on PulseMCP. Searches the Refero Styles design catalog in plain English and generates DESIGN.md files with colors, typography, and spacing for any project.

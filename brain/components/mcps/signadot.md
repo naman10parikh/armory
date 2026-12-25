@@ -8,12 +8,12 @@ source_url: https://github.com/signadot/cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-15T04:43:32Z"
+pushed_at: "2026-12-18T16:13:54Z"
 ---
 ## What it is
 MCP server `Signadot`, catalogued on PulseMCP. Manage Signadot sandboxes, route groups, and ephemeral environments through natural language prompts.

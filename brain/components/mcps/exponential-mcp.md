@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-11T12:58:12Z"
+pushed_at: "2026-12-10T20:27:20Z"
 ---
 ## What it is
 Connect Claude to your Exponential workspace to manage projects, actions, and OKRs directly from Claude.

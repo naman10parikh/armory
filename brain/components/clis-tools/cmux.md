@@ -10,7 +10,7 @@ cli_compat: []
 maturity: stable
 stars: 29265
 eval_score: 1
-mentions: 1
+mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [terminal]

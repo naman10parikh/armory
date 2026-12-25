@@ -8,12 +8,12 @@ source_url: https://github.com/guille-near/openbanking-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 3
 pushed_at: "2026-06-25T16:56:49Z"
 ---
 ## What it is

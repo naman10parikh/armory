@@ -8,12 +8,12 @@ source_url: https://github.com/anandb71/arbor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 160
+stars: 177
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
-pushed_at: "2026-10-21T07:40:37Z"
+forks: 27
+pushed_at: "2026-11-29T11:00:23Z"
 ---
 ## What it is
 MCP server `Arbor`, catalogued on PulseMCP. Graph-native code intelligence that builds complete dependency graphs for impact analysis and code understanding.

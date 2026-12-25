@@ -8,13 +8,13 @@ source_url: https://github.com/adelinamart/robrain
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 82
+stars: 90
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-07T09:33:11Z"
+forks: 7
+pushed_at: "2026-12-15T01:16:57Z"
 ---
 ## What it is
 Self-hosted decision memory for AI coding agents. Captures decisions with the alternatives you rejected, and warns before an agent re-proposes a rejected approach.

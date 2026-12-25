@@ -8,13 +8,13 @@ source_url: https://github.com/nmhaaa3218/TuViMCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-08T07:40:00Z"
+forks: 8
+pushed_at: "2026-11-28T20:55:08Z"
 ---
 ## What it is
 Calculates Vietnamese Tử Vi horoscope charts, generating structured JSON with Thiên Bàn and Địa Bàn, transit analysis, and local persistence via SQLite.

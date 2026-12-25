@@ -8,13 +8,13 @@ source_url: https://github.com/qase-tms/qase-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
-pushed_at: "2026-10-21T11:48:02Z"
+forks: 13
+pushed_at: "2026-12-23T06:05:45Z"
 ---
 ## What it is
 Official MCP server for Qase Test Management Platform. Enables AI assistants to manage test cases, test runs, defects, and other Qase entities through natural language.

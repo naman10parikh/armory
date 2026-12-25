@@ -8,13 +8,13 @@ source_url: https://github.com/WaterTian/wechat-devtools-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 154
+stars: 192
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 15
-pushed_at: "2026-09-04T08:25:19Z"
+forks: 18
+pushed_at: "2026-12-17T01:38:40Z"
 ---
 ## What it is
 Wraps the WeChat DevTools CLI as an MCP service, enabling AI in editors to call WeChat CLI commands for mini-program development, testing, debugging, and automation.

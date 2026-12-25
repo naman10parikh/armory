@@ -62,13 +62,14 @@
         {
           "name": "superpowers",
           "why": "One bundle covering planning, review, testing and the rest of the lifecycle",
+          "reason": "Second by score, close behind mattpocock-skills. Kept because it holds a skill just for proving the work before it is called done.",
           "armoryName": "superpowers",
           "url": "https://github.com/obra/superpowers"
         },
         {
           "name": "everything-claude-code",
           "why": "Skills across core engineering domains, one file per competency",
-          "reason": "Second by score; the only row above it is the pick.",
+          "reason": "Below mattpocock-skills and the pick by score. Kept for its breadth, one file per competency.",
           "armoryName": "everything-claude-code",
           "url": "https://github.com/affaan-m/everything-claude-code"
         }

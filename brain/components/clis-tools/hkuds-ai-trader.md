@@ -8,14 +8,14 @@ source_url: https://github.com/HKUDS/AI-Trader
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 22898
+stars: 23768
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3452
-pushed_at: "2026-06-11T09:26:03Z"
+forks: 3552
+pushed_at: "2026-12-25T03:47:14Z"
 ---
 ## What it is
 "AI-Trader: 100% Fully-Automated Agent-Native Trading"

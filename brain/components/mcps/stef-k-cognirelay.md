@@ -8,12 +8,12 @@ source_url: https://github.com/stef-k/cognirelay
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-06T14:17:13Z"
+pushed_at: "2026-11-14T10:15:20Z"
 ---
 ## What it is
 MCP server `CogniRelay`, catalogued on PulseMCP. Self-hosted infrastructure for AI agent continuity with git-backed state storage, multi-agent coordination, context retrieval, and session snapshots across context resets.

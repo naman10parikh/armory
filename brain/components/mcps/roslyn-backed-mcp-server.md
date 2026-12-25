@@ -8,13 +8,13 @@ source_url: https://github.com/darylmcd/Roslyn-Backed-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T22:34:55Z"
+pushed_at: "2026-12-25T20:19:54Z"
 ---
 ## What it is
 Local-first MCP server for semantic C# analysis, navigation, validation, and refactoring using Roslyn on real .NET workspaces.

@@ -8,12 +8,12 @@ source_url: https://github.com/jorekai/db-timetable-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 17
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-17T09:12:15Z"
+pushed_at: "2026-12-23T06:40:00Z"
 ---
 ## What it is
 MCP server `Deutsche Bahn Timetable`, catalogued on PulseMCP. Connects to Deutsche Bahn timetable API for retrieving real-time railway information, planned schedules, recent changes, and station searches across Germany's rail network.

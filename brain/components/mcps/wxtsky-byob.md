@@ -8,12 +8,12 @@ source_url: https://github.com/wxtsky/byob
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 143
+stars: 150
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 18
-pushed_at: "2026-09-29T04:08:58Z"
+pushed_at: "2026-12-04T08:26:25Z"
 ---
 ## What it is
 MCP server `BYOB`, catalogued on PulseMCP. Control your real Chrome browser through AI using the Chrome DevTools Protocol.

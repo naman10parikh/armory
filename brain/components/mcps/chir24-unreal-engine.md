@@ -8,12 +8,12 @@ source_url: https://github.com/chir24/unreal_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 965
+stars: 1130
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 184
-pushed_at: "2026-10-21T11:03:35Z"
+forks: 194
+pushed_at: "2026-12-25T16:28:17Z"
 ---
 ## What it is
 MCP server `Unreal Engine Remote Control`, catalogued on PulseMCP. Connects to Unreal Engine 5's Remote Control API to enable automated game development workflows including asset management, actor manipulation, level streaming, animation control, particle effects, Blueprint creation, landscape sculpting, and Play-in-Editor operations.

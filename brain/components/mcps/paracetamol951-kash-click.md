@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-04-25T11:56:56Z"
+pushed_at: "2026-12-23T22:20:41Z"
 ---
 ## What it is
 MCP server `Kash.click`, catalogued on PulseMCP. Integrates with the Kash.click French point-of-sale system to create sales transactions, manage product catalogs and customer data, and configure shop settings including departments, payment methods, and delivery options.

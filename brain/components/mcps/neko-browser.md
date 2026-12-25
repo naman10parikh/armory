@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-24T02:59:48Z"
+pushed_at: "2026-12-06T07:54:38Z"
 ---
 ## What it is
 Headed Playwright browser MCP server with persistent profile, providing 23 tools for full browser automation while masking PII data.

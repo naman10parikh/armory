@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T22:22:54Z"
+pushed_at: "2026-11-17T01:26:32Z"
 ---
 ## What it is
 MCP server that wraps the Wikidata API, enabling AI agents to query and interact with Wikidata data using natural language through the Pipeworx gateway.

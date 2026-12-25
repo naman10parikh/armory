@@ -8,13 +8,14 @@ source_url: https://github.com/UKGovernmentBEIS/inspect_ai
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 3056
+stars: 3661
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, safety, aisi, government]
-forks: 841
-pushed_at: "2026-10-21T12:33:32Z"
+forks: 1182
+pushed_at: "2026-12-25T13:39:52Z"
+mentions: 2
 ---
 ## What it is
 UK AISI's framework for safety evaluations of large language models, with task-based scaffolding and solver pipelines.

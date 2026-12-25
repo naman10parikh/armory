@@ -8,13 +8,13 @@ source_url: https://github.com/caiyunapp/mcp-caiyun-weather
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 47
+stars: 49
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-09-01T02:52:42Z"
+pushed_at: "2026-12-01T01:35:27Z"
 ---
 ## What it is
 Enables querying real-time, hourly, weekly, and historical weather data, as well as weather alerts, using the Caiyun Weather API.

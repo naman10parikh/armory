@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-17T23:13:45Z"
+forks: 2
+pushed_at: "2026-12-20T22:29:41Z"
 ---
 ## What it is
 Enables searching and fetching Wikidata entities, executing SPARQL queries, and resolving external identifiers via the Model Context Protocol.

@@ -8,13 +8,13 @@ source_url: https://github.com/CWNApps/trust-gate-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-16T07:07:15Z"
+pushed_at: "2026-11-17T20:13:08Z"
 ---
 ## What it is
 Post-quantum, tamper-evident receipts for consequential agent actions. Provides tools for auditing, gating decisions, and egress classification with quantum-hardened security.

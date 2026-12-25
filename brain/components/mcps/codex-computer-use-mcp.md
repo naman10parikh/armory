@@ -8,13 +8,13 @@ source_url: https://github.com/tmustier/codex-computer-use-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 33
+stars: 109
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 11
-pushed_at: "2026-10-21T06:06:17Z"
+forks: 20
+pushed_at: "2026-12-11T19:06:34Z"
 ---
 ## What it is
 A local MCP server that lets compatible agents use the official, signed Computer Use broker bundled with the OpenAI ChatGPT macOS app.

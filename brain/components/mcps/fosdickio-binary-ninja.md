@@ -8,12 +8,12 @@ source_url: https://github.com/fosdickio/binary_ninja_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 456
+stars: 496
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 88
-pushed_at: "2026-10-21T00:29:40Z"
+forks: 98
+pushed_at: "2026-12-24T01:19:27Z"
 ---
 ## What it is
 MCP server `Binary Ninja`, catalogued on PulseMCP. Integrates with Binary Ninja reverse engineering platform to enable binary analysis tasks like function listing, code decompilation, symbol renaming, and structure analysis through a HTTP server bridge.

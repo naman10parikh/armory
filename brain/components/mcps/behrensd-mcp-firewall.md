@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 5
 forks: 1
-pushed_at: "2026-09-19T17:59:12Z"
+pushed_at: "2026-12-14T18:26:39Z"
 ---
 ## What it is
 Deterministic security proxy (iptables for MCP) that intercepts tool calls, enforces YAML policies, scans for secret leakage, and logs everything. No AI, no cloud.

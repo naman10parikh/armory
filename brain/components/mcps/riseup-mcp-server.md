@@ -8,13 +8,13 @@ source_url: https://github.com/riseup-oss/mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 34
+stars: 47
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-19T11:43:34Z"
+forks: 8
+pushed_at: "2026-12-23T09:15:12Z"
 ---
 ## What it is
 MCP server for programmatic read-only access to RiseUp cashflow data, allowing AI assistants to retrieve budget information via natural language.

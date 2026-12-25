@@ -8,13 +8,13 @@ source_url: https://github.com/keshrath/agent-tasks
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 22
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-10-01T18:01:55Z"
+pushed_at: "2026-11-28T17:47:00Z"
 ---
 ## What it is
 Enables pipeline-driven task management for AI coding agents, with stage-gated workflows, dependency tracking, artifact versioning, and multi-agent collaboration.

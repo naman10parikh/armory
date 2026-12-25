@@ -8,12 +8,12 @@ source_url: https://github.com/paulieb14/graph-polymarket-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-15T12:08:01Z"
+pushed_at: "2026-12-13T00:59:10Z"
 ---
 ## What it is
 MCP server `Graph Polymarket`, catalogued on PulseMCP. Query Polymarket prediction markets via The Graph subgraphs with tools for market data, trader P&L, and open interest.
