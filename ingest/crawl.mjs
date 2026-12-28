@@ -6,6 +6,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { parseFrontmatter } from "./catalog.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const INCOMING = join(ROOT, "incoming");
@@ -18,12 +19,18 @@ export function slugify(s) {
     .replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "").slice(0, 80) || "untitled";
 }
 
+// One line, whatever the source sent: a line break in a link or a licence would start a field of its own, and a
+// listing could give itself mentions and a passed test.
+const oneLine = (v) => String(v).replace(/\s+/g, " ").trim();
+
 // Serialize one value to a YAML scalar/inline-list matching the component dialect.
 function yamlValue(v) {
   if (v === null || v === undefined) return "null";
-  if (Array.isArray(v)) return `[${v.map((x) => String(x)).join(", ")}]`;
-  if (typeof v === "number" || typeof v === "boolean") return String(v);
-  return String(v);
+  if (Array.isArray(v)) return `[${v.map(oneLine).join(", ")}]`;
+  if (typeof v !== "string") return String(v);
+  const s = oneLine(v);
+  // In quotes only when the plain text reads back as something else: a name like 12306, true or null.
+  return s === "" || parseFrontmatter(`---\nv: ${s}\n---`).v === s ? s : `"${s}"`;
 }
 
 // Build a full component markdown file from {frontmatter, body}. `description` is
@@ -33,7 +40,7 @@ export function toMarkdown({ frontmatter, body }) {
   const lines = ["---"];
   for (const [k, v] of Object.entries(fm)) {
     if (k === "description") {
-      lines.push("description: >", `  ${String(v).replace(/\s+/g, " ").trim()}`);
+      lines.push("description: >", `  ${oneLine(v)}`);
     } else {
       lines.push(`${k}: ${yamlValue(v)}`);
     }

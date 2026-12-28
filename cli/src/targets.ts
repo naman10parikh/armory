@@ -144,18 +144,53 @@ function serverToToml(name: string, key: string, entry: McpServerEntry): string 
 const tomlHead = (line: string): string =>
   line.trim().replace(/(["'])([\w-]+)\1/g, "$2").replace(/\s*([[\].])\s*/g, "$1");
 
+// Which lines sit inside a """text""" or a '''text'''. Such a line can read like a header, and it is only text.
+function insideText(lines: string[]): boolean[] {
+  let open = "";
+  return lines.map((line) => {
+    const inside = open !== "";
+    if (inside || !line.trim().startsWith("#")) {
+      for (const [quote] of line.matchAll(/"""|'''/g)) open = open === "" ? quote : quote === open ? "" : open;
+    }
+    return inside;
+  });
+}
+
+// How a TOML config holds a server: as a table of its own (`[mcp_servers.x]`); as a "key", `x = { … }` or
+// `x.command = …` under `[mcp_servers]`; or "closed", every server in one `mcp_servers = { … }`. A new
+// `[mcp_servers.x]` beside either of the last two makes the whole file unreadable, so Codex would not start.
+function tomlServer(text: string, key: string, name: string): "table" | "key" | "closed" | null {
+  const lines = text.split("\n");
+  const inText = insideText(lines);
+  let parent: string | null = ""; // what a key of the open table is a key of; null for a table of no interest
+  for (const [i, line] of lines.entries()) {
+    if (inText[i]) continue;
+    const head = tomlHead(line);
+    if (head.startsWith(`[${key}.${name}]`)) return "table";
+    if (head.startsWith("[")) parent = head.startsWith(`[${key}]`) ? `${key}.` : null;
+    const set = parent === null ? undefined : /^([^=[#]+?)\s*=/.exec(head)?.[1];
+    if (set === undefined) continue;
+    if (`${parent}${set}.`.startsWith(`${key}.${name}.`)) return "key";
+    if (`${parent}${set}` === key) return "closed";
+  }
+  return null;
+}
+
 // Drop one TOML table and its sub-tables, keeping every other line, comments included.
 function withoutTomlTable(text: string, table: string): string {
+  const lines = text.split("\n");
+  const inText = insideText(lines);
   let inside = false;
-  return text
-    .split("\n")
-    .filter((line) => {
+  return lines
+    .filter((line, i) => {
       const t = line.trim();
-      if (t.startsWith("[")) inside = tomlHead(t).startsWith(`[${table}]`) || tomlHead(t).startsWith(`[${table}.`);
-      return !inside || t === "" || t.startsWith("#");
+      if (t.startsWith("[") && !inText[i]) inside = tomlHead(t).startsWith(`[${table}]`) || tomlHead(t).startsWith(`[${table}.`);
+      return !inside || (!inText[i] && (t === "" || t.startsWith("#")));
     })
     .join("\n");
 }
+
+const isObject = (v: unknown): v is Record<string, unknown> => typeof v === "object" && v !== null && !Array.isArray(v);
 
 // Merge one MCP server entry into the target CLI's config WITHOUT clobbering
 // other servers. JSON configs are parsed-merged-rewritten; the TOML (codex)
@@ -173,15 +208,18 @@ export function mergeMcpServer(
 
   if (spec.format === "toml") {
     const existing = created ? "" : readFileSync(filePath, "utf8");
-    const tablePresent = existing.split("\n").some((line) => tomlHead(line).startsWith(`[${spec.key}.${name}]`));
-    if (tablePresent && !force) {
+    const held = tomlServer(existing, spec.key, name);
+    if (held === "closed" || (held === "key" && force)) {
+      throw new Error(`existing ${filePath} writes ${held === "key" ? name : spec.key} without a table of its own: write each server as [${spec.key}.<name>], then run again`);
+    }
+    if (held !== null && !force) {
       return { file: filePath, created: false, alreadyPresent: true };
     }
     if (!dryRun) {
       mkdirSync(dirname(filePath), { recursive: true });
       const block = serverToToml(name, spec.key, entry);
       // TOML allows a table once: when forcing, the old one goes before the fresh one is appended.
-      const rest = tablePresent ? withoutTomlTable(existing, `${spec.key}.${name}`) : existing;
+      const rest = held === "table" ? withoutTomlTable(existing, `${spec.key}.${name}`) : existing;
       const next = rest.trim().length > 0 ? `${rest.trimEnd()}\n\n${block}` : block;
       writeFileSync(filePath, next, "utf8");
     }
@@ -189,19 +227,24 @@ export function mergeMcpServer(
   }
 
   // JSON path (claude / cursor / opencode / gemini).
-  let config: Record<string, unknown> = {};
+  let config: unknown = {};
   if (!created) {
     const raw = readFileSync(filePath, "utf8").trim();
     if (raw.length > 0) {
       try {
-        config = JSON.parse(raw) as Record<string, unknown>;
+        config = JSON.parse(raw) as unknown;
       } catch (err) {
         throw new Error(`existing ${filePath} is not valid JSON: ${(err as Error).message}`);
       }
     }
   }
-  const servers = (config[spec.key] as Record<string, unknown> | undefined) ?? {};
-  if (servers[name] !== undefined && !force) {
+  const servers = isObject(config) ? (config[spec.key] ?? {}) : null;
+  // A list or a word has no place for a named server: the write would lose it and still report it merged.
+  if (!isObject(config) || !isObject(servers)) {
+    throw new Error(`existing ${filePath} has no object at "${spec.key}" to hold a server: write it as {}, then run again`);
+  }
+  // hasOwn, because every object answers to "constructor", and a component can have that name.
+  if (Object.hasOwn(servers, name) && !force) {
     return { file: filePath, created: false, alreadyPresent: true };
   }
   // OpenCode (the only layout keyed "mcp") takes a typed entry with the command and its args in one array.

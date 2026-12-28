@@ -37,6 +37,21 @@ function runsLocalFiles(run: RunCommand): boolean {
   return /^(?:--?[a-z]|(?:~|\.{1,2})?[/])|\.(?:pyz?|[cm]?[jt]s)$/i.test(next);
 }
 
+// Where the image stands in `docker run [options] IMAGE [arguments]`, or -1 (same as cli/src/fetch.ts dockerImageAt).
+const DOCKER_SWITCHES = new Set([
+  "--", "--detach", "--disable-content-trust", "--help", "--init", "--interactive", "--no-healthcheck", "--oom-kill-disable",
+  "--privileged", "--publish-all", "--quiet", "--read-only", "--rm", "--sig-proxy", "--tty", "--use-api-socket",
+]);
+function dockerImageAt(args: string[]): number {
+  let at = args[0] === "run" ? 1 : args.length;
+  while (at < args.length && args[at].startsWith("-")) {
+    const a = args[at];
+    const takesNext = a.startsWith("--") ? !a.includes("=") && !DOCKER_SWITCHES.has(a) : /^-[diPqt]*[^diPqt]$/.test(a);
+    at += takesNext ? 2 : 1;
+  }
+  return at < args.length ? at : -1;
+}
+
 // The package or image a downloading command fetches, as scripts/check-installs.mjs names it.
 function packageOf(run: RunCommand): string | null {
   const first = (flags: string[]): string | null => {
@@ -57,8 +72,8 @@ function packageOf(run: RunCommand): string | null {
     const raw = first(["--from"]);
     return raw && raw.replace(/\[.*$/, "").replace(/[=<>!~@].*$/, "");
   }
-  if (run.command === "docker") return run.args.find((a) => /^ghcr\.io\/[^/\s]+\/\S+$/i.test(a)) ?? null;
-  return null;
+  const image = run.command === "docker" ? run.args[dockerImageAt(run.args)] ?? "" : "";
+  return /^ghcr\.io\/[^/\s]+\/\S+$/i.test(image) ? image : null;
 }
 
 /**
@@ -76,5 +91,5 @@ export function checkedRun(type: string, name: string, description: string, body
   if (!pkg || !row?.match || row.package !== pkg || row.command !== run.command) return null;
   if (run.command === "npx") return { command: "npx", args: ["-y", pkg] };
   if (run.command === "uvx") return { command: "uvx", args: [pkg] };
-  return { command: run.command, args: run.args.slice(0, run.args.indexOf(pkg) + 1) };
+  return { command: run.command, args: run.args.slice(0, dockerImageAt(run.args) + 1) };
 }

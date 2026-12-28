@@ -199,8 +199,25 @@ export interface PackageRef {
   name: string;
 }
 
+// `docker run [options] IMAGE [arguments]`: where the image stands, or -1. An option's value and an argument after the
+// image can look like an image too, and docker downloads neither. These options take no value (docker run --help).
+const DOCKER_SWITCHES = new Set([
+  "--", "--detach", "--disable-content-trust", "--help", "--init", "--interactive", "--no-healthcheck", "--oom-kill-disable",
+  "--privileged", "--publish-all", "--quiet", "--read-only", "--rm", "--sig-proxy", "--tty", "--use-api-socket",
+]);
+function dockerImageAt(args: string[]): number {
+  let at = args[0] === "run" ? 1 : args.length;
+  while (at < args.length && args[at].startsWith("-")) {
+    const a = args[at];
+    // `--name x` and `-itv /a:/b` take the next word; `--name=x`, `-it` and `-p80:80` do not.
+    const takesNext = a.startsWith("--") ? !a.includes("=") && !DOCKER_SWITCHES.has(a) : /^-[diPqt]*[^diPqt]$/.test(a);
+    at += takesNext ? 2 : 1;
+  }
+  return at < args.length ? at : -1;
+}
+
 // npx: the first non-flag argument or the value of -p/--package, version dropped. uvx: the first
-// non-flag argument or --from, version and extras dropped. docker: a ghcr.io image.
+// non-flag argument or --from, version and extras dropped. docker: the image it runs, when it is on ghcr.io.
 export function packageOf(run: RunCommand): PackageRef | null {
   const first = (flags: string[]): string | null => {
     for (let i = 0; i < run.args.length; i += 1) {
@@ -223,8 +240,8 @@ export function packageOf(run: RunCommand): PackageRef | null {
     return name && /^[a-z0-9][\w.-]*$/i.test(name) ? { registry: "pypi", name } : null;
   }
   if (run.command === "docker") {
-    const image = run.args.find((a) => /^ghcr\.io\/[^/\s]+\/\S+$/i.test(a));
-    return image ? { registry: "ghcr", name: image } : null;
+    const image = run.args[dockerImageAt(run.args)] ?? "";
+    return /^ghcr\.io\/[^/\s]+\/\S+$/i.test(image) ? { registry: "ghcr", name: image } : null;
   }
   return null;
 }
@@ -280,5 +297,5 @@ export function plainRun(run: RunCommand, pkg: PackageRef): RunCommand {
   const program = next && /^[a-z0-9][\w.-]*$/i.test(next) ? next : null;
   if (pkg.registry === "npm") return { command: "npx", args: program ? ["-y", "-p", pkg.name, program] : ["-y", pkg.name] };
   if (pkg.registry === "pypi") return { command: "uvx", args: program ? ["--from", pkg.name, program] : [pkg.name] };
-  return { command: run.command, args: run.args.slice(0, run.args.indexOf(pkg.name) + 1) };
+  return { command: run.command, args: run.args.slice(0, dockerImageAt(run.args) + 1) };
 }

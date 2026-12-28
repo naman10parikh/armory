@@ -60,10 +60,25 @@ function installSection(full) {
   return out.join("\n").trim();
 }
 
+// Where the image stands in `docker run [options] IMAGE [arguments]`, or -1 (same as cli/src/fetch.ts dockerImageAt).
+const DOCKER_SWITCHES = new Set([
+  "--", "--detach", "--disable-content-trust", "--help", "--init", "--interactive", "--no-healthcheck", "--oom-kill-disable",
+  "--privileged", "--publish-all", "--quiet", "--read-only", "--rm", "--sig-proxy", "--tty", "--use-api-socket",
+]);
+function dockerImageAt(args) {
+  let at = args[0] === "run" ? 1 : args.length;
+  while (at < args.length && args[at].startsWith("-")) {
+    const a = args[at];
+    const takesNext = a.startsWith("--") ? !a.includes("=") && !DOCKER_SWITCHES.has(a) : /^-[diPqt]*[^diPqt]$/.test(a);
+    at += takesNext ? 2 : 1;
+  }
+  return at < args.length ? at : -1;
+}
+
 // ── what the command downloads ───────────────────────────────────────────────────────────────────
 // npx: the first argument that is not a flag, or the value of -p/--package; a version suffix dropped.
 // uvx: the first argument that is not a flag, or the value of --from; version and extras dropped.
-// docker: a ghcr.io image. Anything else (node, python, uv run …) runs local files, not a registry.
+// docker: the image it runs, when it is on ghcr.io. Anything else (node, python, uv run …) runs local files, not a registry.
 function packageOf(run) {
   if (!run) return null;
   const firstArg = (args, valueFlags) => {
@@ -87,8 +102,8 @@ function packageOf(run) {
     return name && /^[a-z0-9][\w.-]*$/i.test(name) ? { registry: "pypi", name } : { registry: "pypi", name: raw, invalid: true };
   }
   if (run.command === "docker") {
-    const image = run.args.find((a) => /^ghcr\.io\/[^/\s]+\/\S+$/i.test(a));
-    return image ? { registry: "ghcr", name: image } : { registry: "docker", name: null, invalid: true };
+    const image = run.args[dockerImageAt(run.args)] ?? "";
+    return /^ghcr\.io\/[^/\s]+\/\S+$/i.test(image) ? { registry: "ghcr", name: image } : { registry: "docker", name: null, invalid: true };
   }
   return null;
 }
