@@ -497,7 +497,7 @@ test("stackPickGaps flags a pick below the top row with no reason, and a pick of
   assert.match(gaps[1], /^sandbox: llm-engine is not listed on its shelf/);
 });
 
-test("stackPickGaps flags a pick at the top of its shelf that still has a reason", () => {
+test("a pick at the top that still has a reason is a warning, and does not stop the nightly intake", () => {
   const sandbox = (name, stars) => ({ name, type: "infrastructure", description: "Sandboxes for AI-generated code", stars, source_url: `https://github.com/a/${name}` });
   const rows = computeRows([sandbox("top", 300), sandbox("second", 200)]);
   const stack = {
@@ -510,7 +510,9 @@ test("stackPickGaps flags a pick at the top of its shelf that still has a reason
       ],
     }],
   };
-  assert.deepEqual(stackPickGaps(stack, rows), ["sandbox: top is the top row and still has a reason, which no page shows"]);
+  const stale = [];
+  assert.deepEqual(stackPickGaps(stack, rows, stale), []);
+  assert.deepEqual(stale, ["sandbox: top is the top row and still has a reason, which no page shows"]);
 });
 
 // ── a crawler run from any checkout path does its work ───────────────────────
