@@ -8,13 +8,13 @@ source_url: https://github.com/unsoldgroup/mail-index
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-27T22:01:08Z"
+forks: 0
+pushed_at: "2026-12-22T21:17:57Z"
 ---
 ## What it is
 Enables AI agents to query and recall your entire Gmail inbox locally, providing fast summarization and semantic search without relying on Gmail's search API.

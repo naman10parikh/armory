@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 46
-forks: 19
-pushed_at: "2026-10-13T15:49:42Z"
+stars: 60
+forks: 20
+pushed_at: "2026-12-15T03:32:02Z"
 ---
 ## What it is
 MCP server for Mendeley reference manager. Search your library, browse folders, get document metadata, search the global catalog, and add papers to your collection.

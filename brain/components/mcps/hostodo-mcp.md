@@ -8,13 +8,13 @@ source_url: https://github.com/hostodo/hostodo-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-25T03:07:33Z"
+pushed_at: "2026-11-26T05:44:48Z"
 ---
 ## What it is
 Manage Hostodo VPS infrastructure from MCP clients and AI agents with scoped tokens and audit logs.

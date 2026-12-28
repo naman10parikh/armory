@@ -8,11 +8,11 @@ source_url: https://github.com/bankless/onchain-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 78
+stars: 79
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
+forks: 27
 pushed_at: "2026-05-05T11:48:39Z"
 ---
 ## What it is

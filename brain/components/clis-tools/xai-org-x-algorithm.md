@@ -8,14 +8,14 @@ source_url: https://github.com/xai-org/x-algorithm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 34004
+stars: 35013
 eval_score: null
-mentions: 7
+mentions: 8
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5502
-pushed_at: "2026-10-31T02:25:49Z"
+forks: 5600
+pushed_at: "2026-12-24T08:15:17Z"
 ---
 ## What it is
 Algorithm powering the For You feed on X

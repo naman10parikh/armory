@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-08T20:56:55Z"
+pushed_at: "2026-12-21T06:09:23Z"
 ---
 ## What it is
 MCP server `Locus`, catalogued on PulseMCP. Hierarchical markdown memory palace for AI agents with structured palace navigation.

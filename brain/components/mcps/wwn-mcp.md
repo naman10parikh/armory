@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-22T19:39:46Z"
+pushed_at: "2026-12-12T18:37:13Z"
 ---
 ## What it is
 A local-embeddings RAG + Model Context Protocol server that provides retrieval-backed knowledge of the Wawona stack to Cursor models.

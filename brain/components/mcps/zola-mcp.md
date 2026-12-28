@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/zola-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-25T21:04:45Z"
+forks: 4
+pushed_at: "2026-12-27T21:03:51Z"
 ---
 ## What it is
 A Model Context Protocol server that connects Claude to Zola, giving you natural-language access to your wedding vendors, budget, guest list, seating chart, events, registry, inquiries, and more.

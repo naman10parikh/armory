@@ -8,13 +8,13 @@ source_url: https://github.com/pokkop280/mcp-telegram-local
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-27T13:42:21Z"
+pushed_at: "2026-12-01T14:50:23Z"
 ---
 ## What it is
 Connect Claude to your personal Telegram account via MTProto to read messages, search chats, send replies, forward files, and more using your real account.

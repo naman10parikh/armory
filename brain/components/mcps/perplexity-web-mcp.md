@@ -8,13 +8,13 @@ source_url: https://github.com/jacob-bd/perplexity-web-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 206
+stars: 227
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 33
-pushed_at: "2026-10-04T17:09:31Z"
+forks: 34
+pushed_at: "2026-11-20T01:59:22Z"
 ---
 ## What it is
 Enables AI agents and users to query Perplexity AI's premium models (GPT-5.4, Claude 4.6 Opus, Gemini 3.1 Pro, etc.) via MCP tools, CLI, or API, with support for deep research, model council, and multi-turn conversations.

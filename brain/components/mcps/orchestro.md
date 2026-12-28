@@ -8,7 +8,7 @@ source_url: https://github.com/khaoss85/mcp-orchestro
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []

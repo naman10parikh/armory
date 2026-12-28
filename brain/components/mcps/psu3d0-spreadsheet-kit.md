@@ -8,12 +8,12 @@ source_url: https://github.com/PSU3D0/agent-spreadsheet
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 63
+stars: 68
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-09-09T01:03:17Z"
+forks: 10
+pushed_at: "2026-11-29T12:39:34Z"
 ---
 ## What it is
 MCP server `Spreadsheet Kit`, catalogued on PulseMCP. Agent-safe Excel workbook analysis, editing, formula recalculation, and verification tools with dry-run previews and stateful sessions.

@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/flightaware-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-27T10:08:22Z"
+pushed_at: "2026-12-23T13:23:30Z"
 ---
 ## What it is
 MCP server for FlightAware AeroAPI that enables live flight tracking, airport boards, operator and aircraft lookup, schedule retrieval, and flight alert management via natural language.

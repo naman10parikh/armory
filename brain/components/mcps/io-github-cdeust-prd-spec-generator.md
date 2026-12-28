@@ -8,13 +8,13 @@ source_url: https://github.com/cdeust/prd-spec-generator
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-30T00:16:17Z"
+pushed_at: "2026-12-27T16:35:52Z"
 ---
 ## What it is
 Generates structured, validated PRDs from feature descriptions via a staged reducer pipeline. Provides MCP tools for pipeline control, section/document validation, context budgeting, and failure-to-retrieval mapping.

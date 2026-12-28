@@ -8,13 +8,13 @@ source_url: https://github.com/safety-research/red-teaming-auto-mode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5
+stars: 12
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1
+forks: 2
 pushed_at: "2026-09-25T06:22:18Z"
 ---
 ## What it is

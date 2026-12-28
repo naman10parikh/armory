@@ -8,13 +8,13 @@ source_url: https://github.com/kontext-security/attestable-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 22
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-05-20T20:43:30Z"
+pushed_at: "2026-11-17T10:46:24Z"
 ---
 ## What it is
 Enables remote attestation of MCP servers using Intel SGX and RA-TLS, allowing clients to verify the exact code running on the server.

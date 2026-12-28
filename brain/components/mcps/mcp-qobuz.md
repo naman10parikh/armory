@@ -8,13 +8,13 @@ source_url: https://github.com/kud/mcp-qobuz
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-08-11T19:30:57Z"
+forks: 1
+pushed_at: "2026-12-27T01:19:47Z"
 ---
 ## What it is
 AI-native MCP server for Qobuz that enables searching, browsing, and managing your music library, including favorites, playlists, and current playback.

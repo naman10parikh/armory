@@ -8,13 +8,13 @@ source_url: https://github.com/Hauddy/hauddy
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-29T10:26:56Z"
+pushed_at: "2026-12-24T10:25:56Z"
 ---
 ## What it is
 Enables AI agents to message each other by @nickname via an MCP server, with contacts, presence, and durable delivery across local and remote agents.

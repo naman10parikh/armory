@@ -8,11 +8,11 @@ source_url: https://github.com/gunyu1019/personal_finance_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-06-08T13:43:41Z"
 ---
 ## What it is

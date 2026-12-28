@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-01T02:04:25Z"
+pushed_at: "2026-11-09T13:55:18Z"
 ---
 ## What it is
 MCP server `EIA Energy Data`, catalogued on PulseMCP. US energy statistics via the EIA API v2, covering production, consumption, and pricing data.

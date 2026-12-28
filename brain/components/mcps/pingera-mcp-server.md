@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-31T17:21:01Z"
+forks: 1
+pushed_at: "2026-11-08T14:57:00Z"
 ---
 ## What it is
 A Model Context Protocol (MCP) server for the Pingera monitoring service, providing seamless integration between AI models and monitoring data.

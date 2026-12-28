@@ -8,14 +8,14 @@ source_url: https://github.com/Significant-Gravitas/AutoGPT
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 187854
+stars: 188782
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 45903
-pushed_at: "2026-11-01T15:57:26Z"
+forks: 45751
+pushed_at: "2026-12-28T03:37:45Z"
 ---
 ## What it is
 AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.

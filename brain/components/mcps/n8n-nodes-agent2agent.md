@@ -8,7 +8,7 @@ source_url: https://github.com/pjawz/n8n-nodes-agent2agent
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 50
+stars: 51
 eval_score: null
 verified_at: 2026-05-28
 related: []

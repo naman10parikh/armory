@@ -8,13 +8,13 @@ source_url: https://github.com/jacob-hartmann/vibeco-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-06-21T10:32:39Z"
+forks: 2
+pushed_at: "2026-12-26T16:58:25Z"
 ---
 ## What it is
 Enables AI assistants to interact with the Vibe CTV/streaming advertising platform, allowing listing of advertisers, apps, campaigns, and creating reports via the Vibe API.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2025-11-21T04:23:40Z"
+pushed_at: "2026-12-22T13:31:45Z"
 ---
 ## What it is
 MCP server `xlwings Excel`, catalogued on PulseMCP. Enables Excel file manipulation without Microsoft Excel installation through xlwings library, providing 30+ tools for workbook creation, data operations, formatting, formulas, charts, pivot tables, and worksheet management across Windows and cross-platform environments.

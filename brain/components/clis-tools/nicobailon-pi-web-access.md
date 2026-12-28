@@ -8,14 +8,14 @@ source_url: https://github.com/nicobailon/pi-web-access
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1749
+stars: 1946
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 316
-pushed_at: "2026-10-29T04:34:18Z"
+forks: 356
+pushed_at: "2026-12-21T18:36:41Z"
 ---
 ## What it is
 Web search and content extraction extension for Pi coding agent

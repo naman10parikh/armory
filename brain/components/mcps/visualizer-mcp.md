@@ -8,13 +8,13 @@ source_url: https://github.com/The-Walker443/visualizer-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-30T07:12:10Z"
+forks: 2
+pushed_at: "2026-12-06T19:53:12Z"
 ---
 ## What it is
 MCP server that archives Decent DE1 espresso shots from Visualizer.coffee into SQLite and provides analysis tools for shots, beans, and profiles via MCP.

@@ -8,11 +8,11 @@ source_url: https://github.com/neosun100/sharp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 2
 pushed_at: "2025-12-27T04:14:57Z"
 ---
 ## What it is

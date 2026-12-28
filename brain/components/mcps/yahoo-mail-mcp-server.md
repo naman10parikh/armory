@@ -8,13 +8,13 @@ source_url: https://github.com/jtokib/yahoo-mail-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 28
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 82
-pushed_at: "2026-03-28T19:49:09Z"
+forks: 93
+pushed_at: "2026-12-08T05:32:52Z"
 ---
 ## What it is
 Provides full email management for Yahoo Mail via IMAP, including listing, reading, searching, deleting, archiving, and flagging emails.

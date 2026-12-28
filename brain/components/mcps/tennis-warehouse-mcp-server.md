@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-23T23:49:16Z"
+pushed_at: "2026-11-29T19:51:46Z"
 ---
 ## What it is
 Provides secure access to Tennis Warehouse product data via natural language queries, enabling product search, availability checks, and deal discovery.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-29T11:29:52Z"
+forks: 2
+pushed_at: "2026-11-05T13:09:13Z"
 ---
 ## What it is
 Read-only MCP server for discovering and ranking on-chain agents on Stellar mainnet via natural language search, reputation probes, and profile lookups.

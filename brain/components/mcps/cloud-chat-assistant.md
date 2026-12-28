@@ -8,13 +8,13 @@ source_url: https://github.com/techempower-org/cloud-chat-assistant
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-27T20:46:22Z"
+pushed_at: "2026-12-11T09:25:56Z"
 ---
 ## What it is
 Multi-cloud MCP server that exposes cloud AI models as tools for AI CLI agents, supporting streaming, conversation history, parallel multi-model queries, and dynamic model discovery.

@@ -8,13 +8,13 @@ source_url: https://github.com/Zehee/kimi-code-memory-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-29T09:23:34Z"
+forks: 1
+pushed_at: "2026-12-21T12:59:18Z"
 ---
 ## What it is
 Provides persistent, Markdown-based memory for Kimi Code CLI, enabling cross-session context recovery and structured knowledge management.

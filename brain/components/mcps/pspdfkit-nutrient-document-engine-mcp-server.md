@@ -13,7 +13,7 @@ related: []
 tags: [mcp, other-tools-and-integrations]
 stars: 62
 forks: 4
-pushed_at: "2026-08-27T15:23:39Z"
+pushed_at: "2026-11-04T20:41:10Z"
 ---
 ## What it is
 Self-hosted MCP server for Nutrient Document Engine. On-premises document processing with natural language control — designed for HIPAA, SOC 2, and GDPR compliance.

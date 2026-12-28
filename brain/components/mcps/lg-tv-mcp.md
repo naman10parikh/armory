@@ -8,12 +8,12 @@ source_url: https://github.com/OmerLapidot/lg-tv-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 2
 pushed_at: "2026-07-21T12:29:21Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/psychquant/che-ical-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 42
+stars: 48
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-11-01T07:40:00Z"
+forks: 10
+pushed_at: "2026-12-28T02:55:25Z"
 ---
 ## What it is
 MCP server `macOS Calendar & Reminders`, catalogued on PulseMCP. Manages macOS Calendar events and Reminders using native Swift EventKit, supporting iCloud, Google, Exchange, and CalDAV accounts.

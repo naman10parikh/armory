@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-30T19:39:41Z"
+pushed_at: "2026-11-20T23:09:36Z"
 ---
 ## What it is
 Connect your Íon account to Claude, ChatGPT, and AI agents via Open Finance Brasil to query balances, statements, credit card bills, and investments in natural language. Read-only and regulated by the Central Bank.

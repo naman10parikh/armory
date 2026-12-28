@@ -8,12 +8,12 @@ source_url: https://github.com/automattic/simplenote-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 39
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-07-27T18:42:50Z"
+forks: 5
+pushed_at: "2026-12-21T18:55:48Z"
 ---
 ## What it is
 MCP server `Simplenote`, catalogued on PulseMCP. MCP server for reading Simplenote notes across macOS, Linux, and Windows.

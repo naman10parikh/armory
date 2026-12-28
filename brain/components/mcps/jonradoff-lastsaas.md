@@ -8,12 +8,12 @@ source_url: https://github.com/jonradoff/lastsaas
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 178
+stars: 198
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 64
-pushed_at: "2026-10-17T00:33:01Z"
+forks: 70
+pushed_at: "2026-11-18T22:39:51Z"
 ---
 ## What it is
 MCP server `LastSaaS`, catalogued on PulseMCP. Read-only admin interface for LastSaaS covering dashboards, users, tenants, billing, and logs.

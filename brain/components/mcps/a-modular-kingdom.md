@@ -8,13 +8,13 @@ source_url: https://github.com/MasihMoafi/A-Modular-Kingdom
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 48
+stars: 55
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-11-01T15:46:52Z"
+forks: 3
+pushed_at: "2026-12-27T21:14:34Z"
 ---
 ## What it is
 Production-ready MCP server providing RAG, hierarchical memory, and 8+ tools for AI agents via the Model Context Protocol.

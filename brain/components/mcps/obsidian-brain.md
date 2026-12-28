@@ -8,13 +8,13 @@ source_url: https://github.com/sweir1/obsidian-brain
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-08-12T20:32:59Z"
+pushed_at: "2026-12-23T06:50:46Z"
 ---
 ## What it is
 A standalone Node MCP server that provides semantic search, knowledge graph, and vault editing over an Obsidian vault. It runs locally as a single stdio process without requiring an Obsidian plugin for core functionality.

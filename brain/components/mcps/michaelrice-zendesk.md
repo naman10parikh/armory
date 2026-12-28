@@ -8,11 +8,11 @@ source_url: https://github.com/michaelrice/zendesk-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
+forks: 5
 pushed_at: "2026-10-08T19:37:03Z"
 ---
 ## What it is

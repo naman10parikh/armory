@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T08:20:31Z"
+pushed_at: "2026-11-09T13:41:26Z"
 ---
 ## What it is
 Provides tools to list curated climate and energy feeds, read feed items, and fetch any RSS/Atom feed with robust fallback handling.

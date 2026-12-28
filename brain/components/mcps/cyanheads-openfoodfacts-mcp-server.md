@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/openfoodfacts-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-31T03:02:18Z"
+pushed_at: "2026-12-26T12:38:33Z"
 ---
 ## What it is
 Look up food products by barcode, search by ingredient or nutrition filter, compare products side-by-side, and browse the canonical tag vocabulary via MCP.

@@ -8,13 +8,13 @@ source_url: https://github.com/Open-Agent-Tools/open-stocks-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-08-10T16:37:07Z"
+forks: 6
+pushed_at: "2026-11-25T02:52:03Z"
 ---
 ## What it is
 An MCP server providing stock market data and trading capabilities through multiple broker APIs including Robinhood and Schwab.

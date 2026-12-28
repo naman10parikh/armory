@@ -8,12 +8,12 @@ source_url: https://github.com/kirvigen/notion-private-api-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 2
 pushed_at: "2026-06-01T08:25:53Z"
 ---
 ## What it is

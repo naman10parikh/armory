@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/booli-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-26T13:30:19Z"
+pushed_at: "2026-12-23T16:18:17Z"
 ---
 ## What it is
 Enables searching Swedish property listings, sold prices, areas, and market statistics via the Booli API using natural language.

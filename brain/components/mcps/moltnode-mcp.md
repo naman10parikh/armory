@@ -8,13 +8,13 @@ source_url: https://github.com/tuantqse90/moltnode-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-29T23:45:06Z"
+forks: 1
+pushed_at: "2026-12-24T23:43:35Z"
 ---
 ## What it is
 Enables MCP clients to interact with over 31 blockchain chains through the MoltNode RPC gateway, providing tools for chain listing, RPC calls, block numbers, and native balance queries without API keys or setup.

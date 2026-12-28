@@ -12,8 +12,8 @@ stars: 94
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 63
-pushed_at: "2026-10-21T18:31:33Z"
+forks: 64
+pushed_at: "2026-12-09T19:49:01Z"
 ---
 ## What it is
 MCP server `CircleCI`, catalogued on PulseMCP. Enables agents to talk to CircleCI. Fetch build failure logs to fix issues.

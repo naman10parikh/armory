@@ -8,11 +8,11 @@ source_url: https://github.com/brainblend-ai/tesseron
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 21
+stars: 22
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2026-10-08T13:40:45Z"
 ---
 ## What it is

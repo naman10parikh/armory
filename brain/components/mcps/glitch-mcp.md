@@ -8,13 +8,13 @@ source_url: https://github.com/Glitch-Gaming-Platform/Glitch-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-30T22:38:34Z"
+forks: 1
+pushed_at: "2026-12-27T02:44:14Z"
 ---
 ## What it is
 Connects AI developer tools to the Glitch Agent service for game marketing tasks such as Steam analysis, influencer outreach, PR planning, and approval workflows.

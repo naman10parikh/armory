@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-27T11:22:22Z"
+forks: 1
+pushed_at: "2026-12-25T15:07:21Z"
 ---
 ## What it is
 MCP server for SrezAI providing web search, page reading, screenshots, and schema-based extraction as native agent tools.

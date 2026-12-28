@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-06T04:33:05Z"
+pushed_at: "2026-12-27T18:28:43Z"
 ---
 ## What it is
 MCP server `ClarifyPrompt`, catalogued on PulseMCP. Transforms vague prompts into platform-optimized prompts for 58+ AI platforms across image, video, chat, code, voice, and music categories.

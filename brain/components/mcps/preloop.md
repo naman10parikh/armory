@@ -8,12 +8,12 @@ source_url: https://github.com/preloop/preloop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 82
+stars: 105
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
-pushed_at: "2026-11-01T15:31:56Z"
+forks: 27
+pushed_at: "2026-12-28T03:45:23Z"
 ---
 ## What it is
 MCP server `Preloop`, catalogued on PulseMCP. Event-driven automation platform that provides issue tracking and project management tools for GitHub, GitLab, and Jira integrations with human-in-the-loop approval workflows for sensitive operations.

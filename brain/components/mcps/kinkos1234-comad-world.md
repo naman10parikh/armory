@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-09-03T06:43:49Z"
+pushed_at: "2026-12-13T12:31:26Z"
 ---
 ## What it is
 MCP server `Comad World`, catalogued on PulseMCP. Personal knowledge graph system with 30+ MCP tools for RSS crawling, paper discovery, and knowledge management.

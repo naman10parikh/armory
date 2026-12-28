@@ -8,13 +8,13 @@ source_url: https://github.com/forever-healthy/evipedia-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-09T12:49:08Z"
+pushed_at: "2026-11-30T17:32:46Z"
 ---
 ## What it is
 MCP server enabling AI agents to search and retrieve evidence reviews from evipedia.ai on health and longevity interventions, and to suggest new interventions for review.

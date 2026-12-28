@@ -8,12 +8,12 @@ source_url: https://github.com/handys11/projgraph
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-27T19:11:11Z"
+pushed_at: "2026-12-22T18:27:53Z"
 ---
 ## What it is
 MCP server `ProjGraph`, catalogued on PulseMCP. Project dependency visualization with graph generation and analysis tools.

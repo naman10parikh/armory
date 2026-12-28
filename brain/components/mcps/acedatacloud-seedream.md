@@ -8,12 +8,12 @@ source_url: https://github.com/acedatacloud/seedreammcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-01T02:45:23Z"
+pushed_at: "2026-12-15T04:19:56Z"
 ---
 ## What it is
 MCP server `AceDataCloud Seedream`, catalogued on PulseMCP. ByteDance Seedream AI image generation through the AceDataCloud API platform.

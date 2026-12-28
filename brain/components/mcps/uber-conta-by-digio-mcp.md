@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-30T19:39:31Z"
+pushed_at: "2026-11-20T23:18:19Z"
 ---
 ## What it is
 Connects AI agents to Uber Conta by Digio via Open Finance Brazil, enabling read-only queries on balances, transactions, credit card bills, and investments.

@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-20T14:49:16Z"
+pushed_at: "2026-12-26T18:45:32Z"
 ---
 ## What it is
 玲珑 linglong agentsvc — 极简零依赖 Agent Service，基于项目上下文自举编码 Agent，连接任意大模型与运行时工具，纯 Python 标准库构建。A minimal, zero-dependency coding agent service built on pure Python stdlib.

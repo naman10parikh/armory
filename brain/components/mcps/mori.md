@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-11-01T15:55:05Z"
+forks: 6
+pushed_at: "2026-12-15T00:57:35Z"
 ---
 ## What it is
 Mori (森) is a shared memory layer for AI coding agents — one that compounds.

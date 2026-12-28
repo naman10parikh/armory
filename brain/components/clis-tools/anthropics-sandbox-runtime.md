@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/sandbox-runtime
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8580
+stars: 8646
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 765
+forks: 775
 pushed_at: "2026-12-23T00:29:25Z"
 ---
 ## What it is

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, coding-agents]
-stars: 47
-forks: 5
-pushed_at: "2026-06-08T02:20:52Z"
+stars: 52
+forks: 6
+pushed_at: "2026-12-15T00:12:23Z"
 ---
 ## What it is
 Playwright for the entire OS. Gives AI agents the ability to see, find, and interact with UI elements in any desktop application.

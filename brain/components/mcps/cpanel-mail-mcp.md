@@ -8,13 +8,13 @@ source_url: https://github.com/rosauceda/cpanel-mail-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-07T06:31:41Z"
+forks: 3
+pushed_at: "2026-12-20T10:14:13Z"
 ---
 ## What it is
 Manages email accounts via IMAP/SMTP, enabling reading, searching, sending, replying, forwarding, and folder management with multi-user and OAuth support.

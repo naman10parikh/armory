@@ -8,13 +8,13 @@ source_url: https://github.com/askads/mcp-yandex-wordstat
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-01T12:23:27Z"
+forks: 2
+pushed_at: "2026-12-22T14:08:34Z"
 ---
 ## What it is
 Enables querying Yandex Wordstat search statistics, including frequency, related queries, seasonality, and regional distribution, through natural language in AI clients.

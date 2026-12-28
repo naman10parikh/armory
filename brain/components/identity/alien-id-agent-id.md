@@ -8,14 +8,14 @@ source_url: https://github.com/alien-id/agent-id
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 40
+stars: 43
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
-forks: 3
-pushed_at: "2026-10-27T11:31:12Z"
+forks: 4
+pushed_at: "2026-12-22T21:37:25Z"
 ---
 ## What it is
 Use when each agent needs its own keypair so its actions can be signed and later attributed.

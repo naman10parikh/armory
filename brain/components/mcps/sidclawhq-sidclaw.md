@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-19T13:49:44Z"
+pushed_at: "2026-12-25T11:37:39Z"
 ---
 ## What it is
 MCP server `SidClaw`, catalogued on PulseMCP. Provides access to the SidClaw platform APIs for AI-driven workflows.

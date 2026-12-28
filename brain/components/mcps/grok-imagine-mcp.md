@@ -8,13 +8,13 @@ source_url: https://github.com/runapi-ai/grok-imagine-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-22T07:58:05Z"
+pushed_at: "2026-12-17T04:41:01Z"
 ---
 ## What it is
 Enables AI image and video generation tasks (text-to-image, image-to-video, edit, upscale, etc.) via RunAPI, with support for polling and pricing lookups.

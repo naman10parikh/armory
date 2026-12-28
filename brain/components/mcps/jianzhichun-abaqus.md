@@ -8,11 +8,11 @@ source_url: https://github.com/jianzhichun/abaqus-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 108
+stars: 105
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 15
 pushed_at: "2025-05-26T16:15:11Z"
 ---
 ## What it is

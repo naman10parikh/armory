@@ -8,12 +8,12 @@ source_url: https://github.com/socialapishub/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-30T08:06:40Z"
+forks: 2
+pushed_at: "2026-12-12T19:43:30Z"
 ---
 ## What it is
 MCP server `SocialAPIs`, catalogued on PulseMCP. Unified API for extracting data from Facebook, Instagram, TikTok, and other social platforms at scale.

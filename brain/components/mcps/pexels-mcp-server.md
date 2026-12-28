@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2025-06-01T15:13:49Z"
+pushed_at: "2026-11-23T19:24:39Z"
 ---
 ## What it is
 Enables AI models to search and retrieve photos, videos, and collections from Pexels via the Pexels API.

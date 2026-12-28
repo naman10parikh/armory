@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T03:22:34Z"
+pushed_at: "2026-11-09T13:58:53Z"
 ---
 ## What it is
 Enables querying FBI crime data using UCR/NIBRS statistics through a simple MCP interface.

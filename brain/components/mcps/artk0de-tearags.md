@@ -8,12 +8,12 @@ source_url: https://github.com/artk0de/tearags-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-10-31T18:25:19Z"
+forks: 7
+pushed_at: "2026-12-22T01:55:26Z"
 ---
 ## What it is
 MCP server `TeaRAGs`, catalogued on PulseMCP. Provides semantic code search across large codebases using vector embeddings and AST-aware chunking with git metadata integration for intelligent code discovery and analysis.

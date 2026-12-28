@@ -8,12 +8,12 @@ source_url: https://github.com/major7apps/pensyve
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 97
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-10-29T12:54:56Z"
+forks: 17
+pushed_at: "2026-12-24T12:53:33Z"
 ---
 ## What it is
 MCP server `Pensyve`, catalogued on PulseMCP. Universal memory runtime for AI agents with episodic, semantic, and procedural memory.

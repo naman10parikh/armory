@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-28T22:45:11Z"
+pushed_at: "2026-11-06T22:43:23Z"
 ---
 ## What it is
 MCP server `Prometheus Monitoring`, catalogued on PulseMCP. Query and interact with Prometheus monitoring systems.

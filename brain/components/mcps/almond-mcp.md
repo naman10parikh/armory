@@ -8,13 +8,13 @@ source_url: https://github.com/liangjunglj-cpu/almond-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-20T19:23:39Z"
+forks: 3
+pushed_at: "2026-12-24T17:21:07Z"
 ---
 ## What it is
 Enables interaction with Rhino 8 for architectural design, furniture placement, structural analysis, and publishing to Chestnut via MCP tools.

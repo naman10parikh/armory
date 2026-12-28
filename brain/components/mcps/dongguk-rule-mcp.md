@@ -8,13 +8,13 @@ source_url: https://github.com/buenosiempre-cmd/dongguk-rule-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-27T09:30:02Z"
+pushed_at: "2026-12-26T16:43:45Z"
 ---
 ## What it is
 Enables AI to search and retrieve regulations from Dongguk University's integrated rule management system.

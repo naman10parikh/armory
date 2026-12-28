@@ -8,13 +8,13 @@ source_url: https://github.com/jacob-hartmann/onenote-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-06-22T04:34:37Z"
+pushed_at: "2026-12-26T16:58:25Z"
 ---
 ## What it is
 Enables AI assistants to read, write, and manage Microsoft OneNote notebooks, sections, and pages through OAuth-authenticated MCP tools, resources, and prompts.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T20:54:10Z"
+pushed_at: "2026-12-04T13:34:46Z"
 ---
 ## What it is
 Enables web search and page content extraction with JavaScript rendering via Playwright, with HTTP fallback and retry logic.

@@ -8,13 +8,13 @@ source_url: https://github.com/RepoAssay/repo-test-architect
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-01T05:09:10Z"
+pushed_at: "2026-12-24T15:45:38Z"
 ---
 ## What it is
 ocal-first, read-only MCP server that audits repository test architecture across ten language ecosystems. It returns deterministic evidence-backed findings, blockers, rankings, and repository-native test plans without modifying source files.

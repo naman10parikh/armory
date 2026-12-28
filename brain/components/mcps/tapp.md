@@ -8,13 +8,13 @@ source_url: https://github.com/aarwitz/tapp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T15:37:41Z"
+pushed_at: "2026-12-28T03:15:46Z"
 ---
 ## What it is
 Provides autonomous QA and a deterministic ship/no-ship verdict for iOS and web apps, enabling coding agents to explore, screenshot, and test apps via MCP tools.

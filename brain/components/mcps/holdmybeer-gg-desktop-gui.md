@@ -8,12 +8,12 @@ source_url: https://github.com/holdmybeer-gg/bad-ass-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-22T21:15:29Z"
+pushed_at: "2026-11-20T14:39:15Z"
 ---
 ## What it is
 MCP server `Desktop GUI Automation`, catalogued on PulseMCP. Cross-platform desktop GUI automation via OS-native accessibility APIs on macOS, Linux, and Windows.

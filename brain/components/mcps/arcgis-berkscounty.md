@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T07:29:41Z"
+pushed_at: "2026-11-09T13:27:22Z"
 ---
 ## What it is
 An MCP server that provides access to Berks County, Pennsylvania open geospatial data (ArcGIS), enabling search, query, and schema retrieval of datasets like parcels, addresses, and zoning.

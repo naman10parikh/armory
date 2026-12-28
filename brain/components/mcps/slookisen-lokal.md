@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-01T15:44:09Z"
+pushed_at: "2026-12-27T21:12:57Z"
 ---
 ## What it is
 MCP server `Lokal`, catalogued on PulseMCP. Find local food producers in Norway — search 1000+ farms and shops by location.

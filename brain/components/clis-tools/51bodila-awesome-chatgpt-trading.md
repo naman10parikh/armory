@@ -8,13 +8,13 @@ source_url: https://github.com/51bodila/awesome-chatgpt-trading
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1235
+stars: 1254
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 148
+forks: 154
 pushed_at: "2026-12-14T19:25:22Z"
 ---
 ## What it is

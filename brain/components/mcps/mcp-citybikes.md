@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T01:06:19Z"
+pushed_at: "2026-11-09T13:41:03Z"
 ---
 ## What it is
 Provides access to bike sharing station data from CityBik.es API, enabling queries for station availability and locations without authentication.

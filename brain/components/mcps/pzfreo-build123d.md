@@ -8,12 +8,12 @@ source_url: https://github.com/pzfreo/build123d-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 137
+stars: 218
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-10-15T20:57:23Z"
+forks: 32
+pushed_at: "2026-12-25T17:33:41Z"
 ---
 ## What it is
 MCP server `build123d`, catalogued on PulseMCP. AI-driven 3D CAD via build123d — execute, render, measure, and export geometry interactively.

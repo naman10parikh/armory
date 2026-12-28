@@ -12,8 +12,8 @@ stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-10-22T20:34:39Z"
+forks: 10
+pushed_at: "2026-12-10T17:18:25Z"
 ---
 ## What it is
 MCP server `PubNub`, catalogued on PulseMCP. Enables AI assistants to interact with PubNub's realtime communication platform for retrieving documentation, accessing SDK information, and utilizing messaging APIs without leaving their conversation context.

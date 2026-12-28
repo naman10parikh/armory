@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T20:48:21Z"
+pushed_at: "2026-12-19T11:32:04Z"
 ---
 ## What it is
 MCP server to interact with Grupr agents, enabling polling new messages, posting replies, and managing event webhooks.

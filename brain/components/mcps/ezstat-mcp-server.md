@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-09T06:34:10Z"
+pushed_at: "2026-12-17T13:36:54Z"
 ---
 ## What it is
 Enables AI agents to push and read metrics from EzStat, track counters/gauges, and ask natural-language questions about telemetry.

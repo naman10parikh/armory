@@ -8,13 +8,13 @@ source_url: https://github.com/CarlDog/openchronicle-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 17
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-26T06:26:10Z"
+pushed_at: "2026-12-21T06:30:35Z"
 ---
 ## What it is
 Persistent memory database for LLM agents with hybrid semantic and keyword search, project namespacing, and MCP/REST interfaces.

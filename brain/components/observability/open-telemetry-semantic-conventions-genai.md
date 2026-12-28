@@ -8,14 +8,14 @@ source_url: https://github.com/open-telemetry/semantic-conventions-genai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 633
+stars: 639
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, observability]
-forks: 177
-pushed_at: "2026-12-24T20:55:56Z"
+forks: 178
+pushed_at: "2026-12-28T01:38:32Z"
 ---
 ## What it is
 OpenTelemetry GenAI semantic conventions: cited by 2 practitioner notes in the Sentinel brain.

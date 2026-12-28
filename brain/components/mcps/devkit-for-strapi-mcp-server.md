@@ -8,13 +8,13 @@ source_url: https://github.com/PaulRichez/devkit-for-strapi
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T20:27:51Z"
+pushed_at: "2026-11-10T21:27:47Z"
 ---
 ## What it is
 Provides AI agents with ground-truth knowledge of Strapi projects by reading real schema files, enabling accurate queries and safe refactoring operations.

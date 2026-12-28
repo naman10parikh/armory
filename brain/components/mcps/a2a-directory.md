@@ -8,13 +8,13 @@ source_url: https://github.com/sing1ee/a2a-directory
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 242
+stars: 261
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, knowledge-research]
-forks: 76
-pushed_at: "2026-10-29T23:21:49Z"
+forks: 106
+pushed_at: "2026-12-27T09:28:46Z"
 ---
 ## What it is
 AgentCards, Servers, Clients, Docs

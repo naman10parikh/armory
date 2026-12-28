@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-26T14:08:41Z"
+forks: 5
+pushed_at: "2026-12-21T23:13:42Z"
 ---
 ## What it is
 MCP server `Google Workspace (adelaidasofia)`, catalogued on PulseMCP. Personal Google Workspace integration — Gmail, Calendar, Drive, Docs, and Sheets via mcpb.

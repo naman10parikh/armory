@@ -8,12 +8,12 @@ source_url: https://github.com/jonradoff/llmopt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-10-17T00:33:23Z"
+pushed_at: "2026-11-18T15:48:18Z"
 ---
 ## What it is
 MCP server `LLM Optimizer`, catalogued on PulseMCP. AI brand visibility analytics with visibility scores, optimization strategies, and search rankings.

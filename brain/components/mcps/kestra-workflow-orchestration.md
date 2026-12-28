@@ -8,12 +8,12 @@ source_url: https://github.com/kestra-io/mcp-server-python
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 34
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-10-18T19:01:48Z"
+forks: 12
+pushed_at: "2026-12-01T17:59:29Z"
 ---
 ## What it is
 MCP server `Kestra`, catalogued on PulseMCP. Integrates with Kestra workflow orchestration platform to enable natural language control of data pipelines, execution management, namespace operations, and enterprise features like user management through conversational interfaces.

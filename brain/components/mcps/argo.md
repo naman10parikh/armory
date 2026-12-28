@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-22T13:12:44Z"
+pushed_at: "2026-12-08T11:08:52Z"
 ---
 ## What it is
 MCP server `Argo RPG Platform`, catalogued on PulseMCP. RPG campaign management platform MCP server for accessing guild data, campaigns, and lore via AI assistants.

@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 49
-pushed_at: "2026-12-21T19:24:30Z"
+pushed_at: "2026-12-28T03:36:21Z"
 ---
 ## What it is
 NVIDIA Cluster Readiness Engine

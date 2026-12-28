@@ -8,12 +8,12 @@ source_url: https://github.com/MiniMax-AI/minimax_search
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 64
+stars: 70
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
+forks: 16
 pushed_at: "2025-11-03T09:04:57Z"
 ---
 ## What it is

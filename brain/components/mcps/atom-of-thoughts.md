@@ -8,13 +8,13 @@ source_url: https://github.com/dioptx/mcp-atom-of-thoughts
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 94
+stars: 96
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 13
-pushed_at: "2026-10-08T13:51:44Z"
+forks: 12
+pushed_at: "2026-12-19T09:48:09Z"
 ---
 ## What it is
 Structured reasoning MCP server that decomposes problems into atomic steps (premise, reasoning, hypothesis, verification, conclusion) with confidence scoring, live visualization, and approval feedback.

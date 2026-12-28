@@ -8,13 +8,13 @@ source_url: https://github.com/humanlayer/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6179
+stars: 6186
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 239
+forks: 240
 pushed_at: "2026-11-01T21:13:11Z"
 ---
 ## What it is

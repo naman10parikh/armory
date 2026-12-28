@@ -8,13 +8,13 @@ source_url: https://github.com/flukeatzerocool/holonovel
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T20:15:10Z"
+pushed_at: "2026-12-23T06:03:23Z"
 ---
 ## What it is
 Enables running tabletop RPG campaigns as interactive stories with a world model, narrative tools, and role enforcement, integrating rulebooks like D&D 5e and Starfinder.

@@ -8,12 +8,12 @@ source_url: https://github.com/tmc/axmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-23T02:49:43Z"
+pushed_at: "2026-12-04T00:57:56Z"
 ---
 ## What it is
 MCP server `xcmcp (Xcode & macOS Automation)`, catalogued on PulseMCP. Comprehensive Xcode, Simulator, Accessibility, and AppleScript automation toolkit for macOS development.

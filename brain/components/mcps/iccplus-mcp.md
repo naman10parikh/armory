@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-28T11:20:13Z"
+pushed_at: "2026-12-05T05:51:03Z"
 ---
 ## What it is
 Enables AI agents to author, validate, and build ICC Plus interactive fiction projects with full schema awareness and source-backed indexing.

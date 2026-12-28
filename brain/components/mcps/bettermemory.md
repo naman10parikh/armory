@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T06:19:31Z"
+pushed_at: "2026-12-27T00:55:24Z"
 ---
 ## What it is
 An MCP memory server for coding agents that checks stored facts against the filesystem and git before relying on them, flagging stale memories.

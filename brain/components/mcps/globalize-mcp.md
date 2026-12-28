@@ -8,13 +8,13 @@ source_url: https://github.com/globalize-now/globalize-skills
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-28T17:57:06Z"
+pushed_at: "2026-12-27T17:59:16Z"
 ---
 ## What it is
 MCP server for the Globalize localization platform: create translation projects, add languages, manage glossaries and style guides, connect repositories, and track translation jobs from any MCP client. Available as a hosted Streamable HTTP endpoint and as an open-source TypeScript package in the mcp

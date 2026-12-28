@@ -8,13 +8,13 @@ source_url: https://github.com/RollingGo-AI/RollingGo-hotel-MCP-CN
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 54
+stars: 83
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-14T03:59:44Z"
+forks: 2
+pushed_at: "2026-11-02T03:54:31Z"
 ---
 ## What it is
 Enables AI agents to search, compare, and book hotels worldwide through natural language, with real-time pricing and availability, plus price monitoring and order management.

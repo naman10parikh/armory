@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-12T12:43:41Z"
+pushed_at: "2026-12-21T12:16:17Z"
 ---
 ## What it is
 Enables one-click download of L4D2 workshop campaigns via MCP, including search, campaign detection, dependency resolution, and dead map blocking. Integrates with bots like AstrBot so users can request maps in natural language.

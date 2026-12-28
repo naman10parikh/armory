@@ -8,12 +8,12 @@ source_url: https://github.com/getmcpm/cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-31T06:42:29Z"
+pushed_at: "2026-12-27T19:22:30Z"
 ---
 ## What it is
 MCP server `mcpm`, catalogued on PulseMCP. Package manager with trust scoring for searching, installing, and auditing MCP servers.

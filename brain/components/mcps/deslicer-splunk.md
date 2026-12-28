@@ -8,12 +8,12 @@ source_url: https://github.com/deslicer/mcp-for-splunk
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 27
+stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
-pushed_at: "2026-10-28T18:33:57Z"
+forks: 14
+pushed_at: "2026-12-27T15:42:28Z"
 ---
 ## What it is
 MCP server `Splunk`, catalogued on PulseMCP. Integrates with Splunk Enterprise through the Splunk SDK to provide search execution, health monitoring, user management, and alert analysis with automated troubleshooting workflows and OpenAI-powered analysis for DevOps teams and security analysts.

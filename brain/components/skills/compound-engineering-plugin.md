@@ -13,9 +13,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [skill]
-stars: 25806
-forks: 2050
-pushed_at: "2026-10-31T08:04:01Z"
+stars: 26573
+forks: 2027
+pushed_at: "2026-12-28T03:27:36Z"
 mentions: 2
 ---
 ## What it is

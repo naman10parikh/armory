@@ -8,13 +8,13 @@ source_url: https://github.com/MSPbotsAI/ms-graph-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-31T06:26:20Z"
+forks: 1
+pushed_at: "2026-12-24T01:21:00Z"
 ---
 ## What it is
 Exposes Azure Entra ID user and license management as MCP tools over HTTP-SSE, enabling operations such as user creation, group assignment, and license management via Microsoft Graph API.

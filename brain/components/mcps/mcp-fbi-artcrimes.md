@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T03:22:21Z"
+pushed_at: "2026-11-09T13:58:50Z"
 ---
 ## What it is
 Provides access to the FBI National Stolen Art File (free, no auth) for querying stolen art data through natural language.

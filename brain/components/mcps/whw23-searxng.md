@@ -8,12 +8,12 @@ source_url: https://github.com/whw23/searxng_http_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-30T07:47:23Z"
+pushed_at: "2026-12-11T07:34:07Z"
 ---
 ## What it is
 MCP server `SearXNG`, catalogued on PulseMCP. Wraps SearXNG with HTTP and stdio transports, offering web search across 200+ engines with autocomplete and engine discovery tools.

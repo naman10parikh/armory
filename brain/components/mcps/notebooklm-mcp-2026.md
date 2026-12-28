@@ -8,7 +8,7 @@ source_url: https://github.com/julianoczkowski/notebooklm-mcp-2026
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []

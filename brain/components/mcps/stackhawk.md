@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-10-09T16:21:02Z"
+pushed_at: "2026-12-18T15:49:01Z"
 ---
 ## What it is
 MCP server `StackHawk`, catalogued on PulseMCP. Dynamic application security testing and API security scanning platform integration

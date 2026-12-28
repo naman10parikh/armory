@@ -8,14 +8,14 @@ source_url: https://github.com/Gentleman-Programming/engram
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8684
+stars: 8708
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 857
-pushed_at: "2026-12-25T02:03:03Z"
+forks: 858
+pushed_at: "2026-12-27T00:24:37Z"
 ---
 ## What it is
 Persistent memory system for AI coding agents. Agent-agnostic Go binary with SQLite + FTS5, MCP server, HTTP API, CLI, and TUI.

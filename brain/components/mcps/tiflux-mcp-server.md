@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-27T20:33:24Z"
+forks: 0
+pushed_at: "2026-12-26T04:37:29Z"
 ---
 ## What it is
 MCP server for TiFlux that enables ticket, stage, communication, time tracking, chat, and desk management via natural language.

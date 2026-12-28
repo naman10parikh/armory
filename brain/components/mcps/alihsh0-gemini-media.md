@@ -8,12 +8,12 @@ source_url: https://github.com/u2n4/gemini-media-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-06-22T16:44:37Z"
+pushed_at: "2026-12-07T16:44:05Z"
 ---
 ## What it is
 MCP server `Gemini Media`, catalogued on PulseMCP. Generates videos and images using Google VEO 3.1 and Gemini Imagen 3 with async job management, multi-resolution support, and prompt engineering skills.

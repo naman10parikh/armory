@@ -8,13 +8,13 @@ source_url: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 21326
+stars: 21391
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1687
+forks: 1691
 pushed_at: "2026-12-24T10:10:42Z"
 ---
 ## What it is

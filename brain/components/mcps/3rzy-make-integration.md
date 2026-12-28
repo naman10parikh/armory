@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2025-03-04T20:13:07Z"
+pushed_at: "2026-11-24T14:22:20Z"
 ---
 ## What it is
 MCP server `Make`, catalogued on PulseMCP. Integrates with Make (formerly Integromat) to enable automated workflows and task execution using AI assistants and Make's extensive app integration library.

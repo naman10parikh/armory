@@ -8,13 +8,13 @@ source_url: https://github.com/gibsn/mcp-spendee
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-29T05:32:29Z"
+forks: 3
+pushed_at: "2026-12-27T09:42:07Z"
 ---
 ## What it is
 An unofficial MCP server for Spendee that lets you inspect wallets, categories, and transactions, and create income or expense transactions.

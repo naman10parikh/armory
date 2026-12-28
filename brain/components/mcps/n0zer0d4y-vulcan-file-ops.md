@@ -8,12 +8,12 @@ source_url: https://github.com/n0zer0d4y/vulcan-file-ops
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-18T08:13:34Z"
+pushed_at: "2026-12-27T08:12:46Z"
 ---
 ## What it is
 MCP server `Vulcan File Ops`, catalogued on PulseMCP. Security-centric filesystem operations with enterprise-grade access controls and CVE protection

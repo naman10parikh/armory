@@ -8,13 +8,13 @@ source_url: https://github.com/tiefeiyu/qt-commander
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-28T06:03:32Z"
+forks: 4
+pushed_at: "2026-12-08T03:08:11Z"
 ---
 ## What it is
 MCP server for automating and introspecting native Qt applications (QWidget and QML) without source changes. Enables AI agents to control running Qt apps through UI snapshots, element lookup, and real input simulation.

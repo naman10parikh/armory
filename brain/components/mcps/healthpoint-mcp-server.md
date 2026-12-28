@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T14:05:35Z"
+pushed_at: "2026-12-27T01:26:48Z"
 ---
 ## What it is
 Read-only MCP server for licensed Healthpoint HL7 FHIR API access.

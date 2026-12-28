@@ -8,13 +8,13 @@ source_url: https://github.com/TypeWolf/lmms-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-08-21T12:58:17Z"
+forks: 7
+pushed_at: "2026-11-24T11:06:16Z"
 ---
 ## What it is
 Enables AI agents to create, modify, and save LMMS music projects programmatically, including tracks, notes, mixer control, effects, and song settings.

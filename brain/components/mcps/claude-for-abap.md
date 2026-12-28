@@ -8,13 +8,13 @@ source_url: https://github.com/yzonur/claude-for-abap
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 20
+stars: 22
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-10-30T14:49:36Z"
+pushed_at: "2026-12-24T13:20:21Z"
 ---
 ## What it is
 MCP server giving Claude (and any MCP-compatible client) live access to SAP systems via ADT for reading, searching, editing, and activating ABAP objects.

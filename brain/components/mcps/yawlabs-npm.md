@@ -8,12 +8,12 @@ source_url: https://github.com/yawlabs/npmjs-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-31T03:44:13Z"
+pushed_at: "2026-12-24T04:11:35Z"
 ---
 ## What it is
 MCP server `npm`, catalogued on PulseMCP. npm registry MCP server for package intelligence, security audits, and dependency analysis for AI assistants.

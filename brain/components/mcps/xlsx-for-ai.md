@@ -8,13 +8,13 @@ source_url: https://github.com/senoff/xlsx-for-ai
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-16T12:47:28Z"
+pushed_at: "2026-12-24T10:43:05Z"
 ---
 ## What it is
 50 tools and 400 functions for working with Excel/.xlsx spreadsheets — read/write, recalculate formulas, diff, repair broken references, and audit. Built for AI agents.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-07-20T16:37:06Z"
+pushed_at: "2026-12-11T06:55:24Z"
 ---
 ## What it is
 MCP server `LintBase`, catalogued on PulseMCP. Real-time Firestore and MongoDB schema context for AI coding agents.

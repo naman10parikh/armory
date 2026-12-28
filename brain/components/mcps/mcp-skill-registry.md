@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-02T06:16:25Z"
+pushed_at: "2026-12-24T09:32:07Z"
 ---
 ## What it is
 A self-hostable MCP server that turns a folder of skills into callable tools via MCP and REST APIs.

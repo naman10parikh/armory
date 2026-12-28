@@ -8,13 +8,13 @@ source_url: https://github.com/snowyegret23/Duckstation_MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-09T12:44:55Z"
+pushed_at: "2026-12-07T14:19:01Z"
 ---
 ## What it is
 Enables debugging of PlayStation games through DuckStation by providing MCP tools for execution control, register access, memory inspection, breakpoints, process management, and log analysis.

@@ -8,13 +8,13 @@ source_url: https://github.com/getmunin/munin
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-01T09:47:04Z"
+pushed_at: "2026-12-23T19:46:16Z"
 ---
 ## What it is
 An open-source, headless HubSpot alternative that exposes CRM, conversations, CMS, knowledge base, outreach, and analytics as MCP tools for AI agents to operate.

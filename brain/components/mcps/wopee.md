@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-29T12:58:01Z"
+pushed_at: "2026-12-25T12:02:49Z"
 ---
 ## What it is
 MCP server `Wopee`, catalogued on PulseMCP. Dispatch autonomous testing agents, generate test cases, and manage test suites for web applications.

@@ -8,13 +8,13 @@ source_url: https://github.com/ssanvi-builds/seahorse
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 16
+stars: 21
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-22T15:55:38Z"
+forks: 1
+pushed_at: "2026-11-15T19:01:55Z"
 ---
 ## What it is
 Open memory standard for AI agents. Local-first, MCP-native, lives in your Obsidian vault. Bi-temporal markdown, hybrid retrieval, reproducible benchmark.

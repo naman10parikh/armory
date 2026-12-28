@@ -8,12 +8,12 @@ source_url: https://github.com/pipeworx-io/mcp-watchmode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-29T07:09:19Z"
+pushed_at: "2026-11-09T14:54:12Z"
 ---
 ## What it is
 MCP server `Pipeworx Watchmode`, catalogued on PulseMCP. Streaming availability across 200+ services, including title search, streaming sources, and new releases via Watchmode API.

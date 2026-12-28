@@ -8,13 +8,13 @@ source_url: https://github.com/ADIKANT/datalens-dev-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-19T11:04:52Z"
+forks: 1
+pushed_at: "2026-12-27T15:43:23Z"
 ---
 ## What it is
 A local Python MCP server for AI-assisted development of Yandex DataLens dashboards, enabling inspection, planning, validation, and guarded application of changes.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T10:14:06Z"
+pushed_at: "2026-12-25T21:15:11Z"
 ---
 ## What it is
 Enables querying and summarizing French association public data from RNA, JOAFE, subsidies, and dataset discovery sources.

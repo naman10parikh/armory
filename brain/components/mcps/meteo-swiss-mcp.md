@@ -8,13 +8,13 @@ source_url: https://github.com/cuolm/meteo-swiss-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T12:42:02Z"
+pushed_at: "2026-12-01T07:37:30Z"
 ---
 ## What it is
 Exposes Swiss weather forecast data as MCP tools, including rainfall, sunshine, temperature, wind, and more, with local caching.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T07:17:21Z"
+pushed_at: "2026-11-06T20:56:28Z"
 ---
 ## What it is
 Enables querying World Bank Poverty and Inequality Platform data through natural language, integrated with the Pipeworx MCP gateway.

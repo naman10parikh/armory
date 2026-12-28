@@ -8,12 +8,12 @@ source_url: https://github.com/agencyenterprise/aiseo-audit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-22T07:19:39Z"
+pushed_at: "2026-12-26T00:42:25Z"
 ---
 ## What it is
 MCP server `AI SEO Audit`, catalogued on PulseMCP. MCP server for auditing web content AI search readiness across 7 categories and 30+ factors with deterministic, zero-API-key scoring.

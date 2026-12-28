@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T05:52:29Z"
+pushed_at: "2026-11-09T14:35:08Z"
 ---
 ## What it is
 Provides tools to split domains into subdomain, registrable domain, and public suffix using the Public Suffix List.

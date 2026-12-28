@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T03:24:31Z"
+pushed_at: "2026-12-27T06:06:22Z"
 ---
 ## What it is
 MCP server `Dependency Updater AI`, catalogued on PulseMCP. AI tools for identifying and updating outdated package dependencies.

@@ -12,8 +12,8 @@ stars: 144
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 43
-pushed_at: "2026-09-08T16:20:21Z"
+forks: 41
+pushed_at: "2026-12-14T00:05:02Z"
 ---
 ## What it is
 MCP server `Memex (TouchSkyer)`, catalogued on PulseMCP. Zettelkasten-based memory system for AI agents with atomic knowledge cards and bidirectional links.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-08-15T16:37:27Z"
+forks: 5
+pushed_at: "2026-11-16T15:30:27Z"
 ---
 ## What it is
 Enables AI assistants to manage NotePlan notes, tasks, calendar events, reminders, and plugins through natural language.

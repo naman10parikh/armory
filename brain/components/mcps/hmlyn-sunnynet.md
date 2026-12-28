@@ -8,12 +8,12 @@ source_url: https://github.com/hmlyn/sunnynet-wpf
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 42
+stars: 48
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-08-30T11:36:46Z"
+forks: 12
+pushed_at: "2026-11-14T15:59:34Z"
 ---
 ## What it is
 MCP server `SunnyNet`, catalogued on PulseMCP. Windows packet capture and analysis tool with an MCP bridge exposing network sessions to AI agents.

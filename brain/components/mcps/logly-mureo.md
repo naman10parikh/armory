@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, marketing]
-stars: 61
-forks: 7
-pushed_at: "2026-10-31T22:30:18Z"
+stars: 67
+forks: 8
+pushed_at: "2026-12-27T00:29:00Z"
 ---
 ## What it is
 Framework for AI agents (Claude Code, Cursor, Codex, Gemini) to operate Google Ads, Meta Ads, and Search Console. Grounded in a local STRATEGY.md — not metric-chasing. Defense-in-depth security, local-first. Apache 2.0.

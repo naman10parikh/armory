@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T08:26:26Z"
+pushed_at: "2026-11-09T13:43:00Z"
 ---
 ## What it is
 Enables searching Comic Vine resources via a single search tool, integrated into the Pipeworx MCP gateway.

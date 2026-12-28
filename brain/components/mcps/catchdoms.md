@@ -8,12 +8,12 @@ source_url: https://github.com/sambel/catchdoms-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-26T17:19:19Z"
+pushed_at: "2026-11-10T16:10:12Z"
 ---
 ## What it is
 MCP server `CatchDoms`, catalogued on PulseMCP. Search 40K+ expired domains from 12 auction platforms with SEO metrics and scores.

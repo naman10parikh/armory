@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T08:44:26Z"
+pushed_at: "2026-12-16T19:49:44Z"
 ---
 ## What it is
 Enables AI assistants to interact with the Koncile API for uploading documents, checking extraction status, and managing folders, templates, and fields.

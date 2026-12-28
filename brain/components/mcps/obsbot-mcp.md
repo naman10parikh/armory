@@ -8,13 +8,13 @@ source_url: https://github.com/lxman/obsbot-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-01T14:27:43Z"
+forks: 2
+pushed_at: "2026-12-16T21:07:15Z"
 ---
 ## What it is
 Controls an OBSBOT Tiny 2 camera gimbal, zoom, and wake/sleep over UVC/USB without any vendor SDK.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-07T08:11:57Z"
+pushed_at: "2026-12-23T01:56:18Z"
 ---
 ## What it is
 MCP server `EU AI Act Compliance`, catalogued on PulseMCP. Tools for assessing and documenting EU AI Act compliance requirements.

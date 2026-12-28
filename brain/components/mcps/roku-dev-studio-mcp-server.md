@@ -8,13 +8,13 @@ source_url: https://github.com/paramount-engineering/roku-dev-studio
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 36
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-11-01T12:01:47Z"
+forks: 11
+pushed_at: "2026-12-21T09:02:11Z"
 ---
 ## What it is
 All-in-one developer tool and MCP Server for Roku development, featuring ECP device control, automated channel sideloading, BrightScript debugging, and real-time log monitoring.

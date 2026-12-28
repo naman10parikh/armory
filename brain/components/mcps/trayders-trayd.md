@@ -8,11 +8,11 @@ source_url: https://github.com/trayders/trayd-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 41
+stars: 43
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-06-26T01:50:59Z"
 ---
 ## What it is

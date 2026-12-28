@@ -8,12 +8,12 @@ source_url: https://github.com/markifact/markifact-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 57
+stars: 65
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
-pushed_at: "2026-10-30T06:48:41Z"
+forks: 9
+pushed_at: "2026-12-18T05:15:19Z"
 mentions: 1
 ---
 ## What it is

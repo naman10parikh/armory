@@ -8,12 +8,12 @@ source_url: https://github.com/runpod/runpod-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 86
+stars: 101
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 23
-pushed_at: "2026-10-30T18:04:42Z"
+forks: 24
+pushed_at: "2026-12-27T09:26:05Z"
 mentions: 1
 ---
 ## What it is

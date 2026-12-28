@@ -8,13 +8,13 @@ source_url: https://github.com/IronAdamant/Chisel
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-01T12:15:36Z"
+pushed_at: "2026-12-26T04:27:10Z"
 ---
 ## What it is
 MCP server for test impact analysis and code intelligence. Maps tests to code and git history to determine impacted tests, risk scores, and ownership for AI coding agents.

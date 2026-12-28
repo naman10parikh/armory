@@ -8,12 +8,12 @@ source_url: https://github.com/modelcontextprotocol/registry
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7423
+stars: 7607
 verified_at: 2026-09-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1038
-pushed_at: "2026-10-31T20:57:49Z"
+forks: 1091
+pushed_at: "2026-12-27T09:55:18Z"
 mentions: 5
 eval_score: 1
 ---

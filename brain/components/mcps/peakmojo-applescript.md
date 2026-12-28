@@ -8,7 +8,7 @@ source_url: https://github.com/peakmojo/applescript-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 466
+stars: 467
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

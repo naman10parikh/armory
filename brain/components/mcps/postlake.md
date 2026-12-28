@@ -8,13 +8,13 @@ source_url: https://github.com/PostLake/postlake-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-03T13:29:25Z"
+pushed_at: "2026-11-14T22:32:16Z"
 ---
 ## What it is
 Publish, schedule and read analytics across every major social network from one MCP server. Hosted, OAuth, 15+ tools, one normalised response shape.

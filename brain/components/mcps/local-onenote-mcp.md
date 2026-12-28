@@ -8,13 +8,13 @@ source_url: https://github.com/Peteroooooooo/local-onenote-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-06-19T14:02:19Z"
+forks: 2
+pushed_at: "2026-11-10T06:38:20Z"
 ---
 ## What it is
 A pure-local Microsoft OneNote MCP server for Windows that controls the OneNote desktop app through the local OneNote COM API without needing Azure, Microsoft Graph, API keys, or OAuth.

@@ -8,7 +8,7 @@ source_url: https://github.com/iamsashank09/llm-wiki-kit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 61
+stars: 65
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

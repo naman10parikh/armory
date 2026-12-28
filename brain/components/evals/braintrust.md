@@ -8,14 +8,14 @@ source_url: https://github.com/braintrustdata/braintrust-sdk
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 29
+stars: 34
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, experiment-tracking, sdk]
 mentions: null
-forks: 22
-pushed_at: "2026-10-30T17:53:25Z"
+forks: 40
+pushed_at: "2026-12-26T17:11:26Z"
 ---
 ## What it is
 Developer platform for logging, evaluating, and comparing LLM experiments with dataset versioning and scoring functions.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T11:09:59Z"
+pushed_at: "2026-11-13T14:15:31Z"
 ---
 ## What it is
 Verifies Ed25519-signed attestation records and builds audit reports. Native TS MCP server exposing verify, ingest, and report tools, thin wrappers over the same aggregator logic the CLI uses.

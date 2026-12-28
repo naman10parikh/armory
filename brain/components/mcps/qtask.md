@@ -8,13 +8,13 @@ source_url: https://github.com/dbeasty/qtask
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-24T03:52:40Z"
+pushed_at: "2026-12-27T01:12:47Z"
 ---
 ## What it is
 Task and project management MCP server with OAuth for Claude Desktop, Cursor bridge, semantic search, staged write approval

@@ -8,13 +8,13 @@ source_url: https://github.com/korovin-aa97/talkthrough-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 32
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-10-31T06:43:33Z"
+pushed_at: "2026-12-25T16:23:24Z"
 ---
 ## What it is
 Feedback ingestion for AI agents. Record your screen and talk; your agent does the rest — files the bugs, writes the spec, builds the backlog.

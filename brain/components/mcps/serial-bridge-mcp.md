@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-28T07:11:31Z"
+pushed_at: "2026-12-24T11:41:39Z"
 ---
 ## What it is
 Enables sharing two serial consoles between a local operator and MCP agents, allowing command execution and status monitoring on connected devices.

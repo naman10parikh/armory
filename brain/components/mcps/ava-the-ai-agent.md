@@ -8,13 +8,13 @@ source_url: https://github.com/kamalbuilds/ava-the-ai-agent
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, general-purpose-implementations]
-forks: 0
-pushed_at: "2026-06-29T18:00:55Z"
+forks: 1
+pushed_at: "2026-11-12T07:30:01Z"
 ---
 ## What it is
 AI agent implementation with A2A support

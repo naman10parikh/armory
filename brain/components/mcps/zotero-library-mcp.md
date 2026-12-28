@@ -8,13 +8,13 @@ source_url: https://github.com/RaulSimpetru/zotero-library-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-26T14:23:33Z"
+pushed_at: "2026-11-14T05:04:12Z"
 ---
 ## What it is
 An MCP server that lets AI assistants add papers and books to your Zotero library by DOI, arXiv ID, or ISBN, and manage your collections, tags, and items.

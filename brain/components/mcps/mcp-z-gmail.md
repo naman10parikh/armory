@@ -12,8 +12,8 @@ stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-13T01:44:51Z"
+forks: 2
+pushed_at: "2026-12-07T13:13:28Z"
 ---
 ## What it is
 MCP server `Gmail`, catalogued on PulseMCP. Integrates with Gmail for email search, sending, label management, and CSV export with OAuth authentication.

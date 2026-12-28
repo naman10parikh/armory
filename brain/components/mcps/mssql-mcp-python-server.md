@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-10-13T00:24:14Z"
+pushed_at: "2026-12-16T09:28:48Z"
 ---
 ## What it is
 MCP server for safely exposing SQL Server database capabilities to LLM clients, with read-only mode, security features, and observability.

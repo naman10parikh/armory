@@ -8,13 +8,13 @@ source_url: https://github.com/tidynest/raven-nest-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-31T21:19:44Z"
+forks: 3
+pushed_at: "2026-12-25T22:26:23Z"
 ---
 ## What it is
 A pentesting toolkit that runs as an MCP server, providing AI assistants structured access to 22 security tools through a safety-hardened interface.

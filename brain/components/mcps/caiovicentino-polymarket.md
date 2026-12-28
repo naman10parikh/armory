@@ -8,12 +8,12 @@ source_url: https://github.com/caiovicentino/polymarket-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 733
+stars: 787
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 146
-pushed_at: "2026-09-20T16:04:03Z"
+forks: 157
+pushed_at: "2026-11-25T17:22:01Z"
 ---
 ## What it is
 MCP server `Polymarket`, catalogued on PulseMCP. Prediction market trading with 38 tools for orders, market analysis, and portfolio management with safety controls

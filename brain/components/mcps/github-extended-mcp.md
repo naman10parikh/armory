@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-22T16:22:06Z"
+pushed_at: "2026-12-02T04:20:25Z"
 ---
 ## What it is
 Extends Claude's GitHub integration with tools for gists, starring, profile management, and notifications, complementing the standard GitHub MCP server.

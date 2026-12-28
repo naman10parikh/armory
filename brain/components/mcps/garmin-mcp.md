@@ -8,13 +8,13 @@ source_url: https://github.com/davidmosiah/garminmcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-10-30T10:39:49Z"
+pushed_at: "2026-12-25T11:25:08Z"
 ---
 ## What it is
 Local-first MCP server that connects AI agents to your Garmin sleep, HRV, Body Battery, stress, training readiness and activities, keeping tokens on your machine.

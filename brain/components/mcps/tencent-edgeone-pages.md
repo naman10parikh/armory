@@ -8,11 +8,11 @@ source_url: https://github.com/tencentedgeone/edgeone-pages-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 440
+stars: 441
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 61
+forks: 63
 pushed_at: "2026-07-07T03:39:06Z"
 ---
 ## What it is

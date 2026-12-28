@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-15T01:25:01Z"
+pushed_at: "2026-12-28T00:57:01Z"
 ---
 ## What it is
 Connects AI agents to Bitcoin payment rails with owner-defined spending policies and limits.

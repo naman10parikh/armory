@@ -8,14 +8,14 @@ source_url: https://github.com/PrimeIntellect-ai/prime-rl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2211
+stars: 2384
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 486
-pushed_at: "2026-11-01T16:00:42Z"
+forks: 563
+pushed_at: "2026-12-27T20:13:04Z"
 ---
 ## What it is
 Agentic RL Training at Scale

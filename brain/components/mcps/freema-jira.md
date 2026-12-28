@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-10-02T09:52:08Z"
+pushed_at: "2026-12-22T20:27:00Z"
 ---
 ## What it is
 MCP server `Jira`, catalogued on PulseMCP. Manages Jira issues, projects, and boards via the Atlassian Jira REST API.

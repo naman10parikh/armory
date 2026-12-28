@@ -8,12 +8,12 @@ source_url: https://github.com/ranhunya/gpt-plus-plus
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-08-22T05:20:51Z"
 ---
 ## What it is

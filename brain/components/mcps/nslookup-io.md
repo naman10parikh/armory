@@ -8,12 +8,12 @@ source_url: https://github.com/nslookup-io/nslookup-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 23
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-07-17T18:22:51Z"
+pushed_at: "2026-12-23T15:10:52Z"
 ---
 ## What it is
 MCP server `NsLookup.io`, catalogued on PulseMCP. DNS lookups, SSL certificate checks, security scanning, and domain intelligence via nslookup.io.

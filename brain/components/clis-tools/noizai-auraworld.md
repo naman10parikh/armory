@@ -8,13 +8,13 @@ source_url: https://github.com/NoizAI/AuraWorld
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 354
+stars: 362
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 56
+forks: 57
 pushed_at: "2026-12-17T04:24:46Z"
 ---
 ## What it is

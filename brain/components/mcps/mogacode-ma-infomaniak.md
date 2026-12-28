@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-22T11:16:56Z"
+pushed_at: "2026-12-12T13:23:48Z"
 ---
 ## What it is
 MCP server `Infomaniak`, catalogued on PulseMCP. Unofficial MCP server for Infomaniak cloud services covering web hosting, DNS, mail, kDrive, domains, SSL, and more via 59 tools.

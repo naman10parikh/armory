@@ -8,14 +8,14 @@ source_url: https://github.com/heydamir/unslop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 33649
+stars: 34502
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 2258
-pushed_at: "2026-12-18T15:01:16Z"
+forks: 2332
+pushed_at: "2026-12-26T17:09:55Z"
 ---
 ## What it is
 A Claude skill that turns vibecoded, AI-looking UI into a designed interface

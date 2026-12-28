@@ -8,13 +8,13 @@ source_url: https://github.com/temporal-community/temporal-agent-harness
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 189
+stars: 191
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 50
+forks: 51
 pushed_at: "2026-12-24T12:03:29Z"
 ---
 ## What it is

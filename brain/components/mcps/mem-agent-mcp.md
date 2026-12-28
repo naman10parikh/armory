@@ -8,12 +8,12 @@ source_url: https://github.com/firstbatchxyz/mem-agent-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 626
+stars: 627
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 100
+forks: 98
 pushed_at: "2025-11-17T17:20:41Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/m-pineapple/claude-command-runner
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 19
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-11-01T07:15:58Z"
+forks: 4
+pushed_at: "2026-12-25T15:33:11Z"
 ---
 ## What it is
 MCP server `Claude Command Runner`, catalogued on PulseMCP. Provides terminal command execution and management capabilities for macOS, bridging with terminal applications like Warp, iTerm2, and Terminal.app through AppleScript automation and SQLite-based command history tracking for intelligent command suggestions based on execution history and project context.

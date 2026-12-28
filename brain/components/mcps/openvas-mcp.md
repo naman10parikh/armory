@@ -8,13 +8,13 @@ source_url: https://github.com/CyberSecAuto-Labs/OpenVAS-MCP
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-03T05:21:37Z"
+pushed_at: "2026-12-26T15:12:02Z"
 ---
 ## What it is
 Self-hosted MCP server that gives AI agents structured access to OpenVAS vulnerability scanning without sending data externally.

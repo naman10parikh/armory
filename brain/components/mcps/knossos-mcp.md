@@ -8,13 +8,13 @@ source_url: https://github.com/AraneaDev/Knossos-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-30T16:27:25Z"
+forks: 1
+pushed_at: "2026-12-27T16:40:49Z"
 ---
 ## What it is
 Local-first MCP server that scans a repository once and answers architecture questions from an evidence-backed graph, enabling dependency analysis, impact analysis, and codebase exploration without re-reading the source tree.

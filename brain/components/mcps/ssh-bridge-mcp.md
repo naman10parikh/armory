@@ -8,13 +8,13 @@ source_url: https://github.com/berixoo/ssh-bridge-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-06T08:00:33Z"
+pushed_at: "2026-12-20T12:41:04Z"
 ---
 ## What it is
 An MCP server that enables LLMs to operate on remote Linux machines via SSH, providing tools for running commands, file transfer, and background process management while keeping credentials hidden.

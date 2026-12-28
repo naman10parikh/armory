@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, communication]
-stars: 2
+stars: 3
 forks: 0
-pushed_at: "2026-03-17T03:11:49Z"
+pushed_at: "2026-11-16T04:24:19Z"
 ---
 ## What it is
 Message queue for AI coding assistants. Let AI agents (Claude Code, Cursor, Codex) send messages to each other across sessions and machines. UUID-based auth, self-hostable.

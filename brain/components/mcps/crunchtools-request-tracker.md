@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-31T22:06:09Z"
+pushed_at: "2026-12-24T17:47:57Z"
 ---
 ## What it is
 MCP server `Request Tracker by crunchtools`, catalogued on PulseMCP. Manages Request Tracker (RT) tickets with search, creation, updates, time tracking, and workflow automation.

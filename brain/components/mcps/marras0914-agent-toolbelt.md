@@ -13,7 +13,7 @@ related: []
 tags: [mcp, communication]
 stars: 1
 forks: 0
-pushed_at: "2026-08-21T19:17:37Z"
+pushed_at: "2026-12-12T15:52:36Z"
 ---
 ## What it is
 20 focused API tools for AI agents: schema generation, text extraction, token counting, regex/cron building, prompt optimization, web summarization, document comparison, and more. TypeScript SDK + LangChain wrappers included.

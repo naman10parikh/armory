@@ -8,14 +8,14 @@ source_url: https://github.com/facebook/astryx
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 37388
+stars: 38080
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2833
-pushed_at: "2026-12-25T07:10:07Z"
+forks: 2893
+pushed_at: "2026-12-28T03:17:56Z"
 ---
 ## What it is
 An open source design system that's fully customizable and agent ready

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T04:23:44Z"
+pushed_at: "2026-11-09T14:13:18Z"
 ---
 ## What it is
 Jina AI Reader/Search MCP that turns any URL into clean LLM-ready markdown and provides web search.

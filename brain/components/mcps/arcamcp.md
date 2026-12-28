@@ -8,13 +8,13 @@ source_url: https://github.com/Yoryoboy/ArcaMCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 33
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-10-23T13:43:59Z"
+forks: 8
+pushed_at: "2026-11-02T16:42:42Z"
 ---
 ## What it is
 MCP server for automating AFIP/ARCA electronic invoicing, certificate management, and Web Service authorization in Argentina.

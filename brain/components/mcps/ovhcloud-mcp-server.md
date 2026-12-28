@@ -8,12 +8,12 @@ source_url: https://github.com/hlebtkachenko/ovhcloud-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 3
 pushed_at: "2026-10-07T08:49:09Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/signal-slot/mcp-gdb
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 161
+stars: 163
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
+forks: 29
 pushed_at: "2026-07-28T05:06:59Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/PatrykIti/blender-ai-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 66
+stars: 74
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 17
+forks: 16
 pushed_at: "2026-10-12T19:29:11Z"
 ---
 ## What it is

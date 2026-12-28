@@ -8,12 +8,12 @@ source_url: https://github.com/linked-api/linkedapi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 70
+stars: 72
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
-pushed_at: "2026-10-29T13:21:47Z"
+forks: 9
+pushed_at: "2026-12-23T13:19:11Z"
 ---
 ## What it is
 MCP server `Linked API`, catalogued on PulseMCP. Lets AI assistants control LinkedIn accounts and retrieve real-time data.

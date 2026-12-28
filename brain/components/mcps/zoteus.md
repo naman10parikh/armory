@@ -8,13 +8,13 @@ source_url: https://github.com/oscardvs/zoteus
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 64
+stars: 78
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-11-01T12:23:47Z"
+forks: 11
+pushed_at: "2026-12-18T18:50:24Z"
 ---
 ## What it is
 An MCP server that gives AI assistants complete, safe access to your Zotero library for searching, citing, adding papers, and formatting bibliographies, with local-first privacy.

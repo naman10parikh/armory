@@ -8,12 +8,12 @@ source_url: https://github.com/synopsys0/postfader-fl-studio-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 5
 pushed_at: "2026-10-26T10:39:43Z"
 ---
 ## What it is

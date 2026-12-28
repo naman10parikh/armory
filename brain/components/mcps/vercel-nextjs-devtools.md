@@ -8,12 +8,12 @@ source_url: https://github.com/vercel/next-devtools-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 834
+stars: 841
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 67
-pushed_at: "2026-09-15T00:32:28Z"
+pushed_at: "2026-11-28T13:59:11Z"
 ---
 ## What it is
 MCP server `Next.js DevTools`, catalogued on PulseMCP. Development tools and runtime diagnostics for Next.js projects

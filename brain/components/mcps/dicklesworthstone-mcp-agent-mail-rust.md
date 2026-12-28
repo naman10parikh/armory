@@ -8,14 +8,14 @@ source_url: https://github.com/Dicklesworthstone/mcp_agent_mail_rust
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 349
+stars: 356
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 58
-pushed_at: "2026-12-25T04:01:39Z"
+pushed_at: "2026-12-28T00:30:30Z"
 ---
 ## What it is
 Rust MCP server for coordinating AI coding agents: messaging, inboxes and threads, advisory file locks, a Git-backed archive with SQLite indexing, a TUI, a web UI, and an agent-first robot CLI.

@@ -8,11 +8,11 @@ source_url: https://github.com/mubarakhalketbi/game-asset-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 166
+stars: 169
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 45
+forks: 48
 pushed_at: "2026-05-29T18:25:46Z"
 ---
 ## What it is

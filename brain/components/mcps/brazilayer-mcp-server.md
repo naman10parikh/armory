@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T13:17:29Z"
+pushed_at: "2026-12-03T13:53:54Z"
 ---
 ## What it is
 Enables AI agents to access Brazilian public data including company registry and official sanction lists via MCP tools, with pay-per-call via USDC.

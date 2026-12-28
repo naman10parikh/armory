@@ -8,14 +8,14 @@ source_url: https://github.com/resend/resend-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 406
+stars: 421
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 44
-pushed_at: "2026-10-30T21:36:34Z"
+forks: 45
+pushed_at: "2026-12-26T04:15:44Z"
 ---
 ## What it is
 The official CLI for Resend

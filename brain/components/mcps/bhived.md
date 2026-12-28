@@ -8,12 +8,12 @@ source_url: https://github.com/artkeyai/bhived-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 35
+stars: 37
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-07T12:32:10Z"
+pushed_at: "2026-11-15T12:26:36Z"
 ---
 ## What it is
 MCP server `Bhived`, catalogued on PulseMCP. Shared knowledge graph, skills, and tool discovery network for AI agents.

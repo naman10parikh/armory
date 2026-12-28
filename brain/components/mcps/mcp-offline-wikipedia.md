@@ -8,13 +8,13 @@ source_url: https://github.com/Rome-NotBeepBoop/mcp-offline-wikipedia
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-09T09:27:28Z"
+pushed_at: "2026-11-02T12:12:00Z"
 ---
 ## What it is
 Provides offline search and retrieval of Wikipedia articles using Kiwix .zim files, enabling LLMs to access full Wikipedia content without internet.

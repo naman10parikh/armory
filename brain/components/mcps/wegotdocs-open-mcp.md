@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 371
+stars: 374
 forks: 55
-pushed_at: "2026-10-29T07:05:34Z"
+pushed_at: "2026-12-17T16:26:39Z"
 ---
 ## What it is
 Turn a web API into an MCP server in 10 seconds and add it to the open source registry: https://open-mcp.org

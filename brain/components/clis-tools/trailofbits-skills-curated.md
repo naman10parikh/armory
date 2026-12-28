@@ -8,14 +8,14 @@ source_url: https://github.com/trailofbits/skills-curated
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 560
+stars: 562
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 37
-pushed_at: "2026-12-21T20:07:59Z"
+pushed_at: "2026-12-27T19:55:30Z"
 ---
 ## What it is
 Curated, community-vetted Claude Code plugin marketplace

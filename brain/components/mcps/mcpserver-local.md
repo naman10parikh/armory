@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T07:25:29Z"
+pushed_at: "2026-11-05T04:40:08Z"
 ---
 ## What it is
 A local Python MCP server that provides basic tools like greet, add_numbers, and system_info, designed for process-based connections via stdin/stdout.

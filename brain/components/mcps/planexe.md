@@ -8,12 +8,12 @@ source_url: https://github.com/planexeorg/planexe
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 402
+stars: 406
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 64
-pushed_at: "2026-11-01T01:24:51Z"
+forks: 63
+pushed_at: "2026-12-22T02:00:54Z"
 ---
 ## What it is
 MCP server `PlanExe`, catalogued on PulseMCP. Generate rough-draft project plans from natural-language prompts.

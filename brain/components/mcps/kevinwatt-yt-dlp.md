@@ -8,11 +8,11 @@ source_url: https://github.com/kevinwatt/yt-dlp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 297
+stars: 334
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 61
+forks: 66
 pushed_at: "2026-10-29T05:31:43Z"
 ---
 ## What it is

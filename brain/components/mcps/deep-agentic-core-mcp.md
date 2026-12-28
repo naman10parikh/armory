@@ -8,13 +8,13 @@ source_url: https://github.com/DeepAgentLabs/mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 63
+stars: 60
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-31T22:16:06Z"
+forks: 2
+pushed_at: "2026-12-12T21:59:47Z"
 ---
 ## What it is
 Unified MCP server for DeepAgentLabs that exposes workflow profiling, analysis, and chaos experiment tools through a single interface.

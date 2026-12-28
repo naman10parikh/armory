@@ -8,13 +8,13 @@ source_url: https://github.com/remotion-dev/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10243
+stars: 10441
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 1172
+forks: 1192
 pushed_at: "2026-12-21T15:11:16Z"
 ---
 ## What it is

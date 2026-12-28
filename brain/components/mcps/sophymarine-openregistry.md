@@ -8,12 +8,12 @@ source_url: https://github.com/sophymarine/openregistry
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 23
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-16T12:41:10Z"
+pushed_at: "2026-12-07T12:16:15Z"
 ---
 ## What it is
 MCP server `OpenRegistry`, catalogued on PulseMCP. Connects AI agents to official company registry data from 30 countries for due diligence, ownership analysis, and business verification.

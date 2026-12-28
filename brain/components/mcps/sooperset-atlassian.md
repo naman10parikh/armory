@@ -8,12 +8,12 @@ source_url: https://github.com/sooperset/mcp-atlassian
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6070
+stars: 6248
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1430
-pushed_at: "2026-09-19T10:20:14Z"
+forks: 1497
+pushed_at: "2026-12-27T16:14:11Z"
 ---
 ## What it is
 MCP server `Atlassian Cloud`, catalogued on PulseMCP. Access Confluence pages and Jira issues via Atlassian API.

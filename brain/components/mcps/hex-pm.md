@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T04:02:54Z"
+pushed_at: "2026-11-09T14:07:37Z"
 ---
 ## What it is
 Enables querying and managing Hex.pm, the package registry for Elixir and Erlang ecosystems, through natural language.

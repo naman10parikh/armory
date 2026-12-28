@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 116
-forks: 25
-pushed_at: "2026-10-30T20:37:19Z"
+stars: 123
+forks: 26
+pushed_at: "2026-12-14T22:33:26Z"
 ---
 ## What it is
 A JetBrains IDE plugin that exposes an MCP server, giving AI coding assistants full programmatic control over the debugger.

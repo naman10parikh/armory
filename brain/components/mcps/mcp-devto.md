@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T01:53:28Z"
+pushed_at: "2026-11-09T13:52:08Z"
 ---
 ## What it is
 Wraps the DEV Community API to enable AI agents to read public Devto articles and posts without authentication.

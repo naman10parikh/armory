@@ -8,12 +8,12 @@ source_url: https://github.com/dnaerys/onekgpd-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-11T07:38:47Z"
+pushed_at: "2026-12-05T02:11:00Z"
 ---
 ## What it is
 MCP server `OneKGP`, catalogued on PulseMCP. Natural language access to 1000 Genomes Project genomic data

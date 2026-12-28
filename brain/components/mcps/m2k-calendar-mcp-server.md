@@ -8,13 +8,13 @@ source_url: https://github.com/weiting-tw/m2k-calendar-tools
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T06:27:59Z"
+pushed_at: "2026-12-20T07:24:26Z"
 ---
 ## What it is
 Enables Claude to query and manage Mail2000 calendar events, including agenda, search, booking, updating, and deleting events through natural language.

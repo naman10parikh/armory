@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 286
-pushed_at: "2026-12-25T18:21:14Z"
+pushed_at: "2026-12-28T03:36:11Z"
 ---
 ## What it is
 Bring agents to any interfaces

@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-28T19:19:54Z"
+forks: 2
+pushed_at: "2026-12-20T21:54:29Z"
 ---
 ## What it is
 MCP server `UK Due Diligence`, catalogued on PulseMCP. UK due diligence covering Companies House, Charity Commission, Land Registry, Gazette, and HMRC VAT.

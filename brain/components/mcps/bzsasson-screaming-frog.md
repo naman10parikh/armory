@@ -8,12 +8,12 @@ source_url: https://github.com/bzsasson/screaming-frog-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 93
+stars: 100
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
-pushed_at: "2026-10-17T12:27:55Z"
+forks: 20
+pushed_at: "2026-12-16T10:53:43Z"
 ---
 ## What it is
 MCP server `Screaming Frog SEO Spider`, catalogued on PulseMCP. Crawl websites, export SEO data, and manage crawls via Screaming Frog SEO Spider.

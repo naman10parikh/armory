@@ -8,12 +8,12 @@ source_url: https://github.com/garume/manifold
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 20
+stars: 19
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-03-29T22:05:20Z"
+pushed_at: "2026-12-23T13:40:57Z"
 ---
 ## What it is
 MCP server `Manifold`, catalogued on PulseMCP. Define operations once and expose them through both CLI and MCP surfaces via source generation.

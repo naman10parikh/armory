@@ -8,11 +8,11 @@ source_url: https://github.com/jamiesonio/defectdojo-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 23
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 10
 pushed_at: "2025-04-01T04:26:16Z"
 ---
 ## What it is

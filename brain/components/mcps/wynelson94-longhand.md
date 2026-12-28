@@ -8,12 +8,12 @@ source_url: https://github.com/wynelson94/longhand
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 14
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-30T17:41:46Z"
+pushed_at: "2026-11-23T04:42:43Z"
 ---
 ## What it is
 MCP server `Longhand`, catalogued on PulseMCP. Persistent local memory for Claude Code sessions by indexing tool calls, file edits, and thinking blocks with semantic recall.

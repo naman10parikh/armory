@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T05:16:55Z"
+pushed_at: "2026-11-09T14:26:19Z"
 ---
 ## What it is
 Wraps The New York Times Developer APIs, enabling natural language querying of NYT data through the Pipeworx MCP gateway.

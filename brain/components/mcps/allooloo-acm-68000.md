@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-30T23:51:58Z"
+pushed_at: "2026-11-12T02:48:24Z"
 ---
 ## What it is
 MCP server `ACM-68000`, catalogued on PulseMCP. CPG product eligibility checker for AI agents — resolve product eligibility via the ACM-68000 DPU.

@@ -8,14 +8,14 @@ source_url: https://github.com/boringcomputers/goshen-email
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 181
+stars: 194
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 17
-pushed_at: "2026-10-29T21:06:28Z"
+forks: 21
+pushed_at: "2026-12-24T21:04:31Z"
 ---
 ## What it is
 Email for AI agents, hosted on Cloudflare. Inboxes with an HTTP API, MCP server, SDKs, and a dashboard.

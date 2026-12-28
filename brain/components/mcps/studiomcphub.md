@@ -8,12 +8,12 @@ source_url: https://github.com/codex-curator/studiomcphub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-24T10:06:53Z"
+forks: 1
+pushed_at: "2026-11-04T01:56:55Z"
 ---
 ## What it is
 MCP server `StudioMCPHub`, catalogued on PulseMCP. Creative AI tools for image generation, upscaling, background removal, vectorization, and art datasets.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T17:04:47Z"
+pushed_at: "2026-12-24T11:03:54Z"
 ---
 ## What it is
 MCP proxy server for SAP ABAP ADT that adds JWT authentication and forwards requests to target MCP servers.

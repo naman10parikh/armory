@@ -8,13 +8,13 @@ source_url: https://github.com/timoshinoleg-eng/1c-ai-workbench
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-26T22:00:32Z"
+pushed_at: "2026-12-28T02:35:02Z"
 ---
 ## What it is
 A local read-only AI workbench for navigating, auditing, and analyzing 1C:Enterprise 8.3 configurations via MCP-compatible clients.

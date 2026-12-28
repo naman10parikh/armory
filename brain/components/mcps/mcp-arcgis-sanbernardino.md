@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T19:51:24Z"
+pushed_at: "2026-11-09T13:31:38Z"
 ---
 ## What it is
 City of San Bernardino GIS — San Bernardino, California open geospatial data (ArcGIS).

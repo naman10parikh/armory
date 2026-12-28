@@ -8,13 +8,13 @@ source_url: https://github.com/LWaetzig/google-scholar-search-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-10T15:20:38Z"
+pushed_at: "2026-11-16T20:21:59Z"
 ---
 ## What it is
 An MCP server for searching Google Scholar, enabling paper search, author lookup, citation tracking, and BibTeX export for AI assistants and automation workflows.

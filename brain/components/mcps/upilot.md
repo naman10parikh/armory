@@ -8,13 +8,13 @@ source_url: https://github.com/codingriver/upilot
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-17T13:02:10Z"
+pushed_at: "2026-12-27T13:43:14Z"
 ---
 ## What it is
 Unity Editor automation bridge for AI agents and MCP clients, enabling inspection, control, and diagnostics of the Editor.

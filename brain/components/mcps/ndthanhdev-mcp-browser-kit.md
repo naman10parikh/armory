@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 55
+stars: 57
 forks: 10
-pushed_at: "2026-10-31T04:38:10Z"
+pushed_at: "2026-12-23T11:52:42Z"
 ---
 ## What it is
 An MCP Server that enables AI assistants to interact with your local browsers.

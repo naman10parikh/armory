@@ -8,13 +8,13 @@ source_url: https://github.com/maxtechera/hushdrop
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-23T13:41:39Z"
+pushed_at: "2026-11-26T19:40:48Z"
 ---
 ## What it is
 Enables sharing artifacts (HTML, files, sites) with password protection and custom branding on your own domain, directly from any AI agent.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-03-30T08:42:15Z"
+pushed_at: "2026-12-10T12:49:34Z"
 ---
 ## What it is
 An MCP server that lets Claude create calendar events and tasks in Nextcloud via CalDAV.

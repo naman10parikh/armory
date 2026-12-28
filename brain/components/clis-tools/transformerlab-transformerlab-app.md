@@ -8,7 +8,7 @@ source_url: https://github.com/transformerlab/transformerlab-app
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5195
+stars: 5194
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

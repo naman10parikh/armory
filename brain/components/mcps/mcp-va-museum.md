@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T07:04:11Z"
+pushed_at: "2026-11-09T14:52:48Z"
 ---
 ## What it is
 MCP server for querying the Victoria and Albert Museum (V\&A) collections via natural language or direct tool calls.

@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-cryptocompare
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T08:34:07Z"
+pushed_at: "2026-11-09T13:45:13Z"
 ---
 ## What it is
 Enables fetching cryptocurrency prices, historical OHLC data, and news via CryptoCompare API through an MCP gateway.

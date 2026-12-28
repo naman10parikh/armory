@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [cc-notify, claude-hooks]
 tags: [claude-code, hooks]
-stars: 120
-forks: 11
-pushed_at: "2026-10-20T05:15:37Z"
+stars: 124
+forks: 12
+pushed_at: "2026-12-28T00:28:39Z"
 ---
 ## What it is
 A small library that plays OS-native sounds for Claude Code events through hooks.

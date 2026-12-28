@@ -8,13 +8,13 @@ source_url: https://github.com/charpeni/pirsch-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-08-04T13:54:09Z"
+pushed_at: "2026-11-03T19:20:50Z"
 ---
 ## What it is
 A read-only MCP server for the Pirsch Analytics API that lets users list domains and query traffic, pages, events, and other analytics metrics through conversational agents.

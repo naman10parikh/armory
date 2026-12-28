@@ -8,12 +8,12 @@ source_url: https://github.com/n24q02m/better-telegram-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-11-01T13:37:01Z"
+forks: 7
+pushed_at: "2026-12-28T02:01:30Z"
 ---
 ## What it is
 MCP server `Better Telegram`, catalogued on PulseMCP. Production-grade Telegram integration with dual-mode Bot API and MTProto support for messaging, media, contacts, and chat management.

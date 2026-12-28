@@ -8,13 +8,13 @@ source_url: https://github.com/solomonneas/zeek-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T06:25:40Z"
+pushed_at: "2026-12-09T18:26:53Z"
 ---
 ## What it is
 An MCP server for Zeek and Suricata, providing intelligent log parsing, querying, and analysis over network security monitoring data.

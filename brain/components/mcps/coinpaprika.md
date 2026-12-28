@@ -8,12 +8,12 @@ source_url: https://github.com/coinpaprika/coinpaprika-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-29T10:58:40Z"
+forks: 2
+pushed_at: "2026-12-21T22:40:48Z"
 ---
 ## What it is
 MCP server `CoinPaprika`, catalogued on PulseMCP. Provides real-time cryptocurrency market data, tickers, exchange information, OHLCV candles, and price conversions for 8,000+ coins.

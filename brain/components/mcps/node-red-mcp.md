@@ -8,13 +8,13 @@ source_url: https://github.com/ziv-daniel/node-red-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-10-26T20:58:44Z"
+pushed_at: "2026-12-25T12:44:52Z"
 ---
 ## What it is
 A Model Context Protocol server for Node-RED integration, enabling AI agents to manage flows, install modules, and monitor Node-RED instances via natural language.

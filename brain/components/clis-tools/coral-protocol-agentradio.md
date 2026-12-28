@@ -8,14 +8,14 @@ source_url: https://github.com/Coral-Protocol/AgentRadio
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 128
+stars: 129
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 21
-pushed_at: "2026-08-12T10:23:57Z"
+pushed_at: "2026-11-27T18:19:04Z"
 ---
 ## What it is
 AgentRadio: Passive Awareness for Long-Horizon Multi-Agent Collaboration

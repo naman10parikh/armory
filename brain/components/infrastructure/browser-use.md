@@ -8,14 +8,14 @@ source_url: https://github.com/browser-use/browser-use
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 119746
+stars: 124527
 eval_score: 1
 verified_at: 2026-05-28
 related: []
 tags: [browser, browser-use]
 mentions: 11
-forks: 13340
-pushed_at: "2026-10-31T01:18:25Z"
+forks: 14004
+pushed_at: "2026-12-26T16:58:17Z"
 ---
 ## What it is
 Python library that makes web browsers accessible to AI agents; built on Playwright and LangChain. Supports multi-tab, vision + accessibility-tree hybrid mode, custom actions, and a self-correcting agent loop.

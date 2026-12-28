@@ -8,12 +8,12 @@ source_url: https://github.com/cafferychen777/chatspatial
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 45
+stars: 51
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-10-20T18:13:07Z"
+pushed_at: "2026-12-01T18:00:57Z"
 ---
 ## What it is
 MCP server `ChatSpatial`, catalogued on PulseMCP. Enables natural language-driven spatial transcriptomics analysis with support for multiple analytical methods and platforms.

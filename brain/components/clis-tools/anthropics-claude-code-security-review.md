@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/claude-code-security-review
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7466
+stars: 7516
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 870
+forks: 874
 pushed_at: "2026-12-22T21:01:12Z"
 ---
 ## What it is

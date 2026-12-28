@@ -8,12 +8,12 @@ source_url: https://github.com/neilberkman/clippy
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 250
+stars: 256
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-09-04T20:38:13Z"
+pushed_at: "2026-12-21T02:40:17Z"
 ---
 ## What it is
 MCP server `Clippy (macOS Clipboard)`, catalogued on PulseMCP. Provides intelligent clipboard operations and recent file discovery for macOS, enabling text and file copying to clipboard, pasting content to directories, and listing recently downloaded files with smart file type detection and automatic unarchiving.

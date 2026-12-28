@@ -8,12 +8,12 @@ source_url: https://github.com/icloud-calendar-mcp/icloud-calendar-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 26
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
-pushed_at: "2026-09-08T00:44:35Z"
+forks: 11
+pushed_at: "2026-11-20T20:42:22Z"
 ---
 ## What it is
 MCP server `iCloud Calendar`, catalogued on PulseMCP. Secure iCloud Calendar access via CalDAV with OWASP-aligned security controls.

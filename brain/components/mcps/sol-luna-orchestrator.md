@@ -8,13 +8,13 @@ source_url: https://github.com/mahadansar/sol-luna-orchestrator
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-26T21:18:13Z"
+pushed_at: "2026-12-11T03:14:22Z"
 ---
 ## What it is
 An MCP server that enables a supervising OpenAI Codex agent to delegate bounded implementation tasks to isolated worker threads with enforced file scopes and verification, optionally running in parallel git worktrees.

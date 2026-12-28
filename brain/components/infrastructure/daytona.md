@@ -8,13 +8,13 @@ source_url: https://github.com/daytonaio/daytona
 license: AGPL-3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 71408
+stars: 71045
 eval_score: 1
 verified_at: 2026-12-25
 related: []
 tags: [infrastructure, dev-environments]
 mentions: 12
-forks: 5655
+forks: 5622
 pushed_at: "2026-07-24T07:12:07Z"
 ---
 ## What it is

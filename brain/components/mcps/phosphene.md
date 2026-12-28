@@ -8,13 +8,13 @@ source_url: https://github.com/3lmglow/Phosphene
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 96
+stars: 111
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 76
-pushed_at: "2026-11-01T09:27:41Z"
+forks: 85
+pushed_at: "2026-12-05T01:59:17Z"
 ---
 ## What it is
 An MCP server for intimate human-AI relationships that enables AI to create and manage daily tasks, challenges, and surprise tasks, with user completion tracking, points, and rewards.

@@ -8,13 +8,13 @@ source_url: https://github.com/jasp-nerd/marktplaats-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T09:24:42Z"
+pushed_at: "2026-12-09T09:25:35Z"
 ---
 ## What it is
 Enables AI agents to search and monitor Dutch and Belgian classifieds (Marktplaats and 2dehands) for listings, seller profiles, and categories.

@@ -8,11 +8,11 @@ source_url: https://github.com/eric-tramel/slop-guard
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 167
+stars: 175
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 15
 pushed_at: "2026-07-09T22:50:22Z"
 mentions: 1
 ---

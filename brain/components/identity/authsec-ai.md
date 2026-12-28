@@ -8,7 +8,7 @@ source_url: https://github.com/authsec-ai/authsec-ai
 license: NOASSERTION
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17
+stars: 16
 eval_score: null
 mentions: null
 verified_at: 2026-09-07

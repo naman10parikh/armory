@@ -8,12 +8,12 @@ source_url: https://github.com/coinstatshq/coinstats-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 17
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-11-01T06:57:26Z"
+forks: 10
+pushed_at: "2026-12-25T12:10:21Z"
 ---
 ## What it is
 MCP server `CoinStats`, catalogued on PulseMCP. Provides real-time cryptocurrency market data, portfolio tracking, and news through direct access to the CoinStats API for retrieving coin information, market trends, wallet balances, and exchange integrations.

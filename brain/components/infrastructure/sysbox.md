@@ -8,13 +8,13 @@ source_url: https://github.com/nestybox/sysbox
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 3941
+stars: 4034
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [infrastructure, containers]
-forks: 242
-pushed_at: "2026-10-21T03:36:00Z"
+forks: 246
+pushed_at: "2026-12-20T03:33:06Z"
 ---
 ## What it is
 Next-generation container runtime enabling Docker-in-Docker and VM-like isolation without privileged containers.

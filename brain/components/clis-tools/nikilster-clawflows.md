@@ -8,14 +8,14 @@ source_url: https://github.com/nikilster/clawflows
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1725
+stars: 1729
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 206
-pushed_at: "2026-07-19T07:09:04Z"
+forks: 207
+pushed_at: "2026-11-30T00:58:08Z"
 ---
 ## What it is
 ⚡️ Superpowers for your Openclaw. Powerful prebuilt agent workflows.

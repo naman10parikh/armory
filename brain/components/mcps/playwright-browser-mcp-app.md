@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-06-26T11:22:58Z"
+pushed_at: "2026-12-23T01:31:26Z"
 ---
 ## What it is
 Drives a real Chromium browser with Playwright, providing a live, clickable view of the page for the model to browse and the user to interact with.

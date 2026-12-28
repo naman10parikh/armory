@@ -8,13 +8,13 @@ source_url: https://github.com/morluto/jacobian
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 349
+stars: 385
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 45
-pushed_at: "2026-10-29T15:55:50Z"
+forks: 60
+pushed_at: "2026-12-26T12:14:27Z"
 ---
 ## What it is
 An MCP server for executable mathematics that enables agents to construct objects, compute invariants, search for witnesses, and verify results with independently checkable evidence.

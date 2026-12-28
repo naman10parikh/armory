@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 13
 forks: 6
-pushed_at: "2026-04-13T14:02:03Z"
+pushed_at: "2026-12-08T15:49:47Z"
 ---
 ## What it is
 Five-level AI collaboration system with persistent memory and anticipatory capabilities. MCP-native integration for Claude and other LLMs with local-first architecture via MemDocs.

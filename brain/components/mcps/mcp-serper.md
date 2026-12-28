@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T06:19:51Z"
+pushed_at: "2026-11-17T01:20:56Z"
 ---
 ## What it is
 Enables Google Search, News, and Places queries via the Serper API, integrated with the Pipeworx MCP gateway.

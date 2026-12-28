@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-09-05T08:15:37Z"
+forks: 3
+pushed_at: "2026-11-30T00:15:27Z"
 ---
 ## What it is
 Wraps OpenAI's Codex CLI with true parallel task execution, worktree isolation for conflict-free runs, and live monitoring of each task.

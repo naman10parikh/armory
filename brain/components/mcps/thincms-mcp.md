@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T13:43:14Z"
+pushed_at: "2026-12-21T04:42:30Z"
 ---
 ## What it is
 MCP server for ThinCMS that gives AI agents typed tool access to manage content, forms, templates, navigation, scripts, and more via 45 tools.

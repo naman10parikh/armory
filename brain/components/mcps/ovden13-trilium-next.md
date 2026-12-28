@@ -8,11 +8,11 @@ source_url: https://github.com/ovden13/trilium-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 3
 pushed_at: "2026-06-20T14:41:03Z"
 ---
 ## What it is

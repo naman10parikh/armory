@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-28T13:31:28Z"
+pushed_at: "2026-12-23T21:11:33Z"
 ---
 ## What it is
 Enables Slack integration with tools to list channels, read messages, and post messages using a bot token.

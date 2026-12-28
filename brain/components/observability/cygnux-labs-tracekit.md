@@ -8,13 +8,13 @@ source_url: https://github.com/Cygnux-Labs/Tracekit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1007
+stars: 1008
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, observability]
-forks: 181
+forks: 180
 pushed_at: "2026-12-11T19:45:05Z"
 ---
 ## What it is

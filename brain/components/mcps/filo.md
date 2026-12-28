@@ -8,13 +8,13 @@ source_url: https://github.com/Fupete/design-system-italia-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-01T11:01:53Z"
+pushed_at: "2026-12-27T10:58:03Z"
 ---
 ## What it is
 An unofficial MCP server that gives AI assistants structured access to Italy's Design System .italia, including components, design tokens, usage guidelines, and GitHub issues, updated nightly.

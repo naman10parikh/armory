@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 10
 forks: 3
-pushed_at: "2026-10-21T03:19:23Z"
+pushed_at: "2026-11-27T07:35:11Z"
 ---
 ## What it is
 MCP server that helps AI agents explore OpenAPI specs, search endpoints, and generate TypeScript types.

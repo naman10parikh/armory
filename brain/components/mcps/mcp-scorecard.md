@@ -8,13 +8,13 @@ source_url: https://github.com/davidmosiah/mcp-scorecard
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-23T16:35:47Z"
+pushed_at: "2026-12-25T11:25:09Z"
 ---
 ## What it is
 Agent-readiness scorecard for any MCP server: protocol checks, 0-100 score and actionable findings.

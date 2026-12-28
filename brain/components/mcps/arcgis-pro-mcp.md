@@ -8,13 +8,13 @@ source_url: https://github.com/Knight60/ArcGIS-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 48
+stars: 118
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-09-06T20:25:43Z"
+forks: 12
+pushed_at: "2026-11-20T18:08:03Z"
 ---
 ## What it is
 Lets AI assistants control a live ArcGIS Pro session through arcpy, including layer management, attribute queries, geoprocessing, symbology, and export.

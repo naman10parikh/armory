@@ -8,12 +8,12 @@ source_url: https://github.com/shinpr/mcp-image
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 187
+stars: 216
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 41
-pushed_at: "2026-11-01T10:18:56Z"
+forks: 50
+pushed_at: "2026-12-25T04:53:42Z"
 ---
 ## What it is
 MCP server `Gemini Image Generator`, catalogued on PulseMCP. Integrates with Google's Gemini 2.5 Flash model to generate images with automatic prompt enhancement and file-based output, featuring character consistency maintenance and multi-image blending capabilities for content creators.

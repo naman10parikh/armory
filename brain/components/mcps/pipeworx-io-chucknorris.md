@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-31T01:05:28Z"
+pushed_at: "2026-11-16T20:19:13Z"
 ---
 ## What it is
 MCP server `Chuck Norris Jokes`, catalogued on PulseMCP. Chuck Norris jokes via the chucknorris.io API — random jokes, categories, and text search.

@@ -8,12 +8,12 @@ source_url: https://github.com/Tsadoq/a2a-mcp-tutorial
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 113
+stars: 114
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, tutorials-learning-resources]
-forks: 29
+forks: 30
 pushed_at: "2025-04-29T11:00:15Z"
 ---
 ## What it is

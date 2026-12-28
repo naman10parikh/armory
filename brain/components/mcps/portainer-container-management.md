@@ -8,12 +8,12 @@ source_url: https://github.com/portainer/portainer-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 240
+stars: 244
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 48
-pushed_at: "2026-10-23T01:00:05Z"
+forks: 52
+pushed_at: "2026-12-16T05:32:07Z"
 ---
 ## What it is
 MCP server `Portainer Container Management`, catalogued on PulseMCP. Provides a bridge between AI and Portainer container management platform, enabling environment monitoring, access control management, and stack deployment through Docker and Kubernetes API proxying

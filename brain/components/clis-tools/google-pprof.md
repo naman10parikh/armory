@@ -8,14 +8,14 @@ source_url: https://github.com/google/pprof
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9317
+stars: 9346
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 687
-pushed_at: "2026-10-26T19:23:11Z"
+forks: 692
+pushed_at: "2026-12-26T19:17:48Z"
 ---
 ## What it is
 pprof is a tool for visualization and analysis of profiling data

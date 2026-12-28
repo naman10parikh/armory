@@ -8,13 +8,13 @@ source_url: https://github.com/ribato22/volante
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T19:15:15Z"
+pushed_at: "2026-11-05T19:15:38Z"
 ---
 ## What it is
 A transparent, user-owned model router and orchestration control plane that enables AI workflow orchestration via an MCP server, with supervisor-based task decomposition and cross-provider routing.

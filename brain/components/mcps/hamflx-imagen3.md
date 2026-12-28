@@ -8,11 +8,11 @@ source_url: https://github.com/hamflx/imagen3-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 78
+stars: 81
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 23
+forks: 24
 pushed_at: "2025-05-03T15:02:35Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-03-12T21:58:16Z"
+pushed_at: "2026-11-26T13:19:13Z"
 ---
 ## What it is
 MCP server `Readdown`, catalogued on PulseMCP. Converts web pages to clean, token-efficient Markdown optimized for language models.

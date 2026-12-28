@@ -8,12 +8,12 @@ source_url: https://github.com/symgraph/ghidrassistmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 801
+stars: 833
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 75
-pushed_at: "2026-10-09T18:32:10Z"
+forks: 78
+pushed_at: "2026-12-26T18:36:23Z"
 ---
 ## What it is
 MCP server `GhidrAssist (Ghidra)`, catalogued on PulseMCP. Integrates with Ghidra's analysis framework to provide binary reverse engineering capabilities including function decompilation, disassembly, cross-reference analysis, symbol management, and program structure exploration for malware analysis, vulnerability research, and legacy code understanding.

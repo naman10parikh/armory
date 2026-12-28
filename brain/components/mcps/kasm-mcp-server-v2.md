@@ -8,12 +8,12 @@ source_url: https://github.com/roguedev-ai/kasm-mcp-server-v2
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 3
 pushed_at: "2025-09-12T00:18:35Z"
 ---
 ## What it is

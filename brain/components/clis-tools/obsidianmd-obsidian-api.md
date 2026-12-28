@@ -8,14 +8,14 @@ source_url: https://github.com/obsidianmd/obsidian-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2349
+stars: 2375
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 275
-pushed_at: "2026-10-05T19:06:25Z"
+forks: 281
+pushed_at: "2026-12-03T00:53:25Z"
 ---
 ## What it is
 Type definitions for the latest Obsidian API.

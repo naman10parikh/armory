@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-08-08T15:38:54Z"
+pushed_at: "2026-12-18T04:29:33Z"
 ---
 ## What it is
 MCP server `OmniClip RAG`, catalogued on PulseMCP. Local-first RAG knowledge base supporting 1290 file formats with semantic search, markdown indexing, and read-only MCP retrieval.

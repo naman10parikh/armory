@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-10-30T19:56:27Z"
+forks: 6
+pushed_at: "2026-11-12T06:01:00Z"
 ---
 ## What it is
 Enables interaction with Buildium property management software through natural language, supporting operations on associations, leases, rentals, tenants, and more.

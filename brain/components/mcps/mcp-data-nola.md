@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T20:59:10Z"
+pushed_at: "2026-11-09T13:48:35Z"
 ---
 ## What it is
 Provides access to New Orleans open data (data.nola.gov) through the Socrata SODA API, enabling querying and retrieval of public datasets using natural language questions.

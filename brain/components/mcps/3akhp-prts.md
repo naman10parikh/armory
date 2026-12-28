@@ -8,12 +8,12 @@ source_url: https://github.com/3akhp/prts-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-11-01T09:13:32Z"
+forks: 3
+pushed_at: "2026-12-28T01:44:26Z"
 ---
 ## What it is
 MCP server `PRTS`, catalogued on PulseMCP. Access Arknights game data via the PRTS Wiki API, including operator profiles, voice lines, story events, and wiki articles.

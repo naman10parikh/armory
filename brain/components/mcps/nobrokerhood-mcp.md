@@ -8,13 +8,13 @@ source_url: https://github.com/smtchahal/nobrokerhood-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T15:05:29Z"
+pushed_at: "2026-12-13T11:12:28Z"
 ---
 ## What it is
 Enables pre-approving deliveries and visitors at your gate via the NoBrokerHood resident app, so you or an LLM can automate gate access.

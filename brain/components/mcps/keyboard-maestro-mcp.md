@@ -8,13 +8,13 @@ source_url: https://github.com/saihgupr/keyboard-maestro-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 29
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-08-13T13:19:06Z"
+forks: 6
+pushed_at: "2026-11-29T23:14:28Z"
 ---
 ## What it is
 Enables managing Keyboard Maestro macros with natural language commands, including creation, editing, execution, and debugging.

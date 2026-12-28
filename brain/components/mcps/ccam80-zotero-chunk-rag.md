@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-09-06T22:25:12Z"
+pushed_at: "2026-12-28T00:43:00Z"
 ---
 ## What it is
 MCP server `Zotero Chunk RAG`, catalogued on PulseMCP. Enables semantic search over Zotero research libraries by extracting and chunking PDF text, embedding with Gemini API, and storing in ChromaDB to find relevant papers, search specific passages with context, and retrieve bibliographic metadata with precise page-level attribution.

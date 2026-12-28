@@ -8,14 +8,14 @@ source_url: https://github.com/iii-hq/iii
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 18875
+stars: 19005
 eval_score: null
 mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1267
-pushed_at: "2026-11-01T16:00:40Z"
+forks: 1273
+pushed_at: "2026-12-27T11:16:18Z"
 ---
 ## What it is
 Effortlessly compose, extend, and observe every service in real-time for the first time ever.

@@ -8,11 +8,11 @@ source_url: https://github.com/antonorlov/mcp-postgres-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 24
+stars: 26
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2026-09-16T14:01:16Z"
 ---
 ## What it is

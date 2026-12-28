@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-20T17:49:19Z"
+forks: 1
+pushed_at: "2026-12-14T19:36:21Z"
 ---
 ## What it is
 Enables searching GitHub code with filters and reading arbitrary file contents from any repository via MCP.

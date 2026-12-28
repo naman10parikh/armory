@@ -8,14 +8,14 @@ source_url: https://github.com/pizza-bot-app/pizza-bot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 592
+stars: 594
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 79
-pushed_at: "2026-12-23T17:42:14Z"
+forks: 82
+pushed_at: "2026-12-27T22:58:29Z"
 ---
 ## What it is
 A local-first inbox for long-running AI work.

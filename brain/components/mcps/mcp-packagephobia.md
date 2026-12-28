@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T05:37:15Z"
+pushed_at: "2026-11-09T14:31:02Z"
 ---
 ## What it is
 Analyzes the publish size and full install size of npm packages, including dependencies.

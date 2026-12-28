@@ -8,12 +8,12 @@ source_url: https://github.com/yc-software/waas-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-09-25T05:40:30Z"
+forks: 10
+pushed_at: "2026-12-11T17:00:42Z"
 ---
 ## What it is
 MCP server `Work at a Startup`, catalogued on PulseMCP. Connects AI assistants to Y Combinator's Work at a Startup platform for managing job applicants and candidate pipelines.

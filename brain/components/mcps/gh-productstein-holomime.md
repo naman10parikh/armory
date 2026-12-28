@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-01T01:24:30Z"
+pushed_at: "2026-12-20T13:38:17Z"
 ---
 ## What it is
 MCP server `Holomime`, catalogued on PulseMCP. Behavioral therapy infrastructure for AI agents using Big Five psychology and structured treatment.

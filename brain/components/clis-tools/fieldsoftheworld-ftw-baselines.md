@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 41
-pushed_at: "2026-11-25T00:04:28Z"
+pushed_at: "2026-12-26T21:22:29Z"
 ---
 ## What it is
 Code for running baseline models/experiments with the Fields of The World dataset

@@ -8,13 +8,13 @@ source_url: https://github.com/AceDataCloud/MaestroMCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-01T02:31:37Z"
+forks: 1
+pushed_at: "2026-12-15T04:20:08Z"
 ---
 ## What it is
 Produce complete videos from a natural-language brief with Maestro through the Ace Data Cloud API.

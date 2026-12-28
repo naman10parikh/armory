@@ -8,11 +8,11 @@ source_url: https://github.com/vespo92/truenascoremcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
+forks: 11
 pushed_at: "2026-09-20T03:46:41Z"
 ---
 ## What it is

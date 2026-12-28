@@ -8,12 +8,12 @@ source_url: https://github.com/kuudoai/amazon_ads_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 74
+stars: 82
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-10-14T17:47:22Z"
+forks: 29
+pushed_at: "2026-12-20T03:34:22Z"
 ---
 ## What it is
 MCP server `Amazon Ads`, catalogued on PulseMCP. Integrates with Amazon Advertising API to enable campaign management, performance reporting, profile handling, and DSP operations with pluggable authentication supporting both direct API credentials and OpenBridge OAuth integration.

@@ -8,11 +8,11 @@ source_url: https://github.com/coah80/youtube-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 2
 pushed_at: "2026-04-13T16:30:45Z"
 ---
 ## What it is

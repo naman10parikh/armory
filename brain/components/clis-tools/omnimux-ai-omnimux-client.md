@@ -8,14 +8,14 @@ source_url: https://github.com/omnimux-ai/omnimux-client
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 186
+stars: 187
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 10
-pushed_at: "2026-12-25T17:17:11Z"
+pushed_at: "2026-12-28T03:41:07Z"
 ---
 ## What it is
 Open-source local AI video studio & editor for e-commerce product videos, UGC ads & AI agent workflows (macOS/Windows). 开源本地 AI 电商带货与 UGC 短视频工作台，集成数字人资产库、灵感拆解、无限多模态画布与多轨剪辑。

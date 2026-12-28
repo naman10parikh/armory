@@ -8,12 +8,12 @@ source_url: https://github.com/dicklesworthstone/ultimate_mcp_server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 162
+stars: 164
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
-pushed_at: "2026-10-14T18:52:16Z"
+forks: 27
+pushed_at: "2026-11-01T20:03:30Z"
 ---
 ## What it is
 MCP server `LLM Gateway`, catalogued on PulseMCP. Unified gateway for managing multiple LLM providers with automatic model selection, semantic caching, and cost optimization features for reliable production deployments
