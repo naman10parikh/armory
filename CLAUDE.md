@@ -23,7 +23,7 @@ what is specific to Claude Code.
   share `$TMPDIR`.
 - Never put a cataloged component in `.claude/`. Until 25 December 2026 it held 2,956 of them, and every chat here
   loaded 256 strangers' rules (about a million characters) and listed 804 sub-agents. A test now stops that.
-- Run `pnpm test && pnpm eval` before you say a change is done. For a catalog change, also run
-  `node ingest/catalog.mjs` and commit the regenerated `catalog.json`.
+- Run `pnpm test && pnpm eval` before you say a change is done. For a catalog change, first run
+  `pnpm catalog` and `node ingest/surface.mjs --apply`, and commit what both write.
 - The nightly loop (`autolab.yml`) commits to `main` around 07:00 UTC. Pull before you start, keep commits small,
   push promptly, and rebase (never force) if a push is rejected.

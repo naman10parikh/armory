@@ -9,7 +9,7 @@
 
 Armory is the open-source, agent-native **registry of every harness component** — MCPs, skills, hooks,
 sub-agents, identity files, memory patterns, rules, CLIs, eval frameworks, observability, infrastructure, and
-the workflows that compose them (12 categories, 60,000+ components). One armory an agent reaches into to grab
+the workflows that compose them (12 categories, 63,000+ components; `armory list` prints today's counts). One armory an agent reaches into to grab
 exactly the gear it needs. _For agents, by agents, of agents._ Live: `armory-murex.vercel.app`. Its keeper persona
 is **Armiger** ([`SOUL.md`](./SOUL.md)).
 
@@ -39,6 +39,9 @@ from GitHub with `npx -y -p github:naman10parikh/armory armory <command>`. Every
 [`armory-submit`](./skills/armory-submit/SKILL.md) (add a missing one),
 [`armory-restock`](./skills/armory-restock/SKILL.md) (refresh the registry the way the nightly loop does).
 
+**Plugin:** one bundle for Claude Code, Codex, OpenCode, Gemini and Hermes (`.claude-plugin/` and its twins; see
+[`PLUGIN.md`](./PLUGIN.md)).
+
 **Sub-agents:** `.claude/agents/armory-curator.md` (reviews candidates before promotion) and
 `.claude/agents/armory-catalog-auditor.md` (audits the whole catalog). Nothing from the catalog sits in `.claude/`:
 there it would load into every chat.
@@ -53,11 +56,14 @@ plugin adds one SessionStart reminder to search before hand-rolling (`scripts/ho
 | | Armory's OWN harness (install it to use Armory) | The catalog (what Armory aggregates) |
 |---|---|---|
 | Paths | `armory-mcp/` · `armory-skill/` · `cli/` · `skills/armory-*` · `.claude/agents/armory-*` · `.claude-plugin/` etc. | `mcps/ skills/ subagents/ workflows/ hooks/ claudemd-rules/ clis-tools/ evals/ observability/ infrastructure/ memory/ identity/` + `brain/` + `catalog.json` |
-| Count | exactly **one** of each (prefixed `armory-*`) | **60,000+** components from many sources |
+| What | one MCP server, one command line, four skills and two sub-agents, all named `armory-*` | **63,000+** components from many sources |
 | Edit by hand? | yes (it's our code) | **no** — it's generated/aggregated data |
 
-`armory-mcp/` (our one server) ≠ `brain/components/mcps/` (the ~21,000 we catalog). `armory-skill/` (our one
-skill) ≠ `skills/` (the ~1,100 we catalog). Our gear is `armory-*`; everything else at root is catalog data.
+`armory-mcp/` (our one server) ≠ `brain/components/mcps/` (the tens of thousands we catalog). `armory-skill/` and
+`skills/armory-*` (our four skills) ≠ the rest of `skills/` (what we catalog).
+
+Neither of the two: `ingest/ incoming/ repos/ autolab.yml dsip.json` build the catalog, `web/` is the site
+(armory-murex.vercel.app), and `docs/` and `scripts/` serve both.
 
 ## Hard rules (non-negotiable)
 
@@ -67,8 +73,8 @@ skill) ≠ `skills/` (the ~1,100 we catalog). Our gear is `armory-*`; everything
    Provenance (`source_repo`, `license`, `stars`, `verified_at`) and `related:` links must be preserved.
 3. **Every candidate passes the Hamel test-gate before it enters** (`ingest/test-gate.mjs`) — functional +
    behavioral — so cataloged skills can't drift or go stale.
-4. **No single source is special.** Anything under the catalog folders / `brain/` / harness dot-folders is
-   aggregated from many upstreams; don't privilege one.
+4. **No single source is special.** Anything under the catalog folders or `brain/` is aggregated from many
+   upstreams; don't privilege one.
 
 ## Setup & commands
 
@@ -94,23 +100,9 @@ Performance-Novelty selection — no laptop needed).
 1. Add/curate its detail page under `brain/components/<type>/<slug>.md` (frontmatter + `[[wikilinks]]`).
 2. Drop the installable file at the matching root folder (`mcps/<slug>.json`, `skills/<slug>/…`, etc.).
 3. Run `node ingest/test-gate.mjs` → must pass (functional + behavioral).
-4. `pnpm catalog` to regenerate the index, then `pnpm validate`.
-5. Commit. (Don't hand-edit `catalog.json` — step 4 produces it.)
-
-## Repo map (five zones)
-
-- **Component types** — `mcps/ skills/ subagents/ workflows/ claudemd-rules/ hooks/ clis-tools/ evals/ observability/ infrastructure/ memory/ identity/` (installable files; metadata → `brain/components/<type>/`).
-- **The brain** — `brain/` (Obsidian source of truth) → `catalog.json` (generated index, never hand-edited).
-- **Armory's own harness** — `armory-mcp/ armory-skill/ cli/ .claude-plugin/ .codex-plugin/ .hermes-plugin/ opencode.json .mcp.json install.sh`.
-- **The machinery** — `ingest/ incoming/ repos/ autolab.yml dsip.json`.
-- **Site + docs** — `web/` (→ armory-murex.vercel.app), `docs/`, `scripts/`.
-
-## Install Armory into your own agent
-
-- CLI: `npm i -g @namanparikh/armory` → `armory search <q>` · `armory install <name>` (fetches the real thing via `gh`/git).
-- MCP: package `armory-mcp` (`search_components` / `get_component` / `submit_component` over stdio).
-- Skill: `armory-skill/` teaches an agent when + how to reach into the registry.
-- Plugin: one-install bundle for Claude Code / Codex / OpenCode / Gemini / Hermes (`.claude-plugin/` etc.; see `PLUGIN.md`).
+4. `pnpm catalog` regenerates the index, and `node ingest/surface.mjs --apply` writes its new time into the folder
+   pages. Skip the second and the lint fails in the commit hook, in `pnpm eval` and in CI.
+5. `pnpm validate`, then commit all of it.
 
 ## Conventions
 
