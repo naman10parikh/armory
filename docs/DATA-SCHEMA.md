@@ -27,7 +27,7 @@ Two fields derived by the engine, present on every ranked row (`kind`, `stale`) 
 | Signal | Weight | Source | Applies to |
 |---|---:|---|---|
 | `mentions` | 1.2 | how often practitioners reference it (community signal) | the ones the community talks about |
-| `eval_score` (`tested`) | 1.0 | our own install-and-test harness | the ~few we measured (`verified`) |
+| `eval_score` (`tested`) | 1.0 | our own install-and-test harness | the ~few we measured: a pass sets `verified`; a failure (0) is shown and earns nothing |
 | `stars` | 1.0 | GitHub API | **GitHub repos only** — never conflated with usage |
 | `usage` | 0.9 | registry usage counts (e.g. Smithery tool-calls) | non-GitHub sources (a Smithery MCP's claim to fame) |
 | `forks` | 0.8 | GitHub API `forkCount`, same call as stars | **GitHub repo roots only** — a file inside a repo has not earned its parent's forks |

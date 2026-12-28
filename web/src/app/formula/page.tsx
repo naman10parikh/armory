@@ -114,11 +114,13 @@ const ex = (v: number) => String(+v.toFixed(4));
 function work(r: Row, tier: string): Worked {
   const { pct, base, second, others } = r.scores;
   const held = SIGNALS.filter((s) => pct[s] != null);
+  // A failed install test earns no percentile (lib/rank.mjs), so it is named beside the sum and is no part of it.
+  const failed = r.signals.tested === 0 ? [`${signalWords("tested", 0)}  (adds nothing)`] : [];
   if (!held.length || !base) {
-    return { name: r.title || r.name, desc: clampWords(r.desc, 90), tier, parts: "Unmeasured", math: "No Value", score: "—" };
+    return { name: r.title || r.name, desc: clampWords(r.desc, 90), tier, parts: failed[0] ?? "Unmeasured", math: "No Value", score: "—" };
   }
   const mark = (s: Signal) => (s === base ? "  ← strongest" : s === second ? "  ← second" : "  (not used: weaker than both)");
-  const parts = held.map((s) => `${signalWords(s, r.signals[s] as number)} → p${pct[s]}${mark(s)}`).join("\n");
+  const parts = [...held.map((s) => `${signalWords(s, r.signals[s] as number)} → p${pct[s]}${mark(s)}`), ...failed].join("\n");
   // others = the second-strongest percentile; a weaker third signal is not used, so it cannot cost points
   const othersMath = second ? `${B.others} × ${pct[second]}` : `${B.others} × 0 (no second signal)`;
   return {

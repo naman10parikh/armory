@@ -47,7 +47,7 @@ The main flow is `armory search <terms>`, then `armory install <name>`.
 
 1. [cli/src/index.ts](../cli/src/index.ts) parses the command. `search` scores each query term: 3 for a name match, 2 for a tag and 1 for the description. Ties go to the higher Universal score.
 2. `loadCatalog` in [cli/src/catalog.ts](../cli/src/catalog.ts) reads `catalog.json` from the clone, or the copy packed into an installed package.
-3. `install` calls `resolveComponent` in [cli/src/install.ts](../cli/src/install.ts), which finds the part by exact name or by a fuzzy match.
+3. `install` calls `resolveComponent` in [cli/src/install.ts](../cli/src/install.ts), which finds the part by its exact name. A name that is not in the catalog installs nothing.
 4. [cli/src/targets.ts](../cli/src/targets.ts) picks the harness from `--cli`, or detects it from the project folder. The targets are Claude Code, Cursor, Codex, OpenCode and Gemini CLI.
 5. For an MCP server, it adds an entry to that harness's MCP config. It does so only when the start command downloads a package that npm or PyPI ties to the part's own repository.
 6. For skills, sub-agents, rules, workflows and hooks, it fetches the files from GitHub with `gh` or `curl`. It writes them into the harness's folder for that type.

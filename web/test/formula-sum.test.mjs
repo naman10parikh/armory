@@ -8,6 +8,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { createElement } from "react";
 import { renderToStaticMarkup } from "react-dom/server";
+import { computeRows } from "../../lib/rank.mjs";
 
 // Test-only module hook: resolve "@/x" and extensionless imports, and compile .ts and .tsx, as the bundler does.
 const HOOK = `
@@ -64,5 +65,16 @@ test("formula: the printed halves add up to the printed score", () => {
   for (const [, a, b, score] of sums) {
     const cut = Math.floor(Math.round((Number(a) + Number(b)) * 1e4) / 1000) / 10;
     assert.equal(cut.toFixed(1), score, `${a} + ${b} is printed beside ${score}`);
+  }
+});
+
+test("formula: a failed install test is named and adds nothing, on this page and beside a score on /ask", async () => {
+  const row = (name, held) => ({ name, type: "mcps", description: "A server.", source_url: `https://github.com/acme/${name}`, eval_score: 0, ...held });
+  const example = (held) => /Tested · Failed<.*?data-label="Signals"[^>]*>([^<]*)<.*?data-label="Score"[^>]*>([^<]*)</s.exec(render([row("tool", held)])).slice(1);
+  assert.deepEqual(example({}), ["failed install test  (adds nothing)", "—"]);
+  assert.deepEqual(example({ stars: 7 }), ["7 stars → p100  ← strongest\nfailed install test  (adds nothing)", "80.0"]);
+  const { evidenceOf } = await import("../src/components/ranked-row.tsx");
+  for (const scored of computeRows([row("failed", { stars: 7 }), row("passed", { stars: 7, eval_score: 1 }), row("bare", {})])) {
+    assert.equal(evidenceOf(scored.signals), scored.scores.evidence, scored.name);
   }
 });

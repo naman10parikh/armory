@@ -113,10 +113,10 @@ function verifySvix(headers: Headers, raw: string, secret: string): string | nul
   const age = Math.abs(Date.now() / 1000 - Number(ts));
   if (!Number.isFinite(age) || age > 300) return "stale svix timestamp";
   const key = Buffer.from(secret.replace(/^whsec_/, ""), "base64");
-  const expected = createHmac("sha256", key).update(`${id}.${ts}.${raw}`).digest("base64");
+  const expected = Buffer.from(createHmac("sha256", key).update(`${id}.${ts}.${raw}`).digest("base64"));
   const ok = sigs.split(" ").some((s) => {
-    const v = s.split(",")[1] ?? "";
-    return v.length === expected.length && timingSafeEqual(Buffer.from(v), Buffer.from(expected));
+    const v = Buffer.from(s.split(",")[1] ?? ""); // compared as bytes: a letter such as é takes two, and unequal lengths throw
+    return v.length === expected.length && timingSafeEqual(v, expected);
   });
   return ok ? null : "invalid svix signature";
 }

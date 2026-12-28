@@ -127,7 +127,9 @@ function githubRepo(value) {
  * The install string: npx or uvx only for a checked package, else git clone, else a link to the source.
  * Never guess a package from the repository's name: `github-mcp-server` on npm is not GitHub's (CP143).
  */
-export function deriveInstall({ name, source_repo, source_url }, checked = CHECKED) {
+export function deriveInstall({ name, description, source_repo, source_url }, checked = CHECKED) {
+  // A row for known malware is listed as a warning (cli/src/install.ts refuses it by the same words).
+  if (/^\s*do not install\b/i.test(description || "")) return "# Do not install it: the description says why";
   const repo = githubRepo(source_url) || githubRepo(source_repo);
   const row = checked[`mcps/${name}`];
   if (row?.match && repo && row.repository === repo.toLowerCase()) {

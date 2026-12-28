@@ -74,7 +74,8 @@ const flat = (s: string): string => s.toLowerCase().replace(/[^a-z0-9]/g, "");
 
 /** Up to `limit` ranked rows on `shelf` that share a purpose with `me`, best-scored first. */
 export function alternativesFor(me: BoardRow, shelf: string, shelfRows: readonly BoardRow[], limit = 3): BoardRow[] {
-  const pool = shelfRows.filter((r) => r.universal != null);
+  // A row for known malware is listed as a warning, never as a choice (the words of format.ts isWarning).
+  const pool = shelfRows.filter((r) => r.universal != null && !/^\s*do not install\b/i.test(r.desc));
   const { n, df } = frequencies(shelf, pool);
   const idf = (w: string): number => Math.log((n + 1) / ((df.get(w) ?? 0) + 1));
   const mine = purposeOf(me);

@@ -162,7 +162,7 @@ async function writeLlmsTxt() {
     as_of: typeof generated === "string" ? generated.slice(0, 10) : new Date().toISOString().slice(0, 10),
     total: int(all.length),
     ranked: int(all.filter((r) => r.scores.universal != null).length),
-    tested: int(all.filter((r) => r.signals.tested != null).length),
+    tested: int(all.filter((r) => r.verified).length), // "test-verified": the ones that passed, not every one tested
     types: String(f.components.length),
     domains: String(f.domains.length),
     verticals: String(f.verticals.length),
