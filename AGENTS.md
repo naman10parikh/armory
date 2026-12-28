@@ -107,5 +107,5 @@ Performance-Novelty selection — no laptop needed).
 ## Conventions
 
 - TypeScript/Node, `pnpm@9` workspaces, ESM (`.mjs` for ingest scripts). MIT licensed.
-- Conventional commits. Keep changes surgical; match existing style.
+- Conventional commits. Keep changes surgical; match existing style. End every commit message with one line that says how you tried the change: `Verified: <what you ran> -> <what it showed>`, or `Verified: none, <why>`.
 - Generated folder READMEs come from `ingest/surface.mjs` — regenerate, don't hand-tweak.

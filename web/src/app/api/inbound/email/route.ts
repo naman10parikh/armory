@@ -39,10 +39,15 @@ interface Inbound {
 
 const str = (v: unknown): string => (typeof v === "string" ? v.trim() : "");
 
-/** `Jane Doe <jane@example.com>` → `jane@example.com`. A bare address passes through unchanged. */
+/**
+ * `Jane Doe <jane@example.com>` → `jane@example.com`. A bare address passes through unchanged. The name is the
+ * sender's own text and can hold an address too (`"<joe@example.net>" <jane@example.com>`), so only brackets at the
+ * end count, and anything but one plain address comes back empty: an answer to it could reach a stranger.
+ */
 function addressOf(from: string): string {
-  const angled = from.match(/<([^>]+)>/);
-  return (angled ? angled[1] : from).trim();
+  const bare = from.replace(/\([^()]*\)/g, " ").trim(); // a comment: `jane@example.com (Jane Doe)`
+  const address = /<([^<>]*)>$/.exec(bare)?.[1].trim() ?? bare;
+  return /^[^\s<>(),:;"@]+@[^\s<>(),:;"@]+$/.test(address) ? address : "";
 }
 
 /** True when an `Auto-Submitted` header says anything but `no`. */

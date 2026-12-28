@@ -83,7 +83,8 @@ jobs:
 
       # The site's catalog step keeps every field the pages read (a dropped `title` left the -2 heading, CP143),
       # and the lists and replies print that title while links and install commands keep the slug. Alternatives
-      # never match two rows on their own type or component (CP138 PR G).
+      # never match two rows on their own type or component (CP138 PR G). rules.test.mjs tries the intake gate, the
+      # scores, the CSV export and the email webhook on thousands of generated inputs.
       # The tests import the TypeScript directly; Node 24 strips the types by default.
       - name: Site catalog step (node:test)
-        run: node --test web/test/normalize.test.mjs web/test/title.test.mjs web/test/alternatives.test.mjs web/test/note-body.test.mjs web/test/ask-core.test.mjs
+        run: node --test web/test/normalize.test.mjs web/test/title.test.mjs web/test/alternatives.test.mjs web/test/note-body.test.mjs web/test/ask-core.test.mjs web/test/rules.test.mjs
