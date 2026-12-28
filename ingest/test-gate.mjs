@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Armory test-gate — the Hamel testing pyramid as a promote/no-drift gate.
-//   L1 functional (schema): frontmatter parses · required fields · valid type · slug name.
+//   L1 functional (schema): frontmatter parses · required fields · valid type · slug name · text is text, tags a list.
 //   L2 behavioral: the component is actually USABLE gear, not an empty husk — non-trivial
 //      description, resolvable source_url shape, non-empty body, tags present. This is what
 //      stops skills going stale/adrift (chairman's ask): a drifting entry fails L2.
@@ -21,6 +21,8 @@ const TYPES = new Set([
   "mcps", "skills", "subagents", "hooks", "claudemd-rules", "clis-tools",
   "evals", "observability", "infrastructure", "workflows", "identity", "memory",
 ]);
+// The contract's text fields (CONTRIBUTING.md).
+const TEXT = ["name", "description", "source_repo", "source_url", "license", "verified_at"];
 
 function walk(dir, acc = []) {
   if (!existsSync(dir)) return acc;
@@ -42,6 +44,10 @@ export function gradeComponent(raw) {
   if (!fm.name || !/^[a-z0-9][a-z0-9-]*$/.test(String(fm.name))) l1.push("name not a valid slug");
   if (!TYPES.has(fm.type)) l1.push(`type "${fm.type}" not one of the 12`);
   if (!("description" in fm)) l1.push("missing description");
+  // `[Beta] Drives a browser` reads back as a list, 2048 as a number, and `tags: browser` is not a list. A search
+  // reads every row, so one such note would stop every search on the site, in the CLI and in the MCP server.
+  for (const k of TEXT) if (fm[k] != null && typeof fm[k] !== "string") l1.push(`${k} is not text: put it in quotes`);
+  if (fm.tags != null && !Array.isArray(fm.tags)) l1.push("tags is not a list: write [one, two]");
   // L2 — behavioral / usability (anti-drift)
   const desc = String(fm.description || "").trim();
   if (desc.length < 12) l2.push("description too thin (<12 chars) — husk/stale");

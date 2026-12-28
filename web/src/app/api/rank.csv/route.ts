@@ -14,8 +14,10 @@ function rows(): Row[] {
   CACHE = computeRows(JSON.parse(readCatalogText()).components) as Row[];
   return CACHE;
 }
+// A spreadsheet runs a cell that starts with = + - or @ as a formula, and a description is another site's text. The
+// apostrophe makes it plain text (OWASP, "CSV Injection").
 const cell = (v: unknown) => {
-  const s = v == null ? "" : String(v);
+  const s = typeof v === "string" && /^[=+\-@]/.test(v) ? `'${v}` : String(v ?? "");
   return /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s;
 };
 
