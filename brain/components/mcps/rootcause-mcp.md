@@ -8,13 +8,13 @@ source_url: https://github.com/u9401066/rootcause-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-03T07:51:40Z"
+forks: 1
+pushed_at: "2026-12-24T04:36:21Z"
 ---
 ## What it is
 Enables AI agents to perform structured root cause analysis from clinical incidents and construct learner-ready lesson plans for medical education.

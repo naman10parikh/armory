@@ -8,12 +8,12 @@ source_url: https://github.com/justinstimatze/gemot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-24T04:56:02Z"
+pushed_at: "2026-12-27T04:23:41Z"
 ---
 ## What it is
 MCP server `Gemot`, catalogued on PulseMCP. Structured deliberation primitive for multi-agent systems with crux detection and consensus.

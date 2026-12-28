@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T07:17:42Z"
+pushed_at: "2026-11-06T20:56:49Z"
 ---
 ## What it is
 Enables querying World Bank projects and operations data using natural language through the Pipeworx MCP gateway.

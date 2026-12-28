@@ -12,8 +12,8 @@ stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-10-14T04:07:48Z"
+forks: 7
+pushed_at: "2026-12-23T16:02:13Z"
 ---
 ## What it is
 MCP server `deBridge`, catalogued on PulseMCP. Execute cross-chain and same-chain token swaps, fee estimation, and trade execution across major blockchain networks.

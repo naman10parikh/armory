@@ -8,12 +8,12 @@ source_url: https://github.com/gabrielmahia/mpesa-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-28T18:14:19Z"
+forks: 4
+pushed_at: "2026-12-09T19:35:32Z"
 ---
 ## What it is
 MCP server `M-Pesa + Africa's Talking`, catalogued on PulseMCP. East African fintech APIs for M-Pesa payments and Africa's Talking SMS/airtime.

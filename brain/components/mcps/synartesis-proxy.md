@@ -8,13 +8,13 @@ source_url: https://github.com/ArhaanDev24/Synartesis
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T05:24:57Z"
+pushed_at: "2026-11-04T11:27:56Z"
 ---
 ## What it is
 An MCP proxy that records every tool call, restores prior state on undo, and blocks irreversible actions until a human approves them.

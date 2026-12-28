@@ -8,11 +8,11 @@ source_url: https://github.com/dfkai/xtquantai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 168
+stars: 176
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 40
+forks: 41
 pushed_at: "2026-06-11T08:12:35Z"
 ---
 ## What it is

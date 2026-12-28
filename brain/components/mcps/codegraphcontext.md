@@ -8,12 +8,12 @@ source_url: https://github.com/codegraphcontext/codegraphcontext
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4370
+stars: 4514
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 844
-pushed_at: "2026-10-22T20:32:19Z"
+forks: 892
+pushed_at: "2026-12-24T20:45:40Z"
 ---
 ## What it is
 MCP server `CodeGraphContext`, catalogued on PulseMCP. Indexes codebases into a Neo4j graph database to enable sophisticated code analysis including function call relationships, class hierarchies, dead code detection, and dependency tracking through real-time file monitoring and direct Cypher queries.

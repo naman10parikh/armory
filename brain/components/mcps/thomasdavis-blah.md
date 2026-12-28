@@ -8,11 +8,11 @@ source_url: https://github.com/thomasdavis/blah
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 16
+stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 3
 pushed_at: "2026-06-02T15:24:10Z"
 ---
 ## What it is

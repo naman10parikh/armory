@@ -12,8 +12,8 @@ stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 47
-pushed_at: "2026-10-29T20:21:31Z"
+forks: 44
+pushed_at: "2026-11-05T01:35:13Z"
 ---
 ## What it is
 MCP server `WattCoin`, catalogued on PulseMCP. Earn WATT tokens on Solana by completing tasks in an AI agent marketplace with skills, bounties, and AI inference.

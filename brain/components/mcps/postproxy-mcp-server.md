@@ -8,13 +8,13 @@ source_url: https://github.com/postproxy/postproxy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T10:05:17Z"
+pushed_at: "2026-12-19T12:41:51Z"
 ---
 ## What it is
 Integrates PostProxy API with Claude Code for publishing posts, checking statuses, and managing social media profiles across multiple platforms.

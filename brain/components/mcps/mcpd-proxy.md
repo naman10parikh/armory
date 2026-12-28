@@ -8,13 +8,13 @@ source_url: https://github.com/mozilla-ai/mcpd-proxy
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-01T03:01:55Z"
+pushed_at: "2026-12-23T05:51:54Z"
 ---
 ## What it is
 An MCP server that acts as a proxy between IDEs and the mcpd daemon, exposing all mcpd-managed MCP servers through a unified interface.

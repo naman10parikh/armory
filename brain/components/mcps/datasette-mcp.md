@@ -8,13 +8,13 @@ source_url: https://github.com/datasette/datasette-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 20
+stars: 24
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-22T21:24:08Z"
+pushed_at: "2026-12-13T04:27:50Z"
 ---
 ## What it is
 Adds an MCP server to a Datasette instance, exposing tools to list databases, retrieve database schemas, and execute read-only SQL queries.

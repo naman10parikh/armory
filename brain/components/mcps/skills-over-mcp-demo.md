@@ -8,13 +8,13 @@ source_url: https://github.com/olaservo/skills-over-mcp-demo
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-29T04:24:02Z"
+pushed_at: "2026-12-18T04:44:45Z"
 ---
 ## What it is
 Serves Agent Skills over MCP using the SEP-2640 Skills Extension, enabling skills discovery, retrieval, and resource reading via MCP.

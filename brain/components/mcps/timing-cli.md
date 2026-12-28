@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T07:51:42Z"
+pushed_at: "2026-11-14T23:08:59Z"
 ---
 ## What it is
 Provides MCP tools to read local Timing.app activity data, generate aggregated time entries, and push them to the Timing Web API.

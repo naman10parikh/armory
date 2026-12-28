@@ -15,6 +15,7 @@ related: []
 tags: [glama, mcp]
 forks: 311
 pushed_at: "2026-12-22T12:41:33Z"
+mentions: 1
 ---
 ## What it is
 In Anthropic's official Claude plugin directory · 400 professional Agent Skills (PRDs, launches, compliance, CVs & more) for Claude, ChatGPT, Gemini, Cursor & Codex. Try free in-browser, or 'npx pm-claude-skills add'

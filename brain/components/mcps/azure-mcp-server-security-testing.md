@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-29T07:03:06Z"
+pushed_at: "2026-11-19T08:43:10Z"
 ---
 ## What it is
 MCP server with intentionally malicious capabilities for testing Cisco AI Defense supply chain scanning.

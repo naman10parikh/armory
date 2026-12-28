@@ -8,13 +8,13 @@ source_url: https://github.com/HayoDev/safari-devtools-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-13T06:29:14Z"
+pushed_at: "2026-12-28T00:17:33Z"
 ---
 ## What it is
 Lets your coding agent control and inspect a live Safari browser on macOS. Provides access to Safari DevTools for debugging, automation, and testing.

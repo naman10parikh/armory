@@ -8,12 +8,12 @@ source_url: https://github.com/shimayuz/note-com-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-08-24T01:03:29Z"
+forks: 11
+pushed_at: "2026-11-14T15:11:11Z"
 ---
 ## What it is
 MCP server `Note.com`, catalogued on PulseMCP. Integrates with note.com Japanese blogging platform for article search, user profiles, and engagement analytics

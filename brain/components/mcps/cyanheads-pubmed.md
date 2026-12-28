@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/pubmed-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 164
+stars: 180
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-10-26T03:14:00Z"
+forks: 28
+pushed_at: "2026-12-26T16:10:36Z"
 ---
 ## What it is
 MCP server `PubMed`, catalogued on PulseMCP. Enables AI systems to search, retrieve, and analyze biomedical literature from PubMed for evidence-based research, citation generation, and data visualization

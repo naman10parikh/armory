@@ -8,12 +8,12 @@ source_url: https://github.com/akutishevsky/monobank-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-06T05:44:32Z"
+forks: 4
+pushed_at: "2026-11-22T01:30:23Z"
 ---
 ## What it is
 MCP server `Monobank`, catalogued on PulseMCP. Access Monobank API for currency rates, client info, and account statements.

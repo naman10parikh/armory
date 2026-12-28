@@ -8,13 +8,13 @@ source_url: https://github.com/super21-bat/trek-agent-control
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-26T03:52:02Z"
+pushed_at: "2026-11-05T02:19:28Z"
 ---
 ## What it is
 Enables AI agents to securely read, plan, and sync real trips from the Trek WeChat mini-program via authenticated remote MCP, supporting tools for itinerary management, reservations, and file attachments.

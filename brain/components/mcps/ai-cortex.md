@@ -8,13 +8,13 @@ source_url: https://github.com/ai-creed/ai-cortex
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-30T19:53:49Z"
+pushed_at: "2026-12-26T18:23:53Z"
 ---
 ## What it is
 Provides durable project context for coding agents, including project maps, session history, and explicit memories, all stored locally.

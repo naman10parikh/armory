@@ -8,13 +8,13 @@ source_url: https://github.com/derekrbreese/fantasy-football-mcp-public
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 93
+stars: 95
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 44
-pushed_at: "2026-10-03T23:20:08Z"
+pushed_at: "2026-11-25T17:07:54Z"
 ---
 ## What it is
 AI-powered Yahoo Fantasy Football assistant for lineup optimization, draft strategy, and league management with player enhancement and multi-league support.

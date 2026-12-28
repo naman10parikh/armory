@@ -8,11 +8,11 @@ source_url: https://github.com/eniayomi/gcp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 200
+stars: 199
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
+forks: 31
 pushed_at: "2025-05-05T09:50:04Z"
 ---
 ## What it is

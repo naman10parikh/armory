@@ -8,13 +8,13 @@ source_url: https://github.com/asaotomo/FofaMap
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 755
+stars: 790
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 101
-pushed_at: "2026-08-16T17:44:59Z"
+forks: 110
+pushed_at: "2026-11-02T15:46:07Z"
 ---
 ## What it is
 A MCP-enabled asset mapping and vulnerability scanning agent with AI self-reflection, allowing natural language queries and automated scanning decisions.

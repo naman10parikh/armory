@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-26T19:07:17Z"
+pushed_at: "2026-11-25T21:23:18Z"
 ---
 ## What it is
 MCP server `Company Ethics Information (Boikot)`, catalogued on PulseMCP. Learn about the ethical and unethical actions of major companies.

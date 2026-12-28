@@ -8,13 +8,13 @@ source_url: https://github.com/AKzar1el/god-prompt-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-29T15:42:41Z"
+pushed_at: "2026-12-15T16:17:25Z"
 ---
 ## What it is
 Provides tools to retrieve the GodPrompt universal system prompt and its components (core skill, protocols, gates, anti-patterns) for AI software development, plus task classification. Designed for progressive context usage.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T20:50:02Z"
+pushed_at: "2026-11-09T13:46:18Z"
 ---
 ## What it is
 Enables querying and exploring Bloomington Open Data catalog with tools for searching datasets, running Socrata SoQL queries, and retrieving dataset metadata.

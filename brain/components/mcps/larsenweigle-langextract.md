@@ -8,11 +8,11 @@ source_url: https://github.com/larsenweigle/langextract-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 34
+stars: 36
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 7
 pushed_at: "2025-08-06T17:50:05Z"
 ---
 ## What it is

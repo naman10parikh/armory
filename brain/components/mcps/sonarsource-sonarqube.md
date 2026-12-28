@@ -8,12 +8,12 @@ source_url: https://github.com/sonarsource/sonarqube-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 677
+stars: 703
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 102
-pushed_at: "2026-11-01T14:39:31Z"
+forks: 107
+pushed_at: "2026-12-24T15:30:54Z"
 ---
 ## What it is
 MCP server `SonarQube`, catalogued on PulseMCP. Integrates with SonarQube and SonarCloud platforms for code quality analysis, issue management, metrics retrieval, quality gate monitoring, and system administration across both server and cloud environments.

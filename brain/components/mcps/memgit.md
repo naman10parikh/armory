@@ -8,13 +8,13 @@ source_url: https://github.com/code4161/memgit
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-23T12:13:26Z"
+pushed_at: "2026-12-25T05:28:34Z"
 ---
 ## What it is
 Provides git-like version-controlled persistent memory for AI assistants, enabling context persistence, diffing, rollback, and sync across sessions and AI tools via MCP.

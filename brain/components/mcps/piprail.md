@@ -8,12 +8,12 @@ source_url: https://github.com/piprail/piprail
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-09-10T13:19:30Z"
 ---
 ## What it is

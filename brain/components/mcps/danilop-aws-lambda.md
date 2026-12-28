@@ -8,11 +8,11 @@ source_url: https://github.com/danilop/mcp2lambda
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 109
+stars: 110
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
+forks: 20
 pushed_at: "2026-10-27T07:57:59Z"
 ---
 ## What it is

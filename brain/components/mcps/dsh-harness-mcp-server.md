@@ -8,12 +8,12 @@ source_url: https://github.com/chushixixin/dsh-harness-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
+forks: 7
 pushed_at: "2026-08-15T13:44:50Z"
 ---
 ## What it is

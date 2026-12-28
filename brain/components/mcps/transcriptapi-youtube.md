@@ -8,11 +8,11 @@ source_url: https://github.com/zeropointrepo/youtube-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 5
 pushed_at: "2026-09-21T12:12:59Z"
 ---
 ## What it is

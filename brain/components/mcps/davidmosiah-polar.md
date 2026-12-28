@@ -8,12 +8,12 @@ source_url: https://github.com/davidmosiah/polarmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-10-30T10:39:54Z"
+pushed_at: "2026-12-25T11:25:17Z"
 ---
 ## What it is
 MCP server `Polar AccessLink`, catalogued on PulseMCP. Privacy-first unofficial MCP server for Polar AccessLink health, sleep, and training data.

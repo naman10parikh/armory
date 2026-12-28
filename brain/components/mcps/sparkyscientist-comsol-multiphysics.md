@@ -8,12 +8,12 @@ source_url: https://github.com/juijunnarkar/comsol_multiphysics_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 19
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-21T00:32:31Z"
+pushed_at: "2026-11-28T01:25:44Z"
 ---
 ## What it is
 MCP server `COMSOL Multiphysics`, catalogued on PulseMCP. Control COMSOL Multiphysics simulations with physics-aware mesh generation, solver configuration, and parametric sweeps.

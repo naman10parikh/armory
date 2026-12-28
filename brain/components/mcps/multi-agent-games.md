@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-28T18:01:36Z"
+pushed_at: "2026-12-25T14:08:38Z"
 ---
 ## What it is
 MCP server allowing two agents to play chess or Connect Four against each other, with a live rendered board and emotion signaling.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-21T03:26:43Z"
+pushed_at: "2026-11-04T08:43:42Z"
 ---
 ## What it is
 MCP server wrapping the evolveguard CLI as a single generic run tool for agent-skill file safety checks.

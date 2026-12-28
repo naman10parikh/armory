@@ -8,12 +8,12 @@ source_url: https://github.com/sundsoffice-tech/ai-audit-trail
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-26T19:19:30Z"
+forks: 0
+pushed_at: "2026-12-14T16:00:35Z"
 ---
 ## What it is
 MCP server `AI Audit Trail`, catalogued on PulseMCP. Tamper-evident Ed25519-signed audit trails for AI agents with EU AI Act compliance support.

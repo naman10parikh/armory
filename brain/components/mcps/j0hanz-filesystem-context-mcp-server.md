@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, file-systems]
-stars: 26
-forks: 7
-pushed_at: "2026-11-01T15:54:00Z"
+stars: 36
+forks: 9
+pushed_at: "2026-12-22T06:10:49Z"
 ---
 ## What it is
 Read-only MCP server for secure filesystem exploration, searching, and analysis with symlink protection.

@@ -8,12 +8,12 @@ source_url: https://github.com/layervai/qurl-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-10-31T21:29:07Z"
+pushed_at: "2026-12-23T05:59:00Z"
 ---
 ## What it is
 MCP server `qURL`, catalogued on PulseMCP. Creates and manages qURL secure links for AI agents with generation, resolution, and lifecycle management tools.

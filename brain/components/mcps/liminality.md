@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-12T14:31:10Z"
+pushed_at: "2026-12-17T23:35:05Z"
 ---
 ## What it is
 A hosted MCP server that breaks hard questions or decisions into sub-questions grounded in real tools, returning a verifiable answer.

@@ -8,12 +8,12 @@ source_url: https://github.com/creativeclawco/creative-claw-marketplace
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-01T16:07:29Z"
+pushed_at: "2026-12-18T18:57:49Z"
 ---
 ## What it is
 MCP server `Creative Claw`, catalogued on PulseMCP. AI creative studio for generating images, video, audio, and 3D models through natural language.

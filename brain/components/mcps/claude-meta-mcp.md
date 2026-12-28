@@ -8,13 +8,13 @@ source_url: https://github.com/maxx3250/claude-meta-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-04T17:24:24Z"
+forks: 4
+pushed_at: "2026-12-05T15:35:34Z"
 ---
 ## What it is
 Self-hosted Meta Ads (Facebook & Instagram) connector for Claude.

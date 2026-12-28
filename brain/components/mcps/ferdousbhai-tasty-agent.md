@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
-stars: 88
-forks: 27
-pushed_at: "2026-10-04T12:38:00Z"
+stars: 89
+forks: 26
+pushed_at: "2026-12-25T11:51:26Z"
 ---
 ## What it is
 Tastyworks API integration to handle trading activities on Tastytrade

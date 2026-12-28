@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/agent-framework
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 501
+stars: 525
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2722
-pushed_at: "2026-12-24T14:41:26Z"
+forks: 2719
+pushed_at: "2026-12-27T14:35:39Z"
 ---
 ## What it is
 A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.

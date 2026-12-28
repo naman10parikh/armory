@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-27T16:52:41Z"
+pushed_at: "2026-12-16T15:17:45Z"
 ---
 ## What it is
 Enables searching across all companies hiring on JazzHR to retrieve structured job postings, employer directories, and delta feeds of new openings without needing individual career page URLs.

@@ -8,13 +8,13 @@ source_url: https://github.com/peterpeterparker/yawa
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-16T06:18:54Z"
+pushed_at: "2026-11-26T17:38:41Z"
 ---
 ## What it is
 Self-hosted web analytics platform that exposes analytics data via the Model Context Protocol, enabling natural language queries about traffic, page views, web vitals, and custom events.

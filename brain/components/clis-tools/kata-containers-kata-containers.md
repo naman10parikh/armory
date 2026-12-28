@@ -8,13 +8,13 @@ source_url: https://github.com/kata-containers/kata-containers
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9402
+stars: 9410
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1619
+forks: 1621
 pushed_at: "2026-12-25T06:17:15Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/elcukro/bank-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 52
+stars: 57
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
+forks: 8
 pushed_at: "2026-05-23T13:55:17Z"
 ---
 ## What it is

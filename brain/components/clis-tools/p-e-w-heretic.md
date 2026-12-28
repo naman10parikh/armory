@@ -8,14 +8,14 @@ source_url: https://github.com/p-e-w/heretic
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 37414
+stars: 50118
 eval_score: null
 mentions: 2
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4268
-pushed_at: "2026-11-01T13:03:19Z"
+forks: 11461
+pushed_at: "2026-11-28T10:32:25Z"
 ---
 ## What it is
 Fully automatic censorship removal for language models

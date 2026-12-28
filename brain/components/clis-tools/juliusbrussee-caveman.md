@@ -8,14 +8,14 @@ source_url: https://github.com/JuliusBrussee/caveman
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 116642
+stars: 129070
 eval_score: null
 mentions: 6
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6766
-pushed_at: "2026-11-01T07:22:28Z"
+forks: 7551
+pushed_at: "2026-12-23T03:28:39Z"
 ---
 ## What it is
 🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.

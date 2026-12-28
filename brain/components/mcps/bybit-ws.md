@@ -8,13 +8,13 @@ source_url: https://github.com/poliakarmai/bybit-ws
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-31T10:15:19Z"
+forks: 4
+pushed_at: "2026-12-28T02:28:18Z"
 ---
 ## What it is
 An MCP server that enables AI agents to scan the market, manage positions, and retrieve trading metrics for Bybit through natural language commands.

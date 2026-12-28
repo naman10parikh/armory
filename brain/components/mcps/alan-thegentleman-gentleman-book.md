@@ -8,11 +8,11 @@ source_url: https://github.com/alan-thegentleman/gentleman-book-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 144
+stars: 169
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
+forks: 21
 pushed_at: "2025-12-29T21:45:20Z"
 ---
 ## What it is

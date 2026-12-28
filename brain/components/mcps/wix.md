@@ -8,11 +8,11 @@ source_url: https://github.com/wix/wix-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
+forks: 14
 pushed_at: "2026-07-23T02:06:34Z"
 ---
 ## What it is

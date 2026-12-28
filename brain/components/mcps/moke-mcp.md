@@ -8,13 +8,13 @@ source_url: https://github.com/bosong/MOKE_MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-09-03T09:01:09Z"
+forks: 5
+pushed_at: "2026-11-09T11:45:48Z"
 ---
 ## What it is
 Brings Mockplus design data into AI coding assistants, enabling automated design-to-code workflows.

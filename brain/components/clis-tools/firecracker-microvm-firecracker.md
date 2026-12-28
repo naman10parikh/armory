@@ -8,13 +8,13 @@ source_url: https://github.com/firecracker-microvm/firecracker
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 38714
+stars: 38755
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2834
+forks: 2840
 pushed_at: "2026-12-23T05:14:11Z"
 ---
 ## What it is

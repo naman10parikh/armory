@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2025-06-30T10:37:22Z"
+pushed_at: "2026-12-07T12:12:27Z"
 ---
 ## What it is
 MCP server `Swagger/OpenAPI`, catalogued on PulseMCP. Integrates with REST APIs through OpenAPI specifications to fetch documentation, explore endpoints, execute authenticated requests, and validate responses with support for multiple authentication methods.

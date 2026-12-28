@@ -8,13 +8,13 @@ source_url: https://github.com/CSOAI-ORG/councilof-ai
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-01T16:09:31Z"
+forks: 2
+pushed_at: "2026-12-28T02:59:27Z"
 ---
 ## What it is
 Provides AI governance and EU AI Act compliance through a council of 12 AIs, enabling risk management, transparency, bias detection, and content watermarking.

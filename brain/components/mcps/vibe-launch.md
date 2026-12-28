@@ -8,13 +8,13 @@ source_url: https://github.com/tmwgsicp/vibe-launch
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T06:45:41Z"
+pushed_at: "2026-12-07T06:08:21Z"
 ---
 ## What it is
 Enables AI tools like Claude Code to deploy projects to multiple servers via SSH with zero installation on target machines. Supports server onboarding, project management, and one-click deployment through MCP tools.

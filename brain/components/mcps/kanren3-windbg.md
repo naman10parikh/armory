@@ -8,11 +8,11 @@ source_url: https://github.com/kanren3/windbg-mcp-rs
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 57
+stars: 59
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 12
 pushed_at: "2026-08-09T10:20:26Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/kamiazya/whiteboard
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-10-27T05:25:49Z"
+pushed_at: "2026-12-14T00:14:58Z"
 ---
 ## What it is
 Enables AI agents to collaboratively draw and annotate Excalidraw diagrams in real-time via MCP tools, synced to a browser canvas.

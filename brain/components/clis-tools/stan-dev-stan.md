@@ -8,14 +8,14 @@ source_url: https://github.com/stan-dev/stan
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2785
+stars: 2803
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 390
-pushed_at: "2026-10-30T14:45:22Z"
+forks: 393
+pushed_at: "2026-12-15T19:55:05Z"
 ---
 ## What it is
 Stan development repository. The master branch contains the current release. The develop branch contains the latest stable development.  See the Developer Process Wiki for details.

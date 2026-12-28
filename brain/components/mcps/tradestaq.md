@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-27T08:52:29Z"
+pushed_at: "2026-12-22T15:07:57Z"
 ---
 ## What it is
 MCP server `TradeStaq`, catalogued on PulseMCP. AI-powered crypto trading tools for strategies, backtesting, bots, and portfolio management.

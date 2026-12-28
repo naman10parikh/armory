@@ -8,13 +8,13 @@ source_url: https://github.com/fliptheweb/fatsecret-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-11-01T11:05:27Z"
+forks: 8
+pushed_at: "2026-11-12T22:36:55Z"
 ---
 ## What it is
 Enables AI assistants to search foods and recipes, track diet, manage weight, and log exercise using the FatSecret Platform API.

@@ -8,12 +8,12 @@ source_url: https://github.com/razorpay/razorpay-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 231
+stars: 234
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 42
-pushed_at: "2026-10-30T10:55:34Z"
+forks: 44
+pushed_at: "2026-12-27T07:14:01Z"
 ---
 ## What it is
 MCP server `Razorpay`, catalogued on PulseMCP. Provides a bridge between natural language commands and Razorpay's payment processing APIs, enabling seamless integration for payment operations, payment links, and order management.

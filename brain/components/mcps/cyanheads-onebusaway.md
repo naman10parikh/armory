@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-26T07:26:46Z"
+pushed_at: "2026-12-15T06:24:34Z"
 ---
 ## What it is
 MCP server `OneBusAway`, catalogued on PulseMCP. Provides real-time transit data via OneBusAway APIs — stop and route discovery, GPS-tracked arrival predictions, vehicle positions, and full-day timetables.

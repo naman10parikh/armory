@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, product-management]
 stars: 1
-forks: 0
+forks: 1
 pushed_at: "2026-07-02T12:04:05Z"
 ---
 ## What it is

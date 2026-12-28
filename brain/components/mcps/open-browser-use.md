@@ -8,13 +8,13 @@ source_url: https://github.com/iFurySt/open-browser-use
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 409
+stars: 454
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 42
-pushed_at: "2026-10-15T10:05:09Z"
+forks: 52
+pushed_at: "2026-11-03T12:24:48Z"
 ---
 ## What it is
 MCP server for browser automation, exposing tools for tab management, navigation, CDP, action plans, and cleanup.

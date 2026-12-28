@@ -8,13 +8,13 @@ source_url: https://github.com/pminervini/deep-research-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 116
+stars: 119
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
-pushed_at: "2026-10-31T10:39:34Z"
+forks: 15
+pushed_at: "2026-12-09T23:52:25Z"
 ---
 ## What it is
 A Python-based agent that integrates research providers (OpenAI, Gemini, DR-Tulu, Open Deep Research) with Claude Code via the Model Context Protocol for automated deep research.

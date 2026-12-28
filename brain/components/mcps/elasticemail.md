@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-10-28T14:46:14Z"
+forks: 1
+pushed_at: "2026-12-21T12:27:22Z"
 ---
 ## What it is
 MCP server `Elastic Email`, catalogued on PulseMCP. Turn your favourite AI tool into a personal email agent.

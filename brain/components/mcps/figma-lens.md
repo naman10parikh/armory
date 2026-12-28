@@ -8,13 +8,13 @@ source_url: https://github.com/khanglvm/figma-lens
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T16:09:02Z"
+pushed_at: "2026-11-22T14:19:23Z"
 ---
 ## What it is
 Provides token-efficient, read-only Figma inspection for coding agents via MCP, enabling extraction of design specs, screenshots, and assets from bounded node subtrees with local caching.

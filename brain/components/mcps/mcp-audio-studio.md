@@ -8,13 +8,13 @@ source_url: https://github.com/flujo-app/mcp-audio-studio-mcpapp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-06T01:20:19Z"
+forks: 1
+pushed_at: "2026-12-12T15:47:23Z"
 ---
 ## What it is
 An interactive digital audio workstation as an MCP server, enabling music production with a channel rack, piano roll, mixer, effects, automation, microphone recording, and offline WAV rendering.

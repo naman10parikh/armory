@@ -8,12 +8,12 @@ source_url: https://github.com/xjtlumedia/mcp_markdown_formatter
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-20T05:37:36Z"
+pushed_at: "2026-12-28T01:52:57Z"
 ---
 ## What it is
 MCP server `AI Answer Copier`, catalogued on PulseMCP. Convert Markdown to PDF, DOCX, HTML, and 7 other formats locally.

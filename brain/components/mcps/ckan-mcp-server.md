@@ -8,13 +8,13 @@ source_url: https://github.com/ondics/ckan-mcp-server
 license: Mozilla Public License 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 30
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-09-11T14:48:33Z"
+forks: 9
+pushed_at: "2026-11-17T08:56:02Z"
 ---
 ## What it is
 Enables browsing and managing CKAN data portals through MCP-compatible clients like Claude Desktop.

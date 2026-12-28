@@ -8,11 +8,11 @@ source_url: https://github.com/skills-mcp/skills-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 10
 pushed_at: "2025-10-20T07:53:28Z"
 ---
 ## What it is

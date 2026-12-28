@@ -8,12 +8,12 @@ source_url: https://github.com/rookietopred02-gif/photoshop-mcp-windows-first
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 4
 pushed_at: "2026-03-27T14:09:02Z"
 ---
 ## What it is

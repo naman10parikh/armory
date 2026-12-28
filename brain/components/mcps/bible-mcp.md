@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-06T20:32:04Z"
+pushed_at: "2026-12-27T05:21:31Z"
 ---
 ## What it is
 MCP server for Bible verse lookup, search, and navigation, supporting multiple translations and books including Apocrypha.

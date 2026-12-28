@@ -8,12 +8,12 @@ source_url: https://github.com/mahdin75/gis-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 202
+stars: 212
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 54
-pushed_at: "2026-08-21T06:27:40Z"
+forks: 55
+pushed_at: "2026-11-26T13:40:57Z"
 ---
 ## What it is
 MCP server `GIS Operations`, catalogued on PulseMCP. Integrates with geospatial libraries to perform geometric transformations, coordinate system conversions, and spatial analyses using WKT geometry strings for map creation and location-based services.

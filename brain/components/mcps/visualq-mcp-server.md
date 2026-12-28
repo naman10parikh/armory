@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-18T12:28:56Z"
+pushed_at: "2026-11-27T23:23:17Z"
 ---
 ## What it is
 Enables running visual regression tests, polling results, and reading structured failure reports via MCP clients like Cursor or Claude Desktop.

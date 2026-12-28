@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2025-08-20T22:29:16Z"
+pushed_at: "2026-12-21T20:27:57Z"
 ---
 ## What it is
 Read-only MCP server integrating with the Victron VRM API to monitor solar systems, batteries, alarms, and more.

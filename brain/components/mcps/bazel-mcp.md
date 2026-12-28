@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-26T20:21:30Z"
+pushed_at: "2026-11-01T18:10:29Z"
 ---
 ## What it is
 A local MCP server that exposes Bazel build system capabilities to AI assistants.

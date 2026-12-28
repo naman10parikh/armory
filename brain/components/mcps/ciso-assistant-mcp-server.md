@@ -8,13 +8,13 @@ source_url: https://github.com/Knuckles-Team/ciso-assistant-api
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-01T00:52:40Z"
+pushed_at: "2026-12-22T07:57:24Z"
 ---
 ## What it is
 MCP server providing 100% coverage of the CISO Assistant GRC REST API through action-routed tools for compliance, risk management, and other security domains.

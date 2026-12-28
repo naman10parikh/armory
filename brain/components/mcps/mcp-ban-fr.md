@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T20:00:33Z"
+pushed_at: "2026-11-09T13:34:03Z"
 ---
 ## What it is
 Provides access to France's official keyless geocoding API (Base Adresse Nationale) for address lookup and reverse geocoding.

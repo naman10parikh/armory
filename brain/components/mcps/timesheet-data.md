@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-07T02:50:38Z"
+pushed_at: "2026-11-10T18:47:29Z"
 ---
 ## What it is
 MCP server for querying work checkpoints and storing finalized timesheet reports in SQLite.

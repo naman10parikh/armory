@@ -8,13 +8,13 @@ source_url: https://github.com/mikimatsub/swsd-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-29T21:08:01Z"
+forks: 2
+pushed_at: "2026-12-17T23:01:11Z"
 ---
 ## What it is
 MCP server for SolarWinds Service Desk (SWSD/Samanage) enabling reading and modifying tickets, comments, knowledge-base articles, and more via each user's own API token.

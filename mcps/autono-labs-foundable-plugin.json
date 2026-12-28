@@ -1,0 +1,7 @@
+{
+  "name": "autono-labs-foundable-plugin",
+  "description": "Official Foundable MCP server and plugin for ChatGPT, Claude, Grok, Muse, and Cursor. Connect to Ted, your AI employee who runs your business on its own.",
+  "source_repo": "Autono-Labs/foundable-plugin",
+  "source_url": "https://github.com/Autono-Labs/foundable-plugin",
+  "install": "# git clone --depth 1 https://github.com/Autono-Labs/foundable-plugin\n# See source for mcpServers config block"
+}

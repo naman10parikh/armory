@@ -8,14 +8,14 @@ source_url: https://github.com/ai-job-search-dev/ai-job-search
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 77100
+stars: 77252
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 24201
-pushed_at: "2026-12-25T19:26:17Z"
+forks: 24220
+pushed_at: "2026-12-27T20:03:00Z"
 ---
 ## What it is
 The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.

@@ -8,13 +8,13 @@ source_url: https://github.com/telly6/searchpin
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 27
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-23T12:27:45Z"
+forks: 2
+pushed_at: "2026-11-06T16:13:47Z"
 ---
 ## What it is
 Free self-hosted web search for AI agents with multi-engine parallel search, semantic re-ranking, and native China network support. Zero API keys.

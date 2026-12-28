@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, gaming]
-stars: 4
+stars: 6
 forks: 3
-pushed_at: "2026-08-10T14:25:15Z"
+pushed_at: "2026-12-04T13:11:42Z"
 ---
 ## What it is
 MCP server for managing Minecraft servers through [Crafty Controller 4](https://craftycontrol.com). Start, stop, backup, send commands, manage files, schedules, webhooks, and users via the Crafty API.

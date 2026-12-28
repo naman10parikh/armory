@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-15T01:59:51Z"
+pushed_at: "2026-12-21T01:56:18Z"
 ---
 ## What it is
 Enables tracking web page changes, detecting content modifications with structured diffs and snapshot history through MCP tools.

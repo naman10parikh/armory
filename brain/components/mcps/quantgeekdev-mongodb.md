@@ -8,11 +8,11 @@ source_url: https://github.com/quantgeekdev/mongo-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 176
+stars: 174
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 36
+forks: 35
 pushed_at: "2025-03-15T23:32:51Z"
 ---
 ## What it is

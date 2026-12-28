@@ -8,13 +8,13 @@ source_url: https://github.com/nerpatech/trac-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-10-25T11:02:29Z"
+forks: 8
+pushed_at: "2026-12-27T03:53:26Z"
 ---
 ## What it is
 Enables AI agents to manage Trac projects with full CRUD operations on tickets, wiki pages, and milestones via the Model Context Protocol.

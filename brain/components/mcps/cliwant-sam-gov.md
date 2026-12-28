@@ -8,12 +8,12 @@ source_url: https://github.com/cliwant/mcp-sam-gov
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 15
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-26T06:52:07Z"
+forks: 6
+pushed_at: "2026-12-21T06:32:26Z"
 mentions: 1
 ---
 ## What it is

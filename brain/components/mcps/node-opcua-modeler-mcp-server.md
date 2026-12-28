@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-23T07:45:56Z"
+pushed_at: "2026-12-21T16:55:52Z"
 ---
 ## What it is
 Provides AI agents with offline access to OPC UA companion specification types, dependencies, and engineering units for industrial modeling.

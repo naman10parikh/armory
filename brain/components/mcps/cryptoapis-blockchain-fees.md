@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-28T11:47:50Z"
+pushed_at: "2026-12-23T21:05:19Z"
 ---
 ## What it is
 MCP server `Crypto APIs Blockchain Fees`, catalogued on PulseMCP. Fee recommendations and gas estimation for EVM, UTXO, and XRP blockchains via Crypto APIs.

@@ -8,12 +8,12 @@ source_url: https://github.com/automateyournetwork/pyats_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 90
+stars: 92
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 34
-pushed_at: "2026-10-30T16:43:36Z"
+forks: 37
+pushed_at: "2026-12-23T19:25:16Z"
 ---
 ## What it is
 MCP server `pyATS Network Automation`, catalogued on PulseMCP. Provides a containerized bridge between AI and Cisco network devices through the pyATS automation framework, enabling device configuration, troubleshooting, and monitoring tasks via SSH connections.

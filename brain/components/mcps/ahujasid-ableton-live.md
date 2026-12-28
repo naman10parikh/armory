@@ -8,12 +8,12 @@ source_url: https://github.com/ahujasid/ableton-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3284
+stars: 3645
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 450
-pushed_at: "2026-09-22T10:37:13Z"
+forks: 498
+pushed_at: "2026-11-28T11:22:47Z"
 ---
 ## What it is
 MCP server `Ableton Live`, catalogued on PulseMCP. Enables control of Ableton Live music production software through a bidirectional communication system that supports track creation, MIDI editing, playback control, instrument loading, and library browsing for music composition and sound design workflows.

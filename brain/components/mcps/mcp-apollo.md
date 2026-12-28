@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-04-06T19:57:13Z"
+pushed_at: "2026-12-19T10:05:04Z"
 ---
 ## What it is
 An open-source, self-hosted MCP server for Apollo.io that gives AI agents direct access to Apollo's B2B sales intelligence database.

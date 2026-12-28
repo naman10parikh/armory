@@ -8,12 +8,12 @@ source_url: https://github.com/demaAlramhe/instagram-claude-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
+forks: 13
 pushed_at: "2026-08-07T13:46:38Z"
 ---
 ## What it is

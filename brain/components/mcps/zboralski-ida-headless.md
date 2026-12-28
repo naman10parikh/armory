@@ -8,11 +8,11 @@ source_url: https://github.com/zboralski/ida-headless-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 3
 pushed_at: "2026-07-14T10:05:40Z"
 ---
 ## What it is

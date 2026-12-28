@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-04-17T17:04:32Z"
+pushed_at: "2026-11-12T13:19:51Z"
 ---
 ## What it is
 MCP server enabling Claude to solve HackyEaster CTF challenges through web scraping, decoding, image analysis, and progress tracking.

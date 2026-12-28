@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, travel-transportation]
-stars: 2
-forks: 0
+stars: 3
+forks: 1
 pushed_at: "2026-03-23T12:20:30Z"
 ---
 ## What it is

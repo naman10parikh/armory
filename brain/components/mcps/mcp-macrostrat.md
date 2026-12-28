@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T04:41:05Z"
+pushed_at: "2026-11-09T14:16:50Z"
 ---
 ## What it is
 Macrostrat MCP — geologic map / column / unit data for North America and beyond.

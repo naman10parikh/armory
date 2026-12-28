@@ -8,13 +8,13 @@ source_url: https://github.com/TMYTiMidlY/portal-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-09T01:46:42Z"
+pushed_at: "2026-12-10T07:42:11Z"
 ---
 ## What it is
 SSH orchestration MCP server for coding agents, enabling persistent bash sessions, hash-protected remote file editing, SFTP transfers, SSH tunnels, and multi-host orchestration with connection reuse across tools.

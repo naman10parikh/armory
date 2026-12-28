@@ -8,13 +8,13 @@ source_url: https://github.com/plur-ai/plur
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 312
+stars: 330
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 37
-pushed_at: "2026-11-01T15:13:05Z"
+forks: 43
+pushed_at: "2026-12-24T14:02:43Z"
 ---
 ## What it is
 Open, local-first engram memory for AI agents: read, correct, and delete what your agent remembers. Works across Claude Code, Hermes, OpenClaw, and Cursor over MCP.

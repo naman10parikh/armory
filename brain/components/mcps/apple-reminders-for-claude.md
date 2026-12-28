@@ -8,13 +8,13 @@ source_url: https://github.com/high5-ventures/apple-reminders-for-claude
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 16
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-10-19T21:43:17Z"
+forks: 2
+pushed_at: "2026-11-13T11:22:12Z"
 ---
 ## What it is
 Enables Claude to manage Apple Reminders on macOS, providing full CRUD operations such as listing, searching, creating, updating, and deleting reminders.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T01:02:41Z"
+pushed_at: "2026-12-07T02:17:55Z"
 ---
 ## What it is
 UK crane hire compliance MCP for CPCS/CISRS/NPORS card verification and BS 7121 lift plans.

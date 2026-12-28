@@ -8,13 +8,13 @@ source_url: https://github.com/Astro-Han/karpathy-llm-wiki
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2976
+stars: 2983
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 341
+forks: 343
 pushed_at: "2026-07-23T16:57:44Z"
 ---
 ## What it is

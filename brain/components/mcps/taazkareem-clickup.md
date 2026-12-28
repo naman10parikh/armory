@@ -8,12 +8,12 @@ source_url: https://github.com/taazkareem/clickup-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 53
+stars: 58
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
-pushed_at: "2026-11-01T12:33:10Z"
+forks: 8
+pushed_at: "2026-12-27T23:24:24Z"
 ---
 ## What it is
 MCP server `ClickUp`, catalogued on PulseMCP. Integrates ClickUp task management with AI systems to enable automated task creation, updates, and retrieval for enhanced project workflow efficiency.

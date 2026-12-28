@@ -8,14 +8,14 @@ source_url: https://github.com/OpenHands/OpenHands
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 92419
+stars: 96540
 eval_score: null
 mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 12313
-pushed_at: "2026-11-01T14:48:35Z"
+forks: 13006
+pushed_at: "2026-12-28T00:12:15Z"
 ---
 ## What it is
 🙌 OpenHands: AI-Driven Development

@@ -8,13 +8,13 @@ source_url: https://github.com/jeff-nasseri/mikrotik-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 313
+stars: 397
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 76
-pushed_at: "2026-11-01T09:54:04Z"
+forks: 91
+pushed_at: "2026-12-27T16:25:47Z"
 ---
 ## What it is
 Provides a bridge between AI assistants and MikroTik RouterOS devices, enabling natural language management of VLANs, firewall rules, DNS settings, and more.

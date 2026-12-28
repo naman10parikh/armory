@@ -1,0 +1,7 @@
+{
+  "name": "epochal-org-epochal",
+  "description": "Epochal SDKs: Rust and Python clients, an MCP server and a CLI for the Epochal API and its Time Portal.",
+  "source_repo": "epochal-org/epochal",
+  "source_url": "https://github.com/epochal-org/epochal",
+  "install": "# git clone --depth 1 https://github.com/epochal-org/epochal\n# See source for mcpServers config block"
+}

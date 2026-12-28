@@ -8,13 +8,13 @@ source_url: https://github.com/meob/Euclid-MCP
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-29T01:44:25Z"
+forks: 1
+pushed_at: "2026-11-19T10:48:51Z"
 ---
 ## What it is
 MCP server for logical reasoning that turns facts into formal proofs using a deterministic inference engine with Prolog.

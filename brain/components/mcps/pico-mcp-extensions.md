@@ -8,13 +8,13 @@ source_url: https://github.com/Pico-Developer/Unity-MCP-Extensions
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-25T15:07:07Z"
+pushed_at: "2026-11-04T07:46:02Z"
 ---
 ## What it is
 Exposes PICO XR building blocks as MCP tools, enabling AI agents to programmatically configure XR scenes for PICO devices through idempotent, non-destructive operations.

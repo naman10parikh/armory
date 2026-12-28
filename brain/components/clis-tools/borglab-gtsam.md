@@ -8,14 +8,14 @@ source_url: https://github.com/borglab/gtsam
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3838
+stars: 3841
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1030
-pushed_at: "2026-12-25T19:14:59Z"
+forks: 1033
+pushed_at: "2026-12-28T03:35:30Z"
 ---
 ## What it is
 GTSAM is a library of C++ classes that implement smoothing and mapping (SAM) in robotics and vision, using factor graphs and Bayes networks as the underlying computing paradigm rather than sparse matrices.

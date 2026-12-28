@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2025-10-18T19:16:56Z"
+pushed_at: "2026-11-30T14:37:11Z"
 ---
 ## What it is
 MCP server `eBay (CData JDBC)`, catalogued on PulseMCP. Provides access to eBay data through JDBC connections, enabling SQL queries for data discovery, metadata retrieval, and complex analysis operations across any JDBC-compliant database backend.

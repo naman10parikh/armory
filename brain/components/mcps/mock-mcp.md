@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-03-08T18:03:15Z"
+pushed_at: "2026-11-04T11:58:37Z"
 ---
 ## What it is
 Generates schema-compliant mock data from OpenAPI JSON Schema definitions using AI, enabling seamless testing without manual fixtures.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-01T10:38:33Z"
+pushed_at: "2026-12-05T18:01:04Z"
 ---
 ## What it is
 Dials any LiveKit voice agent with an AI simulated caller and records a full forensic behavior log.

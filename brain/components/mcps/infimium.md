@@ -8,13 +8,13 @@ source_url: https://github.com/infimium-ai/infimium-agent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-05T21:31:31Z"
+forks: 5
+pushed_at: "2026-12-16T11:33:22Z"
 ---
 ## What it is
 Infimium is an MCP server that gives AI agents persistent memory, deep dependency graphs, and instant code context for repositories. It provides tools like semantic code search, symbol expansion, and local docs retrieval to minimize token bloat while working with large codebases.

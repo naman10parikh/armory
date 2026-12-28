@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T00:04:16Z"
+pushed_at: "2026-11-13T23:14:49Z"
 ---
 ## What it is
 A Codex stdio MCP server that generates simple tldraw product workflow diagrams as .tldr files.

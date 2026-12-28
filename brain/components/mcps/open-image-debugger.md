@@ -8,13 +8,13 @@ source_url: https://github.com/OpenImageDebugger/OpenImageDebugger
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 250
+stars: 255
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 51
-pushed_at: "2026-10-31T14:47:58Z"
+forks: 52
+pushed_at: "2026-12-26T23:37:19Z"
 ---
 ## What it is
 Gives AI agents eyes on in-memory image buffers in live gdb/lldb C/C++ debug sessions: list observable symbols at a breakpoint, view renderings, read exact pixel values, and dump lossless .npy copies. Agents can also drive the human's viewer window (pan, zoom, channels, auto-contrast).

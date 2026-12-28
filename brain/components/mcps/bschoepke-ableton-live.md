@@ -8,11 +8,11 @@ source_url: https://github.com/bschoepke/ableton-live-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 236
+stars: 243
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 16
 pushed_at: "2026-10-06T00:10:39Z"
 ---
 ## What it is

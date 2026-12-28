@@ -8,13 +8,13 @@ source_url: https://github.com/proj-airi/airi-android
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-01-14T11:38:37Z"
+forks: 4
+pushed_at: "2026-12-10T13:09:41Z"
 ---
 ## What it is
 A MCP server that enables LLMs to control Android devices via ADB, supporting input, UI hierarchy, device management, and shell commands.

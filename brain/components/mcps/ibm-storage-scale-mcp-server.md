@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-10-26T03:50:05Z"
+forks: 7
+pushed_at: "2026-12-23T10:50:21Z"
 ---
 ## What it is
 Model Context Protocol (MCP) server for interacting with IBM Storage Scale clusters, enabling management of storage resources through natural language.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-10T05:40:41Z"
+pushed_at: "2026-12-24T10:48:56Z"
 ---
 ## What it is
 Enables searching CiNii Research for academic articles, books, grants, and research data, and retrieving metadata for individual items.

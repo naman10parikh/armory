@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-17T05:55:05Z"
+pushed_at: "2026-12-02T07:29:12Z"
 ---
 ## What it is
 Open-source MCP server for Umami Analytics — Cloud and self-hosted.

@@ -13,9 +13,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [workflow, guide, teams]
-stars: 9303
-forks: 1340
-pushed_at: "2026-09-28T05:19:20Z"
+stars: 9485
+forks: 1357
+pushed_at: "2026-12-15T19:45:23Z"
 ---
 ## What it is
 A community workflow/command, catalogued in awesome-claude-code. A meta-skill that designs domain-specific agent teams, defines specialized agents, and generates the skills they use. Resources are in Korean but can produce high-quality English-language output.

@@ -8,12 +8,12 @@ source_url: https://github.com/pab1it0/prometheus-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 521
+stars: 528
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 105
-pushed_at: "2026-10-27T15:27:24Z"
+forks: 107
+pushed_at: "2026-12-22T04:16:56Z"
 ---
 ## What it is
 MCP server `Prometheus`, catalogued on PulseMCP. Connects AI systems to Prometheus monitoring infrastructure for executing PromQL queries, discovering metrics, and retrieving target metadata to enable real-time operational analytics and performance monitoring.

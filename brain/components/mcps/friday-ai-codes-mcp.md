@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T12:34:37Z"
+pushed_at: "2026-12-19T01:05:34Z"
 ---
 ## What it is
 Provides MCP tools for Friday AI, enabling code indexing, Graph RAG, coding plans, and PR/MR operations via AI coding assistants like Cursor, Claude Code, and Codex.

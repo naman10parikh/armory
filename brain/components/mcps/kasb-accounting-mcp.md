@@ -8,13 +8,13 @@ source_url: https://github.com/Sejin-Koo/kasb-accounting-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-25T21:58:59Z"
+forks: 1
+pushed_at: "2026-12-27T23:44:01Z"
 ---
 ## What it is
 Enables searching and retrieving Korean accounting standards (K-IFRS, general corporate accounting standards) and Q&A summaries from the Korea Accounting Standards Board (KASB) database directly in Claude.

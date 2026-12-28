@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T07:07:07Z"
+pushed_at: "2026-11-09T14:53:38Z"
 ---
 ## What it is
 Enables file, URL, domain, and IP reputation checks via VirusTotal API using the Pipeworx gateway.

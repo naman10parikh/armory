@@ -8,13 +8,13 @@ source_url: https://github.com/surendranb/google-search-console-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 40
+stars: 48
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-10-28T12:32:19Z"
+forks: 10
+pushed_at: "2026-12-27T04:44:26Z"
 ---
 ## What it is
 Transforms raw Google Search Console signals into actionable marketing insights, such as detecting cannibalization, segmenting search intent, and identifying citation opportunities, for any MCP-compliant AI agent.

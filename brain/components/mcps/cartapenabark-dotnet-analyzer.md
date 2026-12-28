@@ -8,12 +8,12 @@ source_url: https://github.com/cartapenabark/dotnetanalyzer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-21T10:43:23Z"
+pushed_at: "2026-12-03T16:59:47Z"
 ---
 ## What it is
 MCP server `DotNet Analyzer`, catalogued on PulseMCP. Deep C# code analysis using Microsoft's Roslyn compiler platform.

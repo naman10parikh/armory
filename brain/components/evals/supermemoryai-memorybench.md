@@ -8,14 +8,14 @@ source_url: https://github.com/supermemoryai/memorybench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 334
+stars: 347
 eval_score: null
 mentions: 2
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, evals]
-forks: 80
-pushed_at: "2026-10-24T17:50:39Z"
+forks: 93
+pushed_at: "2026-12-24T07:53:29Z"
 ---
 ## What it is
 Unified benchmark for evaluating conversational memory and RAG across multiple datasets

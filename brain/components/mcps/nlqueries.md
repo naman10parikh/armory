@@ -8,13 +8,13 @@ source_url: https://github.com/nlqueries/nlqueries
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-11-01T11:14:51Z"
+forks: 2
+pushed_at: "2026-12-27T11:08:09Z"
 ---
 ## What it is
 Natural language to SQL engine with multi-connector support (PostgreSQL, MySQL, Snowflake, BigQuery, DuckDB), document QA, semantic caching, and self-hosted MCP server.

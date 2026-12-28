@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T21:40:58Z"
+pushed_at: "2026-11-09T15:29:34Z"
 ---
 ## What it is
 MCP server for human-in-the-loop copy review. Enables coding agents to file draft strings for user-facing text, humans to approve or reject them on a dashboard, and later agent sessions to fetch approved copy and apply it in place.

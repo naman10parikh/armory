@@ -8,12 +8,12 @@ source_url: https://github.com/EthanSky2986/mcp-telegram-claudecode
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 2
 pushed_at: "2026-02-12T16:28:33Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/markitdown
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 193356
+stars: 204906
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: 2
-forks: 14490
-pushed_at: "2026-10-28T15:33:14Z"
+forks: 15784
+pushed_at: "2026-12-14T08:12:46Z"
 ---
 ## What it is
 MCP server `MarkItDown`, catalogued on PulseMCP. Integrates with Microsoft's MarkItDown tool to convert documents like PDFs, Word files, and PowerPoint presentations into clean, structured markdown for content extraction and analysis workflows.

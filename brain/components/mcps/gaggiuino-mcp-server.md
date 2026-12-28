@@ -8,13 +8,13 @@ source_url: https://github.com/ljcl/gaggiuino-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-25T22:18:09Z"
+pushed_at: "2026-12-27T22:06:20Z"
 ---
 ## What it is
 A remote MCP server for integrating Gaggiuino espresso machines with AI tools. It enables checking machine status, analyzing shot data, managing profiles, and receiving dial-in guidance.

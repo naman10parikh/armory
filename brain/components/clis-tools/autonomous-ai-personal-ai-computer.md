@@ -8,7 +8,7 @@ source_url: https://github.com/autonomous-ai/Personal-AI-Computer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1639
+stars: 1640
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

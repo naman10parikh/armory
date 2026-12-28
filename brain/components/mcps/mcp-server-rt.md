@@ -8,12 +8,12 @@ source_url: https://github.com/bestpractical/mcp-server-rt
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 5
 pushed_at: "2026-09-04T20:06:44Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/jx-codes/codemode-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 131
+stars: 137
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
+forks: 12
 pushed_at: "2025-10-09T09:41:05Z"
 ---
 ## What it is

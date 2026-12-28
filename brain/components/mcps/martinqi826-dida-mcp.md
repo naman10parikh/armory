@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, workplace-productivity]
-stars: 13
-forks: 3
+stars: 12
+forks: 4
 pushed_at: "2026-03-23T10:15:22Z"
 ---
 ## What it is

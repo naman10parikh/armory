@@ -8,13 +8,13 @@ source_url: https://github.com/Pseudogiant-xr/Pseudolife-MCP
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-01T14:47:46Z"
+pushed_at: "2026-12-28T03:39:40Z"
 ---
 ## What it is
 Enables persistent long-term memory for Claude Code across sessions, with tools for storing, searching, and managing facts, knowledge graphs, and procedural lessons.

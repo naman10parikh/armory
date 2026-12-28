@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-bcb-br
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T20:02:09Z"
+pushed_at: "2026-11-09T13:34:29Z"
 ---
 ## What it is
 Banco Central do Brasil MCP server that enables querying Brazilian central bank economic indicators via SGS codes.

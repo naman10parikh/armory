@@ -8,12 +8,12 @@ source_url: https://github.com/jeromeboivin/ecoledirectemcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-09-12T11:57:29Z"
+forks: 5
+pushed_at: "2026-11-29T08:02:05Z"
 ---
 ## What it is
 MCP server `EcoleDirecte`, catalogued on PulseMCP. Integrates with the EcoleDirecte French school management platform for accessing grades, schedules, and assignments.

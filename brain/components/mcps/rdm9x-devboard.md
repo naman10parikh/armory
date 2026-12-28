@@ -8,12 +8,12 @@ source_url: https://github.com/rdm9x/devboard
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-31T19:56:02Z"
+pushed_at: "2026-12-04T14:12:39Z"
 ---
 ## What it is
 MCP server `Devboard`, catalogued on PulseMCP. AI dev team orchestration platform with a kanban board powered by the pride-tasks MCP server for task state management across agents.

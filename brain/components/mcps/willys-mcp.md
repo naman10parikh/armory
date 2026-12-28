@@ -8,13 +8,13 @@ source_url: https://github.com/oscarthroedsson/willys-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-14T07:57:08Z"
+forks: 1
+pushed_at: "2026-12-10T09:16:49Z"
 ---
 ## What it is
 An MCP server for Willy:s that enables recipe-based shopping cart planning, product search, price comparison, and cart management through natural language. It maps the grocery store's internal endpoints and exposes tools to manage recipes, search products, compare prices, and sync the cart.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-08-06T16:59:24Z"
+pushed_at: "2026-12-15T10:36:33Z"
 ---
 ## What it is
 MCP server `Waikay`, catalogued on PulseMCP. MCP server for the Waikay brand visibility API, tracking brand mentions across ChatGPT, Claude, Gemini, and Perplexity with competitive analysis.

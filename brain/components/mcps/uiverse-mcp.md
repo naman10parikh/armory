@@ -8,13 +8,13 @@ source_url: https://github.com/Fabi-SPL/uiverse-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-17T15:18:44Z"
+pushed_at: "2026-12-12T11:05:04Z"
 ---
 ## What it is
 MCP server for Uiverse.io that lets AI agents browse, search, and fetch open-source UI components (HTML + CSS) directly in their editor. No API key required, it indexes 3,800+ components locally.

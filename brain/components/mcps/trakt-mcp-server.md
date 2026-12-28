@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-07-09T11:27:59Z"
+forks: 3
+pushed_at: "2026-11-30T09:08:47Z"
 ---
 ## What it is
 Enables MCP-compatible AI agents to interact with Trakt.tv, including search, movies, TV shows, and user account features like watchlist and history.

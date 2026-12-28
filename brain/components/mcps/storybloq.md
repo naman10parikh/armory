@@ -8,13 +8,13 @@ source_url: https://github.com/Storybloq/storybloq
 license: PolyForm Noncommercial License 1.0.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 787
+stars: 796
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 36
-pushed_at: "2026-10-19T07:56:30Z"
+pushed_at: "2026-12-27T16:43:36Z"
 ---
 ## What it is
 Enables AI coding assistants to persist and manage project context across sessions, including tickets, roadmap, handovers, and lessons learned, via a structured .story/ directory.

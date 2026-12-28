@@ -8,11 +8,11 @@ source_url: https://github.com/adeze/raindrop-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 189
+stars: 194
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
+forks: 30
 pushed_at: "2026-10-13T00:49:51Z"
 ---
 ## What it is

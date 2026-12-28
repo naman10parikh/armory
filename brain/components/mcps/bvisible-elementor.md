@@ -8,12 +8,12 @@ source_url: https://github.com/bvisible/elementor-mcp-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-05-20T10:42:52Z"
+forks: 5
+pushed_at: "2026-11-10T22:36:45Z"
 ---
 ## What it is
 MCP server `Elementor`, catalogued on PulseMCP. Manages Elementor pages, elements, templates, and global settings in WordPress through REST API and MCP abilities.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-30T19:35:20Z"
+pushed_at: "2026-12-25T19:23:24Z"
 ---
 ## What it is
 MCP server `Infrawise`, catalogued on PulseMCP. CLI-first infrastructure intelligence platform that analyzes AWS services, databases, and IaC to provide deterministic context for AI coding assistants.

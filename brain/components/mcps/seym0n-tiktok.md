@@ -8,11 +8,11 @@ source_url: https://github.com/seym0n/tiktok-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 208
+stars: 218
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
+forks: 31
 pushed_at: "2026-08-19T22:28:27Z"
 ---
 ## What it is

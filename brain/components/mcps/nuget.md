@@ -8,12 +8,12 @@ source_url: https://github.com/nuget/home
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1553
+stars: 1555
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 277
-pushed_at: "2026-10-20T18:19:42Z"
+pushed_at: "2026-12-09T20:32:06Z"
 ---
 ## What it is
 MCP server `NuGet`, catalogued on PulseMCP. Real-time NuGet package management with vulnerability detection and intelligent version updates

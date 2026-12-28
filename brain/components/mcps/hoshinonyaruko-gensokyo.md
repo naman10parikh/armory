@@ -8,11 +8,11 @@ source_url: https://github.com/hoshinonyaruko/gensokyo-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 2
 pushed_at: "2025-05-29T04:14:01Z"
 ---
 ## What it is

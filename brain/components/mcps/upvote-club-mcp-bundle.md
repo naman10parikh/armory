@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-12T15:04:52Z"
+pushed_at: "2026-11-11T03:57:36Z"
 ---
 ## What it is
 Enables single-click Claude Desktop installation of Upvote Club's MCP tools for link promotion and subscription management.

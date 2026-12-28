@@ -8,12 +8,12 @@ source_url: https://github.com/mbentham/sqlaugur
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-10-13T14:01:19Z"
+forks: 4
+pushed_at: "2026-12-01T13:34:59Z"
 ---
 ## What it is
 MCP server `SqlAugur`, catalogued on PulseMCP. Read-only SQL Server database access with schema exploration and query execution.

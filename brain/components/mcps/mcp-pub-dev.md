@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T05:52:06Z"
+pushed_at: "2026-11-09T14:35:02Z"
 ---
 ## What it is
 Enables searching pub.dev for Dart and Flutter packages by keyword, returning matching package names and pagination URLs.

@@ -8,13 +8,13 @@ source_url: https://github.com/icemoon-dev/icemoon-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-03T14:07:02Z"
+pushed_at: "2026-12-14T07:43:20Z"
 ---
 ## What it is
 Control real iPhones from Claude through MCP, enabling AI to read screens, plan multi-step tasks, and execute human-like touch gestures on stock iOS devices without jailbreak.

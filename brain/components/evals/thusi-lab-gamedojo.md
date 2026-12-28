@@ -8,13 +8,13 @@ source_url: https://github.com/THUSI-Lab/GameDojo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 30
+stars: 31
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 1
+forks: 3
 pushed_at: "2026-12-18T04:32:24Z"
 ---
 ## What it is

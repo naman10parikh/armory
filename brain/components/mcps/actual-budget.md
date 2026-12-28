@@ -8,12 +8,12 @@ source_url: https://github.com/s-stefanov/actual-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 273
+stars: 315
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 95
-pushed_at: "2026-11-01T13:50:57Z"
+forks: 110
+pushed_at: "2026-12-26T15:10:10Z"
 ---
 ## What it is
 MCP server `Actual Budget`, catalogued on PulseMCP. Integrates with Actual Budget to provide transaction filtering, spending breakdowns by category, monthly summaries with savings rates, and account balance history for budget analysis and financial insights.

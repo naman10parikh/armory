@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-11-01T10:59:44Z"
+pushed_at: "2026-12-28T01:33:46Z"
 ---
 ## What it is
 MCP server `Rash`, catalogued on PulseMCP. Rust-to-shell transpiler with formal correctness guarantees

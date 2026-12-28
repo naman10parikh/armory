@@ -8,13 +8,13 @@ source_url: https://github.com/tobyandrews1985/basketeer
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 15
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 6
-pushed_at: "2026-10-31T10:06:11Z"
+forks: 8
+pushed_at: "2026-12-19T10:11:32Z"
 ---
 ## What it is
 Personal UK Tesco grocery account over MCP: search, basket, slots, orders, and on-pack nutrition (search and rank by macros + micros). Catalogue + nutrition tools need no auth; destructive actions require a two-step confirm

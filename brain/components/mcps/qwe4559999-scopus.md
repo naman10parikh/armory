@@ -8,11 +8,11 @@ source_url: https://github.com/qwe4559999/scopus-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 49
+stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 14
+forks: 15
 pushed_at: "2026-05-17T06:36:58Z"
 ---
 ## What it is

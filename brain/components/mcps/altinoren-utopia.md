@@ -13,7 +13,7 @@ related: []
 tags: [mcp, other-tools-and-integrations]
 stars: 11
 forks: 8
-pushed_at: "2025-06-05T11:24:14Z"
+pushed_at: "2026-11-26T15:22:37Z"
 ---
 ## What it is
 MCP that simulates a set of smart home and lifestyle devices, allowing you to test agent's reasoning and discovery capabilities.

@@ -8,13 +8,13 @@ source_url: https://github.com/jcharveyjr/claude-chatgpt-agent-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-07-23T16:52:08Z"
+forks: 4
+pushed_at: "2026-12-27T21:40:22Z"
 ---
 ## What it is
 An MCP task broker that enables Claude and Codex/ChatGPT agents to delegate tasks to each other, with persistent queues, worker adapters, and security controls.

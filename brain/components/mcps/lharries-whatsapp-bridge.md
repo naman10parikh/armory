@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 1599
 pushed_at: "2025-07-13T17:22:00Z"
+mentions: 1
 ---
 ## What it is
 MCP server `WhatsApp Bridge`, catalogued on PulseMCP. Provides a secure bridge to your WhatsApp account, enabling message search, contact management, and sending capabilities while keeping all data stored locally on your device.

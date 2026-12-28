@@ -8,13 +8,13 @@ source_url: https://github.com/thrashy/mcp-newrelic
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-10-26T15:39:49Z"
+pushed_at: "2026-12-21T23:23:13Z"
 ---
 ## What it is
 Enables natural language access to New Relic for monitoring, querying, and managing dashboards, entities, alerts, and deployments via the Model Context Protocol.

@@ -8,13 +8,13 @@ source_url: https://github.com/hongnoul/hwatu
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 118
+stars: 121
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 11
-pushed_at: "2026-10-17T21:58:03Z"
+forks: 13
+pushed_at: "2026-11-22T19:58:19Z"
 ---
 ## What it is
 Verification browser for coding agents. Headless-by-default WebKit windows with DOM eval, screenshots, pixel-diff with a real match percentage and heatmap, and live hand-off to a human. One static binary, no Chromium.

@@ -8,12 +8,12 @@ source_url: https://github.com/kunwarvivek/mcp-github-project-manager
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 104
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 28
-pushed_at: "2026-10-28T04:58:43Z"
+pushed_at: "2026-12-25T12:10:52Z"
 ---
 ## What it is
 MCP server `GitHub Project Manager`, catalogued on PulseMCP. Integrates with GitHub Projects V2 to enable natural language management of project boards, issues, milestones, and sprints.

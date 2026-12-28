@@ -8,14 +8,14 @@ source_url: https://github.com/jakubkrehel/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14605
+stars: 14671
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 587
-pushed_at: "2026-12-19T15:30:32Z"
+forks: 594
+pushed_at: "2026-12-26T20:13:23Z"
 ---
 ## What it is
 A collection of agent skills that help you build great interfaces.

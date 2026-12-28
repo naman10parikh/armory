@@ -8,12 +8,12 @@ source_url: https://github.com/cryptoapis-io/cryptoapis-mcp-market-data
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-28T11:48:14Z"
+pushed_at: "2026-12-23T21:16:24Z"
 ---
 ## What it is
 MCP server `Crypto APIs Market Data`, catalogued on PulseMCP. Cryptocurrency asset prices, exchange rates, and market metadata via Crypto APIs.

@@ -8,13 +8,13 @@ source_url: https://github.com/zetsubo-dev/codex-claude-subagent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-02T06:13:46Z"
+pushed_at: "2026-11-14T05:52:14Z"
 ---
 ## What it is
 Enables Codex to delegate tasks to interactive Claude Code sessions as role-controlled subagents for exploration, code review, and implementation, using the existing Claude Code installation on macOS.

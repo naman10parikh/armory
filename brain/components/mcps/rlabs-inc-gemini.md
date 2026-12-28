@@ -8,11 +8,11 @@ source_url: https://github.com/rlabs-inc/gemini-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 220
+stars: 284
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 47
+forks: 59
 pushed_at: "2026-07-08T00:12:46Z"
 ---
 ## What it is

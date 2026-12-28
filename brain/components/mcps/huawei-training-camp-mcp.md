@@ -8,13 +8,13 @@ source_url: https://github.com/yinxu-xiong/huawei-training-camp-mcp-connector
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 23
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-08-23T04:11:28Z"
+forks: 8
+pushed_at: "2026-12-04T14:15:44Z"
 ---
 ## What it is
 Enables AI clients to query and analyze Huawei Health data, including training records, sleep, heart rate, and athletic performance, through 14 MCP tools without third-party servers.

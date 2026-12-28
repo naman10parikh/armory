@@ -8,13 +8,13 @@ source_url: https://github.com/cloudglue/cloudglue-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 14
+stars: 15
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-10-30T18:41:08Z"
+pushed_at: "2026-11-18T02:46:45Z"
 ---
 ## What it is
 Connects AI assistants to Cloudglue for video analysis, enabling video description, entity extraction, chapter segmentation, and metadata retrieval from various sources like YouTube and cloud storage.

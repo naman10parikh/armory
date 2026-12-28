@@ -8,12 +8,12 @@ source_url: https://github.com/louistrue/ifcx-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 3
 pushed_at: "2026-04-12T07:21:44Z"
 ---
 ## What it is

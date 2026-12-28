@@ -8,11 +8,11 @@ source_url: https://github.com/reading-plus-ai/mcp-server-data-exploration
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 543
+stars: 544
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 63
+forks: 64
 pushed_at: "2025-03-22T17:26:01Z"
 ---
 ## What it is

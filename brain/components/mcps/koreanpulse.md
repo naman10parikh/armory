@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-10-25T03:45:28Z"
+forks: 2
+pushed_at: "2026-12-03T11:04:03Z"
 ---
 ## What it is
 MCP server `KoreanPulse`, catalogued on PulseMCP. Korean equity intelligence with DART filings, activist disclosures, and KRX news in English.

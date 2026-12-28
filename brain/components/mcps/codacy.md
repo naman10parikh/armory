@@ -12,8 +12,8 @@ stars: 58
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-10-22T13:11:13Z"
+forks: 23
+pushed_at: "2026-12-15T12:53:25Z"
 ---
 ## What it is
 MCP server `Codacy`, catalogued on PulseMCP. Integrates with Codacy's code quality platform to provide static analysis capabilities, code coverage metrics, and quality gate configurations for automated code review and coding standards enforcement.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-24T12:09:51Z"
+pushed_at: "2026-12-05T20:04:12Z"
 ---
 ## What it is
 Enables interacting with lookhere.help AI knowledge-base customer service through MCP tools, including listing bots, asking questions, polling async chat results, and viewing chat logs.

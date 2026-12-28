@@ -8,11 +8,11 @@ source_url: https://github.com/tmattio/ocaml-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 59
+stars: 60
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
+forks: 17
 pushed_at: "2025-08-12T16:37:49Z"
 ---
 ## What it is

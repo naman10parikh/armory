@@ -8,13 +8,13 @@ source_url: https://github.com/StepFunctionLLC/mcp-server-cantera
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T12:43:13Z"
+pushed_at: "2026-12-27T12:42:41Z"
 ---
 ## What it is
 An MCP server that wraps Cantera to enable LLMs to perform accurate thermodynamic, transport, equilibrium, and chemical kinetics calculations.

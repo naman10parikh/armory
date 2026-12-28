@@ -8,12 +8,12 @@ source_url: https://github.com/magicuidesign/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 213
+stars: 238
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 37
-pushed_at: "2026-04-07T09:39:00Z"
+forks: 40
+pushed_at: "2026-12-23T12:13:06Z"
 ---
 ## What it is
 MCP server `Magic UI`, catalogued on PulseMCP. Provides structured access to Magic UI's component library for generating accurate code suggestions with proper installation instructions for implementing visually appealing UI elements in web applications.

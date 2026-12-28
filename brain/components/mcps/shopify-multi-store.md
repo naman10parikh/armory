@@ -8,13 +8,13 @@ source_url: https://github.com/alex-brecher/shopify-multi-store
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-10-31T07:03:59Z"
+forks: 5
+pushed_at: "2026-12-11T01:12:52Z"
 ---
 ## What it is
 Enables secure management of multiple Shopify Admin stores through separate aliases and access tokens, supporting GraphQL queries and mutations with per-store authorization.

@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-thegamesdb
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T06:38:30Z"
+pushed_at: "2026-11-17T01:23:28Z"
 ---
 ## What it is
 Wraps TheGamesDB API to enable game data queries via MCP. Part of Pipeworx gateway connecting AI agents to live data sources.

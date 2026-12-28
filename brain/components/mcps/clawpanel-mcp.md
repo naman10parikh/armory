@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T00:40:26Z"
+pushed_at: "2026-11-25T00:19:21Z"
 ---
 ## What it is
 MCP server exposing a ClawPanel workspace's knowledge base, memory, agents, and activity to MCP clients over OAuth 2.1, with strict tenant isolation.

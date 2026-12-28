@@ -8,13 +8,13 @@ source_url: https://github.com/dbos-inc/dbos-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-08-24T16:33:23Z"
+pushed_at: "2026-12-11T02:27:15Z"
 ---
 ## What it is
 Enables LLMs to analyze and manage DBOS workflows, including introspection, workflow management, and authentication, to help debug applications in development or production.

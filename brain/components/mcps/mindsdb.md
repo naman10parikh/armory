@@ -8,12 +8,12 @@ source_url: https://github.com/mindsdb/mindshub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39835
+stars: 39924
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6234
-pushed_at: "2026-10-23T21:25:34Z"
+forks: 6220
+pushed_at: "2026-12-18T17:21:10Z"
 ---
 ## What it is
 MCP server `MindsDB`, catalogued on PulseMCP. MindsDB allows applications to answer questions over large-scale federated data—spanning databases, data warehouses, and SaaS applications.

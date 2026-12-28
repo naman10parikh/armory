@@ -8,13 +8,13 @@ source_url: https://github.com/adsagents/adsagent-ai-skills
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-25T06:32:47Z"
+pushed_at: "2026-12-26T10:54:11Z"
 ---
 ## What it is
 Public tri-channel AdsAgent plugin: Meta, Google Ads, and TikTok hosted MCP URLs via OAuth, plus agent skills for insights, templates, and prepare/confirm writes.

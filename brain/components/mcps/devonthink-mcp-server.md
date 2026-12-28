@@ -8,12 +8,12 @@ source_url: https://github.com/dvcrn/mcp-server-devonthink
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 104
+stars: 106
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 26
+forks: 28
 pushed_at: "2026-09-09T04:03:01Z"
 ---
 ## What it is

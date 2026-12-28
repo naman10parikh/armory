@@ -8,11 +8,11 @@ source_url: https://github.com/raohwork/forgejo-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 70
+stars: 74
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 20
 pushed_at: "2025-10-28T07:59:05Z"
 ---
 ## What it is

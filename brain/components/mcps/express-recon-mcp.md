@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T13:10:02Z"
+pushed_at: "2026-11-13T13:34:23Z"
 ---
 ## What it is
 Enables scanning Express.js route surfaces for inventory and audit, classifying routes as public/authenticated.

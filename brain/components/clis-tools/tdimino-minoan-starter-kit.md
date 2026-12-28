@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 4
-pushed_at: "2026-12-15T19:34:43Z"
+pushed_at: "2026-12-25T20:39:49Z"
 ---
 ## What it is
 A curated ~/.claude/ configuration for professional development workflows — 90+ skills, 46 hooks, and CLI tools

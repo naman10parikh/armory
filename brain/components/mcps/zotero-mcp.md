@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-05-05T14:33:34Z"
+pushed_at: "2026-12-15T02:35:33Z"
 ---
 ## What it is
 Integrates with Zotero's local API to search, retrieve, read PDFs, and add items by DOI from your Zotero library.

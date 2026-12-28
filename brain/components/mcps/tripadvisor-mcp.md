@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/tripadvisor-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-31T01:24:05Z"
+pushed_at: "2026-12-26T01:23:04Z"
 ---
 ## What it is
 Enables search and retrieval of travel data from TripAdvisor, including hotels, restaurants, and attractions, with details, photos, and reviews.

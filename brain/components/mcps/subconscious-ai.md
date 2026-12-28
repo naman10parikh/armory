@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-18T02:53:17Z"
+pushed_at: "2026-12-16T04:20:43Z"
 ---
 ## What it is
 MCP server `Subconscious AI`, catalogued on PulseMCP. Run conjoint experiments and causal research through AI-powered behavioral simulations

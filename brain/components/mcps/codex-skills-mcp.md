@@ -8,13 +8,13 @@ source_url: https://github.com/Zhan-ZhangZ/codex-skills-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T01:29:36Z"
+pushed_at: "2026-11-23T12:10:06Z"
 ---
 ## What it is
 MCP server that enables AI programming tools to search, read, and use a remote library of 180+ professional development skills, with incremental caching and network acceleration for fast access.

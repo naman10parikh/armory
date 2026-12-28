@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-09T06:56:03Z"
+pushed_at: "2026-11-02T08:29:31Z"
 ---
 ## What it is
 MCP server `Tangled`, catalogued on PulseMCP. Manage repositories, branches, and issues on Tangled.org

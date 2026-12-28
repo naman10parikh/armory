@@ -8,13 +8,13 @@ source_url: https://github.com/AceDataCloud/MinimaxMCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T02:46:50Z"
+pushed_at: "2026-12-15T04:21:06Z"
 ---
 ## What it is
 MCP server for MiniMax H3 multimodal video generation. Enables text-to-video, image-to-video, and audio-guided video creation with async task retrieval and batch processing.

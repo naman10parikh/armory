@@ -8,13 +8,13 @@ source_url: https://github.com/PostOakLabs/ainumbers-mcp-apps
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-11-01T02:52:20Z"
+forks: 0
+pushed_at: "2026-12-26T00:52:05Z"
 ---
 ## What it is
 420+ deterministic fintech tools - agentic payments (AP2, x402, Visa TAP, A2A), AML/KYC, BaaS comparison, MCP dev tooling - with 15 flagship tools as interactive MCP Apps widgets. Read-only, no auth, zero PII.

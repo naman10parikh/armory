@@ -8,7 +8,7 @@ source_url: https://github.com/adshaa/mempalacejs
 license: ISC License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []

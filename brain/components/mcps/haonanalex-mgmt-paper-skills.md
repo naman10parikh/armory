@@ -8,11 +8,11 @@ source_url: https://github.com/haonanalex/mgmt-paper-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 130
+stars: 140
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
+forks: 19
 pushed_at: "2026-05-02T12:17:01Z"
 ---
 ## What it is

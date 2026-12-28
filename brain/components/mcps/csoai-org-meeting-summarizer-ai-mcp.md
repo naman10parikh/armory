@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T03:49:59Z"
+pushed_at: "2026-12-27T06:07:53Z"
 ---
 ## What it is
 MCP server `Meeting Summarizer AI`, catalogued on PulseMCP. Python MCP server for meeting transcript summarization and action items.

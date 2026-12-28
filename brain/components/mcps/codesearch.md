@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/tscodesearch
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-10-28T15:37:33Z"
+forks: 3
+pushed_at: "2026-12-14T22:44:32Z"
 ---
 ## What it is
 Full-text and structural code search for a large monorepo, exposing results as MCP tools so Claude can query the codebase directly without copy-pasting.

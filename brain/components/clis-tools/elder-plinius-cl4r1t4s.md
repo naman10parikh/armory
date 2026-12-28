@@ -8,13 +8,13 @@ source_url: https://github.com/elder-plinius/CL4R1T4S
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 54529
+stars: 54565
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11295
+forks: 11299
 pushed_at: "2026-12-21T23:34:55Z"
 ---
 ## What it is

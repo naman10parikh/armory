@@ -8,11 +8,11 @@ source_url: https://github.com/anuj0456/arxiv-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
+forks: 5
 pushed_at: "2025-08-03T17:07:10Z"
 ---
 ## What it is

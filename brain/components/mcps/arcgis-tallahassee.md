@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T19:53:35Z"
+pushed_at: "2026-11-09T13:32:13Z"
 ---
 ## What it is
 Enables searching and querying open geospatial datasets from Tallahassee-Leon County GIS, including parcels, zoning, and planning data via ArcGIS Feature Services.

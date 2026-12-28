@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-18T00:02:54Z"
+pushed_at: "2026-11-21T01:09:36Z"
 ---
 ## What it is
 Enables querying the Danish Central Business Register (CVR) for company data through an MCP server.

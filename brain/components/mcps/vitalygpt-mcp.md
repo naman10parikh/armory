@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-26T19:08:37Z"
+pushed_at: "2026-11-19T21:20:04Z"
 ---
 ## What it is
 MCP server providing UX insights from Vitaly Friedman as searchable tools for any LLM.

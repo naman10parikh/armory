@@ -8,14 +8,14 @@ source_url: https://github.com/huginn/huginn
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 50250
+stars: 50928
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4338
-pushed_at: "2026-11-01T13:05:21Z"
+forks: 4405
+pushed_at: "2026-12-27T17:52:15Z"
 ---
 ## What it is
 Create agents that monitor and act on your behalf.  Your agents are standing by!

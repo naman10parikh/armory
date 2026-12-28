@@ -8,13 +8,13 @@ source_url: https://github.com/RMANOV/sqlite-memory-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-10-17T13:48:34Z"
+forks: 5
+pushed_at: "2026-12-26T15:14:50Z"
 ---
 ## What it is
 Governed cross-agent memory for coding agents with hybrid retrieval, provenance tracking, and cross-machine sync.

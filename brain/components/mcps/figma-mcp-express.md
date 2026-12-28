@@ -8,13 +8,13 @@ source_url: https://github.com/sunhome243/figma-mcp-express
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-08-11T01:56:21Z"
+forks: 4
+pushed_at: "2026-12-03T05:58:09Z"
 ---
 ## What it is
 Fast, quota-free Figma automation for coding agents, enabling AI agents to read, edit, migrate, audit, screenshot, and prototype inside Figma Desktop files.

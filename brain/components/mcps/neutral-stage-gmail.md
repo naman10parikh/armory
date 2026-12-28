@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-04-08T10:38:17Z"
+pushed_at: "2026-12-26T08:37:20Z"
 ---
 ## What it is
 MCP server `Gmail`, catalogued on PulseMCP. Manages Gmail with 20 tools covering search, compose, send, organize, label management, attachments, and bulk operations up to 1000 emails via OAuth.

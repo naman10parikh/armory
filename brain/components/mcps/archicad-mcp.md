@@ -8,13 +8,13 @@ source_url: https://github.com/Boti-Ormandi/archicad-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T21:01:14Z"
+pushed_at: "2026-12-22T11:49:11Z"
 ---
 ## What it is
 MCP server for Archicad automation, enabling AI assistants to run Python scripts against running Archicad instances via the Tapir JSON API for complex workflows.

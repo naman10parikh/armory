@@ -12,8 +12,8 @@ stars: 63
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
-pushed_at: "2025-09-19T07:42:13Z"
+forks: 19
+pushed_at: "2026-12-09T06:52:04Z"
 ---
 ## What it is
 MCP server `VSCode Internal Commands`, catalogued on PulseMCP. VSCode extension that exposes VSCode's internal commands and functionality, enabling direct control of the editor environment for automated refactoring, code generation workflows, extension management, and editor automation.

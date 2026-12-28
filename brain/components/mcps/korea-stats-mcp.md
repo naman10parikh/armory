@@ -8,13 +8,13 @@ source_url: https://github.com/Dayoooun/korea-stats-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
-pushed_at: "2026-10-01T04:17:12Z"
+forks: 26
+pushed_at: "2026-11-05T06:34:09Z"
 ---
 ## What it is
 Enables natural language querying of Korean statistical data from KOSIS, including population, employment, GDP, housing prices, and more, with support for regional and trend analysis.

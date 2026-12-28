@@ -8,12 +8,12 @@ source_url: https://github.com/microsoft/mcp-dotnet-samples
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 201
+stars: 207
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 61
-pushed_at: "2026-10-29T00:29:08Z"
+forks: 63
+pushed_at: "2026-12-23T03:10:13Z"
 ---
 ## What it is
 MCP server `Awesome Copilot`, catalogued on PulseMCP. Stores Copilot customizations from the Awesome Copilot repository.

@@ -8,13 +8,13 @@ source_url: https://github.com/kintopp/rijksmuseum-mcp-plus
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-11-01T15:26:36Z"
+forks: 4
+pushed_at: "2026-12-24T07:14:19Z"
 ---
 ## What it is
 Lets you explore the Rijksmuseum's artwork collections through natural conversation with an AI assistant.

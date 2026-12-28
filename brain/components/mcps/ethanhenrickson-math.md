@@ -8,12 +8,12 @@ source_url: https://github.com/ethanhenrickson/math-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 191
+stars: 192
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 16
-pushed_at: "2026-05-30T16:32:13Z"
+forks: 17
+pushed_at: "2026-11-11T17:29:18Z"
 ---
 ## What it is
 MCP server `Math`, catalogued on PulseMCP. Provides basic mathematical and statistical functions for accurate numerical computations within AI-assisted applications.

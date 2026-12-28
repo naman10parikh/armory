@@ -8,13 +8,13 @@ source_url: https://github.com/BasilSkyWalk/parecode
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-14T15:28:27Z"
+pushed_at: "2026-12-15T11:10:00Z"
 ---
 ## What it is
 An MCP server giving coding agents context-window-aware code search and safe, atomic multi-file edits — built to cut token usage on large codebases without sacrificing correctness.

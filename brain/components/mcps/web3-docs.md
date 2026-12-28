@@ -8,12 +8,12 @@ source_url: https://github.com/dioptx/web3-docs
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 35
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 0
 pushed_at: "2026-05-01T11:45:59Z"
 ---
 ## What it is

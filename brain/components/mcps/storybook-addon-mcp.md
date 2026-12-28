@@ -8,11 +8,11 @@ source_url: https://github.com/storybookjs/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 271
+stars: 272
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 43
+forks: 39
 pushed_at: "2026-09-07T14:28:17Z"
 ---
 ## What it is

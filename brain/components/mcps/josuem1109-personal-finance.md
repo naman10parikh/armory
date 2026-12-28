@@ -8,11 +8,11 @@ source_url: https://github.com/josuem1109/personal-finance-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 12
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 3
 pushed_at: "2026-04-20T21:11:25Z"
 ---
 ## What it is

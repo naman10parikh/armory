@@ -8,12 +8,12 @@ source_url: https://github.com/cmeans/mcp-clipboard
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-10-19T22:56:37Z"
+pushed_at: "2026-11-25T18:59:03Z"
 ---
 ## What it is
 MCP server `Clipboard`, catalogued on PulseMCP. System clipboard MCP server for reading and writing tables, text, code, JSON, URLs, and images.

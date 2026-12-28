@@ -12,8 +12,8 @@ stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2024-12-13T06:39:14Z"
+forks: 9
+pushed_at: "2026-11-06T23:33:29Z"
 ---
 ## What it is
 MCP server `Datetime Formatter`, catalogued on PulseMCP. Provides flexible, timezone-aware date and time formatting across various locales.

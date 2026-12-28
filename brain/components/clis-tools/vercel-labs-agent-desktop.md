@@ -8,13 +8,13 @@ source_url: https://github.com/vercel-labs/agent-desktop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 29556
+stars: 29656
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2223
+forks: 2231
 pushed_at: "2026-12-23T05:49:53Z"
 ---
 ## What it is

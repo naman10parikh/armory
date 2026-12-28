@@ -8,11 +8,11 @@ source_url: https://github.com/waystation-ai/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 65
+stars: 68
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 20
 pushed_at: "2025-09-10T06:42:53Z"
 ---
 ## What it is

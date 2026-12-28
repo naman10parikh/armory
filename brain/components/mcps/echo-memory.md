@@ -8,13 +8,13 @@ source_url: https://github.com/ayushcodes10/echo-mem
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-10-30T10:23:46Z"
+pushed_at: "2026-12-24T23:53:29Z"
 ---
 ## What it is
 A long-horizon memory architecture for AI agents, providing a scalable, graph-based memory with causal typing and an MCP interface.

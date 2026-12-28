@@ -8,13 +8,13 @@ source_url: https://github.com/dahshanlabs/klypix-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-10-31T13:48:32Z"
+pushed_at: "2026-11-09T13:28:07Z"
 ---
 ## What it is
 Enables AI agents to read, write, search, and manage .klypix canvas files for persistent spatial memory across sessions.

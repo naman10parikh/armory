@@ -8,12 +8,12 @@ source_url: https://github.com/serpapi/serpapi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 183
+stars: 200
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
-pushed_at: "2026-10-31T18:51:51Z"
+forks: 55
+pushed_at: "2026-12-23T18:40:31Z"
 ---
 ## What it is
 MCP server `SerpApi Google Search`, catalogued on PulseMCP. Integrates with the SerpApi Google Search API to enable access to structured search results data for SEO tools, market research, or data aggregation services.

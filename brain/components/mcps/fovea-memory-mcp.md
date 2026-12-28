@@ -8,13 +8,13 @@ source_url: https://github.com/hellofovea/fovea-memory-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-20T23:12:50Z"
+pushed_at: "2026-11-29T21:25:08Z"
 ---
 ## What it is
 Local MCP server that enables AI clients to read and search memories from the Fovea macOS app, with privacy-focused local operation and optional semantic search.

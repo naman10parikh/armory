@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-25T19:45:49Z"
+pushed_at: "2026-12-27T18:59:10Z"
 ---
 ## What it is
 salt: cited by 1 practitioner note in the Sentinel brain.

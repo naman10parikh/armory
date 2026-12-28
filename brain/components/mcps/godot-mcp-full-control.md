@@ -8,13 +8,13 @@ source_url: https://github.com/tugcantopaloglu/godot-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 507
+stars: 575
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 74
-pushed_at: "2026-10-09T18:28:09Z"
+forks: 84
+pushed_at: "2026-12-11T13:48:47Z"
 ---
 ## What it is
 An MCP server providing AI assistants with 149 tools to fully control the Godot game engine, including runtime code execution, scene manipulation, physics, audio, networking, animation, and more.

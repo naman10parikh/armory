@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-05-02T01:55:10Z"
+pushed_at: "2026-12-02T23:42:33Z"
 ---
 ## What it is
 MCP server `Korean Gov Support`, catalogued on PulseMCP. Search and manage South Korean government subsidy applications across Bizinfo, K-Startup, and SMEs24 with 12 tools for discovery, eligibility, and document preparation.

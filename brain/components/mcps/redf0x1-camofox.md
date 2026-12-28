@@ -8,12 +8,12 @@ source_url: https://github.com/redf0x1/camofox-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 121
+stars: 133
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 12
-pushed_at: "2026-10-25T10:56:23Z"
+forks: 14
+pushed_at: "2026-12-11T01:51:56Z"
 ---
 ## What it is
 MCP server `CamoFox`, catalogued on PulseMCP. Anti-detection browser automation with stealth fingerprinting via CamoFox.

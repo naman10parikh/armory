@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T04:38:47Z"
+pushed_at: "2026-11-09T14:16:13Z"
 ---
 ## What it is
 Enables searching podcasts, episodes, curated content, and people, as well as retrieving top podcasts via the Listen Notes API.

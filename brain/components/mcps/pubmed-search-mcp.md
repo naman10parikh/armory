@@ -8,13 +8,13 @@ source_url: https://github.com/u9401066/pubmed-search-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 28
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-10-20T09:55:23Z"
+pushed_at: "2026-12-27T10:30:58Z"
 ---
 ## What it is
 An intelligent research assistant MCP server for AI agents, providing task-oriented literature search and analysis across multiple academic databases.

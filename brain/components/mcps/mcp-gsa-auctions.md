@@ -8,13 +8,13 @@ source_url: https://github.com/pipeworx-io/mcp-gsa-auctions
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T03:56:22Z"
+pushed_at: "2026-11-09T14:05:56Z"
 ---
 ## What it is
 Enables querying US federal government surplus auctions data via the GSA Auctions API.

@@ -8,13 +8,13 @@ source_url: https://github.com/KellerJordan/modded-nanogpt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6127
+stars: 6130
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 962
+forks: 964
 pushed_at: "2026-09-28T21:46:14Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/domdomegg/computer-use-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 391
+stars: 420
 eval_score: 1
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 54
-pushed_at: "2026-10-25T03:08:21Z"
+forks: 58
+pushed_at: "2026-12-24T05:26:01Z"
 ---
 ## What it is
 MCP server that enables Claude to control your computer, similar to Anthropic's computer use but easy to set up locally.

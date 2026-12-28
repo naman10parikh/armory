@@ -8,13 +8,13 @@ source_url: https://github.com/Kellojo/norish-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-14T20:19:39Z"
+pushed_at: "2026-12-12T20:47:22Z"
 ---
 ## What it is
 A Model Context Protocol server that connects AI assistants to the Norish recipe management API for recipe browsing, meal planning, and grocery list management.

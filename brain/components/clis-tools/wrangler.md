@@ -7,14 +7,14 @@ source_url: https://github.com/cloudflare/workers-sdk
 license: Apache-2.0
 cli_compat: []
 maturity: stable
-stars: 4695
+stars: 4855
 eval_score: 1
 mentions: null
 verified_at: 2026-12-25
 related: []
 tags: [deploy-infra]
-forks: 1624
-pushed_at: "2026-11-01T16:08:54Z"
+forks: 1716
+pushed_at: "2026-12-27T08:13:54Z"
 ---
 
 # wrangler

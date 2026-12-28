@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-30T19:39:44Z"
+pushed_at: "2026-11-20T23:18:03Z"
 ---
 ## What it is
 Connects your Toro account to AI assistants via Open Finance Brasil, enabling natural language queries of balances, statements, credit card bills, and investments in read-only mode.

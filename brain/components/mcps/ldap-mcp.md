@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-27T02:04:12Z"
+forks: 1
+pushed_at: "2026-12-27T22:53:42Z"
 ---
 ## What it is
 MCP server for read-only LDAP directory operations, enabling search, entry retrieval, schema browsing, and comparison via natural language.

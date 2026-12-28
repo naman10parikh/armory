@@ -8,12 +8,12 @@ source_url: https://github.com/akutishevsky/lunchmoney-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 112
+stars: 120
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
-pushed_at: "2026-08-03T08:08:33Z"
+forks: 21
+pushed_at: "2026-11-08T09:26:20Z"
 ---
 ## What it is
 MCP server `Lunch Money`, catalogued on PulseMCP. Integrates with Lunch Money personal finance API to retrieve account balances, transaction history, budget information, and spending categories for natural language financial data analysis and budget insights.

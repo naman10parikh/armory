@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-07-28T16:44:17Z"
+pushed_at: "2026-12-12T15:51:36Z"
 ---
 ## What it is
 MCP server `Cordon`, catalogued on PulseMCP. Security proxy that enforces granular policies and audit logging for AI agent tool access.

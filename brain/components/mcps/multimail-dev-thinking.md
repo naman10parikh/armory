@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-07-07T17:39:45Z"
+pushed_at: "2026-12-15T15:38:01Z"
 ---
 ## What it is
 MCP server `Thinking`, catalogued on PulseMCP. Extract and query cognitive patterns, decision heuristics, and mental models from conversations in a typed knowledge graph.

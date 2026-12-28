@@ -8,12 +8,12 @@ source_url: https://github.com/inboxapi/cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-09-22T06:38:33Z"
+pushed_at: "2026-11-17T07:00:38Z"
 ---
 ## What it is
 MCP server `InboxAPI`, catalogued on PulseMCP. Gives AI agents a personal email address to send, receive, search, and reply to emails.

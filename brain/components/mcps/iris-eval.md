@@ -8,12 +8,12 @@ source_url: https://github.com/iris-eval/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-11-01T13:48:37Z"
+forks: 7
+pushed_at: "2026-12-26T13:42:56Z"
 ---
 ## What it is
 MCP server `Iris Eval`, catalogued on PulseMCP. Agent evaluation and observability with trace logging, quality scoring, and cost tracking.

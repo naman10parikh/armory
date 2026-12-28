@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T04:17:02Z"
+pushed_at: "2026-11-09T14:11:27Z"
 ---
 ## What it is
 This server provides access to InterPro protein family, domain, and functional-site classification data from EBI. It allows querying protein annotations through natural language or direct tool calls.

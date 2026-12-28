@@ -8,13 +8,13 @@ source_url: https://github.com/posecode-dev/posecode
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 128
+stars: 143
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-10-26T06:18:57Z"
+forks: 10
+pushed_at: "2026-12-23T20:01:25Z"
 ---
 ## What it is
 MCP server for Posecode

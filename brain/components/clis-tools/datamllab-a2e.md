@@ -8,13 +8,13 @@ source_url: https://github.com/datamllab/A2E
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 44
+stars: 50
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7
+forks: 9
 pushed_at: "2026-10-11T02:14:06Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/vessel-api/vesselapi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-01T00:28:24Z"
+pushed_at: "2026-11-30T22:48:55Z"
 ---
 ## What it is
 MCP server `VesselAPI`, catalogued on PulseMCP. Maritime vessel tracking with port events, emissions data, and navigation information.

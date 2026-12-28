@@ -8,11 +8,11 @@ source_url: https://github.com/suzy-sa/comsol-multiphysics-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 38
+stars: 42
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
+forks: 3
 pushed_at: "2026-05-19T06:23:57Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/agntcy/oasf
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 341
+stars: 350
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
-forks: 48
-pushed_at: "2026-10-22T14:00:15Z"
+forks: 50
+pushed_at: "2026-12-24T12:13:51Z"
 ---
 ## What it is
 Use when agents must describe themselves to other systems in a common schema so they can be catalogued, discovered and verified.

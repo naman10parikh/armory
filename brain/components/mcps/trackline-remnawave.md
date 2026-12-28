@@ -8,11 +8,11 @@ source_url: https://github.com/trackline/mcp-remnawave
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 98
+stars: 97
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
+forks: 25
 pushed_at: "2026-10-20T19:07:35Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2025-10-23T09:38:53Z"
+pushed_at: "2026-12-16T14:56:51Z"
 ---
 ## What it is
 MCP server `React Native Upgrader`, catalogued on PulseMCP. Automates React Native project upgrades by analyzing codebases, checking for outdated dependencies, and streamlining the complex process of keeping applications current with the latest React Native versions and dependency updates.

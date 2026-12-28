@@ -8,13 +8,13 @@ source_url: https://github.com/malkreide/hn-tech-signal-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T04:54:24Z"
+pushed_at: "2026-12-07T11:50:23Z"
 ---
 ## What it is
 Aggregates tech and AI signals from HackerNews, arXiv, Lobste.rs, and GitHub into a structured briefing. No authentication required.

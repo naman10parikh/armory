@@ -8,11 +8,11 @@ source_url: https://github.com/executeautomation/mcp-playwright
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5676
+stars: 5687
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 541
+forks: 545
 pushed_at: "2025-12-13T04:28:38Z"
 ---
 ## What it is

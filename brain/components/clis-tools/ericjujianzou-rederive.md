@@ -8,13 +8,13 @@ source_url: https://github.com/EricJujianZou/rederive
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2742
+stars: 2770
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 152
+forks: 154
 pushed_at: "2026-11-19T16:36:37Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T04:16:31Z"
+pushed_at: "2026-12-27T06:13:40Z"
 ---
 ## What it is
 Enables text-to-speech, voice cloning, audio generation, and transcription using Kokoro TTS and Whisper STT.

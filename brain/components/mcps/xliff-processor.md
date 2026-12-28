@@ -8,13 +8,13 @@ source_url: https://github.com/langlink-localization/xliff-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-08-25T05:39:03Z"
+pushed_at: "2026-12-26T10:03:03Z"
 ---
 ## What it is
 An MCP server for processing XLIFF and TMX translation files, enabling parsing, validation, and manipulation of translation units in localization workflows.

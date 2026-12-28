@@ -8,12 +8,12 @@ source_url: https://github.com/upascal/zotero-assistant-mcp-remote
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 4
 pushed_at: "2026-02-16T16:24:39Z"
 ---
 ## What it is

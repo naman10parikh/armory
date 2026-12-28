@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-09-23T10:14:21Z"
+pushed_at: "2026-12-27T01:19:00Z"
 ---
 ## What it is
 Enables fuzzy search, creation, and management of Apple Reminders via CLI or MCP tools.

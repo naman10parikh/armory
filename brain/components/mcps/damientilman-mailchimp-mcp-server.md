@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, marketing]
-stars: 24
+stars: 26
 forks: 10
-pushed_at: "2026-08-04T11:27:42Z"
+pushed_at: "2026-11-18T08:49:48Z"
 ---
 ## What it is
 Mailchimp Marketing API integration with 53 tools for managing campaigns, audiences, reports, automations, landing pages, e-commerce data, and batch operations.

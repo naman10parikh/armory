@@ -8,12 +8,12 @@ source_url: https://github.com/bytebase/dbhub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3763
+stars: 4208
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 329
-pushed_at: "2026-10-26T09:22:30Z"
+forks: 414
+pushed_at: "2026-12-27T17:05:21Z"
 ---
 ## What it is
 MCP server `DBHub (Universal Database Gateway)`, catalogued on PulseMCP. Provides a universal database gateway for connecting to PostgreSQL, MySQL, SQLite, and DuckDB, enabling table browsing, schema inspection, and read-only SQL queries with built-in safety checks

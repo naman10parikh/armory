@@ -8,13 +8,13 @@ source_url: https://github.com/trueoriginlabs/vibatchium
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-31T02:31:11Z"
+pushed_at: "2026-12-27T02:41:33Z"
 ---
 ## What it is
 MCP server for agent-piloted browser automation that clears Cloudflare, providing multi-session parallel Chromes, persistent profiles, stealth features, credential vault, and vision-first clicking.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-02-23T10:40:34Z"
+pushed_at: "2026-12-24T16:21:53Z"
 ---
 ## What it is
 MCP server `Car2DB`, catalogued on PulseMCP. Access to Car2DB automotive database for vehicle specs, make/model/trim catalogs, and equipment data.

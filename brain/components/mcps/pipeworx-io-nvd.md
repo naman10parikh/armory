@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-29T05:15:08Z"
+pushed_at: "2026-11-09T14:25:48Z"
 ---
 ## What it is
 MCP server `NVD`, catalogued on PulseMCP. Query the National Vulnerability Database for CVE security vulnerability data.

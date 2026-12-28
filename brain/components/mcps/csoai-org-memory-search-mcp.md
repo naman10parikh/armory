@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-08T03:50:23Z"
+pushed_at: "2026-12-27T06:08:09Z"
 ---
 ## What it is
 MCP server `Memory Search`, catalogued on PulseMCP. Python MCP server for persistent memory storage and semantic search.

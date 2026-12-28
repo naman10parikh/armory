@@ -8,12 +8,12 @@ source_url: https://github.com/imdinu/apple-mail-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 74
+stars: 81
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
-pushed_at: "2026-10-08T15:41:41Z"
+forks: 36
+pushed_at: "2026-12-01T22:32:39Z"
 ---
 ## What it is
 MCP server `Apple Mail`, catalogued on PulseMCP. Fast Apple Mail integration with batch JXA and FTS5 search index.

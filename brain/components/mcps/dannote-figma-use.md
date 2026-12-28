@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 614
-forks: 45
-pushed_at: "2026-07-03T14:00:27Z"
+stars: 621
+forks: 48
+pushed_at: "2026-11-21T13:45:09Z"
 ---
 ## What it is
 Full Figma control: create shapes, text, components, set styles, auto-layout, variables, export. 80+ tools.

@@ -8,13 +8,13 @@ source_url: https://github.com/Hebbrix/hebbrix-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-28T22:25:14Z"
+pushed_at: "2026-12-23T22:23:42Z"
 ---
 ## What it is
 Provides long-term memory and a temporal knowledge graph for AI agents, enabling persistent memory and reasoning across sessions.

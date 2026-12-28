@@ -8,13 +8,13 @@ source_url: https://github.com/Lipdog/fossick-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-04-13T22:34:36Z"
+pushed_at: "2026-12-02T16:29:42Z"
 ---
 ## What it is
 Enables AI agents to prospect across GitHub, PyPI, and npm, searching repositories, packages, and code patterns with read-only tools.

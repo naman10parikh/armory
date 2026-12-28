@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-07-12T14:32:27Z"
+pushed_at: "2026-11-27T18:22:38Z"
 ---
 ## What it is
 Enables AI assistants to generate realistic, relationship-preserving test data from Seedbase projects into databases.

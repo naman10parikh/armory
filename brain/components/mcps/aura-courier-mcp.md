@@ -8,13 +8,13 @@ source_url: https://github.com/auraajenticai/aura-courier-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-22T02:46:18Z"
+forks: 2
+pushed_at: "2026-12-27T13:46:02Z"
 ---
 ## What it is
 A unified MCP connector for Bangladeshi couriers, enabling parcel booking and tracking across multiple services through a single interface.

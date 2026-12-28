@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-25T16:36:20Z"
+pushed_at: "2026-12-12T17:43:19Z"
 ---
 ## What it is
 Minimal MCP server exposing a single tool, run_date, to execute the local date command via a Streamable HTTP endpoint.

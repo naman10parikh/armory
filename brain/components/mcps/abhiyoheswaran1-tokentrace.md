@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-06-26T21:53:17Z"
+pushed_at: "2026-12-26T23:16:02Z"
 ---
 ## What it is
 MCP server `TokenTrace`, catalogued on PulseMCP. Tracks AI CLI token usage and costs across Claude Code and other AI assistants.

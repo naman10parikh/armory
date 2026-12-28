@@ -8,14 +8,14 @@ source_url: https://github.com/CadQuery/cadquery
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6034
+stars: 6482
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 563
-pushed_at: "2026-10-24T15:18:33Z"
+forks: 624
+pushed_at: "2026-12-21T19:20:36Z"
 ---
 ## What it is
 A python parametric CAD scripting framework based on OCCT

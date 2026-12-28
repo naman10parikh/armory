@@ -8,13 +8,13 @@ source_url: https://github.com/Sam-AEC/aec-model-bridge
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 113
+stars: 158
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 27
-pushed_at: "2026-11-01T01:19:32Z"
+forks: 31
+pushed_at: "2026-12-23T18:37:56Z"
 ---
 ## What it is
 Open, secure runtime that puts Revit, Rhino, Navisworks, and Power BI behind one MCP call center, enabling an AI agent to orchestrate them directly instead of manually dumping data between disconnected apps.

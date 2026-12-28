@@ -8,12 +8,12 @@ source_url: https://github.com/clementringot/sap-released-objects-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 28
+stars: 35
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-26T16:46:24Z"
+forks: 5
+pushed_at: "2026-12-21T16:45:10Z"
 ---
 ## What it is
 MCP server `SAP Cloudification Repository`, catalogued on PulseMCP. Searches SAP released objects, APIs, and migration successors with Clean Core Level filtering for ABAP Cloud migration planning.

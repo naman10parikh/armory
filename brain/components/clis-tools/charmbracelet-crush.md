@@ -8,14 +8,14 @@ source_url: https://github.com/charmbracelet/crush
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28907
+stars: 29881
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2343
-pushed_at: "2026-11-01T16:08:36Z"
+forks: 2447
+pushed_at: "2026-12-28T02:59:56Z"
 ---
 ## What it is
 Glamourous agentic coding for all 💘

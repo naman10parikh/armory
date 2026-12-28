@@ -8,13 +8,13 @@ source_url: https://github.com/cody-aigov/ai-governance-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-12T17:38:11Z"
+pushed_at: "2026-12-19T20:41:28Z"
 ---
 ## What it is
 AI governance controls as MCP tools for safety screening, risk classification, and red teaming.

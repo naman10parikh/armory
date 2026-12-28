@@ -8,14 +8,14 @@ source_url: https://github.com/mvanhorn/cli-printing-press
 license: MIT
 cli_compat: []
 maturity: stable
-stars: 4900
+stars: 5153
 eval_score: 1
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [connectors]
-forks: 533
-pushed_at: "2026-11-01T15:26:17Z"
+forks: 558
+pushed_at: "2026-12-28T03:22:23Z"
 ---
 
 # printing-press

@@ -8,12 +8,12 @@ source_url: https://github.com/mjyoo2/overleafmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 337
+stars: 388
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
-pushed_at: "2026-05-03T17:22:01Z"
+forks: 49
+pushed_at: "2026-12-01T05:42:41Z"
 ---
 ## What it is
 MCP server `Overleaf`, catalogued on PulseMCP. Integrates with Overleaf LaTeX projects through Git access to read, analyze, and navigate academic papers and documents with file listing, content retrieval, document structure parsing, and multi-project support for academic writing workflows and research paper analysis.

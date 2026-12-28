@@ -8,13 +8,13 @@ source_url: https://github.com/helderpgoncalves/apple-stocks-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T10:52:10Z"
+pushed_at: "2026-12-24T20:24:08Z"
 ---
 ## What it is
 An MCP server that lets an AI assistant read your pre-installed macOS Apple Stocks app — its watchlist and its cached quotes — and open symbols in the app to add them.

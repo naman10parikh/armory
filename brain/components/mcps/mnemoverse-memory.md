@@ -8,12 +8,12 @@ source_url: https://github.com/mnemoverse/mcp-memory-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 27
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-30T06:32:07Z"
+pushed_at: "2026-12-26T14:47:06Z"
 ---
 ## What it is
 MCP server `Mnemoverse Memory`, catalogued on PulseMCP. Persistent memory storage that syncs context across coding assistants and AI tools using a unified API key.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-08T08:31:09Z"
+pushed_at: "2026-12-17T01:39:44Z"
 ---
 ## What it is
 Normalizes messy product catalog attributes and maps products to taxonomies like Google and Shopify, with retrieval-grounded category classification.

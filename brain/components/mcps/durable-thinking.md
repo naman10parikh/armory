@@ -8,13 +8,13 @@ source_url: https://github.com/linxule/durable-thinking
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-20T23:26:49Z"
+forks: 1
+pushed_at: "2026-12-26T17:44:28Z"
 ---
 ## What it is
 Persistent sequential thinking for MCP clients, stored durably on Cloudflare Workers with support for branching, revision, and history retrieval.

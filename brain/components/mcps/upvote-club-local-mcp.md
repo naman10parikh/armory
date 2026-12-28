@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-12T15:04:33Z"
+pushed_at: "2026-11-11T03:56:54Z"
 ---
 ## What it is
 Provides access to Upvote.club public API via stdio, enabling task creation, status checking, platform listing, and API reference queries.

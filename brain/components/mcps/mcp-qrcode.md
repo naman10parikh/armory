@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T05:54:11Z"
+pushed_at: "2026-11-09T14:35:36Z"
 ---
 ## What it is
 Enables decoding QR code images to extract embedded text or URLs via api.qrserver.com.

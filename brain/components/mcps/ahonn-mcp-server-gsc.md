@@ -8,12 +8,12 @@ source_url: https://github.com/ahonn/mcp-server-gsc
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 282
+stars: 298
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 56
-pushed_at: "2026-09-04T05:41:21Z"
+forks: 58
+pushed_at: "2026-11-24T03:43:02Z"
 ---
 ## What it is
 MCP server `Google Search Console`, catalogued on PulseMCP. Analyze SEO metrics and search performance data.

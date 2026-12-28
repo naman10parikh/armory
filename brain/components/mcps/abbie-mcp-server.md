@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-18T10:18:22Z"
+pushed_at: "2026-12-27T14:18:04Z"
 ---
 ## What it is
 Provides tools for governed project work, including project setup, workspace management, and task execution, with credential-safe MCP wiring.

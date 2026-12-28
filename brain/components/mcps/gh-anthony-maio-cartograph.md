@@ -8,12 +8,12 @@ source_url: https://github.com/anthony-maio/cartograph
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-29T19:52:26Z"
+pushed_at: "2026-12-23T04:46:08Z"
 ---
 ## What it is
 MCP server `Cartograph`, catalogued on PulseMCP. Repository analysis tool that ranks files, maps dependencies, and generates task-specific context.

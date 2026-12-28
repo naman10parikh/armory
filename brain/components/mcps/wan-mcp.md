@@ -8,13 +8,13 @@ source_url: https://github.com/runapi-ai/wan-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-22T08:08:40Z"
+forks: 1
+pushed_at: "2026-12-17T04:41:00Z"
 ---
 ## What it is
 MCP server for the Wan model line enabling AI-driven animation, video editing, and image/video generation tasks via RunAPI with status polling and pricing.

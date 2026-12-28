@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T16:03:08Z"
+pushed_at: "2026-12-23T04:08:23Z"
 ---
 ## What it is
 MCP server providing component catalog tools (search_components, get_component_detail) for coding agents to discover and reuse UI components.

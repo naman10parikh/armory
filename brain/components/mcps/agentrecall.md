@@ -8,13 +8,13 @@ source_url: https://github.com/Goldentrii/AgentRecall-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 372
+stars: 380
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 58
-pushed_at: "2026-11-01T09:59:40Z"
+forks: 60
+pushed_at: "2026-12-19T09:50:51Z"
 ---
 ## What it is
 MCP server for persistent, compounding memory that automatically captures corrections and insights across AI sessions, enabling agents to learn and improve over time.

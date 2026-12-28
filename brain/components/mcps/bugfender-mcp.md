@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-31T16:11:39Z"
+pushed_at: "2026-12-27T17:00:39Z"
 ---
 ## What it is
 Bugfender MCP server for read access to logs, devices, crashes, and issues, with automatic token refresh.

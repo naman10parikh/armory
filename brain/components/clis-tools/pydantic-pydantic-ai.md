@@ -8,14 +8,14 @@ source_url: https://github.com/pydantic/pydantic-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20979
+stars: 21977
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3079
-pushed_at: "2026-11-01T16:10:06Z"
+forks: 3622
+pushed_at: "2026-12-28T03:41:42Z"
 ---
 ## What it is
 How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.

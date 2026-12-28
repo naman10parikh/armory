@@ -8,13 +8,13 @@ source_url: https://github.com/potatohoney-p/weasley-deepmind
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T10:58:48Z"
+pushed_at: "2026-12-22T04:04:26Z"
 ---
 ## What it is
 MCP server that gives AI agents persistent long-term memory, storing and recalling facts, decisions, errors, procedures, and episodes across sessions.

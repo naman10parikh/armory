@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
-stars: 150
+stars: 154
 forks: 22
-pushed_at: "2026-10-29T09:13:17Z"
+pushed_at: "2026-12-07T01:23:28Z"
 ---
 ## What it is
 "primitive" RAG-like web search model context protocol (MCP) server that runs locally. No APIs needed.

@@ -8,13 +8,13 @@ source_url: https://github.com/Happy-Technologies-LLC/happy-platform-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 55
+stars: 57
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 35
-pushed_at: "2026-11-01T15:42:22Z"
+forks: 34
+pushed_at: "2026-12-25T21:54:49Z"
 ---
 ## What it is
 A metadata-driven MCP server that auto-generates 480+ tools across 160+ ServiceNow tables, with multi-instance support, natural language search, and local script development.

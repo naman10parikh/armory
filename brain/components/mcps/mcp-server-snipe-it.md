@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T14:36:33Z"
+pushed_at: "2026-12-23T12:05:45Z"
 ---
 ## What it is
 MCP server for the Snipe-IT asset management REST API, enabling read and write operations on assets, licenses, accessories, and more.

@@ -8,11 +8,11 @@ source_url: https://github.com/relaxcloud-cn/mcp-port-scanner
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 2
 pushed_at: "2025-07-25T05:35:49Z"
 ---
 ## What it is

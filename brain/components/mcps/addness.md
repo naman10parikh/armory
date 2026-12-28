@@ -8,10 +8,12 @@ source_url: https://github.com/addnesstech/addness-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
+forks: 0
+pushed_at: "2026-12-27T18:25:47Z"
 ---
 ## What it is
 MCP server `Addness`, catalogued on PulseMCP. Official MCP server for managing goals, assignments, notifications, and activity tracking in the Addness platform.

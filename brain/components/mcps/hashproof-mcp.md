@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-28T20:56:37Z"
+pushed_at: "2026-12-04T18:48:06Z"
 ---
 ## What it is
 Issue verifiable credentials (diplomas, certificates, badges) for $0.10 USDC via x402 or an API key — registered on-chain on Celo, pinned to IPFS, verifiable via QR. Includes a free inline template preview to iterate layouts.

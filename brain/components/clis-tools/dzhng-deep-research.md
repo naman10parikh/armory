@@ -8,14 +8,14 @@ source_url: https://github.com/dzhng/deep-research
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19868
+stars: 20014
 eval_score: null
 mentions: 7
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2009
-pushed_at: "2026-04-11T23:58:25Z"
+forks: 2012
+pushed_at: "2026-12-24T17:02:37Z"
 ---
 ## What it is
 An AI-powered research assistant that performs iterative, deep research on any topic by combining search engines, web scraping, and large language models.  The goal of this repo is to provide the simplest implementation of a deep research agent - e.g. an agent that can refine its research direction overtime and deep dive into a topic.

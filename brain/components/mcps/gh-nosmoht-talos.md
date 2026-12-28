@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-08-24T08:20:49Z"
+pushed_at: "2026-11-19T20:23:08Z"
 ---
 ## What it is
 MCP server `Talos`, catalogued on PulseMCP. Manages Talos Linux clusters via native gRPC API with read-only and mutating tools plus RBAC support.

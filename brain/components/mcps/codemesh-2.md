@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2025-11-03T03:18:47Z"
+pushed_at: "2026-11-30T23:57:00Z"
 ---
 ## What it is
 CodeMesh enables AI agents to orchestrate any MCP server by writing TypeScript code, with self-improving capabilities through auto-augmentation of tool documentation.

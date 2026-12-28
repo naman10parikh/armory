@@ -8,13 +8,13 @@ source_url: https://github.com/SabilMurti/Amneshia
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-11T11:24:09Z"
+pushed_at: "2026-11-17T05:06:48Z"
 ---
 ## What it is
 Unified, zero-external-database multi-agent long-term memory hub with SQLite FTS5 BM25 search, knowledge graph, sleep cycle consolidation, and a web dashboard.

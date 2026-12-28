@@ -8,14 +8,14 @@ source_url: https://github.com/superdesigndev/treg
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11290
+stars: 11340
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1351
-pushed_at: "2026-12-25T07:33:35Z"
+forks: 1363
+pushed_at: "2026-12-28T02:53:28Z"
 ---
 ## What it is
 One token for a priced data tool catalogue, plus REA Growth, a competitor teardown skill.

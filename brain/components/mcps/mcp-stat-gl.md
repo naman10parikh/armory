@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-29T06:29:39Z"
+pushed_at: "2026-11-09T14:44:13Z"
 ---
 ## What it is
 Enables fetching and querying statistical data from Statistics Greenland (Grønlands Statistik) PxWeb, including navigating subject trees and retrieving table metadata and data.

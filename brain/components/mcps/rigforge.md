@@ -8,13 +8,13 @@ source_url: https://github.com/mrodgersjs-web/rigforge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-30T00:13:17Z"
+pushed_at: "2026-11-30T00:14:43Z"
 ---
 ## What it is
 MCP server enabling AI coding agents to seal work into cryptographically signed ProofPackets and verify them, catching forged completion claims and enforcing spec-bound acceptance criteria.

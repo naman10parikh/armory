@@ -8,12 +8,12 @@ source_url: https://github.com/loomle/loomle
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-10-12T09:42:19Z"
 ---
 ## What it is

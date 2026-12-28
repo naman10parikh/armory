@@ -8,13 +8,13 @@ source_url: https://github.com/nohosa001-pixel/x402-cleanweb-agent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T02:05:17Z"
+pushed_at: "2026-12-20T04:04:13Z"
 ---
 ## What it is
 Zero-human Web3 micropayment MCP agent for LLM-ready clean web scraping, YouTube transcripts, PDF paper extraction, and plain text on Polygon Mainnet.

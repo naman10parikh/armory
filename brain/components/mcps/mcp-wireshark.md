@@ -8,13 +8,13 @@ source_url: https://github.com/khuynh22/mcp-wireshark
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 65
+stars: 74
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-07-23T06:31:08Z"
+pushed_at: "2026-12-11T03:17:41Z"
 ---
 ## What it is
 Enables AI assistants to analyze, filter, and capture network traffic using Wireshark/tshark, allowing natural language interaction with packet captures.

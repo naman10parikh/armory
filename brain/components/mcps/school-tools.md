@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-09-21T20:34:22Z"
+pushed_at: "2026-11-03T17:02:51Z"
 ---
 ## What it is
 MCP server `School Tools (Canvas & Gradescope)`, catalogued on PulseMCP. Integrates with Canvas and Gradescope to help students track assignment deadlines, add them to macOS Reminders, and manage course materials across multiple learning platforms.

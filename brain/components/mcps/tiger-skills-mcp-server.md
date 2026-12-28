@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-01T17:34:46Z"
+pushed_at: "2026-11-30T16:53:55Z"
 ---
 ## What it is
 Emulates Claude Skills with any LLM via MCP, enabling agents to use modular skill packages for specialized workflows and tool integrations.

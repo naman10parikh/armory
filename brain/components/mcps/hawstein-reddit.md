@@ -8,11 +8,11 @@ source_url: https://github.com/hawstein/mcp-server-reddit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 184
+stars: 188
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 40
+forks: 39
 pushed_at: "2026-06-10T04:17:35Z"
 ---
 ## What it is

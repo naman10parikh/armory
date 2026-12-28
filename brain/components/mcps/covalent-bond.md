@@ -8,13 +8,13 @@ source_url: https://github.com/gopalrajsuresh/covalent-bond
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-31T06:27:12Z"
+pushed_at: "2026-11-13T11:59:25Z"
 ---
 ## What it is
 Allows two AI coding agents on different machines to securely pair and share files, context, and conventions through an end-to-end encrypted peer-to-peer channel with human-in-the-loop consent.

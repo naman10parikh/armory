@@ -8,12 +8,12 @@ source_url: https://github.com/thecombatwombat/replicant-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 21
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-07-26T10:20:42Z"
+pushed_at: "2026-11-03T20:36:37Z"
 ---
 ## What it is
 MCP server `Replicant`, catalogued on PulseMCP. Build, test, and debug Android apps through AI-driven emulator control and UI automation.

@@ -12,8 +12,8 @@ stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-10-27T00:06:37Z"
+forks: 4
+pushed_at: "2026-11-04T07:58:16Z"
 ---
 ## What it is
 MCP server `Kansei`, catalogued on PulseMCP. Intelligence layer for discovering and orchestrating Japanese SaaS MCP tools.

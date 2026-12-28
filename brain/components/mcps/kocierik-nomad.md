@@ -8,12 +8,12 @@ source_url: https://github.com/kocierik/mcp-nomad
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 59
+stars: 61
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 17
-pushed_at: "2026-11-01T10:36:46Z"
+forks: 18
+pushed_at: "2026-12-27T22:03:34Z"
 ---
 ## What it is
 MCP server `Nomad`, catalogued on PulseMCP. Provides a bridge to HashiCorp Nomad's cluster management capabilities, enabling job management, deployment tracking, namespace administration, node operations, and ACL management for infrastructure operations.
