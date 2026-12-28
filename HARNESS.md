@@ -26,7 +26,7 @@ There is exactly **one** Armory MCP server (`armory-mcp/`). It is **not** one of
 
 ## The one rule that prevents confusion
 
-- `armory-mcp/` (our **one** server) ≠ `brain/components/mcps/` (the **~21,000** we catalog).
-- `armory-skill/` (our **one** skill) ≠ `skills/` (the **~1,100** we catalog at repo root).
+- `armory-mcp/` (our **one** server) ≠ `brain/components/mcps/` (the **tens of thousands** we catalog).
+- `armory-skill/` and `skills/armory-*` (our **four** skills) ≠ the rest of `skills/` (what we catalog at repo root).
 
 Our gear is prefixed `armory-*`. Everything under `skills/ subagents/ workflows/ hooks/ claudemd-rules/`, `brain/`, and the harness-native dot-folders is *catalog data Armory aggregates from many sources* — no single source is special.
