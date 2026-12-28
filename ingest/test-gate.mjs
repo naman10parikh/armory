@@ -57,10 +57,11 @@ export function gradeComponent(raw) {
 // Every /stack pick and runner-up must be listed on its own shelf (the rows filed under its `aggregates`
 // that do the shelf's job, lib/rank.mjs SHELF_FIT), and one that sits below the shelf's top row must say
 // why in `reason` (CP138). "Below" is what the site prints as a rank above 1: a lower exact score than the
-// top ranked row, or no score at all. A pick at the top has no `reason`: the pages and /api/stack show one
-// only below the top, so a reason kept there goes stale unseen (CP138 PR E). Pure: pass stack.json and the
-// rows computeRows made. One line per gap.
-export function stackPickGaps(stack, rows) {
+// top ranked row, or no score at all. A pick at the top needs no `reason`: the pages and /api/stack show one
+// only below the top, so a reason kept there goes stale unseen (CP138 PR E). That goes to `stale` as a
+// warning, not a gap: scores move every night, and on 27 December 2026 one such reason, which no page shows,
+// stopped the whole nightly intake (CP166). Pure: pass stack.json and the rows computeRows made. One line per gap.
+export function stackPickGaps(stack, rows, stale = []) {
   const ordered = orderByScore(rows);
   const gaps = [];
   for (const c of stack.components ?? []) {
@@ -76,7 +77,7 @@ export function stackPickGaps(stack, rows) {
       const below = row.scores.universal == null || (top != null && row.scores.exact < top.scores.exact);
       const reason = String(p.reason ?? "").trim();
       if (below && !reason) gaps.push(`${c.slug}: ${p.armoryName} sits below ${top?.name ?? "the top row"} and has no reason`);
-      if (!below && reason) gaps.push(`${c.slug}: ${p.armoryName} is the top row and still has a reason, which no page shows`);
+      if (!below && reason) stale.push(`${c.slug}: ${p.armoryName} is the top row and still has a reason, which no page shows`);
     }
   }
   return gaps;
@@ -85,7 +86,8 @@ export function stackPickGaps(stack, rows) {
 function stackPickGapsOnDisk() {
   const stack = JSON.parse(readFileSync(join(ROOT, "web/src/data/stack.json"), "utf8"));
   const catalog = JSON.parse(readFileSync(join(ROOT, "catalog.json"), "utf8"));
-  return { picks: stack.components.reduce((n, c) => n + c.picks.length, 0), gaps: stackPickGaps(stack, computeRows(catalog.components)) };
+  const stale = [];
+  return { picks: stack.components.reduce((n, c) => n + c.picks.length, 0), gaps: stackPickGaps(stack, computeRows(catalog.components), stale), stale };
 }
 
 function main(argv) {
@@ -106,11 +108,12 @@ function main(argv) {
   // The /stack check needs the whole catalog, so a run over one folder of candidates skips it.
   const stack = argv[2] ? null : stackPickGapsOnDisk();
   if (stack) {
-    console.log(`test-gate: ${stack.picks} /stack picks · ${stack.gaps.length} off their shelf, below its top row without a reason, or at the top with one`);
+    console.log(`test-gate: ${stack.picks} /stack picks · ${stack.gaps.length} off their shelf or below its top row without a reason`);
     for (const g of stack.gaps) console.log("  - " + g);
+    for (const s of stack.stale) console.log(`::warning:: ${s}. Drop it from web/src/data/stack.json when you next edit the picks.`);
   }
   if (l1f > 0) { console.error(`::error:: ${l1f} functional failures — block (no broken schema enters).`); process.exit(1); }
-  if (stack?.gaps.length) { console.error(`::error:: ${stack.gaps.length} /stack pick gaps: give each pick below the top a reason in web/src/data/stack.json, drop the reason of a pick at the top, or put it back on its shelf.`); process.exit(1); }
+  if (stack?.gaps.length) { console.error(`::error:: ${stack.gaps.length} /stack pick gaps: give each pick below the top a reason in web/src/data/stack.json, or put it back on its shelf.`); process.exit(1); }
   if (l2rate > 0.02) { console.error(`::error:: behavioral fail ${(l2rate * 100).toFixed(2)}% > 2% — components drifting/stale.`); process.exit(2); }
   console.log("test-gate: PASS");
 }
