@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, memory]
 forks: 30
 pushed_at: "2026-06-09T15:10:04Z"
+renamed_to: quarqlabs/argus
 ---
 ## What it is
 A recursive evidence-gated cognitive runtime for memory-native AI agents, combining hybrid retrieval, temporal reasoning, async learning, and plug-and-play tools.

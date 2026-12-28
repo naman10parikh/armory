@@ -8,13 +8,13 @@ source_url: https://github.com/nyllon-software/SignuDoc
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4400
+stars: 4431
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1000
+forks: 1005
 pushed_at: "2026-12-23T03:57:26Z"
 ---
 ## What it is

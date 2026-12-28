@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
 forks: 13
-pushed_at: "2026-12-25T15:43:16Z"
+pushed_at: "2026-12-27T17:57:47Z"
 ---
 ## What it is
 AgentOps Accelerator is an open source framework and CLI for adding continuous evaluation and observability to enterprise AI agents. It standardizes evaluation patterns, automates assessments in CI/CD workflows, and generates structured signals that help teams monitor, control, and safely operate agentic systems at scale.

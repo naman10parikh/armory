@@ -8,14 +8,14 @@ source_url: https://github.com/mem9-ai/drive9
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 132
+stars: 134
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 17
-pushed_at: "2026-12-25T16:05:35Z"
+pushed_at: "2026-12-28T14:23:17Z"
 ---
 ## What it is
 Persistent cloud filesystem and workspace runtime for AI agents: multi-mount FUSE, LayerFS isolated branching, scoped handoff tokens, remote exec, and stdio MCP

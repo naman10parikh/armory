@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T04:12:10Z"
+pushed_at: "2026-12-23T01:55:07Z"
 ---
 ## What it is
 Provides tools to emit EU AI Act Article 50 compliance icons and metadata for AI-generated content.

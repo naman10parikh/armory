@@ -8,13 +8,13 @@ source_url: https://github.com/pvliesdonk/markdown-vault-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 46
+stars: 48
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 17
-pushed_at: "2026-12-22T11:32:53Z"
+forks: 20
+pushed_at: "2026-12-28T17:29:53Z"
 ---
 ## What it is
 A generic Markdown vault MCP server with FTS5 full-text search, semantic vector search, frontmatter-aware indexing, incremental reindexing, and non-markdown attachment support that exposes search, read, write, and edit tools.

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, communication]
 stars: 21
 forks: 6
-pushed_at: "2026-06-16T17:12:15Z"
+pushed_at: "2026-12-24T07:49:29Z"
 ---
 ## What it is
 Remote HTTP MCP server that reads Outlook email attachments via Microsoft Graph. Parses PDF, Word (with embedded image extraction for multimodal analysis), Excel, and text files in-memory and returns structured content directly to Claude.

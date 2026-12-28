@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 23
 pushed_at: "2026-12-22T10:02:06Z"
+renamed_to: yusong652/itasca-mcp
 ---
 ## What it is
 MCP server `ITASCA PFC`, catalogued on PulseMCP. Browse documentation, run simulations, and capture plots in ITASCA PFC discrete element software.

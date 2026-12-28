@@ -8,12 +8,12 @@ source_url: https://github.com/cisco-open/network-sketcher
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 434
+stars: 436
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 23
-pushed_at: "2026-12-16T12:09:47Z"
+forks: 24
+pushed_at: "2026-12-25T00:59:59Z"
 ---
 ## What it is
 MCP server `Network Sketcher`, catalogued on PulseMCP. AI-native MCP server for designing and managing Cisco network diagrams — L1/L2/L3, PPT and SVG output.

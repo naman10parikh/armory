@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-12-14T10:05:10Z"
+pushed_at: "2026-12-23T06:04:55Z"
 ---
 ## What it is
 Enables AI to generate fully authored Elgato Stream Deck profiles with buttons, icons, colors, dials, and shell scripts from natural language prompts.

@@ -8,7 +8,7 @@ source_url: https://github.com/deepseek-ai/open-infra-index
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8149
+stars: 8148
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

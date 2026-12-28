@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, clis-tools]
 forks: 464
 pushed_at: "2026-12-23T19:18:29Z"
+renamed_to: CopilotKit/OpenIntelligentUI
 ---
 ## What it is
 Open-Source Generative UI Framework

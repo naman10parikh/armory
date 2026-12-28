@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, mcps]
 forks: 1972
 pushed_at: "2026-12-28T08:08:10Z"
+renamed_to: modelcontextprotocol/modelcontextprotocol
 ---
 ## What it is
 Specification and documentation for the Model Context Protocol

@@ -8,13 +8,13 @@ source_url: https://github.com/chisomobanzi/Serpentine3D
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 204
+stars: 210
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 31
-pushed_at: "2026-12-19T12:38:25Z"
+forks: 32
+pushed_at: "2026-12-28T16:12:09Z"
 ---
 ## What it is
 Enables AI to view the Serpentine3D viewport, create NURBS geometry, and execute commands, integrating AI directly into the modelling workflow.

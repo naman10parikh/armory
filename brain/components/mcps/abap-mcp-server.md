@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 17
-pushed_at: "2026-12-17T20:25:48Z"
+pushed_at: "2026-12-23T12:18:19Z"
 ---
 ## What it is
 Provides ABAP developers with unified search, document retrieval, feature matrix lookup, SAP Community search, and local ABAP linting capabilities via MCP.

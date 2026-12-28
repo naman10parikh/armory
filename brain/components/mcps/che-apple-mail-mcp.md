@@ -8,13 +8,13 @@ source_url: https://github.com/PsychQuant/che-apple-mail-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-22T07:18:22Z"
+pushed_at: "2026-12-28T06:58:20Z"
 ---
 ## What it is
 Enables natural-language control of Apple Mail with 53 tools, including millisecond SQLite-powered search across large mailboxes, mailbox and message management, composing and batch operations.

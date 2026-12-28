@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-22T14:29:54Z"
+pushed_at: "2026-12-28T04:26:31Z"
 ---
 ## What it is
 MCP server `Memory`, catalogued on PulseMCP. SQLite-backed persistent memory server with FTS5 full-text search, entity relationship tracking, and project scoping for AI agents.

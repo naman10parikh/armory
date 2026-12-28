@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-22T02:42:43Z"
+pushed_at: "2026-12-27T06:05:05Z"
 ---
 ## What it is
 MCP server `Care Membrane`, catalogued on PulseMCP. Healthcare data filtering and privacy protection tools for medical AI workflows.

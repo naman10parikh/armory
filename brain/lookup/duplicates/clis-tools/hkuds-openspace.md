@@ -8,14 +8,15 @@ source_url: https://github.com/HKUDS/OpenSpace
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8180
+stars: 8221
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 959
-pushed_at: "2026-12-22T10:02:51Z"
+forks: 962
+pushed_at: "2026-12-23T19:42:27Z"
+renamed_to: HKUDS/AgentPilot
 ---
 ## What it is
 "OpenSpace: The Skill Management Layer for AI Agents" -- https://open-space.cloud/

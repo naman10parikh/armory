@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-05T19:42:40Z"
+pushed_at: "2026-12-28T14:11:09Z"
 ---
 ## What it is
 SDD Template: cited by 1 practitioner note in the Sentinel brain.

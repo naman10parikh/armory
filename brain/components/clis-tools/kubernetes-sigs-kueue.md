@@ -8,14 +8,14 @@ source_url: https://github.com/kubernetes-sigs/kueue
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3302
+stars: 3305
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1008
-pushed_at: "2026-12-25T02:10:14Z"
+forks: 1015
+pushed_at: "2026-12-28T09:49:26Z"
 ---
 ## What it is
 :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling

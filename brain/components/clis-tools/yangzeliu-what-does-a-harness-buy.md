@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-22T05:50:06Z"
+pushed_at: "2026-12-26T07:10:35Z"
 ---
 ## What it is
 Code and data for "What Does a Harness Buy? Tokens, Mostly." Seven models in three coding-agent harnesses, each rerun: no harness leads consistently, and cost differs by under 10% to 3-4x depending on the model.

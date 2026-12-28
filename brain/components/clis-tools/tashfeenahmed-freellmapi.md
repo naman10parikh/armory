@@ -8,14 +8,14 @@ source_url: https://github.com/tashfeenahmed/freellmapi
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 68068
+stars: 70016
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 10384
-pushed_at: "2026-12-22T08:53:47Z"
+forks: 10841
+pushed_at: "2026-12-28T09:59:46Z"
 ---
 ## What it is
 7.4 billion tokens per month. 34 free LLM providers. 635 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.

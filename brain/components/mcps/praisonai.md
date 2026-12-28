@@ -8,12 +8,12 @@ source_url: https://github.com/mervinpraison/praisonai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10610
+stars: 10639
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1751
-pushed_at: "2026-12-22T13:46:35Z"
+forks: 1772
+pushed_at: "2026-12-28T09:53:13Z"
 ---
 ## What it is
 MCP server `PraisonAI`, catalogued on PulseMCP. Multi-agent framework with self-reflection capabilities

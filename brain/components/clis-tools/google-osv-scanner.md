@@ -8,13 +8,13 @@ source_url: https://github.com/google/osv-scanner
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11876
+stars: 11894
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 924
+forks: 931
 pushed_at: "2026-12-23T20:58:07Z"
 ---
 ## What it is

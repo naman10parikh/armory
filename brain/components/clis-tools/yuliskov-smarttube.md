@@ -8,14 +8,14 @@ source_url: https://github.com/yuliskov/SmartTube
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 37560
+stars: 37645
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2453
-pushed_at: "2026-12-25T20:36:09Z"
+forks: 2467
+pushed_at: "2026-12-28T17:30:35Z"
 ---
 ## What it is
 Browse media content with your own rules on Android TV

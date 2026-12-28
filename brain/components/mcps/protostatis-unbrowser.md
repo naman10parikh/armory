@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 19
-forks: 1
-pushed_at: "2026-08-21T22:25:32Z"
+stars: 18
+forks: 2
+pushed_at: "2026-12-26T22:41:20Z"
 ---
 ## What it is
 Lightweight browser MCP server for LLM agents. Runs JavaScript, follows links, fills forms, manages cookies, and returns low-token BlockMaps from a single native binary without Chrome.

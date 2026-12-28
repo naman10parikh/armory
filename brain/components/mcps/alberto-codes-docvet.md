@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-20T22:32:55Z"
+pushed_at: "2026-12-27T22:33:19Z"
 ---
 ## What it is
 MCP server `DocVet`, catalogued on PulseMCP. Docstring quality vetting for Python with enrichment, freshness, coverage, and presence checks.

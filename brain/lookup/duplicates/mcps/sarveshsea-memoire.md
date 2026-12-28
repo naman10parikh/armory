@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 6
 pushed_at: "2026-12-23T20:31:04Z"
+renamed_to: memi-design/memi
 ---
 ## What it is
 MCP server `Memoire`, catalogued on PulseMCP. Design consistency CI for Tailwind apps with shadcn/ui registry export and component management tools.

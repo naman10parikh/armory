@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-12-05T13:18:51Z"
+pushed_at: "2026-12-24T08:10:19Z"
 ---
 ## What it is
 Search and browse RimWorld source code, definitions, and C# symbols via MCP tools.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-21T02:21:08Z"
+pushed_at: "2026-12-28T01:17:31Z"
 ---
 ## What it is
 MCP server `BioModelling`, catalogued on PulseMCP. Integrates biological mechanistic modeling tools MaBoSS, NeKo, and PhysiCell with AI assistants for simulation workflows.

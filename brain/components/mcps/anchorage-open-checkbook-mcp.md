@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T22:29:30Z"
+pushed_at: "2026-12-25T08:57:38Z"
 ---
 ## What it is
 Read-only MCP server providing tools over Municipality of Anchorage's expenditure, payroll, procurement, and revenue data, with duplicates filtered by default.

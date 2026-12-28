@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T09:31:55Z"
+pushed_at: "2026-12-23T05:14:42Z"
 ---
 ## What it is
 Governed, least-privilege Oracle Database access for AI agents via the Model Context Protocol, enabling schema introspection, DDL, ad-hoc queries, and plan analysis in pure Rust.

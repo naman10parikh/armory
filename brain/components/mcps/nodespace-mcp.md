@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-22T12:46:39Z"
+pushed_at: "2026-12-28T11:05:18Z"
 ---
 ## What it is
 Enables AI coding assistants to query a local knowledge base for persistent, searchable project context, reducing re-explanation and token usage.

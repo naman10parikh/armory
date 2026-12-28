@@ -8,14 +8,14 @@ source_url: https://github.com/dstackai/dstack
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2348
+stars: 2354
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 294
-pushed_at: "2026-12-22T14:33:51Z"
+forks: 302
+pushed_at: "2026-12-28T14:58:07Z"
 ---
 ## What it is
 A unified orchestration layer for heterogeneous AI compute. It standardizes how to manage compute and run training and inference on GPU clouds, Kubernetes, VMs, or bare-metal clusters.

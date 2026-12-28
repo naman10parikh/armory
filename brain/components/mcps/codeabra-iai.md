@@ -8,12 +8,12 @@ source_url: https://github.com/codeabra/iai-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 936
+stars: 938
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 110
-pushed_at: "2026-12-10T11:24:47Z"
+forks: 109
+pushed_at: "2026-12-23T00:25:17Z"
 ---
 ## What it is
 MCP server `IAI`, catalogued on PulseMCP. Local long-term memory MCP server for AI coding assistants with three-tier episodic, semantic, and procedural memory storage.

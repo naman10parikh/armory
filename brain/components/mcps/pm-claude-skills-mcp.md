@@ -8,13 +8,13 @@ source_url: https://github.com/mohitagw15856/pm-claude-skills
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1717
+stars: 1742
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 311
-pushed_at: "2026-12-22T12:41:33Z"
+forks: 321
+pushed_at: "2026-12-28T17:36:34Z"
 mentions: 1
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-06-02T10:49:51Z"
+pushed_at: "2026-12-27T17:47:38Z"
 ---
 ## What it is
 MCP server `Metoro Kubernetes Observability`, catalogued on PulseMCP. MCP server enabling AI assistants to query and analyze Kubernetes telemetry data collected via eBPF instrumentation for observability and optimization.

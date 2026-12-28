@@ -8,13 +8,13 @@ source_url: https://github.com/ParalonCloud/mcp-rentals
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T10:17:35Z"
+pushed_at: "2026-12-24T20:13:59Z"
 ---
 ## What it is
 Enables MCP clients to rent GPUs from ParalonCloud using natural language, including browsing available GPUs, starting and stopping rentals, and retrieving connection URLs.

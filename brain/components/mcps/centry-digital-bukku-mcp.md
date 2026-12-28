@@ -8,13 +8,13 @@ source_url: https://github.com/centry-digital/bukku
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-22T09:16:10Z"
+pushed_at: "2026-12-28T09:19:40Z"
 ---
 ## What it is
 MCP server enabling AI assistants to manage invoices, contacts, products, and other accounting data through the Bukku API.

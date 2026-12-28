@@ -8,13 +8,13 @@ source_url: https://github.com/Lightning-AI/litgpt
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13797
+stars: 13806
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1574
+forks: 1578
 pushed_at: "2026-12-09T20:13:39Z"
 ---
 ## What it is

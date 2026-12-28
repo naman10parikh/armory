@@ -8,12 +8,12 @@ source_url: https://github.com/redis/mcp-redis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 652
+stars: 655
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 135
+forks: 140
 pushed_at: "2026-12-21T09:07:05Z"
 ---
 ## What it is

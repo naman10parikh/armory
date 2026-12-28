@@ -8,13 +8,13 @@ source_url: https://github.com/razzant/claudexor
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 547
+stars: 552
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 62
-pushed_at: "2026-12-22T14:31:29Z"
+pushed_at: "2026-12-28T17:12:55Z"
 ---
 ## What it is
 MCP control plane for Claude Code, Codex, Cursor, and OpenCode. Supports opt-in quota-aware rotation across multiple native Claude Code or Codex subscription accounts of the same harness, with isolated credentials, separate quotas, and bounded task handoffs.

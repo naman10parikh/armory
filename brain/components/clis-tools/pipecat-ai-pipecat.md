@@ -8,14 +8,14 @@ source_url: https://github.com/pipecat-ai/pipecat
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 18079
+stars: 18247
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3438
-pushed_at: "2026-12-22T14:28:41Z"
+forks: 3527
+pushed_at: "2026-12-28T15:14:26Z"
 ---
 ## What it is
 Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community.

@@ -8,14 +8,14 @@ source_url: https://github.com/hexclave/hexclave
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6906
+stars: 6905
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 526
-pushed_at: "2026-12-25T11:03:53Z"
+pushed_at: "2026-12-28T15:15:36Z"
 ---
 ## What it is
 The user infrastructure platform. You choose the frontend, backend, and database. Hexclave handles everything else.

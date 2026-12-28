@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T13:54:08Z"
+pushed_at: "2026-12-28T15:13:26Z"
 ---
 ## What it is
 Enables AI agents to configure audio hosting on AudioDN through MCP tools, including knowledge tools for accurate API usage.

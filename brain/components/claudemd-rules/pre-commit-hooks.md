@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: [avs-vibe-developer-guide, claude-code-mcp-enhanced]
 tags: [claude-code, claude-md-files]
-stars: 5
+stars: 6
 forks: 2
 pushed_at: "2025-12-24T06:43:05Z"
 ---

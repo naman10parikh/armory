@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-12-20T18:52:25Z"
+pushed_at: "2026-12-25T03:09:20Z"
 ---
 ## What it is
 MCP server `UniFi Gateway`, catalogued on PulseMCP. MCP server for managing self-hosted UniFi gateways with 41 tools covering VLANs, firewalls, and DHCP.

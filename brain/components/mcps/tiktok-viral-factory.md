@@ -8,12 +8,12 @@ source_url: https://github.com/Vanszs/tiktok-viral-factory
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 58
+stars: 59
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
+forks: 19
 pushed_at: "2026-12-19T09:37:07Z"
 ---
 ## What it is

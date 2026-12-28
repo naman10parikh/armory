@@ -8,12 +8,12 @@ source_url: https://github.com/rachitkumarrastogi/unity-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-11-19T22:42:53Z"
+pushed_at: "2026-12-28T17:11:36Z"
 ---
 ## What it is
 MCP server `Unity Project Tools`, catalogued on PulseMCP. Unity project management with build automation, scene listing, and agent documentation.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-10-26T19:51:04Z"
+pushed_at: "2026-12-22T20:28:03Z"
 ---
 ## What it is
 MCP server `CodeLogic`, catalogued on PulseMCP. Analyze software dependencies and assess impact of code changes

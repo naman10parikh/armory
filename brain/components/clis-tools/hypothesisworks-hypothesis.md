@@ -8,14 +8,14 @@ source_url: https://github.com/HypothesisWorks/hypothesis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9474
+stars: 9478
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 762
-pushed_at: "2026-12-28T10:51:42Z"
+pushed_at: "2026-12-28T15:11:05Z"
 ---
 ## What it is
 The property-based testing library for Python

@@ -8,14 +8,14 @@ source_url: https://github.com/hardbeat920/monocode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4517
+stars: 4568
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 435
-pushed_at: "2026-11-12T08:35:54Z"
+forks: 431
+pushed_at: "2026-12-23T09:05:57Z"
 ---
 ## What it is
 A GUI for your coding agents

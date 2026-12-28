@@ -8,7 +8,7 @@ source_url: https://github.com/MIC-DKFZ/nninteractive-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 108
+stars: 116
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25

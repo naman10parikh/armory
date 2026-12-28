@@ -8,14 +8,14 @@ source_url: https://github.com/ruucm/shadergradient
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3437
+stars: 3449
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 210
-pushed_at: "2026-12-25T07:15:08Z"
+forks: 211
+pushed_at: "2026-12-25T08:07:43Z"
 ---
 ## What it is
 Create beautiful moving gradients on Framer, Figma and React

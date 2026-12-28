@@ -8,13 +8,13 @@ source_url: https://github.com/VLab-Software/easyeda_mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 77
+stars: 82
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 24
-pushed_at: "2026-12-16T13:41:55Z"
+pushed_at: "2026-12-27T16:07:01Z"
 ---
 ## What it is
 Connects MCP clients to live EasyEDA Pro projects, enabling schematic and PCB inspection and editing through natural language.

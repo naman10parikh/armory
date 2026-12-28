@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-20T21:56:51Z"
+pushed_at: "2026-12-28T15:54:43Z"
 ---
 ## What it is
 MCP server `Staticbot`, catalogued on PulseMCP. Orchestrates AWS deployment workflows via the Staticbot API for static site hosting, Supabase migrations, and multi-stage infrastructure management.

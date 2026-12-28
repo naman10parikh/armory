@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-14T12:31:09Z"
+pushed_at: "2026-12-28T12:09:22Z"
 ---
 ## What it is
 MCP server `OpenCrane`, catalogued on PulseMCP. Extensible RAG library for building AI-powered documentation search with semantic search, keyword matching, and hybrid retrieval.

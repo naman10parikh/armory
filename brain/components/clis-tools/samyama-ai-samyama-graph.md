@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 21
-pushed_at: "2026-12-25T20:07:48Z"
+pushed_at: "2026-12-28T17:28:16Z"
 ---
 ## What it is
 Rust graph-vector database: OpenCypher (99.9% of evaluated TCK scenarios pass), vector search, graph algorithms, RESP + HTTP. LDBC SNB Interactive and BI complete; 1B edges on one machine.

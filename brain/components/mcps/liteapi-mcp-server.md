@@ -8,13 +8,13 @@ source_url: https://github.com/liteapi-travel/mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-12-21T12:34:50Z"
+forks: 0
+pushed_at: "2026-12-24T09:25:59Z"
 ---
 ## What it is
 Enables interaction with LiteAPI's hotel booking and travel services through MCP tools, supporting search, booking, vouchers, analytics, and more.

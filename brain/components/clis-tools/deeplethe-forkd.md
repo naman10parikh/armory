@@ -8,13 +8,13 @@ source_url: https://github.com/deeplethe/forkd
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5580
+stars: 6093
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 477
+forks: 479
 pushed_at: "2026-12-21T22:50:20Z"
 ---
 ## What it is

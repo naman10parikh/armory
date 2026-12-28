@@ -8,13 +8,13 @@ source_url: https://github.com/openai/whisper
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 115581
+stars: 116661
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 14029
+forks: 14159
 pushed_at: "2026-08-31T17:19:19Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-10T11:57:02Z"
+pushed_at: "2026-12-25T11:23:52Z"
 ---
 ## What it is
 Local-first TikTok Content Posting API for AI agents: OAuth checks, dry-run and live uploads.

@@ -8,14 +8,14 @@ source_url: https://github.com/pandas-dev/pandas
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 50921
+stars: 50996
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 20901
-pushed_at: "2026-12-25T00:23:22Z"
+forks: 20920
+pushed_at: "2026-12-28T17:15:33Z"
 ---
 ## What it is
 Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more

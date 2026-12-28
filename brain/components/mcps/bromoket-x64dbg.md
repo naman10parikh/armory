@@ -8,12 +8,12 @@ source_url: https://github.com/bromoket/x64dbg_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 146
+stars: 148
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 32
-pushed_at: "2026-12-11T16:00:03Z"
+forks: 33
+pushed_at: "2026-12-22T21:26:19Z"
 ---
 ## What it is
 MCP server `x64dbg`, catalogued on PulseMCP. AI-powered reverse engineering and debugging interface for the x64dbg debugger with breakpoints, memory analysis, and tracing.

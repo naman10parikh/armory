@@ -8,14 +8,14 @@ source_url: https://github.com/gepa-ai/gepa
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7940
+stars: 8031
 eval_score: null
 mentions: 11
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 678
-pushed_at: "2026-12-14T12:45:03Z"
+forks: 686
+pushed_at: "2026-12-28T13:51:14Z"
 ---
 ## What it is
 Optimize prompts, code, and more with AI-powered Reflective Optimization

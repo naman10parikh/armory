@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-20T19:48:39Z"
+pushed_at: "2026-12-27T20:42:03Z"
 ---
 ## What it is
 MCP server `arXiv by cyanheads`, catalogued on PulseMCP. Search arXiv papers, fetch metadata in batch, read full HTML content, and browse the category taxonomy.

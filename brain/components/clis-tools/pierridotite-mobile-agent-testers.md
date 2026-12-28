@@ -8,13 +8,13 @@ source_url: https://github.com/pierridotite/mobile-agent-testers
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5407
+stars: 5611
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 654
+forks: 676
 pushed_at: "2026-12-25T18:05:15Z"
 ---
 ## What it is

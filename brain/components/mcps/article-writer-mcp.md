@@ -8,7 +8,7 @@ source_url: https://github.com/Cappybara12/mcp-use
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1013
+stars: 1007
 eval_score: null
 verified_at: 2026-05-27
 related: []

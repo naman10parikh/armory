@@ -8,11 +8,11 @@ source_url: https://github.com/sendaifun/solana-agent-kit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1791
+stars: 1800
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 914
+forks: 921
 pushed_at: "2026-05-14T18:46:54Z"
 ---
 ## What it is

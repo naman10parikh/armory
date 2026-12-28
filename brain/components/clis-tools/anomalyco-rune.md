@@ -8,14 +8,14 @@ source_url: https://github.com/anomalyco/rune
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14646
+stars: 15183
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 675
-pushed_at: "2026-12-25T20:38:30Z"
+forks: 712
+pushed_at: "2026-12-28T17:31:43Z"
 ---
 ## What it is
 Rune: Native UI framework

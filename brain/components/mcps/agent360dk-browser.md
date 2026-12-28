@@ -12,8 +12,8 @@ stars: 73
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
-pushed_at: "2026-12-22T12:45:40Z"
+forks: 21
+pushed_at: "2026-12-28T16:46:37Z"
 ---
 ## What it is
 MCP server `Agent360 Browser`, catalogued on PulseMCP. Real Chrome browser control with CAPTCHA solving and multi-session support.

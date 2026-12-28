@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-13T10:41:00Z"
+pushed_at: "2026-12-23T20:56:07Z"
 ---
 ## What it is
 MCP server `Crypto APIs Address Latest`, catalogued on PulseMCP. Current balance and state for EVM, UTXO, Solana, XRP, and Kaspa blockchain addresses via Crypto APIs.

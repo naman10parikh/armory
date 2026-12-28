@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 99
-pushed_at: "2026-12-10T01:32:08Z"
+pushed_at: "2026-12-23T17:21:40Z"
 ---
 ## What it is
 Hierarchal Agent Loop Optimizer

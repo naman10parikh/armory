@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T14:49:42Z"
+pushed_at: "2026-12-22T15:52:48Z"
 ---
 ## What it is
 Enables reading and editing Avo tracking plans through natural language, with skills for designing new plans and working with existing ones.

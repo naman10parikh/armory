@@ -8,13 +8,13 @@ source_url: https://github.com/gsd-build/get-shit-done
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 64016
+stars: 63988
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5445
+forks: 5443
 pushed_at: "2026-05-31T17:46:54Z"
 ---
 ## What it is

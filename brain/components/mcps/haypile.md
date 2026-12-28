@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T07:46:11Z"
+pushed_at: "2026-12-27T16:29:34Z"
 ---
 ## What it is
 Hybrid search over your local documents, with file and page citations. One binary, fully local.

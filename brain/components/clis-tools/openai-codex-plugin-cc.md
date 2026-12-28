@@ -8,13 +8,13 @@ source_url: https://github.com/openai/codex-plugin-cc
 license: Apache-2.0
 cli_compat: [claude]
 maturity: experimental
-stars: 36166
+stars: 36260
 eval_score: null
 mentions: 5
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools, plugin, code-review]
-forks: 2509
+forks: 2520
 pushed_at: "2026-07-08T00:17:31Z"
 ---
 ## What it is

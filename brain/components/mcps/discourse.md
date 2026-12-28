@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 46
-pushed_at: "2026-12-17T18:27:43Z"
+pushed_at: "2026-12-25T22:31:46Z"
 ---
 ## What it is
 MCP server `Discourse`, catalogued on PulseMCP. Integrates with Discourse forums through API tools and remote tool discovery, enabling search, content management, user lookup, and automated community operations with configurable security controls and authentication support.

@@ -8,7 +8,7 @@ source_url: https://github.com/openai/php2shell-checker
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1466
+stars: 1465
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

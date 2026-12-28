@@ -8,13 +8,13 @@ source_url: https://github.com/georgegiosue/mcp-emtrafesa
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-18T02:43:52Z"
+pushed_at: "2026-12-24T20:25:40Z"
 ---
 ## What it is
 Enables AI assistants to access Emtrafesa bus transportation services in Peru, including querying terminals, schedules, tickets, and FAQs.

@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-07T18:15:20Z"
+pushed_at: "2026-12-27T23:21:03Z"
 ---
 ## What it is
 Code for the AgentTime experiments: duration following, forecasting and retrospective forks

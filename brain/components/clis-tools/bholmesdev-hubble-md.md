@@ -8,14 +8,14 @@ source_url: https://github.com/bholmesdev/hubble.md
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1551
+stars: 1558
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 99
-pushed_at: "2026-12-11T19:04:40Z"
+forks: 98
+pushed_at: "2026-12-27T18:42:09Z"
 ---
 ## What it is
 The best notepad for you and your agents

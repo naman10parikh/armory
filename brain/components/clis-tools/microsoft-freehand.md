@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/FreeHand
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14639
+stars: 14979
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1243
-pushed_at: "2026-12-25T20:10:17Z"
+forks: 1293
+pushed_at: "2026-12-28T16:56:37Z"
 ---
 ## What it is
 The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.

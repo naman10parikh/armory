@@ -8,14 +8,14 @@ source_url: https://github.com/ruvnet/rvm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 165
+stars: 166
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 40
-pushed_at: "2026-12-25T20:18:39Z"
+pushed_at: "2026-12-28T17:19:09Z"
 ---
 ## What it is
 RVM — The Virtual Machine Built for the Agentic Age, in Rust.

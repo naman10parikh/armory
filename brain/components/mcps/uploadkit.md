@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-17T14:16:20Z"
+pushed_at: "2026-12-22T16:06:29Z"
 ---
 ## What it is
 MCP server `UploadKit`, catalogued on PulseMCP. Access 40+ upload components, route scaffolds, BYOS setup, and full UploadKit docs via AI.

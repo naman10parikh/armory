@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T02:27:07Z"
+pushed_at: "2026-12-23T03:22:57Z"
 ---
 ## What it is
 Exposes FastAPI routes as MCP tools with auto-discovery, Pydantic schema extraction, and built-in observability.

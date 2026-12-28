@@ -8,14 +8,14 @@ source_url: https://github.com/RedPlanetHQ/core
 license: NOASSERTION
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2041
+stars: 2044
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 208
-pushed_at: "2026-12-06T05:36:09Z"
+forks: 209
+pushed_at: "2026-12-28T13:45:07Z"
 ---
 ## What it is
 Use when one memory graph should serve Claude Code, Codex and your other assistants at once.

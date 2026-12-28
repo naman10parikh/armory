@@ -8,14 +8,14 @@ source_url: https://github.com/steipete/agent-scripts
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7742
+stars: 7770
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 692
-pushed_at: "2026-12-21T17:13:30Z"
+pushed_at: "2026-12-27T00:25:18Z"
 ---
 ## What it is
 Scripts for agents, shared between my repositories.

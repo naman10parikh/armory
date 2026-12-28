@@ -8,13 +8,13 @@ source_url: https://github.com/varghq/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 132
+stars: 140
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 23
+forks: 25
 pushed_at: "2026-12-21T07:35:56Z"
 ---
 ## What it is

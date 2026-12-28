@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 47
-pushed_at: "2026-12-19T02:11:33Z"
+pushed_at: "2026-12-28T02:17:45Z"
 ---
 ## What it is
 MCP server `Redash`, catalogued on PulseMCP. Integrates with Redash data visualization platform to enable natural language querying, dashboard creation, and data source management for analyzing and visualizing data through conversational interfaces.

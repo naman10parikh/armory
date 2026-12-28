@@ -8,13 +8,13 @@ source_url: https://github.com/jackwener/opencli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 33810
+stars: 33895
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 3294
+forks: 3310
 pushed_at: "2026-12-23T12:17:29Z"
 ---
 ## What it is

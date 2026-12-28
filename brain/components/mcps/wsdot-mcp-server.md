@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-28T00:56:57Z"
+pushed_at: "2026-12-25T10:26:07Z"
 ---
 ## What it is
 Query WA highway conditions, ferry schedules, vessel locations, toll rates, border waits, and alerts via MCP.

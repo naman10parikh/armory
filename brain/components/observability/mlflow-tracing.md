@@ -8,13 +8,13 @@ source_url: https://github.com/mlflow/mlflow
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 29371
+stars: 30730
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, tracing, experiment-tracking]
-forks: 6795
-pushed_at: "2026-12-22T14:51:29Z"
+forks: 6874
+pushed_at: "2026-12-28T16:27:35Z"
 mentions: 2
 ---
 ## What it is

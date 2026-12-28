@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-25T20:12:57Z"
+pushed_at: "2026-12-28T17:14:06Z"
 ---
 ## What it is
 Extends PM4Py to support the Use Case Map modeling notation, part of the User Requirements Requirements standard (ITU-T Z.151, 2018), with PNG/SVG visualizations (UCM and BPMN), export to jUCMNav/BPMN/HTML. Also supports decomposition, metrics overlays, families, concurrency-aware variants with highlights, automated dashboarding, and Python export

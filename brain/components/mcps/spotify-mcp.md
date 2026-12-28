@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-19T16:24:42Z"
+pushed_at: "2026-12-24T16:23:49Z"
 ---
 ## What it is
 MCP server to control Spotify conversationally from Claude, Cursor, and other AI clients.

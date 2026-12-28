@@ -8,13 +8,13 @@ source_url: https://github.com/joelborch/flow
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-21T21:53:30Z"
+pushed_at: "2026-12-28T14:53:46Z"
 ---
 ## What it is
 Agent-first project management MCP server that enables AI agents to manage tasks, spaces, lists, boards, subtasks, comments, and automations via natural language, with full audit trail and real-time sync.

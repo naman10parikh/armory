@@ -12,8 +12,8 @@ stars: 76
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
-pushed_at: "2026-12-09T03:40:22Z"
+forks: 8
+pushed_at: "2026-12-27T00:29:11Z"
 ---
 ## What it is
 MCP server `Brainstorm`, catalogued on PulseMCP. Multi-model orchestration for debates and code reviews across GPT, Gemini, DeepSeek, and Claude with synthesis.

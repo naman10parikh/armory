@@ -8,13 +8,13 @@ source_url: https://github.com/thinking-machines-lab/tinker-cookbook
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4483
+stars: 4487
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 606
+forks: 609
 pushed_at: "2026-12-25T06:24:28Z"
 ---
 ## What it is

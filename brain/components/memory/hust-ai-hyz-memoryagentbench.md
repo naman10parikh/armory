@@ -8,13 +8,13 @@ source_url: https://github.com/HUST-AI-HYZ/MemoryAgentBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 498
+stars: 503
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, memory]
-forks: 65
+forks: 66
 pushed_at: "2026-12-22T03:05:15Z"
 ---
 ## What it is

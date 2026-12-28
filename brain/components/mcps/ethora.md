@@ -12,8 +12,8 @@ stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-12-17T19:53:33Z"
+forks: 2
+pushed_at: "2026-12-28T14:46:18Z"
 ---
 ## What it is
 MCP server `Ethora`, catalogued on PulseMCP. Integrates AI assistants with the Ethora chat platform for messaging, AI bots, and ERC-20 wallets.

@@ -8,12 +8,12 @@ source_url: https://github.com/eddmann/garmin-connect-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 73
+stars: 74
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 36
+forks: 38
 pushed_at: "2026-05-20T09:25:23Z"
 ---
 ## What it is

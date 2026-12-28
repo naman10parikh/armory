@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-18T10:47:18Z"
+forks: 1
+pushed_at: "2026-12-24T13:56:45Z"
 ---
 ## What it is
 MCP server for searching Flesh and Blood TCG cards, retrieving print variations, and browsing product catalogs via the CardVault API.

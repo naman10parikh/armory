@@ -8,13 +8,13 @@ source_url: https://github.com/obra/superpowers-chrome
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 382
+stars: 384
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 60
-pushed_at: "2026-12-11T02:47:44Z"
+pushed_at: "2026-12-26T00:56:53Z"
 ---
 ## What it is
 Enables direct browser control via Chrome DevTools Protocol, supporting navigation, interaction, content extraction, and screenshots through a single MCP tool.

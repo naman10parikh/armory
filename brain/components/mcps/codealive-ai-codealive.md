@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-11-15T00:51:30Z"
+pushed_at: "2026-12-25T13:09:42Z"
 ---
 ## What it is
 MCP server `CodeAlive`, catalogued on PulseMCP. Provides a bridge to CodeAlive's platform for semantic code search, repository exploration, and context-aware chat completions that leverage deep understanding of entire codebases including documentation and dependencies.

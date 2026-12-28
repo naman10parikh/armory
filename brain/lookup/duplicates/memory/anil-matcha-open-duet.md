@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, memory]
 forks: 994
 pushed_at: "2026-12-28T12:38:15Z"
+renamed_to: Anil-matcha/suparagent
 ---
 ## What it is
 Open-source, self-hosted alternative to Claude Duet: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act. Also an alternative to OpenAI Dots, Meta Muse, Grok Bot, Manus Cue and ChatGPT agent.

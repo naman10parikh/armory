@@ -8,13 +8,13 @@ source_url: https://github.com/amazon-science/chronos-forecasting
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6628
+stars: 6638
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 814
+forks: 819
 pushed_at: "2026-12-22T08:52:47Z"
 ---
 ## What it is

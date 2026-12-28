@@ -8,14 +8,14 @@ source_url: https://github.com/sgl-project/sglang
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 40111
+stars: 40269
 eval_score: null
 mentions: 7
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 11855
-pushed_at: "2026-12-22T14:51:02Z"
+forks: 12102
+pushed_at: "2026-12-28T17:28:02Z"
 ---
 ## What it is
 SGLang is a high-performance serving framework for large language models and multimodal models.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-02T13:15:00Z"
+pushed_at: "2026-12-28T17:21:12Z"
 ---
 ## What it is
 An MCP server for the ASD-STE100 Simplified Technical English standard, providing vocabulary and rules lookup tools to help technical writers achieve compliance.

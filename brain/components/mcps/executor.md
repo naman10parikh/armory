@@ -8,13 +8,13 @@ source_url: https://github.com/RhysSullivan/executor
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4954
+stars: 4988
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 473
-pushed_at: "2026-12-22T14:26:11Z"
+forks: 479
+pushed_at: "2026-12-28T16:06:03Z"
 mentions: 1
 ---
 ## What it is

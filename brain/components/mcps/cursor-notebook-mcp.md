@@ -8,7 +8,7 @@ source_url: https://github.com/jbeno/cursor-notebook-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 162
+stars: 161
 eval_score: null
 verified_at: 2026-05-27
 related: []

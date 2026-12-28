@@ -8,13 +8,13 @@ source_url: https://github.com/Jakeschincariol/seed-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 510
+stars: 527
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 101
+forks: 104
 pushed_at: "2026-11-01T19:51:51Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-12-22T08:44:30Z"
+pushed_at: "2026-12-22T20:25:36Z"
 ---
 ## What it is
 MCP server `Google Sheets`, catalogued on PulseMCP. Reads and writes Google Sheets data via the Google Sheets API.

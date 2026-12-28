@@ -8,13 +8,13 @@ source_url: https://github.com/alisen39/WhatsHotApi
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 21
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-14T16:24:56Z"
+pushed_at: "2026-12-28T17:23:51Z"
 ---
 ## What it is
 WhatsHot MCP server aggregates trending hotlists, real-time news flashes, gold prices, and RSS feeds from 330+ sources, offering read-only tools to list sources, fetch current data, and query historical search and trend data via DuckDB.

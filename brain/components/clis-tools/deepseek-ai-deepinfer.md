@@ -8,13 +8,13 @@ source_url: https://github.com/deepseek-ai/DeepInfer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28232
+stars: 28282
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3559
+forks: 3580
 pushed_at: "2026-12-16T04:18:04Z"
 ---
 ## What it is

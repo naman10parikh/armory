@@ -8,7 +8,7 @@ source_url: https://github.com/TheAgentCompany/TheAgentCompany
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 841
+stars: 845
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

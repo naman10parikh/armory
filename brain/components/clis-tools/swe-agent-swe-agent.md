@@ -8,13 +8,13 @@ source_url: https://github.com/SWE-agent/SWE-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 21018
+stars: 21051
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2301
+forks: 2306
 pushed_at: "2026-12-21T23:24:58Z"
 ---
 ## What it is

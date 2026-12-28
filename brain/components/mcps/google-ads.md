@@ -8,12 +8,12 @@ source_url: https://github.com/googleads/google-ads-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1336
+stars: 1352
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: 2
-forks: 422
+forks: 431
 pushed_at: "2026-12-18T17:00:15Z"
 ---
 ## What it is

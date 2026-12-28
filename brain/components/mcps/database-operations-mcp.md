@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-20T10:02:23Z"
+pushed_at: "2026-12-22T18:58:04Z"
 ---
 ## What it is
 Enables database inspection, backup/restore, analysis, and querying, plus media library and Windows Registry management via MCP tools.

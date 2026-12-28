@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-11T13:08:15Z"
+forks: 1
+pushed_at: "2026-12-27T22:09:15Z"
 ---
 ## What it is
 A launcher that exposes your local Nimbus index and agents to any MCP client by locating and execing the Nimbus CLI binary.

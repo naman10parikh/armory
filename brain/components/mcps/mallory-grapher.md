@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T15:23:25Z"
+pushed_at: "2026-12-27T17:04:34Z"
 ---
 ## What it is
 Provides a headless session runtime for reactive compute graphs, enabling MCP-driven cell operations without a DOM or browser.

@@ -8,13 +8,13 @@ source_url: https://github.com/HKUDS/AgentPilot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8208
+stars: 8221
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 960
+forks: 962
 pushed_at: "2026-12-23T19:42:27Z"
 ---
 ## What it is

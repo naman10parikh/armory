@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, clis-tools]
 forks: 2204
 pushed_at: "2026-12-25T20:39:02Z"
+renamed_to: OrchestratorInc/agent-orchestrator
 ---
 ## What it is
 Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.

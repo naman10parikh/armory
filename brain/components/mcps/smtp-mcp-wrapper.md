@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-16T06:22:27Z"
+pushed_at: "2026-12-28T06:28:23Z"
 ---
 ## What it is
 A minimal MCP server that provides a send_email tool for sending HTML email through an SMTP relay.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-02T18:51:27Z"
+pushed_at: "2026-12-27T14:29:53Z"
 ---
 ## What it is
 Local MCP wrapper for DoorDash CLI on macOS, exposing DoorDash services like restaurant search, menus, carts, ordering, and payments as MCP tools with secure token-based access.

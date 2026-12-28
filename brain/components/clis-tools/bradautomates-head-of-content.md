@@ -8,13 +8,13 @@ source_url: https://github.com/bradautomates/head-of-content
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 352
+stars: 354
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 58
+forks: 59
 pushed_at: "2026-01-23T04:22:54Z"
 ---
 ## What it is

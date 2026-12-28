@@ -8,13 +8,13 @@ source_url: https://github.com/darkzOGx/youtube-automation-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5826
+stars: 5875
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1852
+forks: 1874
 pushed_at: "2026-12-21T19:21:40Z"
 ---
 ## What it is

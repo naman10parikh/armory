@@ -8,13 +8,13 @@ source_url: https://github.com/bkbaheti/google-multi-account-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-09-16T14:24:49Z"
+forks: 1
+pushed_at: "2026-12-24T12:16:27Z"
 ---
 ## What it is
 Enables natural language interaction with multiple Google accounts (Gmail, Drive, Calendar) from MCP-compatible clients like Claude.

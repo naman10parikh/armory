@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-02T00:22:20Z"
+pushed_at: "2026-12-24T12:57:53Z"
 ---
 ## What it is
 This MCP server provides evidence-based advice on vector database backends by retrieving measured benchmarks and operational traps, enabling you to ask questions and compare backends through natural language.

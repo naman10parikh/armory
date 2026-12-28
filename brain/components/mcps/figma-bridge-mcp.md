@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-27T07:52:48Z"
+pushed_at: "2026-12-28T11:19:17Z"
 ---
 ## What it is
 Local MCP server connecting AI clients to the Figma desktop app for inspecting and editing Figma documents via the Plugin API.

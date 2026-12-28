@@ -8,13 +8,13 @@ source_url: https://github.com/nidhinjs/prompt-master
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17348
+stars: 17531
 eval_score: null
 mentions: 5
 verified_at: 2026-09-07
 related: []
 tags: [sentinel-feed, skills]
-forks: 1975
+forks: 1987
 pushed_at: "2026-12-11T06:36:37Z"
 ---
 ## What it is

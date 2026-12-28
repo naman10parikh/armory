@@ -12,8 +12,8 @@ stars: 278
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 31
-pushed_at: "2026-12-22T09:43:03Z"
+forks: 30
+pushed_at: "2026-12-27T05:34:33Z"
 ---
 ## What it is
 MCP server `Smart Tree`, catalogued on PulseMCP. Rust-based directory visualization and analysis tool that provides quantum compression, semantic analysis, and streaming modes with over 20 specialized tools for file system exploration, content discovery, and project understanding optimized for large codebase analysis.

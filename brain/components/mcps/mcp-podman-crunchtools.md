@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-20T22:04:37Z"
+pushed_at: "2026-12-24T16:55:49Z"
 ---
 ## What it is
 Enables container, image, pod, network, volume, and system management via Podman REST API. Supports rootful and rootless Podman operations.

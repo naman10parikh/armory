@@ -8,13 +8,13 @@ source_url: https://github.com/februality/cowboy-mcp
 license: GPL 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 5
-pushed_at: "2026-12-15T21:01:57Z"
+forks: 6
+pushed_at: "2026-12-28T06:42:34Z"
 ---
 ## What it is
 Open-source WordPress plugin that turns any site into a Streamable HTTP MCP server. Manage posts, WooCommerce, and more from Claude Code, Codex, or Cursor — no Node.js

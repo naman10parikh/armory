@@ -8,11 +8,11 @@ source_url: https://github.com/angiejones/mcp-selenium
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 433
+stars: 435
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 119
+forks: 120
 pushed_at: "2026-02-23T03:24:23Z"
 ---
 ## What it is

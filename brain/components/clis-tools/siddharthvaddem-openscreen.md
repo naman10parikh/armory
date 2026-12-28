@@ -8,13 +8,13 @@ source_url: https://github.com/siddharthvaddem/openscreen
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 40035
+stars: 40029
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3273
+forks: 3277
 pushed_at: "2026-10-17T03:25:14Z"
 ---
 ## What it is

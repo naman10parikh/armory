@@ -8,11 +8,11 @@ source_url: https://github.com/a-bonus/google-docs-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 696
+stars: 697
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 229
+forks: 231
 pushed_at: "2026-11-17T22:47:00Z"
 ---
 ## What it is

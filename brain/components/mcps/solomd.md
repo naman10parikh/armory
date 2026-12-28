@@ -8,13 +8,13 @@ source_url: https://github.com/zhitongblog/solomd
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1985
+stars: 2047
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 151
-pushed_at: "2026-12-22T04:21:29Z"
+forks: 160
+pushed_at: "2026-12-28T13:18:39Z"
 ---
 ## What it is
 A free, open-source Markdown editor with a bundled MCP server (stdio, read-only): point Claude, Cursor, or any MCP client at your notes vault for local semantic search, read, and list. ~15MB, 5 platforms, MIT, local-first.

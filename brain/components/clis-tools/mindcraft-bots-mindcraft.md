@@ -8,13 +8,13 @@ source_url: https://github.com/mindcraft-bots/mindcraft
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6153
+stars: 6178
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1057
+forks: 1056
 pushed_at: "2026-12-14T22:15:51Z"
 ---
 ## What it is

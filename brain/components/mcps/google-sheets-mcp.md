@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-16T23:45:51Z"
+pushed_at: "2026-12-23T16:22:08Z"
 ---
 ## What it is
 MCP server for Google Sheets - read, write, and query spreadsheet data.

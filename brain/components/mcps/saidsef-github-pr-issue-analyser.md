@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-20T15:19:13Z"
+pushed_at: "2026-12-27T13:41:58Z"
 ---
 ## What it is
 MCP server `GitHub PR & Issue Analyzer`, catalogued on PulseMCP. Integrates with GitHub's API to automate pull request analysis, issue management, and repository operations directly from desktop language models.

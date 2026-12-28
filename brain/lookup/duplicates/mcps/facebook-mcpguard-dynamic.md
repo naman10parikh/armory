@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, mcps]
 forks: 10
 pushed_at: "2026-11-24T00:06:37Z"
+renamed_to: meta/mcpguard-dynamic
 ---
 ## What it is
 Kernel-level eBPF sandbox for securing LLM agent tool calls made through the Model Context Protocol (MCP)

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 25
-pushed_at: "2026-11-15T17:36:49Z"
+pushed_at: "2026-12-24T14:20:12Z"
 ---
 ## What it is
 MCP server `LLM Code Context`, catalogued on PulseMCP. Streamlines code context sharing with LLMs by implementing smart file selection, code outlining, and multi-language support for efficient code reviews and documentation generation.

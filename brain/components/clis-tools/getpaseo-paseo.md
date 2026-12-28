@@ -8,14 +8,14 @@ source_url: https://github.com/getpaseo/paseo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28909
+stars: 29106
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3630
-pushed_at: "2026-12-25T20:34:09Z"
+forks: 3654
+pushed_at: "2026-12-28T17:24:07Z"
 ---
 ## What it is
 Orchestrate multiple coding agents from desktop and mobile

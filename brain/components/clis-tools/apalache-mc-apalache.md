@@ -8,14 +8,14 @@ source_url: https://github.com/apalache-mc/apalache
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 668
+stars: 670
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 58
-pushed_at: "2026-12-24T14:52:44Z"
+forks: 59
+pushed_at: "2026-12-27T23:42:22Z"
 ---
 ## What it is
 APALACHE: symbolic model checker for TLA+ and Quint

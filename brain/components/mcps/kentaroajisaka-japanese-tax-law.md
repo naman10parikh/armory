@@ -12,8 +12,8 @@ stars: 99
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-12-21T06:00:13Z"
+forks: 25
+pushed_at: "2026-12-27T13:48:20Z"
 ---
 ## What it is
 MCP server `Japanese Tax Law`, catalogued on PulseMCP. Retrieves Japanese tax laws, administrative circulars, and tribunal rulings from e-Gov and National Tax Agency sources to prevent hallucination.

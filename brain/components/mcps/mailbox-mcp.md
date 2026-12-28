@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 12
-pushed_at: "2026-12-11T13:30:42Z"
+pushed_at: "2026-12-28T09:54:45Z"
 ---
 ## What it is
 Give your AI tools access to your email. Search, read, send, and manage messages across multiple accounts without leaving your terminal.

@@ -8,13 +8,13 @@ source_url: https://github.com/QwenLM/Qwen-Image-2.1
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2389
+stars: 2410
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 181
+forks: 183
 pushed_at: "2026-12-14T06:08:18Z"
 ---
 ## What it is

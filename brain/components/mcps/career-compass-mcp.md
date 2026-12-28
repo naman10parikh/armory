@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-14T16:24:04Z"
+pushed_at: "2026-12-28T04:31:33Z"
 ---
 ## What it is
 Turns Claude into a career co-pilot that manages resumes, cover letters, job applications, and interview prep using local YAML files.

@@ -8,11 +8,11 @@ source_url: https://github.com/quantconnect/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 93
+stars: 94
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 33
+forks: 34
 pushed_at: "2026-10-26T19:34:55Z"
 mentions: 1
 ---

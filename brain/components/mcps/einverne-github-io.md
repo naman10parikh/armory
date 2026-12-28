@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
 forks: 50
-pushed_at: "2026-11-25T02:50:53Z"
+pushed_at: "2026-12-25T08:16:09Z"
 ---
 ## What it is
 Personal blog using jekyll-bootstrap

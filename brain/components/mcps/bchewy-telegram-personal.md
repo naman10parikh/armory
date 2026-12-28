@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-20T10:52:45Z"
+pushed_at: "2026-12-25T06:33:48Z"
 ---
 ## What it is
 MCP server `Telegram Personal`, catalogued on PulseMCP. Personal Telegram account integration for chat summarization, message search, and reply drafting.

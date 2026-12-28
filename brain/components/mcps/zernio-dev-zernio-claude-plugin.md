@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 3
-pushed_at: "2026-12-22T15:09:16Z"
+pushed_at: "2026-12-26T22:43:18Z"
 ---
 ## What it is
 Official Zernio plugin for Claude Code: posting, inbox, ads, analytics, SMS/WhatsApp/calls and conversions via hosted MCP

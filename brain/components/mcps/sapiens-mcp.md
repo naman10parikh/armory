@@ -8,13 +8,13 @@ source_url: https://github.com/inhabitants/sapiens-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-08T22:48:36Z"
+pushed_at: "2026-12-26T01:01:09Z"
 ---
 ## What it is
 Enables users to generate images, articles, voice, music, and more from their Sapiens Sintéticos account using natural language, spending credits and saving to their profile.

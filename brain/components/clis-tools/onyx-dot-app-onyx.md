@@ -8,14 +8,14 @@ source_url: https://github.com/onyx-dot-app/onyx
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 33929
+stars: 33961
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4847
-pushed_at: "2026-12-25T20:40:01Z"
+forks: 4859
+pushed_at: "2026-12-28T16:53:02Z"
 ---
 ## What it is
 Open Source AI Platform - AI Chat with advanced features that works with every LLM

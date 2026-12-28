@@ -8,12 +8,12 @@ source_url: https://github.com/pgEdge/pgedge-postgres-mcp
 license: PostgreSQL License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 253
+stars: 254
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 26
+forks: 28
 pushed_at: "2026-12-21T16:52:33Z"
 ---
 ## What it is

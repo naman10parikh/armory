@@ -8,12 +8,12 @@ source_url: https://github.com/snyk/cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5732
+stars: 5736
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 704
-pushed_at: "2026-12-22T13:35:55Z"
+forks: 705
+pushed_at: "2026-12-27T00:25:28Z"
 ---
 ## What it is
 MCP server `Snyk`, catalogued on PulseMCP. Security scanner that tests applications and infrastructure for vulnerabilities, generates SBOMs, and monitors projects using TypeScript and Go components.

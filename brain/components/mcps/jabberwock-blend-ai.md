@@ -8,11 +8,11 @@ source_url: https://github.com/holdmybeer-gg/blend-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 261
+stars: 287
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
+forks: 30
 pushed_at: "2026-11-23T20:57:15Z"
 ---
 ## What it is

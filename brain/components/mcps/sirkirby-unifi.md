@@ -8,12 +8,12 @@ source_url: https://github.com/sirkirby/unifi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1438
+stars: 1542
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 198
-pushed_at: "2026-12-22T11:02:13Z"
+forks: 208
+pushed_at: "2026-12-26T22:47:00Z"
 ---
 ## What it is
 MCP server `UniFi`, catalogued on PulseMCP. AI-powered management for UniFi Network, Protect, and Access controllers.

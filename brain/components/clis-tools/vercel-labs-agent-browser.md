@@ -8,14 +8,14 @@ source_url: https://github.com/vercel-labs/agent-browser
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 56685
+stars: 56974
 eval_score: null
 mentions: 12
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed]
-forks: 3906
-pushed_at: "2026-12-22T04:42:00Z"
+forks: 3937
+pushed_at: "2026-12-28T07:54:20Z"
 ---
 ## What it is
 Browser automation CLI for AI agents

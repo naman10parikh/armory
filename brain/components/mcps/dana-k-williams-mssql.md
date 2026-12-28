@@ -8,12 +8,12 @@ source_url: https://github.com/richardhan/mssql_mcp_server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 407
+stars: 408
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 125
-pushed_at: "2026-11-06T12:28:34Z"
+forks: 126
+pushed_at: "2026-12-26T07:37:43Z"
 ---
 ## What it is
 MCP server `Microsoft SQL Server (MSSQL)`, catalogued on PulseMCP. Securely integrates with Microsoft SQL Server databases for data analysis, reporting, and management.

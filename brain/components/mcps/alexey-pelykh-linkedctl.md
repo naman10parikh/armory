@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-15T22:13:09Z"
+pushed_at: "2026-12-22T22:04:13Z"
 ---
 ## What it is
 MCP server `LinkedCtl`, catalogued on PulseMCP. OAuth2 CLI and MCP integration for LinkedIn posting, comments, reactions, analytics, and organization management.

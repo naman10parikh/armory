@@ -8,14 +8,14 @@ source_url: https://github.com/kajisho5/ffmpeg-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 18724
+stars: 19016
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1426
-pushed_at: "2026-12-25T19:56:34Z"
+forks: 1472
+pushed_at: "2026-12-28T01:26:13Z"
 ---
 ## What it is
 Video editing for AI agents: say what should change, one call makes it with FFmpeg on your machine and checks the file. Captions, vertical, pauses out, loudness. For Claude Code, Cursor and Codex. No cloud, no API keys.

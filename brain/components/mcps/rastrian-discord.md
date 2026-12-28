@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-19T21:23:27Z"
+pushed_at: "2026-12-26T09:02:58Z"
 ---
 ## What it is
 MCP server `Discord`, catalogued on PulseMCP. Control Discord servers programmatically with 39 tools covering guilds, channels, messages, roles, and moderation.

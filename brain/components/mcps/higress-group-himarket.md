@@ -8,11 +8,11 @@ source_url: https://github.com/higress-group/himarket
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1356
+stars: 1358
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 192
+forks: 193
 pushed_at: "2026-12-18T10:21:33Z"
 ---
 ## What it is

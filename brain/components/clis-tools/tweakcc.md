@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 2646
-forks: 217
-pushed_at: "2026-12-04T22:29:12Z"
+stars: 2652
+forks: 219
+pushed_at: "2026-12-27T22:10:30Z"
 ---
 ## What it is
 Command-line tool to customize your Claude Code styling.

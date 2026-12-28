@@ -8,13 +8,13 @@ source_url: https://github.com/kepano/obsidian-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 59914
+stars: 60134
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4156
+forks: 4170
 pushed_at: "2026-12-14T17:54:00Z"
 ---
 ## What it is

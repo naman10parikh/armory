@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-22T14:51:11Z"
+pushed_at: "2026-12-28T17:18:01Z"
 ---
 ## What it is
 MCP server `Simple Language`, catalogued on PulseMCP. Code intelligence, debugging, build, test, and VCS tools for the Simple programming language.

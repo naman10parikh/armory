@@ -8,13 +8,13 @@ source_url: https://github.com/personal-agent-protocol/personal-agent-protocol
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 260
+stars: 265
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 44
+forks: 45
 pushed_at: "2026-12-23T21:19:48Z"
 ---
 ## What it is

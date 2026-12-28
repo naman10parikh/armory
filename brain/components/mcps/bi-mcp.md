@@ -8,13 +8,13 @@ source_url: https://github.com/whoamiTM/bi-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-23T01:54:58Z"
+pushed_at: "2026-12-28T02:12:16Z"
 ---
 ## What it is
 Connects AI assistants like Claude to Blue Iris security camera software, enabling natural language queries about camera status, alerts, and configurations.

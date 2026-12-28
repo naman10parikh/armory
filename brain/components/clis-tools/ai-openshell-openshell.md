@@ -8,14 +8,14 @@ source_url: https://github.com/ai-openshell/openshell
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 22819
+stars: 22831
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2217
-pushed_at: "2026-12-28T04:23:05Z"
+forks: 2215
+pushed_at: "2026-12-28T17:33:15Z"
 ---
 ## What it is
 OpenShell is the safe, private runtime for autonomous AI agents.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-11-03T09:47:50Z"
+pushed_at: "2026-12-28T03:28:48Z"
 ---
 ## What it is
 MCP server `Fastn`, catalogued on PulseMCP. Dynamically registers and executes tools across multiple services, enabling seamless integration and real-time operations through a flexible, API-driven platform with robust logging and error handling.

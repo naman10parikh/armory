@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T13:02:25Z"
+pushed_at: "2026-12-23T08:27:06Z"
 ---
 ## What it is
 Cryptographic receipts for AI outputs — signed, chain-anchored, $0.001/call

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-08T13:19:30Z"
+pushed_at: "2026-12-23T09:40:40Z"
 ---
 ## What it is
 A Cloudflare Workers-based wrapper that normalizes NYCU Library MCP server responses into Markdown and structured content, ensuring any MCP-compatible AI workspace receives complete item-level data for catalog searches and account queries.

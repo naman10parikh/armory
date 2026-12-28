@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-22T14:43:34Z"
+pushed_at: "2026-12-28T14:13:29Z"
 ---
 ## What it is
 Agent tools for the Ophis intent-based DEX: parse, quote, build, relay orders, look up fee tiers.

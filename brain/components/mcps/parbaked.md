@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T13:42:39Z"
+pushed_at: "2026-12-28T09:27:10Z"
 ---
 ## What it is
 Scaffold invite-only Python/FastAPI apps: auth, admin dashboard, dev server, deploy to fly.io.

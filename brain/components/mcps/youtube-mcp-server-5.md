@@ -8,12 +8,12 @@ source_url: https://github.com/wynandw87/claude-code-youtube-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 23
+stars: 24
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14
+forks: 17
 pushed_at: "2026-12-08T08:24:18Z"
 ---
 ## What it is

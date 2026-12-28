@@ -8,14 +8,14 @@ source_url: https://github.com/uditgoenka/autoresearch
 license: MIT
 cli_compat: [claude, codex, opencode]
 maturity: experimental
-stars: 6994
+stars: 7005
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 500
-pushed_at: "2026-12-01T09:22:44Z"
+forks: 503
+pushed_at: "2026-12-27T15:12:17Z"
 ---
 ## What it is
 A general version of Karpathy's autoresearch loop: change, score, keep only what scores better.

@@ -8,13 +8,13 @@ source_url: https://github.com/TMHSDigital/steam-mcp
 license: Creative Commons Attribution Non Commercial No Derivatives 4.0 International
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-11-29T20:25:49Z"
+forks: 5
+pushed_at: "2026-12-27T01:23:23Z"
 ---
 ## What it is
 MCP server providing 25 tools to query Steam store data, player statistics, achievements, reviews, pricing, workshop items, leaderboards, inventory, and player profiles for AI-powered IDEs like Cursor.

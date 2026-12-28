@@ -8,14 +8,14 @@ source_url: https://github.com/idaholab/moose
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2456
+stars: 2459
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1284
-pushed_at: "2026-12-25T09:57:50Z"
+forks: 1286
+pushed_at: "2026-12-28T10:16:48Z"
 ---
 ## What it is
 Multiphysics Object Oriented Simulation Environment: A robust, modern, extendable, finite element/finite volume framework that excels at creating complex multiphysics simulations.

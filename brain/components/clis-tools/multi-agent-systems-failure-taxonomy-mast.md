@@ -8,7 +8,7 @@ source_url: https://github.com/multi-agent-systems-failure-taxonomy/MAST
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 447
+stars: 448
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

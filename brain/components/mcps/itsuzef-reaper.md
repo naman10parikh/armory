@@ -8,12 +8,12 @@ source_url: https://github.com/bonfire-audio/reaper-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 221
+stars: 234
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 46
-pushed_at: "2026-12-21T15:13:23Z"
+pushed_at: "2026-12-23T17:43:26Z"
 ---
 ## What it is
 MCP server `REAPER`, catalogued on PulseMCP. Bridges REAPER digital audio workstation with external tools, enabling comprehensive control for music production tasks including project management, track operations, MIDI composition, and mixing without direct interface navigation.

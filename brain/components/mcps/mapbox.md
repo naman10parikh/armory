@@ -12,8 +12,8 @@ stars: 381
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 49
-pushed_at: "2026-12-22T14:12:10Z"
+forks: 50
+pushed_at: "2026-12-23T04:05:23Z"
 ---
 ## What it is
 MCP server `Mapbox`, catalogued on PulseMCP. Geospatial intelligence with geocoding, POI search, routing, and isochrones

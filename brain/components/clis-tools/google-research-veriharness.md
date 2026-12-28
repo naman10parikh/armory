@@ -8,7 +8,7 @@ source_url: https://github.com/google-research/veriharness
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 97
+stars: 98
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

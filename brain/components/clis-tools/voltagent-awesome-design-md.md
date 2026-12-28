@@ -8,13 +8,13 @@ source_url: https://github.com/VoltAgent/awesome-design-md
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 144154
+stars: 147759
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 15485
+forks: 15705
 pushed_at: "2026-12-21T15:13:32Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/lmnr-ai/lmnr
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 3580
+stars: 3602
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [observability, tracing, evals]
 mentions: 2
-forks: 272
-pushed_at: "2026-12-22T13:40:16Z"
+forks: 274
+pushed_at: "2026-12-28T17:23:50Z"
 ---
 ## What it is
 Laminar is an open-source platform for tracing, evaluating, and labeling LLM and agent pipelines with a TypeScript/Python SDK and a self-hostable backend.

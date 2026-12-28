@@ -13,7 +13,7 @@ related: []
 tags: [mcp, code-execution]
 stars: 65
 forks: 13
-pushed_at: "2026-12-20T18:17:29Z"
+pushed_at: "2026-12-28T15:34:15Z"
 ---
 ## What it is
 A Javascript code execution sandbox that uses v8 to isolate code to run AI generated javascript locally without fear. Supports heap snapshotting for persistent sessions.

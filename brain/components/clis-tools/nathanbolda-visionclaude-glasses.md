@@ -8,13 +8,13 @@ source_url: https://github.com/nathanbolda/visionclaude-glasses
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 73
+stars: 82
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 19
+forks: 29
 pushed_at: "2026-12-10T03:09:04Z"
 ---
 ## What it is

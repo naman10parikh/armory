@@ -8,13 +8,13 @@ source_url: https://github.com/google-research/ple
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 214
+stars: 222
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 106
+forks: 109
 pushed_at: "2026-12-22T07:24:13Z"
 ---
 ## What it is

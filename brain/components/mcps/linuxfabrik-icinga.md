@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-18T11:06:27Z"
+pushed_at: "2026-12-28T13:23:23Z"
 ---
 ## What it is
 MCP server `Icinga`, catalogued on PulseMCP. Bridge AI assistants to Icinga monitoring infrastructure for live host checks, acknowledgements, and downtimes.

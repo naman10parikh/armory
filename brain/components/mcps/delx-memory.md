@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-13T12:21:36Z"
+pushed_at: "2026-12-25T11:25:08Z"
 ---
 ## What it is
 Local-first persistent memory MCP: shared SQLite key/value store, searchable, TTL-aware and secret-safe.

@@ -8,13 +8,13 @@ source_url: https://github.com/fahniazz/shorts-studio-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1200
+stars: 1231
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, skills]
-forks: 165
+forks: 171
 pushed_at: "2026-12-22T04:40:22Z"
 ---
 ## What it is

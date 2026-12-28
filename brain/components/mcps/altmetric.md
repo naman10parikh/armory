@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-22T09:30:42Z"
+pushed_at: "2026-12-26T10:27:56Z"
 ---
 ## What it is
 MCP server `Altmetric`, catalogued on PulseMCP. Track research attention across news, policy documents, social media, and online platforms

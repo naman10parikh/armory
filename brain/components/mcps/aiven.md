@@ -12,8 +12,8 @@ stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 24
-pushed_at: "2026-12-22T14:27:23Z"
+forks: 25
+pushed_at: "2026-12-28T17:08:37Z"
 ---
 ## What it is
 MCP server `Aiven`, catalogued on PulseMCP. Provides direct access to Aiven's cloud database and messaging services, enabling management of PostgreSQL, Kafka, ClickHouse, Valkey, and OpenSearch infrastructure through the Aiven API.

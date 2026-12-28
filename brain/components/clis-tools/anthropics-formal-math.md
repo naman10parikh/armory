@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/formal-math
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2598
+stars: 2613
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 306
+forks: 313
 pushed_at: "2026-12-02T18:17:04Z"
 ---
 ## What it is

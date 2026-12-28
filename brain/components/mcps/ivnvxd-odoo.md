@@ -8,12 +8,12 @@ source_url: https://github.com/ivnvxd/mcp-server-odoo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 425
+stars: 428
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 190
-pushed_at: "2026-12-20T08:22:22Z"
+forks: 192
+pushed_at: "2026-12-27T08:22:21Z"
 ---
 ## What it is
 MCP server `Odoo ERP`, catalogued on PulseMCP. Connects to Odoo ERP systems via XML-RPC to enable searching, reading, creating, updating, and deleting business records with smart field optimization and comprehensive access controls for business process automation and data analysis workflows.

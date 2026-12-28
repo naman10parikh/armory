@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-22T12:18:52Z"
+pushed_at: "2026-12-27T07:02:49Z"
 ---
 ## What it is
 MCP server `VMware Aria Operations`, catalogued on PulseMCP. VMware Aria Operations monitoring with metrics, alerts, capacity, and anomaly detection tools.

@@ -8,13 +8,13 @@ source_url: https://github.com/wppoland/woocommerce-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-06T16:36:56Z"
+pushed_at: "2026-12-27T08:33:24Z"
 ---
 ## What it is
 Read-only MCP server for WooCommerce that enables answering questions about products, orders, sales, and blog posts via the WordPress REST API without needing plugins or write access.

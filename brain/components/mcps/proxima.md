@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 175
-pushed_at: "2026-12-21T11:22:29Z"
+pushed_at: "2026-12-28T17:31:59Z"
 ---
 ## What it is
 A local AI gateway that connects multiple AI providers (ChatGPT, Claude, Gemini, Perplexity) to your development environment via MCP tools, enabling coding, search, analysis, and more without API keys.

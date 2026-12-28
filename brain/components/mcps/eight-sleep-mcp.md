@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-13T10:03:06Z"
+pushed_at: "2026-12-25T11:23:20Z"
 ---
 ## What it is
 Unofficial Eight Sleep MCP server for sleep trends, temperature, alarms and gated pod control.

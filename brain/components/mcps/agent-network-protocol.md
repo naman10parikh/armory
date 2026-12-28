@@ -8,12 +8,12 @@ source_url: https://github.com/agent-network-protocol/AgentNetworkProtocol
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1504
+stars: 1508
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, multiagent-systems]
-forks: 114
+forks: 117
 pushed_at: "2026-12-17T14:38:06Z"
 ---
 ## What it is

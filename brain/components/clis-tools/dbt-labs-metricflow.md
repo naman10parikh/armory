@@ -8,14 +8,14 @@ source_url: https://github.com/dbt-labs/metricflow
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1962
+stars: 1964
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 244
-pushed_at: "2026-12-24T14:35:26Z"
+pushed_at: "2026-12-28T02:14:15Z"
 ---
 ## What it is
 MetricFlow allows you to define, build, and maintain metrics in code.

@@ -8,13 +8,13 @@ source_url: https://github.com/google/agents-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6644
+stars: 6655
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 772
+forks: 776
 pushed_at: "2026-12-23T10:19:51Z"
 ---
 ## What it is

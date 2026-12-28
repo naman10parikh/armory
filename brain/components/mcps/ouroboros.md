@@ -8,13 +8,13 @@ source_url: https://github.com/Q00/ouroboros
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6452
+stars: 6465
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 630
-pushed_at: "2026-12-20T19:53:10Z"
+forks: 631
+pushed_at: "2026-12-27T20:46:26Z"
 mentions: null
 ---
 ## What it is

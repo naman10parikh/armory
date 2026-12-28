@@ -12,8 +12,8 @@ stars: 180
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 31
-pushed_at: "2026-12-21T17:35:44Z"
+forks: 30
+pushed_at: "2026-12-28T04:45:55Z"
 ---
 ## What it is
 MCP server `JMAP Email`, catalogued on PulseMCP. Integrates with JMAP-compliant email servers to provide comprehensive email management including search, retrieval, mailbox operations, message actions, and composition with reply functionality.

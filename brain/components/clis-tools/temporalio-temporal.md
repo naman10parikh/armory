@@ -8,14 +8,14 @@ source_url: https://github.com/temporalio/temporal
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 25274
+stars: 25319
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2228
-pushed_at: "2026-12-25T17:22:04Z"
+forks: 2242
+pushed_at: "2026-12-28T04:47:28Z"
 ---
 ## What it is
 Temporal service

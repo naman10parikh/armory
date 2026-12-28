@@ -3,8 +3,8 @@ name: sarveshsea-m-moire
 type: mcps
 description: >
   Design system MCP server. 20 tools: extract design tokens from any URL, pull from Figma (REST or WebSocket) and Penpot, generate React + shadcn/ui components from specs, run WCAG audits, sync tokens bidirectionally.
-source_repo: sarveshsea/m-moire
-source_url: https://github.com/sarveshsea/m-moire
+source_repo: memi-design/memi
+source_url: https://github.com/memi-design/memi
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta

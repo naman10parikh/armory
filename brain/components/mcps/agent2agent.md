@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, general-purpose-implementations]
 forks: 0
-pushed_at: "2026-12-08T12:52:01Z"
+pushed_at: "2026-12-23T16:05:28Z"
 ---
 ## What it is
 Implementation of the Agent-to-Agent protocol

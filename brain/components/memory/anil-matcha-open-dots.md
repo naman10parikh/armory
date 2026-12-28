@@ -3,8 +3,8 @@ name: anil-matcha-open-dots
 type: memory
 description: >
   Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.
-source_repo: Anil-matcha/open-dots
-source_url: https://github.com/Anil-matcha/open-dots
+source_repo: Anil-matcha/suparagent
+source_url: https://github.com/Anil-matcha/suparagent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental

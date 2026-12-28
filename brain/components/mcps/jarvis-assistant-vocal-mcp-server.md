@@ -8,12 +8,12 @@ source_url: https://github.com/sosoj92/jarvis-assistant-vocal
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 590
+stars: 592
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 158
+forks: 160
 pushed_at: "2026-11-18T21:39:27Z"
 ---
 ## What it is

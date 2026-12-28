@@ -8,13 +8,13 @@ source_url: https://github.com/team-telnyx/telnyx-node
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 202
+stars: 203
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
 forks: 32
-pushed_at: "2026-12-21T03:26:55Z"
+pushed_at: "2026-12-28T16:00:50Z"
 ---
 ## What it is
 MCP server `Telnyx`, catalogued on PulseMCP. Integrates with Telnyx's telecommunications APIs for voice calling, SMS/MMS messaging, phone number management, and AI assistants

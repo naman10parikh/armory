@@ -8,13 +8,13 @@ source_url: https://github.com/InternLM/WildClawBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 540
+stars: 541
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, evals]
-forks: 69
+forks: 70
 pushed_at: "2026-12-18T07:02:35Z"
 ---
 ## What it is

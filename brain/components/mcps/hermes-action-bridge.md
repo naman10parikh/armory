@@ -8,13 +8,13 @@ source_url: https://github.com/TheBlueHouse75/hermes-action-bridge
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-16T18:47:21Z"
+pushed_at: "2026-12-23T03:39:52Z"
 ---
 ## What it is
 Enables external agents to delegate real-world actions to Hermes Agent via MCP tools such as hermes_run and hermes_plan.

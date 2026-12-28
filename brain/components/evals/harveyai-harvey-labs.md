@@ -8,13 +8,13 @@ source_url: https://github.com/harveyai/harvey-labs
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1784
+stars: 1791
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 341
+forks: 343
 pushed_at: "2026-12-23T00:57:32Z"
 ---
 ## What it is

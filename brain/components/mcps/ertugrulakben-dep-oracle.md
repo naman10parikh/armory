@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-16T21:26:22Z"
+pushed_at: "2026-12-26T12:24:19Z"
 ---
 ## What it is
 MCP server `dep-oracle`, catalogued on PulseMCP. Calculates trust scores for npm and Python dependencies, detecting zombie packages, typosquatting attempts, and supply chain risks.

@@ -8,14 +8,14 @@ source_url: https://github.com/mit-han-lab/pear
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1500
+stars: 1511
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 87
-pushed_at: "2026-12-24T01:56:50Z"
+pushed_at: "2026-12-28T06:08:07Z"
 ---
 ## What it is
 Training Reasoning Models in Simulation to Natively Use Real Robots

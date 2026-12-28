@@ -8,13 +8,13 @@ source_url: https://github.com/jiale18219-dotcom/windsurf-search-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 7
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-08-20T17:19:12Z"
+pushed_at: "2026-12-23T07:30:29Z"
 ---
 ## What it is
 MCP server and CLI for Windsurf/Devin server-side web search, exposing a web_search tool that returns JSON hits from the GetWebSearchResults API.

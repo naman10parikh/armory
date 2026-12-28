@@ -8,13 +8,13 @@ source_url: https://github.com/Bennettxai/FounderOS
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2605
+stars: 2665
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 604
+forks: 617
 pushed_at: "2026-12-28T03:08:41Z"
 ---
 ## What it is

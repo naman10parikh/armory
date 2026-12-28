@@ -8,13 +8,13 @@ source_url: https://github.com/walkinglabs/learn-harness-engineering
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27541
+stars: 27641
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3175
+forks: 3187
 pushed_at: "2026-11-24T07:42:47Z"
 ---
 ## What it is

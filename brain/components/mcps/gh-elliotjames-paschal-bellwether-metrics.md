@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-22T12:55:42Z"
+pushed_at: "2026-12-28T12:45:17Z"
 ---
 ## What it is
 MCP server `Bellwether Metrics`, catalogued on PulseMCP. Live prediction market data from Polymarket and Kalshi with VWAP pricing and reportability.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, coding-agents]
-stars: 878
+stars: 880
 forks: 130
-pushed_at: "2026-12-22T04:04:41Z"
+pushed_at: "2026-12-28T07:09:51Z"
 ---
 ## What it is
 A MCP Server that enhance your IDE with AI-powered assistance for Intlayer i18n / CMS tool: smart CLI access, access to the docs.

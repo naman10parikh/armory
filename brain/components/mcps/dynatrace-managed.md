@@ -8,12 +8,12 @@ source_url: https://github.com/dynatrace-oss/dynatrace-managed-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 36
+stars: 37
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-12-21T11:41:34Z"
+pushed_at: "2026-12-28T06:21:38Z"
 ---
 ## What it is
 MCP server `Dynatrace Managed`, catalogued on PulseMCP. Integrates with self-hosted Dynatrace Managed environments to access logs, events, metrics, problems, and entity data.

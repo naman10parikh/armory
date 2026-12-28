@@ -8,13 +8,13 @@ source_url: https://github.com/bestagentkits/cloud-harness-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 120
+stars: 121
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 47
-pushed_at: "2026-12-17T04:16:59Z"
+pushed_at: "2026-12-23T18:44:58Z"
 ---
 ## What it is
 Enables AI clients to securely operate isolated coding workspaces with file, command, Git, and deployment tools via authenticated remote MCP.

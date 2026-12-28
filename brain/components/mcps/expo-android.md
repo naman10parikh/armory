@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-20T23:04:29Z"
+pushed_at: "2026-12-27T17:08:48Z"
 ---
 ## What it is
 MCP server for Android emulator automation via ADB.

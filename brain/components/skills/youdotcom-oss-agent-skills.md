@@ -8,13 +8,13 @@ source_url: https://github.com/youdotcom-oss/agent-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 115
+stars: 116
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 17
+forks: 18
 pushed_at: "2026-12-18T19:26:51Z"
 ---
 ## What it is

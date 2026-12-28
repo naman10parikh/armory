@@ -8,11 +8,11 @@ source_url: https://github.com/tacticlaunch/mcp-linear
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 151
+stars: 152
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 42
+forks: 43
 pushed_at: "2026-11-13T18:44:58Z"
 ---
 ## What it is

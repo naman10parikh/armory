@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [britfix, cc-notify]
 tags: [claude-code, hooks]
-stars: 731
-forks: 120
-pushed_at: "2026-11-28T22:30:50Z"
+stars: 751
+forks: 121
+pushed_at: "2026-12-28T16:00:58Z"
 ---
 ## What it is
 A lightweight CLI tool for real-time communication between Claude Code sub-agents through hooks, with @-mention targeting, a live monitoring dashboard and no dependencies. It was described as unstable when it was listed.

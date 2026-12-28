@@ -8,14 +8,14 @@ source_url: https://github.com/open-jarvis/OpenJarvis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23817
+stars: 24542
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5931
-pushed_at: "2026-12-25T06:10:03Z"
+forks: 6117
+pushed_at: "2026-12-28T06:14:05Z"
 ---
 ## What it is
 Personal AI, On Personal Devices

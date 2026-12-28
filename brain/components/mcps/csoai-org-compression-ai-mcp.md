@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-22T02:43:12Z"
+pushed_at: "2026-12-27T06:05:30Z"
 ---
 ## What it is
 MCP server `Compression AI`, catalogued on PulseMCP. AI-assisted data compression and archive management tools.
