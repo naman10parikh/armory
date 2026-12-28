@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-17T16:55:10Z"
+pushed_at: "2026-12-21T23:14:54Z"
 ---
 ## What it is
 A FastMCP server that suggests wikilinks for Obsidian notes based on a pre-computed knowledge graph, helping surface connections while writing.

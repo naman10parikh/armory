@@ -13,7 +13,7 @@ related: [ccometixline-claude-code-statusline, claudia-statusline]
 tags: [claude-code, status-lines]
 stars: 1189
 forks: 86
-pushed_at: "2026-12-20T07:36:57Z"
+pushed_at: "2026-12-28T12:13:48Z"
 ---
 ## What it is
 A vim-style powerline statusline for Claude Code with real-time usage tracking, git integration, custom themes, and more

@@ -8,13 +8,13 @@ source_url: https://github.com/sorcerai/skill-router
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-21T16:00:04Z"
+pushed_at: "2026-12-26T04:19:47Z"
 ---
 ## What it is
 A lazy router for Claude Code skills that exposes a library of skills through search, load, and reindex MCP tools, reducing context usage by only loading skills on demand.

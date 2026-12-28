@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-12-02T15:59:51Z"
+pushed_at: "2026-12-23T13:46:59Z"
 ---
 ## What it is
 MCP server `GreptimeDB`, catalogued on PulseMCP. Enables AI interaction with GreptimeDB time-series databases through MySQL protocol for data exploration, analysis, and SQL query execution with built-in security protections.

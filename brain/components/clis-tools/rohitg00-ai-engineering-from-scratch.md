@@ -8,14 +8,14 @@ source_url: https://github.com/rohitg00/ai-engineering-from-scratch
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 84196
+stars: 84447
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 15221
-pushed_at: "2026-12-25T20:40:03Z"
+forks: 15279
+pushed_at: "2026-12-26T14:36:32Z"
 ---
 ## What it is
 Learn AI Engineering! Learn it. Build it. Ship it for others.

@@ -12,8 +12,8 @@ stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-12-14T23:25:30Z"
+forks: 2
+pushed_at: "2026-12-27T10:06:02Z"
 ---
 ## What it is
 MCP server `MolTrust`, catalogued on PulseMCP. Molecular trust scoring and verification for computational chemistry and drug discovery workflows.

@@ -8,12 +8,12 @@ source_url: https://github.com/microsoftdocs/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2061
+stars: 2071
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 304
-pushed_at: "2026-12-17T01:36:58Z"
+forks: 306
+pushed_at: "2026-12-23T03:03:55Z"
 ---
 ## What it is
 MCP server `Microsoft Learn`, catalogued on PulseMCP. Enables AI agents to bring trusted and up-to-date information directly from Microsoft's official documentation

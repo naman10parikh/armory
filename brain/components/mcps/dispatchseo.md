@@ -8,13 +8,13 @@ source_url: https://github.com/NeoZi12/dispatchseo
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 106
+stars: 107
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
-pushed_at: "2026-12-21T06:05:02Z"
+forks: 20
+pushed_at: "2026-12-28T06:07:39Z"
 ---
 ## What it is
 Turn Claude Code into your SEO manager with keyword research, content pipeline that ships pull requests, rank tracking, and a dashboard.

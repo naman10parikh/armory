@@ -8,11 +8,11 @@ source_url: https://github.com/sonirico/mcp-shell
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 115
+stars: 116
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 20
+forks: 21
 pushed_at: "2026-09-25T17:23:34Z"
 ---
 ## What it is

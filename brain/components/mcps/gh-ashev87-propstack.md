@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-20T16:32:38Z"
+pushed_at: "2026-12-21T21:35:32Z"
 ---
 ## What it is
 MCP server `Propstack`, catalogued on PulseMCP. Propstack CRM integration for contacts, properties, deals, and viewings.

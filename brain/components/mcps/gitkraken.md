@@ -8,11 +8,11 @@ source_url: https://github.com/gitkraken/gk-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 473
+stars: 477
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 385
+forks: 390
 pushed_at: "2026-12-16T11:11:07Z"
 ---
 ## What it is

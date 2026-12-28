@@ -8,14 +8,14 @@ source_url: https://github.com/ai-job-search-dev/community-portals
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 38
+stars: 39
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 43
-pushed_at: "2026-12-25T09:01:59Z"
+forks: 45
+pushed_at: "2026-12-26T14:29:46Z"
 ---
 ## What it is
 Job portal search skills for ai-job-search: one folder per job board, each maintained by the community.

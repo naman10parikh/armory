@@ -8,14 +8,14 @@ source_url: https://github.com/Farama-Foundation/Minigrid
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2564
+stars: 2563
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 694
-pushed_at: "2026-12-22T18:33:57Z"
+forks: 698
+pushed_at: "2026-12-28T07:58:10Z"
 ---
 ## What it is
 Simple and easily configurable grid world environments for reinforcement learning

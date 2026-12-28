@@ -8,13 +8,13 @@ source_url: https://github.com/forgemeshlabs/agent-readiness-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T08:26:28Z"
+pushed_at: "2026-12-23T08:26:44Z"
 ---
 ## What it is
 Scans any website to generate an Agent Readiness Report based on the ASO framework, evaluating agent discoverability, trust, interoperability, and commerce readiness.

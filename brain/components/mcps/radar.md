@@ -8,13 +8,13 @@ source_url: https://github.com/skyhook-io/radar
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4506
+stars: 4569
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 299
-pushed_at: "2026-12-21T16:33:28Z"
+forks: 309
+pushed_at: "2026-12-28T12:36:05Z"
 mentions: 1
 ---
 ## What it is

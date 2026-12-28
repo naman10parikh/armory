@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 9
-pushed_at: "2026-12-25T02:16:22Z"
+forks: 10
+pushed_at: "2026-12-28T02:18:10Z"
 ---
 ## What it is
 Comprehensive LLM evaluation at scale: A production-ready framework for evaluating large language models across multiple benchmarks.

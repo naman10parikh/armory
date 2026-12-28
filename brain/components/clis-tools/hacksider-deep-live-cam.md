@@ -8,14 +8,14 @@ source_url: https://github.com/hacksider/Deep-Live-Cam
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 102303
+stars: 102819
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 14875
-pushed_at: "2026-12-20T02:03:05Z"
+forks: 14929
+pushed_at: "2026-12-27T06:15:11Z"
 ---
 ## What it is
 real time face swap and one-click video deepfake with only a single image

@@ -8,13 +8,13 @@ source_url: https://github.com/omarshahine/HomeClaw
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 219
+stars: 223
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 31
-pushed_at: "2026-12-21T10:31:31Z"
+forks: 32
+pushed_at: "2026-12-26T17:39:38Z"
 ---
 ## What it is
 Enables AI assistants to control Apple HomeKit smart home accessories, scenes, and automations via MCP tools.

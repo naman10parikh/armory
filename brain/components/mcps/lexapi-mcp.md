@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T00:01:28Z"
+pushed_at: "2026-12-28T09:47:35Z"
 ---
 ## What it is
 Enables querying EU legal documents, case law, and citation graphs through natural language using the LexAPI.

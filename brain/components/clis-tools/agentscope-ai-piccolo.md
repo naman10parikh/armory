@@ -8,14 +8,14 @@ source_url: https://github.com/agentscope-ai/Piccolo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 98
+stars: 99
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 7
-pushed_at: "2026-12-23T09:39:23Z"
+pushed_at: "2026-12-28T10:18:11Z"
 ---
 ## What it is
 Piccolo: 4B, 9B and 27B decision models for agent tool review, context retention and data workflows, with an interactive Arena.

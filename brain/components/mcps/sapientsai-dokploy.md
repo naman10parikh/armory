@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-18T18:32:11Z"
+pushed_at: "2026-12-27T22:52:00Z"
 ---
 ## What it is
 MCP server `Dokploy`, catalogued on PulseMCP. Integrates with Dokploy's self-hosted PaaS for deployment management, database orchestration, and infrastructure automation via 13 consolidated action-based tools.

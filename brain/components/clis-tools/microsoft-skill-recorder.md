@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/skill-recorder
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6048
+stars: 6061
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 680
+forks: 681
 pushed_at: "2026-11-25T11:44:37Z"
 ---
 ## What it is

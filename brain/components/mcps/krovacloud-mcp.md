@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T08:25:42Z"
+pushed_at: "2026-12-28T11:51:12Z"
 ---
 ## What it is
 MCP server for interacting with the Krova Cloud API, enabling AI assistants like Claude to manage cloud resources.

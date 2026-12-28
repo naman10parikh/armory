@@ -8,14 +8,14 @@ source_url: https://github.com/axolotl-ai-cloud/axolotl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12824
+stars: 12828
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1509
-pushed_at: "2026-12-23T10:05:37Z"
+forks: 1516
+pushed_at: "2026-12-25T18:23:23Z"
 ---
 ## What it is
 Go ahead and axolotl questions

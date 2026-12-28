@@ -8,14 +8,14 @@ source_url: https://github.com/block/buzz-app
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 379
+stars: 383
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 373
-pushed_at: "2026-12-25T20:26:33Z"
+forks: 375
+pushed_at: "2026-12-28T09:18:36Z"
 ---
 ## What it is
 A new desktop/web app experience for buzz

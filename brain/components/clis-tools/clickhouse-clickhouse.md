@@ -8,14 +8,14 @@ source_url: https://github.com/ClickHouse/ClickHouse
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 51768
+stars: 51810
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9532
-pushed_at: "2026-12-25T07:33:55Z"
+forks: 9555
+pushed_at: "2026-12-28T12:45:21Z"
 ---
 ## What it is
 ClickHouse® is a real-time analytics database management system

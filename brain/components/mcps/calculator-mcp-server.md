@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/calculator-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
 forks: 0
-pushed_at: "2026-12-21T08:11:34Z"
+pushed_at: "2026-12-26T14:03:13Z"
 ---
 ## What it is
 A calculator MCP server that lets any LLM verify mathematical computations. Evaluate, simplify, and differentiate expressions via a single tool. Powered by math.js v15.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T15:47:57Z"
+pushed_at: "2026-12-24T02:34:10Z"
 ---
 ## What it is
 Hardware trust layer for sovereign AI that attests firmware trust state and gates AI inference on verified results.

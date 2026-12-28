@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T16:08:32Z"
+pushed_at: "2026-12-22T00:40:05Z"
 ---
 ## What it is
 Enables search and retrieval of Shakespeare monologue metadata including character, play, first line, and paraphrases through various tools.

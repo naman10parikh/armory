@@ -8,12 +8,12 @@ source_url: https://github.com/chuprinadaria/ua-slang-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3
+stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-21T14:09:09Z"
+pushed_at: "2026-12-27T12:39:30Z"
 ---
 ## What it is
 MCP server `UA Slang`, catalogued on PulseMCP. Daily-updated dictionary of contemporary Ukrainian internet slang and memes scraped from Threads.

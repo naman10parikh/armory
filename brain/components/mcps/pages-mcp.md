@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-19T22:48:40Z"
+pushed_at: "2026-12-23T16:59:55Z"
 ---
 ## What it is
 Enables uploading and serving static websites via MCP tools, with automatic path prefix injection for multi-file sites.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-02T08:09:25Z"
+pushed_at: "2026-12-26T08:55:39Z"
 ---
 ## What it is
 MCP server `Parlay`, catalogued on PulseMCP. Aggregates prediction market data from Polymarket, Kalshi, Limitless, and Manifold.

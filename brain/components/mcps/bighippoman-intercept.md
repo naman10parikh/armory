@@ -8,12 +8,12 @@ source_url: https://github.com/bighippoman/intercept-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-04T07:07:16Z"
+pushed_at: "2026-12-23T04:50:20Z"
 ---
 ## What it is
 MCP server `Intercept`, catalogued on PulseMCP. Fetches URLs as clean markdown with multi-tier fallback.

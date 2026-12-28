@@ -8,13 +8,13 @@ source_url: https://github.com/getsentry/MobileBuildMCP
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6679
+stars: 6695
 verified_at: 2026-05-26
 related: []
 tags: [mcp]
 eval_score: 1
-forks: 335
-pushed_at: "2026-12-17T02:18:23Z"
+forks: 334
+pushed_at: "2026-12-23T02:09:09Z"
 mentions: 1
 ---
 

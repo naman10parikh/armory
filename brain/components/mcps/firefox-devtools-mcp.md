@@ -8,12 +8,12 @@ source_url: https://github.com/mozilla/firefox-devtools-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 694
+stars: 709
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 85
+forks: 89
 pushed_at: "2026-12-14T09:47:33Z"
 ---
 ## What it is

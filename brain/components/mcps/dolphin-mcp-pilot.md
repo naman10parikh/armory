@@ -8,12 +8,12 @@ source_url: https://github.com/iflytek/dolphin-mcp-pilot
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 23
+forks: 25
 pushed_at: "2026-11-30T08:35:20Z"
 ---
 ## What it is

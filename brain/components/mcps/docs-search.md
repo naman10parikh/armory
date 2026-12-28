@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T08:48:20Z"
+pushed_at: "2026-12-26T07:22:36Z"
 ---
 ## What it is
 Enables AI agents to search project documentation via a semantic index, returning relevant markdown files to read before editing code.

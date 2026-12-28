@@ -8,13 +8,13 @@ source_url: https://github.com/AKzar1el/mcp-web-validator
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-12-15T19:13:51Z"
+forks: 1
+pushed_at: "2026-12-22T19:14:33Z"
 ---
 ## What it is
 Enables AI coding assistants to validate HTML/CSS markup using W3C APIs, perform technical SEO audits, check broken links, and validate JSON-LD schemas directly in local workspaces.

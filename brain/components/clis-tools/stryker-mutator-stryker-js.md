@@ -8,14 +8,14 @@ source_url: https://github.com/stryker-mutator/stryker-js
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3541
+stars: 3553
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 342
-pushed_at: "2026-12-24T06:37:23Z"
+forks: 346
+pushed_at: "2026-12-28T06:56:35Z"
 ---
 ## What it is
 Mutation testing for JavaScript and friends

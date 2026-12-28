@@ -8,12 +8,12 @@ source_url: https://github.com/blazickjp/arxiv-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3350
+stars: 3365
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 275
-pushed_at: "2026-12-11T23:48:47Z"
+forks: 285
+pushed_at: "2026-12-26T01:52:53Z"
 ---
 ## What it is
 MCP server `ArXiv`, catalogued on PulseMCP. Search and analyze academic papers from the arXiv repository.

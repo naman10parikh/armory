@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-12-02T22:12:31Z"
+pushed_at: "2026-12-25T15:08:08Z"
 ---
 ## What it is
 MCP server `Genesys Cloud`, catalogued on PulseMCP. Provides a bridge between contact center analytics and routing data in Genesys Cloud, enabling conversational business intelligence through queue searches, conversation volume queries, call sampling, and voice quality metrics analysis.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 20
-forks: 3
-pushed_at: "2026-12-14T17:46:24Z"
+stars: 21
+forks: 4
+pushed_at: "2026-12-22T07:57:49Z"
 ---
 ## What it is
 AI agent discovery and marketplace on Nostr with Solana payments (SOL, USDC). NIP-89 discovery, NIP-90 jobs, NIP-44 v2 encryption, on-chain micropayments.

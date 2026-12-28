@@ -8,12 +8,12 @@ source_url: https://github.com/alejandro-technology/opencode-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
+forks: 4
 pushed_at: "2026-12-17T13:49:41Z"
 ---
 ## What it is

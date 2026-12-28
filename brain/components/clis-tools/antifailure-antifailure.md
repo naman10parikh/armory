@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 14
-pushed_at: "2026-12-25T18:59:08Z"
+pushed_at: "2026-12-28T12:46:03Z"
 ---
 ## What it is
 A disposable copy of your production stack for every pull request: masked Postgres, contained third-party APIs, and agents that use your app like people.

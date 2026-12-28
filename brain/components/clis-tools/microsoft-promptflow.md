@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/promptflow
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11299
+stars: 11300
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1123
+forks: 1124
 pushed_at: "2026-11-22T21:33:23Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/earendil-works/pi
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 129547
+stars: 130148
 eval_score: null
-mentions: 12
+mentions: 13
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 16830
-pushed_at: "2026-12-25T02:31:29Z"
+forks: 16951
+pushed_at: "2026-12-28T02:37:20Z"
 ---
 ## What it is
 AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-09-03T17:44:04Z"
+pushed_at: "2026-12-22T19:26:17Z"
 ---
 ## What it is
 MCP server `Android Debug Bridge`, catalogued on PulseMCP. Integrates with Android devices through ADB commands to enable app management, UI interaction, screenshot capture, and automated testing workflows.

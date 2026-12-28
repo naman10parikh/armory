@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-13T19:33:44Z"
+pushed_at: "2026-12-28T10:03:54Z"
 ---
 ## What it is
 MCP server `ReplenishRadar`, catalogued on PulseMCP. Multi-channel inventory intelligence for Shopify and Amazon with stockout risk analysis, demand forecasts, and purchase order management.

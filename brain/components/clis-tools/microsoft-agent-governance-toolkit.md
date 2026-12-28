@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/agent-governance-toolkit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6863
+stars: 6870
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1106
-pushed_at: "2026-12-25T15:28:04Z"
+forks: 1109
+pushed_at: "2026-12-28T09:15:47Z"
 ---
 ## What it is
 AI Agent Governance Toolkit — Policy enforcement, zero-trust identity, execution sandboxing, and reliability engineering for autonomous AI agents. Covers 10/10 OWASP Agentic Top 10.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-08T19:02:10Z"
+pushed_at: "2026-12-25T11:22:37Z"
 ---
 ## What it is
 Precision-audited astrology MCP for natal charts, transits, synastry and moon phases. No API key.

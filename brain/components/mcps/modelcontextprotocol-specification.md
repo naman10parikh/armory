@@ -8,14 +8,14 @@ source_url: https://github.com/modelcontextprotocol/specification
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10008
+stars: 10030
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 1973
-pushed_at: "2026-12-25T17:22:47Z"
+forks: 1972
+pushed_at: "2026-12-28T08:08:10Z"
 ---
 ## What it is
 Specification and documentation for the Model Context Protocol

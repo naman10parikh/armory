@@ -8,13 +8,13 @@ source_url: https://github.com/Thefrizzy1/MCP-Manager
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-04T12:43:10Z"
+forks: 1
+pushed_at: "2026-12-22T22:10:50Z"
 ---
 ## What it is
 A self-hosted MCP server for homelabs with ~193 tools covering media, home automation, productivity, infrastructure, and public APIs, featuring a web dashboard for configuration and health monitoring.

@@ -8,13 +8,13 @@ source_url: https://github.com/china-qijizhifeng/agentic-harness-engineering
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1019
+stars: 1023
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 111
+forks: 112
 pushed_at: "2026-10-30T15:21:26Z"
 ---
 ## What it is

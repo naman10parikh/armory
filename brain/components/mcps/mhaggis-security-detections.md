@@ -8,11 +8,11 @@ source_url: https://github.com/mhaggis/security-detections-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 534
+stars: 535
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 87
+forks: 86
 pushed_at: "2026-11-04T19:14:27Z"
 ---
 ## What it is

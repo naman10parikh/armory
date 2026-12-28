@@ -8,13 +8,13 @@ source_url: https://github.com/sergiudanstan/r-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-25T20:49:38Z"
+pushed_at: "2026-12-24T20:34:07Z"
 ---
 ## What it is
 Enables AI assistants to execute R code, create visualizations, analyze data, and manage packages through a local Rscript CLI.

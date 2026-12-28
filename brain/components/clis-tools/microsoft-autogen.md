@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/autogen
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 62013
+stars: 62048
 eval_score: null
 mentions: 8
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 9471
+forks: 9484
 pushed_at: "2026-11-12T10:19:36Z"
 ---
 ## What it is

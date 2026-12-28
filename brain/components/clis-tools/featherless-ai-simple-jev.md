@@ -8,7 +8,7 @@ source_url: https://github.com/featherless-ai/simple-jev
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 668
+stars: 670
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

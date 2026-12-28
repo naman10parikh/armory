@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
 forks: 1
-pushed_at: "2026-12-10T16:53:49Z"
+pushed_at: "2026-12-28T09:50:53Z"
 ---
 ## What it is
 Free Claude skills for growth and app marketing: growth loops, North Star metric, trial-to-paid, paywalls, lead magnets, app store optimization, Apple Ads and app attribution. Install with npx skills add or as a Claude Code plugin.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 25
-pushed_at: "2026-12-21T02:02:05Z"
+pushed_at: "2026-12-24T01:52:59Z"
 ---
 ## What it is
 Official MCP server for kintone, enabling AI assistants to manage kintone apps, records, and settings through natural language.

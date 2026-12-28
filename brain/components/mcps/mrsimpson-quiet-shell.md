@@ -8,12 +8,12 @@ source_url: https://github.com/mrsimpson/quiet-shell-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-20T21:13:46Z"
+pushed_at: "2026-12-24T00:44:38Z"
 ---
 ## What it is
 MCP server `Quiet Shell`, catalogued on PulseMCP. Executes shell commands with intelligent output filtering that reduces context consumption by extracting only errors and important information using configurable regex templates for common development tools.

@@ -8,7 +8,7 @@ source_url: https://github.com/moorcheh-ai/memanto
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2538
+stars: 2543
 eval_score: null
 verified_at: 2026-05-27
 related: []

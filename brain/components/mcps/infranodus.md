@@ -8,12 +8,12 @@ source_url: https://github.com/infranodus/mcp-server-infranodus
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 106
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-12-18T18:07:07Z"
+forks: 28
+pushed_at: "2026-12-26T13:10:39Z"
 ---
 ## What it is
 MCP server `InfraNodus`, catalogued on PulseMCP. Find content gaps, get an overview, and build ontology of any text or public discourse for research, SEO, and content creation

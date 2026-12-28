@@ -8,13 +8,13 @@ source_url: https://github.com/Vincentwei1021/video-shotcraft
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28906
+stars: 29541
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2631
+forks: 2693
 pushed_at: "2026-12-24T12:43:55Z"
 ---
 ## What it is

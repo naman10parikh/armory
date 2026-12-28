@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-19T17:27:20Z"
+pushed_at: "2026-12-26T14:03:01Z"
 ---
 ## What it is
 Enables LLM clients to encode, decode, and transform data using CyberChef operations via an MCP server that interfaces with the CyberChef API.

@@ -8,14 +8,14 @@ source_url: https://github.com/ml-explore/mlx
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 29576
+stars: 29651
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2567
-pushed_at: "2026-12-21T09:58:45Z"
+forks: 2602
+pushed_at: "2026-12-28T10:05:48Z"
 ---
 ## What it is
 MLX: An array framework for Apple silicon

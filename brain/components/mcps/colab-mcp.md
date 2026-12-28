@@ -8,12 +8,12 @@ source_url: https://github.com/googlecolab/colab-mcp
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2011
+stars: 2254
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 329
+forks: 362
 pushed_at: "2026-06-23T21:04:25Z"
 ---
 ## What it is

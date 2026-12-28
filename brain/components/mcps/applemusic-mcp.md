@@ -8,13 +8,13 @@ source_url: https://github.com/epheterson/applemusic-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 154
+stars: 160
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 29
-pushed_at: "2026-12-12T02:11:33Z"
+forks: 31
+pushed_at: "2026-12-26T19:53:04Z"
 ---
 ## What it is
 MCP server for Apple Music that lets AI assistants manage playlists, control playback, and browse the music library.

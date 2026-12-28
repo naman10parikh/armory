@@ -8,14 +8,14 @@ source_url: https://github.com/razzant/ouroboros
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1832
+stars: 1852
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 717
-pushed_at: "2026-12-21T16:31:44Z"
+forks: 724
+pushed_at: "2026-12-28T12:04:22Z"
 ---
 ## What it is
 Ouroboros — self-creating AI agent. Born Feb 16, 2026.

@@ -8,13 +8,13 @@ source_url: https://github.com/RichardGuan1/eh-index-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-10-02T19:05:01Z"
+forks: 1
+pushed_at: "2026-12-27T03:47:51Z"
 ---
 ## What it is
 A read-only MCP server for E-Hentai and ExHentai, enabling gallery search, metadata retrieval, similar-gallery lookup, tag resolution, and authenticated favorites/archive access.

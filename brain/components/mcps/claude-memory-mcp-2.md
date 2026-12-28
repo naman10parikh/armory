@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-12T01:45:36Z"
+pushed_at: "2026-12-24T22:58:16Z"
 ---
 ## What it is
 Persistent, searchable per-project memory for Claude Code using DuckDB and vector search, with rule enforcement and a management UI.

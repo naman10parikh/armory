@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:43Z"
+pushed_at: "2026-12-23T10:48:07Z"
 ---
 ## What it is
 Enables secure communications with built-in EU AI Act compliance through the MCP protocol.

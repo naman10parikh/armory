@@ -8,13 +8,13 @@ source_url: https://github.com/toniher/substack-saved-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-20T17:52:47Z"
+pushed_at: "2026-12-27T17:52:31Z"
 ---
 ## What it is
 A local MCP server for managing saved Substack posts. Enables offline reading, searching, bookmarking, and unbookmarking of Substack content via CLI or MCP clients.

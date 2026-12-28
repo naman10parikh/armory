@@ -8,12 +8,12 @@ source_url: https://github.com/callstackincubator/agent-device
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5841
+stars: 5911
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 474
-pushed_at: "2026-12-21T13:57:26Z"
+forks: 494
+pushed_at: "2026-12-28T12:47:30Z"
 ---
 ## What it is
 MCP server `Agent Device`, catalogued on PulseMCP. Mobile and desktop device automation for AI agents, enabling control of iOS, Android, TV, and macOS applications.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-07-27T03:13:24Z"
+pushed_at: "2026-12-28T12:47:23Z"
 ---
 ## What it is
 MCP server `Kai (Kubernetes)`, catalogued on PulseMCP. Enables natural language interaction with Kubernetes clusters for managing pods, retrieving logs, and manipulating container environments without complex kubectl commands.

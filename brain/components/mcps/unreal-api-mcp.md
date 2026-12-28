@@ -8,13 +8,13 @@ source_url: https://github.com/Codeturion/unreal-api-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 103
+stars: 104
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-17T12:15:07Z"
+pushed_at: "2026-12-25T23:01:33Z"
 ---
 ## What it is
 Provides accurate Unreal Engine C++ API documentation to AI agents, preventing hallucinated signatures and incorrect includes.

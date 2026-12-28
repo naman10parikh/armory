@@ -8,12 +8,12 @@ source_url: https://github.com/controlplaneio-fluxcd/flux-operator
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 809
+stars: 810
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 82
-pushed_at: "2026-12-21T12:04:37Z"
+pushed_at: "2026-12-23T19:23:54Z"
 ---
 ## What it is
 MCP server `Flux GitOps`, catalogued on PulseMCP. Provides a bridge between Kubernetes GitOps operations and Flux CD ecosystem, enabling debugging, resource management, and workflow troubleshooting through specialized tools for log retrieval, reconciliation, and cluster context switching.

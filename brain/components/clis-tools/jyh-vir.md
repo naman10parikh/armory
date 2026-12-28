@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-25T16:45:18Z"
+pushed_at: "2026-12-27T18:42:03Z"
 ---
 ## What it is
 A Verification IR measured in two logics (Lean 4 and MetaPRL), against predictions preregistered before either arm's first proof

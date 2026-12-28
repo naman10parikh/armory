@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/Agensh
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2116
+stars: 2209
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 269
+forks: 282
 pushed_at: "2026-12-22T05:53:08Z"
 ---
 ## What it is

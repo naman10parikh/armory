@@ -8,13 +8,13 @@ source_url: https://github.com/Lexus2016/turbo_quant_memory
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-24T14:12:17Z"
+pushed_at: "2026-12-24T22:14:24Z"
 ---
 ## What it is
 Provides persistent, local-first memory with knowledge graph and hybrid search for AI coding agents, reducing token usage by storing decisions, patterns, and codebase context.

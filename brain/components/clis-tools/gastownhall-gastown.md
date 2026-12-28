@@ -8,13 +8,13 @@ source_url: https://github.com/gastownhall/gastown
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19203
+stars: 19210
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1723
+forks: 1727
 pushed_at: "2026-12-18T02:53:18Z"
 ---
 ## What it is

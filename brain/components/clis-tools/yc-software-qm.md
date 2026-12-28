@@ -8,14 +8,14 @@ source_url: https://github.com/yc-software/qm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16715
+stars: 16726
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2074
-pushed_at: "2026-12-25T18:13:32Z"
+forks: 2077
+pushed_at: "2026-12-28T08:58:12Z"
 ---
 ## What it is
 Multiplayer agent harness for teams

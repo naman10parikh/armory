@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 0
-pushed_at: "2026-12-21T07:42:09Z"
+pushed_at: "2026-12-28T07:43:57Z"
 ---
 ## What it is
 prompt2analytics is an open-source, chat-first data analytics engine built around the Model Context Protocol (MCP).

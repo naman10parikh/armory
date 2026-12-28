@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T15:41:46Z"
+pushed_at: "2026-12-22T16:35:53Z"
 ---
 ## What it is
 MCP server that lets Claude, Cursor, or any MCP-compatible client drive Sheepit projects — enabling campaign management, destination configuration, dashboard creation, and insights queries directly from a chat interface.

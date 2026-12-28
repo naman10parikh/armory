@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 30
-pushed_at: "2026-12-25T03:59:10Z"
+forks: 31
+pushed_at: "2026-12-28T04:47:09Z"
 ---
 ## What it is
 ExtractBench - A Benchmark for Schema-Guided Enterprise Document Extraction

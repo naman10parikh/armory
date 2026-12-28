@@ -8,11 +8,11 @@ source_url: https://github.com/zerodha/kite-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 343
+stars: 353
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 148
+forks: 157
 pushed_at: "2026-12-21T16:42:38Z"
 ---
 ## What it is

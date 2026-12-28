@@ -8,13 +8,13 @@ source_url: https://github.com/mfts/papermark
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9556
+stars: 9563
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1464
+forks: 1465
 pushed_at: "2026-08-28T15:58:25Z"
 ---
 ## What it is

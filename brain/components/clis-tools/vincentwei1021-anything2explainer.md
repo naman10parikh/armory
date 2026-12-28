@@ -8,13 +8,13 @@ source_url: https://github.com/Vincentwei1021/anything2explainer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4285
+stars: 4344
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 540
+forks: 543
 pushed_at: "2026-12-23T07:36:25Z"
 ---
 ## What it is

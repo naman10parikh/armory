@@ -8,14 +8,14 @@ source_url: https://github.com/th0rgal/sandboxed.sh
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 741
+stars: 742
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 74
-pushed_at: "2026-12-25T19:57:00Z"
+pushed_at: "2026-12-28T08:57:47Z"
 ---
 ## What it is
 All your AI providers, machines, and agent harnesses in one place. Free & native

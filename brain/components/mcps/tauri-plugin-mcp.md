@@ -8,12 +8,12 @@ source_url: https://github.com/P3GLEG/tauri-plugin-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 117
+stars: 118
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 35
+forks: 36
 pushed_at: "2026-12-01T21:50:05Z"
 ---
 ## What it is

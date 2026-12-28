@@ -8,14 +8,14 @@ source_url: https://github.com/juicedata/juicefs
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14870
+stars: 14888
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1415
-pushed_at: "2026-12-25T09:19:11Z"
+forks: 1424
+pushed_at: "2026-12-28T10:10:31Z"
 ---
 ## What it is
 JuiceFS is a distributed POSIX file system built on top of Redis and S3.

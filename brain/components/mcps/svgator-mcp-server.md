@@ -8,12 +8,12 @@ source_url: https://github.com/SVGator/mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
+forks: 0
 pushed_at: "2026-11-02T12:24:26Z"
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/taylorwilsdon/google_workspace_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3687
+stars: 3707
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1177
-pushed_at: "2026-12-21T14:09:10Z"
+forks: 1190
+pushed_at: "2026-12-27T00:02:55Z"
 ---
 ## What it is
 MCP server `Google Workspace`, catalogued on PulseMCP. Integrates with Google Workspace to enable seamless interaction with Gmail, Drive, Docs, and Calendar for searching emails, retrieving messages, managing events, and manipulating documents without context switching.

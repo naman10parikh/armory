@@ -8,11 +8,11 @@ source_url: https://github.com/alpacahq/alpaca-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1209
+stars: 1238
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 397
+forks: 401
 pushed_at: "2026-11-24T14:51:51Z"
 ---
 ## What it is

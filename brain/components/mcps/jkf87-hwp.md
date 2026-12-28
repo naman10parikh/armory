@@ -12,8 +12,8 @@ stars: 274
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 66
-pushed_at: "2026-12-06T07:38:29Z"
+forks: 69
+pushed_at: "2026-12-25T03:15:09Z"
 ---
 ## What it is
 MCP server `Hangul Word Processor`, catalogued on PulseMCP. Enables direct creation, editing, and formatting of Korean documents in Hangul Word Processor (HWP) format through Python or Node.js interfaces that control the HWP COM interface.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-12T12:24:01Z"
+pushed_at: "2026-12-27T08:31:10Z"
 ---
 ## What it is
 MCP server `Codex Browser Bridge`, catalogued on PulseMCP. Bridges Claude Code and other MCP agents to Codex Desktop's Chrome extension for tab management, navigation, DOM inspection, and browser interaction on Windows.

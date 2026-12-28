@@ -8,14 +8,14 @@ source_url: https://github.com/NandhaKishorM/laya
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 36512
+stars: 36556
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3267
-pushed_at: "2026-12-22T17:51:06Z"
+forks: 3273
+pushed_at: "2026-12-26T17:02:32Z"
 ---
 ## What it is
 Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.

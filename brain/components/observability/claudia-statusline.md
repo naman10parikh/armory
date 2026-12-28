@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: [ccometixline-claude-code-statusline, claude-powerline]
 tags: [claude-code, status-lines]
 stars: 37
-forks: 6
+forks: 7
 pushed_at: "2026-12-02T01:11:22Z"
 ---
 ## What it is

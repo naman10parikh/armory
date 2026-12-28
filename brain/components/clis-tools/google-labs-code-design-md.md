@@ -8,13 +8,13 @@ source_url: https://github.com/google-labs-code/design.md
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 30150
+stars: 30313
 eval_score: null
 mentions: 5
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2390
+forks: 2377
 pushed_at: "2026-12-10T15:10:39Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T10:46:46Z"
+pushed_at: "2026-12-28T10:49:27Z"
 ---
 ## What it is
 Enables sending messages to Discord via webhook URLs through a single tool.

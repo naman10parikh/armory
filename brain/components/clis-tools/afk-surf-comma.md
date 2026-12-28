@@ -8,14 +8,14 @@ source_url: https://github.com/AFK-surf/Comma
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 857
+stars: 864
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 77
-pushed_at: "2026-12-25T18:42:30Z"
+pushed_at: "2026-12-27T18:42:28Z"
 ---
 ## What it is
 Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.

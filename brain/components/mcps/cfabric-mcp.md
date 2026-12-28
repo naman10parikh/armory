@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-20T13:33:17Z"
+pushed_at: "2026-12-24T20:57:28Z"
 ---
 ## What it is
 Enables AI agents to perform corpus analysis tasks such as discovery, search, and data access via the Model Context Protocol.

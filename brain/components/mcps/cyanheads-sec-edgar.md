@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/secedgar-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-20T19:33:24Z"
+pushed_at: "2026-12-28T03:33:45Z"
 ---
 ## What it is
 MCP server `SEC EDGAR by cyanheads`, catalogued on PulseMCP. Query SEC EDGAR filings, XBRL financials, and company data with tools for company search, full-text filing search, financial data retrieval, and cross-company metric comparison.

@@ -8,7 +8,7 @@ source_url: https://github.com/thu-nics/C2C
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 800
+stars: 805
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10

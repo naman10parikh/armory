@@ -8,12 +8,12 @@ source_url: https://github.com/yawlabs/ssh-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-21T08:29:24Z"
+pushed_at: "2026-12-24T04:27:58Z"
 ---
 ## What it is
 MCP server `SSH`, catalogued on PulseMCP. Manages SSH environments, diagnoses connection issues, and enables remote operations including git, deployments, and server access.

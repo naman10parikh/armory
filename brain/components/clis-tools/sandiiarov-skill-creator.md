@@ -8,14 +8,14 @@ source_url: https://github.com/sandiiarov/skill-creator
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 603
+stars: 606
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 40
-pushed_at: "2026-06-03T00:23:19Z"
+forks: 41
+pushed_at: "2026-12-22T23:09:14Z"
 ---
 ## What it is
 Turn any MCP server, OpenAPI spec, or GraphQL endpoint into a CLI at runtime.

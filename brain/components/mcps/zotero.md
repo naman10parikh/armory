@@ -8,12 +8,12 @@ source_url: https://github.com/54yyyu/zotero-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6512
+stars: 6714
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 526
-pushed_at: "2026-12-12T22:56:52Z"
+forks: 552
+pushed_at: "2026-12-22T01:23:02Z"
 ---
 ## What it is
 MCP server `Zotero`, catalogued on PulseMCP. Enables direct interaction with Zotero reference management libraries for searching literature, retrieving metadata and full-text content, managing collections, and organizing research materials.

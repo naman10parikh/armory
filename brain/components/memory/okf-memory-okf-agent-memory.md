@@ -8,13 +8,13 @@ source_url: https://github.com/okf-memory/okf-agent-memory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 908
+stars: 912
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 75
+forks: 76
 pushed_at: "2026-12-10T20:45:29Z"
 ---
 ## What it is

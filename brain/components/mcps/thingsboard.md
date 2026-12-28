@@ -8,11 +8,11 @@ source_url: https://github.com/thingsboard/thingsboard-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 99
+stars: 100
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
+forks: 29
 pushed_at: "2026-03-16T13:43:46Z"
 ---
 ## What it is

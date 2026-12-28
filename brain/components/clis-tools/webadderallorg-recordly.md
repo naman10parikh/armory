@@ -8,13 +8,13 @@ source_url: https://github.com/webadderallorg/Recordly
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 38893
+stars: 38973
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3246
+forks: 3253
 pushed_at: "2026-12-24T13:32:44Z"
 ---
 ## What it is

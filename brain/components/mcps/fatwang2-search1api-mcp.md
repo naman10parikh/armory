@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 40
-pushed_at: "2026-12-21T02:44:58Z"
+pushed_at: "2026-12-28T03:34:51Z"
 ---
 ## What it is
 MCP server `Search1API`, catalogued on PulseMCP. Execute web searches, news queries, and content extraction.

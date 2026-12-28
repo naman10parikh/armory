@@ -8,13 +8,13 @@ source_url: https://github.com/AgriciDaniel/claude-ads
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11938
+stars: 12128
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 1709
+forks: 1737
 pushed_at: "2026-12-13T10:35:50Z"
 ---
 ## What it is

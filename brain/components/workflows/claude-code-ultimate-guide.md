@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, workflows-knowledge-guides]
-stars: 7749
-forks: 971
-pushed_at: "2026-12-17T19:27:36Z"
+stars: 7793
+forks: 976
+pushed_at: "2026-12-28T12:48:51Z"
 ---
 ## What it is
 A guide to Claude Code from beginner to power user, with templates for its features, guides on agentic workflows, quizzes and a cheatsheet. Check that it is current before relying on it.

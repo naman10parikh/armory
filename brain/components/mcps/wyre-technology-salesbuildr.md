@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-17T18:34:23Z"
+pushed_at: "2026-12-24T16:59:42Z"
 ---
 ## What it is
 MCP server `SalesBuildr`, catalogued on PulseMCP. Community MCP integration for SalesBuildr, enabling AI agents to manage MSP quoting and sales workflows.

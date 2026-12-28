@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-21T10:07:00Z"
+pushed_at: "2026-12-28T10:07:00Z"
 ---
 ## What it is
 MCP server `Liongard`, catalogued on PulseMCP. Enables AI assistants to manage inspectors, systems, metrics, alerts, and users in the Liongard platform.

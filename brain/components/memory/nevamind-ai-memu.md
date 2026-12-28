@@ -8,14 +8,14 @@ source_url: https://github.com/NevaMind-AI/memU
 license: NOASSERTION
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14682
+stars: 14695
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 1115
-pushed_at: "2026-12-21T05:21:06Z"
+forks: 1116
+pushed_at: "2026-12-28T09:08:08Z"
 ---
 ## What it is
 Use when one person's memory should follow them across several different agents.

@@ -8,13 +8,13 @@ source_url: https://github.com/google-research/timesfm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 36585
+stars: 36735
 eval_score: 1
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3633
+forks: 3656
 pushed_at: "2026-12-17T23:53:29Z"
 ---
 ## What it is

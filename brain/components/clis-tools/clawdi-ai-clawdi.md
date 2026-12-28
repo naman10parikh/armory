@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 24
-pushed_at: "2026-12-25T10:02:04Z"
+pushed_at: "2026-12-28T06:36:09Z"
 ---
 ## What it is
 Clawdi: cited by 1 practitioner note in the Sentinel brain.

@@ -8,13 +8,13 @@ source_url: https://github.com/jakeschincariol/founder-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7094
+stars: 7252
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 942
+forks: 966
 pushed_at: "2026-10-07T01:07:17Z"
 ---
 ## What it is

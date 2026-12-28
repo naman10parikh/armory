@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 2
-pushed_at: "2026-12-25T20:03:06Z"
+pushed_at: "2026-12-27T19:27:06Z"
 ---
 ## What it is
 An x86-64 user-level ISA semantics in Lean 4, differentially validated against ACL2 x86isa
