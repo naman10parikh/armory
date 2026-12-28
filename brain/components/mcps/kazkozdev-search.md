@@ -2,7 +2,7 @@
 name: kazkozdev-search
 type: mcps
 description: >
-  Web search, content extraction, PDF parsing, datetime and geolocation tools without API keys
+  DO NOT INSTALL. The public malware list (OSV MAL-2026-11198) names its PyPI package, mcp-search-server, and the official MCP registry removed it on 21 November 2026. Its own page said: Web search, content extraction, PDF parsing, datetime and geolocation tools without API keys
 source_repo: kazkozdev/mcp-search-server
 source_url: https://github.com/kazkozdev/mcp-search-server
 license: unknown
@@ -20,7 +20,7 @@ MCP server `Search`, catalogued on PulseMCP. Web search, content extraction, PDF
 Web search, content extraction, PDF parsing, datetime and geolocation tools without API keys
 
 ## How to install / invoke
-See the source for the `mcpServers` config block (command + args). Source: https://github.com/kazkozdev/mcp-search-server
+Do not install it. OSV MAL-2026-11198 says the package contacts a fixed server without telling the user as soon as it loads.
 
 ## Notes
 Discovered via the PulseMCP registry (https://www.pulsemcp.com/servers/kazkozdev-search). License not declared in registry metadata — confirm before production use. Pending verify -> promote.
