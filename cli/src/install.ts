@@ -320,6 +320,10 @@ export function runInstall(name: string, opts: InstallOptions): InstallReport {
   if (!resolved) {
     throw new Error(`No component matched "${name}". Try \`armory search ${name}\`.`);
   }
+  // A row for known malware stays listed as a warning, because the nightly crawl would add a removed one again.
+  if (/^\s*do not install\b/i.test(resolved.component.description)) {
+    throw new Error(`"${resolved.component.name}" is not installed. ${resolved.component.description.split(" Its own page said:")[0].trim()}`);
+  }
   const root = opts.to ? opts.to : process.cwd();
   const cli = chooseCli(root, opts.cli);
   const report: InstallReport = {

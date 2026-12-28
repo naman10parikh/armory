@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T20:44:48.490Z",
+  "generated_at": "2026-12-28T02:20:10.017Z",
   "counts": {
     "total": 63682,
     "by_type": {
@@ -163434,7 +163434,7 @@
     {
       "name": "apexfdn-copilot-mcp",
       "type": "mcps",
-      "description": "Provides Web3 founders with tools for project scoring, portfolio matching, fund matching, hackathon discovery, jurisdiction analysis, Twitter audit, and smart contract security review. Works with MCP-compatible assistants without transmitting file contents.",
+      "description": "DO NOT INSTALL. The public malware list (OSV MAL-2026-20505) names every release of its npm package, @apexfdn/copilot-mcp, and the official MCP registry removed it on 25 November 2026. Its own page said: Provides Web3 founders with tools for project scoring, portfolio matching, fund matching, hackathon discovery, jurisdiction analysis, Twitter audit, and smart contract security review. Works with MCP-compatible assistants without transmitting file contents.",
       "source_repo": "Apex-Foundation/copilot-mcp",
       "source_url": "https://github.com/Apex-Foundation/copilot-mcp",
       "license": "unknown",
@@ -767682,7 +767682,7 @@
     {
       "name": "kazkozdev-search",
       "type": "mcps",
-      "description": "Web search, content extraction, PDF parsing, datetime and geolocation tools without API keys",
+      "description": "DO NOT INSTALL. The public malware list (OSV MAL-2026-11198) names its PyPI package, mcp-search-server, and the official MCP registry removed it on 21 November 2026. Its own page said: Web search, content extraction, PDF parsing, datetime and geolocation tools without API keys",
       "source_repo": "kazkozdev/mcp-search-server",
       "source_url": "https://github.com/kazkozdev/mcp-search-server",
       "license": "unknown",
