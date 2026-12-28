@@ -8,13 +8,13 @@ source_url: https://github.com/domdomegg/downdetector-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-16T23:33:54Z"
+forks: 2
+pushed_at: "2026-12-23T16:21:35Z"
 ---
 ## What it is
 This server enables checking real-time service status and outage information from Downdetector for various services and regions.

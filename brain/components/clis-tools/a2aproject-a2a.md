@@ -8,13 +8,13 @@ source_url: https://github.com/a2aproject/A2A
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27035
+stars: 27103
 eval_score: 1
 mentions: 14
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed]
-forks: 2764
+forks: 2786
 pushed_at: "2026-12-16T11:10:35Z"
 ---
 ## What it is

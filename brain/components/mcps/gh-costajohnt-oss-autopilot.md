@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-16T05:28:21Z"
+pushed_at: "2026-12-25T16:08:47Z"
 ---
 ## What it is
 MCP server `OSS Autopilot`, catalogued on PulseMCP. Tracks open source pull requests across GitHub, alerts on items needing attention, and helps respond to maintainer feedback.

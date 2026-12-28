@@ -8,13 +8,13 @@ source_url: https://github.com/jakeschincariol/day-trader-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13338
+stars: 13627
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 3262
+forks: 3322
 pushed_at: "2026-10-20T14:18:00Z"
 ---
 ## What it is

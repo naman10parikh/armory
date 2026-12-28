@@ -13,7 +13,7 @@ related: []
 tags: [claude-code, workflows-knowledge-guides]
 stars: 9751
 forks: 724
-pushed_at: "2026-12-19T02:32:23Z"
+pushed_at: "2026-12-27T08:30:14Z"
 ---
 ## What it is
 An autonomous AI development framework that enables Claude Code to work iteratively on projects until completion. Features intelligent exit detection, rate limiting, circuit breaker patterns, and comprehensive safety guardrails to prevent infinite loops and API overuse. Built with Bash, integrated with tmux for live monitoring, and includes 75+ comprehensive tests.

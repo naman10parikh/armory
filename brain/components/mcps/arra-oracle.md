@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 84
-pushed_at: "2026-12-21T16:36:38Z"
+forks: 83
+pushed_at: "2026-12-25T03:22:21Z"
 ---
 ## What it is
 MCP server for semantic search over Oracle philosophy using hybrid search (FTS5 + LanceDB). Integrates with Claude Code for querying wisdom and managing a knowledge vault.

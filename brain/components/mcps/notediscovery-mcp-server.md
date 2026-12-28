@@ -8,13 +8,13 @@ source_url: https://github.com/gamosoft/NoteDiscovery
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2911
+stars: 2919
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 256
-pushed_at: "2026-12-21T15:22:23Z"
+forks: 258
+pushed_at: "2026-12-27T13:17:15Z"
 ---
 ## What it is
 NoteDiscovery is a self-hosted plain-markdown notes app (MIT, no telemetry) with a built-in stdio MCP server. The server exposes tools so AI clients (Claude Desktop, Cursor, etc.) can search, read, create, edit, tag, and instantiate templates against the same vault the web UI uses.

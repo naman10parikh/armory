@@ -8,14 +8,14 @@ source_url: https://github.com/Asymptote-Labs/agent-beacon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4570
+stars: 4593
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 436
-pushed_at: "2026-12-24T23:35:36Z"
+forks: 442
+pushed_at: "2026-12-28T04:29:43Z"
 ---
 ## What it is
 The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu

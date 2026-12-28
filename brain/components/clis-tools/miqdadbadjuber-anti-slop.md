@@ -8,14 +8,14 @@ source_url: https://github.com/miqdadbadjuber/anti-slop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11724
+stars: 11989
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 776
-pushed_at: "2026-12-21T12:10:01Z"
+forks: 799
+pushed_at: "2026-12-28T01:49:23Z"
 ---
 ## What it is
 Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.

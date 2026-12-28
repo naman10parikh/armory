@@ -8,13 +8,13 @@ source_url: https://github.com/ferdinandobons/startup-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1377
+stars: 1384
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 170
+forks: 172
 pushed_at: "2026-07-01T07:03:04Z"
 ---
 ## What it is

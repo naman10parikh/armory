@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 25
-pushed_at: "2026-12-17T13:03:26Z"
+pushed_at: "2026-12-24T10:36:20Z"
 ---
 ## What it is
 MCP server `TomTom`, catalogued on PulseMCP. Integrates with TomTom's location services APIs to provide geocoding, reverse geocoding, POI search, routing with waypoints, reachable range calculations, traffic incident data, and static map generation for building location-aware applications.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 50
-pushed_at: "2026-11-05T06:24:14Z"
+pushed_at: "2026-12-24T08:48:00Z"
 ---
 ## What it is
 MCP server `IDA Pro`, catalogued on PulseMCP. Bridges IDA Pro disassembler with external tools through a proxy architecture that enables remote access to binary analysis capabilities, disassembly data, and reverse engineering workflows via Server-Sent Events communication.

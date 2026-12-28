@@ -8,14 +8,14 @@ source_url: https://github.com/cordiverse/cordis
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10305
+stars: 10353
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 667
-pushed_at: "2026-12-20T16:43:29Z"
+forks: 677
+pushed_at: "2026-12-28T09:23:10Z"
 ---
 ## What it is
 Meta-Framework of Spatiotemporal Composability

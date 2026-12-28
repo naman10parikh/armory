@@ -8,7 +8,7 @@ source_url: https://github.com/simple-agent-lab/RSIHub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 423
+stars: 424
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

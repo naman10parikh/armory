@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T05:58:18Z"
+pushed_at: "2026-12-26T05:22:11Z"
 ---
 ## What it is
 Connects official daily housing-transaction data and market signals (offense/defense) for 12 major Chinese cities to AI agents via MCP, REST API, or Claude Skill.

@@ -8,12 +8,12 @@ source_url: https://github.com/d4vinci/scrapling
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 110166
+stars: 110831
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11630
-pushed_at: "2026-12-21T09:54:10Z"
+forks: 11708
+pushed_at: "2026-12-26T16:04:24Z"
 mentions: 1
 ---
 ## What it is

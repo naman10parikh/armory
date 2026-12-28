@@ -8,14 +8,14 @@ source_url: https://github.com/potassco/clingo
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 879
+stars: 880
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 110
-pushed_at: "2026-12-25T20:00:35Z"
+pushed_at: "2026-12-27T22:48:54Z"
 ---
 ## What it is
 🦉 A grounder and solver for logic programs.

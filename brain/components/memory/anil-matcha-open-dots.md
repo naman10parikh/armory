@@ -8,14 +8,14 @@ source_url: https://github.com/Anil-matcha/open-dots
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7414
+stars: 7437
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 991
-pushed_at: "2026-12-24T18:03:42Z"
+forks: 994
+pushed_at: "2026-12-28T12:38:15Z"
 ---
 ## What it is
 Open-source, self-hosted alternative to Grok Bot, Claude Duet, OpenAI Dots, Meta Muse, Instinct, Manus Cue: AI coworkers (named agents) with instructions, memory, routines, their own isolated computer, and your approval before they act.

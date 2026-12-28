@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 70
 forks: 12
-pushed_at: "2026-12-21T11:00:50Z"
+pushed_at: "2026-12-25T12:27:54Z"
 ---
 ## What it is
 Local MCP server that shows AI agents which patterns your team actually uses, what files a change will affect, and when there is not enough context to trust an edit. 30+ languages, fully local.

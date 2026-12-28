@@ -8,14 +8,14 @@ source_url: https://github.com/vercel/next.js
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 144049
+stars: 144150
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 32170
-pushed_at: "2026-12-25T20:39:04Z"
+forks: 32188
+pushed_at: "2026-12-28T12:40:26Z"
 ---
 ## What it is
 The React Framework

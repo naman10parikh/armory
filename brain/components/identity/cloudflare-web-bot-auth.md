@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
-forks: 52
-pushed_at: "2026-12-20T07:45:26Z"
+forks: 51
+pushed_at: "2026-12-26T19:44:00Z"
 ---
 ## What it is
 Use when a website has to be able to tell that a request really came from your agent and not from someone impersonating it.

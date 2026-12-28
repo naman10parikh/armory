@@ -8,13 +8,13 @@ source_url: https://github.com/ykuwai/ppt-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 158
+stars: 163
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 20
-pushed_at: "2026-12-20T07:29:12Z"
+pushed_at: "2026-12-27T10:20:12Z"
 ---
 ## What it is
 An MCP server that provides real-time control of Microsoft PowerPoint via COM automation, enabling AI agents to create and edit presentations with 155 tools across 26 categories.

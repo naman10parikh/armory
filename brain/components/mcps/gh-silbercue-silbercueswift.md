@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-08-27T10:18:59Z"
+pushed_at: "2026-12-27T23:42:23Z"
 ---
 ## What it is
 MCP server `SilbercueSwift`, catalogued on PulseMCP. Native Swift iOS development tools with xcresult parsing, WebDriverAgent automation, and fast screenshots.

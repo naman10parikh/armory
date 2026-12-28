@@ -8,13 +8,13 @@ source_url: https://github.com/sunblaze-ucb/progent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 62
+stars: 64
 eval_score: null
 mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 16
+forks: 17
 pushed_at: "2026-11-18T11:05:26Z"
 ---
 ## What it is

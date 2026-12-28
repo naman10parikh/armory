@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-23T07:44:48Z"
+pushed_at: "2026-12-26T00:48:50Z"
 ---
 ## What it is
 Enables an AI assistant to run guarded, read-only SQL queries against a Postgres database with enforced limits and validation.

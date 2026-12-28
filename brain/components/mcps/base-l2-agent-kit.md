@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-05T18:23:22Z"
+pushed_at: "2026-12-22T04:48:50Z"
 ---
 ## What it is
 MCP server for Base L2 DeFi — wallets, swaps, liquidity, price feeds, flash loans

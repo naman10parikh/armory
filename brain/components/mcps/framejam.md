@@ -8,13 +8,13 @@ source_url: https://github.com/moritzkremb/framejam
 license: MIT
 cli_compat: [claude, cursor, codex]
 maturity: experimental
-stars: 92
+stars: 95
 eval_score: null
 verified_at: 2026-12-25
 related: [frame-io]
 tags: [mcp, video, review]
 forks: 11
-pushed_at: "2026-12-14T08:08:41Z"
+pushed_at: "2026-12-27T10:50:30Z"
 mentions: 1
 ---
 ## What it is

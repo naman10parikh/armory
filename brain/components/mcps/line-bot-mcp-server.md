@@ -8,13 +8,13 @@ source_url: https://github.com/line/line-bot-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 820
+stars: 823
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 164
-pushed_at: "2026-12-21T04:15:42Z"
+pushed_at: "2026-12-26T17:26:12Z"
 ---
 ## What it is
 MCP server that integrates the LINE Messaging API to enable AI agents to send messages and manage LINE Official Accounts.

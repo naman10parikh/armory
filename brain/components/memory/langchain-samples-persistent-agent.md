@@ -8,13 +8,13 @@ source_url: https://github.com/langchain-samples/Persistent-Agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 269
+stars: 277
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 28
+forks: 30
 pushed_at: "2026-12-22T19:23:08Z"
 ---
 ## What it is

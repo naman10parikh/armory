@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-02T23:38:38Z"
+pushed_at: "2026-12-22T20:43:37Z"
 ---
 ## What it is
 A secure SSH MCP server that enables execution of read-only diagnostic commands over SSH, preventing modifications to remote systems.

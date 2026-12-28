@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-12T01:30:47Z"
+pushed_at: "2026-12-28T02:46:42Z"
 ---
 ## What it is
 Luxury hotel intelligence and secure checkout handoff for AI travel agents.

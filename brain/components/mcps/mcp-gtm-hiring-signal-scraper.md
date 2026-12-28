@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T17:53:20Z"
+pushed_at: "2026-12-22T17:53:18Z"
 ---
 ## What it is
 Detects hiring intent signals by scanning job boards for specific companies. Returns structured role data for outbound sales targeting.

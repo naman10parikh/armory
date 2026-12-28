@@ -8,12 +8,12 @@ source_url: https://github.com/wasintoh/line-oa-mcp-ultimate
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 102
+stars: 103
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 33
+forks: 32
 pushed_at: "2026-08-24T09:28:13Z"
 ---
 ## What it is

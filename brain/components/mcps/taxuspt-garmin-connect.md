@@ -8,12 +8,12 @@ source_url: https://github.com/taxuspt/garmin_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1660
+stars: 1687
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 527
-pushed_at: "2026-12-08T20:42:10Z"
+forks: 534
+pushed_at: "2026-12-25T09:48:26Z"
 ---
 ## What it is
 MCP server `Garmin Connect`, catalogued on PulseMCP. Integrates with Garmin Connect to expose fitness and health data, enabling access to activities, detailed workout information, and health metrics like heart rate through natural language interactions.

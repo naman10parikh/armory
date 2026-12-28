@@ -8,14 +8,14 @@ source_url: https://github.com/BitterSecurity/Decepticon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23906
+stars: 26891
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4071
-pushed_at: "2026-12-25T20:13:05Z"
+forks: 4700
+pushed_at: "2026-12-28T12:44:25Z"
 ---
 ## What it is
 Autonomous Hacking Agent for Red Team

@@ -8,13 +8,13 @@ source_url: https://github.com/chaseai-yt/claudex-loop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3969
+stars: 4041
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 470
+forks: 475
 pushed_at: "2026-12-16T16:20:50Z"
 ---
 ## What it is

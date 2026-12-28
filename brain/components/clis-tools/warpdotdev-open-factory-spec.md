@@ -8,13 +8,13 @@ source_url: https://github.com/warpdotdev/open-factory-spec
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1867
+stars: 1921
 eval_score: null
 mentions: 11
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 140
+forks: 144
 pushed_at: "2026-12-18T20:14:56Z"
 ---
 ## What it is

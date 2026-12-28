@@ -8,11 +8,11 @@ source_url: https://github.com/yzfly/mcp-python-interpreter
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 104
+stars: 106
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 38
+forks: 37
 pushed_at: "2026-11-01T03:09:59Z"
 ---
 ## What it is

@@ -12,8 +12,8 @@ stars: 4
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-12-18T03:21:56Z"
+forks: 1
+pushed_at: "2026-12-26T22:24:14Z"
 ---
 ## What it is
 MCP server `Sequenzy`, catalogued on PulseMCP. Manage subscribers, campaigns, sequences, templates, and analytics for email marketing automation.

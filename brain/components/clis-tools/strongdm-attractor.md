@@ -8,13 +8,13 @@ source_url: https://github.com/strongdm/attractor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1393
+stars: 1395
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 199
+forks: 198
 pushed_at: "2026-03-17T21:33:21Z"
 ---
 ## What it is

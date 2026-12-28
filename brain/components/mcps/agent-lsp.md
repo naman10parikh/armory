@@ -8,12 +8,12 @@ source_url: https://github.com/blackwell-systems/agent-lsp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 200
+stars: 201
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
-pushed_at: "2026-12-21T04:33:58Z"
+forks: 26
+pushed_at: "2026-12-28T05:14:41Z"
 ---
 ## What it is
 MCP server `Agent LSP`, catalogued on PulseMCP. Stateful LSP runtime for AI agents — 50+ tools across 30+ programming languages.

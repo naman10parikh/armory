@@ -8,12 +8,12 @@ source_url: https://github.com/hidai25/eval-view
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 145
+stars: 146
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 29
-pushed_at: "2026-12-18T01:31:05Z"
+pushed_at: "2026-12-23T14:32:34Z"
 ---
 ## What it is
 MCP server `EvalView`, catalogued on PulseMCP. Regression testing for AI agents with golden baselines, CI/CD integration, and multi-framework support.

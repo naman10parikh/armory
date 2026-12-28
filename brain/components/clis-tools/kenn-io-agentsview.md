@@ -8,14 +8,14 @@ source_url: https://github.com/kenn-io/agentsview
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6789
+stars: 6813
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 661
-pushed_at: "2026-12-25T07:29:03Z"
+forks: 668
+pushed_at: "2026-12-28T12:30:42Z"
 ---
 ## What it is
 Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.

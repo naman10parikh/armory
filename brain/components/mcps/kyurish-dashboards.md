@@ -8,12 +8,12 @@ source_url: https://github.com/kyurish/mcp-dashboards
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 54
+stars: 56
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-12-21T00:00:44Z"
+pushed_at: "2026-12-24T03:40:37Z"
 ---
 ## What it is
 MCP server `Dashboards by KyuRish`, catalogued on PulseMCP. Interactive charts, dashboards, and KPI widgets rendered directly inside AI conversations.

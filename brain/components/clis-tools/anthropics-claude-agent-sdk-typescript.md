@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/claude-agent-sdk-typescript
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1960
+stars: 1975
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 270
+forks: 272
 pushed_at: "2026-12-24T03:55:23Z"
 ---
 ## What it is

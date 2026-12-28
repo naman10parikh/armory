@@ -8,14 +8,14 @@ source_url: https://github.com/PrimeIntellect-ai/verifiers
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4902
+stars: 4908
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 783
-pushed_at: "2026-12-25T17:54:04Z"
+forks: 789
+pushed_at: "2026-12-28T12:36:04Z"
 ---
 ## What it is
 Our library for RL environments + evals

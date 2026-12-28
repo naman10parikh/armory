@@ -8,12 +8,12 @@ source_url: https://github.com/chrisryugj/korean-dart-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 133
+stars: 138
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
-pushed_at: "2026-10-26T04:22:45Z"
+forks: 24
+pushed_at: "2026-12-28T09:36:59Z"
 ---
 ## What it is
 MCP server `Korean DART`, catalogued on PulseMCP. Compresses 83 OpenDART financial disclosure APIs into 15 tools for Korean stock analysis with insider trading signals and accounting risk scoring.

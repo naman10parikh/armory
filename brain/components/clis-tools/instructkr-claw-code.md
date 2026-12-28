@@ -8,14 +8,14 @@ source_url: https://github.com/instructkr/claw-code
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 194087
+stars: 194005
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 106415
-pushed_at: "2026-12-25T18:22:17Z"
+forks: 106358
+pushed_at: "2026-12-28T05:14:51Z"
 ---
 ## What it is
 An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.

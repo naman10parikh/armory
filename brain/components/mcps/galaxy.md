@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 32
-pushed_at: "2026-12-21T15:13:18Z"
+pushed_at: "2026-12-26T21:24:58Z"
 ---
 ## What it is
 MCP server `Galaxy`, catalogued on PulseMCP. Connect to the Galaxy bioinformatics platform to execute tools and manage workflows.

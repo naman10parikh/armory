@@ -8,12 +8,12 @@ source_url: https://github.com/sap-samples/hana-developer-cli-tool-example
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 117
+stars: 118
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-12-09T17:37:05Z"
+forks: 29
+pushed_at: "2026-12-26T18:16:07Z"
 ---
 ## What it is
 MCP server `SAP HANA CLI`, catalogued on PulseMCP. 150+ SAP HANA database tools for AI assistants via the HANA developer CLI.

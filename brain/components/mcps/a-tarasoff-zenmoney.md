@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-09-04T15:27:05Z"
+pushed_at: "2026-12-27T14:31:13Z"
 ---
 ## What it is
 MCP server `ZenMoney`, catalogued on PulseMCP. Access ZenMoney personal finance data including accounts, transactions, categories, and cross-currency transfers.

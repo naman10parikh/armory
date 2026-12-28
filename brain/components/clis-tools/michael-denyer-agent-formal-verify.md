@@ -8,14 +8,14 @@ source_url: https://github.com/michael-denyer/agent-formal-verify
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 74
+stars: 75
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 14
-pushed_at: "2026-12-25T20:38:02Z"
+forks: 13
+pushed_at: "2026-12-26T04:57:54Z"
 ---
 ## What it is
 Find hidden bugs, prove critical rules and add lasting checks. Formal verification skills for coding agents with TLA+, Lean 4 and Kani.

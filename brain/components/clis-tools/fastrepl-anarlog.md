@@ -8,14 +8,14 @@ source_url: https://github.com/fastrepl/anarlog
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14442
+stars: 15043
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1060
-pushed_at: "2026-12-25T20:15:24Z"
+forks: 1103
+pushed_at: "2026-12-28T12:39:33Z"
 ---
 ## What it is
 Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-21T00:44:53Z"
+pushed_at: "2026-12-27T22:55:36Z"
 ---
 ## What it is
 MCP server to read X (Twitter) posts, threads, replies, quotes, and search using your own logged-in session, no API key required.

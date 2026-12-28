@@ -8,14 +8,14 @@ source_url: https://github.com/vercel-labs/ui
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9268
+stars: 9313
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 358
-pushed_at: "2026-12-25T06:21:47Z"
+forks: 361
+pushed_at: "2026-12-28T11:50:51Z"
 ---
 ## What it is
 A library of behaviors for agents to build and drive the next generation of user interfaces.

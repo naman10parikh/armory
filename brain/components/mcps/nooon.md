@@ -8,13 +8,13 @@ source_url: https://github.com/corrupt952/nooon
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-21T01:06:53Z"
+pushed_at: "2026-12-27T21:57:02Z"
 ---
 ## What it is
 A lightweight, read-only MCP server for Notion that enables searching, reading pages, and querying databases with token-efficient output and smart caching.

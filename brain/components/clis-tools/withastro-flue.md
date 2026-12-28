@@ -8,13 +8,13 @@ source_url: https://github.com/withastro/flue
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8753
+stars: 8760
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 536
+forks: 537
 pushed_at: "2026-12-21T23:41:00Z"
 ---
 ## What it is

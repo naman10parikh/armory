@@ -8,13 +8,13 @@ source_url: https://github.com/Sagargupta16/SelfHub
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 8
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-01T01:55:18Z"
+pushed_at: "2026-12-22T14:07:01Z"
 ---
 ## What it is
 A personal AI memory hub that stores and retrieves personal data from any MCP-enabled AI assistant, enabling persistent memory across conversations.

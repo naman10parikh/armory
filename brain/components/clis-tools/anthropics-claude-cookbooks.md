@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/claude-cookbooks
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 56764
+stars: 56928
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6984
+forks: 7014
 pushed_at: "2026-12-22T18:36:35Z"
 ---
 ## What it is

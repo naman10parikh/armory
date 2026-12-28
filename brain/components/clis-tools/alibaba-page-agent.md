@@ -8,7 +8,7 @@ source_url: https://github.com/alibaba/page-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 29815
+stars: 29823
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

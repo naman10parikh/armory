@@ -12,8 +12,8 @@ stars: 380
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 104
-pushed_at: "2026-12-19T00:39:18Z"
+forks: 105
+pushed_at: "2026-12-25T23:05:10Z"
 ---
 ## What it is
 MCP server `EVM Blockchain`, catalogued on PulseMCP. Integrates with EVM-compatible blockchains to enable querying data, transferring tokens, reading smart contracts, and resolving ENS names across Ethereum, Optimism, Arbitrum, and Base networks.

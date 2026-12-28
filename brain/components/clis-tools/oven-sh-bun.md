@@ -8,14 +8,14 @@ source_url: https://github.com/oven-sh/bun
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 97537
+stars: 97610
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5291
-pushed_at: "2026-12-25T18:29:36Z"
+forks: 5304
+pushed_at: "2026-12-28T12:18:26Z"
 ---
 ## What it is
 Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one

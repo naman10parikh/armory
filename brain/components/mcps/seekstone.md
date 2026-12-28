@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-20T09:34:47Z"
+pushed_at: "2026-12-25T07:49:44Z"
 ---
 ## What it is
 MCP Server for Obsidian.

@@ -8,14 +8,14 @@ source_url: https://github.com/open-webui/open-webui
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 161660
+stars: 162321
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 23444
-pushed_at: "2026-12-21T15:40:56Z"
+forks: 23510
+pushed_at: "2026-12-28T05:40:37Z"
 ---
 ## What it is
 User-friendly AI Interface (Supports Ollama, OpenAI API, ...)

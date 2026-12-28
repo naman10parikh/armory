@@ -8,11 +8,11 @@ source_url: https://github.com/dbt-labs/dbt-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 629
+stars: 628
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 151
+forks: 152
 pushed_at: "2026-12-16T23:07:37Z"
 mentions: null
 ---

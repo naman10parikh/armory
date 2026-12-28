@@ -8,13 +8,13 @@ source_url: https://github.com/rshade/mcp-devtools-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-30T17:27:56Z"
+pushed_at: "2026-12-27T19:11:47Z"
 ---
 ## What it is
 An MCP server that standardizes and binds development tool patterns, enabling AI assistants like Claude Code to generate code more efficiently with fewer errors and better autocorrection.

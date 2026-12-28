@@ -8,12 +8,12 @@ source_url: https://github.com/testomatio/mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-21T10:14:12Z"
+pushed_at: "2026-12-22T19:58:14Z"
 ---
 ## What it is
 MCP server `Testomatio`, catalogued on PulseMCP. Integrates with the Testomatio API to search and retrieve test cases, test suites, test runs, and test plans with advanced filtering capabilities including tags, labels, priority levels, and Test Query Language support for QA teams managing large test repositories.

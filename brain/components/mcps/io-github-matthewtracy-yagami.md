@@ -8,13 +8,13 @@ source_url: https://github.com/MatthewTracy/yagami
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T00:34:12Z"
+pushed_at: "2026-12-22T23:35:44Z"
 ---
 ## What it is
 Open-source AI context firewall for governed model, retrieval, memory, and tool access. It enables OpenAI SDK applications to adopt governed access via a single base_url change and includes MCP support.

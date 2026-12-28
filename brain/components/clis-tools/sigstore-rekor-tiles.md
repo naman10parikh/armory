@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 29
-pushed_at: "2026-12-25T07:58:10Z"
+pushed_at: "2026-12-28T08:11:12Z"
 ---
 ## What it is
 Signature Transparency Log designed for ease of use, low cost, and minimal maintenance

@@ -8,13 +8,13 @@ source_url: https://github.com/fe1iscurc0r/rsba1-core
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-25T12:53:41Z"
+pushed_at: "2026-12-25T11:39:20Z"
 ---
 ## What it is
 Enables AI agents to read frequency, mode, and signal meter, as well as set frequency and control PTT on Icom IC-705/9700 and CI-V transceivers over the network using the RS-BA1 protocol.

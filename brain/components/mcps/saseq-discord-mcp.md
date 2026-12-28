@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, communication]
-stars: 663
+stars: 671
 forks: 128
 pushed_at: "2026-10-23T17:22:51Z"
 ---

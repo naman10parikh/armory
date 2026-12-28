@@ -8,14 +8,14 @@ source_url: https://github.com/rohitg00/agentmemory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31117
+stars: 31159
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 2796
-pushed_at: "2026-12-25T20:02:17Z"
+forks: 2806
+pushed_at: "2026-12-28T12:45:14Z"
 ---
 ## What it is
 #1 Persistent memory for AI coding agents based on real-world benchmarks

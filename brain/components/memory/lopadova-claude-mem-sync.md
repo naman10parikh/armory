@@ -8,13 +8,13 @@ source_url: https://github.com/lopadova/claude-mem-sync
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31
+stars: 32
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 5
+forks: 6
 pushed_at: "2026-12-04T18:37:24Z"
 ---
 ## What it is

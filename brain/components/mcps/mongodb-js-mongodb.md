@@ -8,12 +8,12 @@ source_url: https://github.com/mongodb-js/mongodb-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1175
+stars: 1176
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 301
-pushed_at: "2026-12-21T15:35:25Z"
+forks: 302
+pushed_at: "2026-12-28T09:02:30Z"
 ---
 ## What it is
 MCP server `MongoDB`, catalogued on PulseMCP. Provides a bridge between MongoDB databases and conversational interfaces, enabling comprehensive database operations, collection management, schema inspection, and Atlas cloud service interactions with authentication and telemetry support.

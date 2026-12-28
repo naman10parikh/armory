@@ -8,13 +8,13 @@ source_url: https://github.com/lsernau/abc-lean
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 46
+stars: 47
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7
+forks: 8
 pushed_at: "2026-12-18T20:51:58Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/knaisoma/data-olympus
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 31
+stars: 33
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-12-21T14:09:40Z"
+forks: 8
+pushed_at: "2026-12-28T06:50:54Z"
 ---
 ## What it is
 Provides a single-writer MCP server for a governance-grade knowledge base of markdown documents with version control and query capabilities.

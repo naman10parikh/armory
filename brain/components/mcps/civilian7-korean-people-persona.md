@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-06-11T14:28:34Z"
+pushed_at: "2026-12-25T13:35:01Z"
 ---
 ## What it is
 MCP server `Korean People Persona`, catalogued on PulseMCP. MCP server for searching and analyzing NVIDIA's Korean demographic persona dataset with SQLite full-text search.

@@ -8,7 +8,7 @@ source_url: https://github.com/harbor-framework/terminal-bench-2-1
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 149
+stars: 152
 eval_score: null
 mentions: 5
 verified_at: 2026-09-26

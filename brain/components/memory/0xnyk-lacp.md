@@ -8,14 +8,14 @@ source_url: https://github.com/0xNyk/lacp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 312
+stars: 311
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, memory]
-forks: 4
-pushed_at: "2026-12-02T02:13:52Z"
+forks: 5
+pushed_at: "2026-12-27T03:42:34Z"
 ---
 ## What it is
 Local-first policy, evidence, memory, and recovery controls for Claude, Codex, Hermes, and other CLI coding agents.

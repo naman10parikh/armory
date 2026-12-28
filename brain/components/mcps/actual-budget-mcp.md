@@ -8,13 +8,13 @@ source_url: https://github.com/henfrydls/actual-budget-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 26
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-21T11:28:46Z"
+pushed_at: "2026-12-28T12:47:15Z"
 ---
 ## What it is
 An MCP server that connects Actual Budget to Claude, enabling users to manage budgets, transactions, and spending insights through natural language.

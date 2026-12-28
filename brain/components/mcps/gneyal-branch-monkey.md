@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T13:07:10Z"
+pushed_at: "2026-12-24T08:12:30Z"
 ---
 ## What it is
 MCP server `Branch Monkey`, catalogued on PulseMCP. Integrates with Branch Monkey Cloud for task management, team collaboration, and project tracking with automatic prompt logging

@@ -8,13 +8,13 @@ source_url: https://github.com/nicobailon/pi-mcp-adapter
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1682
+stars: 1688
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, mcps]
-forks: 401
+forks: 404
 pushed_at: "2026-11-21T08:16:20Z"
 ---
 ## What it is

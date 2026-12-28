@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-16T02:34:28Z"
+pushed_at: "2026-12-24T02:53:57Z"
 ---
 ## What it is
 MCP server `TickerDB`, catalogued on PulseMCP. Pre-computed market data for AI agents that improves reasoning and reduces token usage.

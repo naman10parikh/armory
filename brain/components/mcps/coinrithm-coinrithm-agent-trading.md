@@ -8,13 +8,13 @@ source_url: https://github.com/CoinRithm/coinrithm-agent-trading
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-16T14:10:38Z"
+pushed_at: "2026-12-28T11:09:22Z"
 ---
 ## What it is
 Paper-trade crypto spot, futures, and prediction markets on CoinRithm with a user-minted API key. Simulated funds only; includes 21 MCP tools and Agent Arena performance tracking.

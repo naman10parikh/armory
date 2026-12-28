@@ -8,7 +8,7 @@ source_url: https://github.com/cloudflare/oxlint-config
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 578
+stars: 600
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

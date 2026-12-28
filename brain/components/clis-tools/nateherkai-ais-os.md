@@ -8,13 +8,13 @@ source_url: https://github.com/nateherkai/AIS-OS
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2073
+stars: 2086
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 563
+forks: 564
 pushed_at: "2026-09-07T01:16:41Z"
 ---
 ## What it is

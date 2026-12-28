@@ -8,14 +8,14 @@ source_url: https://github.com/Neywa-Labs/nativ
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1654
+stars: 1655
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 126
-pushed_at: "2026-12-25T06:07:25Z"
+forks: 128
+pushed_at: "2026-12-28T06:42:58Z"
 ---
 ## What it is
 Nativ is an open-source local AI app for Mac. It runs open AI models on Apple Silicon, and nothing leaves your Mac.

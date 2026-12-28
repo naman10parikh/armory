@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 474
-pushed_at: "2026-12-16T09:48:19Z"
+forks: 473
+pushed_at: "2026-12-28T07:41:11Z"
 ---
 ## What it is
 Lossless Claw — LCM (Lossless Context Management) plugin for OpenClaw

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-21T09:07:09Z"
+pushed_at: "2026-12-28T02:07:10Z"
 ---
 ## What it is
 MCP server `La Réunion Open Data`, catalogued on PulseMCP. Accesses La Réunion regional open data through 99 tools across 22 topic modules.

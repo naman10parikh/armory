@@ -8,13 +8,13 @@ source_url: https://github.com/Illyism/seo-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2702
+stars: 2721
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 282
+forks: 286
 pushed_at: "2026-12-15T13:01:46Z"
 ---
 ## What it is

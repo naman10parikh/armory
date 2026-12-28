@@ -8,14 +8,14 @@ source_url: https://github.com/latent-spaces/brag
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 24641
+stars: 25020
 eval_score: null
 mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1929
-pushed_at: "2026-12-16T13:03:15Z"
+forks: 1956
+pushed_at: "2026-12-21T20:56:53Z"
 ---
 ## What it is
 You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.

@@ -8,11 +8,11 @@ source_url: https://github.com/dryeab/mcp-telegram
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 256
+stars: 257
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 42
+forks: 43
 pushed_at: "2025-06-15T10:11:05Z"
 ---
 ## What it is

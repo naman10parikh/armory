@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, blogging-content]
 forks: 1
-pushed_at: "2026-12-21T05:19:00Z"
+pushed_at: "2026-12-28T05:56:02Z"
 ---
 ## What it is
 Personal hobby blog

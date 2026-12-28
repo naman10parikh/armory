@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T19:16:26Z"
+pushed_at: "2026-12-24T03:15:55Z"
 ---
 ## What it is
 Enables querying Chess.com public data including player profiles, stats, games, and club information through natural language.

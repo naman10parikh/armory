@@ -12,8 +12,8 @@ stars: 293
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
-pushed_at: "2026-12-18T07:48:17Z"
+forks: 52
+pushed_at: "2026-12-26T04:25:38Z"
 ---
 ## What it is
 MCP server `MasterGo Design`, catalogued on PulseMCP. Extracts design file metadata from MasterGo files using a personal access token, enabling direct retrieval of design element details for analysis and code generation.

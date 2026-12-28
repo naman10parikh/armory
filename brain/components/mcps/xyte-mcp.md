@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-19T22:01:35Z"
+pushed_at: "2026-12-28T10:40:42Z"
 ---
 ## What it is
 Enables AI agents to discover and call Xyte's device management API endpoints with typed validation, supporting fleet investigation, ticket management, and routine operations through natural language.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-27T16:34:14Z"
+pushed_at: "2026-12-28T03:10:46Z"
 ---
 ## What it is
 An MCP server that connects AI agents to Scouter APM, enabling natural-language queries against real-time application performance data.

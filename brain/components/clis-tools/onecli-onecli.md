@@ -8,13 +8,13 @@ source_url: https://github.com/onecli/onecli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3725
+stars: 3745
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 292
+forks: 294
 pushed_at: "2026-12-24T16:15:41Z"
 ---
 ## What it is

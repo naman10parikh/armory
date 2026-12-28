@@ -8,14 +8,14 @@ source_url: https://github.com/caru-ini/stack-diagram
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3386
+stars: 3406
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 189
-pushed_at: "2026-12-20T07:49:43Z"
+forks: 191
+pushed_at: "2026-12-28T00:17:23Z"
 ---
 ## What it is
 Agent skill: describe your stack in a sentence, get an architecture diagram with official logos

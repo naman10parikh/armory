@@ -8,13 +8,13 @@ source_url: https://github.com/CopilotKit/OpenGenerativeUI
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4536
+stars: 4561
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 461
+forks: 464
 pushed_at: "2026-12-23T19:18:29Z"
 ---
 ## What it is

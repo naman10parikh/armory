@@ -8,14 +8,14 @@ source_url: https://github.com/dzhng/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1549
+stars: 1555
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, skills]
-forks: 87
-pushed_at: "2026-12-13T20:32:21Z"
+forks: 89
+pushed_at: "2026-12-24T22:29:38Z"
 ---
 ## What it is
 Reusable AI agent skills for software factories: explore ideas, write specs, implement, review, and run autonomous research. Works with Claude Code, Codex, and other skill-compatible agents.

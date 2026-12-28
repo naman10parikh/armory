@@ -8,14 +8,14 @@ source_url: https://github.com/Tencent/BrowserSkill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11236
+stars: 11267
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 847
-pushed_at: "2026-12-24T12:39:32Z"
+forks: 851
+pushed_at: "2026-12-28T08:00:16Z"
 ---
 ## What it is
 Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.

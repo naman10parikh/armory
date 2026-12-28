@@ -8,13 +8,13 @@ source_url: https://github.com/humanlayer/humanlayer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13069
+stars: 13086
 eval_score: null
 mentions: 7
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 1117
+forks: 1114
 pushed_at: "2026-12-20T21:07:58Z"
 ---
 ## What it is

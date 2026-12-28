@@ -8,13 +8,13 @@ source_url: https://github.com/zapier/AutomationBench
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 473
+stars: 485
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 93
+forks: 98
 pushed_at: "2026-12-15T01:45:24Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-08-12T20:21:09Z"
+pushed_at: "2026-12-26T14:41:48Z"
 ---
 ## What it is
 MCP server `Pi-hole`, catalogued on PulseMCP. Manage DNS blocking, monitor traffic stats, and control whitelist/blacklist for Pi-hole v6
