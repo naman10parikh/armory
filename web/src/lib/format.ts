@@ -5,6 +5,9 @@ const INT = new Intl.NumberFormat("en-US");
 /** 12,345 */
 export const int = (n: number): string => INT.format(n);
 
+/** A row for known malware stays listed as a warning, and its description says so first. `armory install` refuses it by the same words (cli/src/install.ts). */
+export const isWarning = (desc: string): boolean => /^\s*do not install\b/i.test(desc);
+
 /**
  * A score printed to `dp` decimals from its four-decimal exact value, cut DOWN like the engine's
  * one-decimal score, so 100.0 appears only for a row that scores 100 (CP138 T23). Integer

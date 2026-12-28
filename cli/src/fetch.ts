@@ -99,9 +99,13 @@ export function commitOf(ref: RepoRef): string | null {
 
 export interface DirEntry {
   name: string;
-  type: "file" | "dir";
+  type: "file" | "dir" | "symlink" | "submodule";
   path: string;
 }
+
+// GitHub lists a path as it is, and every path here goes into an address, where `#` or `?` in a file's name would end
+// it and `%41` would read as an A. So a listed path is written the way a link to the file writes it: `C%23.md`.
+const inAddress = (entry: DirEntry): DirEntry => ({ ...entry, path: entry.path.split("/").map(encodeURIComponent).join("/") });
 
 // List a directory's immediate entries via the contents API. Returns [] on
 // failure (caller decides whether that is fatal).
@@ -116,12 +120,12 @@ export function listDir(ref: RepoRef, dirPath: string): DirEntry[] {
     return out
       .split(/\r?\n/)
       .filter((l) => l.trim().length > 0)
-      .map((l) => JSON.parse(l) as DirEntry);
+      .map((l) => inAddress(JSON.parse(l) as DirEntry));
   } catch {
     // No gh, or not signed in: the same listing from the public API.
     try {
       const all = JSON.parse(curl(`https://api.github.com/repos/${ref.owner}/${ref.repo}/contents/${dirPath}?ref=${ref.ref}`)) as unknown;
-      return Array.isArray(all) ? (all as DirEntry[]).map(({ name, type, path }) => ({ name, type, path })) : [];
+      return Array.isArray(all) ? (all as DirEntry[]).map(({ name, type, path }) => inAddress({ name, type, path })) : [];
     } catch {
       return [];
     }

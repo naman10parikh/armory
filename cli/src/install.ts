@@ -6,7 +6,6 @@ import { existsSync, mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import {
   loadCatalog,
-  rankComponents,
   readComponentBody,
   extractInstallSnippet,
   type Component,
@@ -52,23 +51,17 @@ export interface InstallReport {
   component: Component;
   cli: Cli;
   root: string;
-  fuzzy: boolean;
   steps: InstallStep[];
   followUp: string[];
 }
 
-// Resolve the component: exact name match first, then a single fuzzy fallback
-// (top BM25 hit). Returns the component plus whether it was a fuzzy resolution.
-export function resolveComponent(name: string): { component: Component; fuzzy: boolean } | null {
-  const components = loadCatalog().components;
+// Resolve the component by its exact name, and by nothing else: the best match for a mistyped name is a stranger's
+// component. `armory install playwrigth-mcp` took mcp-deploy-mcp, as any name with the word "mcp" in it took some server.
+export function resolveComponent(name: string): Component | null {
   // Two shelves can hold the same name: a project and someone's wrapper of it. Take the one more people
   // use, so `armory install mempalace` means MemPalace, never a bridge to it (CP143).
-  const exact = components
-    .filter((e) => e.name === name.trim())
-    .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))[0];
-  if (exact) return { component: exact, fuzzy: false };
-  const ranked = rankComponents(components, name);
-  return ranked.length > 0 ? { component: ranked[0].component, fuzzy: true } : null;
+  const named = loadCatalog().components.filter((e) => e.name === name.trim());
+  return named.sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))[0] ?? null;
 }
 
 // Pick the target CLI: explicit --cli wins, else auto-detect from the root,
@@ -121,9 +114,30 @@ function namedArtifact(body: string, ref: RepoRef): RepoRef | null {
   const re = /https:\/\/github\.com\/([^/\s]+)\/([^/\s]+)\/(blob|tree)\/([^/\s]+)\/([^\s)`'"]+)/gi;
   for (const m of extractInstallSnippet(body).matchAll(re)) {
     if (m[1].toLowerCase() !== ref.owner.toLowerCase() || m[2].toLowerCase() !== ref.repo.toLowerCase()) continue;
-    return { ...ref, ref: m[4], path: m[5].replace(/[.,;:]+$/, ""), isFile: m[3].toLowerCase() === "blob" };
+    return { ...ref, ref: m[4], path: m[5].replace(/[#?].*$/, "").replace(/[.,;:]+$/, ""), isFile: m[3].toLowerCase() === "blob" };
   }
   return null;
+}
+
+const FILE_TYPES = ["skills", "subagents", "claudemd-rules", "workflows", "hooks"];
+
+// The component's note, or "" when it cannot be read (the catalog may be ahead of brain/).
+function noteOf(component: Component): string {
+  try {
+    return readComponentBody(component);
+  } catch {
+    return "";
+  }
+}
+
+/**
+ * The repository, branch and path a component's files come from, or null without a GitHub source. `sandbox-run` looks
+ * at this same place (sandbox.ts), so what it clears is what installs.
+ */
+export function sourceOf(component: Component, body = noteOf(component)): RepoRef | null {
+  const ref = parseGitHubUrl(component.source_url, component.source_repo);
+  // A file-type row that points at a whole repository installs the file its note names, if it names one.
+  return ref && FILE_TYPES.includes(component.type) && !ref.path ? namedArtifact(body, ref) ?? ref : ref;
 }
 
 // MCP: derive a run-command (body snippet → npm package.json) and merge a
@@ -184,12 +198,11 @@ function installMcp(report: InstallReport, body: string, ref: RepoRef, opts: Ins
   }
 }
 
-// Every file under a listed folder, with the folder it belongs in. Git keeps no empty folders, so an empty
+// Every file or link under a listed folder, with the folder it belongs in. Git keeps no empty folders, so an empty
 // listing means the read failed: stop, rather than report a skill with files missing as installed.
 function filesUnder(ref: RepoRef, entries: DirEntry[], dir: string): { entry: DirEntry; dir: string }[] {
   return entries.flatMap((entry): { entry: DirEntry; dir: string }[] => {
-    if (entry.type === "file") return [{ entry, dir }];
-    if (entry.type !== "dir") return [];
+    if (entry.type !== "dir") return [{ entry, dir }];
     const inside = listDir(ref, entry.path);
     if (inside.length === 0) throw new Error(`could not list ${entry.path} in ${ref.owner}/${ref.repo}`);
     return filesUnder(ref, inside, `${dir}/${entry.name}`);
@@ -214,10 +227,15 @@ function installSkill(report: InstallReport, ref: RepoRef, opts: InstallOptions)
   if (entries.length > 0) {
     let wrote = 0;
     // Only a folder with its own SKILL.md is one skill. A link to a file in a shared folder must not pull the whole tree.
-    const isSkill = entries.some((e) => e.type === "file" && /^skill\.md$/i.test(e.name));
-    const wanted = isSkill ? entries : entries.filter((e) => e.type === "file");
-    for (const { entry, dir } of filesUnder(ref, wanted, skillDir)) {
-      const content = fetchBytes(ref, entry.path);
+    const isSkill = entries.some((e) => e.type !== "dir" && /^skill\.md$/i.test(e.name));
+    const wanted = isSkill ? entries : entries.filter((e) => e.type !== "dir");
+    // Everything is fetched before anything is written: half a skill on disk would load as if it were whole.
+    const fetched = filesUnder(ref, wanted, skillDir).map((f) => ({ ...f, content: f.entry.type === "file" ? fetchBytes(ref, f.entry.path) : null }));
+    for (const { entry, dir, content } of fetched) {
+      if (content === null) {
+        report.steps.push({ action: "skipped", detail: `${dir}/${entry.name} (a ${entry.type} in the repository: Armory does not follow it, so copy what it points to from the source)` });
+        continue;
+      }
       const step = writeComponentFile(report.root, { dir, ext: "" }, entry.name, content, opts.force, opts.dryRun);
       report.steps.push(step);
       if (step.action === "wrote-file") wrote += 1;
@@ -316,50 +334,40 @@ function installPrintOnly(report: InstallReport): void {
 // --- orchestrator -----------------------------------------------------------
 
 export function runInstall(name: string, opts: InstallOptions): InstallReport {
-  const resolved = resolveComponent(name);
-  if (!resolved) {
+  const component = resolveComponent(name);
+  if (!component) {
     throw new Error(`No component matched "${name}". Try \`armory search ${name}\`.`);
   }
   // A row for known malware stays listed as a warning, because the nightly crawl would add a removed one again.
-  if (/^\s*do not install\b/i.test(resolved.component.description)) {
-    throw new Error(`"${resolved.component.name}" is not installed. ${resolved.component.description.split(" Its own page said:")[0].trim()}`);
+  if (/^\s*do not install\b/i.test(component.description)) {
+    throw new Error(`"${component.name}" is not installed. ${component.description.split(" Its own page said:")[0].trim()}`);
   }
   const root = opts.to ? opts.to : process.cwd();
   const cli = chooseCli(root, opts.cli);
   const report: InstallReport = {
-    component: resolved.component,
+    component,
     cli,
     root,
-    fuzzy: resolved.fuzzy,
     steps: [],
     followUp: [],
   };
 
-  const ref = parseGitHubUrl(resolved.component.source_url, resolved.component.source_repo);
-  // Body lives in brain/; tolerate its absence (catalog may be ahead of brain).
-  let body = "";
-  try {
-    body = readComponentBody(resolved.component);
-  } catch {
-    body = "";
-  }
+  const body = noteOf(component);
+  const source = sourceOf(component, body);
 
   const layout = LAYOUTS[cli];
-  const type = resolved.component.type;
-  const FILE_TYPES = ["skills", "subagents", "claudemd-rules", "workflows", "hooks"];
-  if (!ref) {
+  const type = component.type;
+  if (!source) {
     if (type === "mcps" || FILE_TYPES.includes(type)) notInstalled(report, "has no GitHub source to fetch from");
     else installPrintOnly(report);
     return report;
   }
-  // A file-type row that points at a whole repository installs the file its note names, if it names one.
-  const source = FILE_TYPES.includes(type) && !ref.path ? namedArtifact(body, ref) ?? ref : ref;
   // Every file comes from one commit, so a push during the install cannot mix two versions.
   const commit = FILE_TYPES.includes(type) ? commitOf(source) : null;
   const target = commit ? { ...source, ref: commit } : source;
   switch (type) {
     case "mcps":
-      installMcp(report, body, ref, opts);
+      installMcp(report, body, source, opts);
       break;
     case "skills":
       installSkill(report, target, opts);
@@ -389,10 +397,9 @@ export function runInstall(name: string, opts: InstallOptions): InstallReport {
   }
   // Claude Code keeps these names for its own commands and does not load a custom one that uses them. A steward
   // skill is left out: Claude Code reads that file as instructions, so it should keep its name.
-  const { name: placed } = resolved.component;
   const reserved = type === "workflows" ? ["ship", "ship-local", "steward"] : type === "skills" ? ["ship", "ship-local"] : [];
-  if (cli === "claude" && reserved.includes(placed) && installedSomething(report)) {
-    report.followUp.push(`Rename it, then restart Claude Code: recent versions keep /${placed} for their own command and do not load this one.`);
+  if (cli === "claude" && reserved.includes(component.name) && installedSomething(report)) {
+    report.followUp.push(`Rename it, then restart Claude Code: recent versions keep /${component.name} for their own command and do not load this one.`);
   }
   return report;
 }

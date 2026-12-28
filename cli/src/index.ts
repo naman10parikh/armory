@@ -22,8 +22,7 @@ program
 
 // The same row `armory install` takes when two shelves hold the name, so what is read or vetted is what installs.
 function findByName(name: string): Component | undefined {
-  const hit = resolveComponent(name);
-  return hit && !hit.fuzzy ? hit.component : undefined;
+  return resolveComponent(name) ?? undefined;
 }
 
 function typeBadge(type: string): string {
@@ -149,7 +148,7 @@ program
 program
   .command("install")
   .description("Fetch a component and install it into your coding harness (claude/cursor/codex/opencode/gemini).")
-  .argument("<name>", "component name (fuzzy-matched if no exact hit)")
+  .argument("<name>", "component name, exactly as `armory search` prints it")
   .option("-c, --cli <cli>", "target CLI: claude|cursor|codex|opencode|gemini (auto-detected if omitted)")
   .option("--to <dir>", "install root (defaults to the current directory)")
   .option("-f, --force", "overwrite existing files / MCP entries", false)
@@ -184,9 +183,6 @@ function printInstallReport(report: InstallReport, dryRun: boolean): void {
   console.log(
     `\n${head} ${chalk.green(report.component.name)} ${typeBadge(report.component.type)} ${chalk.dim(`→ ${report.cli}`)}`,
   );
-  if (report.fuzzy) {
-    console.log(chalk.dim(`  (fuzzy match — no exact name "${report.component.name}")`));
-  }
   console.log(chalk.dim(`  source: ${report.component.source_url}\n`));
   for (const step of report.steps) {
     if (step.action === "wrote-file") console.log(`  ${chalk.green("✓ wrote")} ${step.detail}`);

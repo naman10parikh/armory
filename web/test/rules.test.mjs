@@ -1,4 +1,4 @@
-// Four rules that must hold for any input, each tried on a thousand or more generated ones. The generator is seeded, so a
+// Five rules that must hold for any input, each tried on a thousand or more generated ones. The generator is seeded, so a
 // failure repeats, and it prints the input that broke the rule. The inputs that did break one are the examples below.
 // next/server and the catalog search are stubbed and fetch is replaced, so nothing is installed, read or sent.
 // Node strips the TypeScript: run with Node 22.6 or newer and --experimental-strip-types, or plain node from 23.6.
@@ -11,17 +11,20 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { componentOf, parseFrontmatter } from "../../ingest/catalog.mjs";
 import { toMarkdown } from "../../ingest/crawl.mjs";
+import { deriveInstall } from "../../ingest/surface.mjs";
 import { gradeComponent } from "../../ingest/test-gate.mjs";
 import { computeRows } from "../../lib/rank.mjs";
 import { rawSignals } from "../src/lib/raw-signals.ts";
 
 const js = (code) => `data:text/javascript,${encodeURIComponent(code)}`;
-const stubs = { "next/server": js("export class NextResponse extends Response {}"), "@/lib/ask-core": js("export const askCatalog = async () => ({ items: [] });") };
+const stubs = { "server-only": js(""), "next/server": js("export class NextResponse extends Response {}"), "@/lib/ask-core": js("export const askCatalog = async () => ({ items: [] });") };
 register("./resolve-ts.mjs", import.meta.url);
 register(js(`const stubs = ${JSON.stringify(stubs)};
 export const resolve = (s, c, next) => (stubs[s] ? { url: stubs[s], shortCircuit: true } : next(s, c));`));
 const { POST } = await import("../src/app/api/inbound/email/route.ts");
 const { GET } = await import("../src/app/api/rank.csv/route.ts");
+const { alternativesFor } = await import("../src/lib/alternatives.ts");
+const { renderAnswer } = await import("../src/lib/answer.ts");
 let seed = 20261228;
 const random = () => {
   seed = (seed + 0x6d2b79f5) | 0;
@@ -46,7 +49,7 @@ test("the gate lets no note in whose text is not text or whose tags are no list,
   }
 });
 
-test("more evidence never lowers a score, a copy of a listing changes none, and no evidence is no score", () => {
+test("more evidence never lowers a score, a copy of a listing or a failed test changes none, and no evidence is no score", () => {
   const AT = ["https://github.com/acme/", "https://github.com/acme/kit/tree/main/", "https://mcp.so/server/", "https://h.example/"];
   // Up to 500,000: lib/rank.mjs reads more stars than that as a mislabelled usage figure (STAR_CEILING) and drops them.
   const count = () => pick([null, null, null, -1, 0, 1, 2, 12, 99, 4500.5, 45_000, 499_000]);
@@ -57,10 +60,11 @@ test("more evidence never lowers a score, a copy of a listing changes none, and 
     const more = { ...list[at], [signal]: Math.max(list[at][signal], 0) + pick([1, 7, 1000]) };
     const input = `${signal} of row ${at} raised to ${more[signal]} in ${JSON.stringify(list)}`;
     const rows = computeRows(list), before = rows.map((r) => r.scores.exact);
-    const measured = list.map((c) => c.eval_score !== null || c.mentions > 0 || (c.stars > 0 && !c.source_url.includes("/tree/")) || (c.forks > 0 && c.source_url.startsWith(`${AT[0]}tool`)));
+    const measured = list.map((c) => c.eval_score > 0 || c.mentions > 0 || (c.stars > 0 && !c.source_url.includes("/tree/")) || (c.forks > 0 && c.source_url.startsWith(`${AT[0]}tool`)));
     assert.ok(before.every((s, n) => (measured[n] ? s > 0 && s <= 100 : s === null)), input);
     assert.ok(computeRows(list.with(at, more))[at].scores.exact >= before[at], input);
     assert.deepEqual(computeRows([...list, { ...list[at], name: "copy" }]).map((r) => r.scores.exact), [...before, before[at]], input);
+    assert.deepEqual(computeRows(list.map((c) => ({ ...c, eval_score: c.eval_score || null }))).map((r) => r.scores), rows.map((r) => r.scores), input);
     assert.deepEqual(list.map((c) => rawSignals(c).stars), rows.map((r) => r.signals.stars), input); // the site's cards
   }
 });
@@ -108,6 +112,30 @@ test("an answer is mailed only for a signed, fresh request, and only to the one 
   }
 });
 
+// A row for known malware stays in the catalog as a warning, and its description opens with these words.
+test("a row that says DO NOT INSTALL is never offered: a reply that names it says so, and nothing gives a link or a command for it", () => {
+  const JOBS = ["browser", "invoices", "calendar", "screenshots", "translation"];
+  for (let i = 0; i < 2000; i += 1) {
+    const rows = Array.from({ length: pick([1, 2, 5, 8]) }, (_, n) => {
+      const warned = random() < 0.4, says = some(5, () => pick([...WORDS, ...JOBS])).join(" ");
+      const desc = warned ? `${pick(["DO NOT INSTALL. ", "Do not install: ", " do not install, "])}${says}` : says;
+      return { warned, desc, name: `tool-${n}`, title: pick([undefined, `Tool ${n}`]), type: "mcps", component: "mcp", tags: some(3, () => pick(JOBS)), url: pick([null, `https://github.com/acme/tool-${n}`]), universal: pick([null, 12.3, 99.9]), installable: random() < 0.5 };
+    });
+    const input = JSON.stringify(rows);
+    for (const channel of ["email", "sms"]) {
+      const said = renderAnswer(rows, "browser", { channel }).split(/\n+(?=\d\. )/);
+      for (const [n, r] of rows.entries()) {
+        const pickText = said.find((p) => p.startsWith(`${n + 1}. ${r.title || r.name}`));
+        if (!pickText) continue; // a reply holds the first few rows only
+        if (r.warned) assert.ok(/do not install/i.test(pickText) && !/github\.com|armory install|set it up/i.test(pickText), `${channel}: ${pickText}\n${input}`);
+        else assert.ok(pickText.includes(r.url ?? ""), `${channel}: ${pickText}\n${input}`);
+      }
+    }
+    for (const r of rows) assert.equal(/git clone/.test(deriveInstall({ ...r, description: r.desc, source_url: "", source_repo: "acme/tool" })), !r.warned, input);
+    assert.deepEqual(alternativesFor(rows[0], `shelf-${i}`, rows).filter((r) => r.warned), [], input);
+  }
+});
+
 test("the inputs that broke a rule", async () => {
   const wrong = (line) => gradeComponent(`---\nname: tool\ntype: mcps\n${line}\n---\n`).l1;
   assert.deepEqual(wrong("description: [Beta] Drives a real browser"), ["description is not text: put it in quotes"]);
@@ -115,4 +143,7 @@ test("the inputs that broke a rule", async () => {
   assert.deepEqual(wrong("description: Drives a real browser\ntags: browser"), ["tags is not a list: write [one, two]"]);
   assert.equal(csv.find((row) => row[1] === "tool-0")[9], `'${LINK}`);
   assert.deepEqual(await answered('"<joe@example.net>" <jane@example.org>'), ["jane@example.org"]);
+  // A forged signature of the right length with a letter that takes two bytes: the comparison threw, so the answer was a 500.
+  const headers = { "svix-id": "e", "svix-timestamp": String(Math.floor(Date.now() / 1000)), "svix-signature": `v1,é${"A".repeat(43)}` };
+  assert.equal((await POST(new Request("https://armory.test/api/inbound/email", { method: "POST", headers, body: "{}" }))).status, 401);
 });

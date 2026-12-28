@@ -469,6 +469,25 @@ test("domain: a restaurant is not REST and a logo is not a log, while REST, REST
   assert.equal(logs.domain, "observability");
 });
 
+// ── a failed install test earns nothing ──────────────────────────────────────
+test("a failed install test gives a row no more than no test: no score, no signal, no higher place, no trust mark", () => {
+  const row = (name, eval_score, held = {}) => ({ name, type: "mcps", description: "", source_url: `https://github.com/o/${name}`, eval_score, ...held });
+  const others = Array.from({ length: 40 }, (_, n) => row(`other-${n}`, n % 4 === 0 ? 1 : null, { stars: n % 5, mentions: n % 3 }));
+  for (const held of [{}, { mentions: 1 }, { stars: 2, forks: 1 }, { stars: 4, forks: 3, mentions: 2 }]) {
+    const [failed, untested] = [0, null].map((score) => computeRows([...others, row("tool", score, held)]).at(-1));
+    assert.deepEqual(failed.scores, untested.scores, JSON.stringify(held));
+    assert.deepEqual(failed.primary, untested.primary);
+    assert.equal(failed.verified, false, "a failed test is not a trust mark");
+    assert.equal(failed.signals.tested, 0, "the page still says that the test failed");
+  }
+  // Two listings of one repository, one passed and one failed: the pass does not speak for the failure.
+  const [passed, failed] = computeRows([row("tool", 1), { ...row("copy", 0), source_url: "https://github.com/o/tool" }]);
+  assert.deepEqual([passed.scores.universal, passed.verified, failed.scores.universal, failed.verified], [80, true, null, false]);
+  // At the same score the row with more signals comes first, and a failed test is not one more.
+  const board = rankRows(computeRows([row("b-failed", 0, { stars: 5 }), row("a-untested", null, { stars: 5 })]));
+  assert.deepEqual(board.items.map((i) => i.name), ["a-untested", "b-failed"]);
+});
+
 // ── /stack guard: a pick below its shelf's top row must say why ───────────────
 test("stackPickGaps flags a pick below the top row with no reason, and a pick off its shelf", () => {
   const sandbox = (name, stars) => ({ name, type: "infrastructure", description: "Sandboxes for AI-generated code", stars, source_url: `https://github.com/a/${name}` });

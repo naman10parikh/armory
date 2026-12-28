@@ -30,9 +30,9 @@ export interface RankedRowData {
   installable?: boolean;
 }
 
-/** Count of independent, non-null signals — the engine's `scores.evidence`, for items without it. */
+/** Count of independent signals that score (a failed install test, 0, does not): the engine's `scores.evidence`, for items without it. */
 export function evidenceOf(signals: SignalValues): number {
-  return [signals.tested, signals.mentions, signals.stars, signals.usage, signals.forks].filter((v) => v != null)
+  return [signals.tested, signals.mentions, signals.stars, signals.usage, signals.forks].filter((v) => v != null && v > 0)
     .length;
 }
 

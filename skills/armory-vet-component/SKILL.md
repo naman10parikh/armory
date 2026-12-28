@@ -28,8 +28,9 @@ Armory ranks components on public evidence, but a stranger's code is still a str
    the package registry or hides code (compiled `.pyc` files, archives).
    [Clean scans can miss this](https://blog.trailofbits.com/2026/06/03/the-sorry-state-of-skill-distribution/).
 5. **Look inside a sandbox (optional, needs `E2B_API_KEY`).** `armory sandbox-run <name>` clones the source in an
-   isolated E2B microVM and reports its manifests, install-time scripts (`preinstall`, `install`, `postinstall`,
-   `prepare`) and whether it has tests. Nothing runs on your machine.
+   isolated E2B microVM, at the branch the listing links to, and reports its manifests, what would run at install time
+   (npm's install scripts, `setup.py`, build hooks, `build.rs`) and whether it has tests. It reads the top folder, its npm
+   workspaces and the component's own folder. Nothing runs on your machine.
 6. **Decide.** Install with `armory install <name>` (add `--dry-run` first to see what it writes), or pick the
    next-ranked alternative.
 

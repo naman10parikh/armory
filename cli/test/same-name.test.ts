@@ -27,7 +27,7 @@ it("armory get reads the same component armory install takes when two types shar
   }
   writeFileSync(join(root, "catalog.json"), JSON.stringify({ generated_at: "", counts: { total: 2, by_type: {} }, components }));
   vi.stubEnv("ENGRAM_ROOT", root);
-  expect(resolveComponent("dup")?.component.source_repo).toBe("acme/dup");
+  expect(resolveComponent("dup")?.source_repo).toBe("acme/dup");
 
   const log = vi.spyOn(console, "log").mockImplementation(() => {});
   process.argv = ["node", "armory", "get", "dup"];

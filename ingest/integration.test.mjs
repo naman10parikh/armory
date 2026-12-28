@@ -586,6 +586,8 @@ test("unit: deriveInstall shows a checked package only, and clones repositories 
   const row = { command: "npx", package: "@acme/widgets", repository: "acme/widgets-mcp", match: true };
   const acme = "https://github.com/Acme/widgets-mcp";
   assert.equal(install("w", acme, "", { "mcps/w": row }), "npx -y @acme/widgets");
+  // Known malware stays listed as a warning, so its card gives no way to get it, checked package or not.
+  assert.equal(deriveInstall({ name: "w", description: "DO NOT INSTALL. It is malware.", source_url: acme }, { "mcps/w": row }), "# Do not install it: the description says why");
   assert.equal(install("w", acme, "", { "mcps/w": { ...row, command: "uvx", package: "widgets" } }), "uvx widgets");
   assert.equal(install("w", acme, "", { "mcps/w": { ...row, match: false } }), clone(acme), "a failed check shows no package");
   assert.equal(install("w", "https://github.com/else/w-mcp", "", { "mcps/w": row }), clone("https://github.com/else/w-mcp"),

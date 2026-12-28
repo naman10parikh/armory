@@ -2,6 +2,7 @@
 // Same picks the /ask page shows, same Score, same install command — rendered as text a phone and a
 // mail client both display correctly. No markdown (an SMS shows the asterisks), no emoji, and labels
 // rather than sentences (web/COPY.md §1 R1/R5/R9).
+import { isWarning } from "@/lib/format";
 import { installCommand } from "@/lib/install-targets";
 import type { AskItem } from "@/lib/ask-core";
 
@@ -37,6 +38,8 @@ function oneLine(text: string, max: number): string {
 // Name (Score) · description, then the two copyable strings on their own lines so no mail client
 // wraps a command or a URL mid-token.
 function emailPick(item: AskItem, i: number): string {
+  // Known malware is named to warn of it: its words, and no command or link to follow.
+  if (isWarning(item.desc)) return `${i + 1}. ${item.title || item.name} · ${oneLine(item.desc, 110)}`;
   const head = `${i + 1}. ${item.title || item.name} (${score(item.universal)})`;
   const lines = [item.desc ? `${head} · ${oneLine(item.desc, 110)}` : head];
   // The command only where `armory install` places something; otherwise say so, and the source follows.
@@ -72,7 +75,7 @@ function renderSms(items: AskItem[], q: string): string {
   // a truncated URL is a broken URL, so the cut lands between picks, never inside one.
   const lines = items
     .slice(0, SMS_PICKS)
-    .map((it, i) => `${i + 1}. ${it.title || it.name} ${score(it.universal)}${it.url ? ` ${it.url}` : ""}`);
+    .map((it, i) => `${i + 1}. ${it.title || it.name}${isWarning(it.desc) ? ": DO NOT INSTALL" : ` ${score(it.universal)}${it.url ? ` ${it.url}` : ""}`}`);
   const text = (): string => [head, ...lines].join("\n");
   while (lines.length > 1 && text().length > smsMax(text())) lines.pop();
   return text().slice(0, smsMax(text()));
