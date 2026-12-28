@@ -8,13 +8,13 @@ source_url: https://github.com/n2ns/n2n-memory
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-10-27T19:01:02Z"
+pushed_at: "2026-12-26T04:37:50Z"
 ---
 ## What it is
 Persists AI's cognitive fragments as a knowledge graph within each project directory, enabling project-level memory isolation and sharing via Git.

@@ -8,13 +8,13 @@ source_url: https://github.com/huggingface/hf-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 332
+stars: 333
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 113
-pushed_at: "2026-12-16T15:27:58Z"
+forks: 117
+pushed_at: "2026-12-23T10:34:47Z"
 ---
 ## What it is
 Connects LLMs to the Hugging Face Hub and thousands of Gradio AI applications, enabling model interaction and search.

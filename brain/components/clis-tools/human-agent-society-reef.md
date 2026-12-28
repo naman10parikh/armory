@@ -8,14 +8,14 @@ source_url: https://github.com/Human-Agent-Society/reef
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7616
+stars: 7624
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 750
-pushed_at: "2026-12-19T12:41:28Z"
+forks: 772
+pushed_at: "2026-12-28T01:46:17Z"
 ---
 ## What it is
 Infrastructure for continually self‑improving agents

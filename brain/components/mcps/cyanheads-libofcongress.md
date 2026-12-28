@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/libofcongress-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-16T21:37:52Z"
+pushed_at: "2026-12-21T01:53:03Z"
 ---
 ## What it is
 MCP server `Library of Congress`, catalogued on PulseMCP. Search LOC digital collections, Chronicling America historical newspapers with full OCR, and LC Subject Headings.

@@ -8,12 +8,12 @@ source_url: https://github.com/jenkinsm13/metashape-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 39
+stars: 40
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
+forks: 8
 pushed_at: "2026-05-07T02:56:20Z"
 ---
 ## What it is

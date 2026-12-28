@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 59
-pushed_at: "2026-10-23T01:31:43Z"
+pushed_at: "2026-12-27T18:51:06Z"
 ---
 ## What it is
 Implementation of the SSR algorithm of the paper "LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings"

@@ -8,13 +8,13 @@ source_url: https://github.com/zju3dv/SADL
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 477
+stars: 487
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 90
+forks: 91
 pushed_at: "2026-12-18T21:26:17Z"
 ---
 ## What it is

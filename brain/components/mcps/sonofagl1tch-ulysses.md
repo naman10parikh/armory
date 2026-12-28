@@ -8,12 +8,12 @@ source_url: https://github.com/sonofagl1tch/ulysses-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 19
+stars: 20
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-17T13:06:19Z"
+pushed_at: "2026-12-24T13:06:21Z"
 ---
 ## What it is
 MCP server `Ulysses`, catalogued on PulseMCP. Integrates with Ulysses writing application on macOS through x-callback-url API to create sheets, manage groups, insert text, attach notes and keywords, read content, and navigate library structure for automated writing workflows and content management.

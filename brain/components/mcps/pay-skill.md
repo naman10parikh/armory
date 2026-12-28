@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-14T02:07:41Z"
+pushed_at: "2026-12-28T02:07:01Z"
 ---
 ## What it is
 MCP server `Pay Skill`, catalogued on PulseMCP. USDC payment tools for AI agents including direct payments, tabs, and x402 paywalls on Base.

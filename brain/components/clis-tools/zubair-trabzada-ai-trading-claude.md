@@ -8,13 +8,13 @@ source_url: https://github.com/zubair-trabzada/ai-trading-claude
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 364
+stars: 367
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 140
+forks: 139
 pushed_at: "2026-04-07T20:54:21Z"
 ---
 ## What it is

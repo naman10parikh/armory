@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 1
 forks: 0
-pushed_at: "2026-12-15T17:52:31Z"
+pushed_at: "2026-12-22T19:58:46Z"
 ---
 ## What it is
 Personal document vault on Azure Blob Storage with a built-in MCP server. Client-side AES-256-GCM zero-knowledge encryption: encrypted docs stay opaque to Claude, plaintext docs are fully readable, writable, and searchable from chat.

@@ -8,14 +8,14 @@ source_url: https://github.com/NVlabs/SoL-Pi
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3753
+stars: 3778
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 307
-pushed_at: "2026-12-19T12:22:19Z"
+forks: 309
+pushed_at: "2026-12-28T04:24:54Z"
 ---
 ## What it is
 SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses

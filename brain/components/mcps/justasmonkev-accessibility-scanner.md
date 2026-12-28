@@ -8,12 +8,12 @@ source_url: https://github.com/justasmonkev/mcp-accessibility-scanner
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 59
+stars: 61
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 16
-pushed_at: "2026-12-19T12:44:14Z"
+pushed_at: "2026-12-27T12:34:17Z"
 ---
 ## What it is
 MCP server `Accessibility Scanner`, catalogued on PulseMCP. Integrates Axe Core with Playwright to perform automated web accessibility testing, enabling continuous integration, compliance auditing, and identification of accessibility barriers.

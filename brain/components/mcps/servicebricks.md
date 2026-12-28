@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-01-29T02:29:43Z"
+pushed_at: "2026-12-28T02:02:20Z"
 ---
 ## What it is
 MCP server `ServiceBricks`, catalogued on PulseMCP. Generate a ServiceBricks C# .NET microservice as a ZIP file.

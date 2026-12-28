@@ -8,14 +8,14 @@ source_url: https://github.com/stablyai/orca
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 195685
+stars: 217766
 eval_score: null
 mentions: 8
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 12669
-pushed_at: "2026-12-19T12:56:18Z"
+forks: 14209
+pushed_at: "2026-12-28T04:23:38Z"
 ---
 ## What it is
 Orca is the ADE for working with a fleet of parallel agents. Run any coding agent with your own subscription. Available on desktop, mobile and VPS.

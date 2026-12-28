@@ -8,13 +8,13 @@ source_url: https://github.com/koala73/worldmonitor
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 95665
+stars: 96297
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 14643
-pushed_at: "2026-12-19T13:00:20Z"
+forks: 14756
+pushed_at: "2026-12-27T23:49:10Z"
 mentions: 1
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T00:47:01Z"
+pushed_at: "2026-12-27T00:09:59Z"
 ---
 ## What it is
 Query OSV.dev for package vulnerabilities, batch-audit dependency lists, and fetch full advisory records via MCP.

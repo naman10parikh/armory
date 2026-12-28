@@ -8,13 +8,13 @@ source_url: https://github.com/alphavantage/alpha_vantage_mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 231
+stars: 233
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 60
-pushed_at: "2026-12-02T02:44:33Z"
+forks: 59
+pushed_at: "2026-12-23T03:18:36Z"
 ---
 ## What it is
 Enables LLMs and agentic workflows to access real-time and historical stock market data through the Model Context Protocol.

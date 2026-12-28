@@ -8,14 +8,14 @@ source_url: https://github.com/tradermonty/claude-trading-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11253
+stars: 11329
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1573
-pushed_at: "2026-12-25T05:07:54Z"
+forks: 1574
+pushed_at: "2026-12-28T04:21:28Z"
 ---
 ## What it is
 Claude Code skills for equity investors and traders — market analysis, technical charting, economic calendars, screeners, and trading strategy development.

@@ -8,13 +8,13 @@ source_url: https://github.com/playcanvas/supersplat
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10889
+stars: 10896
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1261
+forks: 1262
 pushed_at: "2026-12-07T18:02:21Z"
 ---
 ## What it is

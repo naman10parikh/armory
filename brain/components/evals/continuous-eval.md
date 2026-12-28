@@ -8,12 +8,12 @@ source_url: https://github.com/relari-ai/continuous-eval
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 520
+stars: 521
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, rag, agents, metrics]
-forks: 40
+forks: 41
 pushed_at: "2026-08-10T22:12:03Z"
 ---
 ## What it is

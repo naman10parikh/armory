@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:17Z"
+pushed_at: "2026-12-27T06:07:06Z"
 ---
 ## What it is
 MCP server `Legal Document AI`, catalogued on PulseMCP. Python MCP server for legal document analysis and drafting.

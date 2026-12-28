@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-02T17:24:51Z"
+pushed_at: "2026-12-20T18:25:23Z"
 ---
 ## What it is
 MCP server `macOS Text-to-Speech`, catalogued on PulseMCP. Enables text-to-speech output on macOS using the native 'say' command for converting messages into audible announcements and status updates.

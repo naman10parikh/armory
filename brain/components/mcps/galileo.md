@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 mentions: null
 forks: 8
-pushed_at: "2026-12-19T12:17:12Z"
+pushed_at: "2026-12-28T00:18:14Z"
 ---
 ## What it is
 MCP server `Galileo`, catalogued on PulseMCP. Integrates with Galileo's evaluation and observability platform to enable dataset creation, prompt template management, experiment setup, log analysis, and step-by-step integration guides for monitoring LLM application performance.

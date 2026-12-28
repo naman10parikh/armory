@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 28
-pushed_at: "2026-12-25T03:02:56Z"
+pushed_at: "2026-12-26T22:32:57Z"
 ---
 ## What it is
 SDK, skills, and examples for Inkbox: give AI agents a persistent identity with email, phone number, and internet address

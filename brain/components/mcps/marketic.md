@@ -8,13 +8,13 @@ source_url: https://github.com/Das-rebel/marketic
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-18T14:28:47Z"
+pushed_at: "2026-12-27T14:55:31Z"
 ---
 ## What it is
 An MCP server providing 32 marketing intelligence tools for competitive analysis, content generation, campaign management, and analytics, enabling MCP-compatible agents to execute marketing operations natively.

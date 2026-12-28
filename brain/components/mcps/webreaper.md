@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 32
-pushed_at: "2026-10-04T07:54:25Z"
+pushed_at: "2026-12-23T12:04:09Z"
 ---
 ## What it is
 AI-native web scraper: scrape, crawl and map any site to clean markdown over stdio. MIT-licensed.

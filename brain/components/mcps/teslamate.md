@@ -8,11 +8,11 @@ source_url: https://github.com/cobanov/teslamate-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 146
+stars: 147
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
+forks: 26
 pushed_at: "2026-12-18T10:53:32Z"
 ---
 ## What it is

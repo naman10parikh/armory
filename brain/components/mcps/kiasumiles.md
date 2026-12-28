@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-11-12T22:26:27Z"
+pushed_at: "2026-12-22T09:34:16Z"
 ---
 ## What it is
 MCP server that recommends the best credit card for miles based on your card stack and the merchant, helping you maximize miles at checkout.

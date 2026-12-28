@@ -12,8 +12,8 @@ stars: 45
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-12-05T16:34:31Z"
+forks: 10
+pushed_at: "2026-12-27T00:29:04Z"
 ---
 ## What it is
 MCP server `Saga`, catalogued on PulseMCP. SQLite-based project management with hierarchical projects, epics, tasks, subtasks, activity logging, and dashboard analytics.

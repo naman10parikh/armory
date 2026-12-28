@@ -8,12 +8,12 @@ source_url: https://github.com/saidutt46/domain-check
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 316
+stars: 314
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 21
-pushed_at: "2026-12-14T13:08:38Z"
+forks: 22
+pushed_at: "2026-12-21T13:08:34Z"
 ---
 ## What it is
 MCP server `Domain Check`, catalogued on PulseMCP. Universal domain availability checker with RDAP/WHOIS, batch checks, TLD presets, and name generation.

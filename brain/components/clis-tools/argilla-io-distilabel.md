@@ -8,14 +8,14 @@ source_url: https://github.com/argilla-io/distilabel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3491
+stars: 3503
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 275
-pushed_at: "2026-12-14T23:09:52Z"
+pushed_at: "2026-12-21T23:38:31Z"
 ---
 ## What it is
 Distilabel is a framework for synthetic data and AI feedback for engineers who need fast, reliable and scalable pipelines based on verified research papers.

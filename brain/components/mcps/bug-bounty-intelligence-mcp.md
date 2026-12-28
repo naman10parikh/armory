@@ -8,13 +8,13 @@ source_url: https://github.com/holistis/bug-bounty-intelligence-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-17T17:52:18Z"
+pushed_at: "2026-12-26T12:22:20Z"
 ---
 ## What it is
 AI-powered smart contract security analysis for AI agents and developers, enabling scanning of Solidity repos for vulnerabilities.

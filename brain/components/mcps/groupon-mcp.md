@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-12T14:05:47Z"
+pushed_at: "2026-12-26T14:03:21Z"
 ---
 ## What it is
 MCP server for Groupon that enables searching and browsing local, goods, and travel deals via natural language. No API key required for reading deals.

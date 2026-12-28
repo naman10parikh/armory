@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-09T11:36:57Z"
+pushed_at: "2026-12-26T18:00:12Z"
 ---
 ## What it is
 MCP server `Sqry`, catalogued on PulseMCP. AST-based semantic code search with 33 tools across 35 programming languages, supporting call tracing, impact analysis, and graph queries.

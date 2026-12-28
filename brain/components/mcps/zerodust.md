@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-10T07:37:06Z"
+pushed_at: "2026-12-20T20:10:12Z"
 ---
 ## What it is
 MCP server `ZeroDust`, catalogued on PulseMCP. Sweep native gas tokens to exactly zero across 25+ EVM chains via AI agents.

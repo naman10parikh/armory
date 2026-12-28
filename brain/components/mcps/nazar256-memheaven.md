@@ -8,11 +8,11 @@ source_url: https://github.com/nazar256/memheaven
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
+forks: 1
 pushed_at: "2026-08-13T12:09:49Z"
 ---
 ## What it is

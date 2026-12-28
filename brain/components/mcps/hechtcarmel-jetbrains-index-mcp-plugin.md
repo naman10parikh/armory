@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
 stars: 413
-forks: 76
-pushed_at: "2026-12-10T14:33:22Z"
+forks: 77
+pushed_at: "2026-12-25T20:47:49Z"
 ---
 ## What it is
 A JetBrains IDE plugin that exposes an MCP server, enabling AI coding assistants to leverage the IDE's indexing and refactoring capabilities (rename, safe delete, find references, call hierarchy, type hierarchy, diagnostics and more).

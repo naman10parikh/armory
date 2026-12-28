@@ -8,13 +8,13 @@ source_url: https://github.com/muhwagwa0112/photoshop-full-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-11-15T14:04:02Z"
+pushed_at: "2026-12-20T10:23:24Z"
 ---
 ## What it is
 Enables natural-language control of Adobe Photoshop 2026 through a local, capability-gated MCP server and UXP bridge, supporting document editing, command execution, and safe automation with automatic approvals and validation.

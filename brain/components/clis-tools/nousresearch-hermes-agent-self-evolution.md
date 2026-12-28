@@ -8,14 +8,14 @@ source_url: https://github.com/NousResearch/hermes-agent-self-evolution
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6142
+stars: 6160
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 762
-pushed_at: "2026-12-25T11:01:31Z"
+forks: 766
+pushed_at: "2026-12-28T04:22:06Z"
 ---
 ## What it is
 A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.

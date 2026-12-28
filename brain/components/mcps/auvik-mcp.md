@@ -8,13 +8,13 @@ source_url: https://github.com/wyre-technology/auvik-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-18T15:56:15Z"
+pushed_at: "2026-12-21T23:54:22Z"
 ---
 ## What it is
 An MCP server for Auvik network management, enabling monitoring, management, and visibility of network devices and infrastructure through Auvik's API.

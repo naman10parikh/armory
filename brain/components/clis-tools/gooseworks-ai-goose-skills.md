@@ -8,13 +8,13 @@ source_url: https://github.com/gooseworks-ai/goose-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1430
+stars: 1433
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 235
+forks: 236
 pushed_at: "2026-11-28T13:28:22Z"
 ---
 ## What it is

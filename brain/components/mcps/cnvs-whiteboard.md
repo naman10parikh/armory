@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-17T09:02:43Z"
+pushed_at: "2026-12-27T09:45:29Z"
 ---
 ## What it is
 MCP server `CNVS Whiteboard`, catalogued on PulseMCP. Zero-auth real-time collaborative whiteboard with AI agent support for live board editing and annotation.

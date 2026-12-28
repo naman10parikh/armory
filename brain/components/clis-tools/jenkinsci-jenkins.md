@@ -8,14 +8,14 @@ source_url: https://github.com/jenkinsci/jenkins
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 26860
+stars: 26871
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9874
-pushed_at: "2026-12-19T12:19:29Z"
+forks: 9887
+pushed_at: "2026-12-27T22:40:01Z"
 ---
 ## What it is
 Jenkins automation server

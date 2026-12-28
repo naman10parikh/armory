@@ -8,12 +8,12 @@ source_url: https://github.com/jlsookiki/secondhand-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 117
+stars: 121
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 32
-pushed_at: "2026-11-25T23:31:59Z"
+pushed_at: "2026-12-26T22:38:48Z"
 mentions: 1
 ---
 ## What it is

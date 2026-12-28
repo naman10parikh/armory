@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-18T06:53:18Z"
+pushed_at: "2026-12-28T04:19:44Z"
 ---
 ## What it is
 Turns any web page into clean, token-budgeted Markdown for AI agents, with no browser installation required.

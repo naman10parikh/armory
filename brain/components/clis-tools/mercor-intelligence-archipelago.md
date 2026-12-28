@@ -8,7 +8,7 @@ source_url: https://github.com/Mercor-Intelligence/archipelago
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 314
+stars: 315
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

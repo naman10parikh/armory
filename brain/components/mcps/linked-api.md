@@ -14,6 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 forks: 9
 pushed_at: "2026-12-23T13:19:11Z"
+mentions: 1
 ---
 ## What it is
 MCP server `Linked API`, catalogued on PulseMCP. Lets AI assistants control LinkedIn accounts and retrieve real-time data.

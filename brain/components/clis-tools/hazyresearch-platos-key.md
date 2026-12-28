@@ -8,13 +8,13 @@ source_url: https://github.com/HazyResearch/platos-key
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 39
+stars: 40
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 10
+forks: 11
 pushed_at: "2026-12-22T17:27:17Z"
 ---
 ## What it is

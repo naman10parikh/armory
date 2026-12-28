@@ -8,11 +8,11 @@ source_url: https://github.com/lgradisar/archicad-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 48
+stars: 49
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 8
+forks: 9
 pushed_at: "2026-09-30T13:27:27Z"
 ---
 ## What it is

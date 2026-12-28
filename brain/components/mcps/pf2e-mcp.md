@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-12-10T16:30:22Z"
+forks: 4
+pushed_at: "2026-12-27T17:58:11Z"
 ---
 ## What it is
 MCP server for Pathfinder 2e Remastered character building and rules lookup, using a local SQLite database of official rules data to enable fast, token-efficient AI-assisted character creation.

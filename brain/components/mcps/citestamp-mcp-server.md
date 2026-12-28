@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-25T02:18:47Z"
+pushed_at: "2026-12-25T07:44:27Z"
 ---
 ## What it is
 Ground citations before your agent emits them by checking references against public scholarly registries and flagging hallucinated or retracted ones.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T21:33:59Z"
+pushed_at: "2026-12-23T07:23:41Z"
 ---
 ## What it is
 MCP server for EAD Factory that enables qualified evidence, signature, notifications, and chat via AI agents.

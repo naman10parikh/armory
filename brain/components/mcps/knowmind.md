@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-19T07:25:37Z"
+pushed_at: "2026-12-21T15:41:54Z"
 ---
 ## What it is
 Das Agentengehirn und Langzeitgedächtnis aus Deutschland.

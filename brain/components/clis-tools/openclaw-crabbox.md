@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/crabbox
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1590
+stars: 1597
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 227
-pushed_at: "2026-12-25T15:10:47Z"
+forks: 230
+pushed_at: "2026-12-27T22:50:31Z"
 ---
 ## What it is
 Crabbox: warm a box, sync the diff, run the suite.

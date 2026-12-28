@@ -8,13 +8,13 @@ source_url: https://github.com/VrilLabs/aliensec-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T14:34:47Z"
+pushed_at: "2026-12-22T14:33:29Z"
 ---
 ## What it is
 Enables AI agents to perform endpoint security scanning using AlienVault OTX and VirusTotal, including multi-platform scans, threat intelligence queries, and scan data persistence.

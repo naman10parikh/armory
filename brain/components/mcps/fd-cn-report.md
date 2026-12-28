@@ -8,13 +8,13 @@ source_url: https://github.com/FindDataTechnology/fd-cn-report
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T06:31:23Z"
+pushed_at: "2026-12-22T08:02:06Z"
 ---
 ## What it is
 An MCP server for Chinese financial reports, providing 44 tools to resolve companies, list/retrieve filings, extract report sections, run AI-based indicator extraction, search via Elasticsearch, and browse a 21,698-rule industry rules dashboard.

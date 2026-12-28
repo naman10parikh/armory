@@ -8,14 +8,14 @@ source_url: https://github.com/kunchenguid/no-mistakes
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9458
+stars: 9464
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 903
-pushed_at: "2026-12-25T05:51:01Z"
+pushed_at: "2026-12-27T17:48:26Z"
 ---
 ## What it is
 git push no-mistakes

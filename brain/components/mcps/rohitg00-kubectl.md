@@ -8,11 +8,11 @@ source_url: https://github.com/rohitg00/kubectl-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 978
+stars: 980
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 189
+forks: 190
 pushed_at: "2026-12-16T23:32:18Z"
 ---
 ## What it is

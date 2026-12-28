@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 757
-forks: 84
-pushed_at: "2026-12-15T16:20:14Z"
+stars: 762
+forks: 86
+pushed_at: "2026-12-20T20:13:52Z"
 ---
 ## What it is
 Persistent memory with knowledge graph visualization, semantic/hybrid search, cloud sync (S3/R2), and cross-session context management.

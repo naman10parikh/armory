@@ -12,8 +12,8 @@ stars: 63
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 23
-pushed_at: "2026-02-22T12:53:41Z"
+forks: 22
+pushed_at: "2026-12-24T08:33:50Z"
 ---
 ## What it is
 MCP server `Atlassian Confluence`, catalogued on PulseMCP. Integrates with Atlassian Confluence to provide direct access to spaces, pages, and content with tools for listing, retrieving, and searching using CQL while converting content to Markdown format

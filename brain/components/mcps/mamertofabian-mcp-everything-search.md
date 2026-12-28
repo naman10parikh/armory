@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, file-systems]
-stars: 372
+stars: 375
 forks: 42
 pushed_at: "2026-10-17T06:11:50Z"
 ---

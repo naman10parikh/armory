@@ -8,13 +8,13 @@ source_url: https://github.com/herdrdev/herdr
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 55899
+stars: 56671
 eval_score: null
 mentions: 9
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, cli]
-forks: 4505
+forks: 4554
 pushed_at: "2026-12-05T21:06:12Z"
 ---
 ## What it is

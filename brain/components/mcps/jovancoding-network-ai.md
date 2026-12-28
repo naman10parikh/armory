@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 92
-forks: 18
-pushed_at: "2026-12-14T23:07:25Z"
+stars: 95
+forks: 19
+pushed_at: "2026-12-27T22:32:35Z"
 ---
 ## What it is
 Multi-agent orchestration MCP server with race-condition-safe shared blackboard. 20+ MCP tools: blackboard read/write, agent spawn/stop, FSM transitions, budget tracking, token management, and audit log query. `npx network-ai-server --port 3001`.

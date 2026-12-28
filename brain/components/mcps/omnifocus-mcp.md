@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-02T22:32:44Z"
+pushed_at: "2026-12-27T05:43:48Z"
 ---
 ## What it is
 Enables AI assistants to read and write to OmniFocus database, allowing natural language task management, project creation, and GTD workflows.

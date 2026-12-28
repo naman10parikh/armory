@@ -8,12 +8,12 @@ source_url: https://github.com/yctimlin/mcp_excalidraw
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2766
+stars: 2784
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 314
-pushed_at: "2026-11-28T16:29:01Z"
+forks: 323
+pushed_at: "2026-12-23T08:43:56Z"
 ---
 ## What it is
 MCP server `Excalidraw`, catalogued on PulseMCP. Enables LLMs to create and manipulate Excalidraw diagrams through a Node.js API that provides tools for element creation, modification, querying, and organization for AI-assisted diagramming and visual collaboration.

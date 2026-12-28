@@ -8,11 +8,11 @@ source_url: https://github.com/admica/filescopemcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 300
+stars: 299
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 31
+forks: 30
 pushed_at: "2026-05-10T23:41:16Z"
 ---
 ## What it is

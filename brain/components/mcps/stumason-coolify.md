@@ -12,8 +12,8 @@ stars: 630
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 101
-pushed_at: "2026-12-18T06:06:44Z"
+forks: 100
+pushed_at: "2026-12-25T06:06:50Z"
 ---
 ## What it is
 MCP server `Coolify`, catalogued on PulseMCP. Integrates with Coolify to enable natural language management of servers, projects, applications, and databases through the Coolify API, allowing users to perform DevOps operations without leaving their conversation interface.

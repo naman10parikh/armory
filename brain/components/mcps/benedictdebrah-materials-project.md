@@ -12,8 +12,8 @@ stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-05-20T18:52:12Z"
+forks: 4
+pushed_at: "2026-12-27T12:48:32Z"
 ---
 ## What it is
 MCP server `Materials Project`, catalogued on PulseMCP. Provides direct access to the Materials Project database for querying crystal structures, electronic properties, phonon data, magnetic properties, and thermodynamic stability through 23 specialized tools designed for materials science research.

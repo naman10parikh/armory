@@ -9,12 +9,12 @@ source_url: https://github.com/mem0ai/mem0
 license: Apache-2.0
 cli_compat: [claude, codex, cursor]
 maturity: stable
-stars: 70714
+stars: 71059
 eval_score: null
 verified_at: 2026-05-26
 related: [server-memory, four-layer-memory, wikimem]
 tags: [memory, long-term, semantic, cross-session, personalization]
-forks: 8475
+forks: 8519
 pushed_at: "2026-12-16T11:30:24Z"
 mentions: 21
 ---

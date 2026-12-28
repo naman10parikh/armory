@@ -8,14 +8,14 @@ source_url: https://github.com/BerriAI/litellm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 65315
+stars: 66260
 eval_score: null
-mentions: 7
+mentions: 8
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, cli]
-forks: 14214
-pushed_at: "2026-12-19T12:38:07Z"
+forks: 14469
+pushed_at: "2026-12-28T04:24:59Z"
 ---
 ## What it is
 An AI gateway: 100+ LLM APIs in one format.

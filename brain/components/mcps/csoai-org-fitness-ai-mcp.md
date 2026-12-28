@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:23Z"
+pushed_at: "2026-12-24T02:34:14Z"
 ---
 ## What it is
 MCP server `Fitness AI`, catalogued on PulseMCP. AI tools for creating workout plans, tracking fitness progress, and nutrition guidance.

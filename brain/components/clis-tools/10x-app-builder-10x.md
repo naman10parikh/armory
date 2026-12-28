@@ -8,7 +8,7 @@ source_url: https://github.com/10x-app-builder/10x
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 293
+stars: 292
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

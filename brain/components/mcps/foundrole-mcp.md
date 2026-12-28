@@ -8,13 +8,13 @@ source_url: https://github.com/foundrole/jobs-mcp-proxy
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-15T12:31:18Z"
+pushed_at: "2026-12-27T16:10:55Z"
 ---
 ## What it is
 Enables AI assistants to search live jobs, view full details, save and track applications in a Kanban board, set follow-up reminders, and subscribe to job alerts—no account needed for searching.

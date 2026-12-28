@@ -8,12 +8,12 @@ source_url: https://github.com/gensecaihq/wazuh-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 305
+stars: 311
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 81
-pushed_at: "2026-12-19T08:14:06Z"
+forks: 86
+pushed_at: "2026-12-27T09:51:38Z"
 ---
 ## What it is
 MCP server `Wazuh`, catalogued on PulseMCP. Integrates with Wazuh security platform to provide real-time security alerts and event data from Elasticsearch indices for security operations and threat analysis workflows.

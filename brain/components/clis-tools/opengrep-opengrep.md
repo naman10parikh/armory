@@ -8,14 +8,14 @@ source_url: https://github.com/opengrep/opengrep
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3556
+stars: 3564
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 312
-pushed_at: "2026-12-24T14:57:47Z"
+forks: 314
+pushed_at: "2026-12-27T02:46:49Z"
 ---
 ## What it is
 🔎 Static code analysis engine to find security issues in code.

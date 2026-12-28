@@ -8,13 +8,13 @@ source_url: https://github.com/NORTHTEKDevs/genome
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-01T21:15:08Z"
+pushed_at: "2026-12-27T19:06:37Z"
 ---
 ## What it is
 A local, offline memory server for AI agents that stores and retrieves memories without LLM calls, enabling persistent cross-session memory with bi-temporal querying and auditable records.

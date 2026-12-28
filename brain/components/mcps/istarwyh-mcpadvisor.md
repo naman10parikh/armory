@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-12-16T03:18:20Z"
+pushed_at: "2026-12-20T00:21:50Z"
 ---
 ## What it is
 MCP server `MCP Advisor`, catalogued on PulseMCP. Discovery and recommendation service that helps find and understand available MCP services based on natural language queries, supporting multiple search backends for exploring servers by semantic similarity.

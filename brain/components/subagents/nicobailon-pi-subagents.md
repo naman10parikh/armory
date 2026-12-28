@@ -8,14 +8,14 @@ source_url: https://github.com/nicobailon/pi-subagents
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4378
+stars: 4414
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, subagents]
-forks: 894
-pushed_at: "2026-12-17T06:37:06Z"
+forks: 907
+pushed_at: "2026-12-21T02:15:27Z"
 ---
 ## What it is
 Pi extension for async subagent delegation with truncation, artifacts, and session sharing

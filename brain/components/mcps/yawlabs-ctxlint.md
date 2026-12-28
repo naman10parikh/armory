@@ -8,12 +8,12 @@ source_url: https://github.com/yawlabs/ctxlint
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 13
+stars: 14
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-16T21:27:30Z"
+pushed_at: "2026-12-24T03:37:10Z"
 mentions: 1
 ---
 ## What it is

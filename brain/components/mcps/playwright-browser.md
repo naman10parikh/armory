@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:47Z"
+pushed_at: "2026-12-23T10:47:12Z"
 ---
 ## What it is
 Enables AI agents to control a web browser using Playwright, supporting navigation, interaction, and data extraction through natural language.

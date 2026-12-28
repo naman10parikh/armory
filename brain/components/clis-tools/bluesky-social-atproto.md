@@ -8,14 +8,14 @@ source_url: https://github.com/bluesky-social/atproto
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9778
+stars: 9793
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 949
-pushed_at: "2026-12-18T18:30:06Z"
+forks: 957
+pushed_at: "2026-12-26T15:38:20Z"
 ---
 ## What it is
 Social networking technology created by Bluesky

@@ -8,13 +8,13 @@ source_url: https://github.com/Lex6won/vibecode-checker
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 13
+stars: 14
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-19T10:40:49Z"
+pushed_at: "2026-12-27T22:24:43Z"
 ---
 ## What it is
 MCP server that enables AI coding tools to scan projects for security vulnerabilities, secret leaks, and compliance issues, generating Korean-language audit reports.

@@ -8,12 +8,12 @@ source_url: https://github.com/twjackysu/twsemcpserver
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 194
+stars: 195
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 54
-pushed_at: "2026-10-22T13:59:36Z"
+pushed_at: "2026-12-28T04:19:38Z"
 ---
 ## What it is
 MCP server `Taiwan Stock Exchange`, catalogued on PulseMCP. Integrates with Taiwan Stock Exchange OpenAPI to provide comprehensive stock market data including company fundamentals, trading patterns, market indices, and valuation metrics for financial analysis and investment research.

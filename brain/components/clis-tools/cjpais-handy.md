@@ -8,13 +8,13 @@ source_url: https://github.com/cjpais/Handy
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 43861
+stars: 44100
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4270
+forks: 4305
 pushed_at: "2026-12-22T05:47:39Z"
 ---
 ## What it is

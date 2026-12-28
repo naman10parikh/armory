@@ -8,12 +8,12 @@ source_url: https://github.com/dmontgomery40/bambu-printer-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 515
+stars: 567
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 89
-pushed_at: "2026-12-16T14:11:50Z"
+forks: 97
+pushed_at: "2026-12-28T04:19:14Z"
 ---
 ## What it is
 MCP server `Bambu Lab Printer`, catalogued on PulseMCP. Control Bambu Lab 3D printers with STL manipulation, BambuStudio slicing, and direct printer control via MQTT and FTPS.

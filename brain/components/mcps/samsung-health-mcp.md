@@ -8,13 +8,13 @@ source_url: https://github.com/davidmosiah/samsung-health-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 24
+stars: 25
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-10T10:41:13Z"
+pushed_at: "2026-12-25T11:23:51Z"
 ---
 ## What it is
 Read your Samsung Health CSV/ZIP exports — activity, sleep, heart, stress — locally. It is a local-first MCP server that keeps your tokens on your machine.

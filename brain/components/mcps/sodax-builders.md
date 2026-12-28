@@ -8,12 +8,12 @@ source_url: https://github.com/gosodax/builders-sodax-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 9
+stars: 10
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-18T06:37:50Z"
+pushed_at: "2026-12-24T12:59:44Z"
 ---
 ## What it is
 MCP server `SODAX Builders`, catalogued on PulseMCP. Live cross-network DeFi API data and SDK docs for 17+ blockchain networks.

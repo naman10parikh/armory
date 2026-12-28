@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/agent-lightning
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19122
+stars: 19355
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1745
+forks: 1773
 pushed_at: "2026-12-18T09:05:25Z"
 ---
 ## What it is

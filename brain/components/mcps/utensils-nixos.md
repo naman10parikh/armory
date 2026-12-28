@@ -8,12 +8,12 @@ source_url: https://github.com/utensils/mcp-nixos
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 908
+stars: 910
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
-pushed_at: "2026-12-19T03:42:41Z"
+forks: 54
+pushed_at: "2026-12-25T17:29:55Z"
 ---
 ## What it is
 MCP server `NixOS`, catalogued on PulseMCP. Provides a server for accessing NixOS packages, system options, Home Manager, and nix-darwin configurations with multi-level caching and advanced search capabilities

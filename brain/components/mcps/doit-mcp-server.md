@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-12-17T13:01:59Z"
+forks: 9
+pushed_at: "2026-12-25T10:47:57Z"
 ---
 ## What it is
 Provides LLMs with access to the DoiT API for managing cloud resources, analyzing costs, and handling support tickets via natural language.

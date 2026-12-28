@@ -8,13 +8,13 @@ source_url: https://github.com/MoonshotAI/Kimi-K3
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9210
+stars: 9219
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 815
+forks: 817
 pushed_at: "2026-08-06T10:17:28Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:01Z"
+pushed_at: "2026-12-27T06:11:54Z"
 ---
 ## What it is
 Analyze stocks with financial ratios, comparisons, and sector performance data.

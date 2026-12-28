@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-29T19:59:42Z"
+pushed_at: "2026-12-27T20:23:11Z"
 ---
 ## What it is
 MCP server `Refgrow`, catalogued on PulseMCP. Manages affiliate programs, referrals, conversions, and coupon codes through the Refgrow API for tracking and automating referral marketing workflows.

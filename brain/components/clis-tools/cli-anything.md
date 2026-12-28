@@ -8,13 +8,13 @@ source_url: https://github.com/HKUDS/CLI-Anything
 license: Apache-2.0
 cli_compat: []
 maturity: stable
-stars: 74702
+stars: 76184
 eval_score: 1
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [connectors]
-forks: 6859
+forks: 6872
 pushed_at: "2026-11-20T10:05:15Z"
 ---
 

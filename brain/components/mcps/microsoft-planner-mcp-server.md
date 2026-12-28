@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-12-15T17:14:41Z"
+forks: 8
+pushed_at: "2026-12-22T05:29:29Z"
 ---
 ## What it is
 An unofficial MCP server that connects AI assistants to Microsoft Planner, enabling natural language task management such as creating tasks, organizing plans, and managing buckets.

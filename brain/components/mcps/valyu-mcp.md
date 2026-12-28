@@ -8,13 +8,13 @@ source_url: https://github.com/valyuAI/valyu-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-17T20:45:24Z"
+pushed_at: "2026-12-25T08:34:44Z"
 ---
 ## What it is
 Enables AI models to retrieve high-quality context from Valyu's API, including search over Wikipedia, arXiv papers, and the web.

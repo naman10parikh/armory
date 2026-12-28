@@ -8,12 +8,12 @@ source_url: https://github.com/mshojaei77/reactmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 145
+stars: 144
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 29
-pushed_at: "2026-12-19T10:35:15Z"
+pushed_at: "2026-12-26T11:27:51Z"
 ---
 ## What it is
 MCP server `Exa Web Search`, catalogued on PulseMCP. Integrates with Exa API to enable web search capabilities with filtering options for domains, text requirements, and date ranges, returning markdown-formatted results with titles, URLs, publication dates, and content summaries for real-time internet information access.

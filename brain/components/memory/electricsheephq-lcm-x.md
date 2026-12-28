@@ -8,14 +8,14 @@ source_url: https://github.com/electricsheephq/lcm-x
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 918
+stars: 923
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 43
-pushed_at: "2026-12-25T07:24:30Z"
+forks: 47
+pushed_at: "2026-12-27T15:02:22Z"
 ---
 ## What it is
 Lossless memory for Hermes Agent: every turn kept in a local store, not compacted away, and searchable by your agent.

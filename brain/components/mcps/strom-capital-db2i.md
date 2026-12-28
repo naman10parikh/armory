@@ -8,12 +8,12 @@ source_url: https://github.com/strom-capital/mcp-server-db2i
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31
+stars: 32
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-17T23:45:06Z"
+pushed_at: "2026-12-24T23:44:59Z"
 ---
 ## What it is
 MCP server `IBM DB2 for i`, catalogued on PulseMCP. Provides secure read-only access to IBM DB2 for i (AS/400) databases through the JT400 JDBC driver with SQL security validation, rate limiting, and support for system naming conventions.

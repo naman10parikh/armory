@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-05T15:17:55Z"
+pushed_at: "2026-12-25T19:33:31Z"
 ---
 ## What it is
 Enables task state management for AI agents with secure credential handling and optional client-side encryption via a local stdio proxy.

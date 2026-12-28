@@ -8,13 +8,13 @@ source_url: https://github.com/tjwnsdhfz/datumguard
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-19T12:44:25Z"
+forks: 2
+pushed_at: "2026-12-24T06:12:19Z"
 ---
 ## What it is
 Enables engineering design assurance for architecture, piping, and plate designs by drafting, validating, and verifying design contracts and DXF drawings through independent verification.

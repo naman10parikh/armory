@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2025-11-24T22:24:28Z"
+pushed_at: "2026-12-23T19:19:32Z"
 ---
 ## What it is
 MCP server `Brain Trust`, catalogued on PulseMCP. Provides contextual Q&A and plan review capabilities through OpenAI integration, offering question-answering with optional context and structured plan analysis with four review levels that deliver scores, strengths, weaknesses, and improvement suggestions.

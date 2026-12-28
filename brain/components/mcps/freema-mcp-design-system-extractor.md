@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 73
 forks: 14
-pushed_at: "2026-11-06T13:53:35Z"
+pushed_at: "2026-12-22T08:45:55Z"
 ---
 ## What it is
 Extracts component information from Storybook design systems. Provides HTML, styles, props, dependencies, theme tokens and component metadata for AI-powered design system analysis.

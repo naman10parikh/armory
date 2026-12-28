@@ -8,11 +8,11 @@ source_url: https://github.com/erebusnz/rigol-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 47
+stars: 48
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 17
+forks: 18
 pushed_at: "2026-12-06T07:27:25Z"
 ---
 ## What it is

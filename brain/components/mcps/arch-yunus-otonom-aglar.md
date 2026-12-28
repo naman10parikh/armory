@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-15T17:16:21Z"
+pushed_at: "2026-12-21T20:56:18Z"
 ---
 ## What it is
 MCP server `Otonom Aglar`, catalogued on PulseMCP. Autonomous agent MCP framework with ReAct loop architecture, semantic memory, secure code execution, and sub-agent delegation.
