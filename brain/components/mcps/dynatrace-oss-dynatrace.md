@@ -8,7 +8,7 @@ source_url: https://github.com/dynatrace-oss/dynatrace-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 139
+stars: 138
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

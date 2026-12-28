@@ -8,7 +8,7 @@ source_url: https://github.com/alexzhang13/rlm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5833
+stars: 5844
 eval_score: null
 mentions: 3
 verified_at: 2026-09-02

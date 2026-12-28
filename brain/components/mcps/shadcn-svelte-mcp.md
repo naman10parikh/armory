@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-10-03T15:37:52Z"
+pushed_at: "2026-12-22T06:41:42Z"
 ---
 ## What it is
 Provides real-time access to shadcn-svelte component documentation and developer utilities using web scraping.

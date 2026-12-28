@@ -8,14 +8,14 @@ source_url: https://github.com/MemTensor/MemOS
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12673
+stars: 12716
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, memory]
-forks: 1148
-pushed_at: "2026-12-19T11:18:22Z"
+forks: 1154
+pushed_at: "2026-12-28T02:42:52Z"
 ---
 ## What it is
 Use when memory should persist across tasks and be reused, not just retrieved once per conversation.

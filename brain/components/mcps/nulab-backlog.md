@@ -12,8 +12,8 @@ stars: 261
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 75
-pushed_at: "2026-12-14T02:41:14Z"
+forks: 74
+pushed_at: "2026-12-28T00:11:57Z"
 ---
 ## What it is
 MCP server `Backlog`, catalogued on PulseMCP. Integrates with Backlog project management platform to enable direct management of projects, issues, wikis, git repositories, pull requests, and notifications without switching contexts.

@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/RD-Agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15923
+stars: 15964
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2168
+forks: 2180
 pushed_at: "2026-12-10T16:02:43Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/massive-com/mcp_massive
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 405
+stars: 404
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 117
-pushed_at: "2026-11-20T17:27:48Z"
+pushed_at: "2026-12-24T02:39:46Z"
 ---
 ## What it is
 Provides an LLM-friendly interface to the Massive.com financial data API through composable tools for searching endpoints, calling APIs, and querying stored data with built-in financial functions.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:19Z"
+pushed_at: "2026-12-24T02:34:37Z"
 ---
 ## What it is
 MCP server `Inventory Management AI`, catalogued on PulseMCP. Python MCP server for inventory tracking and management automation.

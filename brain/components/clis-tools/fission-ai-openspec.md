@@ -8,14 +8,14 @@ source_url: https://github.com/Fission-AI/OpenSpec
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 77832
+stars: 77943
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 5317
-pushed_at: "2026-12-25T17:01:54Z"
+pushed_at: "2026-12-28T03:39:22Z"
 ---
 ## What it is
 Spec-driven development (SDD) for AI coding assistants.

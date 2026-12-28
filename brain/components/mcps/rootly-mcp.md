@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-18T16:01:01Z"
+pushed_at: "2026-12-21T10:07:09Z"
 ---
 ## What it is
 MCP server for the Rootly incident management platform — alerts, incidents, on-call schedules

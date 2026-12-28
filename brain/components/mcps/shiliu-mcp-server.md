@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-19T10:47:51Z"
+pushed_at: "2026-12-21T12:30:46Z"
 ---
 ## What it is
 Enables digital human (avatar) creation, voice cloning, and video generation through ShiLiu API, compatible with any MCP client.

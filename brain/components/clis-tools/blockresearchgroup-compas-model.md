@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 4
-pushed_at: "2026-12-25T15:08:21Z"
+pushed_at: "2026-12-27T17:10:50Z"
 ---
 ## What it is
 A universal model datastructure for design, analysis, fabrication, and construction

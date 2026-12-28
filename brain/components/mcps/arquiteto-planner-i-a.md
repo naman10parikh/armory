@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-12T00:57:31Z"
+pushed_at: "2026-12-21T23:17:38Z"
 ---
 ## What it is
 MCP server that assists with software project planning by recommending tech stacks, generating folder structures, and outlining development steps based on a project idea.

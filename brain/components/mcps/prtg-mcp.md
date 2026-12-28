@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-23T12:50:39Z"
+pushed_at: "2026-12-23T17:40:28Z"
 ---
 ## What it is
 MCP server for PRTG Network Monitor that exposes sensors, devices, and historic sensor data as MCP tools.

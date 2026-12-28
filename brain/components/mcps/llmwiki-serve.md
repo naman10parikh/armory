@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-10T12:00:26Z"
+pushed_at: "2026-12-26T09:00:34Z"
 ---
 ## What it is
 Serves local Markdown wikis as a read-only knowledge source with MCP tools for agent context retrieval.

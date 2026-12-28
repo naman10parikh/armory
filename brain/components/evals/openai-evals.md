@@ -8,13 +8,13 @@ source_url: https://github.com/openai/evals
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 19949
+stars: 20017
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, registry, benchmark]
-forks: 3151
-pushed_at: "2026-04-14T15:29:57Z"
+forks: 3161
+pushed_at: "2026-12-22T01:02:54Z"
 ---
 ## What it is
 OpenAI's official framework for evaluating LLMs and LLM-powered systems, with a registry of community eval sets.

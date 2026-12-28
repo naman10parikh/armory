@@ -9,13 +9,13 @@ source_url: https://github.com/bitbonsai/mcpvault
 license: MIT
 cli_compat: [claude]
 maturity: beta
-stars: 1769
+stars: 1777
 eval_score: null
 verified_at: 2026-05-26
 related: [server-memory, wikimem, four-layer-memory]
 tags: [obsidian, vault, notes, knowledge-graph, wikilinks]
-forks: 137
-pushed_at: "2026-12-14T14:24:14Z"
+forks: 140
+pushed_at: "2026-12-22T13:12:23Z"
 ---
 
 ## What it is

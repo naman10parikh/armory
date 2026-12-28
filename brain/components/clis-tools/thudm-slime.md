@@ -8,13 +8,13 @@ source_url: https://github.com/THUDM/slime
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8951
+stars: 8981
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1411
+forks: 1427
 pushed_at: "2026-12-18T03:57:19Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-16T20:57:23Z"
+pushed_at: "2026-12-24T15:54:18Z"
 ---
 ## What it is
 MCP server `UK Property Data`, catalogued on PulseMCP. Aggregates UK property data from Land Registry, EPC ratings, Rightmove listings, and Companies House records for property research and analysis.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-18T07:36:26Z"
+pushed_at: "2026-12-24T06:48:53Z"
 ---
 ## What it is
 AI-agent image generation: cohesive image sets and single illustrations over MCP. PNG/WebP (optional transparency) or JPEG.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 34
-pushed_at: "2026-10-06T15:10:33Z"
+pushed_at: "2026-12-23T06:38:00Z"
 ---
 ## What it is
 MCP server `OpenCrab`, catalogued on PulseMCP. MetaOntology OS integration for ontology-structured agent environments.

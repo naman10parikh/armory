@@ -8,12 +8,12 @@ source_url: https://github.com/wonker007/surgicalfs-mcpserver
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-04T04:54:12Z"
+pushed_at: "2026-12-27T18:27:44Z"
 ---
 ## What it is
 MCP server `SurgicalFS`, catalogued on PulseMCP. High-performance Rust filesystem server with 47 tools optimizing context efficiency through partial reads and structured format support.

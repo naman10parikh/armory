@@ -8,13 +8,13 @@ source_url: https://github.com/HarnessTax/harnesstax
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 34
+stars: 38
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9
+forks: 10
 pushed_at: "2026-12-09T01:10:29Z"
 ---
 ## What it is

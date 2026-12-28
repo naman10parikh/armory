@@ -8,12 +8,12 @@ source_url: https://github.com/hhszzzz/taibu
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 868
+stars: 879
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 190
+forks: 195
 pushed_at: "2026-12-17T10:38:50Z"
 ---
 ## What it is

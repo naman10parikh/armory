@@ -8,14 +8,14 @@ source_url: https://github.com/himself65/finance-skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3729
+stars: 3753
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 419
-pushed_at: "2026-11-04T06:45:41Z"
+forks: 420
+pushed_at: "2026-12-26T22:53:33Z"
 ---
 ## What it is
 A collection of skills for AI financial analysis.

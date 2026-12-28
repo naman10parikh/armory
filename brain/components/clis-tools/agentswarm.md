@@ -15,7 +15,7 @@ verified_at: 2026-05-26
 related: [agentgrid, ceo-launch, research-agent, recursive-grid]
 tags: [orchestration, swarm, sub-agents, dispatch, ceo]
 forks: 0
-pushed_at: "2026-10-21T04:07:16Z"
+pushed_at: "2026-12-25T20:26:21Z"
 ---
 
 ## What it is

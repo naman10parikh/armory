@@ -8,13 +8,13 @@ source_url: https://github.com/AgriciDaniel/claude-youtube
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1165
+stars: 1205
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 220
+forks: 225
 pushed_at: "2026-12-24T13:46:24Z"
 ---
 ## What it is

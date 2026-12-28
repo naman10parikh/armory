@@ -8,12 +8,12 @@ source_url: https://github.com/zcaceres/markdownify-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3014
+stars: 3016
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 250
-pushed_at: "2026-12-07T05:53:44Z"
+pushed_at: "2026-12-21T22:10:04Z"
 ---
 ## What it is
 MCP server `Markdownify`, catalogued on PulseMCP. Converts diverse file types and web content to Markdown format using specialized tools for PDFs, images, audio, web pages, and more.

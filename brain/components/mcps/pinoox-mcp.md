@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-13T11:47:10Z"
+pushed_at: "2026-12-26T22:17:07Z"
 ---
 ## What it is
 MCP server for the Pinoox PHP HMVC platform, giving any MCP-compatible AI client real project context.

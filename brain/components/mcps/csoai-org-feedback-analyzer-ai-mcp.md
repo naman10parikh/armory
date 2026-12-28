@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:24Z"
+pushed_at: "2026-12-27T06:04:46Z"
 ---
 ## What it is
 MCP server `Feedback Analyzer AI`, catalogued on PulseMCP. Tools for analyzing customer and user feedback to extract insights and sentiment.

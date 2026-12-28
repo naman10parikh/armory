@@ -8,13 +8,13 @@ source_url: https://github.com/CommonHuman-Lab/nyxstrike
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 166
+stars: 167
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 39
+forks: 40
 pushed_at: "2026-11-06T21:10:57Z"
 ---
 ## What it is

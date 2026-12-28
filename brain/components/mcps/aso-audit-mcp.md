@@ -8,13 +8,13 @@ source_url: https://github.com/forgemeshlabs/aso-audit-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-11T08:26:19Z"
+pushed_at: "2026-12-23T08:26:35Z"
 ---
 ## What it is
 Scans any website and produces an Agent Readiness Report scored on the open ASO framework.

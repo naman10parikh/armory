@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T21:07:49Z"
+pushed_at: "2026-12-27T16:38:38Z"
 ---
 ## What it is
 MCP server `Gemina FileTag`, catalogued on PulseMCP. Tag, rename, and enrich PDFs and images with structured metadata and embedded file enrichment.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 60
-pushed_at: "2026-12-08T11:43:28Z"
+pushed_at: "2026-12-26T20:12:46Z"
 ---
 ## What it is
 Read and write email through the Atomic Mail from an AI agent. Handles proof-of-work authentication and JMAP so the agent thinks in JMAP method calls. Use when the user asks to register an email inbox, list mailboxes, fetch or send email.

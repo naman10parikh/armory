@@ -8,13 +8,13 @@ source_url: https://github.com/jakubantalik/libraries.dev
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5638
+stars: 5669
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 330
+forks: 334
 pushed_at: "2026-12-24T16:27:37Z"
 ---
 ## What it is

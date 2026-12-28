@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-25T20:27:11Z"
+pushed_at: "2026-12-28T01:55:08Z"
 ---
 ## What it is
 Self-hostable computers for AI agents. Run the platform yourself or use managed hosting.

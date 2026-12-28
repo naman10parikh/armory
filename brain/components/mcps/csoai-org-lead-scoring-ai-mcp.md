@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-07T02:18:17Z"
+pushed_at: "2026-12-24T02:34:47Z"
 ---
 ## What it is
 MCP server `Lead Scoring AI`, catalogued on PulseMCP. Python MCP server for sales lead scoring and qualification.

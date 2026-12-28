@@ -8,13 +8,13 @@ source_url: https://github.com/databento/databento-python
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 347
+stars: 349
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 63
+forks: 64
 pushed_at: "2026-12-22T23:08:51Z"
 ---
 ## What it is

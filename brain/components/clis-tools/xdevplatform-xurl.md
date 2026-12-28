@@ -8,13 +8,13 @@ source_url: https://github.com/xdevplatform/xurl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1418
+stars: 1433
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 130
+forks: 133
 pushed_at: "2026-12-16T18:55:53Z"
 ---
 ## What it is

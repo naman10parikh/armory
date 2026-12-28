@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-17T08:26:22Z"
+pushed_at: "2026-12-23T08:26:48Z"
 ---
 ## What it is
 AI-native travel search MCP with affiliate booking links and optional x402 premium intelligence.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-22T12:01:43Z"
+pushed_at: "2026-12-22T15:36:28Z"
 ---
 ## What it is
 Hosted MCP server for Exact Online. Ask questions, pull reports, and prepare bookings you approve first.

@@ -8,14 +8,14 @@ source_url: https://github.com/screenpipe/screenpipe
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 22812
+stars: 22879
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 mentions: 6
-forks: 2349
-pushed_at: "2026-12-19T12:05:37Z"
+forks: 2355
+pushed_at: "2026-12-27T13:11:37Z"
 ---
 ## What it is
 give context of what you do 24/7 to AI

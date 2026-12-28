@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-11-26T09:37:58Z"
+pushed_at: "2026-12-26T20:08:08Z"
 ---
 ## What it is
 MCP server `Fedlex Connector`, catalogued on PulseMCP. Search Swiss federal legislation: laws, articles, and amendments via the Fedlex SPARQL endpoint.

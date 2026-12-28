@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 2
 forks: 2
-pushed_at: "2026-12-15T02:04:21Z"
+pushed_at: "2026-12-23T05:51:34Z"
 ---
 ## What it is
 25 tools for Solana blockchain — wallet management, SOL/SPL token transfers, SPL token creation and minting, account operations, and network switching (mainnet/devnet/testnet).

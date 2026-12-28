@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, frameworks]
-stars: 3293
-forks: 364
-pushed_at: "2026-12-18T19:20:28Z"
+stars: 3295
+forks: 394
+pushed_at: "2026-12-26T22:51:18Z"
 ---
 ## What it is
 A high-level framework for building MCP servers in TypeScript

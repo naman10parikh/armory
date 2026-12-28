@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T02:17:57Z"
+pushed_at: "2026-12-24T02:36:33Z"
 ---
 ## What it is
 Content writing toolkit for headline generation, readability scoring, tone analysis, outline building, and plagiarism similarity checking.

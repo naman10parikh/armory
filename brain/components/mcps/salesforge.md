@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-17T15:44:44Z"
+pushed_at: "2026-12-24T10:58:39Z"
 ---
 ## What it is
 MCP server `Salesforge`, catalogued on PulseMCP. Manages Salesforge, Primeforge, Leadsforge, Infraforge, Warmforge, and Mailforge accounts.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-07-09T22:29:11Z"
+pushed_at: "2026-12-24T23:13:54Z"
 ---
 ## What it is
 MCP server `Fartrun`, catalogued on PulseMCP. Local code scanner with 29 tools for security vulnerability detection, health analysis, and dead code identification without cloud uploads.

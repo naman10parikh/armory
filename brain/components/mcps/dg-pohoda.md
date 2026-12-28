@@ -8,12 +8,12 @@ source_url: https://github.com/dg/pohoda-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 30
+stars: 31
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-16T16:35:05Z"
+pushed_at: "2026-12-23T19:58:14Z"
 ---
 ## What it is
 MCP server `Pohoda`, catalogued on PulseMCP. Reads and parses Pohoda accounting software XML export files.

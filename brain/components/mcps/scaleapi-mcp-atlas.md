@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 43
-pushed_at: "2026-12-23T06:04:10Z"
+pushed_at: "2026-12-26T18:21:41Z"
 ---
 ## What it is
 MCP Atlas

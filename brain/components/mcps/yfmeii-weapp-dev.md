@@ -12,8 +12,8 @@ stars: 175
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
-pushed_at: "2026-07-13T03:55:31Z"
+forks: 25
+pushed_at: "2026-12-26T20:56:49Z"
 ---
 ## What it is
 MCP server `WeChat Mini Program DevTools`, catalogued on PulseMCP. Automates WeChat Mini Program testing and UI interactions through DevTools integration, enabling application lifecycle management, page navigation, element manipulation, and comprehensive testing workflows for WeChat development pipelines.

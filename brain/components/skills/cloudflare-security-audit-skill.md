@@ -8,13 +8,13 @@ source_url: https://github.com/cloudflare/security-audit-skill
 license: MIT
 cli_compat: [claude, codex, opencode]
 maturity: experimental
-stars: 90129
+stars: 90640
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills, security, audit]
-forks: 6215
+forks: 6255
 pushed_at: "2026-12-17T12:50:39Z"
 ---
 ## What it is

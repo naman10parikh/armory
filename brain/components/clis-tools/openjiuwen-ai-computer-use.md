@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11
-pushed_at: "2026-12-25T10:00:03Z"
+forks: 12
+pushed_at: "2026-12-28T03:51:24Z"
 ---
 ## What it is
 openJiuwen's cross-platform desktop assistant, Give your agent hands for real desktop work.

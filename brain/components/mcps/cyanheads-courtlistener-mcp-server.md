@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/courtlistener-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4
+stars: 5
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-21T01:49:46Z"
+pushed_at: "2026-12-27T19:36:23Z"
 ---
 ## What it is
 Search and retrieve US court opinions, federal dockets, judge records, citation networks, and oral arguments from CourtListener's 9M+ opinion corpus via MCP.

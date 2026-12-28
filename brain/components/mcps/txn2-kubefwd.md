@@ -8,12 +8,12 @@ source_url: https://github.com/txn2/kubefwd
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4191
+stars: 4193
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 238
-pushed_at: "2026-12-15T22:33:11Z"
+forks: 239
+pushed_at: "2026-12-22T22:35:39Z"
 ---
 ## What it is
 MCP server `Kubefwd`, catalogued on PulseMCP. Bulk-forward Kubernetes cluster services for local development with AI assistant integration.

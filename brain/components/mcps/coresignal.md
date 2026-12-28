@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-16T15:47:09Z"
+pushed_at: "2026-12-23T14:12:25Z"
 ---
 ## What it is
 MCP server `Coresignal`, catalogued on PulseMCP. Access comprehensive B2B data on companies, employees, and job postings for your LLMs and AI workflows.

@@ -15,7 +15,7 @@ related: []
 tags: [glama, mcp]
 mentions: null
 forks: 0
-pushed_at: "2026-12-19T06:23:48Z"
+pushed_at: "2026-12-25T11:45:39Z"
 ---
 ## What it is
 MCP server that turns agent-generated Markdown, HTML, and text into persistent links, with tools to create, update, remove, list, and retrieve artifacts.

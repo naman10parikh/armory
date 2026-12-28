@@ -8,13 +8,13 @@ source_url: https://github.com/The-40-Thieves/codecalc
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-18T15:52:49Z"
+forks: 0
+pushed_at: "2026-12-27T10:29:04Z"
 ---
 ## What it is
 An MCP server that lets AI models run code in 31 languages, evaluate symbolic math and logic problems, and measure complexity—exposed as 48 tools for execution, session management, translation, optimization, and more.

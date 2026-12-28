@@ -8,14 +8,14 @@ source_url: https://github.com/hiyouga/LlamaFactory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 76619
+stars: 76729
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9468
-pushed_at: "2026-12-18T12:07:41Z"
+forks: 9497
+pushed_at: "2026-12-28T03:56:17Z"
 ---
 ## What it is
 Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 2
 forks: 2
-pushed_at: "2026-12-19T11:35:26Z"
+pushed_at: "2026-12-28T01:50:52Z"
 ---
 ## What it is
 Persistent AI memory brain for Claude Code, Cursor, Copilot, Windsurf, Cline & Zed. `session_start()` briefs your AI on last session, lessons, and open tasks in one call. 84 tools — Team Brain, semantic BM25+ search, Team Telepathy, Ambient Git Learning, Memory Crystals, Analytics, and managed Valkey/Redis. `npx @cachly-dev/init` — free tier, no credit card. [Website](https://cachly.dev)

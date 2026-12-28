@@ -8,13 +8,13 @@ source_url: https://github.com/wandb/weave
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 1155
+stars: 1159
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, wandb, experiment-tracking, scoring]
-forks: 202
-pushed_at: "2026-12-19T01:32:30Z"
+forks: 200
+pushed_at: "2026-12-23T18:17:46Z"
 mentions: 3
 ---
 ## What it is

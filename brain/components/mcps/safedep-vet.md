@@ -8,12 +8,12 @@ source_url: https://github.com/safedep/vet
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1133
+stars: 1139
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 116
-pushed_at: "2026-12-17T06:25:17Z"
+forks: 117
+pushed_at: "2026-12-27T03:22:04Z"
 ---
 ## What it is
 MCP server `SafeDep Vet`, catalogued on PulseMCP. Protect against malicious open source packages

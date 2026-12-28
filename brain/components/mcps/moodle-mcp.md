@@ -8,12 +8,12 @@ source_url: https://github.com/loyaniu/moodle-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 68
+stars: 72
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 24
+forks: 25
 pushed_at: "2026-11-06T22:27:55Z"
 ---
 ## What it is

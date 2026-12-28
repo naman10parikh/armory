@@ -8,11 +8,11 @@ source_url: https://github.com/misbahsy/video-audio-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 91
+stars: 92
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
+forks: 16
 pushed_at: "2025-05-24T19:15:22Z"
 mentions: 1
 ---

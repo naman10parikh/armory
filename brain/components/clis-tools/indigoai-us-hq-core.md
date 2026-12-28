@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 20
-pushed_at: "2026-12-19T20:27:25Z"
+pushed_at: "2026-12-27T05:13:16Z"
 ---
 ## What it is
 HQ (hqforwork.com), an open-source team AI operating system for Claude Code, Codex, Cursor, Grok, and Google Antigravity. Run npx create-hq.

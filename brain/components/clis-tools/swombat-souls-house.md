@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 8
-pushed_at: "2026-12-25T13:23:49Z"
+pushed_at: "2026-12-28T03:42:07Z"
 ---
 ## What it is
 A platform for hosting persistent AI agents that live, rather than stateless assistants that wake, perform, and vanish.

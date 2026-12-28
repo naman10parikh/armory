@@ -8,12 +8,12 @@ source_url: https://github.com/veniceai/venice-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 87
+stars: 89
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 12
+forks: 15
 pushed_at: "2026-12-18T01:00:16Z"
 ---
 ## What it is

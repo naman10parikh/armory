@@ -8,12 +8,12 @@ source_url: https://github.com/dreamending/nx_mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 221
+stars: 234
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 35
-pushed_at: "2026-11-21T01:11:56Z"
+forks: 37
+pushed_at: "2026-12-23T12:08:57Z"
 ---
 ## What it is
 MCP server `Siemens NX`, catalogued on PulseMCP. Controls Siemens NX CAD software through 47 tools covering 3D modeling, sketching, assembly, drawing creation, and measurement operations.

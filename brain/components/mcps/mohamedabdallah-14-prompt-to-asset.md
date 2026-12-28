@@ -8,11 +8,11 @@ source_url: https://github.com/mohamedabdallah-14/prompt-to-asset
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 25
+stars: 27
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 4
 pushed_at: "2026-10-18T09:38:25Z"
 ---
 ## What it is

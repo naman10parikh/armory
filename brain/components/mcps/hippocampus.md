@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-18T19:11:02Z"
+pushed_at: "2026-12-24T07:40:50Z"
 ---
 ## What it is
 Open-source MCP memory server providing persistent, cross-platform context for AI tools via a knowledge graph with encrypted storage.

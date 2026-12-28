@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-19T10:13:43Z"
+pushed_at: "2026-12-28T04:15:30Z"
 ---
 ## What it is
 MCP server `Katana Markdown Linter`, catalogued on PulseMCP. Lint Markdown documents using 53 configurable rules via a Rust-based MCP server.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-08-10T21:06:30Z"
+forks: 1
+pushed_at: "2026-12-20T20:36:53Z"
 ---
 ## What it is
 A vendor-neutral audit tool that evaluates MCP servers for security, quality, and context cost, producing an MCP Score with actionable insights.

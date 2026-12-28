@@ -8,14 +8,14 @@ source_url: https://github.com/oblien/openship
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15657
+stars: 15661
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1439
-pushed_at: "2026-12-25T11:40:04Z"
+forks: 1438
+pushed_at: "2026-12-28T01:02:04Z"
 ---
 ## What it is
 Self-hosted deployment platform

@@ -8,14 +8,14 @@ source_url: https://github.com/briancaffey/hermes-otel
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 96
+stars: 97
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 43
-pushed_at: "2026-12-25T17:34:13Z"
+pushed_at: "2026-12-27T00:07:30Z"
 ---
 ## What it is
 OTel Plugin for Hermes Agent

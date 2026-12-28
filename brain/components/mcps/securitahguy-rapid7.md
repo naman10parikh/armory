@@ -8,12 +8,12 @@ source_url: https://github.com/securitahguy/rapid7-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-17T21:10:48Z"
+pushed_at: "2026-12-22T09:33:09Z"
 ---
 ## What it is
 MCP server `Rapid7`, catalogued on PulseMCP. Queries vulnerability and threat data across Rapid7 InsightVM, InsightIDR, and Metasploit Pro using natural language.

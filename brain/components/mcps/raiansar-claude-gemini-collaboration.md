@@ -8,7 +8,7 @@ source_url: https://github.com/raiansar/claude_code-gemini-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 251
+stars: 250
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

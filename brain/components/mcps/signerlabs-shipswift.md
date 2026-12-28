@@ -8,12 +8,12 @@ source_url: https://github.com/signerlabs/shipswift
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3302
+stars: 3318
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 189
-pushed_at: "2026-11-12T03:56:56Z"
+pushed_at: "2026-12-24T00:23:20Z"
 ---
 ## What it is
 MCP server `ShipSwift`, catalogued on PulseMCP. Shipping and logistics management with rate comparison, label generation, and tracking.

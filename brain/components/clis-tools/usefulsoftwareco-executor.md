@@ -8,14 +8,14 @@ source_url: https://github.com/UsefulSoftwareCo/executor
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4972
+stars: 4984
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 479
-pushed_at: "2026-12-25T19:23:16Z"
+pushed_at: "2026-12-28T04:01:16Z"
 ---
 ## What it is
 The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment.

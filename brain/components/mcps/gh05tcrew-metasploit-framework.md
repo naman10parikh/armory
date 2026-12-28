@@ -8,11 +8,11 @@ source_url: https://github.com/gh05tcrew/metasploitmcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 791
+stars: 794
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 231
+forks: 232
 pushed_at: "2026-02-05T16:43:49Z"
 ---
 ## What it is

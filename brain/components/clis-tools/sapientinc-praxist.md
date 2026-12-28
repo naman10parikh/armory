@@ -8,7 +8,7 @@ source_url: https://github.com/sapientinc/PRAXIST
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3647
+stars: 3650
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

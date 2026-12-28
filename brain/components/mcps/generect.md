@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-18T09:24:27Z"
+pushed_at: "2026-12-25T16:43:25Z"
 ---
 ## What it is
 MCP server `Generect`, catalogued on PulseMCP. B2B lead generation platform with real-time contact discovery and validation

@@ -8,12 +8,12 @@ source_url: https://github.com/claytono/go-unifi-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-17T17:09:39Z"
+pushed_at: "2026-12-21T20:27:34Z"
 ---
 ## What it is
 MCP server `Go UniFi`, catalogued on PulseMCP. Manage UniFi sites, devices, clients, networks, port forwarding, DNS, and firewall rules.

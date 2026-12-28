@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-12-17T04:30:17Z"
+forks: 2
+pushed_at: "2026-12-23T15:15:45Z"
 ---
 ## What it is
 Enables AI clients to read live drone status, telemetry, and parameters, and to control drone operations with scoped permissions, confirmation steps, and audit trails.

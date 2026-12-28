@@ -8,14 +8,14 @@ source_url: https://github.com/sparkjsdev/spark
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4188
+stars: 4221
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 629
-pushed_at: "2026-12-24T14:36:17Z"
+forks: 635
+pushed_at: "2026-12-25T18:41:50Z"
 ---
 ## What it is
 :sparkles:  An advanced 3D Gaussian Splatting renderer for THREE.js

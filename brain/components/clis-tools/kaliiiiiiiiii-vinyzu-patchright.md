@@ -8,14 +8,14 @@ source_url: https://github.com/Kaliiiiiiiiii-Vinyzu/patchright
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5477
+stars: 5554
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 265
-pushed_at: "2026-12-18T01:30:47Z"
+forks: 271
+pushed_at: "2026-12-22T21:54:48Z"
 ---
 ## What it is
 Undetected version of the Playwright testing and automation library.

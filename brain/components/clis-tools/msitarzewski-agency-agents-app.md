@@ -8,13 +8,13 @@ source_url: https://github.com/msitarzewski/agency-agents-app
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1239
+stars: 1251
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 334
+forks: 339
 pushed_at: "2026-12-14T06:06:16Z"
 ---
 ## What it is

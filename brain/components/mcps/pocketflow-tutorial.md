@@ -8,12 +8,12 @@ source_url: https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12811
+stars: 12834
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, search-data-extraction]
-forks: 1446
+forks: 1440
 pushed_at: "2026-05-31T01:26:41Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-30T05:43:12Z"
+pushed_at: "2026-12-24T16:29:16Z"
 ---
 ## What it is
 Schedules, scores, odds, splits & explainable AI bet confidence — 8+ sports, free instant key.

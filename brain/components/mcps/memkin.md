@@ -8,13 +8,13 @@ source_url: https://github.com/AndreLYL/memkin
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-10T15:34:34Z"
+pushed_at: "2026-12-24T12:17:28Z"
 ---
 ## What it is
 Local-first personal memory for AI agents. Captures your Feishu chats, emails, meetings, and AI coding sessions into a private memory graph, and serves it to any agent over MCP.

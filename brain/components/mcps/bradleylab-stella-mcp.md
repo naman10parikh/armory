@@ -13,7 +13,7 @@ related: []
 tags: [mcp, data-science-tools]
 stars: 5
 forks: 2
-pushed_at: "2026-08-11T01:49:04Z"
+pushed_at: "2026-12-27T21:49:39Z"
 ---
 ## What it is
 Create, read, validate, and save Stella system dynamics models (.stmx files in XMILE format) for scientific simulation and modeling.

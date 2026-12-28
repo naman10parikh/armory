@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/TokenEconomizer
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9708
+stars: 9743
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 710
+forks: 715
 pushed_at: "2026-12-18T23:52:36Z"
 ---
 ## What it is

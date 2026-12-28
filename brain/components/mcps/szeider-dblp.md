@@ -8,11 +8,11 @@ source_url: https://github.com/szeider/mcp-dblp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 49
+stars: 50
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 12
 pushed_at: "2026-11-22T14:22:49Z"
 ---
 ## What it is

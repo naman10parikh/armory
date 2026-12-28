@@ -8,13 +8,13 @@ source_url: https://github.com/oso95/scroll-world
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12016
+stars: 12039
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1269
+forks: 1267
 pushed_at: "2026-07-29T04:44:56Z"
 ---
 ## What it is

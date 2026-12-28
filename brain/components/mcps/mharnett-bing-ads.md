@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-17T21:40:17Z"
+pushed_at: "2026-12-23T02:22:08Z"
 ---
 ## What it is
 MCP server `Microsoft Advertising (Bing Ads)`, catalogued on PulseMCP. Integrates with the Microsoft Advertising (Bing Ads) API for campaign management, keyword performance analysis, bid automation, and negative keyword management.

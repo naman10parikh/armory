@@ -8,14 +8,14 @@ source_url: https://github.com/verus-lang/verus
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4497
+stars: 4533
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 300
-pushed_at: "2026-12-23T07:07:01Z"
+forks: 301
+pushed_at: "2026-12-27T04:29:35Z"
 ---
 ## What it is
 Verified Rust for low-level systems code

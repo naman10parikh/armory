@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, biology-medicine-and-bioinformatics]
 stars: 32
-forks: 9
+forks: 10
 pushed_at: "2025-10-27T14:48:14Z"
 ---
 ## What it is

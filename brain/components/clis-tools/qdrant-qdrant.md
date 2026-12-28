@@ -8,14 +8,14 @@ source_url: https://github.com/qdrant/qdrant
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 36090
+stars: 36204
 eval_score: 1
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2935
-pushed_at: "2026-12-19T12:42:24Z"
+forks: 2978
+pushed_at: "2026-12-27T18:46:47Z"
 ---
 ## What it is
 Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/

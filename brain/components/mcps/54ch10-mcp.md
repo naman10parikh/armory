@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-10T01:24:40Z"
+pushed_at: "2026-12-27T05:06:15Z"
 ---
 ## What it is
 Provides the brief tool, letting MCP clients query the 54ch10 Brief API for analytics on addresses, tokens, or URLs and receive a JSON summary with score, flags, sources, and disclaimer.

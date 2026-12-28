@@ -8,13 +8,13 @@ source_url: https://github.com/asweigart/pyautogui
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12787
+stars: 12794
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1444
+forks: 1446
 pushed_at: "2024-08-20T18:34:57Z"
 ---
 ## What it is

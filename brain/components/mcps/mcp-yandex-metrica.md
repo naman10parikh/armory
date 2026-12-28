@@ -8,13 +8,13 @@ source_url: https://github.com/askads/mcp-yandex-metrica
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 11
+stars: 12
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-10T13:30:54Z"
+pushed_at: "2026-12-22T14:08:35Z"
 ---
 ## What it is
 MCP server for Yandex Metrica analytics: query web analytics metrics, goals, conversions, and raw API data using natural language from AI clients like Claude and Cursor.

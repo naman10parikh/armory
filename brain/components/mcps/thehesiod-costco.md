@@ -8,11 +8,11 @@ source_url: https://github.com/thehesiod/costco-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 15
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7
+forks: 8
 pushed_at: "2026-12-10T04:23:59Z"
 ---
 ## What it is

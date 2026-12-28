@@ -8,13 +8,13 @@ source_url: https://github.com/scrolltide/ai-studio-skill
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1888
+stars: 2111
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 211
+forks: 232
 pushed_at: "2026-12-22T18:23:03Z"
 ---
 ## What it is

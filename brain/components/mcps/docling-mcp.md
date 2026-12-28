@@ -8,12 +8,12 @@ source_url: https://github.com/docling-project/docling-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 821
+stars: 826
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 154
+forks: 156
 pushed_at: "2026-12-08T14:43:26Z"
 ---
 ## What it is

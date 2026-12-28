@@ -8,7 +8,7 @@ source_url: https://github.com/earendil-works/pi-chat
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 446
+stars: 445
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

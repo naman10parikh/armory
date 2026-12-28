@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-06T06:12:42Z"
+pushed_at: "2026-12-27T17:26:41Z"
 ---
 ## What it is
 Routes questions to multiple AI models (local and cloud) and synthesizes their answers in individual, categorized, or deconflicted modes.

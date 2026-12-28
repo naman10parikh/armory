@@ -8,14 +8,14 @@ source_url: https://github.com/open-gsd/gsd-core
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12599
+stars: 12664
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 929
-pushed_at: "2026-12-25T20:21:59Z"
+forks: 945
+pushed_at: "2026-12-27T07:52:16Z"
 ---
 ## What it is
 Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.

@@ -8,12 +8,12 @@ source_url: https://github.com/shuizhengqi1/futu-stock-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 85
+stars: 86
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
+forks: 24
 pushed_at: "2026-11-24T06:45:21Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/huggingface/transformers
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 170005
+stars: 170431
 eval_score: 1
 mentions: 3
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 35539
-pushed_at: "2026-12-19T10:39:00Z"
+forks: 35640
+pushed_at: "2026-12-28T02:44:39Z"
 ---
 ## What it is
 🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.

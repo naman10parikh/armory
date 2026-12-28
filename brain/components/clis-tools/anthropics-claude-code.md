@@ -8,14 +8,14 @@ source_url: https://github.com/anthropics/claude-code
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 159703
+stars: 160718
 eval_score: null
 mentions: 708
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 24788
-pushed_at: "2026-12-19T02:55:16Z"
+forks: 24889
+pushed_at: "2026-12-28T01:05:32Z"
 ---
 ## What it is
 Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.

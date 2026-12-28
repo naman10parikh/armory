@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-12-02T00:03:52Z"
+pushed_at: "2026-12-28T03:57:13Z"
 ---
 ## What it is
 A universal MCP server that enables any LLM or AI agent to access expert skills from your local filesystem.

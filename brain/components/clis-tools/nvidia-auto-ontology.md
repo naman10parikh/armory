@@ -8,14 +8,14 @@ source_url: https://github.com/NVIDIA/auto-ontology
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20944
+stars: 21066
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2007
-pushed_at: "2026-12-23T20:58:26Z"
+forks: 2032
+pushed_at: "2026-12-28T03:06:05Z"
 ---
 ## What it is
 Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.

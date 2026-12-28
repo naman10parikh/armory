@@ -8,12 +8,12 @@ source_url: https://github.com/saihm-admin/saihm-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-10T06:17:40Z"
+pushed_at: "2026-12-23T04:03:32Z"
 ---
 ## What it is
 MCP server `SAIHM`, catalogued on PulseMCP. Sovereign encrypted persistent memory for AI agents with GDPR erasure and Filecoin-backed storage.

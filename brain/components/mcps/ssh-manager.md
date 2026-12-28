@@ -8,12 +8,12 @@ source_url: https://github.com/bvisible/mcp-ssh-manager
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 584
+stars: 594
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 83
-pushed_at: "2026-12-19T12:43:28Z"
+forks: 85
+pushed_at: "2026-12-27T18:29:40Z"
 ---
 ## What it is
 MCP server `SSH Manager`, catalogued on PulseMCP. Enables secure SSH command execution, file transfers, and automated deployments across multiple remote servers with connection pooling, profile-based configuration for different project types, and deployment strategies with backup creation and permission detection.

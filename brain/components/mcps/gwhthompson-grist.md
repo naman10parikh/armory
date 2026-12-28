@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-12T13:04:49Z"
+pushed_at: "2026-12-24T20:50:45Z"
 ---
 ## What it is
 MCP server `Grist`, catalogued on PulseMCP. Integrates with Grist spreadsheet-database for document management, data queries, and schema operations.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-16T21:33:54Z"
+pushed_at: "2026-12-23T07:23:35Z"
 ---
 ## What it is
 MCP server `GoCertius`, catalogued on PulseMCP. Provides AI agents with certified evidence management, dossier creation, certified notifications, and certified chat through EAD Trust.

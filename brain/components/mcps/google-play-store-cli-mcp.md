@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-18T21:24:15Z"
+pushed_at: "2026-12-20T09:52:17Z"
 ---
 ## What it is
 MCP server for automating Google Play Android app management - releases, reviews, listings, and monetization via natural language or CLI.

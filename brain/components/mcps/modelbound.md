@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-10-13T11:52:46Z"
+pushed_at: "2026-12-27T19:56:48Z"
 ---
 ## What it is
 MCP server `ModelBound`, catalogued on PulseMCP. Manages AI agent skills for Claude Code, Cursor, Kiro, and Windsurf with optional cloud sync.

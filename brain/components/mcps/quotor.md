@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-25T16:27:50Z"
+pushed_at: "2026-12-22T21:12:26Z"
 ---
 ## What it is
 Enables AI agents to get real home & auto insurance quotes and start binding through a network of licensed independent agencies.

@@ -8,14 +8,14 @@ source_url: https://github.com/antithesishq/bombadil
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4340
+stars: 4419
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 144
-pushed_at: "2026-12-24T22:46:36Z"
+forks: 147
+pushed_at: "2026-12-25T14:54:40Z"
 ---
 ## What it is
 Property-based testing for web and terminal UIs
