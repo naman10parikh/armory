@@ -5,7 +5,7 @@ description: >
   Open Knowledge Format: cited by 3 practitioner notes in the Sentinel brain.
 source_repo: open-knowledge-format/open-knowledge-format
 source_url: https://github.com/open-knowledge-format/open-knowledge-format
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 887

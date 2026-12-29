@@ -3,7 +3,7 @@ name: servicenow-workarena
 type: clis-tools
 source_repo: ServiceNow/WorkArena
 source_url: https://github.com/ServiceNow/WorkArena
-license: unknown
+license: custom, see the repository
 ---
 # servicenow-workarena
 

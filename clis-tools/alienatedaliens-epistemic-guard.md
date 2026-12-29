@@ -3,7 +3,7 @@ name: alienatedaliens-epistemic-guard
 type: clis-tools
 source_repo: AlienatedAliens/epistemic-guard
 source_url: https://github.com/AlienatedAliens/epistemic-guard
-license: unknown
+license: MIT
 ---
 # alienatedaliens-epistemic-guard
 

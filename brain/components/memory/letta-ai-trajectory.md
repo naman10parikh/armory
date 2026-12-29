@@ -5,7 +5,7 @@ description: >
   Convert sessions across harnesses to a unified trajectory format - designed to be consumed by agents (e.g. for memory formation, dreaming, search)
 source_repo: letta-ai/trajectory
 source_url: https://github.com/letta-ai/trajectory
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 308

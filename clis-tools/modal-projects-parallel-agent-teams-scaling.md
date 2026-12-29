@@ -3,7 +3,7 @@ name: modal-projects-parallel-agent-teams-scaling
 type: clis-tools
 source_repo: modal-projects/parallel-agent-teams-scaling
 source_url: https://github.com/modal-projects/parallel-agent-teams-scaling
-license: unknown
+license: Apache-2.0
 ---
 # modal-projects-parallel-agent-teams-scaling
 

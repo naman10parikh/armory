@@ -3,7 +3,7 @@ name: hannesill-m4
 type: clis-tools
 source_repo: hannesill/m4
 source_url: https://github.com/hannesill/m4
-license: unknown
+license: MIT
 ---
 # hannesill-m4
 

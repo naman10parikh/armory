@@ -3,7 +3,7 @@ name: supermemoryai-smfs
 type: memory
 source_repo: supermemoryai/smfs
 source_url: https://github.com/supermemoryai/smfs
-license: unknown
+license: MIT
 ---
 # supermemoryai-smfs
 

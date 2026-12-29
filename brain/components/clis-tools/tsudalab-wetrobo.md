@@ -2,7 +2,7 @@
 name: tsudalab-wetrobo
 type: clis-tools
 description: >
-  WetRobo: cited by 1 practitioner note in the Sentinel brain.
+  A reproducible environment for policy self-improvement towards automated biological research.
 source_repo: tsudalab/WetRobo
 source_url: https://github.com/tsudalab/WetRobo
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-02T08:24:47Z"
 ---
 ## What it is
-WetRobo: cited by 1 practitioner note in the Sentinel brain.
+A reproducible environment for policy self-improvement towards automated biological research.
 
 ## When to use it
 See the source: https://github.com/tsudalab/WetRobo

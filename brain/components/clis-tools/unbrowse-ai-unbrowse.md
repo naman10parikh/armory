@@ -5,7 +5,7 @@ description: >
   Give your AI agent direct access to the entire internet. Search, read, and act on X, Reddit, Amazon, YouTube, LinkedIn, and any site, even logged in. One local app and CLI, zero API fees.
 source_repo: unbrowse-ai/unbrowse
 source_url: https://github.com/unbrowse-ai/unbrowse
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1013

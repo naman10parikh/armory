@@ -2,10 +2,10 @@
 name: r0k1e-vendor-onboarding
 type: clis-tools
 description: >
-  Vendor Onboarding: cited by 1 practitioner note in the Sentinel brain.
+  Vendor Onboarding is a controllable long-horizon testbed for LLM agents.
 source_repo: R0k1e/vendor-onboarding
 source_url: https://github.com/R0k1e/vendor-onboarding
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-21T09:54:21Z"
 ---
 ## What it is
-Vendor Onboarding: cited by 1 practitioner note in the Sentinel brain.
+Vendor Onboarding is a controllable long-horizon testbed for LLM agents.
 
 ## When to use it
 See the source: https://github.com/R0k1e/vendor-onboarding

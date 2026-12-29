@@ -5,7 +5,7 @@ description: >
   MCPMark is a comprehensive, stress-testing MCP benchmark designed to evaluate model and agent capabilities in real-world MCP use.
 source_repo: eval-sys/mcpmark
 source_url: https://github.com/eval-sys/mcpmark
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 480

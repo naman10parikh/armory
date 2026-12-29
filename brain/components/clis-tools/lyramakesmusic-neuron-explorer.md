@@ -5,7 +5,7 @@ description: >
   Steering-first neuron explorer for Qwen3.5-4B: push every MLP neuron, keep every rollout, browse the results
 source_repo: lyramakesmusic/neuron-explorer
 source_url: https://github.com/lyramakesmusic/neuron-explorer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2117

@@ -5,7 +5,7 @@ description: >
   :vertical_traffic_light: Kubernetes-native Job Queueing and Scheduling
 source_repo: kubernetes-sigs/kueue
 source_url: https://github.com/kubernetes-sigs/kueue
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3305

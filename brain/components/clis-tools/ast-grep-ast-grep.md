@@ -5,7 +5,7 @@ description: >
   ⚡A CLI tool for code structural search, lint and rewriting. Written in Rust
 source_repo: ast-grep/ast-grep
 source_url: https://github.com/ast-grep/ast-grep
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17257

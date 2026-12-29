@@ -3,7 +3,7 @@ name: buzzkit-dev-buzzkit
 type: clis-tools
 source_repo: buzzkit-dev/buzzkit
 source_url: https://github.com/buzzkit-dev/buzzkit
-license: unknown
+license: AGPL-3.0
 ---
 # buzzkit-dev-buzzkit
 

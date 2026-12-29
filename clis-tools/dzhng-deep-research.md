@@ -3,7 +3,7 @@ name: dzhng-deep-research
 type: clis-tools
 source_repo: dzhng/deep-research
 source_url: https://github.com/dzhng/deep-research
-license: unknown
+license: MIT
 ---
 # dzhng-deep-research
 

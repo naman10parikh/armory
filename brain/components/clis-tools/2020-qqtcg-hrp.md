@@ -5,7 +5,7 @@ description: >
   Code repository for paper "Your Policy Is Secretly a Harness: The Decision Geometry of Agent Interfaces"
 source_repo: 2020-qqtcg/HRP
 source_url: https://github.com/2020-qqtcg/HRP
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

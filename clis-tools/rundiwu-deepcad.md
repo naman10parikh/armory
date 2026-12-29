@@ -3,7 +3,7 @@ name: rundiwu-deepcad
 type: clis-tools
 source_repo: rundiwu/DeepCAD
 source_url: https://github.com/rundiwu/DeepCAD
-license: unknown
+license: MIT
 ---
 # rundiwu-deepcad
 

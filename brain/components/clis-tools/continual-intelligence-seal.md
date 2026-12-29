@@ -5,7 +5,7 @@ description: >
   Self-Adapting Language Models
 source_repo: Continual-Intelligence/SEAL
 source_url: https://github.com/Continual-Intelligence/SEAL
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1911

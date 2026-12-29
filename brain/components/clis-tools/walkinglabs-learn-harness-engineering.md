@@ -5,7 +5,7 @@ description: >
   Harness engineering beginner tutorial, from 0 to 1
 source_repo: walkinglabs/learn-harness-engineering
 source_url: https://github.com/walkinglabs/learn-harness-engineering
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 27641

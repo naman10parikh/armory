@@ -5,7 +5,7 @@ description: >
   Shared Oxlint rules for Cloudflare JavaScript and TypeScript projects
 source_repo: cloudflare/oxlint-config
 source_url: https://github.com/cloudflare/oxlint-config
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 600

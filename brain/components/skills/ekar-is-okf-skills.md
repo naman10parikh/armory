@@ -5,7 +5,7 @@ description: >
   The OKF toolkit for Claude Code — author, maintain, validate & visualize Open Knowledge Format bundles. Plugin, agent skills, and a GitHub Action.
 source_repo: ekar-is/okf-skills
 source_url: https://github.com/ekar-is/okf-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 471

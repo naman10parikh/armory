@@ -5,7 +5,7 @@ description: >
   A memory and continuity harness for Claude Code: per-project long-term memory, self-injecting session context, and a health gate that makes silent memory-system death structurally impossible.
 source_repo: mike-m6online/SIx_Harness
 source_url: https://github.com/mike-m6online/SIx_Harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

@@ -5,7 +5,7 @@ description: >
   Best free & open source super agent. Always-on, proactive, sessionless. Browser, computer use, files, remote control. Compatible with ChatGPT/codex and claude code. Selfhost your open source alternative to Muse, Dots and Town. Built with Go/Elixir/Lean.
 source_repo: AFK-surf/Comma
 source_url: https://github.com/AFK-surf/Comma
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 864

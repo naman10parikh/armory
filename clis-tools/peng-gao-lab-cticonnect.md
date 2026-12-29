@@ -3,11 +3,11 @@ name: peng-gao-lab-cticonnect
 type: clis-tools
 source_repo: peng-gao-lab/CTIConnect
 source_url: https://github.com/peng-gao-lab/CTIConnect
-license: unknown
+license: custom, see the repository
 ---
 # peng-gao-lab-cticonnect
 
-CTIConnect: cited by 1 practitioner note in the Sentinel brain.
+CTIConnect evaluates how well LLMs retrieve and reason over the fragmented, multi-source CTI ecosystem — structured knowledge bases (CVE, CWE, CAPEC, MITRE ATT&CK) and unstructured vendor threat reports.
 
 **Source:** https://github.com/peng-gao-lab/CTIConnect
 

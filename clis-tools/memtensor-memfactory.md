@@ -3,11 +3,11 @@ name: memtensor-memfactory
 type: clis-tools
 source_repo: MemTensor/MemFactory
 source_url: https://github.com/MemTensor/MemFactory
-license: unknown
+license: Apache-2.0
 ---
 # memtensor-memfactory
 
-MemFactory: cited by 1 practitioner note in the Sentinel brain.
+MemFactory is a modular framework for memory processing that integrates full memory lifecycle management with reinforcement learning training.
 
 **Source:** https://github.com/MemTensor/MemFactory
 

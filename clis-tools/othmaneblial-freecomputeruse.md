@@ -3,7 +3,7 @@ name: othmaneblial-freecomputeruse
 type: clis-tools
 source_repo: OthmaneBlial/FreeComputerUse
 source_url: https://github.com/OthmaneBlial/FreeComputerUse
-license: unknown
+license: MIT
 ---
 # othmaneblial-freecomputeruse
 

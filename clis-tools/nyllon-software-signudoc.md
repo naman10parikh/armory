@@ -3,7 +3,7 @@ name: nyllon-software-signudoc
 type: clis-tools
 source_repo: nyllon-software/SignuDoc
 source_url: https://github.com/nyllon-software/SignuDoc
-license: unknown
+license: MIT
 ---
 # nyllon-software-signudoc
 

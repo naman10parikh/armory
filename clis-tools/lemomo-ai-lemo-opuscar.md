@@ -3,7 +3,7 @@ name: lemomo-ai-lemo-opuscar
 type: clis-tools
 source_repo: lemomo-ai/lemo-opuscar
 source_url: https://github.com/lemomo-ai/lemo-opuscar
-license: unknown
+license: custom, see the repository
 ---
 # lemomo-ai-lemo-opuscar
 

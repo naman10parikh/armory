@@ -3,7 +3,7 @@ name: vitest-dev-vitest
 type: clis-tools
 source_repo: vitest-dev/vitest
 source_url: https://github.com/vitest-dev/vitest
-license: unknown
+license: MIT
 ---
 # vitest-dev-vitest
 

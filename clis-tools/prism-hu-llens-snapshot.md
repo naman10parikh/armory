@@ -3,11 +3,11 @@ name: prism-hu-llens-snapshot
 type: clis-tools
 source_repo: prism-hu/llens-snapshot
 source_url: https://github.com/prism-hu/llens-snapshot
-license: unknown
+license: CC-BY-4.0
 ---
 # prism-hu-llens-snapshot
 
-LLENS snapshot: cited by 1 practitioner note in the Sentinel brain.
+This repository is a frozen, read-only reference snapshot of selected source files of LLENS (Large Language Enhanced Nexus System), the on-premises LLM assistant platform developed by PRISM-HU at Hokkaido University...
 
 **Source:** https://github.com/prism-hu/llens-snapshot
 

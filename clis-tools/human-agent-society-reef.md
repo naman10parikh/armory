@@ -3,7 +3,7 @@ name: human-agent-society-reef
 type: clis-tools
 source_repo: Human-Agent-Society/reef
 source_url: https://github.com/Human-Agent-Society/reef
-license: unknown
+license: Apache-2.0
 ---
 # human-agent-society-reef
 

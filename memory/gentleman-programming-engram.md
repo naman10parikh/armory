@@ -3,7 +3,7 @@ name: gentleman-programming-engram
 type: memory
 source_repo: Gentleman-Programming/engram
 source_url: https://github.com/Gentleman-Programming/engram
-license: unknown
+license: MIT
 ---
 # gentleman-programming-engram
 

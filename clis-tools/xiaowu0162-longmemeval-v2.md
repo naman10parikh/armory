@@ -3,7 +3,7 @@ name: xiaowu0162-longmemeval-v2
 type: clis-tools
 source_repo: xiaowu0162/LongMemEval-V2
 source_url: https://github.com/xiaowu0162/LongMemEval-V2
-license: unknown
+license: Apache-2.0
 ---
 # xiaowu0162-longmemeval-v2
 

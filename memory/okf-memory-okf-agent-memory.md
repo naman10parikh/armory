@@ -3,7 +3,7 @@ name: okf-memory-okf-agent-memory
 type: memory
 source_repo: okf-memory/okf-agent-memory
 source_url: https://github.com/okf-memory/okf-agent-memory
-license: unknown
+license: MIT
 ---
 # okf-memory-okf-agent-memory
 

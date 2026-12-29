@@ -5,7 +5,7 @@ description: >
   Meta-Framework of Spatiotemporal Composability
 source_repo: cordiverse/cordis
 source_url: https://github.com/cordiverse/cordis
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10353

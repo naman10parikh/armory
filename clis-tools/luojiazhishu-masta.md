@@ -7,7 +7,7 @@ license: unknown
 ---
 # luojiazhishu-masta
 
-MASTA: cited by 1 practitioner note in the Sentinel brain.
+This archive accompanies the MASTA submission. It bundles the system source code, experiment runners, the renumbered benchmark dataset, the raw run artefacts, and the figures referenced in the paper, sized so that all...
 
 **Source:** https://github.com/luojiazhishu/masta
 

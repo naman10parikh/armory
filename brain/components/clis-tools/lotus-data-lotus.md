@@ -5,7 +5,7 @@ description: >
   Optimized Agentic and LLM Bulk Processing Over Your Data
 source_repo: lotus-data/lotus
 source_url: https://github.com/lotus-data/lotus
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1758

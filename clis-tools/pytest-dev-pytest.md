@@ -3,7 +3,7 @@ name: pytest-dev-pytest
 type: clis-tools
 source_repo: pytest-dev/pytest
 source_url: https://github.com/pytest-dev/pytest
-license: unknown
+license: MIT
 ---
 # pytest-dev-pytest
 

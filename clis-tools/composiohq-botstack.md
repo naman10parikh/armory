@@ -3,7 +3,7 @@ name: composiohq-botstack
 type: clis-tools
 source_repo: composiohq/botstack
 source_url: https://github.com/composiohq/botstack
-license: unknown
+license: MIT
 ---
 # composiohq-botstack
 

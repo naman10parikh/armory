@@ -3,7 +3,7 @@ name: garrettsiegel-keepitmovin
 type: clis-tools
 source_repo: garrettsiegel/keepitmovin
 source_url: https://github.com/garrettsiegel/keepitmovin
-license: unknown
+license: MIT
 ---
 # garrettsiegel-keepitmovin
 

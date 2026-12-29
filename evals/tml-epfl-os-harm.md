@@ -3,7 +3,7 @@ name: tml-epfl-os-harm
 type: evals
 source_repo: tml-epfl/os-harm
 source_url: https://github.com/tml-epfl/os-harm
-license: unknown
+license: Apache-2.0
 ---
 # tml-epfl-os-harm
 

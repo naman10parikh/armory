@@ -3,7 +3,7 @@ name: deepseek-ai-dsh-superagent-prototype
 type: clis-tools
 source_repo: deepseek-ai/dsh-superagent-prototype
 source_url: https://github.com/deepseek-ai/dsh-superagent-prototype
-license: unknown
+license: MIT
 ---
 # deepseek-ai-dsh-superagent-prototype
 

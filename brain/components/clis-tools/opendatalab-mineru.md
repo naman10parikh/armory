@@ -5,7 +5,7 @@ description: >
   Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.
 source_repo: opendatalab/MinerU
 source_url: https://github.com/opendatalab/MinerU
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 87836

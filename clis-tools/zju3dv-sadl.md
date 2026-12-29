@@ -3,7 +3,7 @@ name: zju3dv-sadl
 type: clis-tools
 source_repo: zju3dv/SADL
 source_url: https://github.com/zju3dv/SADL
-license: unknown
+license: MIT
 ---
 # zju3dv-sadl
 

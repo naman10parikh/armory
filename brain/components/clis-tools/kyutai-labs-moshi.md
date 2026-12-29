@@ -5,7 +5,7 @@ description: >
   Moshi is a speech-text foundation model and full-duplex spoken dialogue framework. It uses Mimi, a state-of-the-art streaming neural audio codec.
 source_repo: kyutai-labs/moshi
 source_url: https://github.com/kyutai-labs/moshi
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11752

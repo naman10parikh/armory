@@ -5,7 +5,7 @@ description: >
   Ouroboros — self-creating AI agent. Born Feb 16, 2026.
 source_repo: razzant/ouroboros
 source_url: https://github.com/razzant/ouroboros
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1852

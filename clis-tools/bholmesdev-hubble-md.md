@@ -3,7 +3,7 @@ name: bholmesdev-hubble-md
 type: clis-tools
 source_repo: bholmesdev/hubble.md
 source_url: https://github.com/bholmesdev/hubble.md
-license: unknown
+license: MIT
 ---
 # bholmesdev-hubble-md
 

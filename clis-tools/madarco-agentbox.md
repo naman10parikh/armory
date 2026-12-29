@@ -3,7 +3,7 @@ name: madarco-agentbox
 type: clis-tools
 source_repo: madarco/agentbox
 source_url: https://github.com/madarco/agentbox
-license: unknown
+license: MIT
 ---
 # madarco-agentbox
 

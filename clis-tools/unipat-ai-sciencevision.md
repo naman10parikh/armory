@@ -3,7 +3,7 @@ name: unipat-ai-sciencevision
 type: clis-tools
 source_repo: UniPat-AI/ScienceVision
 source_url: https://github.com/UniPat-AI/ScienceVision
-license: unknown
+license: MIT
 ---
 # unipat-ai-sciencevision
 

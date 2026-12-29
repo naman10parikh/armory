@@ -3,7 +3,7 @@ name: exo-explore-exo
 type: clis-tools
 source_repo: exo-explore/exo
 source_url: https://github.com/exo-explore/exo
-license: unknown
+license: Apache-2.0
 ---
 # exo-explore-exo
 

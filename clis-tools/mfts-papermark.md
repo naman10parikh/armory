@@ -3,7 +3,7 @@ name: mfts-papermark
 type: clis-tools
 source_repo: mfts/papermark
 source_url: https://github.com/mfts/papermark
-license: unknown
+license: custom, see the repository
 ---
 # mfts-papermark
 

@@ -3,7 +3,7 @@ name: orchestratorinc-agent-orchestrator
 type: clis-tools
 source_repo: OrchestratorInc/agent-orchestrator
 source_url: https://github.com/OrchestratorInc/agent-orchestrator
-license: unknown
+license: Apache-2.0
 ---
 # orchestratorinc-agent-orchestrator
 

@@ -5,7 +5,7 @@ description: >
   AHP (Agent Harness Protocol) reference implementation — a unified security supervision gateway for AI agent runtimes.
 source_repo: Elroyper/ClawSentry
 source_url: https://github.com/Elroyper/ClawSentry
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

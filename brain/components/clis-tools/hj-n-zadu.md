@@ -5,7 +5,7 @@ description: >
   A Python Library for Evaluating the Reliability of Dimensionality Reduction Embeddings
 source_repo: hj-n/zadu
 source_url: https://github.com/hj-n/zadu
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 66

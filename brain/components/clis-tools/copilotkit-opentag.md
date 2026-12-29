@@ -5,7 +5,7 @@ description: >
   OpenTag: The Channels SDK starter application, a self-hosted AI on-call triage bot for Slack and Microsoft Teams, built with AG-UI and LangGraph. Fork it and ship your own.
 source_repo: CopilotKit/OpenTag
 source_url: https://github.com/CopilotKit/OpenTag
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1347

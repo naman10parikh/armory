@@ -3,7 +3,7 @@ name: carlomarxdk-coevolve-sim
 type: clis-tools
 source_repo: carlomarxdk/coevolve-sim
 source_url: https://github.com/carlomarxdk/coevolve-sim
-license: unknown
+license: MIT
 ---
 # carlomarxdk-coevolve-sim
 

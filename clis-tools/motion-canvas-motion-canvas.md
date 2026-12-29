@@ -3,7 +3,7 @@ name: motion-canvas-motion-canvas
 type: clis-tools
 source_repo: motion-canvas/motion-canvas
 source_url: https://github.com/motion-canvas/motion-canvas
-license: unknown
+license: MIT
 ---
 # motion-canvas-motion-canvas
 

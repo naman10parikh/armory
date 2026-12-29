@@ -5,7 +5,7 @@ description: >
   QLoRA: Efficient Finetuning of Quantized LLMs
 source_repo: artidoro/qlora
 source_url: https://github.com/artidoro/qlora
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11086

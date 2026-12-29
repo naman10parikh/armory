@@ -3,7 +3,7 @@ name: d60-twikit
 type: clis-tools
 source_repo: d60/twikit
 source_url: https://github.com/d60/twikit
-license: unknown
+license: MIT
 ---
 # d60-twikit
 

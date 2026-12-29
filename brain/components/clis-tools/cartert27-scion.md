@@ -5,7 +5,7 @@ description: >
   Implementation of Anthropic's version control system
 source_repo: CarterT27/scion
 source_url: https://github.com/CarterT27/scion
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 376

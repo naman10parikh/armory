@@ -5,7 +5,7 @@ description: >
   Twitter API Scraper | Without an API key | Twitter Internal API | Free | Twitter scraper | Twitter Bot
 source_repo: d60/twikit
 source_url: https://github.com/d60/twikit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4815

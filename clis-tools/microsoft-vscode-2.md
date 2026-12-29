@@ -3,7 +3,7 @@ name: microsoft-vscode-2
 type: clis-tools
 source_repo: microsoft/vscode
 source_url: https://github.com/microsoft/vscode
-license: unknown
+license: MIT
 ---
 # microsoft-vscode-2
 

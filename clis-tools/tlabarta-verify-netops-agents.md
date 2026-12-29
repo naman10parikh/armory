@@ -7,7 +7,7 @@ license: unknown
 ---
 # tlabarta-verify-netops-agents
 
-verify-netops-agents: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the data, method code, and reproduction pipeline for the paper "Safety Signals to Verify NetOps Agents with Action-Level Granularity" (under review, NeurIPS Verify Agents workshop).
 
 **Source:** https://github.com/tlabarta/verify-netops-agents
 

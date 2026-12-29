@@ -3,7 +3,7 @@ name: siteboon-claudecodeui
 type: clis-tools
 source_repo: siteboon/claudecodeui
 source_url: https://github.com/siteboon/claudecodeui
-license: unknown
+license: AGPL-3.0
 ---
 # siteboon-claudecodeui
 

@@ -3,7 +3,7 @@ name: saloni-garg-agentordeal
 type: evals
 source_repo: saloni-garg/agentordeal
 source_url: https://github.com/saloni-garg/agentordeal
-license: unknown
+license: MIT
 ---
 # saloni-garg-agentordeal
 

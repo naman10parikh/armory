@@ -3,7 +3,7 @@ name: keygraphhq-shannon
 type: clis-tools
 source_repo: KeygraphHQ/shannon
 source_url: https://github.com/KeygraphHQ/shannon
-license: unknown
+license: AGPL-3.0
 ---
 # keygraphhq-shannon
 

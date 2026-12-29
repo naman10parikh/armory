@@ -3,7 +3,7 @@ name: eunomia-bpf-agentcgroup
 type: clis-tools
 source_repo: eunomia-bpf/agentcgroup
 source_url: https://github.com/eunomia-bpf/agentcgroup
-license: unknown
+license: GPL-2.0
 ---
 # eunomia-bpf-agentcgroup
 

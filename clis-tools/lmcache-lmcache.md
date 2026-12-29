@@ -3,7 +3,7 @@ name: lmcache-lmcache
 type: clis-tools
 source_repo: LMCache/LMCache
 source_url: https://github.com/LMCache/LMCache
-license: unknown
+license: Apache-2.0
 ---
 # lmcache-lmcache
 

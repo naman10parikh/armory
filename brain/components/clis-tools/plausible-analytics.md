@@ -5,7 +5,7 @@ description: >
   Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud.
 source_repo: plausible/analytics
 source_url: https://github.com/plausible/analytics
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 30224

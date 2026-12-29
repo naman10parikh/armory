@@ -5,7 +5,7 @@ description: >
   Create stunning demos for free. Open-source, no subscriptions, no watermarks, and free for commercial use. An alternative to Screen Studio.
 source_repo: siddharthvaddem/openscreen
 source_url: https://github.com/siddharthvaddem/openscreen
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 40029

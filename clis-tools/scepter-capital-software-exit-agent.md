@@ -3,7 +3,7 @@ name: scepter-capital-software-exit-agent
 type: clis-tools
 source_repo: Scepter-Capital/software-exit-agent
 source_url: https://github.com/Scepter-Capital/software-exit-agent
-license: unknown
+license: MIT
 ---
 # scepter-capital-software-exit-agent
 

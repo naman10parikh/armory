@@ -5,7 +5,7 @@ description: >
   Code for the paper "Aligning LLM Agents by Learning Latent Preference from User Edits".
 source_repo: gao-g/prelude
 source_url: https://github.com/gao-g/prelude
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 48

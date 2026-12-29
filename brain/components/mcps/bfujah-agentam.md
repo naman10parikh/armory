@@ -5,7 +5,7 @@ description: >
   AgentAM: an LLM agent (MCP) for spatter- and defect-aare process optimization in laser powder bed fusion
 source_repo: Bfujah/AgentAM
 source_url: https://github.com/Bfujah/AgentAM
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -3,7 +3,7 @@ name: thruwire-foreman
 type: clis-tools
 source_repo: thruwire/foreman
 source_url: https://github.com/thruwire/foreman
-license: unknown
+license: MIT
 ---
 # thruwire-foreman
 

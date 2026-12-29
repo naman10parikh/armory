@@ -5,7 +5,7 @@ description: >
   SDK, skills, and examples for Inkbox: give AI agents a persistent identity with email, phone number, and internet address
 source_repo: inkbox-ai/inkbox
 source_url: https://github.com/inkbox-ai/inkbox
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 110

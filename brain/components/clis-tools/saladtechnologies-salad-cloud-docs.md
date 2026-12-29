@@ -5,7 +5,7 @@ description: >
   The open-source repository for docs.salad.com
 source_repo: SaladTechnologies/salad-cloud-docs
 source_url: https://github.com/SaladTechnologies/salad-cloud-docs
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6

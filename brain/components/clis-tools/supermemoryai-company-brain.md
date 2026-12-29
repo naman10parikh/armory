@@ -5,7 +5,7 @@ description: >
   Open-sourcing our company brain - A teammate in your Slack that remembers everything your team says, and can go do the work.
 source_repo: supermemoryai/company-brain
 source_url: https://github.com/supermemoryai/company-brain
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1187

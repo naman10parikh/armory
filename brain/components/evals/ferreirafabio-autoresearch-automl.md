@@ -5,7 +5,7 @@ description: >
   Can LLMs beat classical HPO? A benchmark comparing classical, LLM-based, and hybrid methods on Karpathy's autoresearch.
 source_repo: ferreirafabio/autoresearch-automl
 source_url: https://github.com/ferreirafabio/autoresearch-automl
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 65

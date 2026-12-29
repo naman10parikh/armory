@@ -5,7 +5,7 @@ description: >
   A light-weight and powerful meta-prompting, context engineering and spec-driven development system for Claude Code by TÂCHES.
 source_repo: gsd-build/get-shit-done
 source_url: https://github.com/gsd-build/get-shit-done
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 63988

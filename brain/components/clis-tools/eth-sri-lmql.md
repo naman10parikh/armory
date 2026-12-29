@@ -5,7 +5,7 @@ description: >
   A language for constraint-guided and efficient LLM programming.
 source_repo: eth-sri/lmql
 source_url: https://github.com/eth-sri/lmql
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4232

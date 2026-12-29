@@ -2,10 +2,10 @@
 name: nuance-it-nuance-mcp
 type: mcps
 description: >
-  NUANCE-MCP: cited by 1 practitioner note in the Sentinel brain.
+  A vendor-agnostic, privacy-preserving Model Context Protocol (MCP) server for multimodal electron microscopy control via local large language models (LLMs).
 source_repo: NUANCE-IT/nuance-mcp
 source_url: https://github.com/NUANCE-IT/nuance-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-19T20:03:24Z"
 ---
 ## What it is
-NUANCE-MCP: cited by 1 practitioner note in the Sentinel brain.
+A vendor-agnostic, privacy-preserving Model Context Protocol (MCP) server for multimodal electron microscopy control via local large language models (LLMs).
 
 ## When to use it
 See the source: https://github.com/NUANCE-IT/nuance-mcp

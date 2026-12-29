@@ -3,7 +3,7 @@ name: mvanhorn-printing-press-library
 type: clis-tools
 source_repo: mvanhorn/printing-press-library
 source_url: https://github.com/mvanhorn/printing-press-library
-license: unknown
+license: Apache-2.0
 ---
 # mvanhorn-printing-press-library
 

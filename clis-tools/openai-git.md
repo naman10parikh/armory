@@ -3,7 +3,7 @@ name: openai-git
 type: clis-tools
 source_repo: openai/git
 source_url: https://github.com/openai/git
-license: unknown
+license: custom, see the repository
 ---
 # openai-git
 

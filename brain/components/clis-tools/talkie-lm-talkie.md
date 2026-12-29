@@ -5,7 +5,7 @@ description: >
   talkie is a vintage language model from 1930
 source_repo: talkie-lm/talkie
 source_url: https://github.com/talkie-lm/talkie
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1059

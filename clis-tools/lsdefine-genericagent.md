@@ -3,7 +3,7 @@ name: lsdefine-genericagent
 type: clis-tools
 source_repo: lsdefine/GenericAgent
 source_url: https://github.com/lsdefine/GenericAgent
-license: unknown
+license: MIT
 ---
 # lsdefine-genericagent
 

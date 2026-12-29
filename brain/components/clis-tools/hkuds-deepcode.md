@@ -5,7 +5,7 @@ description: >
   "DeepCode: Open Agentic Coding (Agent Harness & Loop Engineering & Multi-Agent Orchestration)"
 source_repo: HKUDS/DeepCode
 source_url: https://github.com/HKUDS/DeepCode
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16951

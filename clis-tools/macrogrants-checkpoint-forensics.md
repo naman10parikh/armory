@@ -3,7 +3,7 @@ name: macrogrants-checkpoint-forensics
 type: clis-tools
 source_repo: macrogrants/checkpoint-forensics
 source_url: https://github.com/macrogrants/checkpoint-forensics
-license: unknown
+license: MIT
 ---
 # macrogrants-checkpoint-forensics
 

@@ -3,7 +3,7 @@ name: hkuds-agentpilot
 type: clis-tools
 source_repo: HKUDS/AgentPilot
 source_url: https://github.com/HKUDS/AgentPilot
-license: unknown
+license: MIT
 ---
 # hkuds-agentpilot
 

@@ -5,7 +5,7 @@ description: >
   Scan MCP servers for potential threats & security findings.
 source_repo: cisco-ai-defense/mcp-scanner
 source_url: https://github.com/cisco-ai-defense/mcp-scanner
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1168

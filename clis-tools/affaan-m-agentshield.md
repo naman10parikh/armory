@@ -3,7 +3,7 @@ name: affaan-m-agentshield
 type: clis-tools
 source_repo: affaan-m/agentshield
 source_url: https://github.com/affaan-m/agentshield
-license: unknown
+license: MIT
 ---
 # affaan-m-agentshield
 

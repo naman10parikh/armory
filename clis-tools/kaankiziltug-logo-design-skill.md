@@ -3,7 +3,7 @@ name: kaankiziltug-logo-design-skill
 type: clis-tools
 source_repo: kaankiziltug/logo-design-skill
 source_url: https://github.com/kaankiziltug/logo-design-skill
-license: unknown
+license: MIT
 ---
 # kaankiziltug-logo-design-skill
 

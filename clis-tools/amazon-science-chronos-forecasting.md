@@ -3,7 +3,7 @@ name: amazon-science-chronos-forecasting
 type: clis-tools
 source_repo: amazon-science/chronos-forecasting
 source_url: https://github.com/amazon-science/chronos-forecasting
-license: unknown
+license: Apache-2.0
 ---
 # amazon-science-chronos-forecasting
 

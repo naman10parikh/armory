@@ -2,7 +2,7 @@
 name: dianshu-liao-skillrelay
 type: clis-tools
 description: >
-  SkillRelay (SkillRelayBench and SkillRelayGuard): cited by 1 practitioner note in the Sentinel brain.
+  Run SkillRelayBench, a benchmark of cross-session skill-composition attacks, and SkillRelayGuard, a runtime defense that restores artifact-origin context and reviews operations.
 source_repo: Dianshu-Liao/SkillRelay
 source_url: https://github.com/Dianshu-Liao/SkillRelay
 license: unknown
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-10-08T12:02:26Z"
 ---
 ## What it is
-SkillRelay (SkillRelayBench and SkillRelayGuard): cited by 1 practitioner note in the Sentinel brain.
+Run SkillRelayBench, a benchmark of cross-session skill-composition attacks, and SkillRelayGuard, a runtime defense that restores artifact-origin context and reviews operations.
 
 ## When to use it
 See the source: https://github.com/Dianshu-Liao/SkillRelay

@@ -2,7 +2,7 @@
 name: multi-agent-systems-failure-taxonomy-mast
 type: clis-tools
 description: >
-  MAST: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the code and the data for the paper "Why Do Multi-Agent Systems Fail?" https://arxiv.org/pdf/2503.13657
 source_repo: multi-agent-systems-failure-taxonomy/MAST
 source_url: https://github.com/multi-agent-systems-failure-taxonomy/MAST
 license: unknown
@@ -18,7 +18,7 @@ forks: 42
 pushed_at: "2025-07-23T07:37:41Z"
 ---
 ## What it is
-MAST: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the code and the data for the paper "Why Do Multi-Agent Systems Fail?" https://arxiv.org/pdf/2503.13657
 
 ## When to use it
 See the source: https://github.com/multi-agent-systems-failure-taxonomy/MAST

@@ -5,7 +5,7 @@ description: >
   An extremely fast Python linter and code formatter, written in Rust.
 source_repo: astral-sh/ruff
 source_url: https://github.com/astral-sh/ruff
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 52263

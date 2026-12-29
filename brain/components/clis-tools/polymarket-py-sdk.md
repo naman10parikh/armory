@@ -5,7 +5,7 @@ description: >
   Unified Python SDK for Polymarket DeFi
 source_repo: Polymarket/py-sdk
 source_url: https://github.com/Polymarket/py-sdk
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 168

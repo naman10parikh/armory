@@ -3,7 +3,7 @@ name: ace-step-ace-step-1-5
 type: clis-tools
 source_repo: ace-step/ACE-Step-1.5
 source_url: https://github.com/ace-step/ACE-Step-1.5
-license: unknown
+license: MIT
 ---
 # ace-step-ace-step-1-5
 

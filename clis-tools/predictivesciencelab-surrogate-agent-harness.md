@@ -3,7 +3,7 @@ name: predictivesciencelab-surrogate-agent-harness
 type: clis-tools
 source_repo: PredictiveScienceLab/surrogate-agent-harness
 source_url: https://github.com/PredictiveScienceLab/surrogate-agent-harness
-license: unknown
+license: custom, see the repository
 ---
 # predictivesciencelab-surrogate-agent-harness
 

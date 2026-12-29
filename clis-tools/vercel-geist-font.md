@@ -3,7 +3,7 @@ name: vercel-geist-font
 type: clis-tools
 source_repo: vercel/geist-font
 source_url: https://github.com/vercel/geist-font
-license: unknown
+license: OFL-1.1
 ---
 # vercel-geist-font
 

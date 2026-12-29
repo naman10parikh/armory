@@ -3,7 +3,7 @@ name: ericosiu-marketing-os-starter
 type: memory
 source_repo: ericosiu/marketing-os-starter
 source_url: https://github.com/ericosiu/marketing-os-starter
-license: unknown
+license: MIT
 ---
 # ericosiu-marketing-os-starter
 

@@ -5,7 +5,7 @@ description: >
   General plug-and-play inference library for Recursive Language Models (RLMs), supporting various sandboxes.
 source_repo: alexzhang13/rlm
 source_url: https://github.com/alexzhang13/rlm
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5844

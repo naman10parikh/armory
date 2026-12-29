@@ -3,7 +3,7 @@ name: langchain-ai-langmem
 type: memory
 source_repo: langchain-ai/langmem
 source_url: https://github.com/langchain-ai/langmem
-license: unknown
+license: MIT
 ---
 # langchain-ai-langmem
 

@@ -3,11 +3,11 @@ name: ecmwf-anemoi
 type: clis-tools
 source_repo: ecmwf/anemoi
 source_url: https://github.com/ecmwf/anemoi
-license: unknown
+license: Apache-2.0
 ---
 # ecmwf-anemoi
 
-Anemoi: cited by 1 practitioner note in the Sentinel brain.
+Anemoi is an open-source, Python-based framework developed collaboratively by ECMWF and several European national meteorological services.
 
 **Source:** https://github.com/ecmwf/anemoi
 

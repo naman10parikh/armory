@@ -3,7 +3,7 @@ name: derv82-wifit3
 type: clis-tools
 source_repo: derv82/wifit3
 source_url: https://github.com/derv82/wifit3
-license: unknown
+license: GPL-2.0
 ---
 # derv82-wifit3
 

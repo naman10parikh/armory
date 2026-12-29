@@ -7,7 +7,7 @@ license: unknown
 ---
 # eaminc-agentbug-smith
 
-AgentBug-Smith: cited by 1 practitioner note in the Sentinel brain.
+An agent is a backbone model plus a harness: context, tools, the control loop, and the client that talks to a model provider.
 
 **Source:** https://github.com/EaminC/AgentBug-Smith
 

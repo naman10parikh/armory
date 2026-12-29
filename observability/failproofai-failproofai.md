@@ -3,7 +3,7 @@ name: failproofai-failproofai
 type: observability
 source_repo: FailproofAI/failproofai
 source_url: https://github.com/FailproofAI/failproofai
-license: unknown
+license: custom, see the repository
 ---
 # failproofai-failproofai
 

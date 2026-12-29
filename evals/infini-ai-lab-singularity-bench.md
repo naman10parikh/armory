@@ -3,7 +3,7 @@ name: infini-ai-lab-singularity-bench
 type: evals
 source_repo: Infini-AI-Lab/singularity-bench
 source_url: https://github.com/Infini-AI-Lab/singularity-bench
-license: unknown
+license: MIT
 ---
 # infini-ai-lab-singularity-bench
 

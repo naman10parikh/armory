@@ -3,7 +3,7 @@ name: molefrog-moi
 type: clis-tools
 source_repo: molefrog/moi
 source_url: https://github.com/molefrog/moi
-license: unknown
+license: custom, see the repository
 ---
 # molefrog-moi
 

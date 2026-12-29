@@ -3,7 +3,7 @@ name: vercel-eve
 type: clis-tools
 source_repo: vercel/eve
 source_url: https://github.com/vercel/eve
-license: unknown
+license: Apache-2.0
 ---
 # vercel-eve
 

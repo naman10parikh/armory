@@ -5,7 +5,7 @@ description: >
   UCoE (Unified Co-Evolution): cited by 1 practitioner note in the Sentinel brain.
 source_repo: tianyi0216/Unified-Co-Evolution
 source_url: https://github.com/tianyi0216/Unified-Co-Evolution
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

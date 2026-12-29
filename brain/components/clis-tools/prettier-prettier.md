@@ -5,7 +5,7 @@ description: >
   Prettier is an opinionated code formatter.
 source_repo: prettier/prettier
 source_url: https://github.com/prettier/prettier
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 52875

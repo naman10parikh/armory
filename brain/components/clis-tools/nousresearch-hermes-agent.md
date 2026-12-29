@@ -5,7 +5,7 @@ description: >
   The agent that grows with you
 source_repo: NousResearch/hermes-agent
 source_url: https://github.com/NousResearch/hermes-agent
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 276196

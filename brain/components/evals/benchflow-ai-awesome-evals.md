@@ -5,7 +5,7 @@ description: >
   A curated, non-BS library of the best resources for building and evaluating AI agents — papers, blogs, talks, tools, benchmarks. Maintained by BenchFlow.
 source_repo: benchflow-ai/awesome-evals
 source_url: https://github.com/benchflow-ai/awesome-evals
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1555

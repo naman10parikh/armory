@@ -3,7 +3,7 @@ name: foundationagents-aflow
 type: clis-tools
 source_repo: FoundationAgents/AFlow
 source_url: https://github.com/FoundationAgents/AFlow
-license: unknown
+license: MIT
 ---
 # foundationagents-aflow
 

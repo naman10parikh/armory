@@ -5,7 +5,7 @@ description: >
   HQ (hqforwork.com), an open-source team AI operating system for Claude Code, Codex, Cursor, Grok, and Google Antigravity. Run npx create-hq.
 source_repo: indigoai-us/hq-core
 source_url: https://github.com/indigoai-us/hq-core
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 105

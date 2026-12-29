@@ -5,7 +5,7 @@ description: >
   LiveMCPBench is a benchmark for evaluating the ability of agents to navigate and utilize a large-scale MCP toolset. It provides a comprehensive set of tasks that challenge agents to effectively use various tools in daily scenarios.
 source_repo: icip-cas/LiveMCPBench
 source_url: https://github.com/icip-cas/LiveMCPBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 106

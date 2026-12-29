@@ -3,7 +3,7 @@ name: agno-agi-agentos-docker
 type: clis-tools
 source_repo: agno-agi/agentos-docker
 source_url: https://github.com/agno-agi/agentos-docker
-license: unknown
+license: Apache-2.0
 ---
 # agno-agi-agentos-docker
 

@@ -3,7 +3,7 @@ name: openclaw-crabbox
 type: clis-tools
 source_repo: openclaw/crabbox
 source_url: https://github.com/openclaw/crabbox
-license: unknown
+license: MIT
 ---
 # openclaw-crabbox
 

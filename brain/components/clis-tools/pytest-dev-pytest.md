@@ -5,7 +5,7 @@ description: >
   The pytest framework makes it easy to write small tests, yet scales to support complex functional testing
 source_repo: pytest-dev/pytest
 source_url: https://github.com/pytest-dev/pytest
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15085

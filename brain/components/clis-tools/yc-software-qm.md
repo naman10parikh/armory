@@ -5,7 +5,7 @@ description: >
   Multiplayer agent harness for teams
 source_repo: yc-software/qm
 source_url: https://github.com/yc-software/qm
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16726

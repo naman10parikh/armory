@@ -5,7 +5,7 @@ description: >
   A scalable High-Level Synthesis framework on MLIR
 source_repo: UIUC-ChenLab/scalehls
 source_url: https://github.com/UIUC-ChenLab/scalehls
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 309

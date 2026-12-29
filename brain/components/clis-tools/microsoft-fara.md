@@ -5,7 +5,7 @@ description: >
   Fara1.5 – A family of frontier computer use agent models
 source_repo: microsoft/fara
 source_url: https://github.com/microsoft/fara
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6266

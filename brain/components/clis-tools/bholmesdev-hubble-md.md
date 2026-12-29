@@ -5,7 +5,7 @@ description: >
   The best notepad for you and your agents
 source_repo: bholmesdev/hubble.md
 source_url: https://github.com/bholmesdev/hubble.md
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1558

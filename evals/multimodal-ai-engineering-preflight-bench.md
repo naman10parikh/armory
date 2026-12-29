@@ -3,7 +3,7 @@ name: multimodal-ai-engineering-preflight-bench
 type: evals
 source_repo: multimodal-ai-engineering/preflight-bench
 source_url: https://github.com/multimodal-ai-engineering/preflight-bench
-license: unknown
+license: custom, see the repository
 ---
 # multimodal-ai-engineering-preflight-bench
 

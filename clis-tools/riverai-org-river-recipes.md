@@ -3,7 +3,7 @@ name: riverai-org-river-recipes
 type: clis-tools
 source_repo: riverai-org/river-recipes
 source_url: https://github.com/riverai-org/river-recipes
-license: unknown
+license: Apache-2.0
 ---
 # riverai-org-river-recipes
 

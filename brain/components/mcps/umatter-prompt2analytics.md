@@ -5,7 +5,7 @@ description: >
   prompt2analytics is an open-source, chat-first data analytics engine built around the Model Context Protocol (MCP).
 source_repo: umatter/prompt2analytics
 source_url: https://github.com/umatter/prompt2analytics
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

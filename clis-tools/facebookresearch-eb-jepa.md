@@ -3,7 +3,7 @@ name: facebookresearch-eb-jepa
 type: clis-tools
 source_repo: facebookresearch/eb_jepa
 source_url: https://github.com/facebookresearch/eb_jepa
-license: unknown
+license: Apache-2.0
 ---
 # facebookresearch-eb-jepa
 

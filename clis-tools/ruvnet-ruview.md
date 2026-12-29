@@ -3,7 +3,7 @@ name: ruvnet-ruview
 type: clis-tools
 source_repo: ruvnet/RuView
 source_url: https://github.com/ruvnet/RuView
-license: unknown
+license: MIT
 ---
 # ruvnet-ruview
 

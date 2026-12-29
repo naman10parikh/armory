@@ -3,7 +3,7 @@ name: fastrepl-anarlog
 type: clis-tools
 source_repo: fastrepl/anarlog
 source_url: https://github.com/fastrepl/anarlog
-license: unknown
+license: MIT
 ---
 # fastrepl-anarlog
 

@@ -5,7 +5,7 @@ description: >
   The code for the paper ROUTERBENCH: A Benchmark for Multi-LLM Routing System
 source_repo: withmartian/routerbench
 source_url: https://github.com/withmartian/routerbench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 195

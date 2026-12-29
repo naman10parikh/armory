@@ -3,7 +3,7 @@ name: cloudflare-oxlint-config
 type: clis-tools
 source_repo: cloudflare/oxlint-config
 source_url: https://github.com/cloudflare/oxlint-config
-license: unknown
+license: Apache-2.0
 ---
 # cloudflare-oxlint-config
 

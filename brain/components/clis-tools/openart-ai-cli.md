@@ -5,7 +5,7 @@ description: >
   OpenArt AI CLI Public Repository
 source_repo: OpenArt-AI/cli
 source_url: https://github.com/OpenArt-AI/cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 23

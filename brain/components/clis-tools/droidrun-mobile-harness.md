@@ -5,7 +5,7 @@ description: >
   Skills for controlling Android, iOS and cloud phones
 source_repo: droidrun/mobile-harness
 source_url: https://github.com/droidrun/mobile-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 487

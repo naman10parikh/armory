@@ -5,7 +5,7 @@ description: >
   Create polished demo videos without editing skills. Mac/Windows/Linux
 source_repo: webadderallorg/Recordly
 source_url: https://github.com/webadderallorg/Recordly
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38973

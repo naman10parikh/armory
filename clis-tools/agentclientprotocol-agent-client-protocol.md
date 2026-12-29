@@ -3,7 +3,7 @@ name: agentclientprotocol-agent-client-protocol
 type: clis-tools
 source_repo: agentclientprotocol/agent-client-protocol
 source_url: https://github.com/agentclientprotocol/agent-client-protocol
-license: unknown
+license: Apache-2.0
 ---
 # agentclientprotocol-agent-client-protocol
 

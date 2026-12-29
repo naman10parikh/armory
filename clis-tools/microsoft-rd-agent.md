@@ -3,7 +3,7 @@ name: microsoft-rd-agent
 type: clis-tools
 source_repo: microsoft/RD-Agent
 source_url: https://github.com/microsoft/RD-Agent
-license: unknown
+license: MIT
 ---
 # microsoft-rd-agent
 

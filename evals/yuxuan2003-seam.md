@@ -3,7 +3,7 @@ name: yuxuan2003-seam
 type: evals
 source_repo: Yuxuan2003/SEAM
 source_url: https://github.com/Yuxuan2003/SEAM
-license: unknown
+license: Apache-2.0
 ---
 # yuxuan2003-seam
 

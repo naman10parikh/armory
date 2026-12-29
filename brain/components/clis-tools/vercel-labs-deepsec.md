@@ -5,7 +5,7 @@ description: >
   Deepsec is a security harness for finding vulnerabilities in your codebase powered by coding agents
 source_repo: vercel-labs/deepsec
 source_url: https://github.com/vercel-labs/deepsec
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8779

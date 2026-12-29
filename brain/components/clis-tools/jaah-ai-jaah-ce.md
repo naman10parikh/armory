@@ -5,7 +5,7 @@ description: >
   Jaah Community Edition — the control plane and AI coding agents on your own machine, for one person
 source_repo: jaah-ai/jaah-ce
 source_url: https://github.com/jaah-ai/jaah-ce
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

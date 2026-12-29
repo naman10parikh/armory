@@ -3,7 +3,7 @@ name: calesthio-openmontage
 type: clis-tools
 source_repo: calesthio/OpenMontage
 source_url: https://github.com/calesthio/OpenMontage
-license: unknown
+license: AGPL-3.0
 ---
 # calesthio-openmontage
 

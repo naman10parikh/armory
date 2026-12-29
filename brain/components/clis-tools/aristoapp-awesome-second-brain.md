@@ -5,7 +5,7 @@ description: >
   A curated solutions to building a self-evolving second brain that helps AI agents understand your personal and team context.
 source_repo: aristoapp/awesome-second-brain
 source_url: https://github.com/aristoapp/awesome-second-brain
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 604

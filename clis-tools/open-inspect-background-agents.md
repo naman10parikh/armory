@@ -3,7 +3,7 @@ name: open-inspect-background-agents
 type: clis-tools
 source_repo: open-inspect/background-agents
 source_url: https://github.com/open-inspect/background-agents
-license: unknown
+license: MIT
 ---
 # open-inspect-background-agents
 

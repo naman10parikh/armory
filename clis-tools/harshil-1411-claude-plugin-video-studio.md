@@ -3,7 +3,7 @@ name: harshil-1411-claude-plugin-video-studio
 type: clis-tools
 source_repo: harshil-1411/claude_plugin_video_studio
 source_url: https://github.com/harshil-1411/claude_plugin_video_studio
-license: unknown
+license: Apache-2.0
 ---
 # harshil-1411-claude-plugin-video-studio
 

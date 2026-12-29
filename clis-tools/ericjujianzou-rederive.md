@@ -3,7 +3,7 @@ name: ericjujianzou-rederive
 type: clis-tools
 source_repo: EricJujianZou/rederive
 source_url: https://github.com/EricJujianZou/rederive
-license: unknown
+license: MIT
 ---
 # ericjujianzou-rederive
 

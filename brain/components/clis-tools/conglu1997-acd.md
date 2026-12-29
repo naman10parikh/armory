@@ -5,7 +5,7 @@ description: >
   Automated Capability Discovery via Foundation Model Self-Exploration
 source_repo: conglu1997/ACD
 source_url: https://github.com/conglu1997/ACD
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 71

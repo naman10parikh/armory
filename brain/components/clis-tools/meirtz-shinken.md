@@ -5,7 +5,7 @@ description: >
   Train computer-use agents end-to-end on real desktops, at scale: a high-performance runtime where 8K+ live environments on one laptop thread.
 source_repo: Meirtz/Shinken
 source_url: https://github.com/Meirtz/Shinken
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20

@@ -2,10 +2,10 @@
 name: anthropics-single-agent-loop-kit
 type: clis-tools
 description: >
-  single-agent-loop-kit: cited by 1 practitioner note in the Sentinel brain.
+  A starter kit for moving a multi-agent system (a router or orchestrator in front of specialist subagents) toward one agent loop that loads skills and tools on demand.
 source_repo: anthropics/single-agent-loop-kit
 source_url: https://github.com/anthropics/single-agent-loop-kit
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 665
@@ -18,7 +18,7 @@ forks: 62
 pushed_at: "2026-10-21T13:14:57Z"
 ---
 ## What it is
-single-agent-loop-kit: cited by 1 practitioner note in the Sentinel brain.
+A starter kit for moving a multi-agent system (a router or orchestrator in front of specialist subagents) toward one agent loop that loads skills and tools on demand.
 
 ## When to use it
 See the source: https://github.com/anthropics/single-agent-loop-kit

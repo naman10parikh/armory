@@ -5,7 +5,7 @@ description: >
   Independent technology for modern publishing, memberships, subscriptions and newsletters.
 source_repo: TryGhost/Ghost
 source_url: https://github.com/TryGhost/Ghost
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 56101

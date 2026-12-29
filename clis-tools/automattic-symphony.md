@@ -3,7 +3,7 @@ name: automattic-symphony
 type: clis-tools
 source_repo: Automattic/symphony
 source_url: https://github.com/Automattic/symphony
-license: unknown
+license: Apache-2.0
 ---
 # automattic-symphony
 

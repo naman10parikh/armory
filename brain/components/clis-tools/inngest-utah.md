@@ -5,7 +5,7 @@ description: >
   Universally Triggered Agent Harness - An OpenClaw-like Inngest-powered personal agent
 source_repo: inngest/utah
 source_url: https://github.com/inngest/utah
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 139

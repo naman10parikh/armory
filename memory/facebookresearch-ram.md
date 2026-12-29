@@ -3,7 +3,7 @@ name: facebookresearch-ram
 type: memory
 source_repo: facebookresearch/RAM
 source_url: https://github.com/facebookresearch/RAM
-license: unknown
+license: MIT
 ---
 # facebookresearch-ram
 

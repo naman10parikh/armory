@@ -5,7 +5,7 @@ description: >
   Open Source Claude Dashboards
 source_repo: thesysdev/opendashboards
 source_url: https://github.com/thesysdev/opendashboards
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 588

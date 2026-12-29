@@ -3,7 +3,7 @@ name: ippl-framework-ippl
 type: clis-tools
 source_repo: IPPL-framework/ippl
 source_url: https://github.com/IPPL-framework/ippl
-license: unknown
+license: GPL-3.0
 ---
 # ippl-framework-ippl
 

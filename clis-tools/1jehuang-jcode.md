@@ -3,7 +3,7 @@ name: 1jehuang-jcode
 type: clis-tools
 source_repo: 1jehuang/jcode
 source_url: https://github.com/1jehuang/jcode
-license: unknown
+license: MIT
 ---
 # 1jehuang-jcode
 

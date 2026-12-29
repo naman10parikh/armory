@@ -5,7 +5,7 @@ description: >
   EviWeave — Evidence-Guided Data Agents; frozen V6 baseline, reproducible offline evidence and explicit environment preparation.
 source_repo: yjdy/eviweave
 source_url: https://github.com/yjdy/eviweave
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

@@ -3,7 +3,7 @@ name: supermemoryai-preprint
 type: clis-tools
 source_repo: supermemoryai/preprint
 source_url: https://github.com/supermemoryai/preprint
-license: unknown
+license: Apache-2.0
 ---
 # supermemoryai-preprint
 

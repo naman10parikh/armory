@@ -5,7 +5,7 @@ description: >
   Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.
 source_repo: Oathbreaker-AI/oathburn
 source_url: https://github.com/Oathbreaker-AI/oathburn
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 563

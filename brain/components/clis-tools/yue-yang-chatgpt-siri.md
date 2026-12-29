@@ -5,7 +5,7 @@ description: >
   Shortcuts for Siri using ChatGPT API, supports continuous conversations, configure the API key & save chat records. 由 ChatGPT API 模型驱动的智能 Siri，支持连续对话，配置API key，配置系统prompt，保存聊天记录。
 source_repo: yue-yang/chatgpt-siri
 source_url: https://github.com/yue-yang/chatgpt-siri
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3656

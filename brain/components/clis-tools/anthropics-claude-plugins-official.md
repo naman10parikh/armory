@@ -5,7 +5,7 @@ description: >
   Official, Anthropic-managed directory of high quality Claude Code Plugins.
 source_repo: anthropics/claude-plugins-official
 source_url: https://github.com/anthropics/claude-plugins-official
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 50781

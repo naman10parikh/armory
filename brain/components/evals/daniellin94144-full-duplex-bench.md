@@ -5,7 +5,7 @@ description: >
   A Benchmark for Evaluating Turn-Taking and Overlap Handling in Full-Duplex Spoken Dialogue Models
 source_repo: DanielLin94144/Full-Duplex-Bench
 source_url: https://github.com/DanielLin94144/Full-Duplex-Bench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 389

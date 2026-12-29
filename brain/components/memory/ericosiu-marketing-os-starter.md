@@ -5,7 +5,7 @@ description: >
   An AI marketing team you can clone and run in 30 minutes. 4 specialized agents, 5 skills, structured handoffs, persistent memory. Built on Claude Code.
 source_repo: ericosiu/marketing-os-starter
 source_url: https://github.com/ericosiu/marketing-os-starter
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 71

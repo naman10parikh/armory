@@ -5,7 +5,7 @@ description: >
   The batteries-included agent harness.
 source_repo: langchain-ai/deepagents
 source_url: https://github.com/langchain-ai/deepagents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32237

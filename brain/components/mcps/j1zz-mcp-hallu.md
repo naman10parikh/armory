@@ -2,10 +2,10 @@
 name: j1zz-mcp-hallu
 type: mcps
 description: >
-  MCP — the benchmark repository is at that URL; no other tools are named: cited by 1 practitioner note in the Sentinel brain.
+  MCPHallu is a benchmark for diagnosing hallucinations in LLM agents operating under the Model Context Protocol (MCP).
 source_repo: J1zz/mcp_hallu
 source_url: https://github.com/J1zz/mcp_hallu
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-05-07T10:48:33Z"
 ---
 ## What it is
-MCP — the benchmark repository is at that URL; no other tools are named: cited by 1 practitioner note in the Sentinel brain.
+MCPHallu is a benchmark for diagnosing hallucinations in LLM agents operating under the Model Context Protocol (MCP).
 
 ## When to use it
 See the source: https://github.com/J1zz/mcp_hallu

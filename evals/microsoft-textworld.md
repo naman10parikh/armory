@@ -3,7 +3,7 @@ name: microsoft-textworld
 type: evals
 source_repo: microsoft/TextWorld
 source_url: https://github.com/microsoft/TextWorld
-license: unknown
+license: custom, see the repository
 ---
 # microsoft-textworld
 

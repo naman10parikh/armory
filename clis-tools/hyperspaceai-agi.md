@@ -3,7 +3,7 @@ name: hyperspaceai-agi
 type: clis-tools
 source_repo: hyperspaceai/agi
 source_url: https://github.com/hyperspaceai/agi
-license: unknown
+license: MIT
 ---
 # hyperspaceai-agi
 

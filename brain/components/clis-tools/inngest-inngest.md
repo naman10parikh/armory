@@ -5,7 +5,7 @@ description: >
   The leading workflow orchestration platform. Run stateful step functions and AI workflows on serverless, servers, or the edge.
 source_repo: inngest/inngest
 source_url: https://github.com/inngest/inngest
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6150

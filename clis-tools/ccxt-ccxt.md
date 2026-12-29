@@ -3,7 +3,7 @@ name: ccxt-ccxt
 type: clis-tools
 source_repo: ccxt/ccxt
 source_url: https://github.com/ccxt/ccxt
-license: unknown
+license: MIT
 ---
 # ccxt-ccxt
 

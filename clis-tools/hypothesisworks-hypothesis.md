@@ -3,7 +3,7 @@ name: hypothesisworks-hypothesis
 type: clis-tools
 source_repo: HypothesisWorks/hypothesis
 source_url: https://github.com/HypothesisWorks/hypothesis
-license: unknown
+license: custom, see the repository
 ---
 # hypothesisworks-hypothesis
 

@@ -2,10 +2,10 @@
 name: frenzymath-leansearch-v2
 type: clis-tools
 description: >
-  LeanSearch v2: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the code, data, and reproduction scripts for the paper LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving (arXiv:2605.13137).
 source_repo: frenzymath/LeanSearch-v2
 source_url: https://github.com/frenzymath/LeanSearch-v2
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 26
@@ -18,7 +18,7 @@ forks: 5
 pushed_at: "2026-05-18T15:46:22Z"
 ---
 ## What it is
-LeanSearch v2: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the code, data, and reproduction scripts for the paper LeanSearch v2: Global Premise Retrieval for Lean 4 Theorem Proving (arXiv:2605.13137).
 
 ## When to use it
 See the source: https://github.com/frenzymath/LeanSearch-v2

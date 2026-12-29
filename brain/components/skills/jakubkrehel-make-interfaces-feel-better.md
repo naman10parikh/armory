@@ -5,7 +5,7 @@ description: >
   An agent skill that helps make your interfaces feel better.
 source_repo: jakubkrehel/make-interfaces-feel-better
 source_url: https://github.com/jakubkrehel/make-interfaces-feel-better
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4729

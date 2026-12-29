@@ -5,7 +5,7 @@ description: >
   Claude Code iMessage MCP channel. Text with blue bubble, Apple-native iMessage to work on your Claude Code sessions. Open source for developers, purpose-built on top of the Claude docs "Channels reference" guide.
 source_repo: linq-team/claude-code-imessage-channel
 source_url: https://github.com/linq-team/claude-code-imessage-channel
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 26

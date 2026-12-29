@@ -5,7 +5,7 @@ description: >
   A research framework for principled agent self-improvement under frozen evaluators and declared mutation boundaries, recording verifiable lineage to make it reproducible and auditable.
 source_repo: simple-agent-lab/RSIHub
 source_url: https://github.com/simple-agent-lab/RSIHub
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 424

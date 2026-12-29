@@ -2,10 +2,10 @@
 name: amazon-science-sop-bench
 type: evals
 description: >
-  SOP-Bench: cited by 2 practitioner notes in the Sentinel brain.
+  SOP-Bench is a comprehensive benchmark for evaluating LLM-based agents on complex, multi-step Standard Operating Procedures (SOPs) that are fundamental to industrial automation.
 source_repo: amazon-science/SOP-Bench
 source_url: https://github.com/amazon-science/SOP-Bench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 51
@@ -18,7 +18,7 @@ forks: 4
 pushed_at: "2026-08-27T19:14:02Z"
 ---
 ## What it is
-SOP-Bench: cited by 2 practitioner notes in the Sentinel brain.
+SOP-Bench is a comprehensive benchmark for evaluating LLM-based agents on complex, multi-step Standard Operating Procedures (SOPs) that are fundamental to industrial automation.
 
 ## When to use it
 See the source: https://github.com/amazon-science/SOP-Bench

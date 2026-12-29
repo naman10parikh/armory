@@ -3,7 +3,7 @@ name: copilotkit-channels-sdk
 type: clis-tools
 source_repo: CopilotKit/channels-sdk
 source_url: https://github.com/CopilotKit/channels-sdk
-license: unknown
+license: MIT
 ---
 # copilotkit-channels-sdk
 

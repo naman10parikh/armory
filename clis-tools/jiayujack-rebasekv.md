@@ -3,7 +3,7 @@ name: jiayujack-rebasekv
 type: clis-tools
 source_repo: jiayujack/rebasekv
 source_url: https://github.com/jiayujack/rebasekv
-license: unknown
+license: Apache-2.0
 ---
 # jiayujack-rebasekv
 

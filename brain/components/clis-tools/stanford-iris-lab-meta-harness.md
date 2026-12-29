@@ -5,7 +5,7 @@ description: >
   Official code for Meta-Harness (2603.28052)
 source_repo: stanford-iris-lab/meta-harness
 source_url: https://github.com/stanford-iris-lab/meta-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1920

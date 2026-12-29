@@ -3,7 +3,7 @@ name: datajuicer-data-juicer
 type: clis-tools
 source_repo: datajuicer/data-juicer
 source_url: https://github.com/datajuicer/data-juicer
-license: unknown
+license: Apache-2.0
 ---
 # datajuicer-data-juicer
 

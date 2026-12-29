@@ -3,7 +3,7 @@ name: h4ckf0r0day-obscura-benchmark
 type: evals
 source_repo: h4ckf0r0day/obscura-benchmark
 source_url: https://github.com/h4ckf0r0day/obscura-benchmark
-license: unknown
+license: Apache-2.0
 ---
 # h4ckf0r0day-obscura-benchmark
 

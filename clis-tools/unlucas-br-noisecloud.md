@@ -3,7 +3,7 @@ name: unlucas-br-noisecloud
 type: clis-tools
 source_repo: unlucas-br/noisecloud
 source_url: https://github.com/unlucas-br/noisecloud
-license: unknown
+license: GPL-3.0
 ---
 # unlucas-br-noisecloud
 

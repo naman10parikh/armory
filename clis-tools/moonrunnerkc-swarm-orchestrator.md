@@ -3,7 +3,7 @@ name: moonrunnerkc-swarm-orchestrator
 type: clis-tools
 source_repo: moonrunnerkc/swarm-orchestrator
 source_url: https://github.com/moonrunnerkc/swarm-orchestrator
-license: unknown
+license: ISC
 ---
 # moonrunnerkc-swarm-orchestrator
 

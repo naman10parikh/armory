@@ -3,7 +3,7 @@ name: thiloreintjes-legacyworld
 type: evals
 source_repo: ThiloReintjes/LegacyWorld
 source_url: https://github.com/ThiloReintjes/LegacyWorld
-license: unknown
+license: Apache-2.0
 ---
 # thiloreintjes-legacyworld
 

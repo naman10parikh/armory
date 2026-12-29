@@ -5,7 +5,7 @@ description: >
   Spec-driven development (SDD) for AI coding assistants.
 source_repo: Fission-AI/OpenSpec
 source_url: https://github.com/Fission-AI/OpenSpec
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 77943

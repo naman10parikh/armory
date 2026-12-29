@@ -3,7 +3,7 @@ name: firecrawl-anydoc
 type: clis-tools
 source_repo: firecrawl/anydoc
 source_url: https://github.com/firecrawl/anydoc
-license: unknown
+license: MIT
 ---
 # firecrawl-anydoc
 

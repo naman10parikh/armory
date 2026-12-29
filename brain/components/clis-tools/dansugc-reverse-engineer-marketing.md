@@ -5,7 +5,7 @@ description: >
   Paste a link, get the whole marketing machine behind it: paid ads, organic social, SEO, Reddit, founders, funnel — evidence-cited. CLI, MCP server and a local web app that uses your Claude Code or Codex plan.
 source_repo: dansugc/reverse-engineer-marketing
 source_url: https://github.com/dansugc/reverse-engineer-marketing
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1727

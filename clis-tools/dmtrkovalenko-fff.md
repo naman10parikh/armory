@@ -3,7 +3,7 @@ name: dmtrkovalenko-fff
 type: clis-tools
 source_repo: dmtrKovalenko/fff
 source_url: https://github.com/dmtrKovalenko/fff
-license: unknown
+license: MIT
 ---
 # dmtrkovalenko-fff
 

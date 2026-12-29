@@ -5,7 +5,7 @@ description: >
   Hide-My-Windows Laser Tripwire
 source_repo: dekuNukem/daytripper
 source_url: https://github.com/dekuNukem/daytripper
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4036

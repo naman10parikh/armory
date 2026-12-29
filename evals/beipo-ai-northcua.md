@@ -3,7 +3,7 @@ name: beipo-ai-northcua
 type: evals
 source_repo: beipo-ai/NorthCUA
 source_url: https://github.com/beipo-ai/NorthCUA
-license: unknown
+license: Apache-2.0
 ---
 # beipo-ai-northcua
 

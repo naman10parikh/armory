@@ -3,7 +3,7 @@ name: krlabsorg-lettucedetect
 type: clis-tools
 source_repo: KRLabsOrg/LettuceDetect
 source_url: https://github.com/KRLabsOrg/LettuceDetect
-license: unknown
+license: MIT
 ---
 # krlabsorg-lettucedetect
 

@@ -3,7 +3,7 @@ name: evolvinglmms-lab-llava-onevision-2-5
 type: clis-tools
 source_repo: EvolvingLMMs-Lab/LLaVA-OneVision-2.5
 source_url: https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5
-license: unknown
+license: MIT
 ---
 # evolvinglmms-lab-llava-onevision-2-5
 

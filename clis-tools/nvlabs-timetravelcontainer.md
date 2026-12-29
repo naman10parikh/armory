@@ -3,7 +3,7 @@ name: nvlabs-timetravelcontainer
 type: clis-tools
 source_repo: NVlabs/TimeTravelContainer
 source_url: https://github.com/NVlabs/TimeTravelContainer
-license: unknown
+license: Apache-2.0
 ---
 # nvlabs-timetravelcontainer
 

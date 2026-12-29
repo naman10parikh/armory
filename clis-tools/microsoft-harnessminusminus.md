@@ -3,7 +3,7 @@ name: microsoft-harnessminusminus
 type: clis-tools
 source_repo: microsoft/HarnessMinusMinus
 source_url: https://github.com/microsoft/HarnessMinusMinus
-license: unknown
+license: Apache-2.0
 ---
 # microsoft-harnessminusminus
 

@@ -3,7 +3,7 @@ name: harnessrouter-harnessrouter
 type: clis-tools
 source_repo: HarnessRouter/harnessrouter
 source_url: https://github.com/HarnessRouter/harnessrouter
-license: unknown
+license: Apache-2.0
 ---
 # harnessrouter-harnessrouter
 

@@ -3,7 +3,7 @@ name: simple-agent-lab-rsihub
 type: clis-tools
 source_repo: simple-agent-lab/RSIHub
 source_url: https://github.com/simple-agent-lab/RSIHub
-license: unknown
+license: Apache-2.0
 ---
 # simple-agent-lab-rsihub
 

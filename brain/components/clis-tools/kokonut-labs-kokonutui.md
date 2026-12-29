@@ -5,7 +5,7 @@ description: >
   200+ UI and AI components for building apps with Claude, ChatGPT or any AI Agents
 source_repo: kokonut-labs/kokonutui
 source_url: https://github.com/kokonut-labs/kokonutui
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2545

@@ -3,7 +3,7 @@ name: scalable-worlds-rsi-audit
 type: clis-tools
 source_repo: Scalable-Worlds/rsi-audit
 source_url: https://github.com/Scalable-Worlds/rsi-audit
-license: unknown
+license: custom, see the repository
 ---
 # scalable-worlds-rsi-audit
 

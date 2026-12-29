@@ -5,7 +5,7 @@ description: >
   An Open-Source Asynchronous Coding Agent
 source_repo: langchain-ai/open-swe
 source_url: https://github.com/langchain-ai/open-swe
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11356

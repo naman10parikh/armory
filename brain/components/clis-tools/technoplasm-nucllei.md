@@ -5,7 +5,7 @@ description: >
   Nucllei is a foundation platform for AI agent harnesses.
 source_repo: technoplasm/nucllei
 source_url: https://github.com/technoplasm/nucllei
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

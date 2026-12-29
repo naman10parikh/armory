@@ -3,7 +3,7 @@ name: microsoft-fides
 type: clis-tools
 source_repo: microsoft/fides
 source_url: https://github.com/microsoft/fides
-license: unknown
+license: MIT
 ---
 # microsoft-fides
 

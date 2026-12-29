@@ -5,7 +5,7 @@ description: >
   Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 source_repo: fastrepl/anarlog
 source_url: https://github.com/fastrepl/anarlog
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15043

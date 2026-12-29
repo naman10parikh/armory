@@ -3,7 +3,7 @@ name: agno-agi-agentos-railway
 type: clis-tools
 source_repo: agno-agi/agentos-railway
 source_url: https://github.com/agno-agi/agentos-railway
-license: unknown
+license: Apache-2.0
 ---
 # agno-agi-agentos-railway
 

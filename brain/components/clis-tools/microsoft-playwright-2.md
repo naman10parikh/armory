@@ -6,7 +6,7 @@ description: >
   Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API.
 source_repo: microsoft/playwright
 source_url: https://github.com/microsoft/playwright
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 103710

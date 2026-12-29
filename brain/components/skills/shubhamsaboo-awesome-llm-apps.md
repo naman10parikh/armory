@@ -5,7 +5,7 @@ description: >
   100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
 source_repo: Shubhamsaboo/awesome-llm-apps
 source_url: https://github.com/Shubhamsaboo/awesome-llm-apps
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 149309

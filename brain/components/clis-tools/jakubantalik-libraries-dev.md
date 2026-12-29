@@ -5,7 +5,7 @@ description: >
   Libraries and models for next-gen UI
 source_repo: jakubantalik/libraries.dev
 source_url: https://github.com/jakubantalik/libraries.dev
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5669

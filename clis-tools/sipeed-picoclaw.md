@@ -3,7 +3,7 @@ name: sipeed-picoclaw
 type: clis-tools
 source_repo: sipeed/picoclaw
 source_url: https://github.com/sipeed/picoclaw
-license: unknown
+license: MIT
 ---
 # sipeed-picoclaw
 

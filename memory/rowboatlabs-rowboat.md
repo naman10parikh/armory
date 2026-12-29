@@ -3,7 +3,7 @@ name: rowboatlabs-rowboat
 type: memory
 source_repo: rowboatlabs/rowboat
 source_url: https://github.com/rowboatlabs/rowboat
-license: unknown
+license: Apache-2.0
 ---
 # rowboatlabs-rowboat
 

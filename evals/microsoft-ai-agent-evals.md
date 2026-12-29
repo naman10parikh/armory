@@ -3,7 +3,7 @@ name: microsoft-ai-agent-evals
 type: evals
 source_repo: microsoft/ai-agent-evals
 source_url: https://github.com/microsoft/ai-agent-evals
-license: unknown
+license: MIT
 ---
 # microsoft-ai-agent-evals
 

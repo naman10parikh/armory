@@ -3,7 +3,7 @@ name: pufferai-pufferlib
 type: clis-tools
 source_repo: PufferAI/PufferLib
 source_url: https://github.com/PufferAI/PufferLib
-license: unknown
+license: MIT
 ---
 # pufferai-pufferlib
 

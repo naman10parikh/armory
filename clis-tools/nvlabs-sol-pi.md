@@ -3,7 +3,7 @@ name: nvlabs-sol-pi
 type: clis-tools
 source_repo: NVlabs/SoL-Pi
 source_url: https://github.com/NVlabs/SoL-Pi
-license: unknown
+license: MIT
 ---
 # nvlabs-sol-pi
 

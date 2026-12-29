@@ -3,7 +3,7 @@ name: activeloopai-hivemind
 type: clis-tools
 source_repo: activeloopai/hivemind
 source_url: https://github.com/activeloopai/hivemind
-license: unknown
+license: Apache-2.0
 ---
 # activeloopai-hivemind
 

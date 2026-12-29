@@ -5,7 +5,7 @@ description: >
   The property-based testing library for Python
 source_repo: HypothesisWorks/hypothesis
 source_url: https://github.com/HypothesisWorks/hypothesis
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9478

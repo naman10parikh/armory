@@ -3,7 +3,7 @@ name: justvugg-colibri
 type: clis-tools
 source_repo: JustVugg/colibri
 source_url: https://github.com/JustVugg/colibri
-license: unknown
+license: Apache-2.0
 ---
 # justvugg-colibri
 

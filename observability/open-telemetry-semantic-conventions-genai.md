@@ -3,7 +3,7 @@ name: open-telemetry-semantic-conventions-genai
 type: observability
 source_repo: open-telemetry/semantic-conventions-genai
 source_url: https://github.com/open-telemetry/semantic-conventions-genai
-license: unknown
+license: Apache-2.0
 ---
 # open-telemetry-semantic-conventions-genai
 

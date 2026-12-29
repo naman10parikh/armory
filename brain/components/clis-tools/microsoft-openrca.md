@@ -5,7 +5,7 @@ description: >
   [ICLR'25] OpenRCA: Can Large Language Models Locate the Root Cause of Software Failures?
 source_repo: microsoft/OpenRCA
 source_url: https://github.com/microsoft/OpenRCA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 470

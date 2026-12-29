@@ -5,7 +5,7 @@ description: >
   MiniCheck: Efficient Fact-Checking of LLMs on Grounding Documents [EMNLP 2024]
 source_repo: Liyan06/MiniCheck
 source_url: https://github.com/Liyan06/MiniCheck
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 238

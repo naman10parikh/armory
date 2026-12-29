@@ -5,7 +5,7 @@ description: >
   AI-first knowledge base and startup OS
 source_repo: cabinetai/cabinet
 source_url: https://github.com/cabinetai/cabinet
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2905

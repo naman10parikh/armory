@@ -3,7 +3,7 @@ name: humanlayer-humanlayer
 type: clis-tools
 source_repo: humanlayer/humanlayer
 source_url: https://github.com/humanlayer/humanlayer
-license: unknown
+license: Apache-2.0
 ---
 # humanlayer-humanlayer
 

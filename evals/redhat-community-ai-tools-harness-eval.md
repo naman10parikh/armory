@@ -3,7 +3,7 @@ name: redhat-community-ai-tools-harness-eval
 type: evals
 source_repo: redhat-community-ai-tools/harness-eval
 source_url: https://github.com/redhat-community-ai-tools/harness-eval
-license: unknown
+license: Apache-2.0
 ---
 # redhat-community-ai-tools-harness-eval
 

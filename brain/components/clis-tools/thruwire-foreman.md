@@ -5,7 +5,7 @@ description: >
   An agent supervisor and software factory foreman powered by TypeSafe’s Jev model
 source_repo: thruwire/foreman
 source_url: https://github.com/thruwire/foreman
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 867

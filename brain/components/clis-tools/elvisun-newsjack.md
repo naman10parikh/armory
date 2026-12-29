@@ -5,7 +5,7 @@ description: >
   The open-source skills that turn your agent into a full PR team.
 source_repo: elvisun/newsjack
 source_url: https://github.com/elvisun/newsjack
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1767

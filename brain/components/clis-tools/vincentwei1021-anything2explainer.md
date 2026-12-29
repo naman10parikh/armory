@@ -5,7 +5,7 @@ description: >
   Topic in, narrated explainer video out. A Claude Code / Codex skill that turns any topic into a black-canvas motion-graphics explainer video with TTS voiceover, subtitles and a chapter progress bar. Chinese or English; every frame drawn in code with Remotion.
 source_repo: Vincentwei1021/anything2explainer
 source_url: https://github.com/Vincentwei1021/anything2explainer
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4344

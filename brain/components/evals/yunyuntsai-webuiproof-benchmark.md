@@ -2,7 +2,7 @@
 name: yunyuntsai-webuiproof-benchmark
 type: evals
 description: >
-  WebUIProof: cited by 1 practitioner note in the Sentinel brain.
+  WebUIProof Benchmark provides: - 149 diverse web UI tasks spanning data management, dashboards, forms, and interactive applications - Structured test cases covering functionality, data display, and design validation -...
 source_repo: yunyuntsai/webuiproof-benchmark
 source_url: https://github.com/yunyuntsai/webuiproof-benchmark
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-01T18:56:10Z"
 ---
 ## What it is
-WebUIProof: cited by 1 practitioner note in the Sentinel brain.
+WebUIProof Benchmark provides: - 149 diverse web UI tasks spanning data management, dashboards, forms, and interactive applications - Structured test cases covering functionality, data display, and design validation -...
 
 ## When to use it
 See the source: https://github.com/yunyuntsai/webuiproof-benchmark

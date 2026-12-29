@@ -3,7 +3,7 @@ name: philolabs-agentic-vbench
 type: evals
 source_repo: PhiloLabs/agentic-vbench
 source_url: https://github.com/PhiloLabs/agentic-vbench
-license: unknown
+license: Apache-2.0
 ---
 # philolabs-agentic-vbench
 

@@ -3,7 +3,7 @@ name: hkuds-clawteam
 type: clis-tools
 source_repo: HKUDS/ClawTeam
 source_url: https://github.com/HKUDS/ClawTeam
-license: unknown
+license: MIT
 ---
 # hkuds-clawteam
 

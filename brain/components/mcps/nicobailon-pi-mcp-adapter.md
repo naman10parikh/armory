@@ -5,7 +5,7 @@ description: >
   Token-efficient MCP adapter for Pi coding agent
 source_repo: nicobailon/pi-mcp-adapter
 source_url: https://github.com/nicobailon/pi-mcp-adapter
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1688

@@ -3,7 +3,7 @@ name: renorai-gemma4-memory-study
 type: memory
 source_repo: renorai/gemma4-memory-study
 source_url: https://github.com/renorai/gemma4-memory-study
-license: unknown
+license: Apache-2.0
 ---
 # renorai-gemma4-memory-study
 

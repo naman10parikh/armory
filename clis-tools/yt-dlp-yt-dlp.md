@@ -3,7 +3,7 @@ name: yt-dlp-yt-dlp
 type: clis-tools
 source_repo: yt-dlp/yt-dlp
 source_url: https://github.com/yt-dlp/yt-dlp
-license: unknown
+license: Unlicense
 ---
 # yt-dlp-yt-dlp
 

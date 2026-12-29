@@ -3,7 +3,7 @@ name: ama-bench-ama-bench
 type: evals
 source_repo: AMA-Bench/AMA-Bench
 source_url: https://github.com/AMA-Bench/AMA-Bench
-license: unknown
+license: MIT
 ---
 # ama-bench-ama-bench
 

@@ -5,7 +5,7 @@ description: >
   SafeHook v2 and aeif_tracer: cited by 1 practitioner note in the Sentinel brain.
 source_repo: CastWell-4439/aeif-safehook
 source_url: https://github.com/CastWell-4439/aeif-safehook
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

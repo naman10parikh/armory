@@ -3,7 +3,7 @@ name: millionco-react-doctor
 type: clis-tools
 source_repo: millionco/react-doctor
 source_url: https://github.com/millionco/react-doctor
-license: unknown
+license: custom, see the repository
 ---
 # millionco-react-doctor
 

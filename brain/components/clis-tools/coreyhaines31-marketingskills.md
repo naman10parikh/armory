@@ -5,7 +5,7 @@ description: >
   Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 source_repo: coreyhaines31/marketingskills
 source_url: https://github.com/coreyhaines31/marketingskills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 68450

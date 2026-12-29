@@ -3,7 +3,7 @@ name: personizeai-governed-memory
 type: evals
 source_repo: personizeai/governed-memory
 source_url: https://github.com/personizeai/governed-memory
-license: unknown
+license: MIT
 ---
 # personizeai-governed-memory
 

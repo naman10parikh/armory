@@ -3,7 +3,7 @@ name: stephenlthorn-auto-identity-remove
 type: clis-tools
 source_repo: stephenlthorn/auto-identity-remove
 source_url: https://github.com/stephenlthorn/auto-identity-remove
-license: unknown
+license: MIT
 ---
 # stephenlthorn-auto-identity-remove
 

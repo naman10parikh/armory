@@ -5,7 +5,7 @@ description: >
   Crabbox: warm a box, sync the diff, run the suite.
 source_repo: openclaw/crabbox
 source_url: https://github.com/openclaw/crabbox
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1597

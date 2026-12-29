@@ -5,7 +5,7 @@ description: >
   Selective Memory offers AI data portability on your terms, not AI companies. You can edit your downloaded AI chatbot conversations before you upload them to a new service, picking and choosing which conversations you want to include, and redacting potentially sensitive data.
 source_repo: CenDemTech/selective-memory
 source_url: https://github.com/CenDemTech/selective-memory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

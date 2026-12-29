@@ -5,7 +5,7 @@ description: >
   Skills and principles for rigorous AI-assisted engineering
 source_repo: backnotprop/pstack
 source_url: https://github.com/backnotprop/pstack
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9113

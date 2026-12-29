@@ -3,7 +3,7 @@ name: eracoding-topologyxdiversity
 type: clis-tools
 source_repo: eracoding/topologyxdiversity
 source_url: https://github.com/eracoding/topologyxdiversity
-license: unknown
+license: MIT
 ---
 # eracoding-topologyxdiversity
 

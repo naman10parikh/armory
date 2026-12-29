@@ -5,7 +5,7 @@ description: >
   Neon: Serverless Postgres. We separated storage and compute to offer autoscaling, code-like database branching, and scale to zero.
 source_repo: neondatabase/neon
 source_url: https://github.com/neondatabase/neon
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 23578

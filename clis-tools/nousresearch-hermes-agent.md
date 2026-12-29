@@ -3,7 +3,7 @@ name: nousresearch-hermes-agent
 type: clis-tools
 source_repo: NousResearch/hermes-agent
 source_url: https://github.com/NousResearch/hermes-agent
-license: unknown
+license: custom, see the repository
 ---
 # nousresearch-hermes-agent
 

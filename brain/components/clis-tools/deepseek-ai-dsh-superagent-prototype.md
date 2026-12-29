@@ -5,7 +5,7 @@ description: >
   Towards a More Autonomous Agent System
 source_repo: deepseek-ai/dsh-superagent-prototype
 source_url: https://github.com/deepseek-ai/dsh-superagent-prototype
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25842

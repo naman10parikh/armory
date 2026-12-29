@@ -3,7 +3,7 @@ name: vercel-ai
 type: clis-tools
 source_repo: vercel/ai
 source_url: https://github.com/vercel/ai
-license: unknown
+license: custom, see the repository
 ---
 # vercel-ai
 

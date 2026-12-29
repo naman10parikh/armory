@@ -5,7 +5,7 @@ description: >
   AI-powered Instagram carousel builder. Chat with Claude to design slides; export as PNGs at exact Instagram dimensions. Type /start in Claude Code to bootstrap.
 source_repo: Hainrixz/open-carrusel
 source_url: https://github.com/Hainrixz/open-carrusel
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 550

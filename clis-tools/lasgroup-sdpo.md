@@ -3,7 +3,7 @@ name: lasgroup-sdpo
 type: clis-tools
 source_repo: lasgroup/SDPO
 source_url: https://github.com/lasgroup/SDPO
-license: unknown
+license: Apache-2.0
 ---
 # lasgroup-sdpo
 

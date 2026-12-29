@@ -5,7 +5,7 @@ description: >
   Computer use CLI for AI agents
 source_repo: vercel-labs/agent-desktop
 source_url: https://github.com/vercel-labs/agent-desktop
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29656

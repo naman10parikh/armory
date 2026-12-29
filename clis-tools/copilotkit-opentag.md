@@ -3,7 +3,7 @@ name: copilotkit-opentag
 type: clis-tools
 source_repo: CopilotKit/OpenTag
 source_url: https://github.com/CopilotKit/OpenTag
-license: unknown
+license: MIT
 ---
 # copilotkit-opentag
 

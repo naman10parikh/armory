@@ -7,7 +7,7 @@ license: unknown
 ---
 # yunyuntsai-webuiproof-benchmark
 
-WebUIProof: cited by 1 practitioner note in the Sentinel brain.
+WebUIProof Benchmark provides: - 149 diverse web UI tasks spanning data management, dashboards, forms, and interactive applications - Structured test cases covering functionality, data display, and design validation -...
 
 **Source:** https://github.com/yunyuntsai/webuiproof-benchmark
 

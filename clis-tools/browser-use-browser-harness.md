@@ -3,7 +3,7 @@ name: browser-use-browser-harness
 type: clis-tools
 source_repo: browser-use/browser-harness
 source_url: https://github.com/browser-use/browser-harness
-license: unknown
+license: MIT
 ---
 # browser-use-browser-harness
 

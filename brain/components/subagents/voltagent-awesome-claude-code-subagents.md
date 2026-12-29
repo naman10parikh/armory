@@ -5,7 +5,7 @@ description: >
   A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases
 source_repo: VoltAgent/awesome-claude-code-subagents
 source_url: https://github.com/VoltAgent/awesome-claude-code-subagents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 27524

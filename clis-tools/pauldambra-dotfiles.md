@@ -7,7 +7,7 @@ license: unknown
 ---
 # pauldambra-dotfiles
 
-qa-swarm: cited by 1 practitioner note in the Sentinel brain.
+Your dotfiles are how you personalize your system. These are mine.
 
 **Source:** https://github.com/pauldambra/dotfiles/blob/main/ai/skills/qa-swarm/SKILL.md
 

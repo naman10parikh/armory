@@ -2,10 +2,10 @@
 name: self-evolving-repo
 type: clis-tools
 description: >
-  Sepo: cited by 1 practitioner note in the Sentinel brain.
+  The goal of a self-evolving repo (Sepo) is to make a workspace for structured team–agent collaboration, such that (1) it can streamline the coding work and session management, (2) the agent can grow and share the...
 source_repo: self-evolving/repo
 source_url: https://github.com/self-evolving/repo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 54
@@ -18,7 +18,7 @@ forks: 5
 pushed_at: "2026-09-23T16:55:23Z"
 ---
 ## What it is
-Sepo: cited by 1 practitioner note in the Sentinel brain.
+The goal of a self-evolving repo (Sepo) is to make a workspace for structured team–agent collaboration, such that (1) it can streamline the coding work and session management, (2) the agent can grow and share the...
 
 ## When to use it
 See the source: https://github.com/self-evolving/repo

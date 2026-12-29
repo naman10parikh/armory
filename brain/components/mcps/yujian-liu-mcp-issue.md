@@ -2,7 +2,7 @@
 name: yujian-liu-mcp-issue
 type: mcps
 description: >
-  MCPFix: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains annotated GitHub issues, scripts for issue collection and statistical analysis, and model responses with human judgments for RQ5.
 source_repo: yujian-liu/mcp-issue
 source_url: https://github.com/yujian-liu/mcp-issue
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-22T09:46:34Z"
 ---
 ## What it is
-MCPFix: cited by 1 practitioner note in the Sentinel brain.
+This repository contains annotated GitHub issues, scripts for issue collection and statistical analysis, and model responses with human judgments for RQ5.
 
 ## When to use it
 See the source: https://github.com/yujian-liu/mcp-issue

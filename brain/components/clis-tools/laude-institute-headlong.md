@@ -5,7 +5,7 @@ description: >
   An open source agent microharness featuring persistent agency and recursive LLMs. Of bash, by bash, for bash; it's shells all the way down.
 source_repo: laude-institute/headlong
 source_url: https://github.com/laude-institute/headlong
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1338

@@ -3,7 +3,7 @@ name: theodoreonzgit-outram-park
 type: clis-tools
 source_repo: theodoreOnzGit/outram-park
 source_url: https://github.com/theodoreOnzGit/outram-park
-license: unknown
+license: AGPL-3.0
 ---
 # theodoreonzgit-outram-park
 

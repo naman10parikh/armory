@@ -3,7 +3,7 @@ name: facebookresearch-sam-audio
 type: clis-tools
 source_repo: facebookresearch/sam-audio
 source_url: https://github.com/facebookresearch/sam-audio
-license: unknown
+license: custom, see the repository
 ---
 # facebookresearch-sam-audio
 

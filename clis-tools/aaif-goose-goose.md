@@ -3,7 +3,7 @@ name: aaif-goose-goose
 type: clis-tools
 source_repo: aaif-goose/goose
 source_url: https://github.com/aaif-goose/goose
-license: unknown
+license: Apache-2.0
 ---
 # aaif-goose-goose
 

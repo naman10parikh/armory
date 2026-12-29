@@ -3,7 +3,7 @@ name: agenticnotetaking-arscontexta
 type: clis-tools
 source_repo: agenticnotetaking/arscontexta
 source_url: https://github.com/agenticnotetaking/arscontexta
-license: unknown
+license: MIT
 ---
 # agenticnotetaking-arscontexta
 

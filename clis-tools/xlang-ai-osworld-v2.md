@@ -3,7 +3,7 @@ name: xlang-ai-osworld-v2
 type: clis-tools
 source_repo: xlang-ai/OSWorld-V2
 source_url: https://github.com/xlang-ai/OSWorld-V2
-license: unknown
+license: Apache-2.0
 ---
 # xlang-ai-osworld-v2
 

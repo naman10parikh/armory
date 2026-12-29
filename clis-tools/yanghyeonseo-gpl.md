@@ -3,7 +3,7 @@ name: yanghyeonseo-gpl
 type: clis-tools
 source_repo: yanghyeonseo/GPL
 source_url: https://github.com/yanghyeonseo/GPL
-license: unknown
+license: MIT
 ---
 # yanghyeonseo-gpl
 

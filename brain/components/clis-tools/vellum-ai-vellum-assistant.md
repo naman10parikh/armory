@@ -5,7 +5,7 @@ description: >
   An AI Assistant that’s easy to setup, does your work 24/7, knows your preferences and gets better over time.
 source_repo: vellum-ai/vellum-assistant
 source_url: https://github.com/vellum-ai/vellum-assistant
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1549

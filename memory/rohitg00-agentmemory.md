@@ -3,7 +3,7 @@ name: rohitg00-agentmemory
 type: memory
 source_repo: rohitg00/agentmemory
 source_url: https://github.com/rohitg00/agentmemory
-license: unknown
+license: Apache-2.0
 ---
 # rohitg00-agentmemory
 

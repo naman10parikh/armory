@@ -3,7 +3,7 @@ name: dair-ai-dair-academy-plugins
 type: clis-tools
 source_repo: dair-ai/dair-academy-plugins
 source_url: https://github.com/dair-ai/dair-academy-plugins
-license: unknown
+license: MIT
 ---
 # dair-ai-dair-academy-plugins
 

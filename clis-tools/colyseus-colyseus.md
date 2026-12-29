@@ -3,7 +3,7 @@ name: colyseus-colyseus
 type: clis-tools
 source_repo: colyseus/colyseus
 source_url: https://github.com/colyseus/colyseus
-license: unknown
+license: MIT
 ---
 # colyseus-colyseus
 

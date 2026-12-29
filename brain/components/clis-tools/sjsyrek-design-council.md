@@ -5,7 +5,7 @@ description: >
   Claude Code plugin: convene 11 role-specialized peer agents to debate a technical decision in real time, with the invoking Claude acting as CEO.
 source_repo: sjsyrek/design-council
 source_url: https://github.com/sjsyrek/design-council
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 187

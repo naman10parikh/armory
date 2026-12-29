@@ -3,7 +3,7 @@ name: openclaw-imsg
 type: clis-tools
 source_repo: openclaw/imsg
 source_url: https://github.com/openclaw/imsg
-license: unknown
+license: MIT
 ---
 # openclaw-imsg
 

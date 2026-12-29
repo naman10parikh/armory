@@ -5,7 +5,7 @@ description: >
   Microsoft Azure Traces
 source_repo: Azure/AzurePublicDataset
 source_url: https://github.com/Azure/AzurePublicDataset
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1250

@@ -3,7 +3,7 @@ name: 0xnyk-lacp
 type: memory
 source_repo: 0xNyk/lacp
 source_url: https://github.com/0xNyk/lacp
-license: unknown
+license: MIT
 ---
 # 0xnyk-lacp
 

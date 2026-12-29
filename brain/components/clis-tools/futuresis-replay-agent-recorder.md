@@ -2,10 +2,10 @@
 name: futuresis-replay-agent-recorder
 type: clis-tools
 description: >
-  AgentRewind: cited by 1 practitioner note in the Sentinel brain.
+  Replay Agent Recorder turns an agent run into a structured trace you can inspect, replay, fork, compare, and share.
 source_repo: Futuresis/replay-agent-recorder
 source_url: https://github.com/Futuresis/replay-agent-recorder
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-08-13T05:26:42Z"
 ---
 ## What it is
-AgentRewind: cited by 1 practitioner note in the Sentinel brain.
+Replay Agent Recorder turns an agent run into a structured trace you can inspect, replay, fork, compare, and share.
 
 ## When to use it
 See the source: https://github.com/Futuresis/replay-agent-recorder

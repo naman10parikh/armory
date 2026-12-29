@@ -5,7 +5,7 @@ description: >
   A Python library for vine copula models
 source_repo: vinecopulib/pyvinecopulib
 source_url: https://github.com/vinecopulib/pyvinecopulib
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 134

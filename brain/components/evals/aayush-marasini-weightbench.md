@@ -5,7 +5,7 @@ description: >
   A benchmark evaluating how well Large Language Models can act as Weight-Space Programmers.
 source_repo: Aayush-Marasini/WeightBench
 source_url: https://github.com/Aayush-Marasini/WeightBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11

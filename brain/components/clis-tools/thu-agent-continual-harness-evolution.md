@@ -2,10 +2,10 @@
 name: thu-agent-continual-harness-evolution
 type: clis-tools
 description: >
-  continual-harness-evolution: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the code, data splits, and experiment configurations for our empirical study of continual harness self-evolution: successively evolving a coding agent's harness across different...
 source_repo: THU-Agent/continual-harness-evolution
 source_url: https://github.com/THU-Agent/continual-harness-evolution
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-11-02T11:44:04Z"
 ---
 ## What it is
-continual-harness-evolution: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the code, data splits, and experiment configurations for our empirical study of continual harness self-evolution: successively evolving a coding agent's harness across different...
 
 ## When to use it
 See the source: https://github.com/THU-Agent/continual-harness-evolution

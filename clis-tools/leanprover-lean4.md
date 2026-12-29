@@ -3,7 +3,7 @@ name: leanprover-lean4
 type: clis-tools
 source_repo: leanprover/lean4
 source_url: https://github.com/leanprover/lean4
-license: unknown
+license: Apache-2.0
 ---
 # leanprover-lean4
 

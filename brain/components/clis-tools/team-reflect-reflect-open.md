@@ -5,7 +5,7 @@ description: >
   Open-source Reflect rewrite: A local-first AI agent-friendly Markdown note-taking app
 source_repo: team-reflect/reflect-open
 source_url: https://github.com/team-reflect/reflect-open
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1662

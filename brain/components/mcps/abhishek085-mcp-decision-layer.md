@@ -5,7 +5,7 @@ description: >
   Beyond Plain MCP: Do Decision Models and Code Mode Make Tool Use Cheaper and Faster?
 source_repo: abhishek085/mcp-decision-layer
 source_url: https://github.com/abhishek085/mcp-decision-layer
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -5,7 +5,7 @@ description: >
   Repository for getting started with the OfficeQA Benchmark.
 source_repo: databricks/officeqa
 source_url: https://github.com/databricks/officeqa
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 208

@@ -5,7 +5,7 @@ description: >
   A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
 source_repo: CopilotKit/openmuse
 source_url: https://github.com/CopilotKit/openmuse
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6732

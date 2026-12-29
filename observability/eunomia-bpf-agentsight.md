@@ -3,7 +3,7 @@ name: eunomia-bpf-agentsight
 type: observability
 source_repo: eunomia-bpf/agentsight
 source_url: https://github.com/eunomia-bpf/agentsight
-license: unknown
+license: MIT
 ---
 # eunomia-bpf-agentsight
 

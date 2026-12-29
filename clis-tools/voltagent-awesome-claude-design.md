@@ -3,7 +3,7 @@ name: voltagent-awesome-claude-design
 type: clis-tools
 source_repo: VoltAgent/awesome-claude-design
 source_url: https://github.com/VoltAgent/awesome-claude-design
-license: unknown
+license: MIT
 ---
 # voltagent-awesome-claude-design
 

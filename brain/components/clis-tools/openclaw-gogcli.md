@@ -5,7 +5,7 @@ description: >
   Google Workspace in your terminal.
 source_repo: openclaw/gogcli
 source_url: https://github.com/openclaw/gogcli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8677

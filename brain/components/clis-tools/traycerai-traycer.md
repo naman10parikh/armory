@@ -5,7 +5,7 @@ description: >
   Traycer: Nerve Center for Agentic Coding
 source_repo: traycerai/traycer
 source_url: https://github.com/traycerai/traycer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1927

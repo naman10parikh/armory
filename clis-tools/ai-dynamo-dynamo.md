@@ -3,7 +3,7 @@ name: ai-dynamo-dynamo
 type: clis-tools
 source_repo: ai-dynamo/dynamo
 source_url: https://github.com/ai-dynamo/dynamo
-license: unknown
+license: custom, see the repository
 ---
 # ai-dynamo-dynamo
 

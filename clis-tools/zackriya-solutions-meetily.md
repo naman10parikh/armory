@@ -3,7 +3,7 @@ name: zackriya-solutions-meetily
 type: clis-tools
 source_repo: Zackriya-Solutions/meetily
 source_url: https://github.com/Zackriya-Solutions/meetily
-license: unknown
+license: MIT
 ---
 # zackriya-solutions-meetily
 

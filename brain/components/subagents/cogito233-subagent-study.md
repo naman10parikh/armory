@@ -5,7 +5,7 @@ description: >
   Code, prompts, configs, and analysis scripts for 'When Are Parallel Subagents Effective for Coding? An Empirical Study on Repository Construction' (arXiv:2611.33893)
 source_repo: cogito233/subagent-study
 source_url: https://github.com/cogito233/subagent-study
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

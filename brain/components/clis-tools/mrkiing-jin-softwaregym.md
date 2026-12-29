@@ -2,7 +2,7 @@
 name: mrkiing-jin-softwaregym
 type: clis-tools
 description: >
-  SoftwareGym: cited by 1 practitioner note in the Sentinel brain.
+  SoftwareGym is an environment synthesis pipeline for computer-use agents (CUAs).
 source_repo: MrKiing-Jin/SoftwareGym
 source_url: https://github.com/MrKiing-Jin/SoftwareGym
 license: unknown
@@ -18,7 +18,7 @@ forks: 2
 pushed_at: "2026-12-21T12:17:22Z"
 ---
 ## What it is
-SoftwareGym: cited by 1 practitioner note in the Sentinel brain.
+SoftwareGym is an environment synthesis pipeline for computer-use agents (CUAs).
 
 ## When to use it
 See the source: https://github.com/MrKiing-Jin/SoftwareGym

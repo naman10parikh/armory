@@ -3,7 +3,7 @@ name: vossashtonai-gta6-clipper
 type: clis-tools
 source_repo: vossashtonai/gta6-clipper
 source_url: https://github.com/vossashtonai/gta6-clipper
-license: unknown
+license: MIT
 ---
 # vossashtonai-gta6-clipper
 

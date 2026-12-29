@@ -5,7 +5,7 @@ description: >
   AgentReach (reach): Point your coding agent at any box you can SSH into. The server never gets your agent.
 source_repo: bojieli/agentreach
 source_url: https://github.com/bojieli/agentreach
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 257

@@ -3,7 +3,7 @@ name: jakeschincariol-arena-skill
 type: clis-tools
 source_repo: Jakeschincariol/arena-skill
 source_url: https://github.com/Jakeschincariol/arena-skill
-license: unknown
+license: MIT
 ---
 # jakeschincariol-arena-skill
 

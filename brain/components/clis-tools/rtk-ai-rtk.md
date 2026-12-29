@@ -5,7 +5,7 @@ description: >
   CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies
 source_repo: rtk-ai/rtk
 source_url: https://github.com/rtk-ai/rtk
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 91154

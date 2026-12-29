@@ -5,7 +5,7 @@ description: >
   Self-hostable computers for AI agents. Run the platform yourself or use managed hosting.
 source_repo: ashneil12/hivra
 source_url: https://github.com/ashneil12/hivra
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

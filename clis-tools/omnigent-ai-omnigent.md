@@ -3,7 +3,7 @@ name: omnigent-ai-omnigent
 type: clis-tools
 source_repo: omnigent-ai/omnigent
 source_url: https://github.com/omnigent-ai/omnigent
-license: unknown
+license: Apache-2.0
 ---
 # omnigent-ai-omnigent
 

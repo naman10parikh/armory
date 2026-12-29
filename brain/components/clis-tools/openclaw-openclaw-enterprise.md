@@ -5,7 +5,7 @@ description: >
   The Enterprise-grade Control Plane for modern agentic workloads
 source_repo: openclaw/openclaw-enterprise
 source_url: https://github.com/openclaw/openclaw-enterprise
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 526

@@ -3,7 +3,7 @@ name: 51bodila-awesome-chatgpt-trading
 type: clis-tools
 source_repo: 51bodila/awesome-chatgpt-trading
 source_url: https://github.com/51bodila/awesome-chatgpt-trading
-license: unknown
+license: custom, see the repository
 ---
 # 51bodila-awesome-chatgpt-trading
 

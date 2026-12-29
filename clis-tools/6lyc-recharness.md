@@ -3,7 +3,7 @@ name: 6lyc-recharness
 type: clis-tools
 source_repo: 6lyc/RecHarness
 source_url: https://github.com/6lyc/RecHarness
-license: unknown
+license: MIT
 ---
 # 6lyc-recharness
 

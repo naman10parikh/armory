@@ -3,7 +3,7 @@ name: pschanely-crosshair
 type: clis-tools
 source_repo: pschanely/CrossHair
 source_url: https://github.com/pschanely/CrossHair
-license: unknown
+license: custom, see the repository
 ---
 # pschanely-crosshair
 

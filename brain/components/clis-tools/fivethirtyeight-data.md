@@ -5,7 +5,7 @@ description: >
   Data and code behind the articles and graphics at FiveThirtyEight
 source_repo: fivethirtyeight/data
 source_url: https://github.com/fivethirtyeight/data/tree/master/riddler-castles
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17524

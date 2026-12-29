@@ -3,7 +3,7 @@ name: zou-group-textgrad
 type: clis-tools
 source_repo: zou-group/textgrad
 source_url: https://github.com/zou-group/textgrad
-license: unknown
+license: MIT
 ---
 # zou-group-textgrad
 

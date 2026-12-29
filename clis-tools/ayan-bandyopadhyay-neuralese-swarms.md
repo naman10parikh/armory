@@ -3,7 +3,7 @@ name: ayan-bandyopadhyay-neuralese-swarms
 type: clis-tools
 source_repo: Ayan-Bandyopadhyay/neuralese-swarms
 source_url: https://github.com/Ayan-Bandyopadhyay/neuralese-swarms
-license: unknown
+license: MIT
 ---
 # ayan-bandyopadhyay-neuralese-swarms
 

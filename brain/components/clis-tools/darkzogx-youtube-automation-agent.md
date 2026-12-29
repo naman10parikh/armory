@@ -5,7 +5,7 @@ description: >
   Self-hosted YouTube automation and AI video generator. Turn a topic, article or GitHub repo into narrated videos and Shorts with captions, thumbnails and YouTube SEO. Review scenes, schedule uploads and learn from analytics. Works with Ollama, Gemini and OpenAI. Dashboard, CLI and MCP server.
 source_repo: darkzOGx/youtube-automation-agent
 source_url: https://github.com/darkzOGx/youtube-automation-agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5875

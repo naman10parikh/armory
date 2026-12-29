@@ -3,7 +3,7 @@ name: huggingface-cadgenbench
 type: evals
 source_repo: huggingface/cadgenbench
 source_url: https://github.com/huggingface/cadgenbench
-license: unknown
+license: Apache-2.0
 ---
 # huggingface-cadgenbench
 

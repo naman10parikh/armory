@@ -5,7 +5,7 @@ description: >
   Benchmark for automated failure attributions in agentic systems (🏆 ICML 2025 Spotlight)
 source_repo: ag2ai/Agents_Failure_Attribution
 source_url: https://github.com/ag2ai/Agents_Failure_Attribution
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 398

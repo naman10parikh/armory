@@ -3,11 +3,11 @@ name: michaeltheologitis-r3con
 type: clis-tools
 source_repo: michaeltheologitis/r3con
 source_url: https://github.com/michaeltheologitis/r3con
-license: unknown
+license: MIT
 ---
 # michaeltheologitis-r3con
 
-R3Con: cited by 1 practitioner note in the Sentinel brain.
+R3Con: context representation for large-scale reasoning — the code of the paper
 
 **Source:** https://github.com/michaeltheologitis/r3con
 

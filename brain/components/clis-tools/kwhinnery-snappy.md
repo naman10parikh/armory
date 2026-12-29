@@ -5,7 +5,7 @@ description: >
   Example Discord bot operating a Claude managed agent
 source_repo: kwhinnery/snappy
 source_url: https://github.com/kwhinnery/snappy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

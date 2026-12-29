@@ -5,7 +5,7 @@ description: >
   GitNexus: The Zero-Server Code Intelligence Engine
 source_repo: abhigyanpatwari/GitNexus
 source_url: https://github.com/abhigyanpatwari/GitNexus
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 49329

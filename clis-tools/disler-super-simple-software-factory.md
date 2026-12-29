@@ -3,7 +3,7 @@ name: disler-super-simple-software-factory
 type: clis-tools
 source_repo: disler/super-simple-software-factory
 source_url: https://github.com/disler/super-simple-software-factory
-license: unknown
+license: MIT
 ---
 # disler-super-simple-software-factory
 

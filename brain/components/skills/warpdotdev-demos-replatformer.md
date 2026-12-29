@@ -5,7 +5,7 @@ description: >
   A Warp agent skill that re-platforms hosted-provider websites into static, deployable code. Also demonstrates an outer-loop skill-improvement loop using computer use.
 source_repo: warpdotdev-demos/replatformer
 source_url: https://github.com/warpdotdev-demos/replatformer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

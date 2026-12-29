@@ -5,7 +5,7 @@ description: >
   Orchestration layer for coding agents (Claude Code, Codex)
 source_repo: 21st-dev/1code
 source_url: https://github.com/21st-dev/1code
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5547

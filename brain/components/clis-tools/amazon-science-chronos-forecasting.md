@@ -5,7 +5,7 @@ description: >
   Chronos: Pretrained Models for Time Series Forecasting
 source_repo: amazon-science/chronos-forecasting
 source_url: https://github.com/amazon-science/chronos-forecasting
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6638

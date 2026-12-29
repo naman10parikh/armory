@@ -5,7 +5,7 @@ description: >
   A TypeScript-shaped language built for coding agents. It compiles to small, fast native binaries.
 source_repo: richiemcilroy/Tov
 source_url: https://github.com/richiemcilroy/Tov
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 793

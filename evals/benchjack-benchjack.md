@@ -3,7 +3,7 @@ name: benchjack-benchjack
 type: evals
 source_repo: benchjack/benchjack
 source_url: https://github.com/benchjack/benchjack
-license: unknown
+license: Apache-2.0
 ---
 # benchjack-benchjack
 

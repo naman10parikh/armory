@@ -3,7 +3,7 @@ name: inkbox-ai-inkbox
 type: clis-tools
 source_repo: inkbox-ai/inkbox
 source_url: https://github.com/inkbox-ai/inkbox
-license: unknown
+license: MIT
 ---
 # inkbox-ai-inkbox
 

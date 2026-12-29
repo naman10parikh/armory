@@ -5,7 +5,7 @@ description: >
   A benchmark for evaluating AI agents on realistic business workflows
 source_repo: zapier/AutomationBench
 source_url: https://github.com/zapier/AutomationBench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 485

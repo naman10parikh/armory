@@ -5,7 +5,7 @@ description: >
   The long-horizon computer-use harness. Run AI agents across desktop apps and the CLI for extended periods while preserving task state and making reliable progress on complex workflows. Features fresh-context execution, durable verified state, independent auditing, recoverable progress, and native Claude Code / Codex / OpenClaw integration.
 source_repo: AMAP-ML/LongHorizon-Harness
 source_url: https://github.com/AMAP-ML/LongHorizon-Harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1944

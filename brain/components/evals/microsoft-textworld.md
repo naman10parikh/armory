@@ -5,7 +5,7 @@ description: >
   ​TextWorld is a sandbox learning environment for the training and evaluation of reinforcement learning (RL) agents on text-based games.
 source_repo: microsoft/TextWorld
 source_url: https://github.com/microsoft/TextWorld
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1480

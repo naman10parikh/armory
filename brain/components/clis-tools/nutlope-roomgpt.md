@@ -5,7 +5,7 @@ description: >
   Upload a photo of your room to generate your dream room with AI.
 source_repo: Nutlope/roomGPT
 source_url: https://github.com/Nutlope/roomGPT
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10736

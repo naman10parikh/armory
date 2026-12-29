@@ -5,7 +5,7 @@ description: >
   Runtime security monitor bridging MCP JSON-RPC 2.0 and OS kernel telemetry (Linux eBPF & Windows Sysmon) to detect hijacked autonomous coding agents.
 source_repo: jeremy1392/LotAGuard
 source_url: https://github.com/jeremy1392/LotAGuard
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

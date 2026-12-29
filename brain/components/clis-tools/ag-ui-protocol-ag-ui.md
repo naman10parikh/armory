@@ -5,7 +5,7 @@ description: >
   AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 source_repo: ag-ui-protocol/ag-ui
 source_url: https://github.com/ag-ui-protocol/ag-ui
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 24035

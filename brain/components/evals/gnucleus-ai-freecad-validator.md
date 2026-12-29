@@ -5,7 +5,7 @@ description: >
   Validation tool for parameterized FreeCAD models
 source_repo: gNucleus-AI/freecad-validator
 source_url: https://github.com/gNucleus-AI/freecad-validator
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 23

@@ -5,7 +5,7 @@ description: >
   Data processing for and with foundation models! 🍎 🍋 🌽 ➡️ ➡️🍸 🍹 🍷
 source_repo: datajuicer/data-juicer
 source_url: https://github.com/datajuicer/data-juicer
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7365

@@ -3,7 +3,7 @@ name: boringcomputers-goshen-email
 type: clis-tools
 source_repo: boringcomputers/goshen-email
 source_url: https://github.com/boringcomputers/goshen-email
-license: unknown
+license: custom, see the repository
 ---
 # boringcomputers-goshen-email
 

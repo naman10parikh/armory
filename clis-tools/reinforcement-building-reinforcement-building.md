@@ -3,7 +3,7 @@ name: reinforcement-building-reinforcement-building
 type: clis-tools
 source_repo: reinforcement-building/reinforcement-building
 source_url: https://github.com/reinforcement-building/reinforcement-building
-license: unknown
+license: MIT
 ---
 # reinforcement-building-reinforcement-building
 

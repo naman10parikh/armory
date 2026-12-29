@@ -5,7 +5,7 @@ description: >
   How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.
 source_repo: pydantic/pydantic-ai
 source_url: https://github.com/pydantic/pydantic-ai
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21977

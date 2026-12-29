@@ -3,7 +3,7 @@ name: langchain-ai-open-swe
 type: clis-tools
 source_repo: langchain-ai/open-swe
 source_url: https://github.com/langchain-ai/open-swe
-license: unknown
+license: MIT
 ---
 # langchain-ai-open-swe
 

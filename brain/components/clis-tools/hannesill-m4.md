@@ -5,7 +5,7 @@ description: >
   Give your AI agents clinical database access, research automation, and clinician-reviewed domain knowledge for MIMIC-IV, eICU, and more.
 source_repo: hannesill/m4
 source_url: https://github.com/hannesill/m4
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 54

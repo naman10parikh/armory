@@ -3,7 +3,7 @@ name: eunomiaupm-ds-agent
 type: clis-tools
 source_repo: eunomiaupm/ds-agent
 source_url: https://github.com/eunomiaupm/ds-agent
-license: unknown
+license: GPL-3.0
 ---
 # eunomiaupm-ds-agent
 

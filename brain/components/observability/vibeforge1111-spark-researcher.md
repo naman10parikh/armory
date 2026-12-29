@@ -5,7 +5,7 @@ description: >
   Lightweight autoresearch with guarded self-improvement, simple memory, and Obsidian observability.
 source_repo: vibeforge1111/spark-researcher
 source_url: https://github.com/vibeforge1111/spark-researcher
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22

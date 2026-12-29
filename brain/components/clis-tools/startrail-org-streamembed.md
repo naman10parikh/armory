@@ -5,7 +5,7 @@ description: >
   search your screen history by describing what you saw
 source_repo: StarTrail-org/StreamEmbed
 source_url: https://github.com/StarTrail-org/StreamEmbed
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

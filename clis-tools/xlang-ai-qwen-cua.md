@@ -3,7 +3,7 @@ name: xlang-ai-qwen-cua
 type: clis-tools
 source_repo: xlang-ai/Qwen-CUA
 source_url: https://github.com/xlang-ai/Qwen-CUA
-license: unknown
+license: Apache-2.0
 ---
 # xlang-ai-qwen-cua
 

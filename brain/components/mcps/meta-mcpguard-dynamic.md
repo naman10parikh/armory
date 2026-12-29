@@ -5,7 +5,7 @@ description: >
   Kernel-level eBPF sandbox for securing LLM agent tool calls made through the Model Context Protocol (MCP)
 source_repo: meta/mcpguard-dynamic
 source_url: https://github.com/meta/mcpguard-dynamic
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 78

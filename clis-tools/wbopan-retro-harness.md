@@ -3,7 +3,7 @@ name: wbopan-retro-harness
 type: clis-tools
 source_repo: wbopan/retro-harness
 source_url: https://github.com/wbopan/retro-harness
-license: unknown
+license: MIT
 ---
 # wbopan-retro-harness
 

@@ -3,7 +3,7 @@ name: infinityloop1308-pipepipe
 type: clis-tools
 source_repo: InfinityLoop1308/PipePipe
 source_url: https://github.com/InfinityLoop1308/PipePipe
-license: unknown
+license: GPL-3.0
 ---
 # infinityloop1308-pipepipe
 

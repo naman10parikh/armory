@@ -3,7 +3,7 @@ name: niko1221-strata
 type: clis-tools
 source_repo: Niko1221/Strata
 source_url: https://github.com/Niko1221/Strata
-license: unknown
+license: MIT
 ---
 # niko1221-strata
 

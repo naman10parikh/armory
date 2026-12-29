@@ -3,7 +3,7 @@ name: ghostty-org-ghostty
 type: clis-tools
 source_repo: ghostty-org/ghostty
 source_url: https://github.com/ghostty-org/ghostty
-license: unknown
+license: MIT
 ---
 # ghostty-org-ghostty
 

@@ -3,7 +3,7 @@ name: zihao-ai-skillcascade-bench
 type: evals
 source_repo: zihao-ai/SkillCascade-Bench
 source_url: https://github.com/zihao-ai/SkillCascade-Bench
-license: unknown
+license: CC-BY-4.0
 ---
 # zihao-ai-skillcascade-bench
 

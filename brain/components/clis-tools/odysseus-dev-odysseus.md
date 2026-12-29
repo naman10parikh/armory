@@ -5,7 +5,7 @@ description: >
   Self-hosted AI workspace.
 source_repo: odysseus-dev/odysseus
 source_url: https://github.com/odysseus-dev/odysseus
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 96586

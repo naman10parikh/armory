@@ -3,7 +3,7 @@ name: x402-foundation-x402
 type: clis-tools
 source_repo: x402-foundation/x402
 source_url: https://github.com/x402-foundation/x402
-license: unknown
+license: Apache-2.0
 ---
 # x402-foundation-x402
 

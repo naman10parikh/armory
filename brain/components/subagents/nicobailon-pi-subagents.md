@@ -5,7 +5,7 @@ description: >
   Pi extension for async subagent delegation with truncation, artifacts, and session sharing
 source_repo: nicobailon/pi-subagents
 source_url: https://github.com/nicobailon/pi-subagents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4414

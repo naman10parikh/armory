@@ -3,7 +3,7 @@ name: liyix-finding-the-right-fit
 type: evals
 source_repo: liyix/finding-the-right-fit
 source_url: https://github.com/liyix/finding-the-right-fit
-license: unknown
+license: Apache-2.0
 ---
 # liyix-finding-the-right-fit
 

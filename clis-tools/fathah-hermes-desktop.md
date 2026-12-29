@@ -3,7 +3,7 @@ name: fathah-hermes-desktop
 type: clis-tools
 source_repo: fathah/hermes-desktop
 source_url: https://github.com/fathah/hermes-desktop
-license: unknown
+license: MIT
 ---
 # fathah-hermes-desktop
 

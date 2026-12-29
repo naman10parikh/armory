@@ -5,7 +5,7 @@ description: >
   Local inference engine optimized for NVIDIA Blackwell
 source_repo: jesdga95/basalt
 source_url: https://github.com/jesdga95/basalt
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10520

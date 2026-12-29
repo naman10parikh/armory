@@ -3,7 +3,7 @@ name: brandongalang-goal-at-home
 type: clis-tools
 source_repo: brandongalang/goal-at-home
 source_url: https://github.com/brandongalang/goal-at-home
-license: unknown
+license: MIT
 ---
 # brandongalang-goal-at-home
 

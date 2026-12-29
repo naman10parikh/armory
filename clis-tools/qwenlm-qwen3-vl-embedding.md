@@ -3,11 +3,11 @@ name: qwenlm-qwen3-vl-embedding
 type: clis-tools
 source_repo: QwenLM/Qwen3-VL-Embedding
 source_url: https://github.com/QwenLM/Qwen3-VL-Embedding
-license: unknown
+license: Apache-2.0
 ---
 # qwenlm-qwen3-vl-embedding
 
-Qwen3-VL-Embedding: cited by 1 practitioner note in the Sentinel brain.
+The Qwen3-VL-Embedding and Qwen3-VL-Reranker model series are the latest additions to the Qwen family, built upon the recently open-sourced and powerful Qwen3-VL foundation model.
 
 **Source:** https://github.com/QwenLM/Qwen3-VL-Embedding
 

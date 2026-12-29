@@ -3,7 +3,7 @@ name: astral-sh-ruff
 type: clis-tools
 source_repo: astral-sh/ruff
 source_url: https://github.com/astral-sh/ruff
-license: unknown
+license: MIT
 ---
 # astral-sh-ruff
 

@@ -3,7 +3,7 @@ name: teng-lin-notebooklm-py
 type: clis-tools
 source_repo: teng-lin/notebooklm-py
 source_url: https://github.com/teng-lin/notebooklm-py
-license: unknown
+license: MIT
 ---
 # teng-lin-notebooklm-py
 

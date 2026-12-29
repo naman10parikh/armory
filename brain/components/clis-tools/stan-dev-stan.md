@@ -5,7 +5,7 @@ description: >
   Stan development repository. The master branch contains the current release. The develop branch contains the latest stable development. See the Developer Process Wiki for details.
 source_repo: stan-dev/stan
 source_url: https://github.com/stan-dev/stan
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2803

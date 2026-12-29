@@ -5,7 +5,7 @@ description: >
   A framework for building agentic apps
 source_repo: BuilderIO/agent-native
 source_url: https://github.com/BuilderIO/agent-native
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7897

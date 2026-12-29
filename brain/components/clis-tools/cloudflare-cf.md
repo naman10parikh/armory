@@ -5,7 +5,7 @@ description: >
   The agentic CLI for the entire Cloudflare API
 source_repo: cloudflare/cf
 source_url: https://github.com/cloudflare/cf
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1307

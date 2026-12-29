@@ -5,7 +5,7 @@ description: >
   Repo for the MCP development for MathModDB
 source_repo: MaRDI4NFDI/MathModDB-MCP
 source_url: https://github.com/MaRDI4NFDI/MathModDB-MCP
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

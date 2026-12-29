@@ -3,7 +3,7 @@ name: tinyfish-io-tinyfish-cookbook
 type: clis-tools
 source_repo: tinyfish-io/tinyfish-cookbook
 source_url: https://github.com/tinyfish-io/tinyfish-cookbook
-license: unknown
+license: MIT
 ---
 # tinyfish-io-tinyfish-cookbook
 

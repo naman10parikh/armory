@@ -5,7 +5,7 @@ description: >
   Incredibly fast JavaScript runtime, bundler, test runner, and package manager – all in one
 source_repo: oven-sh/bun
 source_url: https://github.com/oven-sh/bun
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 97610

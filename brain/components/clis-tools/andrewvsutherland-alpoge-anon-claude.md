@@ -5,7 +5,7 @@ description: >
   Lean proofs of statements published by Levent Alpöge on December 7, attributed to Alpöge, an anonymous collaborator, and Claude
 source_repo: AndrewVSutherland/alpoge-anon-claude
 source_url: https://github.com/AndrewVSutherland/alpoge-anon-claude
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 35

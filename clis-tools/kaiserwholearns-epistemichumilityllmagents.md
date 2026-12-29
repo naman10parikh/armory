@@ -3,7 +3,7 @@ name: kaiserwholearns-epistemichumilityllmagents
 type: clis-tools
 source_repo: KaiserWhoLearns/EpistemicHumilityLLMAgents
 source_url: https://github.com/KaiserWhoLearns/EpistemicHumilityLLMAgents
-license: unknown
+license: Apache-2.0
 ---
 # kaiserwholearns-epistemichumilityllmagents
 

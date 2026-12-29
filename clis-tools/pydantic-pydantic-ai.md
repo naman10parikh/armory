@@ -3,7 +3,7 @@ name: pydantic-pydantic-ai
 type: clis-tools
 source_repo: pydantic/pydantic-ai
 source_url: https://github.com/pydantic/pydantic-ai
-license: unknown
+license: MIT
 ---
 # pydantic-pydantic-ai
 

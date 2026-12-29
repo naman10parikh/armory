@@ -5,7 +5,7 @@ description: >
   :metal: TT-NN operator library, and TT-Metalium low level kernel programming model.
 source_repo: tenstorrent/tt-metal
 source_url: https://github.com/tenstorrent/tt-metal
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 193

@@ -5,7 +5,7 @@ description: >
   Official repository for LTX-Video
 source_repo: Lightricks/LTX-Video
 source_url: https://github.com/Lightricks/LTX-Video
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11838

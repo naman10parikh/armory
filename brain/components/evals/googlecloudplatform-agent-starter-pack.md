@@ -5,7 +5,7 @@ description: >
   Ship AI Agents to Google Cloud in minutes, not months. Production-ready templates with built-in CI/CD, evaluation, and observability.
 source_repo: GoogleCloudPlatform/agent-starter-pack
 source_url: https://github.com/GoogleCloudPlatform/agent-starter-pack
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6599

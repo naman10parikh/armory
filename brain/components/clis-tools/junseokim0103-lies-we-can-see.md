@@ -5,7 +5,7 @@ description: >
   This is the official repository of our paper Lies We Can See: Joint Verbal and Non-Verbal Deception by VLM Agents in Embodied Social Interactions.
 source_repo: JunseoKim0103/Lies-We-Can-See
 source_url: https://github.com/JunseoKim0103/Lies-We-Can-See
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

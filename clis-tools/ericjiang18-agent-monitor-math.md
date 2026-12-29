@@ -7,7 +7,7 @@ license: unknown
 ---
 # ericjiang18-agent-monitor-math
 
-Ansätze: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the code behind ansatze.ai, the website's bounded CGM runner, and the complete standalone CGM research framework. The two implementations have separate runtimes and configuration.
 
 **Source:** https://github.com/ericjiang18/agent_monitor_math
 

@@ -5,7 +5,7 @@ description: >
   A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
 source_repo: msitarzewski/agency-agents
 source_url: https://github.com/msitarzewski/agency-agents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 177779

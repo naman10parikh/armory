@@ -3,7 +3,7 @@ name: cygnux-labs-frontier-autolab
 type: clis-tools
 source_repo: Cygnux-Labs/Frontier-Autolab
 source_url: https://github.com/Cygnux-Labs/Frontier-Autolab
-license: unknown
+license: MIT
 ---
 # cygnux-labs-frontier-autolab
 

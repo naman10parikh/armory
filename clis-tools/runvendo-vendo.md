@@ -3,7 +3,7 @@ name: runvendo-vendo
 type: clis-tools
 source_repo: runvendo/vendo
 source_url: https://github.com/runvendo/vendo
-license: unknown
+license: Apache-2.0
 ---
 # runvendo-vendo
 

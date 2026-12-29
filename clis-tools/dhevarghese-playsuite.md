@@ -7,7 +7,7 @@ license: unknown
 ---
 # dhevarghese-playsuite
 
-PlaySuite: cited by 1 practitioner note in the Sentinel brain.
+PlaySuite puts current models into thousands of real, human-made video games and measures how far they actually get.
 
 **Source:** https://github.com/dhevarghese/PlaySuite
 

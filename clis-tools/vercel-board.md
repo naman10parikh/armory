@@ -3,7 +3,7 @@ name: vercel-board
 type: clis-tools
 source_repo: vercel/board
 source_url: https://github.com/vercel/board
-license: unknown
+license: Apache-2.0
 ---
 # vercel-board
 

@@ -3,7 +3,7 @@ name: roy3838-observer
 type: clis-tools
 source_repo: Roy3838/Observer
 source_url: https://github.com/Roy3838/Observer
-license: unknown
+license: AGPL-3.0
 ---
 # roy3838-observer
 

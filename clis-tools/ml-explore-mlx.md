@@ -3,7 +3,7 @@ name: ml-explore-mlx
 type: clis-tools
 source_repo: ml-explore/mlx
 source_url: https://github.com/ml-explore/mlx
-license: unknown
+license: MIT
 ---
 # ml-explore-mlx
 

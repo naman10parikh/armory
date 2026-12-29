@@ -3,7 +3,7 @@ name: swombat-souls-house
 type: clis-tools
 source_repo: swombat/souls-house
 source_url: https://github.com/swombat/souls-house
-license: unknown
+license: MIT
 ---
 # swombat-souls-house
 

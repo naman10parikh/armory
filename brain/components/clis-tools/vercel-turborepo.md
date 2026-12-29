@@ -5,7 +5,7 @@ description: >
   The build system for coding agents.
 source_repo: vercel/turborepo
 source_url: https://github.com/vercel/turborepo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31535

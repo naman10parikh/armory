@@ -3,7 +3,7 @@ name: helixdb-helix-db
 type: clis-tools
 source_repo: HelixDB/helix-db
 source_url: https://github.com/HelixDB/helix-db
-license: unknown
+license: Apache-2.0
 ---
 # helixdb-helix-db
 

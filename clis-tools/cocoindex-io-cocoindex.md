@@ -3,7 +3,7 @@ name: cocoindex-io-cocoindex
 type: clis-tools
 source_repo: cocoindex-io/cocoindex
 source_url: https://github.com/cocoindex-io/cocoindex
-license: unknown
+license: Apache-2.0
 ---
 # cocoindex-io-cocoindex
 

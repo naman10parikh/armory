@@ -3,7 +3,7 @@ name: jenkinsci-jenkins
 type: clis-tools
 source_repo: jenkinsci/jenkins
 source_url: https://github.com/jenkinsci/jenkins
-license: unknown
+license: MIT
 ---
 # jenkinsci-jenkins
 

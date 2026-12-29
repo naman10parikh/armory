@@ -3,7 +3,7 @@ name: cube-js-cube
 type: clis-tools
 source_repo: cube-js/cube
 source_url: https://github.com/cube-js/cube
-license: unknown
+license: custom, see the repository
 ---
 # cube-js-cube
 

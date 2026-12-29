@@ -3,7 +3,7 @@ name: hainrixz-open-carrusel
 type: clis-tools
 source_repo: Hainrixz/open-carrusel
 source_url: https://github.com/Hainrixz/open-carrusel
-license: unknown
+license: MIT
 ---
 # hainrixz-open-carrusel
 

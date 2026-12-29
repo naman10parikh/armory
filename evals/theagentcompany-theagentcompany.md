@@ -3,7 +3,7 @@ name: theagentcompany-theagentcompany
 type: evals
 source_repo: TheAgentCompany/TheAgentCompany
 source_url: https://github.com/TheAgentCompany/TheAgentCompany
-license: unknown
+license: MIT
 ---
 # theagentcompany-theagentcompany
 

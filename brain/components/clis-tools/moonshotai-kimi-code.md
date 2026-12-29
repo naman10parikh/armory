@@ -5,7 +5,7 @@ description: >
   Kimi Code CLI — The Starting Point for Next-Gen Agents
 source_repo: MoonshotAI/kimi-code
 source_url: https://github.com/MoonshotAI/kimi-code
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8505

@@ -3,7 +3,7 @@ name: alibaba-page-agent
 type: clis-tools
 source_repo: alibaba/page-agent
 source_url: https://github.com/alibaba/page-agent
-license: unknown
+license: MIT
 ---
 # alibaba-page-agent
 

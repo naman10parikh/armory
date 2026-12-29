@@ -3,7 +3,7 @@ name: vercel-labs-opensrc
 type: clis-tools
 source_repo: vercel-labs/opensrc
 source_url: https://github.com/vercel-labs/opensrc
-license: unknown
+license: Apache-2.0
 ---
 # vercel-labs-opensrc
 

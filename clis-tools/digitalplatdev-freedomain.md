@@ -3,7 +3,7 @@ name: digitalplatdev-freedomain
 type: clis-tools
 source_repo: DigitalPlatDev/FreeDomain
 source_url: https://github.com/DigitalPlatDev/FreeDomain
-license: unknown
+license: AGPL-3.0
 ---
 # digitalplatdev-freedomain
 

@@ -3,7 +3,7 @@ name: realjoenguyen-ragpj-official
 type: clis-tools
 source_repo: realjoenguyen/RAGPJ-official
 source_url: https://github.com/realjoenguyen/RAGPJ-official
-license: unknown
+license: Apache-2.0
 ---
 # realjoenguyen-ragpj-official
 

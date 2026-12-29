@@ -3,7 +3,7 @@ name: harbor-framework-harbor
 type: clis-tools
 source_repo: harbor-framework/harbor
 source_url: https://github.com/harbor-framework/harbor
-license: unknown
+license: Apache-2.0
 ---
 # harbor-framework-harbor
 

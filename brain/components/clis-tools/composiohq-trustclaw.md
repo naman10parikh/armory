@@ -5,7 +5,7 @@ description: >
   A self-hostable personal AI agent with vector memory, Composio tools, and Telegram.
 source_repo: ComposioHQ/trustclaw
 source_url: https://github.com/ComposioHQ/trustclaw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 931

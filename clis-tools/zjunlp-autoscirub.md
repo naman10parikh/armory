@@ -3,7 +3,7 @@ name: zjunlp-autoscirub
 type: clis-tools
 source_repo: zjunlp/AutoSciRub
 source_url: https://github.com/zjunlp/AutoSciRub
-license: unknown
+license: MIT
 ---
 # zjunlp-autoscirub
 

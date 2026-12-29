@@ -5,7 +5,7 @@ description: >
   🔥🔥🔥 ICLR 2025 Oral. Automating Agentic Workflow Generation.
 source_repo: FoundationAgents/AFlow
 source_url: https://github.com/FoundationAgents/AFlow
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 646

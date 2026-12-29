@@ -2,10 +2,10 @@
 name: multi-agent-systems-failure-taxonomy-adamast
 type: clis-tools
 description: >
-  AdaMAST: cited by 1 practitioner note in the Sentinel brain.
+  AdaMAST reads the logs of your agent's past runs and automatically builds a catalog of that system's failure patterns (we call it a taxonomy), with every entry backed by real quotes from your own logs.
 source_repo: multi-agent-systems-failure-taxonomy/AdaMAST
 source_url: https://github.com/multi-agent-systems-failure-taxonomy/AdaMAST
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32
@@ -18,7 +18,7 @@ forks: 3
 pushed_at: "2026-08-27T00:21:11Z"
 ---
 ## What it is
-AdaMAST: cited by 1 practitioner note in the Sentinel brain.
+AdaMAST reads the logs of your agent's past runs and automatically builds a catalog of that system's failure patterns (we call it a taxonomy), with every entry backed by real quotes from your own logs.
 
 ## When to use it
 See the source: https://github.com/multi-agent-systems-failure-taxonomy/AdaMAST

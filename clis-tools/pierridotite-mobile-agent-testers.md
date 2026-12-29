@@ -3,7 +3,7 @@ name: pierridotite-mobile-agent-testers
 type: clis-tools
 source_repo: pierridotite/mobile-agent-testers
 source_url: https://github.com/pierridotite/mobile-agent-testers
-license: unknown
+license: MIT
 ---
 # pierridotite-mobile-agent-testers
 

@@ -3,7 +3,7 @@ name: jyh-x86lean
 type: clis-tools
 source_repo: jyh/x86lean
 source_url: https://github.com/jyh/x86lean
-license: unknown
+license: Apache-2.0
 ---
 # jyh-x86lean
 

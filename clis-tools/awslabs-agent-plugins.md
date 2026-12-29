@@ -3,7 +3,7 @@ name: awslabs-agent-plugins
 type: clis-tools
 source_repo: awslabs/agent-plugins
 source_url: https://github.com/awslabs/agent-plugins
-license: unknown
+license: Apache-2.0
 ---
 # awslabs-agent-plugins
 

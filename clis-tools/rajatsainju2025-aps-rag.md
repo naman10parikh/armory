@@ -3,7 +3,7 @@ name: rajatsainju2025-aps-rag
 type: clis-tools
 source_repo: rajatsainju2025/aps-rag
 source_url: https://github.com/rajatsainju2025/aps-rag
-license: unknown
+license: custom, see the repository
 ---
 # rajatsainju2025-aps-rag
 

@@ -5,7 +5,7 @@ description: >
   Daemon to ban hosts that cause multiple authentication errors
 source_repo: fail2ban/fail2ban
 source_url: https://github.com/fail2ban/fail2ban
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19362

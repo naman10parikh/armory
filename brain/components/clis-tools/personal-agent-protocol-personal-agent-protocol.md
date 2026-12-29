@@ -5,7 +5,7 @@ description: >
   Personal Agent Protocol, "poppy" for short
 source_repo: personal-agent-protocol/personal-agent-protocol
 source_url: https://github.com/personal-agent-protocol/personal-agent-protocol
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 265

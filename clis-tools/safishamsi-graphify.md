@@ -3,7 +3,7 @@ name: safishamsi-graphify
 type: clis-tools
 source_repo: safishamsi/graphify
 source_url: https://github.com/safishamsi/graphify
-license: unknown
+license: Apache-2.0
 ---
 # safishamsi-graphify
 

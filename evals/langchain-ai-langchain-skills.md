@@ -3,7 +3,7 @@ name: langchain-ai-langchain-skills
 type: evals
 source_repo: langchain-ai/langchain-skills
 source_url: https://github.com/langchain-ai/langchain-skills
-license: unknown
+license: MIT
 ---
 # langchain-ai-langchain-skills
 

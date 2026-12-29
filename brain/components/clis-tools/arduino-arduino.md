@@ -5,7 +5,7 @@ description: >
   Arduino IDE 1.x
 source_repo: arduino/Arduino
 source_url: https://github.com/arduino/Arduino
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14728

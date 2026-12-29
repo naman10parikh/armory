@@ -3,7 +3,7 @@ name: openpipe-openpipe
 type: clis-tools
 source_repo: OpenPipe/OpenPipe
 source_url: https://github.com/OpenPipe/OpenPipe
-license: unknown
+license: Apache-2.0
 ---
 # openpipe-openpipe
 

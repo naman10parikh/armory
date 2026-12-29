@@ -5,7 +5,7 @@ description: >
   Code for the paper "Defeating Prompt Injections by Design"
 source_repo: google-research/camel-prompt-injection
 source_url: https://github.com/google-research/camel-prompt-injection
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 454

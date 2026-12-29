@@ -3,7 +3,7 @@ name: hydra-db-hydradb
 type: clis-tools
 source_repo: hydra-db/hydradb
 source_url: https://github.com/hydra-db/hydradb
-license: unknown
+license: custom, see the repository
 ---
 # hydra-db-hydradb
 

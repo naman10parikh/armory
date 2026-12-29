@@ -5,7 +5,7 @@ description: >
   A self-hosted email client with an AI agent, running entirely on Cloudflare Workers
 source_repo: cloudflare/agentic-inbox
 source_url: https://github.com/cloudflare/agentic-inbox
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9167

@@ -3,7 +3,7 @@ name: p-e-w-heretic
 type: clis-tools
 source_repo: p-e-w/heretic
 source_url: https://github.com/p-e-w/heretic
-license: unknown
+license: AGPL-3.0
 ---
 # p-e-w-heretic
 

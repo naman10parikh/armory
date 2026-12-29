@@ -5,7 +5,7 @@ description: >
   Hybrid GUI + MCP computer-use agents with reinforcement learning for tool use and multimodal context compression on OSWorld. Includes training, inference, and evaluation pipelines.
 source_repo: redai-infra/hybrid-routing-agent
 source_url: https://github.com/redai-infra/hybrid-routing-agent
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 18

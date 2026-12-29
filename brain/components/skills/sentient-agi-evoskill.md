@@ -5,7 +5,7 @@ description: >
   EvoSkill — An open-source framework that automatically discovers and synthesizes reusable agent skills from failed trajectories to improve coding agent performance.
 source_repo: sentient-agi/EvoSkill
 source_url: https://github.com/sentient-agi/EvoSkill
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1405

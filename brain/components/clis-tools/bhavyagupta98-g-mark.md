@@ -2,7 +2,7 @@
 name: bhavyagupta98-g-mark
 type: clis-tools
 description: >
-  G-MARK: cited by 1 practitioner note in the Sentinel brain.
+  Grounded multi-agent reasoning for cooperative driving, using knowledge graphs: the code of the paper (arXiv 2608.19964).
 source_repo: bhavyagupta98/g-mark
 source_url: https://github.com/bhavyagupta98/g-mark
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-08-26T05:51:41Z"
 ---
 ## What it is
-G-MARK: cited by 1 practitioner note in the Sentinel brain.
+This repository contains implementation for the framework described in the following paper: https://arxiv.org/pdf/2608.19964 # G-MARK: Grounded Multi-Agent Reasoning for Cooperative Driving via Knowledge Graphs
 
 ## When to use it
 See the source: https://github.com/bhavyagupta98/g-mark

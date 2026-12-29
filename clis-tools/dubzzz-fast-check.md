@@ -3,7 +3,7 @@ name: dubzzz-fast-check
 type: clis-tools
 source_repo: dubzzz/fast-check
 source_url: https://github.com/dubzzz/fast-check
-license: unknown
+license: MIT
 ---
 # dubzzz-fast-check
 

@@ -3,7 +3,7 @@ name: tashfeenahmed-freellmapi
 type: clis-tools
 source_repo: tashfeenahmed/freellmapi
 source_url: https://github.com/tashfeenahmed/freellmapi
-license: unknown
+license: MIT
 ---
 # tashfeenahmed-freellmapi
 

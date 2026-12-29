@@ -5,7 +5,7 @@ description: >
   ✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction
 source_repo: MiG-NJU/MiniSkydive
 source_url: https://github.com/MiG-NJU/MiniSkydive
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1367

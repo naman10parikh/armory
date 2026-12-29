@@ -5,7 +5,7 @@ description: >
   An on-device LLM understands your entire life, then proactively offers to get your work done through computer use.
 source_repo: Sentient-OS-Labs/sentient-os
 source_url: https://github.com/Sentient-OS-Labs/sentient-os
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 863

@@ -3,7 +3,7 @@ name: addyosmani-factory-demo
 type: clis-tools
 source_repo: addyosmani/factory-demo
 source_url: https://github.com/addyosmani/factory-demo
-license: unknown
+license: MIT
 ---
 # addyosmani-factory-demo
 

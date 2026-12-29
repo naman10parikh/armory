@@ -5,7 +5,7 @@ description: >
   E2E lossless model routing harness for cost-effective coding & search
 source_repo: castorini/delegent
 source_url: https://github.com/castorini/delegent
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14

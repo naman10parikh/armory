@@ -3,7 +3,7 @@ name: artbyjazi-autoclip
 type: clis-tools
 source_repo: artbyjazi/autoclip
 source_url: https://github.com/artbyjazi/autoclip
-license: unknown
+license: MIT
 ---
 # artbyjazi-autoclip
 

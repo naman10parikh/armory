@@ -3,7 +3,7 @@ name: zed-industries-zed
 type: clis-tools
 source_repo: zed-industries/zed
 source_url: https://github.com/zed-industries/zed
-license: unknown
+license: custom, see the repository
 ---
 # zed-industries-zed
 

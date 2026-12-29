@@ -2,10 +2,10 @@
 name: orca-bench-orca-bench
 type: evals
 description: >
-  ORCA-bench: cited by 1 practitioner note in the Sentinel brain.
+  This repo contains the instructions to submit to our leaderboard and reproduce the dataset construction and evaluation experiments in our paper ORCA-bench: How Ready Are Language Model Agents for Oncall?.
 source_repo: ORCA-bench/ORCA-bench
 source_url: https://github.com/ORCA-bench/ORCA-bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13
@@ -18,7 +18,7 @@ forks: 5
 pushed_at: "2026-11-08T21:48:22Z"
 ---
 ## What it is
-ORCA-bench: cited by 1 practitioner note in the Sentinel brain.
+This repo contains the instructions to submit to our leaderboard and reproduce the dataset construction and evaluation experiments in our paper ORCA-bench: How Ready Are Language Model Agents for Oncall?.
 
 ## When to use it
 See the source: https://github.com/ORCA-bench/ORCA-bench

@@ -5,7 +5,7 @@ description: >
   Symbolic Learning in Python and Julia
 source_repo: MilesCranmer/PySR
 source_url: https://github.com/MilesCranmer/PySR
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4355

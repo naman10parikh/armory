@@ -5,7 +5,7 @@ description: >
   Main source code repository of the Tamarin prover for security protocol verification.
 source_repo: tamarin-prover/tamarin-prover
 source_url: https://github.com/tamarin-prover/tamarin-prover
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 575

@@ -5,7 +5,7 @@ description: >
   Open source agentic operating system
 source_repo: elizaOS/eliza
 source_url: https://github.com/elizaOS/eliza
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20017

@@ -3,7 +3,7 @@ name: agno-agi-agentos-railway-template
 type: clis-tools
 source_repo: agno-agi/agentos-railway-template
 source_url: https://github.com/agno-agi/agentos-railway-template
-license: unknown
+license: Apache-2.0
 ---
 # agno-agi-agentos-railway-template
 

@@ -5,7 +5,7 @@ description: >
   Harness, skills, cases and results of a study of coding agents that build surrogate models
 source_repo: PredictiveScienceLab/surrogate-agent-harness
 source_url: https://github.com/PredictiveScienceLab/surrogate-agent-harness
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

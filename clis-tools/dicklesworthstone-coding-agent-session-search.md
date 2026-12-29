@@ -3,7 +3,7 @@ name: dicklesworthstone-coding-agent-session-search
 type: clis-tools
 source_repo: Dicklesworthstone/coding_agent_session_search
 source_url: https://github.com/Dicklesworthstone/coding_agent_session_search
-license: unknown
+license: custom, see the repository
 ---
 # dicklesworthstone-coding-agent-session-search
 

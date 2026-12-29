@@ -3,7 +3,7 @@ name: fal-ai-fal
 type: clis-tools
 source_repo: fal-ai/fal
 source_url: https://github.com/fal-ai/fal
-license: unknown
+license: Apache-2.0
 ---
 # fal-ai-fal
 

@@ -5,7 +5,7 @@ description: >
   Open-source memory infrastructure for users and their agents — user-owned memory on your own Postgres, with tenant isolation enforced by row-level security.
 source_repo: corespeed-io/lore
 source_url: https://github.com/corespeed-io/lore
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

@@ -7,7 +7,7 @@ license: unknown
 ---
 # meunaught-cuverflo
 
-CuVerFlo: cited by 1 practitioner note in the Sentinel brain.
+An agentic harness for generating formally verified Rust CUDA kernels: a coding agent writes a Rust kernel and a Verus proof that it meets a task's specification, and every answer is graded by the same pipeline.
 
 **Source:** https://github.com/meunaught/CuVerFlo
 

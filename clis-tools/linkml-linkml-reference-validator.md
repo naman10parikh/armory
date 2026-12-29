@@ -3,7 +3,7 @@ name: linkml-linkml-reference-validator
 type: clis-tools
 source_repo: linkml/linkml-reference-validator
 source_url: https://github.com/linkml/linkml-reference-validator
-license: unknown
+license: Apache-2.0
 ---
 # linkml-linkml-reference-validator
 

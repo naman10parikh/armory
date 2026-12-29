@@ -3,7 +3,7 @@ name: uiuc-chenlab-scalehls
 type: clis-tools
 source_repo: UIUC-ChenLab/scalehls
 source_url: https://github.com/UIUC-ChenLab/scalehls
-license: unknown
+license: custom, see the repository
 ---
 # uiuc-chenlab-scalehls
 

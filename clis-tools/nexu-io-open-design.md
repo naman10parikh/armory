@@ -3,7 +3,7 @@ name: nexu-io-open-design
 type: clis-tools
 source_repo: nexu-io/open-design
 source_url: https://github.com/nexu-io/open-design
-license: unknown
+license: Apache-2.0
 ---
 # nexu-io-open-design
 

@@ -5,7 +5,7 @@ description: >
   Official Repository of Harness-R1: Learning to Edit Executable Runtime Harnesses from Agent Failure Trajectories
 source_repo: DeepExperience/Harness-R1
 source_url: https://github.com/DeepExperience/Harness-R1
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 140

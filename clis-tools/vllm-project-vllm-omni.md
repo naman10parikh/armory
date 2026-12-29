@@ -3,7 +3,7 @@ name: vllm-project-vllm-omni
 type: clis-tools
 source_repo: vllm-project/vllm-omni
 source_url: https://github.com/vllm-project/vllm-omni
-license: unknown
+license: Apache-2.0
 ---
 # vllm-project-vllm-omni
 

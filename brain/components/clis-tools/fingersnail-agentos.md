@@ -5,7 +5,7 @@ description: >
   A bare-metal Rust OS kernel for multi-agent systems.
 source_repo: fingersnail/AgentOS
 source_url: https://github.com/fingersnail/AgentOS
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

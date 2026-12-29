@@ -5,7 +5,7 @@ description: >
   11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.
 source_repo: jakeschincariol/day-trader-skill
 source_url: https://github.com/jakeschincariol/day-trader-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13627

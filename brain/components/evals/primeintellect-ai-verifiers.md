@@ -5,7 +5,7 @@ description: >
   Our library for RL environments + evals
 source_repo: PrimeIntellect-ai/verifiers
 source_url: https://github.com/PrimeIntellect-ai/verifiers
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4908

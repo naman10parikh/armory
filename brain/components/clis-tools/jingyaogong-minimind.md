@@ -5,7 +5,7 @@ description: >
   🧠 Train a 64M-parameter LLM from scratch in just 2h!
 source_repo: jingyaogong/minimind
 source_url: https://github.com/jingyaogong/minimind
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 78002

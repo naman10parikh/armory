@@ -3,7 +3,7 @@ name: clickhouse-clickhouse
 type: clis-tools
 source_repo: ClickHouse/ClickHouse
 source_url: https://github.com/ClickHouse/ClickHouse
-license: unknown
+license: Apache-2.0
 ---
 # clickhouse-clickhouse
 

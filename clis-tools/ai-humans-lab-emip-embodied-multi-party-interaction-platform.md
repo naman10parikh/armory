@@ -3,11 +3,11 @@ name: ai-humans-lab-emip-embodied-multi-party-interaction-platform
 type: clis-tools
 source_repo: AI-Humans-Lab/EMIP-Embodied-Multi-Party-Interaction-Platform
 source_url: https://github.com/AI-Humans-Lab/EMIP-Embodied-Multi-Party-Interaction-Platform
-license: unknown
+license: MIT
 ---
 # ai-humans-lab-emip-embodied-multi-party-interaction-platform
 
-EMIP: cited by 1 practitioner note in the Sentinel brain.
+A research platform where humans and AI agents talk and work together in Minecraft.
 
 **Source:** https://github.com/AI-Humans-Lab/EMIP-Embodied-Multi-Party-Interaction-Platform
 

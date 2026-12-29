@@ -3,7 +3,7 @@ name: textqllabs-decision-bench
 type: evals
 source_repo: TextQLLabs/Decision-Bench
 source_url: https://github.com/TextQLLabs/Decision-Bench
-license: unknown
+license: Apache-2.0
 ---
 # textqllabs-decision-bench
 

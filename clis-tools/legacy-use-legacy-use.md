@@ -3,7 +3,7 @@ name: legacy-use-legacy-use
 type: clis-tools
 source_repo: legacy-use/legacy-use
 source_url: https://github.com/legacy-use/legacy-use
-license: unknown
+license: custom, see the repository
 ---
 # legacy-use-legacy-use
 

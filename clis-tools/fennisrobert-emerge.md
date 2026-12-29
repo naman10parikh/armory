@@ -3,7 +3,7 @@ name: fennisrobert-emerge
 type: clis-tools
 source_repo: FennisRobert/EMerge
 source_url: https://github.com/FennisRobert/EMerge
-license: unknown
+license: GPL-2.0
 ---
 # fennisrobert-emerge
 

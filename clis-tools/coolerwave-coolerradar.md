@@ -3,7 +3,7 @@ name: coolerwave-coolerradar
 type: clis-tools
 source_repo: Coolerwave/coolerradar
 source_url: https://github.com/Coolerwave/coolerradar
-license: unknown
+license: MIT
 ---
 # coolerwave-coolerradar
 

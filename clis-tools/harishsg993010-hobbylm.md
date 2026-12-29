@@ -7,7 +7,7 @@ license: unknown
 ---
 # harishsg993010-hobbylm
 
-HobbyLM: cited by 1 practitioner note in the Sentinel brain.
+HobbyLM is a small language-model family I built from scratch on a hobby budget — a 500M-parameter sparse Mixture-of-Experts model, the training code that produced it, a from-scratch Rust engine that runs it on a laptop...
 
 **Source:** https://github.com/harishsg993010/HobbyLM
 

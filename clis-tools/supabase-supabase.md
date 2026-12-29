@@ -3,7 +3,7 @@ name: supabase-supabase
 type: clis-tools
 source_repo: supabase/supabase
 source_url: https://github.com/supabase/supabase
-license: unknown
+license: Apache-2.0
 ---
 # supabase-supabase
 

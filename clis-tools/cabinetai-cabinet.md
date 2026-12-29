@@ -3,7 +3,7 @@ name: cabinetai-cabinet
 type: clis-tools
 source_repo: cabinetai/cabinet
 source_url: https://github.com/cabinetai/cabinet
-license: unknown
+license: MIT
 ---
 # cabinetai-cabinet
 

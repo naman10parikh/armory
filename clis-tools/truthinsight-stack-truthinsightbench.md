@@ -3,7 +3,7 @@ name: truthinsight-stack-truthinsightbench
 type: clis-tools
 source_repo: TruthInsight-stack/TruthInsightBench
 source_url: https://github.com/TruthInsight-stack/TruthInsightBench
-license: unknown
+license: Apache-2.0
 ---
 # truthinsight-stack-truthinsightbench
 

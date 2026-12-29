@@ -5,7 +5,7 @@ description: >
   Continual harness optimization
 source_repo: canvas-org/meta-agent
 source_url: https://github.com/canvas-org/meta-agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 81

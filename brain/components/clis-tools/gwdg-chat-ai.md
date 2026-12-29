@@ -2,10 +2,10 @@
 name: gwdg-chat-ai
 type: clis-tools
 description: >
-  Chat AI: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the stand-alone web interface of Chat AI. The implementation of the remaining components of the complete architecture can be found in two other repos: - Server components, incl.
 source_repo: gwdg/chat-ai
 source_url: https://github.com/gwdg/chat-ai
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 131
@@ -18,7 +18,7 @@ forks: 25
 pushed_at: "2026-12-24T11:47:18Z"
 ---
 ## What it is
-Chat AI: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the stand-alone web interface of Chat AI. The implementation of the remaining components of the complete architecture can be found in two other repos: - Server components, incl.
 
 ## When to use it
 See the source: https://github.com/gwdg/chat-ai

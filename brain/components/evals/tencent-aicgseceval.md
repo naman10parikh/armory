@@ -5,7 +5,7 @@ description: >
   A.S.E (AICGSecEval) is a repository-level AI-generated code security evaluation benchmark developed by Tencent Wukong Code Security Team.
 source_repo: Tencent/AICGSecEval
 source_url: https://github.com/Tencent/AICGSecEval
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 672

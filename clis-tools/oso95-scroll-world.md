@@ -3,7 +3,7 @@ name: oso95-scroll-world
 type: clis-tools
 source_repo: oso95/scroll-world
 source_url: https://github.com/oso95/scroll-world
-license: unknown
+license: MIT
 ---
 # oso95-scroll-world
 

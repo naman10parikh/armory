@@ -5,7 +5,7 @@ description: >
   SelfCheckGPT: Zero-Resource Black-Box Hallucination Detection for Generative Large Language Models
 source_repo: potsawee/selfcheckgpt
 source_url: https://github.com/potsawee/selfcheckgpt
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 633

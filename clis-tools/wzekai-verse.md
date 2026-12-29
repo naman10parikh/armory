@@ -3,7 +3,7 @@ name: wzekai-verse
 type: clis-tools
 source_repo: wzekai/VERSE
 source_url: https://github.com/wzekai/VERSE
-license: unknown
+license: MIT
 ---
 # wzekai-verse
 

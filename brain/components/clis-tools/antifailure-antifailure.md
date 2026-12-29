@@ -5,7 +5,7 @@ description: >
   A disposable copy of your production stack for every pull request: masked Postgres, contained third-party APIs, and agents that use your app like people.
 source_repo: antifailure/antifailure
 source_url: https://github.com/antifailure/antifailure
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 49

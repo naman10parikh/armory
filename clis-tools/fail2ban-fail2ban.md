@@ -3,7 +3,7 @@ name: fail2ban-fail2ban
 type: clis-tools
 source_repo: fail2ban/fail2ban
 source_url: https://github.com/fail2ban/fail2ban
-license: unknown
+license: custom, see the repository
 ---
 # fail2ban-fail2ban
 

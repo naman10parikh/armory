@@ -5,7 +5,7 @@ description: >
   A Benchmark for Evaluating Agent Self-Evolution on Real Business Tasks
 source_repo: Prism-Shadow/GDPevo
 source_url: https://github.com/Prism-Shadow/GDPevo
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 128

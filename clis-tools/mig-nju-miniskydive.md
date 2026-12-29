@@ -3,7 +3,7 @@ name: mig-nju-miniskydive
 type: clis-tools
 source_repo: MiG-NJU/MiniSkydive
 source_url: https://github.com/MiG-NJU/MiniSkydive
-license: unknown
+license: Apache-2.0
 ---
 # mig-nju-miniskydive
 

@@ -5,7 +5,7 @@ description: >
   A library of practical AI-agent loops and an installable skill for finding, adapting, and designing repeatable agent workflows.
 source_repo: Forward-Future/loopy
 source_url: https://github.com/Forward-Future/loopy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3300

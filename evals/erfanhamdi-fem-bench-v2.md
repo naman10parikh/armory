@@ -3,7 +3,7 @@ name: erfanhamdi-fem-bench-v2
 type: evals
 source_repo: erfanhamdi/FEM-Bench-v2
 source_url: https://github.com/erfanhamdi/FEM-Bench-v2
-license: unknown
+license: MIT
 ---
 # erfanhamdi-fem-bench-v2
 

@@ -3,7 +3,7 @@ name: chenglou-pretext
 type: clis-tools
 source_repo: chenglou/pretext
 source_url: https://github.com/chenglou/pretext
-license: unknown
+license: custom, see the repository
 ---
 # chenglou-pretext
 

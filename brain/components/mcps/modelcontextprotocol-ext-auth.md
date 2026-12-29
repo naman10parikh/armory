@@ -5,7 +5,7 @@ description: >
   Extensions to authorization
 source_repo: modelcontextprotocol/ext-auth
 source_url: https://github.com/modelcontextprotocol/ext-auth
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 194

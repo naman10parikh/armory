@@ -3,7 +3,7 @@ name: hexo-ai-sia
 type: evals
 source_repo: hexo-ai/sia
 source_url: https://github.com/hexo-ai/sia
-license: unknown
+license: MIT
 ---
 # hexo-ai-sia
 

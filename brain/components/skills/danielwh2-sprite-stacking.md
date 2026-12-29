@@ -5,7 +5,7 @@ description: >
   ply2d: zero-WebGL 2.5D pixel-art engine (6.9 KiB gzip), model importers, React components, engine adapters, and coding-agent skill.
 source_repo: danielwh2/sprite-stacking
 source_url: https://github.com/danielwh2/sprite-stacking
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3225

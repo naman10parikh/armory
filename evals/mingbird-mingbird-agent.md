@@ -3,7 +3,7 @@ name: mingbird-mingbird-agent
 type: evals
 source_repo: Mingbird/Mingbird-agent
 source_url: https://github.com/Mingbird/Mingbird-agent
-license: unknown
+license: Apache-2.0
 ---
 # mingbird-mingbird-agent
 

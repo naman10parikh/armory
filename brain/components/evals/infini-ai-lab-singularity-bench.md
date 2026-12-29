@@ -5,7 +5,7 @@ description: >
   Singularity-Bench: Can Agents Build Agents?
 source_repo: Infini-AI-Lab/singularity-bench
 source_url: https://github.com/Infini-AI-Lab/singularity-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31

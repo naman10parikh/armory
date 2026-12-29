@@ -5,7 +5,7 @@ description: >
   The code and data for "MMLU-Pro: A More Robust and Challenging Multi-Task Language Understanding Benchmark" [NeurIPS 2024]
 source_repo: TIGER-AI-Lab/MMLU-Pro
 source_url: https://github.com/TIGER-AI-Lab/MMLU-Pro
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 443

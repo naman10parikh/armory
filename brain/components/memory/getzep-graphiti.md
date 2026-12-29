@@ -5,7 +5,7 @@ description: >
   Build Real-Time Knowledge Graphs for AI Agents
 source_repo: getzep/graphiti
 source_url: https://github.com/getzep/graphiti
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33998

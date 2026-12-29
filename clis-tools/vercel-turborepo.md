@@ -3,7 +3,7 @@ name: vercel-turborepo
 type: clis-tools
 source_repo: vercel/turborepo
 source_url: https://github.com/vercel/turborepo
-license: unknown
+license: MIT
 ---
 # vercel-turborepo
 

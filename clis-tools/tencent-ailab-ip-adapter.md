@@ -3,7 +3,7 @@ name: tencent-ailab-ip-adapter
 type: clis-tools
 source_repo: tencent-ailab/IP-Adapter
 source_url: https://github.com/tencent-ailab/IP-Adapter
-license: unknown
+license: Apache-2.0
 ---
 # tencent-ailab-ip-adapter
 

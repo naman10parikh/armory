@@ -5,7 +5,7 @@ description: >
   Benchmarking Coding Agents for Interactive World Modeling from Embodied Videos - Rethinking Embodied Real2Sim from a Software Engineering Perspective
 source_repo: AetherLabsAI/Video2World
 source_url: https://github.com/AetherLabsAI/Video2World
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 233

@@ -3,7 +3,7 @@ name: google-mantis
 type: clis-tools
 source_repo: google/mantis
 source_url: https://github.com/google/mantis
-license: unknown
+license: Apache-2.0
 ---
 # google-mantis
 

@@ -5,7 +5,7 @@ description: >
   "the information manager from hell" - linus torvalds [e83c516, 7 Apr 2005]
 source_repo: openai/git
 source_url: https://github.com/openai/git
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 325

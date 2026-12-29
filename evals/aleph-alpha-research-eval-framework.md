@@ -3,7 +3,7 @@ name: aleph-alpha-research-eval-framework
 type: evals
 source_repo: Aleph-Alpha-Research/eval-framework
 source_url: https://github.com/Aleph-Alpha-Research/eval-framework
-license: unknown
+license: Apache-2.0
 ---
 # aleph-alpha-research-eval-framework
 

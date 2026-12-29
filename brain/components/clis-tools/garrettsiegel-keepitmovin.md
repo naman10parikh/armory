@@ -5,7 +5,7 @@ description: >
   Run coding agents in one terminal and hand off the task when one hits a limit.
 source_repo: garrettsiegel/keepitmovin
 source_url: https://github.com/garrettsiegel/keepitmovin
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

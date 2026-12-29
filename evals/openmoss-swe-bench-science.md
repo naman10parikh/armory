@@ -3,7 +3,7 @@ name: openmoss-swe-bench-science
 type: evals
 source_repo: OpenMOSS/SWE-bench-Science
 source_url: https://github.com/OpenMOSS/SWE-bench-Science
-license: unknown
+license: MIT
 ---
 # openmoss-swe-bench-science
 

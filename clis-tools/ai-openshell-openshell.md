@@ -3,7 +3,7 @@ name: ai-openshell-openshell
 type: clis-tools
 source_repo: ai-openshell/openshell
 source_url: https://github.com/ai-openshell/openshell
-license: unknown
+license: Apache-2.0
 ---
 # ai-openshell-openshell
 

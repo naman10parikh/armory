@@ -5,7 +5,7 @@ description: >
   Validate that supporting text quotes in your data actually appear in their cited references
 source_repo: linkml/linkml-reference-validator
 source_url: https://github.com/linkml/linkml-reference-validator
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17

@@ -5,7 +5,7 @@ description: >
   One AI trade decision every Monad block. Jev on Kuru MON-USDC.
 source_repo: jarrodwatts/jev-trader
 source_url: https://github.com/jarrodwatts/jev-trader
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3185

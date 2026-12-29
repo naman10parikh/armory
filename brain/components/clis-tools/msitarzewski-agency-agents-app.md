@@ -5,7 +5,7 @@ description: >
   Agency Agents is a small, native app for browsing, installing, and tracking the agent personas from msitarzewski/agency-agents across the AI coding tools you actually use.
 source_repo: msitarzewski/agency-agents-app
 source_url: https://github.com/msitarzewski/agency-agents-app
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1251

@@ -3,7 +3,7 @@ name: rikiyat-lm-understand-logs
 type: clis-tools
 source_repo: RikiyaT/lm_understand-logs
 source_url: https://github.com/RikiyaT/lm_understand-logs
-license: unknown
+license: custom, see the repository
 ---
 # rikiyat-lm-understand-logs
 

@@ -3,7 +3,7 @@ name: novuhq-novu
 type: clis-tools
 source_repo: novuhq/novu
 source_url: https://github.com/novuhq/novu
-license: unknown
+license: custom, see the repository
 ---
 # novuhq-novu
 

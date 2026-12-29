@@ -5,7 +5,7 @@ description: >
   The Open Standard for Generative UI
 source_repo: thesysdev/openui
 source_url: https://github.com/thesysdev/openui
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25376

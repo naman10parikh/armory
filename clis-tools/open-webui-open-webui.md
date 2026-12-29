@@ -3,7 +3,7 @@ name: open-webui-open-webui
 type: clis-tools
 source_repo: open-webui/open-webui
 source_url: https://github.com/open-webui/open-webui
-license: unknown
+license: custom, see the repository
 ---
 # open-webui-open-webui
 

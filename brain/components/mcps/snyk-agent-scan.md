@@ -5,7 +5,7 @@ description: >
   Security scanner for AI agents, MCP servers and agent skills.
 source_repo: snyk/agent-scan
 source_url: https://github.com/snyk/agent-scan
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3396

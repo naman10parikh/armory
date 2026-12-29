@@ -3,7 +3,7 @@ name: tdimino-minoan-starter-kit
 type: clis-tools
 source_repo: tdimino/minoan-starter-kit
 source_url: https://github.com/tdimino/minoan-starter-kit
-license: unknown
+license: MIT
 ---
 # tdimino-minoan-starter-kit
 

@@ -5,7 +5,7 @@ description: >
   The React Framework
 source_repo: vercel/next.js
 source_url: https://github.com/vercel/next.js
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 144150

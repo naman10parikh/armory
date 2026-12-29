@@ -2,10 +2,10 @@
 name: yibo-hu-lab-distributed-backdoor-early-warning
 type: clis-tools
 description: >
-  distributed-backdoor-early-warning: cited by 1 practitioner note in the Sentinel brain.
+  A distributed backdoor hides its payload in fragments that no single agent ever holds in full, yet the attack can still be caught while the run is going.
 source_repo: yibo-hu-lab/distributed-backdoor-early-warning
 source_url: https://github.com/yibo-hu-lab/distributed-backdoor-early-warning
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-13T06:12:41Z"
 ---
 ## What it is
-distributed-backdoor-early-warning: cited by 1 practitioner note in the Sentinel brain.
+A distributed backdoor hides its payload in fragments that no single agent ever holds in full, yet the attack can still be caught while the run is going.
 
 ## When to use it
 See the source: https://github.com/yibo-hu-lab/distributed-backdoor-early-warning

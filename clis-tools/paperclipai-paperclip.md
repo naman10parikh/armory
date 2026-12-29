@@ -3,7 +3,7 @@ name: paperclipai-paperclip
 type: clis-tools
 source_repo: paperclipai/paperclip
 source_url: https://github.com/paperclipai/paperclip
-license: unknown
+license: MIT
 ---
 # paperclipai-paperclip
 

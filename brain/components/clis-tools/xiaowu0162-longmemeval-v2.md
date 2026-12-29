@@ -5,7 +5,7 @@ description: >
   Official repository for LongMemEval-V2
 source_repo: xiaowu0162/LongMemEval-V2
 source_url: https://github.com/xiaowu0162/LongMemEval-V2
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 245

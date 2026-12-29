@@ -5,7 +5,7 @@ description: >
   OneCLI is an open-source vault for the keys your AI agents use.
 source_repo: onecli/onecli
 source_url: https://github.com/onecli/onecli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3745

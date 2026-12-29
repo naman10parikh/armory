@@ -3,7 +3,7 @@ name: addyosmani-factory
 type: clis-tools
 source_repo: addyosmani/factory
 source_url: https://github.com/addyosmani/factory
-license: unknown
+license: MIT
 ---
 # addyosmani-factory
 

@@ -3,7 +3,7 @@ name: mahmoudsajjadi-pace
 type: evals
 source_repo: mahmoudsajjadi/pace
 source_url: https://github.com/mahmoudsajjadi/pace
-license: unknown
+license: Apache-2.0
 ---
 # mahmoudsajjadi-pace
 

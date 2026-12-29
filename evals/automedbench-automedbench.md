@@ -3,7 +3,7 @@ name: automedbench-automedbench
 type: evals
 source_repo: AutoMedBench/AutoMedBench
 source_url: https://github.com/AutoMedBench/AutoMedBench
-license: unknown
+license: MIT
 ---
 # automedbench-automedbench
 

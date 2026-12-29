@@ -3,11 +3,11 @@ name: google-research-veriharness
 type: clis-tools
 source_repo: google-research/veriharness
 source_url: https://github.com/google-research/veriharness
-license: unknown
+license: Apache-2.0
 ---
 # google-research-veriharness
 
-VeriHarness: cited by 1 practitioner note in the Sentinel brain.
+VeriHarness is a verification harness for long-horizon general agents.
 
 **Source:** https://github.com/google-research/veriharness
 

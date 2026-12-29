@@ -3,7 +3,7 @@ name: panniantong-agent-reach
 type: clis-tools
 source_repo: Panniantong/Agent-Reach
 source_url: https://github.com/Panniantong/Agent-Reach
-license: unknown
+license: MIT
 ---
 # panniantong-agent-reach
 

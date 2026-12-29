@@ -5,7 +5,7 @@ description: >
   Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.
 source_repo: tamaratran/fast-jev-compaction
 source_url: https://github.com/tamaratran/fast-jev-compaction
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8075

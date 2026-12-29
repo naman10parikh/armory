@@ -5,7 +5,7 @@ description: >
   [NeurIPS 2024] Evaluation harness for SWT-Bench, a benchmark for evaluating LLM repository-level test-generation
 source_repo: logic-star-ai/swt-bench
 source_url: https://github.com/logic-star-ai/swt-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 95

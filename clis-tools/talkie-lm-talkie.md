@@ -3,7 +3,7 @@ name: talkie-lm-talkie
 type: clis-tools
 source_repo: talkie-lm/talkie
 source_url: https://github.com/talkie-lm/talkie
-license: unknown
+license: Apache-2.0
 ---
 # talkie-lm-talkie
 

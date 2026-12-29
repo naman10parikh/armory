@@ -3,7 +3,7 @@ name: authentic-research-partners-sciwrite-lint
 type: clis-tools
 source_repo: authentic-research-partners/sciwrite-lint
 source_url: https://github.com/authentic-research-partners/sciwrite-lint
-license: unknown
+license: MIT
 ---
 # authentic-research-partners-sciwrite-lint
 

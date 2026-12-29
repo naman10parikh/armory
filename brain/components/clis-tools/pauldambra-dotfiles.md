@@ -2,7 +2,7 @@
 name: pauldambra-dotfiles
 type: clis-tools
 description: >
-  qa-swarm: cited by 1 practitioner note in the Sentinel brain.
+  Your dotfiles are how you personalize your system. These are mine.
 source_repo: pauldambra/dotfiles
 source_url: https://github.com/pauldambra/dotfiles/blob/main/ai/skills/qa-swarm/SKILL.md
 license: unknown
@@ -16,7 +16,7 @@ related: []
 tags: [sentinel-feed, clis-tools]
 ---
 ## What it is
-qa-swarm: cited by 1 practitioner note in the Sentinel brain.
+Your dotfiles are how you personalize your system. These are mine.
 
 ## When to use it
 See the source: https://github.com/pauldambra/dotfiles/blob/main/ai/skills/qa-swarm/SKILL.md

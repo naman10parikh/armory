@@ -3,7 +3,7 @@ name: siddharthvaddem-openscreen
 type: clis-tools
 source_repo: siddharthvaddem/openscreen
 source_url: https://github.com/siddharthvaddem/openscreen
-license: unknown
+license: MIT
 ---
 # siddharthvaddem-openscreen
 

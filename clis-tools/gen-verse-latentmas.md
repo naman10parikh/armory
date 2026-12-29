@@ -3,7 +3,7 @@ name: gen-verse-latentmas
 type: clis-tools
 source_repo: Gen-Verse/LatentMAS
 source_url: https://github.com/Gen-Verse/LatentMAS
-license: unknown
+license: Apache-2.0
 ---
 # gen-verse-latentmas
 

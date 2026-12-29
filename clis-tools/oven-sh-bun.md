@@ -3,7 +3,7 @@ name: oven-sh-bun
 type: clis-tools
 source_repo: oven-sh/bun
 source_url: https://github.com/oven-sh/bun
-license: unknown
+license: custom, see the repository
 ---
 # oven-sh-bun
 

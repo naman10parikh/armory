@@ -5,7 +5,7 @@ description: >
   Assay: claims that decay with the code. Content-addressed evidence graphs for accountable AI-assisted software delivery. Reference implementation, experiments, and paper source.
 source_repo: OmShiv/assay-research
 source_url: https://github.com/OmShiv/assay-research
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

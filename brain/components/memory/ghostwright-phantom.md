@@ -5,7 +5,7 @@ description: >
   An AI co-worker with its own computer. Self-evolving, persistent memory, MCP server, secure credential collection, email identity. Built on the Claude Agent SDK.
 source_repo: ghostwright/phantom
 source_url: https://github.com/ghostwright/phantom
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1503

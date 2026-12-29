@@ -5,7 +5,7 @@ description: >
   Build anything parametrically with AI agents, using your own local LLM. Every model is a text file you can read, change and see in 3D.
 source_repo: LiUAutomationLab/LOOM
 source_url: https://github.com/LiUAutomationLab/LOOM
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8

@@ -3,7 +3,7 @@ name: botiverse-raft-source
 type: clis-tools
 source_repo: botiverse/raft-source
 source_url: https://github.com/botiverse/raft-source
-license: unknown
+license: custom, see the repository
 ---
 # botiverse-raft-source
 

@@ -3,7 +3,7 @@ name: snarktank-ralph
 type: clis-tools
 source_repo: snarktank/ralph
 source_url: https://github.com/snarktank/ralph
-license: unknown
+license: MIT
 ---
 # snarktank-ralph
 

@@ -5,7 +5,7 @@ description: >
   Your personal LLM wiki: a git-versioned Markdown vault served over MCP
 source_repo: floriantriclin/mindyard
 source_url: https://github.com/floriantriclin/mindyard
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

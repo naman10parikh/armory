@@ -3,7 +3,7 @@ name: crow-hq-llm-wiki-v2
 type: memory
 source_repo: crow-hq/llm-wiki-v2
 source_url: https://github.com/crow-hq/llm-wiki-v2
-license: unknown
+license: AGPL-3.0
 ---
 # crow-hq-llm-wiki-v2
 

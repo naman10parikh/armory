@@ -3,7 +3,7 @@ name: zhiqieliwang-compaction-integrity
 type: clis-tools
 source_repo: ZhiqiEliWang/compaction-integrity
 source_url: https://github.com/ZhiqiEliWang/compaction-integrity
-license: unknown
+license: MIT
 ---
 # zhiqieliwang-compaction-integrity
 

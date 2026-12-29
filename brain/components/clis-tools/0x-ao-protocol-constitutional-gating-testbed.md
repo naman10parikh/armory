@@ -5,7 +5,7 @@ description: >
   constitutional-gating-testbed: cited by 2 practitioner notes in the Sentinel brain.
 source_repo: 0x-AO-Protocol/constitutional-gating-testbed
 source_url: https://github.com/0x-AO-Protocol/constitutional-gating-testbed
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

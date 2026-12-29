@@ -3,7 +3,7 @@ name: automedbench-benchmark-as-teacher
 type: evals
 source_repo: AutoMedBench/Benchmark-as-Teacher
 source_url: https://github.com/AutoMedBench/Benchmark-as-Teacher
-license: unknown
+license: MIT
 ---
 # automedbench-benchmark-as-teacher
 

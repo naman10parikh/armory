@@ -5,7 +5,7 @@ description: >
   Agent2Agent (A2A) is an open protocol enabling communication and interoperability between opaque agentic applications.
 source_repo: a2aproject/A2A
 source_url: https://github.com/a2aproject/A2A
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 27103

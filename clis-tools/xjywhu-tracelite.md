@@ -3,11 +3,11 @@ name: xjywhu-tracelite
 type: clis-tools
 source_repo: xjywhu/TraceLite
 source_url: https://github.com/xjywhu/TraceLite
-license: unknown
+license: MIT
 ---
 # xjywhu-tracelite
 
-TraceLite: cited by 1 practitioner note in the Sentinel brain.
+TraceLite compresses software engineering agent trajectories through optical compression and redundancy filtering.
 
 **Source:** https://github.com/xjywhu/TraceLite
 

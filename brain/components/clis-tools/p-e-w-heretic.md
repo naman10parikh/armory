@@ -5,7 +5,7 @@ description: >
   Fully automatic censorship removal for language models
 source_repo: p-e-w/heretic
 source_url: https://github.com/p-e-w/heretic
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 50118

@@ -3,7 +3,7 @@ name: anomalyco-rune
 type: clis-tools
 source_repo: anomalyco/rune
 source_url: https://github.com/anomalyco/rune
-license: unknown
+license: MIT
 ---
 # anomalyco-rune
 

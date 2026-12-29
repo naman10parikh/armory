@@ -3,7 +3,7 @@ name: hkuds-ai-trader
 type: clis-tools
 source_repo: HKUDS/AI-Trader
 source_url: https://github.com/HKUDS/AI-Trader
-license: unknown
+license: MIT
 ---
 # hkuds-ai-trader
 

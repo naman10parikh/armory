@@ -2,10 +2,10 @@
 name: ash-ding-mape
 type: clis-tools
 description: >
-  MAPE: cited by 1 practitioner note in the Sentinel brain.
+  MAPE evolves agent memory systems as whole programs. A memory system is a Python class with three stages, build (turn conversation history into a memory), retrieve (select evidence for a query) and compose (organize the...
 source_repo: ash-ding/MAPE
 source_url: https://github.com/ash-ding/MAPE
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-15T17:43:31Z"
 ---
 ## What it is
-MAPE: cited by 1 practitioner note in the Sentinel brain.
+MAPE evolves agent memory systems as whole programs. A memory system is a Python class with three stages, build (turn conversation history into a memory), retrieve (select evidence for a query) and compose (organize the...
 
 ## When to use it
 See the source: https://github.com/ash-ding/MAPE

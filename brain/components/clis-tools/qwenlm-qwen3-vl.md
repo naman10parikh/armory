@@ -5,7 +5,7 @@ description: >
   Qwen3-VL is the multimodal large language model series developed by Qwen team, Alibaba Cloud.
 source_repo: QwenLM/Qwen3-VL
 source_url: https://github.com/QwenLM/Qwen3-VL
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20376

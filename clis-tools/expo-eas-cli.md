@@ -3,7 +3,7 @@ name: expo-eas-cli
 type: clis-tools
 source_repo: expo/eas-cli
 source_url: https://github.com/expo/eas-cli
-license: unknown
+license: MIT
 ---
 # expo-eas-cli
 

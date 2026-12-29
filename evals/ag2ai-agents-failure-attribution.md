@@ -3,7 +3,7 @@ name: ag2ai-agents-failure-attribution
 type: evals
 source_repo: ag2ai/Agents_Failure_Attribution
 source_url: https://github.com/ag2ai/Agents_Failure_Attribution
-license: unknown
+license: MIT
 ---
 # ag2ai-agents-failure-attribution
 

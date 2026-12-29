@@ -3,7 +3,7 @@ name: anil-matcha-awesome-jev-by-typesafe
 type: clis-tools
 source_repo: Anil-matcha/awesome-jev-by-typesafe
 source_url: https://github.com/Anil-matcha/awesome-jev-by-typesafe
-license: unknown
+license: MIT
 ---
 # anil-matcha-awesome-jev-by-typesafe
 

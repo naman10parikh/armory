@@ -5,7 +5,7 @@ description: >
   Run frontier AI locally.
 source_repo: exo-explore/exo
 source_url: https://github.com/exo-explore/exo
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 48964

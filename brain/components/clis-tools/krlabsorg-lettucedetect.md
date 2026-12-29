@@ -5,7 +5,7 @@ description: >
   Span-level grounding verification for RAG, code, and tool-grounded AI outputs.
 source_repo: KRLabsOrg/LettuceDetect
 source_url: https://github.com/KRLabsOrg/LettuceDetect
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 626

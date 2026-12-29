@@ -3,7 +3,7 @@ name: trailofbits-skills-curated
 type: clis-tools
 source_repo: trailofbits/skills-curated
 source_url: https://github.com/trailofbits/skills-curated
-license: unknown
+license: CC-BY-SA-4.0
 ---
 # trailofbits-skills-curated
 

@@ -3,7 +3,7 @@ name: thedotmack-claude-mem
 type: memory
 source_repo: thedotmack/claude-mem
 source_url: https://github.com/thedotmack/claude-mem
-license: unknown
+license: Apache-2.0
 ---
 # thedotmack-claude-mem
 

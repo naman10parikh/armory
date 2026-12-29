@@ -5,7 +5,7 @@ description: >
   Biomni: a general-purpose biomedical AI agent
 source_repo: snap-stanford/Biomni
 source_url: https://github.com/snap-stanford/Biomni
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4164

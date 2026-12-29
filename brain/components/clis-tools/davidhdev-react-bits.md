@@ -5,7 +5,7 @@ description: >
   The largest open-source library of animated, interactive, and customizable React & Next.js components for building standout web products and experiences. Built for humans and AI agents.
 source_repo: DavidHDev/react-bits
 source_url: https://github.com/DavidHDev/react-bits
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 55207

@@ -3,7 +3,7 @@ name: hkuds-catchme
 type: clis-tools
 source_repo: HKUDS/CatchMe
 source_url: https://github.com/HKUDS/CatchMe
-license: unknown
+license: Apache-2.0
 ---
 # hkuds-catchme
 

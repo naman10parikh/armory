@@ -5,7 +5,7 @@ description: >
   Waypoint: live, reviewable plan viewer for Claude Code and Codex (VS Code extension)
 source_repo: ludwigfelder/waypoint_extension
 source_url: https://github.com/ludwigfelder/waypoint_extension
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -3,7 +3,7 @@ name: maferrag-physai-bench
 type: evals
 source_repo: maferrag/physai-bench
 source_url: https://github.com/maferrag/physai-bench
-license: unknown
+license: Apache-2.0
 ---
 # maferrag-physai-bench
 

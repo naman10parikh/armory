@@ -3,7 +3,7 @@ name: hazyresearch-platos-key
 type: clis-tools
 source_repo: HazyResearch/platos-key
 source_url: https://github.com/HazyResearch/platos-key
-license: unknown
+license: MIT
 ---
 # hazyresearch-platos-key
 

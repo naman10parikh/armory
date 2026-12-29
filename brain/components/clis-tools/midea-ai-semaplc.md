@@ -5,7 +5,7 @@ description: >
   SemaPLC is an open-source agentic IDE for generation, verification, and simulation of PLC Programs from natural language.
 source_repo: midea-ai/SemaPLC
 source_url: https://github.com/midea-ai/SemaPLC
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 140

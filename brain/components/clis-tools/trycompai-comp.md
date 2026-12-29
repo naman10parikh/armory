@@ -5,7 +5,7 @@ description: >
   AI Native platform to get companies compliant - Vanta & Drata Alternative
 source_repo: trycompai/comp
 source_url: https://github.com/trycompai/comp
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2241

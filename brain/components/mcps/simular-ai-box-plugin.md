@@ -5,7 +5,7 @@ description: >
   box by Simular: plugins that add box (a cloud computer your agent drives over MCP) to Claude Code, DeepSeek Harness and other agents
 source_repo: simular-ai/box-plugin
 source_url: https://github.com/simular-ai/box-plugin
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8

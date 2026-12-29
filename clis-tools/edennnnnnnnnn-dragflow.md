@@ -3,7 +3,7 @@ name: edennnnnnnnnn-dragflow
 type: clis-tools
 source_repo: Edennnnnnnnnn/DragFlow
 source_url: https://github.com/Edennnnnnnnnn/DragFlow
-license: unknown
+license: custom, see the repository
 ---
 # edennnnnnnnnn-dragflow
 

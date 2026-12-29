@@ -5,7 +5,7 @@ description: >
   Talk to Claude through your Meta Ray-Ban glasses. A fixed, updated VisionClaude that works with Meta's current SDK and a free Apple ID.
 source_repo: nathanbolda/visionclaude-glasses
 source_url: https://github.com/nathanbolda/visionclaude-glasses
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 82

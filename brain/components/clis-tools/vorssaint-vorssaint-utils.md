@@ -5,7 +5,7 @@ description: >
   Free and open-source macOS menu bar toolkit.
 source_repo: vorssaint/vorssaint-utils
 source_url: https://github.com/vorssaint/vorssaint-utils
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 40359

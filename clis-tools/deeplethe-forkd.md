@@ -3,7 +3,7 @@ name: deeplethe-forkd
 type: clis-tools
 source_repo: deeplethe/forkd
 source_url: https://github.com/deeplethe/forkd
-license: unknown
+license: Apache-2.0
 ---
 # deeplethe-forkd
 

@@ -5,7 +5,7 @@ description: >
   A new desktop/web app experience for buzz
 source_repo: block/buzz-app
 source_url: https://github.com/block/buzz-app
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 383

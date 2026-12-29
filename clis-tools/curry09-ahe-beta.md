@@ -3,7 +3,7 @@ name: curry09-ahe-beta
 type: clis-tools
 source_repo: Curry09/AHE-Beta
 source_url: https://github.com/Curry09/AHE-Beta
-license: unknown
+license: MIT
 ---
 # curry09-ahe-beta
 

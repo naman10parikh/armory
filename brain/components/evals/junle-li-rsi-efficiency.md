@@ -5,7 +5,7 @@ description: >
   A reproducible evaluation framework for studying the quality–efficiency trade-offs of recursive self-improvement methods across five benchmarks.
 source_repo: junle-li/RSI-Efficiency
 source_url: https://github.com/junle-li/RSI-Efficiency
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

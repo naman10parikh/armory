@@ -7,7 +7,7 @@ license: unknown
 ---
 # alonzuman-eve-agent
 
-eve-agent: cited by 1 practitioner note in the Sentinel brain.
+A general-purpose eve agent on Vercel, connected to an existing Linq iMessage number.
 
 **Source:** https://github.com/alonzuman/eve-agent
 

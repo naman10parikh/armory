@@ -5,7 +5,7 @@ description: >
   Collection of my Claude Skills
 source_repo: GitGotGood/claude-skills
 source_url: https://github.com/GitGotGood/claude-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

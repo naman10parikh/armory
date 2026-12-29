@@ -3,7 +3,7 @@ name: langchain-samples-persistent-agent
 type: memory
 source_repo: langchain-samples/Persistent-Agent
 source_url: https://github.com/langchain-samples/Persistent-Agent
-license: unknown
+license: MIT
 ---
 # langchain-samples-persistent-agent
 

@@ -3,7 +3,7 @@ name: open-compass-lawbench
 type: clis-tools
 source_repo: open-compass/LawBench
 source_url: https://github.com/open-compass/LawBench
-license: unknown
+license: Apache-2.0
 ---
 # open-compass-lawbench
 

@@ -5,7 +5,7 @@ description: >
   Proactive agent that grows with you
 source_repo: collaborative-agents/coco
 source_url: https://github.com/collaborative-agents/coco
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 77

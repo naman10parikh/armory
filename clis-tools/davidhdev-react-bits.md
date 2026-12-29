@@ -3,7 +3,7 @@ name: davidhdev-react-bits
 type: clis-tools
 source_repo: DavidHDev/react-bits
 source_url: https://github.com/DavidHDev/react-bits
-license: unknown
+license: custom, see the repository
 ---
 # davidhdev-react-bits
 

@@ -5,7 +5,7 @@ description: >
   Behavioral security testing for MCP servers
 source_repo: dynatrace-research/mcpvenom
 source_url: https://github.com/dynatrace-research/mcpvenom
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

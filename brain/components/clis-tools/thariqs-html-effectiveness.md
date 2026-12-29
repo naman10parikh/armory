@@ -2,10 +2,10 @@
 name: thariqs-html-effectiveness
 type: clis-tools
 description: >
-  html-effectiveness: cited by 1 practitioner note in the Sentinel brain.
+  Sample code. Not maintained and not accepting contributions.
 source_repo: ThariqS/html-effectiveness
 source_url: https://github.com/ThariqS/html-effectiveness
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 745
@@ -18,7 +18,7 @@ forks: 118
 pushed_at: "2026-07-03T17:39:45Z"
 ---
 ## What it is
-html-effectiveness: cited by 1 practitioner note in the Sentinel brain.
+Sample code. Not maintained and not accepting contributions.
 
 ## When to use it
 See the source: https://github.com/ThariqS/html-effectiveness

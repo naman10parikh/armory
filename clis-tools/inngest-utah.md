@@ -3,7 +3,7 @@ name: inngest-utah
 type: clis-tools
 source_repo: inngest/utah
 source_url: https://github.com/inngest/utah
-license: unknown
+license: Apache-2.0
 ---
 # inngest-utah
 

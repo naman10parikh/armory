@@ -3,7 +3,7 @@ name: jind11-medqa
 type: clis-tools
 source_repo: jind11/MedQA
 source_url: https://github.com/jind11/MedQA
-license: unknown
+license: MIT
 ---
 # jind11-medqa
 

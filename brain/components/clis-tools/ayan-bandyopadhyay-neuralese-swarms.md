@@ -5,7 +5,7 @@ description: >
   Hybrid Neuralese vs. Pure Vector Neuralese vs. English across heterogeneous frozen LLM swarms on MBPP and HotpotQA
 source_repo: Ayan-Bandyopadhyay/neuralese-swarms
 source_url: https://github.com/Ayan-Bandyopadhyay/neuralese-swarms
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19

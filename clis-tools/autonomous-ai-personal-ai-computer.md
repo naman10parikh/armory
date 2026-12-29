@@ -3,7 +3,7 @@ name: autonomous-ai-personal-ai-computer
 type: clis-tools
 source_repo: autonomous-ai/Personal-AI-Computer
 source_url: https://github.com/autonomous-ai/Personal-AI-Computer
-license: unknown
+license: MIT
 ---
 # autonomous-ai-personal-ai-computer
 

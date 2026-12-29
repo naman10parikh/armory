@@ -3,7 +3,7 @@ name: copilotkit-copilotkit
 type: clis-tools
 source_repo: CopilotKit/CopilotKit
 source_url: https://github.com/CopilotKit/CopilotKit
-license: unknown
+license: MIT
 ---
 # copilotkit-copilotkit
 

@@ -5,7 +5,7 @@ description: >
   AI video agents framework for next-gen video interactions and workflows.
 source_repo: video-db/Director
 source_url: https://github.com/video-db/Director
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1620

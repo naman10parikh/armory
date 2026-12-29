@@ -3,7 +3,7 @@ name: dannymac180-ace-platform
 type: clis-tools
 source_repo: DannyMac180/ace-platform
 source_url: https://github.com/DannyMac180/ace-platform
-license: unknown
+license: MIT
 ---
 # dannymac180-ace-platform
 

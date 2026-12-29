@@ -5,7 +5,7 @@ description: >
   Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦
 source_repo: JustVugg/colibri
 source_url: https://github.com/JustVugg/colibri
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 57831

@@ -5,7 +5,7 @@ description: >
   Build resilient agents.
 source_repo: langchain-ai/langgraph
 source_url: https://github.com/langchain-ai/langgraph
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 46799

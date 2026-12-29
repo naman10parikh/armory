@@ -5,7 +5,7 @@ description: >
   Automated Benchmarking of LLM Agents on Real-World Software Security Tasks [NeurIPS 2025]
 source_repo: SEC-bench/SEC-bench
 source_url: https://github.com/SEC-bench/SEC-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 117

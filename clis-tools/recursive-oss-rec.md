@@ -3,7 +3,7 @@ name: recursive-oss-rec
 type: clis-tools
 source_repo: recursive-oss/rec
 source_url: https://github.com/recursive-oss/rec
-license: unknown
+license: Apache-2.0
 ---
 # recursive-oss-rec
 

@@ -3,7 +3,7 @@ name: internlm-wildclawbench
 type: evals
 source_repo: InternLM/WildClawBench
 source_url: https://github.com/InternLM/WildClawBench
-license: unknown
+license: MIT
 ---
 # internlm-wildclawbench
 

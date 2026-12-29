@@ -5,7 +5,7 @@ description: >
   Build plugins that feel like native, first-class features of ChatGPT.
 source_repo: openai/mcp-extensions
 source_url: https://github.com/openai/mcp-extensions
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1253

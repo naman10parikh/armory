@@ -3,7 +3,7 @@ name: fieldsoftheworld-ftw-baselines
 type: clis-tools
 source_repo: fieldsoftheworld/ftw-baselines
 source_url: https://github.com/fieldsoftheworld/ftw-baselines
-license: unknown
+license: MIT
 ---
 # fieldsoftheworld-ftw-baselines
 

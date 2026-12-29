@@ -5,7 +5,7 @@ description: >
   Evaluating Side-Constraint Loss under Context Compaction Code and experiments for the paper. Do LLM agents still obey your standing instructions after their context gets compacted?
 source_repo: ZhiqiEliWang/compaction-integrity
 source_url: https://github.com/ZhiqiEliWang/compaction-integrity
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13

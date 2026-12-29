@@ -3,7 +3,7 @@ name: openjiuwen-ai-agent-core
 type: clis-tools
 source_repo: openJiuwen-ai/agent-core
 source_url: https://github.com/openJiuwen-ai/agent-core
-license: unknown
+license: Apache-2.0
 ---
 # openjiuwen-ai-agent-core
 

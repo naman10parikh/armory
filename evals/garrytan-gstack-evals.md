@@ -3,7 +3,7 @@ name: garrytan-gstack-evals
 type: evals
 source_repo: garrytan/gstack-evals
 source_url: https://github.com/garrytan/gstack-evals
-license: unknown
+license: MIT
 ---
 # garrytan-gstack-evals
 

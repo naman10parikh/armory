@@ -3,7 +3,7 @@ name: warpdotdev-warp
 type: clis-tools
 source_repo: warpdotdev/warp
 source_url: https://github.com/warpdotdev/warp
-license: unknown
+license: AGPL-3.0
 ---
 # warpdotdev-warp
 

@@ -5,7 +5,7 @@ description: >
   Public benchmarks for Redpine's products, starting with Redpine Science.
 source_repo: redpine-ai/benchmarks
 source_url: https://github.com/redpine-ai/benchmarks
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

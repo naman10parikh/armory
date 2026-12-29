@@ -5,7 +5,7 @@ description: >
   SIA is a Self Improving AI framework to autonomously improve the performance of any AI system (Model / Agent) on a benchmark task.
 source_repo: hexo-ai/sia
 source_url: https://github.com/hexo-ai/sia
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2185

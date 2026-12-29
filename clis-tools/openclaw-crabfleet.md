@@ -3,7 +3,7 @@ name: openclaw-crabfleet
 type: clis-tools
 source_repo: openclaw/crabfleet
 source_url: https://github.com/openclaw/crabfleet
-license: unknown
+license: MIT
 ---
 # openclaw-crabfleet
 

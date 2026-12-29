@@ -5,7 +5,7 @@ description: >
   The life-sciences knowledge layer for AI agents
 source_repo: petroni-lab/librarian
 source_url: https://github.com/petroni-lab/librarian
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 54

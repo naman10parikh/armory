@@ -2,7 +2,7 @@
 name: luojiazhishu-masta
 type: clis-tools
 description: >
-  MASTA: cited by 1 practitioner note in the Sentinel brain.
+  This archive accompanies the MASTA submission. It bundles the system source code, experiment runners, the renumbered benchmark dataset, the raw run artefacts, and the figures referenced in the paper, sized so that all...
 source_repo: luojiazhishu/masta
 source_url: https://github.com/luojiazhishu/masta
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-02T03:34:08Z"
 ---
 ## What it is
-MASTA: cited by 1 practitioner note in the Sentinel brain.
+This archive accompanies the MASTA submission. It bundles the system source code, experiment runners, the renumbered benchmark dataset, the raw run artefacts, and the figures referenced in the paper, sized so that all...
 
 ## When to use it
 See the source: https://github.com/luojiazhishu/masta

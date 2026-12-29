@@ -5,7 +5,7 @@ description: >
   ParaView-MCP integrates multimodal LLMs with ParaView via Model Context Protocol, enabling natural language control of scientific visualizations. The agent observes the viewport for visual feedback, making complex visualization tool accessible to all users while providing intelligent automation for experts.
 source_repo: LLNL/paraview_mcp
 source_url: https://github.com/LLNL/paraview_mcp
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 81

@@ -3,7 +3,7 @@ name: ridxm-hivememory
 type: memory
 source_repo: ridxm/hivememory
 source_url: https://github.com/ridxm/hivememory
-license: unknown
+license: MIT
 ---
 # ridxm-hivememory
 

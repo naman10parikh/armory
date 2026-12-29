@@ -5,7 +5,7 @@ description: >
   Self-hosted TypeScript agent runtime with durable approvals and verifiable run records. Own it, approve it, audit it.
 source_repo: open-multi-agent/open-multi-agent
 source_url: https://github.com/open-multi-agent/open-multi-agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7199

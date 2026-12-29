@@ -5,7 +5,7 @@ description: >
   Think with AI beyond the chat box. A shared canvas for handwriting, equations, diagrams, and spatial reasoning.
 source_repo: penecho/penecho
 source_url: https://github.com/penecho/penecho
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2542

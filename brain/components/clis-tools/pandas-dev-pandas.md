@@ -5,7 +5,7 @@ description: >
   Flexible and powerful data analysis / manipulation library for Python, providing labeled data structures similar to R data.frame objects, statistical functions, and much more
 source_repo: pandas-dev/pandas
 source_url: https://github.com/pandas-dev/pandas
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 50996

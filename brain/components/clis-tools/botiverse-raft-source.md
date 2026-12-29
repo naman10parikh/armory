@@ -5,7 +5,7 @@ description: >
   Raft source-available release mirror. One snapshot commit per release; pull requests are not accepted.
 source_repo: botiverse/raft-source
 source_url: https://github.com/botiverse/raft-source
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 884

@@ -5,7 +5,7 @@ description: >
   28 AI skills that simulate real VCs. Make Claude Code, Cursor, or ChatGPT act like Sequoia, a16z, YC, Benchmark, and 24 more.
 source_repo: xiapeli/vc-skills
 source_url: https://github.com/xiapeli/vc-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38

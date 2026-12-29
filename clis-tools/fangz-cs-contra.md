@@ -3,7 +3,7 @@ name: fangz-cs-contra
 type: clis-tools
 source_repo: fangz-cs/Contra
 source_url: https://github.com/fangz-cs/Contra
-license: unknown
+license: Apache-2.0
 ---
 # fangz-cs-contra
 

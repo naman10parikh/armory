@@ -5,7 +5,7 @@ description: >
   An open-source framework for making universal native apps with React. Expo runs on Android, iOS, and the web.
 source_repo: expo/expo
 source_url: https://github.com/expo/expo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 54292

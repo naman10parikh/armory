@@ -3,7 +3,7 @@ name: rtk-ai-rtk
 type: clis-tools
 source_repo: rtk-ai/rtk
 source_url: https://github.com/rtk-ai/rtk
-license: unknown
+license: Apache-2.0
 ---
 # rtk-ai-rtk
 

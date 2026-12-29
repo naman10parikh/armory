@@ -3,7 +3,7 @@ name: rust-gpu-rust-cuda
 type: clis-tools
 source_repo: Rust-GPU/rust-cuda
 source_url: https://github.com/Rust-GPU/rust-cuda
-license: unknown
+license: Apache-2.0
 ---
 # rust-gpu-rust-cuda
 

@@ -3,7 +3,7 @@ name: cartert27-scion
 type: clis-tools
 source_repo: CarterT27/scion
 source_url: https://github.com/CarterT27/scion
-license: unknown
+license: Apache-2.0
 ---
 # cartert27-scion
 

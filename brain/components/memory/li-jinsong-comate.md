@@ -5,7 +5,7 @@ description: >
   [ICLR 2027] Official repository of "CoMATE: Consolidating Memory Across Trajectories for Long-Horizon Interactive Exploration"
 source_repo: Li-Jinsong/CoMATE
 source_url: https://github.com/Li-Jinsong/CoMATE
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 18

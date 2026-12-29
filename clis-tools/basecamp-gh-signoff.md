@@ -3,7 +3,7 @@ name: basecamp-gh-signoff
 type: clis-tools
 source_repo: basecamp/gh-signoff
 source_url: https://github.com/basecamp/gh-signoff
-license: unknown
+license: MIT
 ---
 # basecamp-gh-signoff
 

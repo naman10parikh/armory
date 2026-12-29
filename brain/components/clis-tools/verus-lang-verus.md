@@ -5,7 +5,7 @@ description: >
   Verified Rust for low-level systems code
 source_repo: verus-lang/verus
 source_url: https://github.com/verus-lang/verus
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4533

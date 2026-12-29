@@ -5,7 +5,7 @@ description: >
   AmphionLive: An open-source full-duplex voice interaction agent. Open models, data, and harness. Research preview for full-duplex voice features in SkyDive.
 source_repo: AmphionTeam/AmphionLive
 source_url: https://github.com/AmphionTeam/AmphionLive
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 539

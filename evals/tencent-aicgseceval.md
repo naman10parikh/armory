@@ -3,7 +3,7 @@ name: tencent-aicgseceval
 type: evals
 source_repo: Tencent/AICGSecEval
 source_url: https://github.com/Tencent/AICGSecEval
-license: unknown
+license: custom, see the repository
 ---
 # tencent-aicgseceval
 

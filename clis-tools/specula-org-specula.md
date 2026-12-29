@@ -3,7 +3,7 @@ name: specula-org-specula
 type: clis-tools
 source_repo: specula-org/specula
 source_url: https://github.com/specula-org/specula
-license: unknown
+license: Apache-2.0
 ---
 # specula-org-specula
 

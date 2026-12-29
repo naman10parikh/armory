@@ -5,7 +5,7 @@ description: >
   Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.
 source_repo: kalil0321/reverse-api-engineer
 source_url: https://github.com/kalil0321/reverse-api-engineer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11327

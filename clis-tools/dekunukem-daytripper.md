@@ -3,7 +3,7 @@ name: dekunukem-daytripper
 type: clis-tools
 source_repo: dekuNukem/daytripper
 source_url: https://github.com/dekuNukem/daytripper
-license: unknown
+license: MIT
 ---
 # dekunukem-daytripper
 

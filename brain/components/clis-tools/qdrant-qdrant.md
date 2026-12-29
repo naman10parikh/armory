@@ -5,7 +5,7 @@ description: >
   Qdrant - High-performance, massive-scale Vector Database and Vector Search Engine for the next generation of AI. Also available in the cloud https://cloud.qdrant.io/
 source_repo: qdrant/qdrant
 source_url: https://github.com/qdrant/qdrant
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 36204

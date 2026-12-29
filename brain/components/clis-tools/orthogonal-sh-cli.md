@@ -5,7 +5,7 @@ description: >
   CLI to access all APIs on the Orthogonal platform
 source_repo: orthogonal-sh/cli
 source_url: https://github.com/orthogonal-sh/cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

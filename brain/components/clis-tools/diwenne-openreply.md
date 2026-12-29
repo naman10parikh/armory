@@ -5,7 +5,7 @@ description: >
   The open-source Manychat alternative
 source_repo: diwenne/openreply
 source_url: https://github.com/diwenne/openreply
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4027

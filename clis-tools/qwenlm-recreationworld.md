@@ -3,7 +3,7 @@ name: qwenlm-recreationworld
 type: clis-tools
 source_repo: QwenLM/RecreationWorld
 source_url: https://github.com/QwenLM/RecreationWorld
-license: unknown
+license: MIT
 ---
 # qwenlm-recreationworld
 

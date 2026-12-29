@@ -5,7 +5,7 @@ description: >
   [EMNLP 2026] Reasoning and Tool-use Compete in Agentic RL: From Quantifying Interference to Disentangled Tuning
 source_repo: sheriyuo/DART
 source_url: https://github.com/sheriyuo/DART
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 35

@@ -3,7 +3,7 @@ name: dmmulroy-anti-slop
 type: clis-tools
 source_repo: dmmulroy/anti-slop
 source_url: https://github.com/dmmulroy/anti-slop
-license: unknown
+license: MIT
 ---
 # dmmulroy-anti-slop
 

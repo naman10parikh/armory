@@ -5,7 +5,7 @@ description: >
   it crawls your imessages. crawlkit-pilled repo
 source_repo: openclaw/imsgcrawl
 source_url: https://github.com/openclaw/imsgcrawl
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 125

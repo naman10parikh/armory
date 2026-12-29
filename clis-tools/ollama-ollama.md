@@ -3,7 +3,7 @@ name: ollama-ollama
 type: clis-tools
 source_repo: ollama/ollama
 source_url: https://github.com/ollama/ollama
-license: unknown
+license: MIT
 ---
 # ollama-ollama
 

@@ -3,7 +3,7 @@ name: databricks-solutions-consort
 type: clis-tools
 source_repo: databricks-solutions/consort
 source_url: https://github.com/databricks-solutions/consort
-license: unknown
+license: custom, see the repository
 ---
 # databricks-solutions-consort
 

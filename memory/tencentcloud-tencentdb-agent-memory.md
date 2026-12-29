@@ -3,7 +3,7 @@ name: tencentcloud-tencentdb-agent-memory
 type: memory
 source_repo: TencentCloud/TencentDB-Agent-Memory
 source_url: https://github.com/TencentCloud/TencentDB-Agent-Memory
-license: unknown
+license: custom, see the repository
 ---
 # tencentcloud-tencentdb-agent-memory
 

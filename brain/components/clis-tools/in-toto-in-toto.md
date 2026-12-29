@@ -5,7 +5,7 @@ description: >
   in-toto is a framework to protect supply chain integrity.
 source_repo: in-toto/in-toto
 source_url: https://github.com/in-toto/in-toto
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1076

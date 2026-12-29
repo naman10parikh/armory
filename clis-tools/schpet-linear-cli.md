@@ -3,7 +3,7 @@ name: schpet-linear-cli
 type: clis-tools
 source_repo: schpet/linear-cli
 source_url: https://github.com/schpet/linear-cli
-license: unknown
+license: ISC
 ---
 # schpet-linear-cli
 

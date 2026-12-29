@@ -5,7 +5,7 @@ description: >
   Multi-UAV coordination console for manual and LLM-driven missions
 source_repo: Admire-ljb/AeroWeaver
 source_url: https://github.com/Admire-ljb/AeroWeaver
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25

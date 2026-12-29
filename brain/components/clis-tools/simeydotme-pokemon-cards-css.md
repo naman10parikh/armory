@@ -5,7 +5,7 @@ description: >
   A collection of advanced CSS styles to create realistic-looking effects for the faces of Pokemon cards.
 source_repo: simeydotme/pokemon-cards-css
 source_url: https://github.com/simeydotme/pokemon-cards-css
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8610

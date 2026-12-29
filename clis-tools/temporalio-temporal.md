@@ -3,7 +3,7 @@ name: temporalio-temporal
 type: clis-tools
 source_repo: temporalio/temporal
 source_url: https://github.com/temporalio/temporal
-license: unknown
+license: MIT
 ---
 # temporalio-temporal
 

@@ -3,7 +3,7 @@ name: benjitaylor-agentation
 type: clis-tools
 source_repo: benjitaylor/agentation
 source_url: https://github.com/benjitaylor/agentation
-license: unknown
+license: custom, see the repository
 ---
 # benjitaylor-agentation
 

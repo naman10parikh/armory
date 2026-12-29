@@ -3,7 +3,7 @@ name: polymarket-py-clob-client
 type: clis-tools
 source_repo: Polymarket/py-clob-client
 source_url: https://github.com/Polymarket/py-clob-client
-license: unknown
+license: MIT
 ---
 # polymarket-py-clob-client
 

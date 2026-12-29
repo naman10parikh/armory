@@ -5,7 +5,7 @@ description: >
   The Agent Harness for AI-Human Collaboration, inspired by the AI-DLC (AI-Driven Development Lifecycle)
 source_repo: Chorus-AIDLC/Chorus
 source_url: https://github.com/Chorus-AIDLC/Chorus
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1248

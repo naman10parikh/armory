@@ -3,7 +3,7 @@ name: deeplearning-wisc-mad-identity-bias
 type: clis-tools
 source_repo: deeplearning-wisc/MAD-identity-bias
 source_url: https://github.com/deeplearning-wisc/MAD-identity-bias
-license: unknown
+license: MIT
 ---
 # deeplearning-wisc-mad-identity-bias
 

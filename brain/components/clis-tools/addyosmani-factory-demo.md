@@ -5,7 +5,7 @@ description: >
   A worked TMDB demo of Factory's issue-to-verified-draft-PR software development loop.
 source_repo: addyosmani/factory-demo
 source_url: https://github.com/addyosmani/factory-demo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12

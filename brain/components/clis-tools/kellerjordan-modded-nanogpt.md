@@ -5,7 +5,7 @@ description: >
   NanoGPT (124M) in 90 seconds
 source_repo: KellerJordan/modded-nanogpt
 source_url: https://github.com/KellerJordan/modded-nanogpt
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6130

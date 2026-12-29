@@ -3,7 +3,7 @@ name: unconv-ai-un-0
 type: clis-tools
 source_repo: unconv-ai/Un-0
 source_url: https://github.com/unconv-ai/Un-0
-license: unknown
+license: MIT
 ---
 # unconv-ai-un-0
 

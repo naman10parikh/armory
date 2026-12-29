@@ -5,7 +5,7 @@ description: >
   Give your coding agent the power to write and run agent evals.
 source_repo: raindrop-ai/workshop
 source_url: https://github.com/raindrop-ai/workshop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1144

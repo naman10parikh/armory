@@ -5,7 +5,7 @@ description: >
   Stateful agents that are like people, with memory, identity, and the ability to learn and adapt
 source_repo: letta-ai/letta-code
 source_url: https://github.com/letta-ai/letta-code
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4071

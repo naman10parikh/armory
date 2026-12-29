@@ -3,7 +3,7 @@ name: fivethirtyeight-data
 type: clis-tools
 source_repo: fivethirtyeight/data
 source_url: https://github.com/fivethirtyeight/data/tree/master/riddler-castles
-license: unknown
+license: CC-BY-4.0
 ---
 # fivethirtyeight-data
 

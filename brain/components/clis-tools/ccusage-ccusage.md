@@ -5,7 +5,7 @@ description: >
   npx ccusage
 source_repo: ccusage/ccusage
 source_url: https://github.com/ccusage/ccusage
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20072

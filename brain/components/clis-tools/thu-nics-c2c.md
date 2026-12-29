@@ -5,7 +5,7 @@ description: >
   [ICLR'26] The official code implementation for "Cache-to-Cache: Direct Semantic Communication Between Large Language Models"
 source_repo: thu-nics/C2C
 source_url: https://github.com/thu-nics/C2C
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 805

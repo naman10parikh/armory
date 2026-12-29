@@ -5,7 +5,7 @@ description: >
   Beautiful, AI-native markdown IDE and LLM wiki
 source_repo: inkeep/open-knowledge
 source_url: https://github.com/inkeep/open-knowledge
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5057

@@ -5,7 +5,7 @@ description: >
   A library of behaviors for agents to build and drive the next generation of user interfaces.
 source_repo: vercel-labs/ui
 source_url: https://github.com/vercel-labs/ui
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9313

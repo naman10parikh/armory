@@ -3,7 +3,7 @@ name: semgrep-semgrep
 type: clis-tools
 source_repo: semgrep/semgrep
 source_url: https://github.com/semgrep/semgrep
-license: unknown
+license: LGPL-2.1
 ---
 # semgrep-semgrep
 

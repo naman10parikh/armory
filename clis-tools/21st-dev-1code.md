@@ -3,7 +3,7 @@ name: 21st-dev-1code
 type: clis-tools
 source_repo: 21st-dev/1code
 source_url: https://github.com/21st-dev/1code
-license: unknown
+license: Apache-2.0
 ---
 # 21st-dev-1code
 

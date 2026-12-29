@@ -3,7 +3,7 @@ name: williamcodes-who-verifies-the-tools
 type: clis-tools
 source_repo: williamcodes/who-verifies-the-tools
 source_url: https://github.com/williamcodes/who-verifies-the-tools
-license: unknown
+license: MIT
 ---
 # williamcodes-who-verifies-the-tools
 

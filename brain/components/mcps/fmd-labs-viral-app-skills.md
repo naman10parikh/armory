@@ -5,7 +5,7 @@ description: >
   viral.app MCP: cited by 1 practitioner note in the Sentinel brain.
 source_repo: fmd-labs/viral-app-skills
 source_url: https://github.com/fmd-labs/viral-app-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

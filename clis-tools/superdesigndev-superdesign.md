@@ -3,7 +3,7 @@ name: superdesigndev-superdesign
 type: clis-tools
 source_repo: superdesigndev/superdesign
 source_url: https://github.com/superdesigndev/superdesign
-license: unknown
+license: custom, see the repository
 ---
 # superdesigndev-superdesign
 

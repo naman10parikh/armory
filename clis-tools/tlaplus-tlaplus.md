@@ -3,7 +3,7 @@ name: tlaplus-tlaplus
 type: clis-tools
 source_repo: tlaplus/tlaplus
 source_url: https://github.com/tlaplus/tlaplus
-license: unknown
+license: MIT
 ---
 # tlaplus-tlaplus
 

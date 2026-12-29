@@ -2,7 +2,7 @@
 name: yoyoshikc-openloopevolve
 type: clis-tools
 description: >
-  OpenLoopEvolve: cited by 1 practitioner note in the Sentinel brain.
+  OpenLoopEvolve is a verifiable self-evolution framework designed to improve loop policies for long-horizon, complex tasks.
 source_repo: yoyoshikc/OpenLoopEvolve
 source_url: https://github.com/yoyoshikc/OpenLoopEvolve
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-08-07T10:05:22Z"
 ---
 ## What it is
-OpenLoopEvolve: cited by 1 practitioner note in the Sentinel brain.
+OpenLoopEvolve is a verifiable self-evolution framework designed to improve loop policies for long-horizon, complex tasks.
 
 ## When to use it
 See the source: https://github.com/yoyoshikc/OpenLoopEvolve

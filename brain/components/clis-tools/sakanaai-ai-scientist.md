@@ -5,7 +5,7 @@ description: >
   The AI Scientist: Towards Fully Automated Open-Ended Scientific Discovery 🧑‍🔬
 source_repo: SakanaAI/AI-Scientist
 source_url: https://github.com/SakanaAI/AI-Scientist
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15178

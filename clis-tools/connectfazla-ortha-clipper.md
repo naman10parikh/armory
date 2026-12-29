@@ -3,7 +3,7 @@ name: connectfazla-ortha-clipper
 type: clis-tools
 source_repo: connectfazla/ortha-clipper
 source_url: https://github.com/connectfazla/ortha-clipper
-license: unknown
+license: MIT
 ---
 # connectfazla-ortha-clipper
 

@@ -5,7 +5,7 @@ description: >
   Convert Word, PowerPoint, Excel, OpenDocument, RTF, EPUB, CSV, and PDF to clean Markdown. Built in Rust, with Node.js and Python bindings.
 source_repo: firecrawl/anydoc
 source_url: https://github.com/firecrawl/anydoc
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 24113

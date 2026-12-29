@@ -3,7 +3,7 @@ name: chaseai-yt-claudex-loop
 type: clis-tools
 source_repo: chaseai-yt/claudex-loop
 source_url: https://github.com/chaseai-yt/claudex-loop
-license: unknown
+license: custom, see the repository
 ---
 # chaseai-yt-claudex-loop
 

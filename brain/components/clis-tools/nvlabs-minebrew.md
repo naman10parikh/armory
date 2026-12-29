@@ -5,7 +5,7 @@ description: >
   Your personal RL infra to train custom agents.
 source_repo: NVlabs/MineBrew
 source_url: https://github.com/NVlabs/MineBrew
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21

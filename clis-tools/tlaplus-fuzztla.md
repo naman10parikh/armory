@@ -3,7 +3,7 @@ name: tlaplus-fuzztla
 type: clis-tools
 source_repo: tlaplus/fuzztla
 source_url: https://github.com/tlaplus/fuzztla
-license: unknown
+license: Apache-2.0
 ---
 # tlaplus-fuzztla
 

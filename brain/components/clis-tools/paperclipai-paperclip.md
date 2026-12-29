@@ -5,7 +5,7 @@ description: >
   The open-source app everyone uses to manage agents at work
 source_repo: paperclipai/paperclip
 source_url: https://github.com/paperclipai/paperclip
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 124970

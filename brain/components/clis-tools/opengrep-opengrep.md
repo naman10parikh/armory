@@ -5,7 +5,7 @@ description: >
   🔎 Static code analysis engine to find security issues in code.
 source_repo: opengrep/opengrep
 source_url: https://github.com/opengrep/opengrep
-license: unknown
+license: LGPL-2.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3564

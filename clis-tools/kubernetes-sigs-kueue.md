@@ -3,7 +3,7 @@ name: kubernetes-sigs-kueue
 type: clis-tools
 source_repo: kubernetes-sigs/kueue
 source_url: https://github.com/kubernetes-sigs/kueue
-license: unknown
+license: Apache-2.0
 ---
 # kubernetes-sigs-kueue
 

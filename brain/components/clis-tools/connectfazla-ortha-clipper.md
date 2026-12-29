@@ -5,7 +5,7 @@ description: >
   AI GTA 6 stream clipper for Claude Code: turn Twitch & YouTube streams (live or VOD) into captioned 9:16 TikToks, Shorts and Reels. Chat-spike detection, auto facecam framing, word-by-word captions. No API keys.
 source_repo: connectfazla/ortha-clipper
 source_url: https://github.com/connectfazla/ortha-clipper
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

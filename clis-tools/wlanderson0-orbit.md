@@ -3,7 +3,7 @@ name: wlanderson0-orbit
 type: clis-tools
 source_repo: wlanderson0/orbit
 source_url: https://github.com/wlanderson0/orbit
-license: unknown
+license: Apache-2.0
 ---
 # wlanderson0-orbit
 

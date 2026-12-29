@@ -5,7 +5,7 @@ description: >
   [ICML 2026 Spotlight] Latent Collaboration in Multi-Agent Systems
 source_repo: Gen-Verse/LatentMAS
 source_url: https://github.com/Gen-Verse/LatentMAS
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1239

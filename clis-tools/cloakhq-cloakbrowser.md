@@ -3,7 +3,7 @@ name: cloakhq-cloakbrowser
 type: clis-tools
 source_repo: CloakHQ/CloakBrowser
 source_url: https://github.com/CloakHQ/CloakBrowser
-license: unknown
+license: MIT
 ---
 # cloakhq-cloakbrowser
 

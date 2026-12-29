@@ -5,7 +5,7 @@ description: >
   HaluMem is the first operation level hallucination evaluation benchmark tailored to agent memory systems.
 source_repo: MemTensor/HaluMem
 source_url: https://github.com/MemTensor/HaluMem
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 184

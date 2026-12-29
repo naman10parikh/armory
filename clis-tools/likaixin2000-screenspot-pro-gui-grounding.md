@@ -3,7 +3,7 @@ name: likaixin2000-screenspot-pro-gui-grounding
 type: clis-tools
 source_repo: likaixin2000/screenspot-pro-gui-grounding
 source_url: https://github.com/likaixin2000/screenspot-pro-gui-grounding
-license: unknown
+license: MIT
 ---
 # likaixin2000-screenspot-pro-gui-grounding
 

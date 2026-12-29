@@ -5,7 +5,7 @@ description: >
   Integuru builds customer-permissioned API integrations for platforms without open APIs, in minutes. This repo is the 2024 v0 prototype. Use the new CLI: npm install -g integuru
 source_repo: Integuru-AI/Integuru
 source_url: https://github.com/Integuru-AI/Integuru
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4810

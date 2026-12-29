@@ -5,7 +5,7 @@ description: >
   First public implementation of XKV (arXiv:2608.20617) — latent KV-cache communication between two frozen heterogeneous LLMs — extended across multiple turns. 30-cell reproduction, 54-cell ablations, 84 trained translators.
 source_repo: batuhanzorbeyzengin/kvloom
 source_url: https://github.com/batuhanzorbeyzengin/kvloom
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

@@ -3,7 +3,7 @@ name: mintlify-agent-traffic
 type: clis-tools
 source_repo: mintlify/agent-traffic
 source_url: https://github.com/mintlify/agent-traffic
-license: unknown
+license: MIT
 ---
 # mintlify-agent-traffic
 

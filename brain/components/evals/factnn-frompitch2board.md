@@ -5,7 +5,7 @@ description: >
   FromPitch2Board: a deterministic benchmark for long-horizon football-management LLM agents
 source_repo: factnn/FromPitch2Board
 source_url: https://github.com/factnn/FromPitch2Board
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

@@ -5,7 +5,7 @@ description: >
   A cross-platform GUI automation Python module for human beings. Used to programmatically control the mouse & keyboard.
 source_repo: asweigart/pyautogui
 source_url: https://github.com/asweigart/pyautogui
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12794

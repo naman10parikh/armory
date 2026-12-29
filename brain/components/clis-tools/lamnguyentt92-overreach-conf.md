@@ -2,10 +2,10 @@
 name: lamnguyentt92-overreach-conf
 type: clis-tools
 description: >
-  OverReach artifact: cited by 1 practitioner note in the Sentinel brain.
+  An MCP gateway authorizes each tool call by the tool name and its arguments, for example issueread(method=getblockedby) pinned to issue u/journal#1.
 source_repo: lamnguyentt92/overreach-conf
 source_url: https://github.com/lamnguyentt92/overreach-conf
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-22T07:58:42Z"
 ---
 ## What it is
-OverReach artifact: cited by 1 practitioner note in the Sentinel brain.
+An MCP gateway authorizes each tool call by the tool name and its arguments, for example issueread(method=getblockedby) pinned to issue u/journal#1.
 
 ## When to use it
 See the source: https://github.com/lamnguyentt92/overreach-conf

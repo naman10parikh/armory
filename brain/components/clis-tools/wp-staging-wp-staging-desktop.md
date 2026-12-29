@@ -5,7 +5,7 @@ description: >
   Create local WordPress sites with the WP Staging Desktop app
 source_repo: wp-staging/wp-staging-desktop
 source_url: https://github.com/wp-staging/wp-staging-desktop
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

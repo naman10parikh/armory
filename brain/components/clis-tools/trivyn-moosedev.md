@@ -2,10 +2,10 @@
 name: trivyn-moosedev
 type: clis-tools
 description: >
-  MOOSEDev: cited by 1 practitioner note in the Sentinel brain.
+  MOOSEDev is a local project-memory service that helps coding agents and humans preserve and recover the reasoning behind a software project.
 source_repo: Trivyn/moosedev
 source_url: https://github.com/Trivyn/moosedev
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-22T17:42:15Z"
 ---
 ## What it is
-MOOSEDev: cited by 1 practitioner note in the Sentinel brain.
+MOOSEDev is a local project-memory service that helps coding agents and humans preserve and recover the reasoning behind a software project.
 
 ## When to use it
 See the source: https://github.com/Trivyn/moosedev

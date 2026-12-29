@@ -5,7 +5,7 @@ description: >
   AGGREGATION — 1005 Claude Code subagents from 10 open-source projects. Full credit to original authors (see ATTRIBUTION.md).
 source_repo: nedzreclassified/massive-agent-repo-1003
 source_url: https://github.com/nedzreclassified/massive-agent-repo-1003
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10

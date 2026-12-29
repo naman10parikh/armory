@@ -2,7 +2,7 @@
 name: cyberai-lab-runi-lsabre
 type: clis-tools
 description: >
-  LSABRE: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the implementation and adversarial dataset for the paper "Breaking and Defending LLM-Powered Social Media Bot Detection Systems".
 source_repo: cyberai-lab-runi/LSABRE
 source_url: https://github.com/cyberai-lab-runi/LSABRE
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-05-10T18:21:34Z"
 ---
 ## What it is
-LSABRE: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the implementation and adversarial dataset for the paper "Breaking and Defending LLM-Powered Social Media Bot Detection Systems".
 
 ## When to use it
 See the source: https://github.com/cyberai-lab-runi/LSABRE

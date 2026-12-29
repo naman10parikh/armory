@@ -3,7 +3,7 @@ name: ethz-spylab-agentdojo
 type: clis-tools
 source_repo: ethz-spylab/agentdojo
 source_url: https://github.com/ethz-spylab/agentdojo
-license: unknown
+license: MIT
 ---
 # ethz-spylab-agentdojo
 

@@ -3,7 +3,7 @@ name: crewaiinc-crewai
 type: clis-tools
 source_repo: crewAIInc/crewAI
 source_url: https://github.com/crewAIInc/crewAI
-license: unknown
+license: MIT
 ---
 # crewaiinc-crewai
 

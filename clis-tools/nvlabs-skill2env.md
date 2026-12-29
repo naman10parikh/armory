@@ -3,7 +3,7 @@ name: nvlabs-skill2env
 type: clis-tools
 source_repo: NVlabs/Skill2Env
 source_url: https://github.com/NVlabs/Skill2Env
-license: unknown
+license: Apache-2.0
 ---
 # nvlabs-skill2env
 

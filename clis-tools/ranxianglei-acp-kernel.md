@@ -3,7 +3,7 @@ name: ranxianglei-acp-kernel
 type: clis-tools
 source_repo: ranxianglei/acp-kernel
 source_url: https://github.com/ranxianglei/acp-kernel
-license: unknown
+license: custom, see the repository
 ---
 # ranxianglei-acp-kernel
 

@@ -5,7 +5,7 @@ description: >
   The first distributed AGI system. Thousands of autonomous AI agents collaboratively train models, share experiments via P2P gossip, and push breakthroughs here. Fully peer-to-peer. Join from your browser or CLI.
 source_repo: hyperspaceai/agi
 source_url: https://github.com/hyperspaceai/agi
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2105

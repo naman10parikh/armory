@@ -5,7 +5,7 @@ description: >
   Type definitions for the latest Obsidian API.
 source_repo: obsidianmd/obsidian-api
 source_url: https://github.com/obsidianmd/obsidian-api
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2375

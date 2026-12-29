@@ -5,7 +5,7 @@ description: >
   [NeurIPS 2024] OSWorld: Benchmarking Multimodal Agents for Open-Ended Tasks in Real Computer Environments
 source_repo: xlang-ai/OSWorld
 source_url: https://github.com/xlang-ai/OSWorld
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3338

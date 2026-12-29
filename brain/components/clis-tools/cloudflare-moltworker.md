@@ -5,7 +5,7 @@ description: >
   Run OpenClaw, (formerly Moltbot, formerly Clawdbot) on Cloudflare Workers
 source_repo: cloudflare/moltworker
 source_url: https://github.com/cloudflare/moltworker
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9934

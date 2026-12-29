@@ -5,7 +5,7 @@ description: >
   Enlightened library to convert HTML and CSS to SVG
 source_repo: vercel/satori
 source_url: https://github.com/vercel/satori
-license: unknown
+license: MPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14327

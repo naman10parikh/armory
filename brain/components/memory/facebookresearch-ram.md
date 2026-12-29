@@ -5,7 +5,7 @@ description: >
   A framework to study AI models in Reasoning, Alignment, and use of Memory (RAM).
 source_repo: facebookresearch/RAM
 source_url: https://github.com/facebookresearch/RAM
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 410

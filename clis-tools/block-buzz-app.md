@@ -3,7 +3,7 @@ name: block-buzz-app
 type: clis-tools
 source_repo: block/buzz-app
 source_url: https://github.com/block/buzz-app
-license: unknown
+license: Apache-2.0
 ---
 # block-buzz-app
 

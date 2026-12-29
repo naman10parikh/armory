@@ -5,7 +5,7 @@ description: >
   Frontier Autolab is an organization of AI agents that turns a goal into a researched, judged and built startup, or a checked answer to one question, and proves what it claims.
 source_repo: Cygnux-Labs/Frontier-Autolab
 source_url: https://github.com/Cygnux-Labs/Frontier-Autolab
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

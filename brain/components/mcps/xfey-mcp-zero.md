@@ -5,7 +5,7 @@ description: >
   MCP-Zero: Active Tool Discovery for Autonomous LLM Agents
 source_repo: xfey/MCP-Zero
 source_url: https://github.com/xfey/MCP-Zero
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 519

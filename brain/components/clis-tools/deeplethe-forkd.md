@@ -5,7 +5,7 @@ description: >
   Run thousands of AI agent sandboxes on the cheapest machines.
 source_repo: deeplethe/forkd
 source_url: https://github.com/deeplethe/forkd
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6093

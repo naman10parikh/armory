@@ -5,7 +5,7 @@ description: >
   Open-source SwiftUI app builder.
 source_repo: 10x-app-builder/10x
 source_url: https://github.com/10x-app-builder/10x
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 292

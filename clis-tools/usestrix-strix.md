@@ -3,7 +3,7 @@ name: usestrix-strix
 type: clis-tools
 source_repo: usestrix/strix
 source_url: https://github.com/usestrix/strix
-license: unknown
+license: Apache-2.0
 ---
 # usestrix-strix
 

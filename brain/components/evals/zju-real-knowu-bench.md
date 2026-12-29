@@ -5,7 +5,7 @@ description: >
   Official code for "KnowU-Bench: Towards Interactive, Proactive, and Personalized Mobile Agent Evaluation"
 source_repo: ZJU-REAL/KnowU-Bench
 source_url: https://github.com/ZJU-REAL/KnowU-Bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 83

@@ -5,7 +5,7 @@ description: >
   A design skill for building thoughtful, polished interfaces and avoiding generic AI-generated UI. Better design decisions, less AI slop
 source_repo: Surajmaurya1/anti-slop-ui
 source_url: https://github.com/Surajmaurya1/anti-slop-ui
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

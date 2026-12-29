@@ -3,7 +3,7 @@ name: anomalyco-opencode
 type: clis-tools
 source_repo: anomalyco/opencode
 source_url: https://github.com/anomalyco/opencode
-license: unknown
+license: MIT
 ---
 # anomalyco-opencode
 

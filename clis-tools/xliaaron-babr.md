@@ -7,7 +7,7 @@ license: unknown
 ---
 # xliaaron-babr
 
-BABR: cited by 1 practitioner note in the Sentinel brain.
+Boundary-Adaptive Bellman Routing (BABR) is a framework for minimizing expected trajectory cost in multi-stage large language model (LLM) routing, subject to explicit selective-risk and minimum-automation-coverage...
 
 **Source:** https://github.com/XLIAaron/BABR
 

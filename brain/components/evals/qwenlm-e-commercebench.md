@@ -5,7 +5,7 @@ description: >
   Long-horizon benchmark where 18 LLM agents got ¥100,000 each and ran simulated online stores for 365 days on real market data: negotiating with suppliers, pricing, managing inventory, keeping cash flow alive.
 source_repo: QwenLM/E-CommerceBench
 source_url: https://github.com/QwenLM/E-CommerceBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 141

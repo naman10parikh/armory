@@ -3,7 +3,7 @@ name: stonybrooknlp-appworld
 type: evals
 source_repo: StonyBrookNLP/appworld
 source_url: https://github.com/StonyBrookNLP/appworld
-license: unknown
+license: Apache-2.0
 ---
 # stonybrooknlp-appworld
 

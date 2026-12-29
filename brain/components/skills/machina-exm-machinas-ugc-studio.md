@@ -5,7 +5,7 @@ description: >
   Machina's UGC Studio — open-source local AI UGC production studio + 4 agent skills (teardown, ref-to-prompt, scriptwriter, montage)
 source_repo: machina-exm/machinas-ugc-studio
 source_url: https://github.com/machina-exm/machinas-ugc-studio
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 307

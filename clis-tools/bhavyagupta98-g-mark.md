@@ -7,7 +7,7 @@ license: unknown
 ---
 # bhavyagupta98-g-mark
 
-G-MARK: cited by 1 practitioner note in the Sentinel brain.
+Grounded multi-agent reasoning for cooperative driving, using knowledge graphs: the code of the paper (arXiv 2608.19964).
 
 **Source:** https://github.com/bhavyagupta98/g-mark
 

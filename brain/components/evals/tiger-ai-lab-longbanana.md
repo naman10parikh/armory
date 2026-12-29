@@ -5,7 +5,7 @@ description: >
   LongBanana: An Expert-Verified Benchmark for Long-Context Multi-Reference Image Synthesis
 source_repo: TIGER-AI-Lab/LongBanana
 source_url: https://github.com/TIGER-AI-Lab/LongBanana
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 321

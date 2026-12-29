@@ -3,7 +3,7 @@ name: arise-initiative-robosuite
 type: evals
 source_repo: ARISE-Initiative/robosuite
 source_url: https://github.com/ARISE-Initiative/robosuite
-license: unknown
+license: custom, see the repository
 ---
 # arise-initiative-robosuite
 

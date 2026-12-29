@@ -3,7 +3,7 @@ name: curl-curl
 type: clis-tools
 source_repo: curl/curl
 source_url: https://github.com/curl/curl
-license: unknown
+license: custom, see the repository
 ---
 # curl-curl
 

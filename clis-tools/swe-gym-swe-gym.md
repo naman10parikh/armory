@@ -3,7 +3,7 @@ name: swe-gym-swe-gym
 type: clis-tools
 source_repo: SWE-Gym/SWE-Gym
 source_url: https://github.com/SWE-Gym/SWE-Gym
-license: unknown
+license: Apache-2.0
 ---
 # swe-gym-swe-gym
 

@@ -3,7 +3,7 @@ name: 567-labs-instructor
 type: clis-tools
 source_repo: 567-labs/instructor
 source_url: https://github.com/567-labs/instructor
-license: unknown
+license: MIT
 ---
 # 567-labs-instructor
 

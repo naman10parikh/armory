@@ -5,7 +5,7 @@ description: >
   Fully Open Framework for Democratized Multimodal Training
 source_repo: EvolvingLMMs-Lab/LLaVA-OneVision-2.5
 source_url: https://github.com/EvolvingLMMs-Lab/LLaVA-OneVision-2.5
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1355

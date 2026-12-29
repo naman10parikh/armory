@@ -5,7 +5,7 @@ description: >
   Text a description, get a meme back over iMessage. Composio + Exa + Photon + Eve on Vercel.
 source_repo: ComposioHQ/memebot
 source_url: https://github.com/ComposioHQ/memebot
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8

@@ -3,7 +3,7 @@ name: openmontageinc-openmontage
 type: clis-tools
 source_repo: OpenMontageInc/OpenMontage
 source_url: https://github.com/OpenMontageInc/OpenMontage
-license: unknown
+license: AGPL-3.0
 ---
 # openmontageinc-openmontage
 

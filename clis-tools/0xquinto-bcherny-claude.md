@@ -3,7 +3,7 @@ name: 0xquinto-bcherny-claude
 type: clis-tools
 source_repo: 0xquinto/bcherny-claude
 source_url: https://github.com/0xquinto/bcherny-claude
-license: unknown
+license: MIT
 ---
 # 0xquinto-bcherny-claude
 

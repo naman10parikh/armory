@@ -2,10 +2,10 @@
 name: overlxrd-uwu-fault-bench
 type: evals
 description: >
-  FaulT-Bench: cited by 1 practitioner note in the Sentinel brain.
+  FaulT-Bench evaluates LLM troubleshooting agents on live emulated networks (Kathará/FRR) with realistic trouble tickets — including tickets that are wrong: reports of faults that do not exist (false premise), tickets...
 source_repo: Overlxrd-uwu/FaulT-Bench
 source_url: https://github.com/Overlxrd-uwu/FaulT-Bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-08-21T06:05:26Z"
 ---
 ## What it is
-FaulT-Bench: cited by 1 practitioner note in the Sentinel brain.
+FaulT-Bench evaluates LLM troubleshooting agents on live emulated networks (Kathará/FRR) with realistic trouble tickets — including tickets that are wrong: reports of faults that do not exist (false premise), tickets...
 
 ## When to use it
 See the source: https://github.com/Overlxrd-uwu/FaulT-Bench

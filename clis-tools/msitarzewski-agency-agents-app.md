@@ -3,7 +3,7 @@ name: msitarzewski-agency-agents-app
 type: clis-tools
 source_repo: msitarzewski/agency-agents-app
 source_url: https://github.com/msitarzewski/agency-agents-app
-license: unknown
+license: MIT
 ---
 # msitarzewski-agency-agents-app
 

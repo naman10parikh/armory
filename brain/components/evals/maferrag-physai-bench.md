@@ -5,7 +5,7 @@ description: >
   A Benchmark for LLM-Based Agentic Decision-Making in Autonomous UAV-Centric Physical AI
 source_repo: maferrag/physai-bench
 source_url: https://github.com/maferrag/physai-bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

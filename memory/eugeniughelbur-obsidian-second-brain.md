@@ -3,7 +3,7 @@ name: eugeniughelbur-obsidian-second-brain
 type: memory
 source_repo: eugeniughelbur/obsidian-second-brain
 source_url: https://github.com/eugeniughelbur/obsidian-second-brain
-license: unknown
+license: MIT
 ---
 # eugeniughelbur-obsidian-second-brain
 

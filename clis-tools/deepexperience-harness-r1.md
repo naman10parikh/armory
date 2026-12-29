@@ -3,7 +3,7 @@ name: deepexperience-harness-r1
 type: clis-tools
 source_repo: DeepExperience/Harness-R1
 source_url: https://github.com/DeepExperience/Harness-R1
-license: unknown
+license: Apache-2.0
 ---
 # deepexperience-harness-r1
 

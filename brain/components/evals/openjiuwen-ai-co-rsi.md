@@ -5,7 +5,7 @@ description: >
   CO-RSI is a framework for recursive self-improvement in AI systems, designed to evolve artifacts, agent harnesses, and models together and to compare improvement algorithms under consistent evaluation criteria and cost constraints.
 source_repo: openJiuwen-ai/co-rsi
 source_url: https://github.com/openJiuwen-ai/co-rsi
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 137

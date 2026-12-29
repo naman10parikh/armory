@@ -3,7 +3,7 @@ name: ryoungj-toolemu
 type: clis-tools
 source_repo: ryoungj/ToolEmu
 source_url: https://github.com/ryoungj/ToolEmu
-license: unknown
+license: Apache-2.0
 ---
 # ryoungj-toolemu
 

@@ -5,7 +5,7 @@ description: >
   Modular full-duplex spoken dialogue and proactive voice companion system
 source_repo: kkcc-1/Alicization
 source_url: https://github.com/kkcc-1/Alicization
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 243

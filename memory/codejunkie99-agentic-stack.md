@@ -3,7 +3,7 @@ name: codejunkie99-agentic-stack
 type: memory
 source_repo: codejunkie99/agentic-stack
 source_url: https://github.com/codejunkie99/agentic-stack
-license: unknown
+license: Apache-2.0
 ---
 # codejunkie99-agentic-stack
 

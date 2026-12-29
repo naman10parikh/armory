@@ -5,7 +5,7 @@ description: >
   A custom coding harness for TypeSafe AI's Jev: an LLM proposes, Jev answers narrow questions, code decides, every step leaves a receipt.
 source_repo: typesafeai/jev-harness
 source_url: https://github.com/typesafeai/jev-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 47

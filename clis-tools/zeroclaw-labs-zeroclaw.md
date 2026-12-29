@@ -3,7 +3,7 @@ name: zeroclaw-labs-zeroclaw
 type: clis-tools
 source_repo: zeroclaw-labs/zeroclaw
 source_url: https://github.com/zeroclaw-labs/zeroclaw
-license: unknown
+license: Apache-2.0
 ---
 # zeroclaw-labs-zeroclaw
 

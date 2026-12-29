@@ -5,7 +5,7 @@ description: >
   Plugin for using Credible from AI assistants — semantic model search, query execution, and analysis.
 source_repo: credibledata/credible-plugin
 source_url: https://github.com/credibledata/credible-plugin
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -1,0 +1,30 @@
+---
+name: nvidia-nemo-switchyard
+type: evals
+description: >
+  Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.
+source_repo: NVIDIA-NeMo/Switchyard
+source_url: https://github.com/NVIDIA-NeMo/Switchyard
+license: Apache-2.0
+cli_compat: [claude, codex, cursor, gemini, opencode]
+maturity: experimental
+stars: 3946
+eval_score: null
+mentions: 2
+verified_at: 2026-12-25
+related: []
+tags: [sentinel-feed, evals]
+forks: 420
+pushed_at: "2026-12-27T08:18:40Z"
+---
+## What it is
+Switchyard lets LLM applications route traffic across models and providers while preserving native OpenAI and Anthropic API compatibility - enabling flexible model selection, benchmarking, and cost/performance optimization.
+
+## When to use it
+See the source: https://github.com/NVIDIA-NeMo/Switchyard
+
+## How to install / invoke
+See the source README: https://github.com/NVIDIA-NeMo/Switchyard
+
+## Notes
+Contributed by Sentinel through the contributor feed (practitioner mentions), 2026-12-25.

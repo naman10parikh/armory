@@ -3,7 +3,7 @@ name: openjiuwen-ai-co-rsi
 type: evals
 source_repo: openJiuwen-ai/co-rsi
 source_url: https://github.com/openJiuwen-ai/co-rsi
-license: unknown
+license: Apache-2.0
 ---
 # openjiuwen-ai-co-rsi
 

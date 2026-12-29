@@ -3,7 +3,7 @@ name: gnurio-refactoring-ui-plugin
 type: clis-tools
 source_repo: gnurio/refactoring-ui-plugin
 source_url: https://github.com/gnurio/refactoring-ui-plugin
-license: unknown
+license: custom, see the repository
 ---
 # gnurio-refactoring-ui-plugin
 

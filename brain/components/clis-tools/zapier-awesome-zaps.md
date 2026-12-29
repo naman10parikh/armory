@@ -5,7 +5,7 @@ description: >
   A curated collection of useful, reusable Zaps. Use them as-is or modify them to automate something awesome.
 source_repo: zapier/awesome-zaps
 source_url: https://github.com/zapier/awesome-zaps
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21

@@ -3,7 +3,7 @@ name: junle-li-rsi-efficiency
 type: evals
 source_repo: junle-li/RSI-Efficiency
 source_url: https://github.com/junle-li/RSI-Efficiency
-license: unknown
+license: Apache-2.0
 ---
 # junle-li-rsi-efficiency
 

@@ -3,7 +3,7 @@ name: inngest-inngest
 type: clis-tools
 source_repo: inngest/inngest
 source_url: https://github.com/inngest/inngest
-license: unknown
+license: custom, see the repository
 ---
 # inngest-inngest
 

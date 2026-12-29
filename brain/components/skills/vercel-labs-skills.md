@@ -5,7 +5,7 @@ description: >
   The open agent skills tool - npx skills
 source_repo: vercel-labs/skills
 source_url: https://github.com/vercel-labs/skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 45064

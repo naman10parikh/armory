@@ -5,7 +5,7 @@ description: >
   Open-source Grok Bot alternative with a virtual machine that bots can use
 source_repo: milind-soni/OpenMausBot
 source_url: https://github.com/milind-soni/OpenMausBot
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33457

@@ -3,7 +3,7 @@ name: sjsyrek-design-council
 type: clis-tools
 source_repo: sjsyrek/design-council
 source_url: https://github.com/sjsyrek/design-council
-license: unknown
+license: MIT
 ---
 # sjsyrek-design-council
 

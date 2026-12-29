@@ -5,7 +5,7 @@ description: >
   AutoHarness: Automated Harness Engineering for AI Agents
 source_repo: aiming-lab/AutoHarness
 source_url: https://github.com/aiming-lab/AutoHarness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 476

@@ -3,7 +3,7 @@ name: tiger-ai-lab-longbanana
 type: evals
 source_repo: TIGER-AI-Lab/LongBanana
 source_url: https://github.com/TIGER-AI-Lab/LongBanana
-license: unknown
+license: MIT
 ---
 # tiger-ai-lab-longbanana
 

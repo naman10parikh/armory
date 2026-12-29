@@ -3,7 +3,7 @@ name: openvinotoolkit-openvino
 type: clis-tools
 source_repo: openvinotoolkit/openvino
 source_url: https://github.com/openvinotoolkit/openvino
-license: unknown
+license: Apache-2.0
 ---
 # openvinotoolkit-openvino
 

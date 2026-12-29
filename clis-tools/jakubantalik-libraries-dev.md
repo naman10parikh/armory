@@ -3,7 +3,7 @@ name: jakubantalik-libraries-dev
 type: clis-tools
 source_repo: jakubantalik/libraries.dev
 source_url: https://github.com/jakubantalik/libraries.dev
-license: unknown
+license: MIT
 ---
 # jakubantalik-libraries-dev
 

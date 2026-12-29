@@ -3,7 +3,7 @@ name: penecho-penecho
 type: clis-tools
 source_repo: penecho/penecho
 source_url: https://github.com/penecho/penecho
-license: unknown
+license: AGPL-3.0
 ---
 # penecho-penecho
 

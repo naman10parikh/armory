@@ -3,7 +3,7 @@ name: healthrex-physicianbench
 type: evals
 source_repo: HealthRex/PhysicianBench
 source_url: https://github.com/HealthRex/PhysicianBench
-license: unknown
+license: Apache-2.0
 ---
 # healthrex-physicianbench
 

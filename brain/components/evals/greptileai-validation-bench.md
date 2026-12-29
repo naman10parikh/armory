@@ -5,7 +5,7 @@ description: >
   A benchmark for automated code review.
 source_repo: greptileai/validation-bench
 source_url: https://github.com/greptileai/validation-bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6

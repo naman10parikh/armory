@@ -3,7 +3,7 @@ name: agentscope-ai-agentscope
 type: clis-tools
 source_repo: agentscope-ai/agentscope
 source_url: https://github.com/agentscope-ai/agentscope
-license: unknown
+license: Apache-2.0
 ---
 # agentscope-ai-agentscope
 

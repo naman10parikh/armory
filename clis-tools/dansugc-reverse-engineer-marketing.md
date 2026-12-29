@@ -3,7 +3,7 @@ name: dansugc-reverse-engineer-marketing
 type: clis-tools
 source_repo: dansugc/reverse-engineer-marketing
 source_url: https://github.com/dansugc/reverse-engineer-marketing
-license: unknown
+license: MIT
 ---
 # dansugc-reverse-engineer-marketing
 

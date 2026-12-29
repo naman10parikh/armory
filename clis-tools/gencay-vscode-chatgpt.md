@@ -3,7 +3,7 @@ name: gencay-vscode-chatgpt
 type: clis-tools
 source_repo: gencay/vscode-chatgpt
 source_url: https://github.com/gencay/vscode-chatgpt
-license: unknown
+license: ISC
 ---
 # gencay-vscode-chatgpt
 

@@ -5,7 +5,7 @@ description: >
   玲珑 linglong agentsvc — 极简零依赖 Agent Service，基于项目上下文自举编码 Agent，连接任意大模型与运行时工具，纯 Python 标准库构建。A minimal, zero-dependency coding agent service built on pure Python stdlib.
 source_repo: mz24cn/agents
 source_url: https://github.com/mz24cn/agents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

@@ -3,7 +3,7 @@ name: 777genius-agent-teams-ai
 type: clis-tools
 source_repo: 777genius/agent-teams-ai
 source_url: https://github.com/777genius/agent-teams-ai
-license: unknown
+license: AGPL-3.0
 ---
 # 777genius-agent-teams-ai
 

@@ -3,7 +3,7 @@ name: google-research-google-research
 type: clis-tools
 source_repo: google-research/google-research
 source_url: https://github.com/google-research/google-research
-license: unknown
+license: Apache-2.0
 ---
 # google-research-google-research
 

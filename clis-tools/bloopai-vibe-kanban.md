@@ -3,7 +3,7 @@ name: bloopai-vibe-kanban
 type: clis-tools
 source_repo: BloopAI/vibe-kanban
 source_url: https://github.com/BloopAI/vibe-kanban
-license: unknown
+license: Apache-2.0
 ---
 # bloopai-vibe-kanban
 

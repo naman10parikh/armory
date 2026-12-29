@@ -5,7 +5,7 @@ description: >
   An Agent Skill that turns a one-line request into a step-through visual explanation: a figure checked against a running model, a voice that explains it, and a reader who predicts and practises.
 source_repo: Aaryan1524/Visualize
 source_url: https://github.com/Aaryan1524/Visualize
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3219

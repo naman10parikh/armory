@@ -3,7 +3,7 @@ name: yuliskov-smarttube
 type: clis-tools
 source_repo: yuliskov/SmartTube
 source_url: https://github.com/yuliskov/SmartTube
-license: unknown
+license: MIT
 ---
 # yuliskov-smarttube
 

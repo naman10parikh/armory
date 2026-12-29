@@ -5,7 +5,7 @@ description: >
   interactive & hardware agnostic SDK for lab automation
 source_repo: PyLabRobot/pylabrobot
 source_url: https://github.com/PyLabRobot/pylabrobot
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 690

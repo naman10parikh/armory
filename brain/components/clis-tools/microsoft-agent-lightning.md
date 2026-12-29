@@ -5,7 +5,7 @@ description: >
   The absolute trainer to light up AI agents.
 source_repo: microsoft/agent-lightning
 source_url: https://github.com/microsoft/agent-lightning
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19355

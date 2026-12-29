@@ -5,7 +5,7 @@ description: >
   NVIDIA Object Oriented Agents: the Pythonic way to build AI Agents.
 source_repo: NVIDIA-NeMo/labs-OO-Agents
 source_url: https://github.com/NVIDIA-NeMo/labs-OO-Agents
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2485

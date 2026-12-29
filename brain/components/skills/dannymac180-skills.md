@@ -5,7 +5,7 @@ description: >
   AI agent skills created by me: Dan McAteer
 source_repo: DannyMac180/skills
 source_url: https://github.com/DannyMac180/skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1222

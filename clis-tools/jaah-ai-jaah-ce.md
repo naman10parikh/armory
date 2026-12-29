@@ -3,7 +3,7 @@ name: jaah-ai-jaah-ce
 type: clis-tools
 source_repo: jaah-ai/jaah-ce
 source_url: https://github.com/jaah-ai/jaah-ce
-license: unknown
+license: custom, see the repository
 ---
 # jaah-ai-jaah-ce
 

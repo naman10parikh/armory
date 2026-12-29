@@ -3,7 +3,7 @@ name: kristianasks-infinite-storage-glitch
 type: clis-tools
 source_repo: KristianAskS/Infinite-Storage-Glitch
 source_url: https://github.com/KristianAskS/Infinite-Storage-Glitch
-license: unknown
+license: GPL-3.0
 ---
 # kristianasks-infinite-storage-glitch
 

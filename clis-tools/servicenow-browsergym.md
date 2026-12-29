@@ -3,7 +3,7 @@ name: servicenow-browsergym
 type: clis-tools
 source_repo: ServiceNow/BrowserGym
 source_url: https://github.com/ServiceNow/BrowserGym
-license: unknown
+license: custom, see the repository
 ---
 # servicenow-browsergym
 

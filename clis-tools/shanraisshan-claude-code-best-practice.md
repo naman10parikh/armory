@@ -3,7 +3,7 @@ name: shanraisshan-claude-code-best-practice
 type: clis-tools
 source_repo: shanraisshan/claude-code-best-practice
 source_url: https://github.com/shanraisshan/claude-code-best-practice
-license: unknown
+license: MIT
 ---
 # shanraisshan-claude-code-best-practice
 

@@ -5,7 +5,7 @@ description: >
   Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit.
 source_repo: TraderAlice/OpenAlice
 source_url: https://github.com/TraderAlice/OpenAlice
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7596

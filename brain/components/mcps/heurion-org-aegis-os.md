@@ -5,7 +5,7 @@ description: >
   Run Claude Code & Codex in --yolo mode safely: 9.9ms kernel sandbox (bwrap/Seatbelt), sub-ms CoW shadow workspaces, and Zero-Trust MCP firewall in Rust.
 source_repo: heurion-org/aegis-os
 source_url: https://github.com/heurion-org/aegis-os
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

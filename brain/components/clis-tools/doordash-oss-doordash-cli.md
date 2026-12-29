@@ -2,7 +2,7 @@
 name: doordash-oss-doordash-cli
 type: clis-tools
 description: >
-  DoorDash CLI (dd-cli): cited by 1 practitioner note in the Sentinel brain.
+  DoorDash CLI (dd-cli) is a terminal tool for ordering from DoorDash — search restaurants and stores, browse menus, build a cart, reorder a past order, and preview or check out — all from the command line.
 source_repo: doordash-oss/doordash-cli
 source_url: https://github.com/doordash-oss/doordash-cli
 license: unknown
@@ -18,7 +18,7 @@ forks: 21
 pushed_at: "2026-10-22T18:19:14Z"
 ---
 ## What it is
-DoorDash CLI (dd-cli): cited by 1 practitioner note in the Sentinel brain.
+DoorDash CLI (dd-cli) is a terminal tool for ordering from DoorDash — search restaurants and stores, browse menus, build a cart, reorder a past order, and preview or check out — all from the command line.
 
 ## When to use it
 See the source: https://github.com/doordash-oss/doordash-cli

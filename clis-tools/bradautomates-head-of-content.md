@@ -3,7 +3,7 @@ name: bradautomates-head-of-content
 type: clis-tools
 source_repo: bradautomates/head-of-content
 source_url: https://github.com/bradautomates/head-of-content
-license: unknown
+license: MIT
 ---
 # bradautomates-head-of-content
 

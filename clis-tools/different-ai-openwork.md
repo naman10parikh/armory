@@ -3,7 +3,7 @@ name: different-ai-openwork
 type: clis-tools
 source_repo: different-ai/openwork
 source_url: https://github.com/different-ai/openwork
-license: unknown
+license: custom, see the repository
 ---
 # different-ai-openwork
 

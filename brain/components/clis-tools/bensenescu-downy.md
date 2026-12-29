@@ -5,7 +5,7 @@ description: >
   OpenClaw Alternative - Create a team of agents and work with them from anywhere.
 source_repo: bensenescu/downy
 source_url: https://github.com/bensenescu/downy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 201

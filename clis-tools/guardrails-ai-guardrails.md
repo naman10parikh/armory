@@ -3,7 +3,7 @@ name: guardrails-ai-guardrails
 type: clis-tools
 source_repo: guardrails-ai/guardrails
 source_url: https://github.com/guardrails-ai/guardrails
-license: unknown
+license: Apache-2.0
 ---
 # guardrails-ai-guardrails
 

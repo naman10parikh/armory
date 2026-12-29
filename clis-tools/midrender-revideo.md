@@ -3,7 +3,7 @@ name: midrender-revideo
 type: clis-tools
 source_repo: midrender/revideo
 source_url: https://github.com/midrender/revideo
-license: unknown
+license: MIT
 ---
 # midrender-revideo
 

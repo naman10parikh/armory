@@ -5,7 +5,7 @@ description: >
   An open-source Android app to let you browse YouTube and other services freely.
 source_repo: InfinityLoop1308/PipePipe
 source_url: https://github.com/InfinityLoop1308/PipePipe
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7590

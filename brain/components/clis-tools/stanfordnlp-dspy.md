@@ -5,7 +5,7 @@ description: >
   DSPy: The framework for programming—not prompting—language models
 source_repo: stanfordnlp/dspy
 source_url: https://github.com/stanfordnlp/dspy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 39699

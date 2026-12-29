@@ -3,7 +3,7 @@ name: tencent-browserskill
 type: clis-tools
 source_repo: Tencent/BrowserSkill
 source_url: https://github.com/Tencent/BrowserSkill
-license: unknown
+license: MIT
 ---
 # tencent-browserskill
 

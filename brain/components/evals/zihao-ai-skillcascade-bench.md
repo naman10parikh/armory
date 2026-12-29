@@ -5,7 +5,7 @@ description: >
   Benchmark for studying skill cascading attacks on skill-based agents. NeurIPS 2026.
 source_repo: zihao-ai/SkillCascade-Bench
 source_url: https://github.com/zihao-ai/SkillCascade-Bench
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6

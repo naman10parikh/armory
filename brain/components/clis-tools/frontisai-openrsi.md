@@ -5,7 +5,7 @@ description: >
   Executable, measurable, and reproducible AI4AI toward recursive self-improvement. Home of OpenMLE and Frontis-MA1.
 source_repo: FrontisAI/OpenRSI
 source_url: https://github.com/FrontisAI/OpenRSI
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 960

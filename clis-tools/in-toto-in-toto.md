@@ -3,7 +3,7 @@ name: in-toto-in-toto
 type: clis-tools
 source_repo: in-toto/in-toto
 source_url: https://github.com/in-toto/in-toto
-license: unknown
+license: custom, see the repository
 ---
 # in-toto-in-toto
 

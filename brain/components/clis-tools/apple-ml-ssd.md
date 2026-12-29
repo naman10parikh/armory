@@ -5,7 +5,7 @@ description: >
   ml-ssd: cited by 1 practitioner note in the Sentinel brain.
 source_repo: apple/ml-ssd
 source_url: https://github.com/apple/ml-ssd
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 810

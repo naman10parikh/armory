@@ -3,7 +3,7 @@ name: comfy-org-comfyui
 type: clis-tools
 source_repo: Comfy-Org/ComfyUI
 source_url: https://github.com/Comfy-Org/ComfyUI
-license: unknown
+license: GPL-3.0
 ---
 # comfy-org-comfyui
 

@@ -3,7 +3,7 @@ name: berriai-litellm
 type: clis-tools
 source_repo: BerriAI/litellm
 source_url: https://github.com/BerriAI/litellm
-license: unknown
+license: custom, see the repository
 ---
 # berriai-litellm
 

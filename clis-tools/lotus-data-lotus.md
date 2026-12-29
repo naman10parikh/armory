@@ -3,7 +3,7 @@ name: lotus-data-lotus
 type: clis-tools
 source_repo: lotus-data/lotus
 source_url: https://github.com/lotus-data/lotus
-license: unknown
+license: Apache-2.0
 ---
 # lotus-data-lotus
 

@@ -5,7 +5,7 @@ description: >
   Create Videos with Code
 source_repo: midrender/revideo
 source_url: https://github.com/midrender/revideo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4313

@@ -5,7 +5,7 @@ description: >
   This repo is deprecated. Please go to langchain-ai/docs.
 source_repo: langchain-ai/langsmith-docs
 source_url: https://github.com/langchain-ai/langsmith-docs
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 174

@@ -5,7 +5,7 @@ description: >
   Samples and documentation for using the Amazon ElastiCache Redis and Memcached
 source_repo: aws-samples/amazon-elasticache-samples
 source_url: https://github.com/aws-samples/amazon-elasticache-samples
-license: unknown
+license: MIT-0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 100

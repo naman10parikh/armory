@@ -5,7 +5,7 @@ description: >
   A filesystem designed for agents, with SOTA retrieval, automatic memory profiles, sync engine. Drop any file type (pdf, images, videos), and grep through them.
 source_repo: supermemoryai/smfs
 source_url: https://github.com/supermemoryai/smfs
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 496

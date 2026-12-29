@@ -3,7 +3,7 @@ name: microsoft-hybrid-computer-use
 type: clis-tools
 source_repo: microsoft/Hybrid-Computer-Use
 source_url: https://github.com/microsoft/Hybrid-Computer-Use
-license: unknown
+license: MIT
 ---
 # microsoft-hybrid-computer-use
 

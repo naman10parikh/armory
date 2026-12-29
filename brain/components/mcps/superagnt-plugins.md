@@ -5,7 +5,7 @@ description: >
   superagnt plugins for Claude Code: the MCP server and skills in one install, with blueprint workflows on top
 source_repo: superagnt/plugins
 source_url: https://github.com/superagnt/plugins
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11

@@ -2,10 +2,10 @@
 name: riccardo7-ds-agenticeoecosystem
 type: clis-tools
 description: >
-  PhiLiveBench (agenticeoecosystem): cited by 1 practitioner note in the Sentinel brain.
+  An Earth observation agent ecosystem and benchmark built around EVE (Earth Virtual Expert), developed by Pi School in collaboration with ESA.
 source_repo: Riccardo7-DS/agenticeoecosystem
 source_url: https://github.com/Riccardo7-DS/agenticeoecosystem
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-12-28T14:55:56Z"
 ---
 ## What it is
-PhiLiveBench (agenticeoecosystem): cited by 1 practitioner note in the Sentinel brain.
+An Earth observation agent ecosystem and benchmark built around EVE (Earth Virtual Expert), developed by Pi School in collaboration with ESA.
 
 ## When to use it
 See the source: https://github.com/Riccardo7-DS/agenticeoecosystem

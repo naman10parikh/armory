@@ -3,7 +3,7 @@ name: valkey-io-valkey-large-object
 type: clis-tools
 source_repo: valkey-io/valkey-large-object
 source_url: https://github.com/valkey-io/valkey-large-object
-license: unknown
+license: BSD-3-Clause
 ---
 # valkey-io-valkey-large-object
 

@@ -5,7 +5,7 @@ description: >
   Personalize proactive agents with local compute
 source_repo: NVlabs/deep-personalization
 source_url: https://github.com/NVlabs/deep-personalization
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16

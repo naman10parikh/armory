@@ -3,7 +3,7 @@ name: kvcache-ai-mooncake
 type: clis-tools
 source_repo: kvcache-ai/Mooncake
 source_url: https://github.com/kvcache-ai/Mooncake
-license: unknown
+license: Apache-2.0
 ---
 # kvcache-ai-mooncake
 

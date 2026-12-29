@@ -3,7 +3,7 @@ name: cloudflare-agents
 type: clis-tools
 source_repo: cloudflare/agents
 source_url: https://github.com/cloudflare/agents
-license: unknown
+license: MIT
 ---
 # cloudflare-agents
 

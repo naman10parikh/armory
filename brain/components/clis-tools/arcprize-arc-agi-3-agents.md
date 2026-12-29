@@ -5,7 +5,7 @@ description: >
   ARC-AGI-3: cited by 1 practitioner note in the Sentinel brain.
 source_repo: arcprize/ARC-AGI-3-Agents
 source_url: https://github.com/arcprize/ARC-AGI-3-Agents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 341

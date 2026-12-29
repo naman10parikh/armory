@@ -5,7 +5,7 @@ description: >
   OpenTelemetry GenAI semantic conventions: cited by 2 practitioner notes in the Sentinel brain.
 source_repo: open-telemetry/semantic-conventions-genai
 source_url: https://github.com/open-telemetry/semantic-conventions-genai
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 639

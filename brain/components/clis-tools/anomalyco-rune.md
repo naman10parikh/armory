@@ -5,7 +5,7 @@ description: >
   Rune: Native UI framework
 source_repo: anomalyco/rune
 source_url: https://github.com/anomalyco/rune
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15183

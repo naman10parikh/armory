@@ -3,7 +3,7 @@ name: microsoft-playwright-2
 type: clis-tools
 source_repo: microsoft/playwright
 source_url: https://github.com/microsoft/playwright
-license: unknown
+license: Apache-2.0
 ---
 # microsoft-playwright-2
 

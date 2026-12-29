@@ -3,7 +3,7 @@ name: nvidia-auto-ontology-eval
 type: evals
 source_repo: NVIDIA/auto-ontology-eval
 source_url: https://github.com/NVIDIA/auto-ontology-eval
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-auto-ontology-eval
 

@@ -5,7 +5,7 @@ description: >
   The free coding agent
 source_repo: CodebuffAI/freebuff
 source_url: https://github.com/CodebuffAI/freebuff
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15216

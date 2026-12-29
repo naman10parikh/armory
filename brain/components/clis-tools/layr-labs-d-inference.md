@@ -5,7 +5,7 @@ description: >
   Private Inference Network on Idle Macs
 source_repo: Layr-Labs/d-inference
 source_url: https://github.com/Layr-Labs/d-inference
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 587

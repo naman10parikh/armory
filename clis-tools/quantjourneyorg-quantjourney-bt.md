@@ -3,7 +3,7 @@ name: quantjourneyorg-quantjourney-bt
 type: clis-tools
 source_repo: QuantJourneyOrg/quantjourney-bt
 source_url: https://github.com/QuantJourneyOrg/quantjourney-bt
-license: unknown
+license: Apache-2.0
 ---
 # quantjourneyorg-quantjourney-bt
 

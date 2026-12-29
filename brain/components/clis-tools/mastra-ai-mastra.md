@@ -5,7 +5,7 @@ description: >
   Mastra is the modern TypeScript framework for AI-powered applications and agents.
 source_repo: mastra-ai/mastra
 source_url: https://github.com/mastra-ai/mastra
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 30372

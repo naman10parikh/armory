@@ -3,7 +3,7 @@ name: tmllab-2026-neurips-squidagent
 type: clis-tools
 source_repo: tmllab/2026_NeurIPS_SquidAgent
 source_url: https://github.com/tmllab/2026_NeurIPS_SquidAgent
-license: unknown
+license: MIT
 ---
 # tmllab-2026-neurips-squidagent
 

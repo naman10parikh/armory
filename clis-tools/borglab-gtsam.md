@@ -3,7 +3,7 @@ name: borglab-gtsam
 type: clis-tools
 source_repo: borglab/gtsam
 source_url: https://github.com/borglab/gtsam
-license: unknown
+license: custom, see the repository
 ---
 # borglab-gtsam
 

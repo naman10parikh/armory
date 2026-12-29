@@ -5,7 +5,7 @@ description: >
   Qiskit is an open-source SDK for working with quantum computers at the level of extended quantum circuits, operators, and primitives.
 source_repo: Qiskit/qiskit
 source_url: https://github.com/Qiskit/qiskit
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8086

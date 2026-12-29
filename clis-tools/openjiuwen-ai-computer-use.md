@@ -3,7 +3,7 @@ name: openjiuwen-ai-computer-use
 type: clis-tools
 source_repo: openJiuwen-ai/computer-use
 source_url: https://github.com/openJiuwen-ai/computer-use
-license: unknown
+license: Apache-2.0
 ---
 # openjiuwen-ai-computer-use
 

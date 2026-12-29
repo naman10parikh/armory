@@ -5,7 +5,7 @@ description: >
   A CLI for moving AI-generated UI designs from Google’s Stitch platform into your development workflow.
 source_repo: davideast/stitch-mcp
 source_url: https://github.com/davideast/stitch-mcp
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 990

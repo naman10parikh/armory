@@ -5,7 +5,7 @@ description: >
   MLEvolve is an open-source autonomous system for end-to-end machine learning algorithm design and optimization powered by progressive search and experience-driven memory.
 source_repo: InternScience/MLEvolve
 source_url: https://github.com/InternScience/MLEvolve
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 484

@@ -3,7 +3,7 @@ name: camel-ai-seta
 type: clis-tools
 source_repo: camel-ai/seta
 source_url: https://github.com/camel-ai/seta
-license: unknown
+license: Apache-2.0
 ---
 # camel-ai-seta
 

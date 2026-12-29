@@ -3,7 +3,7 @@ name: microsoft-agent-governance-toolkit
 type: clis-tools
 source_repo: microsoft/agent-governance-toolkit
 source_url: https://github.com/microsoft/agent-governance-toolkit
-license: unknown
+license: MIT
 ---
 # microsoft-agent-governance-toolkit
 

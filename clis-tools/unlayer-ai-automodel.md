@@ -3,7 +3,7 @@ name: unlayer-ai-automodel
 type: clis-tools
 source_repo: unlayer-ai/automodel
 source_url: https://github.com/unlayer-ai/automodel
-license: unknown
+license: Apache-2.0
 ---
 # unlayer-ai-automodel
 

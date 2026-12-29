@@ -5,7 +5,7 @@ description: >
   ArtCraft is an intentional crafting engine for artists, designers, and filmmakers
 source_repo: storytold/artcraft
 source_url: https://github.com/storytold/artcraft
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 44300

@@ -3,7 +3,7 @@ name: axolotl-ai-cloud-axolotl
 type: clis-tools
 source_repo: axolotl-ai-cloud/axolotl
 source_url: https://github.com/axolotl-ai-cloud/axolotl
-license: unknown
+license: Apache-2.0
 ---
 # axolotl-ai-cloud-axolotl
 

@@ -5,7 +5,7 @@ description: >
   A self-hostable software factory: AI agents take requests through triage, spec, implementation and review. Compatible with Warp Factories definitions and API.
 source_repo: nizarjak/open-factory
 source_url: https://github.com/nizarjak/open-factory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

@@ -5,7 +5,7 @@ description: >
   An Agent Skill that makes an LLM write in ASD-STE100 Simplified Technical English. Rules, approved word list, and a check tool.
 source_repo: 0xpili/simplified-technical-english
 source_url: https://github.com/0xpili/simplified-technical-english
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1055

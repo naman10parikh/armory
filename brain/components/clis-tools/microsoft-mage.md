@@ -5,7 +5,7 @@ description: >
   Mage-VL-Cowork: cited by 1 practitioner note in the Sentinel brain.
 source_repo: microsoft/Mage
 source_url: https://github.com/microsoft/Mage
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1826

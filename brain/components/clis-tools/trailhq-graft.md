@@ -5,7 +5,7 @@ description: >
   Turbocharge Claude Code, Cursor, Codex, Gemini & every coding agent: faster, cheaper, with contextual understanding specific to your codebase.
 source_repo: trailhq/Graft
 source_url: https://github.com/trailhq/Graft
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11891

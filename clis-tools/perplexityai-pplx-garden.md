@@ -3,7 +3,7 @@ name: perplexityai-pplx-garden
 type: clis-tools
 source_repo: perplexityai/pplx-garden
 source_url: https://github.com/perplexityai/pplx-garden
-license: unknown
+license: MIT
 ---
 # perplexityai-pplx-garden
 

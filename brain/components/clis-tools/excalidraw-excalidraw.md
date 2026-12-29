@@ -5,7 +5,7 @@ description: >
   Virtual whiteboard for sketching hand-drawn like diagrams
 source_repo: excalidraw/excalidraw
 source_url: https://github.com/excalidraw/excalidraw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 138218

@@ -5,7 +5,7 @@ description: >
   Open-source TRAnsient Multi-Phase Advanced Reactor simulator Kit (OUTRAM PARK)
 source_repo: theodoreOnzGit/outram-park
 source_url: https://github.com/theodoreOnzGit/outram-park
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

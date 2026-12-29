@@ -5,7 +5,7 @@ description: >
   MerchantBench is a 365-day, order-level benchmark for evaluating the long-term coherence of LLM agents in seller-side e-commerce operations.
 source_repo: KhanCold/merchantbench
 source_url: https://github.com/KhanCold/merchantbench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 174

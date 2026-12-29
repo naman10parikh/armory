@@ -3,7 +3,7 @@ name: massgravel-tsforge
 type: evals
 source_repo: massgravel/TSforge
 source_url: https://github.com/massgravel/TSforge
-license: unknown
+license: GPL-3.0
 ---
 # massgravel-tsforge
 

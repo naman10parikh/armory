@@ -5,7 +5,7 @@ description: >
   A recursive evidence-gated cognitive runtime for memory-native AI agents, combining hybrid retrieval, temporal reasoning, async learning, and plug-and-play tools.
 source_repo: quarqlabs/argus
 source_url: https://github.com/quarqlabs/argus
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 293

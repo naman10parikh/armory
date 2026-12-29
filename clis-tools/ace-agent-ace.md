@@ -3,7 +3,7 @@ name: ace-agent-ace
 type: clis-tools
 source_repo: ace-agent/ace
 source_url: https://github.com/ace-agent/ace
-license: unknown
+license: Apache-2.0
 ---
 # ace-agent-ace
 

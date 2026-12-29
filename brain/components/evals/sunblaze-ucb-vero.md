@@ -5,7 +5,7 @@ description: >
   Vero is a repository-level benchmark for evaluating AI agents’ ability to build formally verified software in Lean 4.
 source_repo: sunblaze-ucb/vero
 source_url: https://github.com/sunblaze-ucb/vero
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 126

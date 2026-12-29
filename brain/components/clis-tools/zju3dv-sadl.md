@@ -5,7 +5,7 @@ description: >
   Official SADL GitHub repository for the paper "SADL: On the Demand-Supply Geometry of Representation Collapse". PyTorch code for Supply And Demand Loss in JEPA world models.
 source_repo: zju3dv/SADL
 source_url: https://github.com/zju3dv/SADL
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 487

@@ -3,7 +3,7 @@ name: jennyzzt-dgm
 type: clis-tools
 source_repo: jennyzzt/dgm
 source_url: https://github.com/jennyzzt/dgm
-license: unknown
+license: Apache-2.0
 ---
 # jennyzzt-dgm
 

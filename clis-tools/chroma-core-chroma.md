@@ -3,7 +3,7 @@ name: chroma-core-chroma
 type: clis-tools
 source_repo: chroma-core/chroma
 source_url: https://github.com/chroma-core/chroma
-license: unknown
+license: Apache-2.0
 ---
 # chroma-core-chroma
 

@@ -5,7 +5,7 @@ description: >
   macOS video editor built for AI
 source_repo: palmier-io/palmier-pro
 source_url: https://github.com/palmier-io/palmier-pro
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14890

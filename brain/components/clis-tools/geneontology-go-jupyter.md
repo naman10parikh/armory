@@ -5,7 +5,7 @@ description: >
   Reproducible JupyterHub-on-EC2 giving each user a Claude Code + JupyterLab account, seeded from a starter template (GO agentic biocuration).
 source_repo: geneontology/go-jupyter
 source_url: https://github.com/geneontology/go-jupyter
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

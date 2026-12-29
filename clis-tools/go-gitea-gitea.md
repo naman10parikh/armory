@@ -3,7 +3,7 @@ name: go-gitea-gitea
 type: clis-tools
 source_repo: go-gitea/gitea
 source_url: https://github.com/go-gitea/gitea
-license: unknown
+license: MIT
 ---
 # go-gitea-gitea
 

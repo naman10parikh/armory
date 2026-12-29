@@ -3,7 +3,7 @@ name: reticlehq-reticle
 type: clis-tools
 source_repo: reticlehq/reticle
 source_url: https://github.com/reticlehq/reticle
-license: unknown
+license: Apache-2.0
 ---
 # reticlehq-reticle
 

@@ -5,7 +5,7 @@ description: >
   A frontier benchmark for enterprise-scale data-driven decisions.
 source_repo: TextQLLabs/Decision-Bench
 source_url: https://github.com/TextQLLabs/Decision-Bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

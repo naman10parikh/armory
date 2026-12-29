@@ -5,7 +5,7 @@ description: >
   Python client for the Polymarket CLOB
 source_repo: Polymarket/py-clob-client
 source_url: https://github.com/Polymarket/py-clob-client
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1225

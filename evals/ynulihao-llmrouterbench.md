@@ -3,7 +3,7 @@ name: ynulihao-llmrouterbench
 type: evals
 source_repo: ynulihao/LLMRouterBench
 source_url: https://github.com/ynulihao/LLMRouterBench
-license: unknown
+license: custom, see the repository
 ---
 # ynulihao-llmrouterbench
 

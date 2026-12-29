@@ -5,7 +5,7 @@ description: >
   The repository provides code for running inference with the Meta Segment Anything Audio Model (SAM-Audio), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 source_repo: facebookresearch/sam-audio
 source_url: https://github.com/facebookresearch/sam-audio
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3802

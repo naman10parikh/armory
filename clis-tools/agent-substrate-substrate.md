@@ -3,7 +3,7 @@ name: agent-substrate-substrate
 type: clis-tools
 source_repo: agent-substrate/substrate
 source_url: https://github.com/agent-substrate/substrate
-license: unknown
+license: Apache-2.0
 ---
 # agent-substrate-substrate
 

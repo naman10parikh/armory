@@ -5,7 +5,7 @@ description: >
   Coding4Games: Can Modern Coding Agents Play Modern Video Games?
 source_repo: GVCLab/Coding4Games
 source_url: https://github.com/GVCLab/Coding4Games
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 26

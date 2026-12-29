@@ -3,7 +3,7 @@ name: mit-han-lab-pear
 type: clis-tools
 source_repo: mit-han-lab/pear
 source_url: https://github.com/mit-han-lab/pear
-license: unknown
+license: Apache-2.0
 ---
 # mit-han-lab-pear
 

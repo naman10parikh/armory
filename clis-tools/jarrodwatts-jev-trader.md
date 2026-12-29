@@ -3,7 +3,7 @@ name: jarrodwatts-jev-trader
 type: clis-tools
 source_repo: jarrodwatts/jev-trader
 source_url: https://github.com/jarrodwatts/jev-trader
-license: unknown
+license: MIT
 ---
 # jarrodwatts-jev-trader
 

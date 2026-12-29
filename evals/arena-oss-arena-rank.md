@@ -3,7 +3,7 @@ name: arena-oss-arena-rank
 type: evals
 source_repo: Arena-OSS/arena-rank
 source_url: https://github.com/Arena-OSS/arena-rank
-license: unknown
+license: Apache-2.0
 ---
 # arena-oss-arena-rank
 

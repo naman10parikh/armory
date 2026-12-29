@@ -2,10 +2,10 @@
 name: ecnu-icalk-skillgym
 type: clis-tools
 description: >
-  SkillGym: cited by 1 practitioner note in the Sentinel brain.
+  SkillGym converts human-written skills into executable, verifier-backed training environments and verified long-horizon agent trajectories, enabling the study of whether external procedural knowledge can become reusable...
 source_repo: ECNU-ICALK/SkillGym
 source_url: https://github.com/ECNU-ICALK/SkillGym
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19
@@ -18,7 +18,7 @@ forks: 3
 pushed_at: "2026-09-24T15:24:31Z"
 ---
 ## What it is
-SkillGym: cited by 1 practitioner note in the Sentinel brain.
+SkillGym converts human-written skills into executable, verifier-backed training environments and verified long-horizon agent trajectories, enabling the study of whether external procedural knowledge can become reusable...
 
 ## When to use it
 See the source: https://github.com/ECNU-ICALK/SkillGym

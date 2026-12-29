@@ -5,7 +5,7 @@ description: >
   Give your agent a computer 👾
 source_repo: cloudflare/computer
 source_url: https://github.com/cloudflare/computer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10038

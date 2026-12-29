@@ -5,7 +5,7 @@ description: >
   The official Model Context Protocol (MCP) server for Blotato. Create, schedule, and publish social posts from your AI assistant. Review analytics, reply to Instagram and Facebook comments and DMs, and run DM automations.
 source_repo: blotato/blotato-mcp
 source_url: https://github.com/blotato/blotato-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

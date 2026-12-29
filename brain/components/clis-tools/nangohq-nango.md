@@ -5,7 +5,7 @@ description: >
   Connect your agents & product to 1,000 APIs.
 source_repo: NangoHQ/nango
 source_url: https://github.com/NangoHQ/nango
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13554

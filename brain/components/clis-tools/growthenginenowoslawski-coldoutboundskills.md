@@ -5,7 +5,7 @@ description: >
   Open-source Claude Code skills for cold email and outbound sales. Grade campaigns, export Prospeo searches, scrape Google Maps — all from Claude Code.
 source_repo: growthenginenowoslawski/coldoutboundskills
 source_url: https://github.com/growthenginenowoslawski/coldoutboundskills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 904

@@ -3,7 +3,7 @@ name: integuru-ai-integuru
 type: clis-tools
 source_repo: Integuru-AI/Integuru
 source_url: https://github.com/Integuru-AI/Integuru
-license: unknown
+license: AGPL-3.0
 ---
 # integuru-ai-integuru
 

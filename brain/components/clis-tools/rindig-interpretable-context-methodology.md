@@ -5,7 +5,7 @@ description: >
   Folder structure as agent architecture. ICM replaces framework-level orchestration with filesystem structure.
 source_repo: RinDig/Interpretable-Context-Methodology
 source_url: https://github.com/RinDig/Interpretable-Context-Methodology
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1905

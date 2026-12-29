@@ -3,7 +3,7 @@ name: lak7-teamlore
 type: memory
 source_repo: lak7/teamlore
 source_url: https://github.com/lak7/teamlore
-license: unknown
+license: MIT
 ---
 # lak7-teamlore
 

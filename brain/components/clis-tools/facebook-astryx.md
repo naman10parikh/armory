@@ -5,7 +5,7 @@ description: >
   An open source design system that's fully customizable and agent ready
 source_repo: facebook/astryx
 source_url: https://github.com/facebook/astryx
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38080

@@ -5,7 +5,7 @@ description: >
   Run Claude Code from your Even Realities G2 AR glasses. Voice-first, hands-free, billed against your Claude Max subscription.
 source_repo: sam-siavoshian/claude-code-g2
 source_url: https://github.com/sam-siavoshian/claude-code-g2
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 47

@@ -3,7 +3,7 @@ name: hazyresearch-cartridges
 type: clis-tools
 source_repo: HazyResearch/cartridges
 source_url: https://github.com/HazyResearch/cartridges
-license: unknown
+license: Apache-2.0
 ---
 # hazyresearch-cartridges
 

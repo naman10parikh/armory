@@ -3,7 +3,7 @@ name: logic-star-ai-swt-bench
 type: evals
 source_repo: logic-star-ai/swt-bench
 source_url: https://github.com/logic-star-ai/swt-bench
-license: unknown
+license: MIT
 ---
 # logic-star-ai-swt-bench
 

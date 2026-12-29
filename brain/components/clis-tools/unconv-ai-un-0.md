@@ -5,7 +5,7 @@ description: >
   Un-0: an image generator powered by a simulated system of coupled oscillators, an example of an emerging physical computing substrate.
 source_repo: unconv-ai/Un-0
 source_url: https://github.com/unconv-ai/Un-0
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 350

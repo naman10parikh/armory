@@ -5,7 +5,7 @@ description: >
   A valkey module intended for performant storage and transfers of large sized objects
 source_repo: valkey-io/valkey-large-object
 source_url: https://github.com/valkey-io/valkey-large-object
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13

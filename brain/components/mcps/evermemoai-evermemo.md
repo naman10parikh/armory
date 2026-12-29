@@ -5,7 +5,7 @@ description: >
   A tiny, universal memory engine for humans and AI agents — CLI, HTTP API, MCP server, and shared memory hub in one small Go binary
 source_repo: Evermemoai/evermemo
 source_url: https://github.com/Evermemoai/evermemo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

@@ -3,7 +3,7 @@ name: openclaw-openclaw-enterprise
 type: clis-tools
 source_repo: openclaw/openclaw-enterprise
 source_url: https://github.com/openclaw/openclaw-enterprise
-license: unknown
+license: MIT
 ---
 # openclaw-openclaw-enterprise
 

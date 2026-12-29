@@ -2,10 +2,10 @@
 name: iceener-wonderlands
 type: clis-tools
 description: >
-  wonderlands: cited by 1 practitioner note in the Sentinel brain.
+  Wonderlands is a self-hosted, multi-tenant platform for conversational AI agents.
 source_repo: iceener/wonderlands
 source_url: https://github.com/iceener/wonderlands
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 47
@@ -18,7 +18,7 @@ forks: 2
 pushed_at: "2026-09-04T08:28:48Z"
 ---
 ## What it is
-wonderlands: cited by 1 practitioner note in the Sentinel brain.
+Wonderlands is a self-hosted, multi-tenant platform for conversational AI agents.
 
 ## When to use it
 See the source: https://github.com/iceener/wonderlands

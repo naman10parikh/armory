@@ -5,7 +5,7 @@ description: >
   Modal — serverless GPU/CPU containers for running agents, sandboxes and model inference from Python (this is the client SDK).
 source_repo: modal-labs/modal-client
 source_url: https://github.com/modal-labs/modal-client
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 546

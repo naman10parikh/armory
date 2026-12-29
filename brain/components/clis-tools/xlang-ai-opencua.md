@@ -5,7 +5,7 @@ description: >
   [NeurIPS 2025 Spotlight] OpenCUA: Open Foundations for Computer-Use Agents
 source_repo: xlang-ai/OpenCUA
 source_url: https://github.com/xlang-ai/OpenCUA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 894

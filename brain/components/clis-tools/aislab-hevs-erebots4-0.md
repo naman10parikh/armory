@@ -2,10 +2,10 @@
 name: aislab-hevs-erebots4-0
 type: clis-tools
 description: >
-  EREBOTS 4.0: cited by 1 practitioner note in the Sentinel brain.
+  A protocol-first framework for building multi-agent AI systems.
 source_repo: aislab-hevs/erebots4.0
 source_url: https://github.com/aislab-hevs/erebots4.0
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-11-03T13:04:06Z"
 ---
 ## What it is
-EREBOTS 4.0: cited by 1 practitioner note in the Sentinel brain.
+A protocol-first framework for building multi-agent AI systems.
 
 ## When to use it
 See the source: https://github.com/aislab-hevs/erebots4.0

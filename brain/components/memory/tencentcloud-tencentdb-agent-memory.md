@@ -5,7 +5,7 @@ description: >
   TencentDB Agent Memory is a team-level memory hub for AI Agents — turning conversations, docs, and code into four reusable memory assets (Chat Memory, Skill, LLM-Wiki, Code-Graph) that are governed, shared, and equipped across agents and frameworks.
 source_repo: TencentCloud/TencentDB-Agent-Memory
 source_url: https://github.com/TencentCloud/TencentDB-Agent-Memory
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31653

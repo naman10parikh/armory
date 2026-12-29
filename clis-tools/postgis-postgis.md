@@ -3,7 +3,7 @@ name: postgis-postgis
 type: clis-tools
 source_repo: postgis/postgis
 source_url: https://github.com/postgis/postgis
-license: unknown
+license: GPL-2.0
 ---
 # postgis-postgis
 

@@ -3,7 +3,7 @@ name: latent-spaces-brag
 type: clis-tools
 source_repo: latent-spaces/brag
 source_url: https://github.com/latent-spaces/brag
-license: unknown
+license: MIT
 ---
 # latent-spaces-brag
 

@@ -3,7 +3,7 @@ name: jaypokale-chisle
 type: clis-tools
 source_repo: JayPokale/Chisle
 source_url: https://github.com/JayPokale/Chisle
-license: unknown
+license: MIT
 ---
 # jaypokale-chisle
 

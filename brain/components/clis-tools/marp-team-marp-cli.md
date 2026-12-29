@@ -5,7 +5,7 @@ description: >
   A CLI interface for Marp and Marpit based converters
 source_repo: marp-team/marp-cli
 source_url: https://github.com/marp-team/marp-cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3979

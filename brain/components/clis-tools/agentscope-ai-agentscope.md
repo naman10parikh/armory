@@ -5,7 +5,7 @@ description: >
   Build and run agents you can see, understand and trust.
 source_repo: agentscope-ai/agentscope
 source_url: https://github.com/agentscope-ai/agentscope
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38088

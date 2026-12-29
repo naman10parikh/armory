@@ -5,7 +5,7 @@ description: >
   Get 10X more out of Claude Code, Codex or any coding agent
 source_repo: BloopAI/vibe-kanban
 source_url: https://github.com/BloopAI/vibe-kanban
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29090

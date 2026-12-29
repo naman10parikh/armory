@@ -5,7 +5,7 @@ description: >
   Team memory sharing for claude-mem — sync AI memories across developers, with Claude Code plugin, github action and knowledge distillation
 source_repo: lopadova/claude-mem-sync
 source_url: https://github.com/lopadova/claude-mem-sync
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32

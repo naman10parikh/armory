@@ -3,7 +3,7 @@ name: databento-databento-python
 type: clis-tools
 source_repo: databento/databento-python
 source_url: https://github.com/databento/databento-python
-license: unknown
+license: Apache-2.0
 ---
 # databento-databento-python
 

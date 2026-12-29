@@ -5,7 +5,7 @@ description: >
   MLX: An array framework for Apple silicon
 source_repo: ml-explore/mlx
 source_url: https://github.com/ml-explore/mlx
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29651

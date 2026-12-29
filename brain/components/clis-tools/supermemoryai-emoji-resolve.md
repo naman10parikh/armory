@@ -5,7 +5,7 @@ description: >
   Platform-agnostic emoji → shortcode resolver. LLM-friendly fuzzy matching for Slack, Discord, and friends.
 source_repo: supermemoryai/emoji-resolve
 source_url: https://github.com/supermemoryai/emoji-resolve
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16

@@ -3,7 +3,7 @@ name: agricidaniel-claude-obsidian
 type: clis-tools
 source_repo: AgriciDaniel/claude-obsidian
 source_url: https://github.com/AgriciDaniel/claude-obsidian
-license: unknown
+license: MIT
 ---
 # agricidaniel-claude-obsidian
 

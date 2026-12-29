@@ -3,7 +3,7 @@ name: cybopal-full-duplex-cua-bench
 type: evals
 source_repo: cybopal/full-duplex-cua-bench
 source_url: https://github.com/cybopal/full-duplex-cua-bench
-license: unknown
+license: Apache-2.0
 ---
 # cybopal-full-duplex-cua-bench
 

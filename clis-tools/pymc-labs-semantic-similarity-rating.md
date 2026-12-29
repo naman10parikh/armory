@@ -3,7 +3,7 @@ name: pymc-labs-semantic-similarity-rating
 type: clis-tools
 source_repo: pymc-labs/semantic-similarity-rating
 source_url: https://github.com/pymc-labs/semantic-similarity-rating
-license: unknown
+license: Apache-2.0
 ---
 # pymc-labs-semantic-similarity-rating
 

@@ -2,10 +2,10 @@
 name: binjiew-3dcodeedit
 type: clis-tools
 description: >
-  3DCodeEdit: cited by 1 practitioner note in the Sentinel brain.
+  3DCodeEdit is a benchmark for instruction-guided editing of 3D programs.
 source_repo: BinjieW/3DCodeEdit
 source_url: https://github.com/BinjieW/3DCodeEdit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-02T00:39:13Z"
 ---
 ## What it is
-3DCodeEdit: cited by 1 practitioner note in the Sentinel brain.
+3DCodeEdit is a benchmark for instruction-guided editing of 3D programs.
 
 ## When to use it
 See the source: https://github.com/BinjieW/3DCodeEdit

@@ -5,7 +5,7 @@ description: >
   TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.
 source_repo: tlaplus/tlaplus
 source_url: https://github.com/tlaplus/tlaplus
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3523

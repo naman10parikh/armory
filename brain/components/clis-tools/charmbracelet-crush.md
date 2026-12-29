@@ -5,7 +5,7 @@ description: >
   Glamourous agentic coding for all 💘
 source_repo: charmbracelet/crush
 source_url: https://github.com/charmbracelet/crush
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29881

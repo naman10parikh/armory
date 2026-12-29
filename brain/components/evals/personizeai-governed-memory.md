@@ -5,7 +5,7 @@ description: >
   Synthetic datasets, experiment protocols, and evaluation code for "Governed Memory: A Production Architecture for Multi-Agent Workflows"
 source_repo: personizeai/governed-memory
 source_url: https://github.com/personizeai/governed-memory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 49

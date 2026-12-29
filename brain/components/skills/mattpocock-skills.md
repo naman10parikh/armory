@@ -5,7 +5,7 @@ description: >
   Skills for Real Engineers. Straight from my .agents directory.
 source_repo: mattpocock/skills
 source_url: https://github.com/mattpocock/skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 357446

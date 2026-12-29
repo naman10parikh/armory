@@ -5,7 +5,7 @@ description: >
   TraceTrial-Bench: A benchmark for AI agent harness reliability and failure attribution, featuring 95 tasks across 7 components, execution tracing, and evidence-based evaluation that separates task success from harness reliability.
 source_repo: TraceLite-AI/TraceTrial-Bench
 source_url: https://github.com/TraceLite-AI/TraceTrial-Bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32

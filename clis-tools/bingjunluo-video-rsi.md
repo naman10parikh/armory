@@ -3,7 +3,7 @@ name: bingjunluo-video-rsi
 type: clis-tools
 source_repo: bingjunluo/Video-RSI
 source_url: https://github.com/bingjunluo/Video-RSI
-license: unknown
+license: MIT
 ---
 # bingjunluo-video-rsi
 

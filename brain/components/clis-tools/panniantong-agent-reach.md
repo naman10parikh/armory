@@ -5,7 +5,7 @@ description: >
   Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 source_repo: Panniantong/Agent-Reach
 source_url: https://github.com/Panniantong/Agent-Reach
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 123623

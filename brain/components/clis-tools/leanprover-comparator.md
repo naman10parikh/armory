@@ -5,7 +5,7 @@ description: >
   Comparator: cited by 1 practitioner note in the Sentinel brain.
 source_repo: leanprover/comparator
 source_url: https://github.com/leanprover/comparator
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 256

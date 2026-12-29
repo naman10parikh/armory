@@ -3,7 +3,7 @@ name: internscience-researchclawbench
 type: clis-tools
 source_repo: InternScience/ResearchClawBench
 source_url: https://github.com/InternScience/ResearchClawBench
-license: unknown
+license: MIT
 ---
 # internscience-researchclawbench
 

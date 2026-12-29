@@ -3,7 +3,7 @@ name: sec-bench-sec-bench
 type: evals
 source_repo: SEC-bench/SEC-bench
 source_url: https://github.com/SEC-bench/SEC-bench
-license: unknown
+license: MIT
 ---
 # sec-bench-sec-bench
 

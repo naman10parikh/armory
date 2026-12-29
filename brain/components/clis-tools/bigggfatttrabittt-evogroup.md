@@ -5,7 +5,7 @@ description: >
   EvoGroup-A-Self-Evolving-Harness-for-Group-Agents-In-Shared-Contexts
 source_repo: BigggFatttRabittt/EvoGroup
 source_url: https://github.com/BigggFatttRabittt/EvoGroup
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

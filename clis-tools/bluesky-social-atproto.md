@@ -3,7 +3,7 @@ name: bluesky-social-atproto
 type: clis-tools
 source_repo: bluesky-social/atproto
 source_url: https://github.com/bluesky-social/atproto
-license: unknown
+license: custom, see the repository
 ---
 # bluesky-social-atproto
 

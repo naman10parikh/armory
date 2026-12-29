@@ -3,7 +3,7 @@ name: continual-intelligence-seal
 type: clis-tools
 source_repo: Continual-Intelligence/SEAL
 source_url: https://github.com/Continual-Intelligence/SEAL
-license: unknown
+license: MIT
 ---
 # continual-intelligence-seal
 

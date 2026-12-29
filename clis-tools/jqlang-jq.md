@@ -3,7 +3,7 @@ name: jqlang-jq
 type: clis-tools
 source_repo: jqlang/jq
 source_url: https://github.com/jqlang/jq
-license: unknown
+license: custom, see the repository
 ---
 # jqlang-jq
 

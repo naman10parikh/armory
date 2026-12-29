@@ -3,7 +3,7 @@ name: xlang-ai-cua-gym
 type: clis-tools
 source_repo: xlang-ai/CUA-Gym
 source_url: https://github.com/xlang-ai/CUA-Gym
-license: unknown
+license: custom, see the repository
 ---
 # xlang-ai-cua-gym
 

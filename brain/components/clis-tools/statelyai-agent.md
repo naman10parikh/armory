@@ -5,7 +5,7 @@ description: >
   Create state-machine-powered LLM agents using XState
 source_repo: statelyai/agent
 source_url: https://github.com/statelyai/agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 519

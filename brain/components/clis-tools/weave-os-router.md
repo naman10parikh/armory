@@ -5,7 +5,7 @@ description: >
   Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.
 source_repo: weave-os/router
 source_url: https://github.com/weave-os/router
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6531

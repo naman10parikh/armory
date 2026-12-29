@@ -3,7 +3,7 @@ name: thusi-lab-gamedojo
 type: evals
 source_repo: THUSI-Lab/GameDojo
 source_url: https://github.com/THUSI-Lab/GameDojo
-license: unknown
+license: custom, see the repository
 ---
 # thusi-lab-gamedojo
 

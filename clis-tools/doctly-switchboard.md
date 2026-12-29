@@ -3,7 +3,7 @@ name: doctly-switchboard
 type: clis-tools
 source_repo: doctly/switchboard
 source_url: https://github.com/doctly/switchboard
-license: unknown
+license: MIT
 ---
 # doctly-switchboard
 

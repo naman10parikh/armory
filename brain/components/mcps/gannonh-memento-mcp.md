@@ -5,7 +5,7 @@ description: >
   Memento MCP: A Knowledge Graph Memory System for LLMs
 source_repo: gannonh/memento-mcp
 source_url: https://github.com/gannonh/memento-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 427

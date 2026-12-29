@@ -5,7 +5,7 @@ description: >
   Benchmarking Language Agents Under Controllable and Extreme Context Growth
 source_repo: hkust-nlp/LOCA-bench
 source_url: https://github.com/hkust-nlp/LOCA-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 71

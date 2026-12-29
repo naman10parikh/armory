@@ -3,7 +3,7 @@ name: carm1ne6-quant-strategies
 type: clis-tools
 source_repo: Carm1ne6/quant-strategies
 source_url: https://github.com/Carm1ne6/quant-strategies
-license: unknown
+license: MIT
 ---
 # carm1ne6-quant-strategies
 

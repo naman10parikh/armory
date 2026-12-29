@@ -5,7 +5,7 @@ description: >
   Safe, Speedy, Self-evolving coding agent.
 source_repo: sai-foundation/s-code
 source_url: https://github.com/sai-foundation/s-code
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10

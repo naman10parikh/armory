@@ -3,7 +3,7 @@ name: tobi-qmd
 type: clis-tools
 source_repo: tobi/qmd
 source_url: https://github.com/tobi/qmd
-license: unknown
+license: MIT
 ---
 # tobi-qmd
 

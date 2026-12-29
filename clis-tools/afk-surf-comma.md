@@ -3,7 +3,7 @@ name: afk-surf-comma
 type: clis-tools
 source_repo: AFK-surf/Comma
 source_url: https://github.com/AFK-surf/Comma
-license: unknown
+license: AGPL-3.0
 ---
 # afk-surf-comma
 

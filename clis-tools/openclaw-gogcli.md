@@ -3,7 +3,7 @@ name: openclaw-gogcli
 type: clis-tools
 source_repo: openclaw/gogcli
 source_url: https://github.com/openclaw/gogcli
-license: unknown
+license: MIT
 ---
 # openclaw-gogcli
 

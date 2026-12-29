@@ -5,7 +5,7 @@ description: >
   AI agent skills for startup validation, competitive intelligence, and planning
 source_repo: ferdinandobons/startup-skill
 source_url: https://github.com/ferdinandobons/startup-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1384

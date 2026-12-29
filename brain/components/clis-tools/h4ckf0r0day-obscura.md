@@ -5,7 +5,7 @@ description: >
   The headless browser for AI agents and web scraping
 source_repo: h4ckf0r0day/obscura
 source_url: https://github.com/h4ckf0r0day/obscura
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43675

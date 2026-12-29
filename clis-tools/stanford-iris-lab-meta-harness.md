@@ -3,7 +3,7 @@ name: stanford-iris-lab-meta-harness
 type: clis-tools
 source_repo: stanford-iris-lab/meta-harness
 source_url: https://github.com/stanford-iris-lab/meta-harness
-license: unknown
+license: MIT
 ---
 # stanford-iris-lab-meta-harness
 

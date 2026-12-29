@@ -5,7 +5,7 @@ description: >
   Qwen-CUA: Native Computer Use for (Almost) Everything — a screenshot-driven agent that operates computers with keyboard and mouse, jointly developed by the Qwen Team and XLang Lab.
 source_repo: xlang-ai/Qwen-CUA
 source_url: https://github.com/xlang-ai/Qwen-CUA
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 258

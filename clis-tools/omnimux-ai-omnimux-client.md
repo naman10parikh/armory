@@ -3,7 +3,7 @@ name: omnimux-ai-omnimux-client
 type: clis-tools
 source_repo: omnimux-ai/omnimux-client
 source_url: https://github.com/omnimux-ai/omnimux-client
-license: unknown
+license: AGPL-3.0
 ---
 # omnimux-ai-omnimux-client
 

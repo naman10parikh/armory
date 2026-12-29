@@ -7,7 +7,7 @@ license: unknown
 ---
 # ashfaq92-safeorchestrate
 
-SafeOrchestrate: cited by 1 practitioner note in the Sentinel brain.
+SafeOrchestrate is a research prototype for natural-language orchestration of Web of Things (WoT) cyber-physical systems through Model Context Protocol (MCP) tools.
 
 **Source:** https://github.com/ashfaq92/safeOrchestrate
 

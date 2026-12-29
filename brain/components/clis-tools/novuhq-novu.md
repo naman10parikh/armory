@@ -5,7 +5,7 @@ description: >
   The open-source communication infrastructure for agents and products
 source_repo: novuhq/novu
 source_url: https://github.com/novuhq/novu
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 40542

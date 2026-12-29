@@ -2,10 +2,10 @@
 name: lossfunk-iso-bench
 type: evals
 description: >
-  ISO-Bench: cited by 1 practitioner note in the Sentinel brain.
+  A benchmark framework for evaluating AI agents on real-world software performance optimization tasks.
 source_repo: Lossfunk/ISO-Bench
 source_url: https://github.com/Lossfunk/ISO-Bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2
@@ -18,7 +18,7 @@ forks: 3
 pushed_at: "2026-02-16T11:06:33Z"
 ---
 ## What it is
-ISO-Bench: cited by 1 practitioner note in the Sentinel brain.
+A benchmark framework for evaluating AI agents on real-world software performance optimization tasks.
 
 ## When to use it
 See the source: https://github.com/Lossfunk/ISO-Bench

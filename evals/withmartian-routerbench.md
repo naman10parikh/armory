@@ -3,7 +3,7 @@ name: withmartian-routerbench
 type: evals
 source_repo: withmartian/routerbench
 source_url: https://github.com/withmartian/routerbench
-license: unknown
+license: MIT
 ---
 # withmartian-routerbench
 

@@ -3,7 +3,7 @@ name: nvidia-kvpress
 type: clis-tools
 source_repo: NVIDIA/kvpress
 source_url: https://github.com/NVIDIA/kvpress
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-kvpress
 

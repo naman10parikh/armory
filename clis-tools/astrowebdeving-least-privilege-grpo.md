@@ -3,11 +3,11 @@ name: astrowebdeving-least-privilege-grpo
 type: clis-tools
 source_repo: Astrowebdeving/least_privilege_grpo
 source_url: https://github.com/Astrowebdeving/least_privilege_grpo
-license: unknown
+license: MIT
 ---
 # astrowebdeving-least-privilege-grpo
 
-least_privilege_grpo: cited by 1 practitioner note in the Sentinel brain.
+A terminal-agent environment, benchmark, and RL training harness for studying whether a coding agent can be trained to accomplish tasks using no more privilege than the task requires.
 
 **Source:** https://github.com/Astrowebdeving/least_privilege_grpo
 

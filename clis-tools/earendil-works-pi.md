@@ -3,7 +3,7 @@ name: earendil-works-pi
 type: clis-tools
 source_repo: earendil-works/pi
 source_url: https://github.com/earendil-works/pi
-license: unknown
+license: MIT
 ---
 # earendil-works-pi
 

@@ -5,7 +5,7 @@ description: >
   [ICLR'24 Spotlight] A language model (LM)-based emulation framework for identifying the risks of LM agents with tool use
 source_repo: ryoungj/ToolEmu
 source_url: https://github.com/ryoungj/ToolEmu
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 235

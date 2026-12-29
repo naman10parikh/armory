@@ -3,7 +3,7 @@ name: webbrain-one-webbrain
 type: clis-tools
 source_repo: webbrain-one/webbrain
 source_url: https://github.com/webbrain-one/webbrain
-license: unknown
+license: custom, see the repository
 ---
 # webbrain-one-webbrain
 

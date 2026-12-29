@@ -5,7 +5,7 @@ description: >
   git push no-mistakes
 source_repo: kunchenguid/no-mistakes
 source_url: https://github.com/kunchenguid/no-mistakes
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9464

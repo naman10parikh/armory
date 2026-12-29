@@ -3,7 +3,7 @@ name: nanocoai-nanoclaw
 type: memory
 source_repo: nanocoai/nanoclaw
 source_url: https://github.com/nanocoai/nanoclaw
-license: unknown
+license: MIT
 ---
 # nanocoai-nanoclaw
 

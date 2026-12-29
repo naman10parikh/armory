@@ -3,7 +3,7 @@ name: nvlabs-nanolize
 type: clis-tools
 source_repo: NVlabs/nanolize
 source_url: https://github.com/NVlabs/nanolize
-license: unknown
+license: Apache-2.0
 ---
 # nvlabs-nanolize
 

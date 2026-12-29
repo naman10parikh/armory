@@ -3,7 +3,7 @@ name: codejunkie99-localflow
 type: clis-tools
 source_repo: codejunkie99/LocalFlow
 source_url: https://github.com/codejunkie99/LocalFlow
-license: unknown
+license: MIT
 ---
 # codejunkie99-localflow
 

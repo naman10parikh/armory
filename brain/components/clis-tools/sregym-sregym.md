@@ -5,7 +5,7 @@ description: >
   Can AI agents resolve production incidents?
 source_repo: SREGym/SREGym
 source_url: https://github.com/SREGym/SREGym
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 458

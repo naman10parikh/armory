@@ -3,7 +3,7 @@ name: yzhao062-catchbench
 type: evals
 source_repo: yzhao062/catchbench
 source_url: https://github.com/yzhao062/catchbench
-license: unknown
+license: MIT
 ---
 # yzhao062-catchbench
 

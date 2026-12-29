@@ -5,7 +5,7 @@ description: >
   A coding agent on a single-board computer runs a lab camera (arXiv:2611.22136)
 source_repo: grassyhilltop/pupavision
 source_url: https://github.com/grassyhilltop/pupavision
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

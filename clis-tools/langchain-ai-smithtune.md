@@ -3,7 +3,7 @@ name: langchain-ai-smithtune
 type: clis-tools
 source_repo: langchain-ai/smithtune
 source_url: https://github.com/langchain-ai/smithtune
-license: unknown
+license: MIT
 ---
 # langchain-ai-smithtune
 

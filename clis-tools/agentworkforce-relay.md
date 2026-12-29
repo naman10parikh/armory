@@ -3,7 +3,7 @@ name: agentworkforce-relay
 type: clis-tools
 source_repo: AgentWorkforce/relay
 source_url: https://github.com/AgentWorkforce/relay
-license: unknown
+license: Apache-2.0
 ---
 # agentworkforce-relay
 

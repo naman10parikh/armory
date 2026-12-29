@@ -5,7 +5,7 @@ description: >
   IronClaw is an Agent OS focused on privacy, security and extensibility
 source_repo: nearai/ironclaw
 source_url: https://github.com/nearai/ironclaw
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12726

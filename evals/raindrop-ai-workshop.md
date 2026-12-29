@@ -3,7 +3,7 @@ name: raindrop-ai-workshop
 type: evals
 source_repo: raindrop-ai/workshop
 source_url: https://github.com/raindrop-ai/workshop
-license: unknown
+license: MIT
 ---
 # raindrop-ai-workshop
 

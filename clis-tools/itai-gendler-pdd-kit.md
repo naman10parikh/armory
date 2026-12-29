@@ -3,7 +3,7 @@ name: itai-gendler-pdd-kit
 type: clis-tools
 source_repo: itai-gendler/pdd-kit
 source_url: https://github.com/itai-gendler/pdd-kit
-license: unknown
+license: MIT
 ---
 # itai-gendler-pdd-kit
 

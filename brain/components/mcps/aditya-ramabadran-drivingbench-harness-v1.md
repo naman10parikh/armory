@@ -5,7 +5,7 @@ description: >
   Code for DrivingBench: AI models drive real cars (comma/openpilot, Toyota and Tesla) through MCP tools, a runner loop for API models and trained policies, and a simulator.
 source_repo: aditya-ramabadran/drivingbench_harness_v1
 source_url: https://github.com/aditya-ramabadran/drivingbench_harness_v1
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 69

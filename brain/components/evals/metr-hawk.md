@@ -5,7 +5,7 @@ description: >
   Run Inspect AI evals in the cloud
 source_repo: METR/hawk
 source_url: https://github.com/METR/hawk
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 177

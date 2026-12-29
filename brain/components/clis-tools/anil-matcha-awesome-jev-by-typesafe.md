@@ -5,7 +5,7 @@ description: >
   Evidence-backed use cases, patterns, prompts, and starter code for TypeSafe Jev — a System One model for fast, typed, confidence-aware decisions in software.
 source_repo: Anil-matcha/awesome-jev-by-typesafe
 source_url: https://github.com/Anil-matcha/awesome-jev-by-typesafe
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13

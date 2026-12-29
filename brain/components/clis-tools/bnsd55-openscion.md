@@ -5,7 +5,7 @@ description: >
   Server-centric version control for agent-heavy monorepos, in Rust. An independent open-source implementation of the design from Anthropic's "Redesigning source control" post. Not affiliated with Anthropic.
 source_repo: bnsd55/openscion
 source_url: https://github.com/bnsd55/openscion
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31

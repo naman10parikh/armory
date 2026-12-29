@@ -5,7 +5,7 @@ description: >
   Opinionated Oxlint rules for rejecting low-evidence TypeScript and JavaScript patterns
 source_repo: dmmulroy/anti-slop
 source_url: https://github.com/dmmulroy/anti-slop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6820

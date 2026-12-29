@@ -3,7 +3,7 @@ name: asweigart-pyautogui
 type: clis-tools
 source_repo: asweigart/pyautogui
 source_url: https://github.com/asweigart/pyautogui
-license: unknown
+license: BSD-3-Clause
 ---
 # asweigart-pyautogui
 

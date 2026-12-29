@@ -5,7 +5,7 @@ description: >
   TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 source_repo: google-research/timesfm
 source_url: https://github.com/google-research/timesfm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 36735

@@ -5,7 +5,7 @@ description: >
   An open toolkit and public dataset hub for collecting, sanitizing, analyzing, and visualizing coding agent traces.
 source_repo: uw-syfi/TraceLab
 source_url: https://github.com/uw-syfi/TraceLab
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 193

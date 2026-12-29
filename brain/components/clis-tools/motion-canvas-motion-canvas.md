@@ -5,7 +5,7 @@ description: >
   Visualize Your Ideas With Code
 source_repo: motion-canvas/motion-canvas
 source_url: https://github.com/motion-canvas/motion-canvas
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21638

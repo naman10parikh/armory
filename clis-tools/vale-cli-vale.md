@@ -3,7 +3,7 @@ name: vale-cli-vale
 type: clis-tools
 source_repo: vale-cli/vale
 source_url: https://github.com/vale-cli/vale
-license: unknown
+license: MIT
 ---
 # vale-cli-vale
 

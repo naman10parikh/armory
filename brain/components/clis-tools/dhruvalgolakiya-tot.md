@@ -5,7 +5,7 @@ description: >
   TOT: AI agents on your own Claude and ChatGPT subscriptions
 source_repo: dhruvalgolakiya/tot
 source_url: https://github.com/dhruvalgolakiya/tot
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

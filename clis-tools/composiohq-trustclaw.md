@@ -3,7 +3,7 @@ name: composiohq-trustclaw
 type: clis-tools
 source_repo: ComposioHQ/trustclaw
 source_url: https://github.com/ComposioHQ/trustclaw
-license: unknown
+license: MIT
 ---
 # composiohq-trustclaw
 

@@ -3,7 +3,7 @@ name: qwenlm-qwen3-vl
 type: clis-tools
 source_repo: QwenLM/Qwen3-VL
 source_url: https://github.com/QwenLM/Qwen3-VL
-license: unknown
+license: Apache-2.0
 ---
 # qwenlm-qwen3-vl
 

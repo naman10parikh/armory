@@ -5,7 +5,7 @@ description: >
   The best way to get AI coding agents to solve hard problems in complex codebases.
 source_repo: humanlayer/humanlayer
 source_url: https://github.com/humanlayer/humanlayer
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13086

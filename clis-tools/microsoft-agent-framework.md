@@ -3,7 +3,7 @@ name: microsoft-agent-framework
 type: clis-tools
 source_repo: microsoft/agent-framework
 source_url: https://github.com/microsoft/agent-framework
-license: unknown
+license: MIT
 ---
 # microsoft-agent-framework
 

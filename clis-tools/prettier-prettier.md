@@ -3,7 +3,7 @@ name: prettier-prettier
 type: clis-tools
 source_repo: prettier/prettier
 source_url: https://github.com/prettier/prettier
-license: unknown
+license: MIT
 ---
 # prettier-prettier
 

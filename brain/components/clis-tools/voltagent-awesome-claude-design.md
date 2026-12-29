@@ -5,7 +5,7 @@ description: >
   Awesome Claude Design: 68 ready-to-use design system inspirations in DESIGN.md format. Drop one in, scaffold a full UI in one shot.
 source_repo: VoltAgent/awesome-claude-design
 source_url: https://github.com/VoltAgent/awesome-claude-design
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4950

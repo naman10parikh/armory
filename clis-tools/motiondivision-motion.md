@@ -3,7 +3,7 @@ name: motiondivision-motion
 type: clis-tools
 source_repo: motiondivision/motion
 source_url: https://github.com/motiondivision/motion
-license: unknown
+license: MIT
 ---
 # motiondivision-motion
 

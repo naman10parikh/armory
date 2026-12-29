@@ -5,7 +5,7 @@ description: >
   Mission control for agent runs.
 source_repo: openclaw/crabfleet
 source_url: https://github.com/openclaw/crabfleet
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 248

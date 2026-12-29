@@ -3,7 +3,7 @@ name: eigenius-eigenius
 type: clis-tools
 source_repo: eigenius/eigenius
 source_url: https://github.com/eigenius/eigenius
-license: unknown
+license: Apache-2.0
 ---
 # eigenius-eigenius
 

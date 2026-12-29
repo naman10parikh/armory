@@ -3,7 +3,7 @@ name: hexgrad-kokoro
 type: clis-tools
 source_repo: hexgrad/kokoro
 source_url: https://github.com/hexgrad/kokoro
-license: unknown
+license: Apache-2.0
 ---
 # hexgrad-kokoro
 

@@ -3,7 +3,7 @@ name: processmining-uottawa-pm4py-ucm
 type: clis-tools
 source_repo: ProcessMining-uOttawa/pm4py-ucm
 source_url: https://github.com/ProcessMining-uOttawa/pm4py-ucm
-license: unknown
+license: custom, see the repository
 ---
 # processmining-uottawa-pm4py-ucm
 

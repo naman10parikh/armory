@@ -3,7 +3,7 @@ name: anionex-agent-vision-toolkit
 type: clis-tools
 source_repo: Anionex/agent-vision-toolkit
 source_url: https://github.com/Anionex/agent-vision-toolkit
-license: unknown
+license: MIT
 ---
 # anionex-agent-vision-toolkit
 

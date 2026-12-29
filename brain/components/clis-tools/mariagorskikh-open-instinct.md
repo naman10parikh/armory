@@ -5,7 +5,7 @@ description: >
   Open Instinct: an open-source Instinct. A personal agent you text on iMessage, with its own computer and a trusted network of other agents. Built on Pi, Inkbox, Maritime and Composio.
 source_repo: mariagorskikh/open-instinct
 source_url: https://github.com/mariagorskikh/open-instinct
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 559

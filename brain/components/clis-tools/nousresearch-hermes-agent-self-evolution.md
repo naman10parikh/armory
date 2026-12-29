@@ -5,7 +5,7 @@ description: >
   A research toolkit for improving Hermes Agent. Evolve skills, tool descriptions and prompts, then test what changed against held-out tasks and regression checks.
 source_repo: NousResearch/hermes-agent-self-evolution
 source_url: https://github.com/NousResearch/hermes-agent-self-evolution
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6160

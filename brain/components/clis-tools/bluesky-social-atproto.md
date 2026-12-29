@@ -5,7 +5,7 @@ description: >
   Social networking technology created by Bluesky
 source_repo: bluesky-social/atproto
 source_url: https://github.com/bluesky-social/atproto
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9793

@@ -5,7 +5,7 @@ description: >
   A set of libraries to enable AI apps/agents to control frontend web apps by exposing state and actions as tools using MCP
 source_repo: flekschas/mcp-web
 source_url: https://github.com/flekschas/mcp-web
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17

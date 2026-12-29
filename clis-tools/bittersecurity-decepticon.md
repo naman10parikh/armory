@@ -3,7 +3,7 @@ name: bittersecurity-decepticon
 type: clis-tools
 source_repo: BitterSecurity/Decepticon
 source_url: https://github.com/BitterSecurity/Decepticon
-license: unknown
+license: Apache-2.0
 ---
 # bittersecurity-decepticon
 

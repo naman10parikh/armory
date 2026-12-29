@@ -5,7 +5,7 @@ description: >
   An Illusion of Progress? Assessing the Current State of Web Agents
 source_repo: OSU-NLP-Group/Online-Mind2Web
 source_url: https://github.com/OSU-NLP-Group/Online-Mind2Web
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 223

@@ -5,7 +5,7 @@ description: >
   Undetected version of the Playwright testing and automation library.
 source_repo: Kaliiiiiiiiii-Vinyzu/patchright
 source_url: https://github.com/Kaliiiiiiiiii-Vinyzu/patchright
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5554

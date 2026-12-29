@@ -5,7 +5,7 @@ description: >
   Personal assistant, data aggregation, and CRM integrating Obsidian, Gsuite, and messaging
 source_repo: nbramia/LifeOS
 source_url: https://github.com/nbramia/LifeOS
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 51

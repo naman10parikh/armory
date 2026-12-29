@@ -5,7 +5,7 @@ description: >
   Beads - A memory upgrade for your coding agent
 source_repo: gastownhall/beads
 source_url: https://github.com/gastownhall/beads
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29910

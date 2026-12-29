@@ -5,7 +5,7 @@ description: >
   Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.
 source_repo: n8n-io/n8n
 source_url: https://github.com/n8n-io/n8n
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 215778

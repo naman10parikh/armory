@@ -3,7 +3,7 @@ name: microsoft-fara
 type: clis-tools
 source_repo: microsoft/fara
 source_url: https://github.com/microsoft/fara
-license: unknown
+license: MIT
 ---
 # microsoft-fara
 

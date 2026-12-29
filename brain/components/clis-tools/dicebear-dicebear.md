@@ -5,7 +5,7 @@ description: >
   DiceBear is an avatar library for designers and developers. 🌍
 source_repo: dicebear/dicebear
 source_url: https://github.com/dicebear/dicebear
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10355

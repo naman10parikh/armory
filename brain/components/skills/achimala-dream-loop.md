@@ -5,7 +5,7 @@ description: >
   Agent skill for impressive 3D visuals using Blender + image gen + subagent critic
 source_repo: achimala/dream-loop
 source_url: https://github.com/achimala/dream-loop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2877

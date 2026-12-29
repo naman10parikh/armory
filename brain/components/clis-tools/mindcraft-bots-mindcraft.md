@@ -5,7 +5,7 @@ description: >
   Minecraft AI with LLMs+Mineflayer
 source_repo: mindcraft-bots/mindcraft
 source_url: https://github.com/mindcraft-bots/mindcraft
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6178

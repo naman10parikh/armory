@@ -7,7 +7,7 @@ license: unknown
 ---
 # tsudalab-wetrobo
 
-WetRobo: cited by 1 practitioner note in the Sentinel brain.
+A reproducible environment for policy self-improvement towards automated biological research.
 
 **Source:** https://github.com/tsudalab/WetRobo
 

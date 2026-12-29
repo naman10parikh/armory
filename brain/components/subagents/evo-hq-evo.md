@@ -5,7 +5,7 @@ description: >
   turns your codebase into an autoresearch loop — discovers what to measure, instruments the benchmark, then runs tree search with parallel subagents.
 source_repo: evo-hq/evo
 source_url: https://github.com/evo-hq/evo
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1541

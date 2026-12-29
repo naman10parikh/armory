@@ -5,7 +5,7 @@ description: >
   [Archived, no longer maintained] The open source research environment for AI researchers to train, evaluate, and scale models from local hardware to GPU clusters.
 source_repo: transformerlab/transformerlab-app
 source_url: https://github.com/transformerlab/transformerlab-app
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5194

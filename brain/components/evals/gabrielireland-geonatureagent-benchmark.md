@@ -5,7 +5,7 @@ description: >
   Benchmark of LLM agents for environmental geospatial analysis: 103 tool-calling tasks, 16 tools, 9 models (ACM SIGSPATIAL '26)
 source_repo: gabrielireland/GeoNatureAgent_Benchmark
 source_url: https://github.com/gabrielireland/GeoNatureAgent_Benchmark
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17

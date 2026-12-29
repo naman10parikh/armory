@@ -3,7 +3,7 @@ name: netbox-community-netbox
 type: clis-tools
 source_repo: netbox-community/netbox
 source_url: https://github.com/netbox-community/netbox
-license: unknown
+license: Apache-2.0
 ---
 # netbox-community-netbox
 

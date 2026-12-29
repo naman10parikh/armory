@@ -3,7 +3,7 @@ name: vorssaint-vorssaint-utils
 type: clis-tools
 source_repo: vorssaint/vorssaint-utils
 source_url: https://github.com/vorssaint/vorssaint-utils
-license: unknown
+license: GPL-3.0
 ---
 # vorssaint-vorssaint-utils
 

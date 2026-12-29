@@ -5,7 +5,7 @@ description: >
   Job portal search skills for ai-job-search: one folder per job board, each maintained by the community.
 source_repo: ai-job-search-dev/community-portals
 source_url: https://github.com/ai-job-search-dev/community-portals
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 39

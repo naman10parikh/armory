@@ -3,7 +3,7 @@ name: nvidia-openshell
 type: clis-tools
 source_repo: NVIDIA/OpenShell
 source_url: https://github.com/NVIDIA/OpenShell
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-openshell
 

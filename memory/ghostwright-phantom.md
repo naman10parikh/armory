@@ -3,7 +3,7 @@ name: ghostwright-phantom
 type: memory
 source_repo: ghostwright/phantom
 source_url: https://github.com/ghostwright/phantom
-license: unknown
+license: Apache-2.0
 ---
 # ghostwright-phantom
 

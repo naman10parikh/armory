@@ -5,7 +5,7 @@ description: >
   A collection of notebooks/recipes showcasing some fun and effective ways of using Claude.
 source_repo: anthropics/claude-cookbooks
 source_url: https://github.com/anthropics/claude-cookbooks
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 56928

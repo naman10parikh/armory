@@ -3,7 +3,7 @@ name: onyx-dot-app-onyx
 type: clis-tools
 source_repo: onyx-dot-app/onyx
 source_url: https://github.com/onyx-dot-app/onyx
-license: unknown
+license: custom, see the repository
 ---
 # onyx-dot-app-onyx
 

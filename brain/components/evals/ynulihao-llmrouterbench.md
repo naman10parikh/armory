@@ -5,7 +5,7 @@ description: >
   [Findings@ACL'26] LLMRouterBench: A Massive Benchmark and Unified Framework for LLM Routing
 source_repo: ynulihao/LLMRouterBench
 source_url: https://github.com/ynulihao/LLMRouterBench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 152

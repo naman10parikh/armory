@@ -3,7 +3,7 @@ name: thu-nics-c2c
 type: clis-tools
 source_repo: thu-nics/C2C
 source_url: https://github.com/thu-nics/C2C
-license: unknown
+license: Apache-2.0
 ---
 # thu-nics-c2c
 

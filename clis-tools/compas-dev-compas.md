@@ -3,7 +3,7 @@ name: compas-dev-compas
 type: clis-tools
 source_repo: compas-dev/compas
 source_url: https://github.com/compas-dev/compas
-license: unknown
+license: MIT
 ---
 # compas-dev-compas
 

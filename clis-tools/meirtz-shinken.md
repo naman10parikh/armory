@@ -3,7 +3,7 @@ name: meirtz-shinken
 type: clis-tools
 source_repo: Meirtz/Shinken
 source_url: https://github.com/Meirtz/Shinken
-license: unknown
+license: Apache-2.0
 ---
 # meirtz-shinken
 

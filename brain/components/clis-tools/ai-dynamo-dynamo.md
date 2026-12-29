@@ -5,7 +5,7 @@ description: >
   A Datacenter Scale Distributed Inference Serving Framework
 source_repo: ai-dynamo/dynamo
 source_url: https://github.com/ai-dynamo/dynamo
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8769

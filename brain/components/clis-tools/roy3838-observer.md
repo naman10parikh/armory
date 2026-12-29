@@ -5,7 +5,7 @@ description: >
   Why observe computer if computer can observe for you
 source_repo: Roy3838/Observer
 source_url: https://github.com/Roy3838/Observer
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1830

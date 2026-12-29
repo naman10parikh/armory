@@ -3,7 +3,7 @@ name: heygen-com-heygen-cli
 type: clis-tools
 source_repo: heygen-com/heygen-cli
 source_url: https://github.com/heygen-com/heygen-cli
-license: unknown
+license: Apache-2.0
 ---
 # heygen-com-heygen-cli
 

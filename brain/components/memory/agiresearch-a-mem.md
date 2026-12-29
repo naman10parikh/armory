@@ -5,7 +5,7 @@ description: >
   A-MEM: Agentic Memory for LLM Agents
 source_repo: agiresearch/A-mem
 source_url: https://github.com/agiresearch/A-mem
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1244

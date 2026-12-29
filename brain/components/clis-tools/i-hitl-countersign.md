@@ -5,7 +5,7 @@ description: >
   A mobile phone-based implementation of Inalienable Human-in-the-Loop
 source_repo: I-HITL/countersign
 source_url: https://github.com/I-HITL/countersign
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

@@ -5,7 +5,7 @@ description: >
   GUI-Primitives: cited by 1 practitioner note in the Sentinel brain.
 source_repo: Abrar2652/gui-primitives
 source_url: https://github.com/Abrar2652/gui-primitives
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

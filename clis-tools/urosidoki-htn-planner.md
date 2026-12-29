@@ -3,7 +3,7 @@ name: urosidoki-htn-planner
 type: clis-tools
 source_repo: urosidoki/htn_planner
 source_url: https://github.com/urosidoki/htn_planner
-license: unknown
+license: MIT
 ---
 # urosidoki-htn-planner
 

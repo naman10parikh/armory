@@ -3,7 +3,7 @@ name: appium-webdriveragent
 type: clis-tools
 source_repo: appium/WebDriverAgent
 source_url: https://github.com/appium/WebDriverAgent
-license: unknown
+license: custom, see the repository
 ---
 # appium-webdriveragent
 

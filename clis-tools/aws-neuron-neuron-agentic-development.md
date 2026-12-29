@@ -3,7 +3,7 @@ name: aws-neuron-neuron-agentic-development
 type: clis-tools
 source_repo: aws-neuron/neuron-agentic-development
 source_url: https://github.com/aws-neuron/neuron-agentic-development
-license: unknown
+license: Apache-2.0
 ---
 # aws-neuron-neuron-agentic-development
 

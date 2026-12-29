@@ -5,7 +5,7 @@ description: >
   Persistent cloud filesystem and workspace runtime for AI agents: multi-mount FUSE, LayerFS isolated branching, scoped handoff tokens, remote exec, and stdio MCP
 source_repo: mem9-ai/drive9
 source_url: https://github.com/mem9-ai/drive9
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 134

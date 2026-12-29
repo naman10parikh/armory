@@ -3,7 +3,7 @@ name: presenton-presenton
 type: clis-tools
 source_repo: presenton/presenton
 source_url: https://github.com/presenton/presenton
-license: unknown
+license: Apache-2.0
 ---
 # presenton-presenton
 

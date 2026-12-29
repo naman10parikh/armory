@@ -3,7 +3,7 @@ name: tempoxyz-mpp-specs
 type: clis-tools
 source_repo: tempoxyz/mpp-specs
 source_url: https://github.com/tempoxyz/mpp-specs
-license: unknown
+license: custom, see the repository
 ---
 # tempoxyz-mpp-specs
 

@@ -5,7 +5,7 @@ description: >
   Complete logs of the experiments in the blog post 'LLMs can understand and write neural network weights'
 source_repo: RikiyaT/lm_understand-logs
 source_url: https://github.com/RikiyaT/lm_understand-logs
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1372

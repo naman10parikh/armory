@@ -3,7 +3,7 @@ name: nvlabs-deep-personalization
 type: clis-tools
 source_repo: NVlabs/deep-personalization
 source_url: https://github.com/NVlabs/deep-personalization
-license: unknown
+license: Apache-2.0
 ---
 # nvlabs-deep-personalization
 

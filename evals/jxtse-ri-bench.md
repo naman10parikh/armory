@@ -3,7 +3,7 @@ name: jxtse-ri-bench
 type: evals
 source_repo: jxtse/ri-bench
 source_url: https://github.com/jxtse/ri-bench
-license: unknown
+license: MIT
 ---
 # jxtse-ri-bench
 

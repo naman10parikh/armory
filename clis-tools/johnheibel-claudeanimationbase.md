@@ -3,7 +3,7 @@ name: johnheibel-claudeanimationbase
 type: clis-tools
 source_repo: JohnHeibel/ClaudeAnimationBase
 source_url: https://github.com/JohnHeibel/ClaudeAnimationBase
-license: unknown
+license: MIT
 ---
 # johnheibel-claudeanimationbase
 

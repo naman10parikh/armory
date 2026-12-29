@@ -3,7 +3,7 @@ name: databricks-officeqa
 type: evals
 source_repo: databricks/officeqa
 source_url: https://github.com/databricks/officeqa
-license: unknown
+license: Apache-2.0
 ---
 # databricks-officeqa
 

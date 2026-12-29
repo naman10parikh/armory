@@ -3,7 +3,7 @@ name: hacksider-deep-live-cam
 type: clis-tools
 source_repo: hacksider/Deep-Live-Cam
 source_url: https://github.com/hacksider/Deep-Live-Cam
-license: unknown
+license: AGPL-3.0
 ---
 # hacksider-deep-live-cam
 

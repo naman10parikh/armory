@@ -5,7 +5,7 @@ description: >
   A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust
 source_repo: ccxt/ccxt
 source_url: https://github.com/ccxt/ccxt
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 45396

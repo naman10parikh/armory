@@ -5,7 +5,7 @@ description: >
   User-friendly AI Interface (Supports Ollama, OpenAI API, ...)
 source_repo: open-webui/open-webui
 source_url: https://github.com/open-webui/open-webui
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 162321

@@ -7,7 +7,7 @@ license: unknown
 ---
 # nunchi-trade-auto-researchtrading
 
-auto-researchtrading: cited by 1 practitioner note in the Sentinel brain.
+An AI agent autonomously modifies a single file (strategy.py), backtests each change against historical Hyperliquid perp data, and keeps only improvements.
 
 **Source:** https://github.com/Nunchi-trade/auto-researchtrading
 

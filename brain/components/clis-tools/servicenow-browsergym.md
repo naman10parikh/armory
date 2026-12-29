@@ -5,7 +5,7 @@ description: >
   🌎💪 BrowserGym, a Gym environment for web task automation
 source_repo: ServiceNow/BrowserGym
 source_url: https://github.com/ServiceNow/BrowserGym
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1466

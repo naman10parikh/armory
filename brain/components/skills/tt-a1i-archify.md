@@ -5,7 +5,7 @@ description: >
   Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.
 source_repo: tt-a1i/archify
 source_url: https://github.com/tt-a1i/archify
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 114725

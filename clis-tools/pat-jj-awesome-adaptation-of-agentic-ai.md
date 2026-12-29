@@ -3,7 +3,7 @@ name: pat-jj-awesome-adaptation-of-agentic-ai
 type: clis-tools
 source_repo: pat-jj/Awesome-Adaptation-of-Agentic-AI
 source_url: https://github.com/pat-jj/Awesome-Adaptation-of-Agentic-AI
-license: unknown
+license: custom, see the repository
 ---
 # pat-jj-awesome-adaptation-of-agentic-ai
 

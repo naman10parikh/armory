@@ -5,7 +5,7 @@ description: >
   AgentCgroup: Understanding and Controlling OS Resources of AI Agents
 source_repo: eunomia-bpf/agentcgroup
 source_url: https://github.com/eunomia-bpf/agentcgroup
-license: unknown
+license: GPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 91

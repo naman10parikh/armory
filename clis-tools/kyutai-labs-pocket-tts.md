@@ -3,7 +3,7 @@ name: kyutai-labs-pocket-tts
 type: clis-tools
 source_repo: kyutai-labs/pocket-tts
 source_url: https://github.com/kyutai-labs/pocket-tts
-license: unknown
+license: MIT
 ---
 # kyutai-labs-pocket-tts
 

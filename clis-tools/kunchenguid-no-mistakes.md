@@ -3,7 +3,7 @@ name: kunchenguid-no-mistakes
 type: clis-tools
 source_repo: kunchenguid/no-mistakes
 source_url: https://github.com/kunchenguid/no-mistakes
-license: unknown
+license: MIT
 ---
 # kunchenguid-no-mistakes
 

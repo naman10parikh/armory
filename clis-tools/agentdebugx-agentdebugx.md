@@ -3,7 +3,7 @@ name: agentdebugx-agentdebugx
 type: clis-tools
 source_repo: AgentDebugX/AgentDebugX
 source_url: https://github.com/AgentDebugX/AgentDebugX
-license: unknown
+license: MIT
 ---
 # agentdebugx-agentdebugx
 

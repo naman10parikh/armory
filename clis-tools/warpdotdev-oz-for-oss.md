@@ -3,7 +3,7 @@ name: warpdotdev-oz-for-oss
 type: clis-tools
 source_repo: warpdotdev/oz-for-oss
 source_url: https://github.com/warpdotdev/oz-for-oss
-license: unknown
+license: MIT
 ---
 # warpdotdev-oz-for-oss
 

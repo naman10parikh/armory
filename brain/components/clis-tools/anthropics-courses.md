@@ -5,7 +5,7 @@ description: >
   Anthropic's educational courses
 source_repo: anthropics/courses
 source_url: https://github.com/anthropics/courses
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 23899

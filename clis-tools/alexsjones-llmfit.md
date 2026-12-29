@@ -3,7 +3,7 @@ name: alexsjones-llmfit
 type: clis-tools
 source_repo: AlexsJones/llmfit
 source_url: https://github.com/AlexsJones/llmfit
-license: unknown
+license: MIT
 ---
 # alexsjones-llmfit
 

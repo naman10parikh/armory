@@ -3,7 +3,7 @@ name: microsoft-mage
 type: clis-tools
 source_repo: microsoft/Mage
 source_url: https://github.com/microsoft/Mage
-license: unknown
+license: MIT
 ---
 # microsoft-mage
 

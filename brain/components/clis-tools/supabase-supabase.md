@@ -5,7 +5,7 @@ description: >
   The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
 source_repo: supabase/supabase
 source_url: https://github.com/supabase/supabase
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 116556

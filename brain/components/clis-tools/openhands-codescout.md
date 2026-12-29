@@ -5,7 +5,7 @@ description: >
   Repo for collaboration on OSS agentic code search
 source_repo: OpenHands/codescout
 source_url: https://github.com/OpenHands/codescout
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 93

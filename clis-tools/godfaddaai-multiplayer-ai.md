@@ -3,7 +3,7 @@ name: godfaddaai-multiplayer-ai
 type: clis-tools
 source_repo: godfaddaai/multiplayer-ai
 source_url: https://github.com/godfaddaai/multiplayer-ai
-license: unknown
+license: MIT
 ---
 # godfaddaai-multiplayer-ai
 

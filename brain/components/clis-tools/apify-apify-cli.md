@@ -5,7 +5,7 @@ description: >
   Apify command-line interface helps you create, develop, build and run Apify Actors, and manage the Apify cloud platform.
 source_repo: apify/apify-cli
 source_url: https://github.com/apify/apify-cli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 274

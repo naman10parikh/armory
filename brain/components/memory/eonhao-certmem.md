@@ -5,7 +5,7 @@ description: >
   CertMem: reliable long-term memory for LLM agents via certain answers
 source_repo: EonHao/CertMem
 source_url: https://github.com/EonHao/CertMem
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

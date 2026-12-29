@@ -5,7 +5,7 @@ description: >
   A collection of custom skills that extend Claude's capabilities with specialized workflows, methods, and domain knowledge.
 source_repo: robertguss/claude-code-toolkit
 source_url: https://github.com/robertguss/claude-code-toolkit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 146

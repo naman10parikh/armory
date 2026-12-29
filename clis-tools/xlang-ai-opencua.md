@@ -3,7 +3,7 @@ name: xlang-ai-opencua
 type: clis-tools
 source_repo: xlang-ai/OpenCUA
 source_url: https://github.com/xlang-ai/OpenCUA
-license: unknown
+license: MIT
 ---
 # xlang-ai-opencua
 

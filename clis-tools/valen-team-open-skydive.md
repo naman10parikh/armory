@@ -3,7 +3,7 @@ name: valen-team-open-skydive
 type: clis-tools
 source_repo: Valen-Team/open-skydive
 source_url: https://github.com/Valen-Team/open-skydive
-license: unknown
+license: Apache-2.0
 ---
 # valen-team-open-skydive
 

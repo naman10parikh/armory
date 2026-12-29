@@ -5,7 +5,7 @@ description: >
   SpaceXAI's coding agent harness and TUI. Fullscreen, mouse interactive, extensible.
 source_repo: xai-org/grok-build
 source_url: https://github.com/xai-org/grok-build
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 28454

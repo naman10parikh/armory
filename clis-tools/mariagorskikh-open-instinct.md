@@ -3,7 +3,7 @@ name: mariagorskikh-open-instinct
 type: clis-tools
 source_repo: mariagorskikh/open-instinct
 source_url: https://github.com/mariagorskikh/open-instinct
-license: unknown
+license: MIT
 ---
 # mariagorskikh-open-instinct
 

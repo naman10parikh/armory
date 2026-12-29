@@ -5,7 +5,7 @@ description: >
   A modern animation library for React and JavaScript
 source_repo: motiondivision/motion
 source_url: https://github.com/motiondivision/motion
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 37575

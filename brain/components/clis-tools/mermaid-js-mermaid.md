@@ -5,7 +5,7 @@ description: >
   Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
 source_repo: mermaid-js/mermaid
 source_url: https://github.com/mermaid-js/mermaid
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 91639

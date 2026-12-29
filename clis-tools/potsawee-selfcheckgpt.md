@@ -3,7 +3,7 @@ name: potsawee-selfcheckgpt
 type: clis-tools
 source_repo: potsawee/selfcheckgpt
 source_url: https://github.com/potsawee/selfcheckgpt
-license: unknown
+license: MIT
 ---
 # potsawee-selfcheckgpt
 

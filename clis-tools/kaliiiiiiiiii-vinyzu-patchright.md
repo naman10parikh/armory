@@ -3,7 +3,7 @@ name: kaliiiiiiiiii-vinyzu-patchright
 type: clis-tools
 source_repo: Kaliiiiiiiiii-Vinyzu/patchright
 source_url: https://github.com/Kaliiiiiiiiii-Vinyzu/patchright
-license: unknown
+license: Apache-2.0
 ---
 # kaliiiiiiiiii-vinyzu-patchright
 

@@ -5,7 +5,7 @@ description: >
   Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more
 source_repo: rorkai/App-Store-Connect-CLI
 source_url: https://github.com/rorkai/App-Store-Connect-CLI
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8722

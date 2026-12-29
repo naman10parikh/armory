@@ -3,7 +3,7 @@ name: andrewvsutherland-alpoge-anon-claude
 type: clis-tools
 source_repo: AndrewVSutherland/alpoge-anon-claude
 source_url: https://github.com/AndrewVSutherland/alpoge-anon-claude
-license: unknown
+license: Apache-2.0
 ---
 # andrewvsutherland-alpoge-anon-claude
 

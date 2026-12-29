@@ -3,7 +3,7 @@ name: preferencemodel-karotte
 type: clis-tools
 source_repo: preferencemodel/karotte
 source_url: https://github.com/preferencemodel/karotte
-license: unknown
+license: MIT
 ---
 # preferencemodel-karotte
 

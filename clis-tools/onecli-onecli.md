@@ -3,7 +3,7 @@ name: onecli-onecli
 type: clis-tools
 source_repo: onecli/onecli
 source_url: https://github.com/onecli/onecli
-license: unknown
+license: Apache-2.0
 ---
 # onecli-onecli
 

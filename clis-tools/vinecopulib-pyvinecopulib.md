@@ -3,7 +3,7 @@ name: vinecopulib-pyvinecopulib
 type: clis-tools
 source_repo: vinecopulib/pyvinecopulib
 source_url: https://github.com/vinecopulib/pyvinecopulib
-license: unknown
+license: MIT
 ---
 # vinecopulib-pyvinecopulib
 

@@ -3,7 +3,7 @@ name: nvlabs-qerl
 type: clis-tools
 source_repo: NVlabs/QeRL
 source_url: https://github.com/NVlabs/QeRL
-license: unknown
+license: Apache-2.0
 ---
 # nvlabs-qerl
 

@@ -5,7 +5,7 @@ description: >
   WhatsApp CLI: sync, search, send
 source_repo: openclaw/wacli
 source_url: https://github.com/openclaw/wacli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3025

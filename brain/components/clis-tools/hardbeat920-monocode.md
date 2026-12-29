@@ -5,7 +5,7 @@ description: >
   A GUI for your coding agents
 source_repo: hardbeat920/monocode
 source_url: https://github.com/hardbeat920/monocode
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4568

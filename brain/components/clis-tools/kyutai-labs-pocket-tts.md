@@ -5,7 +5,7 @@ description: >
   A TTS that fits in your CPU (and pocket)
 source_repo: kyutai-labs/pocket-tts
 source_url: https://github.com/kyutai-labs/pocket-tts
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10740

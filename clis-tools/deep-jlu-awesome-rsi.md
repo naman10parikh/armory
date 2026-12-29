@@ -3,7 +3,7 @@ name: deep-jlu-awesome-rsi
 type: clis-tools
 source_repo: DEEP-JLU/Awesome-RSI
 source_url: https://github.com/DEEP-JLU/Awesome-RSI
-license: unknown
+license: MIT
 ---
 # deep-jlu-awesome-rsi
 

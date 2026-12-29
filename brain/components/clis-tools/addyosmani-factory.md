@@ -5,7 +5,7 @@ description: >
   A reference software factory for Claude Code and Codex
 source_repo: addyosmani/factory
 source_url: https://github.com/addyosmani/factory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 486

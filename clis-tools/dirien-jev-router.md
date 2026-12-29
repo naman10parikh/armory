@@ -3,7 +3,7 @@ name: dirien-jev-router
 type: clis-tools
 source_repo: dirien/jev-router
 source_url: https://github.com/dirien/jev-router
-license: unknown
+license: Apache-2.0
 ---
 # dirien-jev-router
 

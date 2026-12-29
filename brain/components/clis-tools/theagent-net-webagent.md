@@ -5,7 +5,7 @@ description: >
   A Go framework that stands up a web or business agent from a declarative spec: pick a provider for each slot (model, memory, guardrail, channel, actions over MCP) and get a running agent.
 source_repo: TheAgent-net/webagent
 source_url: https://github.com/TheAgent-net/webagent
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 482

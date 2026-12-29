@@ -5,7 +5,7 @@ description: >
   An analysis tool for Python that blurs the line between testing and type systems.
 source_repo: pschanely/CrossHair
 source_url: https://github.com/pschanely/CrossHair
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1397

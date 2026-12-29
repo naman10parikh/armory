@@ -5,7 +5,7 @@ description: >
   Explain code that AI wrote for you, in an interview or at work. An open source Claude Code skill that asks how you would build each part of your repo, so you re-derive its design decisions yourself. It also works on open source repos you want to learn.
 source_repo: EricJujianZou/rederive
 source_url: https://github.com/EricJujianZou/rederive
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2770

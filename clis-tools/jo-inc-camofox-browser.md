@@ -3,7 +3,7 @@ name: jo-inc-camofox-browser
 type: clis-tools
 source_repo: jo-inc/camofox-browser
 source_url: https://github.com/jo-inc/camofox-browser
-license: unknown
+license: MIT
 ---
 # jo-inc-camofox-browser
 

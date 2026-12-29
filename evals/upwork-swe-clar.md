@@ -3,7 +3,7 @@ name: upwork-swe-clar
 type: evals
 source_repo: upwork/SWE-Clar
 source_url: https://github.com/upwork/SWE-Clar
-license: unknown
+license: MIT
 ---
 # upwork-swe-clar
 

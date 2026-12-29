@@ -5,7 +5,7 @@ description: >
   Build, run, and manage agent platforms.
 source_repo: agno-agi/agno
 source_url: https://github.com/agno-agi/agno
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43619

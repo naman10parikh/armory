@@ -5,7 +5,7 @@ description: >
   The cross-harness, self-improving memory layer for AI agents. Join our community: https://discord.com/invite/zdNChS2fBu
 source_repo: Asymptote-Labs/agent-beacon
 source_url: https://github.com/Asymptote-Labs/agent-beacon
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4593

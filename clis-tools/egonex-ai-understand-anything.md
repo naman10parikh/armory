@@ -3,7 +3,7 @@ name: egonex-ai-understand-anything
 type: clis-tools
 source_repo: Egonex-AI/Understand-Anything
 source_url: https://github.com/Egonex-AI/Understand-Anything
-license: unknown
+license: MIT
 ---
 # egonex-ai-understand-anything
 

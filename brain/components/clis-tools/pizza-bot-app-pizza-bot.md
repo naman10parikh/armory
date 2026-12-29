@@ -5,7 +5,7 @@ description: >
   A local-first inbox for long-running AI work.
 source_repo: pizza-bot-app/pizza-bot
 source_url: https://github.com/pizza-bot-app/pizza-bot
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 594

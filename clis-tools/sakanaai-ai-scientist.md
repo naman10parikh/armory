@@ -3,7 +3,7 @@ name: sakanaai-ai-scientist
 type: clis-tools
 source_repo: SakanaAI/AI-Scientist
 source_url: https://github.com/SakanaAI/AI-Scientist
-license: unknown
+license: custom, see the repository
 ---
 # sakanaai-ai-scientist
 

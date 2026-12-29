@@ -5,7 +5,7 @@ description: >
   A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
 source_repo: VoltAgent/awesome-design-md
 source_url: https://github.com/VoltAgent/awesome-design-md
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 147759

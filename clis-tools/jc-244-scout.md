@@ -3,7 +3,7 @@ name: jc-244-scout
 type: clis-tools
 source_repo: jc-244/SCOUT
 source_url: https://github.com/jc-244/SCOUT
-license: unknown
+license: Apache-2.0
 ---
 # jc-244-scout
 

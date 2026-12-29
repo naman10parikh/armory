@@ -5,7 +5,7 @@ description: >
   Lossless Context Management plugin for Hermes Agent — DAG-based context engine that never loses a message
 source_repo: stephenschoettler/hermes-lcm
 source_url: https://github.com/stephenschoettler/hermes-lcm
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1355

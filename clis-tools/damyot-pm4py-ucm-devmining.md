@@ -3,7 +3,7 @@ name: damyot-pm4py-ucm-devmining
 type: clis-tools
 source_repo: damyot/pm4py-ucm-devmining
 source_url: https://github.com/damyot/pm4py-ucm-devmining
-license: unknown
+license: MIT
 ---
 # damyot-pm4py-ucm-devmining
 

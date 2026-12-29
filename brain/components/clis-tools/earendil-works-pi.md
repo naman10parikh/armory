@@ -5,7 +5,7 @@ description: >
   AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI
 source_repo: earendil-works/pi
 source_url: https://github.com/earendil-works/pi
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 130148

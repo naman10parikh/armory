@@ -3,7 +3,7 @@ name: google-ml-compiler-opt
 type: clis-tools
 source_repo: google/ml-compiler-opt
 source_url: https://github.com/google/ml-compiler-opt
-license: unknown
+license: Apache-2.0
 ---
 # google-ml-compiler-opt
 

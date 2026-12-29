@@ -5,7 +5,7 @@ description: >
   SWE-CC benchmark: repository policy compliance for coding agents
 source_repo: dangtruong01/swe-cc-arxiv
 source_url: https://github.com/dangtruong01/swe-cc-arxiv
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

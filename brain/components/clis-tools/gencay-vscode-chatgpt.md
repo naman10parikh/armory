@@ -5,7 +5,7 @@ description: >
   An unofficial Visual Studio Code - OpenAI ChatGPT integration
 source_repo: gencay/vscode-chatgpt
 source_url: https://github.com/gencay/vscode-chatgpt
-license: unknown
+license: ISC
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3435

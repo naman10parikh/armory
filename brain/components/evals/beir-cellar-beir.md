@@ -5,7 +5,7 @@ description: >
   A Heterogeneous Benchmark for Information Retrieval. Easy to use, evaluate your models across 15+ diverse IR datasets.
 source_repo: beir-cellar/beir
 source_url: https://github.com/beir-cellar/beir
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2348

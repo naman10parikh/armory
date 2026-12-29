@@ -3,7 +3,7 @@ name: juliusbrussee-caveman
 type: clis-tools
 source_repo: JuliusBrussee/caveman
 source_url: https://github.com/JuliusBrussee/caveman
-license: unknown
+license: Apache-2.0
 ---
 # juliusbrussee-caveman
 

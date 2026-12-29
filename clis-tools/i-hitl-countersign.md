@@ -3,7 +3,7 @@ name: i-hitl-countersign
 type: clis-tools
 source_repo: I-HITL/countersign
 source_url: https://github.com/I-HITL/countersign
-license: unknown
+license: MIT
 ---
 # i-hitl-countersign
 

@@ -5,7 +5,7 @@ description: >
   Give Claude the ability to watch any video. /watch downloads, extracts frames, transcribes, hands it all to Claude.
 source_repo: bradautomates/claude-video
 source_url: https://github.com/bradautomates/claude-video
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 24386

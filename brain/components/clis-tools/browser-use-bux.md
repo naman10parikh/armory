@@ -5,7 +5,7 @@ description: >
   Browser Use Box: a 24/7 Claude Code agent for Playwright-style browser automation with Browser Use Cloud, Telegram, and a real browser on any box you own.
 source_repo: browser-use/bux
 source_url: https://github.com/browser-use/bux
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 465

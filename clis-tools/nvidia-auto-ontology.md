@@ -3,7 +3,7 @@ name: nvidia-auto-ontology
 type: clis-tools
 source_repo: NVIDIA/auto-ontology
 source_url: https://github.com/NVIDIA/auto-ontology
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-auto-ontology
 

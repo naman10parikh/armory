@@ -3,7 +3,7 @@ name: salesforceairesearch-beagle
 type: evals
 source_repo: SalesforceAIResearch/Beagle
 source_url: https://github.com/SalesforceAIResearch/Beagle
-license: unknown
+license: Apache-2.0
 ---
 # salesforceairesearch-beagle
 

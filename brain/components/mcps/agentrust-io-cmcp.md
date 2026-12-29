@@ -5,7 +5,7 @@ description: >
   cMCP: Confidential MCP Gateway. Hardware-attested policy enforcement for MCP tool calls.
 source_repo: agentrust-io/cmcp
 source_url: https://github.com/agentrust-io/cmcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38

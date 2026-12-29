@@ -5,7 +5,7 @@ description: >
   Paired agent and verifier evaluations of misleading tool outputs, with frozen evidence and offline reproduction.
 source_repo: williamcodes/who-verifies-the-tools
 source_url: https://github.com/williamcodes/who-verifies-the-tools
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -3,7 +3,7 @@ name: technoplasm-nucllei
 type: clis-tools
 source_repo: technoplasm/nucllei
 source_url: https://github.com/technoplasm/nucllei
-license: unknown
+license: custom, see the repository
 ---
 # technoplasm-nucllei
 

@@ -3,7 +3,7 @@ name: lancedb-lancedb
 type: clis-tools
 source_repo: lancedb/lancedb
 source_url: https://github.com/lancedb/lancedb
-license: unknown
+license: Apache-2.0
 ---
 # lancedb-lancedb
 

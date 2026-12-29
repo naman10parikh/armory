@@ -3,7 +3,7 @@ name: fingersnail-agentos
 type: clis-tools
 source_repo: fingersnail/AgentOS
 source_url: https://github.com/fingersnail/AgentOS
-license: unknown
+license: custom, see the repository
 ---
 # fingersnail-agentos
 

@@ -5,7 +5,7 @@ description: >
   A self-learning data agent built with systems engineering principles. It grounds answers in 6 layers of context and improves with every query.
 source_repo: agno-agi/dash
 source_url: https://github.com/agno-agi/dash
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2289

@@ -5,7 +5,7 @@ description: >
   Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.
 source_repo: open-gsd/gsd-core
 source_url: https://github.com/open-gsd/gsd-core
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12664

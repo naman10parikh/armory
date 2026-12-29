@@ -5,7 +5,7 @@ description: >
   The Claude Code stack we use to run an AI-native company. Skills, hooks, rules, and statuslines from 18 months of daily use at Hourglass. Conflict-aware installer never stomps your existing setup.
 source_repo: HourglassDigital/hgstack
 source_url: https://github.com/HourglassDigital/hgstack
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

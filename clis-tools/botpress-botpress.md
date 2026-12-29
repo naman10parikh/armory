@@ -3,7 +3,7 @@ name: botpress-botpress
 type: clis-tools
 source_repo: botpress/botpress
 source_url: https://github.com/botpress/botpress
-license: unknown
+license: MIT
 ---
 # botpress-botpress
 

@@ -3,7 +3,7 @@ name: googleworkspace-cli
 type: clis-tools
 source_repo: googleworkspace/cli
 source_url: https://github.com/googleworkspace/cli
-license: unknown
+license: Apache-2.0
 ---
 # googleworkspace-cli
 

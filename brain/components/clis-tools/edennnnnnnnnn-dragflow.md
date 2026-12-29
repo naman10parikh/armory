@@ -5,7 +5,7 @@ description: >
   [ICLR 2026] "DragFlow: Unleashing DiT Priors with Region Based Supervision for Drag Editing" (Official Implementation)
 source_repo: Edennnnnnnnnn/DragFlow
 source_url: https://github.com/Edennnnnnnnnn/DragFlow
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 182

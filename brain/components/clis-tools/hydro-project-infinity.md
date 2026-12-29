@@ -5,7 +5,7 @@ description: >
   An agent runtime and tool protocol for principled agent concurrency
 source_repo: hydro-project/infinity
 source_url: https://github.com/hydro-project/infinity
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 897

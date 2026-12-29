@@ -3,7 +3,7 @@ name: uukuguy-asterion
 type: clis-tools
 source_repo: uukuguy/asterion
 source_url: https://github.com/uukuguy/asterion
-license: unknown
+license: MIT
 ---
 # uukuguy-asterion
 

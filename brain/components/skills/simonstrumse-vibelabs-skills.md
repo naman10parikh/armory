@@ -5,7 +5,7 @@ description: >
   12 production-tested agent skills for Claude Code, Codex, Cursor, and Gemini CLI. iOS development, Norwegian accounting, research orchestration, CDN management, browser automation, and more.
 source_repo: simonstrumse/vibelabs-skills
 source_url: https://github.com/simonstrumse/vibelabs-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

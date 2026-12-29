@@ -3,7 +3,7 @@ name: facebookresearch-minihack
 type: clis-tools
 source_repo: facebookresearch/minihack
 source_url: https://github.com/facebookresearch/minihack
-license: unknown
+license: Apache-2.0
 ---
 # facebookresearch-minihack
 

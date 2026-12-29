@@ -3,7 +3,7 @@ name: openjiuwen-ai-jiuwenswarm
 type: clis-tools
 source_repo: openJiuwen-ai/jiuwenswarm
 source_url: https://github.com/openJiuwen-ai/jiuwenswarm
-license: unknown
+license: Apache-2.0
 ---
 # openjiuwen-ai-jiuwenswarm
 

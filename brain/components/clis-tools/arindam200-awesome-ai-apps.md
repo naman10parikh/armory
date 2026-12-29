@@ -5,7 +5,7 @@ description: >
   A collection of projects showcasing RAG, agents, workflows, and other AI use cases
 source_repo: Arindam200/awesome-ai-apps
 source_url: https://github.com/Arindam200/awesome-ai-apps
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17338

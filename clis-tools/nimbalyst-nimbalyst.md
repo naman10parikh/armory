@@ -3,7 +3,7 @@ name: nimbalyst-nimbalyst
 type: clis-tools
 source_repo: nimbalyst/nimbalyst
 source_url: https://github.com/nimbalyst/nimbalyst
-license: unknown
+license: MIT
 ---
 # nimbalyst-nimbalyst
 

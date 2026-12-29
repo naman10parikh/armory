@@ -3,7 +3,7 @@ name: herdrdev-herdr
 type: clis-tools
 source_repo: herdrdev/herdr
 source_url: https://github.com/herdrdev/herdr
-license: unknown
+license: Apache-2.0
 ---
 # herdrdev-herdr
 

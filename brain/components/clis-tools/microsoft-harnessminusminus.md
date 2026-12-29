@@ -5,7 +5,7 @@ description: >
   Official implementation of “HarnessMinusMinus: Recursive Self-Improvement for Harness Token Efficiency.” HarnessMinusMinus optimizes agent execution graphs to reduce end-to-end token usage without changing the underlying model.
 source_repo: microsoft/HarnessMinusMinus
 source_url: https://github.com/microsoft/HarnessMinusMinus
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 245

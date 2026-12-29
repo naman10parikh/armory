@@ -3,7 +3,7 @@ name: at-inc-aside-benchmarks
 type: evals
 source_repo: at-inc/aside-benchmarks
 source_url: https://github.com/at-inc/aside-benchmarks
-license: unknown
+license: MIT
 ---
 # at-inc-aside-benchmarks
 

@@ -5,7 +5,7 @@ description: >
   A gymnasium style environment for standardized Reinforcement Learning research in Air Traffic Management. Built on the BlueSky Air Traffic Simulator
 source_repo: TUDelft-CNS-ATM/bluesky-gym
 source_url: https://github.com/TUDelft-CNS-ATM/bluesky-gym
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 90

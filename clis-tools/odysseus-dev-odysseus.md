@@ -3,7 +3,7 @@ name: odysseus-dev-odysseus
 type: clis-tools
 source_repo: odysseus-dev/odysseus
 source_url: https://github.com/odysseus-dev/odysseus
-license: unknown
+license: AGPL-3.0
 ---
 # odysseus-dev-odysseus
 

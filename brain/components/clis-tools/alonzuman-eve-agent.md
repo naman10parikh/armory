@@ -2,7 +2,7 @@
 name: alonzuman-eve-agent
 type: clis-tools
 description: >
-  eve-agent: cited by 1 practitioner note in the Sentinel brain.
+  A general-purpose eve agent on Vercel, connected to an existing Linq iMessage number.
 source_repo: alonzuman/eve-agent
 source_url: https://github.com/alonzuman/eve-agent
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-09-08T00:12:38Z"
 ---
 ## What it is
-eve-agent: cited by 1 practitioner note in the Sentinel brain.
+A general-purpose eve agent on Vercel, connected to an existing Linq iMessage number.
 
 ## When to use it
 See the source: https://github.com/alonzuman/eve-agent

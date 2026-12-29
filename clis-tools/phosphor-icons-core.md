@@ -3,7 +3,7 @@ name: phosphor-icons-core
 type: clis-tools
 source_repo: phosphor-icons/core
 source_url: https://github.com/phosphor-icons/core
-license: unknown
+license: MIT
 ---
 # phosphor-icons-core
 

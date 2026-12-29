@@ -5,7 +5,7 @@ description: >
   Clawdi: cited by 1 practitioner note in the Sentinel brain.
 source_repo: Clawdi-AI/clawdi
 source_url: https://github.com/Clawdi-AI/clawdi
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 113

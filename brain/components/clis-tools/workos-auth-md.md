@@ -5,7 +5,7 @@ description: >
   An open protocol that lets agents register for services on behalf of users — discoverable through a Markdown file at your domain.
 source_repo: workos/auth.md
 source_url: https://github.com/workos/auth.md
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 676

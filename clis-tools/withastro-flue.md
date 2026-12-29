@@ -3,7 +3,7 @@ name: withastro-flue
 type: clis-tools
 source_repo: withastro/flue
 source_url: https://github.com/withastro/flue
-license: unknown
+license: Apache-2.0
 ---
 # withastro-flue
 

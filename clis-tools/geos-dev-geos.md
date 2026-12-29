@@ -3,7 +3,7 @@ name: geos-dev-geos
 type: clis-tools
 source_repo: GEOS-DEV/GEOS
 source_url: https://github.com/GEOS-DEV/GEOS
-license: unknown
+license: LGPL-2.1
 ---
 # geos-dev-geos
 

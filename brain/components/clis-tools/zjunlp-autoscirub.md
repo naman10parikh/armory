@@ -5,7 +5,7 @@ description: >
   Learning to Evaluate Before Improving: Automatic Rubric Induction for Automatic Research Agents
 source_repo: zjunlp/AutoSciRub
 source_url: https://github.com/zjunlp/AutoSciRub
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 46

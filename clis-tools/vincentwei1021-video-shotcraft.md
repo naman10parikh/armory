@@ -3,7 +3,7 @@ name: vincentwei1021-video-shotcraft
 type: clis-tools
 source_repo: Vincentwei1021/video-shotcraft
 source_url: https://github.com/Vincentwei1021/video-shotcraft
-license: unknown
+license: Apache-2.0
 ---
 # vincentwei1021-video-shotcraft
 

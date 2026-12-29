@@ -5,7 +5,7 @@ description: >
   MiniHack the Planet: A Sandbox for Open-Ended Reinforcement Learning Research
 source_repo: facebookresearch/minihack
 source_url: https://github.com/facebookresearch/minihack
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 518

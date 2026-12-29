@@ -5,7 +5,7 @@ description: >
   Harness for running and evaluating AI agents against RL environments
 source_repo: Mercor-Intelligence/archipelago
 source_url: https://github.com/Mercor-Intelligence/archipelago
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 315

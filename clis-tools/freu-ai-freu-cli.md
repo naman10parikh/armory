@@ -3,7 +3,7 @@ name: freu-ai-freu-cli
 type: clis-tools
 source_repo: freu-ai/freu-cli
 source_url: https://github.com/freu-ai/freu-cli
-license: unknown
+license: AGPL-3.0
 ---
 # freu-ai-freu-cli
 

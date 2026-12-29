@@ -5,7 +5,7 @@ description: >
   Code and data for "What Does a Harness Buy? Tokens, Mostly." Seven models in three coding-agent harnesses, each rerun: no harness leads consistently, and cost differs by under 10% to 3-4x depending on the model.
 source_repo: YangzeLiu/what-does-a-harness-buy
 source_url: https://github.com/YangzeLiu/what-does-a-harness-buy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

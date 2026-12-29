@@ -5,7 +5,7 @@ description: >
   Web search and content extraction extension for Pi coding agent
 source_repo: nicobailon/pi-web-access
 source_url: https://github.com/nicobailon/pi-web-access
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1946

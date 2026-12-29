@@ -3,7 +3,7 @@ name: ashneil12-hivra
 type: clis-tools
 source_repo: ashneil12/hivra
 source_url: https://github.com/ashneil12/hivra
-license: unknown
+license: Apache-2.0
 ---
 # ashneil12-hivra
 

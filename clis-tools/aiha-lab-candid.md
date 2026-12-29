@@ -3,11 +3,11 @@ name: aiha-lab-candid
 type: clis-tools
 source_repo: aiha-lab/CANDID
 source_url: https://github.com/aiha-lab/CANDID
-license: unknown
+license: Apache-2.0
 ---
 # aiha-lab-candid
 
-CANDID: cited by 1 practitioner note in the Sentinel brain.
+CANDID is an inference-time execution controller for local computer-use agents (CUAs).
 
 **Source:** https://github.com/aiha-lab/CANDID
 

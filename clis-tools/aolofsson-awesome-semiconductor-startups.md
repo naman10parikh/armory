@@ -3,7 +3,7 @@ name: aolofsson-awesome-semiconductor-startups
 type: clis-tools
 source_repo: aolofsson/awesome-semiconductor-startups
 source_url: https://github.com/aolofsson/awesome-semiconductor-startups
-license: unknown
+license: MIT
 ---
 # aolofsson-awesome-semiconductor-startups
 

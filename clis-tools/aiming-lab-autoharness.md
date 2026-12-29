@@ -3,7 +3,7 @@ name: aiming-lab-autoharness
 type: clis-tools
 source_repo: aiming-lab/AutoHarness
 source_url: https://github.com/aiming-lab/AutoHarness
-license: unknown
+license: MIT
 ---
 # aiming-lab-autoharness
 

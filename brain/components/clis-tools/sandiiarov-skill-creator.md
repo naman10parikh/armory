@@ -5,7 +5,7 @@ description: >
   Turn any MCP server, OpenAPI spec, or GraphQL endpoint into a CLI at runtime.
 source_repo: sandiiarov/skill-creator
 source_url: https://github.com/sandiiarov/skill-creator
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 606

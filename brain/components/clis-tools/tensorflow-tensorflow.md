@@ -5,7 +5,7 @@ description: >
   An Open Source Machine Learning Framework for Everyone
 source_repo: tensorflow/tensorflow
 source_url: https://github.com/tensorflow/tensorflow
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 200383

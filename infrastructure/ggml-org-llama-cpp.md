@@ -3,7 +3,7 @@ name: ggml-org-llama-cpp
 type: infrastructure
 source_repo: ggml-org/llama.cpp
 source_url: https://github.com/ggml-org/llama.cpp
-license: unknown
+license: MIT
 ---
 # ggml-org-llama-cpp
 

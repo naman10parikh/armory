@@ -5,7 +5,7 @@ description: >
   A living pixel-art station where real AI agents do real work. Local-first desktop agent harness - bring your own key, watch your crew actually run.
 source_repo: androoagi/starnet
 source_url: https://github.com/androoagi/starnet
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2130

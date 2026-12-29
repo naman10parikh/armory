@@ -5,7 +5,7 @@ description: >
   CLI and MCP server for discovering and calling Google APIs from agents and scripts.
 source_repo: ehmo/gum
 source_url: https://github.com/ehmo/gum
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 180

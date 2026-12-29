@@ -3,7 +3,7 @@ name: primeintellect-ai-prime-agent
 type: clis-tools
 source_repo: PrimeIntellect-ai/prime-agent
 source_url: https://github.com/PrimeIntellect-ai/prime-agent
-license: unknown
+license: custom, see the repository
 ---
 # primeintellect-ai-prime-agent
 

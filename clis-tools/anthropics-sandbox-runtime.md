@@ -3,7 +3,7 @@ name: anthropics-sandbox-runtime
 type: clis-tools
 source_repo: anthropics/sandbox-runtime
 source_url: https://github.com/anthropics/sandbox-runtime
-license: unknown
+license: Apache-2.0
 ---
 # anthropics-sandbox-runtime
 

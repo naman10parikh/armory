@@ -3,7 +3,7 @@ name: resend-resend-cli
 type: clis-tools
 source_repo: resend/resend-cli
 source_url: https://github.com/resend/resend-cli
-license: unknown
+license: MIT
 ---
 # resend-resend-cli
 

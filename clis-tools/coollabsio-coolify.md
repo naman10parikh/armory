@@ -3,7 +3,7 @@ name: coollabsio-coolify
 type: clis-tools
 source_repo: coollabsio/coolify
 source_url: https://github.com/coollabsio/coolify
-license: unknown
+license: Apache-2.0
 ---
 # coollabsio-coolify
 

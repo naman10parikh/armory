@@ -5,7 +5,7 @@ description: >
   Build your agent team in OpenClaw with one command.
 source_repo: snarktank/antfarm
 source_url: https://github.com/snarktank/antfarm
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2499

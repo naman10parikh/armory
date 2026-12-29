@@ -5,7 +5,7 @@ description: >
   BrowseComp-Plus: A More Fair and Transparent Evaluation Benchmark of Deep-Research Agent (ACL 2026 Main)
 source_repo: texttron/BrowseComp-Plus
 source_url: https://github.com/texttron/BrowseComp-Plus
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 405

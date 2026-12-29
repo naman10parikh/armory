@@ -3,7 +3,7 @@ name: china-qijizhifeng-agentic-harness-engineering
 type: evals
 source_repo: china-qijizhifeng/agentic-harness-engineering
 source_url: https://github.com/china-qijizhifeng/agentic-harness-engineering
-license: unknown
+license: MIT
 ---
 # china-qijizhifeng-agentic-harness-engineering
 

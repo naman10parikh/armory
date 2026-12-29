@@ -3,7 +3,7 @@ name: langchain-ai-langsmith-cli
 type: clis-tools
 source_repo: langchain-ai/langsmith-cli
 source_url: https://github.com/langchain-ai/langsmith-cli
-license: unknown
+license: MIT
 ---
 # langchain-ai-langsmith-cli
 

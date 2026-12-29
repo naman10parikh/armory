@@ -3,7 +3,7 @@ name: freecad-freecad
 type: clis-tools
 source_repo: FreeCAD/FreeCAD
 source_url: https://github.com/FreeCAD/FreeCAD
-license: unknown
+license: LGPL-2.1
 ---
 # freecad-freecad
 

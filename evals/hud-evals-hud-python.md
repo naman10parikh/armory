@@ -3,7 +3,7 @@ name: hud-evals-hud-python
 type: evals
 source_repo: hud-evals/hud-python
 source_url: https://github.com/hud-evals/hud-python
-license: unknown
+license: MIT
 ---
 # hud-evals-hud-python
 

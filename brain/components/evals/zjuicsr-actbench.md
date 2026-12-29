@@ -5,7 +5,7 @@ description: >
   Code for paper "ActBench: Self-Evolving Benchmark of Behavioral Safety in Cowork Agents"
 source_repo: zjuicsr/ActBench
 source_url: https://github.com/zjuicsr/ActBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

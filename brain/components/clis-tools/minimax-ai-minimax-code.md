@@ -5,7 +5,7 @@ description: >
   MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
 source_repo: MiniMax-AI/minimax-code
 source_url: https://github.com/MiniMax-AI/minimax-code
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4192

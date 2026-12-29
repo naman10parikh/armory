@@ -5,7 +5,7 @@ description: >
   ScienceVision: Can AI Observe and Reason Like a Scientist?
 source_repo: UniPat-AI/ScienceVision
 source_url: https://github.com/UniPat-AI/ScienceVision
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20

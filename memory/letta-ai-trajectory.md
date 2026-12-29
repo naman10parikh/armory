@@ -3,7 +3,7 @@ name: letta-ai-trajectory
 type: memory
 source_repo: letta-ai/trajectory
 source_url: https://github.com/letta-ai/trajectory
-license: unknown
+license: Apache-2.0
 ---
 # letta-ai-trajectory
 

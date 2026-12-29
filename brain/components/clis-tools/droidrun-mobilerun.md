@@ -5,7 +5,7 @@ description: >
   Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks, and let AI agents control phones. 🤖
 source_repo: droidrun/mobilerun
 source_url: https://github.com/droidrun/mobilerun
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10525

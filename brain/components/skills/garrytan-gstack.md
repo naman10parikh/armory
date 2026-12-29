@@ -5,7 +5,7 @@ description: >
   Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA
 source_repo: garrytan/gstack
 source_url: https://github.com/garrytan/gstack
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 145794

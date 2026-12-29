@@ -3,7 +3,7 @@ name: thinking-machines-lab-tinker-cookbook
 type: clis-tools
 source_repo: thinking-machines-lab/tinker-cookbook
 source_url: https://github.com/thinking-machines-lab/tinker-cookbook
-license: unknown
+license: Apache-2.0
 ---
 # thinking-machines-lab-tinker-cookbook
 

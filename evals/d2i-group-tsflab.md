@@ -3,7 +3,7 @@ name: d2i-group-tsflab
 type: evals
 source_repo: D2I-Group/TSFLab
 source_url: https://github.com/D2I-Group/TSFLab
-license: unknown
+license: custom, see the repository
 ---
 # d2i-group-tsflab
 

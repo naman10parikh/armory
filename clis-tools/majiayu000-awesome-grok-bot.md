@@ -3,7 +3,7 @@ name: majiayu000-awesome-grok-bot
 type: clis-tools
 source_repo: majiayu000/awesome-grok-bot
 source_url: https://github.com/majiayu000/awesome-grok-bot
-license: unknown
+license: CC0-1.0
 ---
 # majiayu000-awesome-grok-bot
 

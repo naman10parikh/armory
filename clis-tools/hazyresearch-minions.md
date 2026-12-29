@@ -3,7 +3,7 @@ name: hazyresearch-minions
 type: clis-tools
 source_repo: HazyResearch/minions
 source_url: https://github.com/HazyResearch/minions
-license: unknown
+license: MIT
 ---
 # hazyresearch-minions
 

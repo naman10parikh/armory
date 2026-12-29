@@ -5,7 +5,7 @@ description: >
   Official implementation of SKILLER: Language-Level Reinforcement Learning for Reusable Skill Extraction in Small Language Models.
 source_repo: DANG-ai/SKILLER
 source_url: https://github.com/DANG-ai/SKILLER
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15

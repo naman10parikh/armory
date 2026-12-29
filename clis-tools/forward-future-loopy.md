@@ -3,7 +3,7 @@ name: forward-future-loopy
 type: clis-tools
 source_repo: Forward-Future/loopy
 source_url: https://github.com/Forward-Future/loopy
-license: unknown
+license: MIT
 ---
 # forward-future-loopy
 

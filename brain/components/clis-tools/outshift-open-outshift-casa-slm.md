@@ -5,7 +5,7 @@ description: >
   Outshift CASA SLM
 source_repo: outshift-open/outshift-casa-slm
 source_url: https://github.com/outshift-open/outshift-casa-slm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

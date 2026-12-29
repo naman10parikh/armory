@@ -3,7 +3,7 @@ name: syksykccc-merlin-bench
 type: evals
 source_repo: syksykCCC/Merlin-Bench
 source_url: https://github.com/syksykCCC/Merlin-Bench
-license: unknown
+license: Apache-2.0
 ---
 # syksykccc-merlin-bench
 

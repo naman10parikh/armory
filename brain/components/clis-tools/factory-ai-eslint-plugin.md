@@ -5,7 +5,7 @@ description: >
   Factory's custom linters
 source_repo: Factory-AI/eslint-plugin
 source_url: https://github.com/Factory-AI/eslint-plugin
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 301

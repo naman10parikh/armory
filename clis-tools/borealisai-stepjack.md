@@ -3,7 +3,7 @@ name: borealisai-stepjack
 type: clis-tools
 source_repo: BorealisAI/StepJack
 source_url: https://github.com/BorealisAI/StepJack
-license: unknown
+license: GPL-3.0
 ---
 # borealisai-stepjack
 

@@ -5,7 +5,7 @@ description: >
   Create and edit videos with AI agents. OpenMontage is an open-source video production system that turns plain-language prompts into complete videos, from scripting and animation to voiceovers, editing and final rendering.
 source_repo: OpenMontageInc/OpenMontage
 source_url: https://github.com/OpenMontageInc/OpenMontage
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 91046

@@ -5,7 +5,7 @@ description: >
   CoevolveSim is an agent-based simulation framework for studying how beliefs coevolve in a social network of large language models
 source_repo: carlomarxdk/coevolve-sim
 source_url: https://github.com/carlomarxdk/coevolve-sim
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

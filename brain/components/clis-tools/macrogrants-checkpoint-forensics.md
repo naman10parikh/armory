@@ -5,7 +5,7 @@ description: >
   Check which GPU created an AI model's starting weights, from the published weights
 source_repo: macrogrants/checkpoint-forensics
 source_url: https://github.com/macrogrants/checkpoint-forensics
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32

@@ -5,7 +5,7 @@ description: >
   A unified orchestration layer for heterogeneous AI compute. It standardizes how to manage compute and run training and inference on GPU clouds, Kubernetes, VMs, or bare-metal clusters.
 source_repo: dstackai/dstack
 source_url: https://github.com/dstackai/dstack
-license: unknown
+license: MPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2354

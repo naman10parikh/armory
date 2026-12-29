@@ -5,7 +5,7 @@ description: >
   Code-only release of CONTRA: selective clarification methods and developer plugin.
 source_repo: fangz-cs/Contra
 source_url: https://github.com/fangz-cs/Contra
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

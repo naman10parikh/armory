@@ -3,7 +3,7 @@ name: anil-matcha-ai-youtube-shorts-generator
 type: clis-tools
 source_repo: Anil-matcha/AI-Youtube-Shorts-Generator
 source_url: https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator
-license: unknown
+license: MIT
 ---
 # anil-matcha-ai-youtube-shorts-generator
 

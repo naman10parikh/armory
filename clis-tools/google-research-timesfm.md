@@ -3,7 +3,7 @@ name: google-research-timesfm
 type: clis-tools
 source_repo: google-research/timesfm
 source_url: https://github.com/google-research/timesfm
-license: unknown
+license: Apache-2.0
 ---
 # google-research-timesfm
 

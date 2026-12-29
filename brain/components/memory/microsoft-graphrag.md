@@ -5,7 +5,7 @@ description: >
   A modular graph-based Retrieval-Augmented Generation (RAG) system
 source_repo: microsoft/graphrag
 source_url: https://github.com/microsoft/graphrag
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 37209

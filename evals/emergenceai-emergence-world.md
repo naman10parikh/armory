@@ -3,7 +3,7 @@ name: emergenceai-emergence-world
 type: evals
 source_repo: EmergenceAI/Emergence-World
 source_url: https://github.com/EmergenceAI/Emergence-World
-license: unknown
+license: custom, see the repository
 ---
 # emergenceai-emergence-world
 

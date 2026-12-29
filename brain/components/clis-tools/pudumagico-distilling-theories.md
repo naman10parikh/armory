@@ -5,7 +5,7 @@ description: >
   Distilling ASP theories from LLMs for VQA — NeSy 2026
 source_repo: pudumagico/distilling-theories
 source_url: https://github.com/pudumagico/distilling-theories
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

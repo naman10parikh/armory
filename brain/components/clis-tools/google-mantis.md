@@ -5,7 +5,7 @@ description: >
   A modular, stack-agnostic toolkit for AI coding agents to autonomously find, reproduce, and patch vulnerabilities.
 source_repo: google/mantis
 source_url: https://github.com/google/mantis
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3028

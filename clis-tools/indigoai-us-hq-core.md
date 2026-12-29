@@ -3,7 +3,7 @@ name: indigoai-us-hq-core
 type: clis-tools
 source_repo: indigoai-us/hq-core
 source_url: https://github.com/indigoai-us/hq-core
-license: unknown
+license: MIT
 ---
 # indigoai-us-hq-core
 

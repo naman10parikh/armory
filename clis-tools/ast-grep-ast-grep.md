@@ -3,7 +3,7 @@ name: ast-grep-ast-grep
 type: clis-tools
 source_repo: ast-grep/ast-grep
 source_url: https://github.com/ast-grep/ast-grep
-license: unknown
+license: MIT
 ---
 # ast-grep-ast-grep
 

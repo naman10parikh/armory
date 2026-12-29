@@ -6,7 +6,7 @@ description: >
   f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 source_repo: f/prompts.chat
 source_url: https://github.com/f/prompts.chat
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 181679

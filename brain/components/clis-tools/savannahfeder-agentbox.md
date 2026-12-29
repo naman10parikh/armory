@@ -5,7 +5,7 @@ description: >
   A desktop GUI for running dozens of Claude Code and Codex agents in parallel, each in its own git worktree. Answer them like email, or use the board view. Free, open source, on the plan you already pay for.
 source_repo: SavannahFeder/agentbox
 source_url: https://github.com/SavannahFeder/agentbox
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 502

@@ -3,7 +3,7 @@ name: vibeforge1111-spark-researcher
 type: observability
 source_repo: vibeforge1111/spark-researcher
 source_url: https://github.com/vibeforge1111/spark-researcher
-license: unknown
+license: MIT
 ---
 # vibeforge1111-spark-researcher
 

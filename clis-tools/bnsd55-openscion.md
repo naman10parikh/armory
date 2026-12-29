@@ -3,7 +3,7 @@ name: bnsd55-openscion
 type: clis-tools
 source_repo: bnsd55/openscion
 source_url: https://github.com/bnsd55/openscion
-license: unknown
+license: Apache-2.0
 ---
 # bnsd55-openscion
 

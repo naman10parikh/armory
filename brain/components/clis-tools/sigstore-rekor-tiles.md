@@ -5,7 +5,7 @@ description: >
   Signature Transparency Log designed for ease of use, low cost, and minimal maintenance
 source_repo: sigstore/rekor-tiles
 source_url: https://github.com/sigstore/rekor-tiles
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 61

@@ -3,7 +3,7 @@ name: skyfall-research-maps
 type: clis-tools
 source_repo: Skyfall-Research/MAPs
 source_url: https://github.com/Skyfall-Research/MAPs
-license: unknown
+license: MIT
 ---
 # skyfall-research-maps
 

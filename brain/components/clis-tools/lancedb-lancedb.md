@@ -5,7 +5,7 @@ description: >
   Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.
 source_repo: lancedb/lancedb
 source_url: https://github.com/lancedb/lancedb
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12138

@@ -5,7 +5,7 @@ description: >
   [arxiv] Video-RSI: Recursive Self-Improvement of Video Understanding Agents via Harness Evolution
 source_repo: bingjunluo/Video-RSI
 source_url: https://github.com/bingjunluo/Video-RSI
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 85

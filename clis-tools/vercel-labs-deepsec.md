@@ -3,7 +3,7 @@ name: vercel-labs-deepsec
 type: clis-tools
 source_repo: vercel-labs/deepsec
 source_url: https://github.com/vercel-labs/deepsec
-license: unknown
+license: Apache-2.0
 ---
 # vercel-labs-deepsec
 

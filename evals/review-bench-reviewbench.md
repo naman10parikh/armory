@@ -3,7 +3,7 @@ name: review-bench-reviewbench
 type: evals
 source_repo: review-bench/ReviewBench
 source_url: https://github.com/review-bench/ReviewBench
-license: unknown
+license: MIT
 ---
 # review-bench-reviewbench
 

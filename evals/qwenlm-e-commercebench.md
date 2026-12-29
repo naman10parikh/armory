@@ -3,7 +3,7 @@ name: qwenlm-e-commercebench
 type: evals
 source_repo: QwenLM/E-CommerceBench
 source_url: https://github.com/QwenLM/E-CommerceBench
-license: unknown
+license: Apache-2.0
 ---
 # qwenlm-e-commercebench
 

@@ -3,7 +3,7 @@ name: centerforaisafety-harmbench
 type: evals
 source_repo: centerforaisafety/HarmBench
 source_url: https://github.com/centerforaisafety/HarmBench
-license: unknown
+license: MIT
 ---
 # centerforaisafety-harmbench
 

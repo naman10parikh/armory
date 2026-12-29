@@ -3,7 +3,7 @@ name: googlecloudplatform-bigquery-agent-analytics-sdk
 type: evals
 source_repo: GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK
 source_url: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK
-license: unknown
+license: Apache-2.0
 ---
 # googlecloudplatform-bigquery-agent-analytics-sdk
 

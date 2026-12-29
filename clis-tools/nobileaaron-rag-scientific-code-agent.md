@@ -3,7 +3,7 @@ name: nobileaaron-rag-scientific-code-agent
 type: clis-tools
 source_repo: nobileaaron/rag-scientific-code-agent
 source_url: https://github.com/nobileaaron/rag-scientific-code-agent
-license: unknown
+license: Apache-2.0
 ---
 # nobileaaron-rag-scientific-code-agent
 

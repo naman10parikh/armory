@@ -5,7 +5,7 @@ description: >
   The native runtime for three.js: three.js, down to the metal. 45× smaller than Electron, on a Sony PS3, and path-traced at 60 fps on ray-tracing GPUs.
 source_repo: meshy-dev/ThreeRT
 source_url: https://github.com/meshy-dev/ThreeRT
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1041

@@ -5,7 +5,7 @@ description: >
   Official, AWS-supported MCP servers, skills, and plugins to help AI agents build on AWS
 source_repo: aws/agent-toolkit-for-aws
 source_url: https://github.com/aws/agent-toolkit-for-aws
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3865

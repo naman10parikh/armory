@@ -5,7 +5,7 @@ description: >
   The orchestrator for agentic workloads. A fast, high-density and scalable orchestrator for every workload an agent needs.
 source_repo: rivet-dev/rivet
 source_url: https://github.com/rivet-dev/rivet
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7101

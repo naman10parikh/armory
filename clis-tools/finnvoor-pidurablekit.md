@@ -3,7 +3,7 @@ name: finnvoor-pidurablekit
 type: clis-tools
 source_repo: finnvoor/PiDurableKit
 source_url: https://github.com/finnvoor/PiDurableKit
-license: unknown
+license: CC0-1.0
 ---
 # finnvoor-pidurablekit
 

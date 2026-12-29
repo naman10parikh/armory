@@ -3,7 +3,7 @@ name: steipete-agent-scripts
 type: clis-tools
 source_repo: steipete/agent-scripts
 source_url: https://github.com/steipete/agent-scripts
-license: unknown
+license: MIT
 ---
 # steipete-agent-scripts
 

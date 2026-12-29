@@ -5,7 +5,7 @@ description: >
   A format specification for describing a visual identity to coding agents. DESIGN.md gives agents a persistent, structured understanding of a design system.
 source_repo: google-labs-code/design.md
 source_url: https://github.com/google-labs-code/design.md
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 30313

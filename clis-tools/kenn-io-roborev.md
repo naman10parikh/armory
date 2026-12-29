@@ -3,7 +3,7 @@ name: kenn-io-roborev
 type: clis-tools
 source_repo: kenn-io/roborev
 source_url: https://github.com/kenn-io/roborev
-license: unknown
+license: MIT
 ---
 # kenn-io-roborev
 

@@ -3,7 +3,7 @@ name: michaeltheologitis-r3trace
 type: clis-tools
 source_repo: michaeltheologitis/r3trace
 source_url: https://github.com/michaeltheologitis/r3trace
-license: unknown
+license: MIT
 ---
 # michaeltheologitis-r3trace
 

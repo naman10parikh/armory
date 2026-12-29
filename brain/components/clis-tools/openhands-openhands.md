@@ -5,7 +5,7 @@ description: >
   🙌 OpenHands: AI-Driven Development
 source_repo: OpenHands/OpenHands
 source_url: https://github.com/OpenHands/OpenHands
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 96540

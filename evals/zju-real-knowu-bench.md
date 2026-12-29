@@ -3,7 +3,7 @@ name: zju-real-knowu-bench
 type: evals
 source_repo: ZJU-REAL/KnowU-Bench
 source_url: https://github.com/ZJU-REAL/KnowU-Bench
-license: unknown
+license: Apache-2.0
 ---
 # zju-real-knowu-bench
 

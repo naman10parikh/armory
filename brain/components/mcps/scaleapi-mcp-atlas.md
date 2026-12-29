@@ -5,7 +5,7 @@ description: >
   MCP Atlas
 source_repo: scaleapi/mcp-atlas
 source_url: https://github.com/scaleapi/mcp-atlas
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 169

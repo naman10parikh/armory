@@ -5,7 +5,7 @@ description: >
   Ralph is an autonomous AI agent loop that runs repeatedly until all PRD items are complete.
 source_repo: snarktank/ralph
 source_url: https://github.com/snarktank/ralph
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22522

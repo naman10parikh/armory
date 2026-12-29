@@ -3,7 +3,7 @@ name: supermemoryai-emoji-resolve
 type: clis-tools
 source_repo: supermemoryai/emoji-resolve
 source_url: https://github.com/supermemoryai/emoji-resolve
-license: unknown
+license: MIT
 ---
 # supermemoryai-emoji-resolve
 

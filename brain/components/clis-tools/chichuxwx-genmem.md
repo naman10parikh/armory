@@ -2,10 +2,10 @@
 name: chichuxwx-genmem
 type: clis-tools
 description: >
-  GenMem: cited by 1 practitioner note in the Sentinel brain.
+  GenMem assigns stable, four-token symbolic identifiers (SIDs) to reusable experiences.
 source_repo: chichuxwx/GenMem
 source_url: https://github.com/chichuxwx/GenMem
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-10T12:46:14Z"
 ---
 ## What it is
-GenMem: cited by 1 practitioner note in the Sentinel brain.
+GenMem assigns stable, four-token symbolic identifiers (SIDs) to reusable experiences.
 
 ## When to use it
 See the source: https://github.com/chichuxwx/GenMem

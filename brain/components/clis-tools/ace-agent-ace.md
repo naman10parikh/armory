@@ -5,7 +5,7 @@ description: >
   Evolve your language agent with Agentic Context Engineering (ACE)
 source_repo: ace-agent/ace
 source_url: https://github.com/ace-agent/ace
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1524

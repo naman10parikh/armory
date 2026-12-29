@@ -5,7 +5,7 @@ description: >
   Framework for orchestrating role-playing, autonomous AI agents. By fostering collaborative intelligence, CrewAI empowers agents to work together seamlessly, tackling complex tasks.
 source_repo: crewAIInc/crewAI
 source_url: https://github.com/crewAIInc/crewAI
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 62211

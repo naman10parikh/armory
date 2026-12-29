@@ -3,11 +3,11 @@ name: megagonlabs-bria
 type: clis-tools
 source_repo: megagonlabs/BRIA
 source_url: https://github.com/megagonlabs/BRIA
-license: unknown
+license: custom, see the repository
 ---
 # megagonlabs-bria
 
-BRIA: cited by 1 practitioner note in the Sentinel brain.
+BRIA investigates concrete candidates in isolated branches, inspects their executed evidence, and adopts useful investigations before continuing the task.
 
 **Source:** https://github.com/megagonlabs/BRIA
 

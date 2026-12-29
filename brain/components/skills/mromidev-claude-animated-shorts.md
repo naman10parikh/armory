@@ -5,7 +5,7 @@ description: >
   Free Claude skill: viral animated story shorts (2D characters in a 3D world) with three.js + Remotion
 source_repo: mromidev/claude-animated-shorts
 source_url: https://github.com/mromidev/claude-animated-shorts
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7716

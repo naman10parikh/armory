@@ -5,7 +5,7 @@ description: >
   nnInteractive is a framework for 3D interactive segmentation, supporting intuitive prompts like points, scribbles, bounding boxes, and lasso. Trained on 120+ diverse 3D datasets, it sets a new standard in accuracy, usability, and adaptability for clinical and research applications.
 source_repo: MIC-DKFZ/nnInteractive
 source_url: https://github.com/MIC-DKFZ/nnInteractive
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 557

@@ -3,7 +3,7 @@ name: 001tmf-harness-forge
 type: memory
 source_repo: 001TMF/harness-forge
 source_url: https://github.com/001TMF/harness-forge
-license: unknown
+license: MIT
 ---
 # 001tmf-harness-forge
 

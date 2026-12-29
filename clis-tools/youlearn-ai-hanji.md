@@ -3,7 +3,7 @@ name: youlearn-ai-hanji
 type: clis-tools
 source_repo: YouLearn-AI/hanji
 source_url: https://github.com/YouLearn-AI/hanji
-license: unknown
+license: Apache-2.0
 ---
 # youlearn-ai-hanji
 

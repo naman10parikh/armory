@@ -5,7 +5,7 @@ description: >
   AI trading research engine for Claude Code. Analyze stocks (technical, fundamental, sentiment, risk, thesis), options strategies, sector rotation, portfolio analysis, and PDF reports. 16 skills, 5 parallel agents. Research tool only — not financial advice.
 source_repo: zubair-trabzada/ai-trading-claude
 source_url: https://github.com/zubair-trabzada/ai-trading-claude
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 367

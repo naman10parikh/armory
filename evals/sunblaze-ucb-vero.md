@@ -3,7 +3,7 @@ name: sunblaze-ucb-vero
 type: evals
 source_repo: sunblaze-ucb/vero
 source_url: https://github.com/sunblaze-ucb/vero
-license: unknown
+license: Apache-2.0
 ---
 # sunblaze-ucb-vero
 

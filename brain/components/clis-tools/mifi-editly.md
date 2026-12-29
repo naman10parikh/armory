@@ -5,7 +5,7 @@ description: >
   Slick, declarative command line video editing & API
 source_repo: mifi/editly
 source_url: https://github.com/mifi/editly
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5692

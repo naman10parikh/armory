@@ -5,7 +5,7 @@ description: >
   A skill to make agents search for better models
 source_repo: unlayer-ai/automodel
 source_url: https://github.com/unlayer-ai/automodel
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12

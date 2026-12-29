@@ -5,7 +5,7 @@ description: >
   Bring agents to any interfaces
 source_repo: photon-hq/spectrum-ts
 source_url: https://github.com/photon-hq/spectrum-ts
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2241

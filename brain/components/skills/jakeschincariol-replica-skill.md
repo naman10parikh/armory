@@ -5,7 +5,7 @@ description: >
   Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.
 source_repo: Jakeschincariol/replica-skill
 source_url: https://github.com/Jakeschincariol/replica-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12922

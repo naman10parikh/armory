@@ -3,7 +3,7 @@ name: agno-agi-scout
 type: clis-tools
 source_repo: agno-agi/scout
 source_url: https://github.com/agno-agi/scout
-license: unknown
+license: Apache-2.0
 ---
 # agno-agi-scout
 

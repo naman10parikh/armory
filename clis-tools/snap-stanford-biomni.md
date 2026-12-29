@@ -3,7 +3,7 @@ name: snap-stanford-biomni
 type: clis-tools
 source_repo: snap-stanford/Biomni
 source_url: https://github.com/snap-stanford/Biomni
-license: unknown
+license: Apache-2.0
 ---
 # snap-stanford-biomni
 

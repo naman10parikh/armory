@@ -5,7 +5,7 @@ description: >
   Organizing context (e.g., docs, logs) for inspectable reasoning. R3Trace enables users to trace back answers to the source context.
 source_repo: michaeltheologitis/r3trace
 source_url: https://github.com/michaeltheologitis/r3trace
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

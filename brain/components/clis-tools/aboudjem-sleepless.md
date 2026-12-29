@@ -5,7 +5,7 @@ description: >
   Keep your MacBook awake with the lid closed, on battery, with no external display. A native menu-bar app that uses pmset disablesleep, with an auto-off timer and a battery-floor cutoff so it can't drain your Mac. The open-source, MIT alternative to Amphetamine.
 source_repo: Aboudjem/Sleepless
 source_url: https://github.com/Aboudjem/Sleepless
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 153

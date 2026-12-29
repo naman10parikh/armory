@@ -3,7 +3,7 @@ name: xtool-org-xtool
 type: clis-tools
 source_repo: xtool-org/xtool
 source_url: https://github.com/xtool-org/xtool
-license: unknown
+license: MIT
 ---
 # xtool-org-xtool
 

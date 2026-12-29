@@ -5,7 +5,7 @@ description: >
   HarmBench: A Standardized Evaluation Framework for Automated Red Teaming and Robust Refusal
 source_repo: centerforaisafety/HarmBench
 source_url: https://github.com/centerforaisafety/HarmBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1159

@@ -5,7 +5,7 @@ description: >
   Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI agents.
 source_repo: Cygnux-Labs/Tracekit
 source_url: https://github.com/Cygnux-Labs/Tracekit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1008

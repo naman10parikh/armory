@@ -3,7 +3,7 @@ name: nano-muse-nanomuse
 type: clis-tools
 source_repo: nano-muse/nanoMuse
 source_url: https://github.com/nano-muse/nanoMuse
-license: unknown
+license: GPL-3.0
 ---
 # nano-muse-nanomuse
 

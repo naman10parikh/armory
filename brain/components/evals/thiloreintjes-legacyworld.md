@@ -5,7 +5,7 @@ description: >
   Desktop benchmark harness for evaluating computer-use agents in legacy software environments.
 source_repo: ThiloReintjes/LegacyWorld
 source_url: https://github.com/ThiloReintjes/LegacyWorld
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

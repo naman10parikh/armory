@@ -3,7 +3,7 @@ name: posthog-ai-plugin
 type: clis-tools
 source_repo: PostHog/ai-plugin
 source_url: https://github.com/PostHog/ai-plugin
-license: unknown
+license: MIT
 ---
 # posthog-ai-plugin
 

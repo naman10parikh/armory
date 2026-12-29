@@ -3,7 +3,7 @@ name: reason-machines-reason-network
 type: clis-tools
 source_repo: reason-machines/reason-network
 source_url: https://github.com/reason-machines/reason-network
-license: unknown
+license: Apache-2.0
 ---
 # reason-machines-reason-network
 

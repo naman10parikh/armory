@@ -5,7 +5,7 @@ description: >
   Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms
 source_repo: Open-LLM-VTuber/Open-LLM-VTuber
 source_url: https://github.com/Open-LLM-VTuber/Open-LLM-VTuber
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15441

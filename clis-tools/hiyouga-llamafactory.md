@@ -3,7 +3,7 @@ name: hiyouga-llamafactory
 type: clis-tools
 source_repo: hiyouga/LlamaFactory
 source_url: https://github.com/hiyouga/LlamaFactory
-license: unknown
+license: Apache-2.0
 ---
 # hiyouga-llamafactory
 

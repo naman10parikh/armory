@@ -5,7 +5,7 @@ description: >
   【EMNLP 2026 Demo】A debugging framework for agentic AI systems: diagnose failures, attribute root causes, recover with evidence, and validate fixes through reruns.
 source_repo: AgentDebugX/AgentDebugX
 source_url: https://github.com/AgentDebugX/AgentDebugX
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 79

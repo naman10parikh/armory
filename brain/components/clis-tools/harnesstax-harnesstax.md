@@ -5,7 +5,7 @@ description: >
   An accountant for your coding agent's tokens
 source_repo: HarnessTax/harnesstax
 source_url: https://github.com/HarnessTax/harnesstax
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38

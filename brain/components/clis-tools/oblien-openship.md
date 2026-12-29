@@ -5,7 +5,7 @@ description: >
   Self-hosted deployment platform
 source_repo: oblien/openship
 source_url: https://github.com/oblien/openship
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15661

@@ -5,7 +5,7 @@ description: >
   Open Factory Spec is an open, declarative specification for building software factories.
 source_repo: warpdotdev/open-factory-spec
 source_url: https://github.com/warpdotdev/open-factory-spec
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1921

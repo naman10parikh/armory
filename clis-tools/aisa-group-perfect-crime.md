@@ -7,7 +7,7 @@ license: unknown
 ---
 # aisa-group-perfect-crime
 
-perfect-crime: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the experiment harness and tests for controlled studies of native coding-agent session traces.
 
 **Source:** https://github.com/aisa-group/perfect-crime
 

@@ -5,7 +5,7 @@ description: >
   Skills that guide AI coding agents to help you build product-specific AI evals.
 source_repo: ai-evals-course/evals-skills
 source_url: https://github.com/ai-evals-course/evals-skills
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1991

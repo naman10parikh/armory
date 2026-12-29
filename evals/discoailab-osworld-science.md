@@ -3,7 +3,7 @@ name: discoailab-osworld-science
 type: evals
 source_repo: DiscoAILab/OSWorld-Science
 source_url: https://github.com/DiscoAILab/OSWorld-Science
-license: unknown
+license: CC-BY-4.0
 ---
 # discoailab-osworld-science
 

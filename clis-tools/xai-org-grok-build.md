@@ -3,7 +3,7 @@ name: xai-org-grok-build
 type: clis-tools
 source_repo: xai-org/grok-build
 source_url: https://github.com/xai-org/grok-build
-license: unknown
+license: Apache-2.0
 ---
 # xai-org-grok-build
 

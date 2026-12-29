@@ -3,7 +3,7 @@ name: cloudopsbench-cloudopsbench
 type: evals
 source_repo: CloudOpsBench/CloudOpsBench
 source_url: https://github.com/CloudOpsBench/CloudOpsBench
-license: unknown
+license: Apache-2.0
 ---
 # cloudopsbench-cloudopsbench
 

@@ -5,7 +5,7 @@ description: >
   A starter kit for animating hand-painted cartoons with Claude: p5.js + p5.brush, the Clawd character, 31 acted emotions and a guide for the model
 source_repo: JohnHeibel/ClaudeAnimationBase
 source_url: https://github.com/JohnHeibel/ClaudeAnimationBase
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3843

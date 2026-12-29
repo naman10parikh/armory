@@ -3,7 +3,7 @@ name: giorgiopiatti-govsim
 type: clis-tools
 source_repo: giorgiopiatti/GovSim
 source_url: https://github.com/giorgiopiatti/GovSim
-license: unknown
+license: MIT
 ---
 # giorgiopiatti-govsim
 

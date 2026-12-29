@@ -3,7 +3,7 @@ name: walidboulanouar-freefall
 type: clis-tools
 source_repo: walidboulanouar/freefall
 source_url: https://github.com/walidboulanouar/freefall
-license: unknown
+license: MIT
 ---
 # walidboulanouar-freefall
 

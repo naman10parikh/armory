@@ -3,7 +3,7 @@ name: clawdi-ai-clawdi
 type: clis-tools
 source_repo: Clawdi-AI/clawdi
 source_url: https://github.com/Clawdi-AI/clawdi
-license: unknown
+license: MIT
 ---
 # clawdi-ai-clawdi
 

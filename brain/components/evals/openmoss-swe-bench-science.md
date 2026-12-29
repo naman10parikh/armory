@@ -5,7 +5,7 @@ description: >
   A benchmark for testing whether coding agents can resolve engineering tasks in scientific software
 source_repo: OpenMOSS/SWE-bench-Science
 source_url: https://github.com/OpenMOSS/SWE-bench-Science
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 90

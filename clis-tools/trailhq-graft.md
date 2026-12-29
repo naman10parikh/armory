@@ -3,7 +3,7 @@ name: trailhq-graft
 type: clis-tools
 source_repo: trailhq/Graft
 source_url: https://github.com/trailhq/Graft
-license: unknown
+license: MIT
 ---
 # trailhq-graft
 

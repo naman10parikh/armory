@@ -5,7 +5,7 @@ description: >
   OpenShell is the safe, private runtime for autonomous AI agents.
 source_repo: ai-openshell/openshell
 source_url: https://github.com/ai-openshell/openshell
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22831

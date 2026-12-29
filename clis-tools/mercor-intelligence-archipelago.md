@@ -3,7 +3,7 @@ name: mercor-intelligence-archipelago
 type: clis-tools
 source_repo: Mercor-Intelligence/archipelago
 source_url: https://github.com/Mercor-Intelligence/archipelago
-license: unknown
+license: Apache-2.0
 ---
 # mercor-intelligence-archipelago
 

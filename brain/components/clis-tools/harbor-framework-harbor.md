@@ -5,7 +5,7 @@ description: >
   Framework for evaluating and improving agents
 source_repo: harbor-framework/harbor
 source_url: https://github.com/harbor-framework/harbor
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8409

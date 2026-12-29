@@ -5,7 +5,7 @@ description: >
   Pioneering Automated GUI Interaction with Native Agents
 source_repo: bytedance/UI-TARS
 source_url: https://github.com/bytedance/UI-TARS
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11713

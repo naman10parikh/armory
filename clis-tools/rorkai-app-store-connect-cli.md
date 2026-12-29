@@ -3,7 +3,7 @@ name: rorkai-app-store-connect-cli
 type: clis-tools
 source_repo: rorkai/App-Store-Connect-CLI
 source_url: https://github.com/rorkai/App-Store-Connect-CLI
-license: unknown
+license: MIT
 ---
 # rorkai-app-store-connect-cli
 

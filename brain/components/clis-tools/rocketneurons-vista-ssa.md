@@ -5,7 +5,7 @@ description: >
   Scalable deep reinforcement learning for space situational awareness sensor tasking
 source_repo: RocketNeurons/VISTA-SSA
 source_url: https://github.com/RocketNeurons/VISTA-SSA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

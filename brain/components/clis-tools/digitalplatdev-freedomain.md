@@ -5,7 +5,7 @@ description: >
   Free domain registration and practical DNS learning resources for everyone.
 source_repo: DigitalPlatDev/FreeDomain
 source_url: https://github.com/DigitalPlatDev/FreeDomain
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 212422

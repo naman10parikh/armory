@@ -3,7 +3,7 @@ name: hexclave-hexclave
 type: clis-tools
 source_repo: hexclave/hexclave
 source_url: https://github.com/hexclave/hexclave
-license: unknown
+license: custom, see the repository
 ---
 # hexclave-hexclave
 

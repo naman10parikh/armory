@@ -3,7 +3,7 @@ name: claw-eval-claw-eval
 type: evals
 source_repo: claw-eval/claw-eval
 source_url: https://github.com/claw-eval/claw-eval
-license: unknown
+license: MIT
 ---
 # claw-eval-claw-eval
 

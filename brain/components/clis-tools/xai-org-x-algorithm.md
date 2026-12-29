@@ -5,7 +5,7 @@ description: >
   Algorithm powering the For You feed on X
 source_repo: xai-org/x-algorithm
 source_url: https://github.com/xai-org/x-algorithm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 35013

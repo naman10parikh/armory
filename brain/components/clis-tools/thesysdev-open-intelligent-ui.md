@@ -5,7 +5,7 @@ description: >
   An open-source take on ChatGPT's Intelligent UI: answers stream as interactive UI (maps, photos, charts, drawings and working tools). Built with OpenUI.
 source_repo: thesysdev/open-intelligent-ui
 source_url: https://github.com/thesysdev/open-intelligent-ui
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1298

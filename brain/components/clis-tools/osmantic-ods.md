@@ -5,7 +5,7 @@ description: >
   ODS V3 Pre-Release: Public testing and refinement ahead of the official V3 launch. Turn your PC, Mac, or Linux box into a private AI server.
 source_repo: Osmantic/ODS
 source_url: https://github.com/Osmantic/ODS
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8327

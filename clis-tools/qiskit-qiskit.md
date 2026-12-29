@@ -3,7 +3,7 @@ name: qiskit-qiskit
 type: clis-tools
 source_repo: Qiskit/qiskit
 source_url: https://github.com/Qiskit/qiskit
-license: unknown
+license: Apache-2.0
 ---
 # qiskit-qiskit
 

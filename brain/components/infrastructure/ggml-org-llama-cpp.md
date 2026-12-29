@@ -5,7 +5,7 @@ description: >
   LLM inference in C/C++
 source_repo: ggml-org/llama.cpp
 source_url: https://github.com/ggml-org/llama.cpp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 141061

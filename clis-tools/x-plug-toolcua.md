@@ -3,7 +3,7 @@ name: x-plug-toolcua
 type: clis-tools
 source_repo: x-plug/ToolCUA
 source_url: https://github.com/x-plug/ToolCUA
-license: unknown
+license: MIT
 ---
 # x-plug-toolcua
 

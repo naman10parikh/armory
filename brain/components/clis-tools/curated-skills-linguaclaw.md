@@ -2,10 +2,10 @@
 name: curated-skills-linguaclaw
 type: clis-tools
 description: >
-  LinguaClaw: cited by 1 practitioner note in the Sentinel brain.
+  A Claude-Code-style agent harness implemented mostly in natural language: LiteLLM at the model boundary, one bash tool at the action boundary, and reusable harnesses everywhere else.
 source_repo: curated-skills/LinguaClaw
 source_url: https://github.com/curated-skills/LinguaClaw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 49
@@ -18,7 +18,7 @@ forks: 4
 pushed_at: "2026-04-03T12:22:54Z"
 ---
 ## What it is
-LinguaClaw: cited by 1 practitioner note in the Sentinel brain.
+A Claude-Code-style agent harness implemented mostly in natural language: LiteLLM at the model boundary, one bash tool at the action boundary, and reusable harnesses everywhere else.
 
 ## When to use it
 See the source: https://github.com/curated-skills/LinguaClaw

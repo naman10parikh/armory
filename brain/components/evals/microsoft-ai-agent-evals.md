@@ -5,7 +5,7 @@ description: >
   Github action to evaluate AI agent applications using model as the judge, content safety and mathematical metrics.
 source_repo: microsoft/ai-agent-evals
 source_url: https://github.com/microsoft/ai-agent-evals
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 110

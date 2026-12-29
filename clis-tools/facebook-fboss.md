@@ -3,7 +3,7 @@ name: facebook-fboss
 type: clis-tools
 source_repo: facebook/fboss
 source_url: https://github.com/facebook/fboss
-license: unknown
+license: custom, see the repository
 ---
 # facebook-fboss
 

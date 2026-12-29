@@ -3,7 +3,7 @@ name: danielmiessler-lifeos
 type: clis-tools
 source_repo: danielmiessler/LifeOS
 source_url: https://github.com/danielmiessler/LifeOS
-license: unknown
+license: MIT
 ---
 # danielmiessler-lifeos
 

@@ -3,7 +3,7 @@ name: lsernau-abc-lean
 type: clis-tools
 source_repo: lsernau/abc-lean
 source_url: https://github.com/lsernau/abc-lean
-license: unknown
+license: Apache-2.0
 ---
 # lsernau-abc-lean
 

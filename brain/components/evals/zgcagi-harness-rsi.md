@@ -5,7 +5,7 @@ description: >
   Harness self-evolution: update targets, theory, evaluation, and reported evidence. Bilingual reading list and project website.
 source_repo: zgcagi/Harness-RSI
 source_url: https://github.com/zgcagi/Harness-RSI
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 452

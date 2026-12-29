@@ -5,7 +5,7 @@ description: >
   DeepInfer: High-performance, large-scale inference framework for DeepSeek models
 source_repo: deepseek-ai/DeepInfer
 source_url: https://github.com/deepseek-ai/DeepInfer
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 28282

@@ -5,7 +5,7 @@ description: >
   Goose Ads: cited by 1 practitioner note in the Sentinel brain.
 source_repo: gooseworks-ai/gooseworks
 source_url: https://github.com/gooseworks-ai/gooseworks
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8

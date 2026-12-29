@@ -3,7 +3,7 @@ name: composiohq-memebot
 type: clis-tools
 source_repo: ComposioHQ/memebot
 source_url: https://github.com/ComposioHQ/memebot
-license: unknown
+license: MIT
 ---
 # composiohq-memebot
 

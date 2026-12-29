@@ -5,7 +5,7 @@ description: >
   A benchmark built to evaluate and improve agent capabilities for supporting legal work.
 source_repo: harveyai/harvey-labs
 source_url: https://github.com/harveyai/harvey-labs
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1791

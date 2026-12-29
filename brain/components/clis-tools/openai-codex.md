@@ -5,7 +5,7 @@ description: >
   Lightweight coding agent that runs in your terminal
 source_repo: openai/codex
 source_url: https://github.com/openai/codex
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 139971

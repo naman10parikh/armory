@@ -5,7 +5,7 @@ description: >
   Claude Code plugin that generates individualized knowledge systems from conversation. You describe how you think and work, have a conversation and get a complete second brain as markdown files you own.
 source_repo: agenticnotetaking/arscontexta
 source_url: https://github.com/agenticnotetaking/arscontexta
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3539

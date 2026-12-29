@@ -5,7 +5,7 @@ description: >
   Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)
 source_repo: presenton/presenton
 source_url: https://github.com/presenton/presenton
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12474

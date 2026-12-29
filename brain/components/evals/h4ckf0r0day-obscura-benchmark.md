@@ -5,7 +5,7 @@ description: >
   Obscura browser benchmark
 source_repo: h4ckf0r0day/obscura-benchmark
 source_url: https://github.com/h4ckf0r0day/obscura-benchmark
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16

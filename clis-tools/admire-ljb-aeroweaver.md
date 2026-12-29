@@ -3,7 +3,7 @@ name: admire-ljb-aeroweaver
 type: clis-tools
 source_repo: Admire-ljb/AeroWeaver
 source_url: https://github.com/Admire-ljb/AeroWeaver
-license: unknown
+license: MIT
 ---
 # admire-ljb-aeroweaver
 

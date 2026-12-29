@@ -5,7 +5,7 @@ description: >
   :house_with_garden: Open source home automation that puts local control and privacy first.
 source_repo: home-assistant/core
 source_url: https://github.com/home-assistant/core
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 93250

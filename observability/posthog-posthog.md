@@ -3,7 +3,7 @@ name: posthog-posthog
 type: observability
 source_repo: PostHog/posthog
 source_url: https://github.com/PostHog/posthog/blob/master/tools/pr-approval-agent/README.md
-license: unknown
+license: custom, see the repository
 ---
 # posthog-posthog
 

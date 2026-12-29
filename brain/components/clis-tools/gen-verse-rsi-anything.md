@@ -5,7 +5,7 @@ description: >
   RSI-Anything: Unlocking Recursive Self-Improvement with World Models
 source_repo: Gen-Verse/RSI-Anything
 source_url: https://github.com/Gen-Verse/RSI-Anything
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1276

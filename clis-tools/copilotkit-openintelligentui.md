@@ -3,7 +3,7 @@ name: copilotkit-openintelligentui
 type: clis-tools
 source_repo: CopilotKit/OpenIntelligentUI
 source_url: https://github.com/CopilotKit/OpenIntelligentUI
-license: unknown
+license: MIT
 ---
 # copilotkit-openintelligentui
 

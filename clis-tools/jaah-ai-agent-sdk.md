@@ -3,7 +3,7 @@ name: jaah-ai-agent-sdk
 type: clis-tools
 source_repo: jaah-ai/agent-sdk
 source_url: https://github.com/jaah-ai/agent-sdk
-license: unknown
+license: Apache-2.0
 ---
 # jaah-ai-agent-sdk
 

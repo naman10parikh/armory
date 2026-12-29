@@ -5,7 +5,7 @@ description: >
   Open-source document signature platform. Not affiliated with DocuSign.
 source_repo: nyllon-software/SignuDoc
 source_url: https://github.com/nyllon-software/SignuDoc
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4431

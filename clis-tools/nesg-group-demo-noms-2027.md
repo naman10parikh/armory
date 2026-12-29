@@ -3,7 +3,7 @@ name: nesg-group-demo-noms-2027
 type: clis-tools
 source_repo: NESG-group/demo-noms-2027
 source_url: https://github.com/NESG-group/demo-noms-2027
-license: unknown
+license: Apache-2.0
 ---
 # nesg-group-demo-noms-2027
 

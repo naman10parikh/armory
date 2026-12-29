@@ -5,7 +5,7 @@ description: >
   ⛰️ LifeOS — The AI-powered Life Operating System that helps you hill climb to wherever you're going.
 source_repo: danielmiessler/LifeOS
 source_url: https://github.com/danielmiessler/LifeOS
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21066

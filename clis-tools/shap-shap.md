@@ -3,7 +3,7 @@ name: shap-shap
 type: clis-tools
 source_repo: shap/shap
 source_url: https://github.com/shap/shap
-license: unknown
+license: MIT
 ---
 # shap-shap
 

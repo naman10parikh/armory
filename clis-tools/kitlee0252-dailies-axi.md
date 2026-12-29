@@ -3,7 +3,7 @@ name: kitlee0252-dailies-axi
 type: clis-tools
 source_repo: Kitlee0252/dailies-axi
 source_url: https://github.com/Kitlee0252/dailies-axi
-license: unknown
+license: MIT
 ---
 # kitlee0252-dailies-axi
 

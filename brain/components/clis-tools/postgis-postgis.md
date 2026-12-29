@@ -5,7 +5,7 @@ description: >
   PostGIS spatial database extension to PostgreSQL [mirror]
 source_repo: postgis/postgis
 source_url: https://github.com/postgis/postgis
-license: unknown
+license: GPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2292

@@ -5,7 +5,7 @@ description: >
   Translate company workflows into background agents. 280+ integrations, durable execution, and observability.
 source_repo: simstudioai/sim
 source_url: https://github.com/simstudioai/sim
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 30372

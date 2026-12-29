@@ -3,7 +3,7 @@ name: langbot-app-langbot
 type: clis-tools
 source_repo: langbot-app/LangBot
 source_url: https://github.com/langbot-app/LangBot
-license: unknown
+license: Apache-2.0
 ---
 # langbot-app-langbot
 

@@ -5,7 +5,7 @@ description: >
   You built it. Now brag. Turn the project you just created into a short, shareable launch video with one command.
 source_repo: latent-spaces/brag
 source_url: https://github.com/latent-spaces/brag
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25020

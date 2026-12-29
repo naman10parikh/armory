@@ -5,7 +5,7 @@ description: >
   A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
 source_repo: Infisical/agent-vault
 source_url: https://github.com/Infisical/agent-vault
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2670

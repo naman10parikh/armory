@@ -3,7 +3,7 @@ name: rocketneurons-vista-ssa
 type: clis-tools
 source_repo: RocketNeurons/VISTA-SSA
 source_url: https://github.com/RocketNeurons/VISTA-SSA
-license: unknown
+license: MIT
 ---
 # rocketneurons-vista-ssa
 

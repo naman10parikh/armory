@@ -5,7 +5,7 @@ description: >
   Skills and conventions for designing, building, and shipping software with AI agents
 source_repo: slavingia/sahil-as-a-service
 source_url: https://github.com/slavingia/sahil-as-a-service
-license: unknown
+license: CC0-1.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

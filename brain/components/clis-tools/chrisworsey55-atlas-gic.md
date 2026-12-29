@@ -5,7 +5,7 @@ description: >
   ATLAS by General Intelligence Capital — Self-improving AI trading agents using Karpathy-style autoresearch
 source_repo: chrisworsey55/atlas-gic
 source_url: https://github.com/chrisworsey55/atlas-gic
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2475

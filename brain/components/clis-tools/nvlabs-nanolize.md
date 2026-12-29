@@ -5,7 +5,7 @@ description: >
   Start nano. Stay nano. Nano code2video. https://discord.com/invite/dfVuTAB4GD
 source_repo: NVlabs/nanolize
 source_url: https://github.com/NVlabs/nanolize
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4271

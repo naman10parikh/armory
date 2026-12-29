@@ -3,7 +3,7 @@ name: wanshuiyin-auto-claude-code-research-in-sleep
 type: clis-tools
 source_repo: wanshuiyin/Auto-claude-code-research-in-sleep
 source_url: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
-license: unknown
+license: MIT
 ---
 # wanshuiyin-auto-claude-code-research-in-sleep
 

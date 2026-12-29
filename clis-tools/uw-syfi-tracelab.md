@@ -3,7 +3,7 @@ name: uw-syfi-tracelab
 type: clis-tools
 source_repo: uw-syfi/TraceLab
 source_url: https://github.com/uw-syfi/TraceLab
-license: unknown
+license: Apache-2.0
 ---
 # uw-syfi-tracelab
 

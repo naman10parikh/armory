@@ -3,11 +3,11 @@ name: learninginvision-bred
 type: clis-tools
 source_repo: learninginvision/BRED
 source_url: https://github.com/learninginvision/BRED
-license: unknown
+license: MIT
 ---
 # learninginvision-bred
 
-BRED: cited by 1 practitioner note in the Sentinel brain.
+One round of BRED in the paper, shown on round 7 of the SST-2 run. (1) The controller reads the Champion and the log and commits one decision.
 
 **Source:** https://github.com/learninginvision/BRED
 

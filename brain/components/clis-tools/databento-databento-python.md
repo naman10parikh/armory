@@ -5,7 +5,7 @@ description: >
   The official Python client library for Databento
 source_repo: databento/databento-python
 source_url: https://github.com/databento/databento-python
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 349

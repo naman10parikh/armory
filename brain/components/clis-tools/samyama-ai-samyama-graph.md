@@ -5,7 +5,7 @@ description: >
   Rust graph-vector database: OpenCypher (99.9% of evaluated TCK scenarios pass), vector search, graph algorithms, RESP + HTTP. LDBC SNB Interactive and BI complete; 1B edges on one machine.
 source_repo: samyama-ai/samyama-graph
 source_url: https://github.com/samyama-ai/samyama-graph
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 202

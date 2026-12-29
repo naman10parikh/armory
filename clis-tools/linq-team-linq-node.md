@@ -3,7 +3,7 @@ name: linq-team-linq-node
 type: clis-tools
 source_repo: linq-team/linq-node
 source_url: https://github.com/linq-team/linq-node
-license: unknown
+license: Apache-2.0
 ---
 # linq-team-linq-node
 

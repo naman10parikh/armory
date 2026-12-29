@@ -3,7 +3,7 @@ name: miuuyy-octopus-si-os
 type: clis-tools
 source_repo: miuuyy/Octopus-SI-OS
 source_url: https://github.com/miuuyy/Octopus-SI-OS
-license: unknown
+license: MIT
 ---
 # miuuyy-octopus-si-os
 

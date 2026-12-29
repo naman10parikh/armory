@@ -3,7 +3,7 @@ name: razzant-ouroboros
 type: clis-tools
 source_repo: razzant/ouroboros
 source_url: https://github.com/razzant/ouroboros
-license: unknown
+license: MIT
 ---
 # razzant-ouroboros
 

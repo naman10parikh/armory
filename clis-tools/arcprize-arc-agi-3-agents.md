@@ -3,7 +3,7 @@ name: arcprize-arc-agi-3-agents
 type: clis-tools
 source_repo: arcprize/ARC-AGI-3-Agents
 source_url: https://github.com/arcprize/ARC-AGI-3-Agents
-license: unknown
+license: MIT
 ---
 # arcprize-arc-agi-3-agents
 

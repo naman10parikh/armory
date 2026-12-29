@@ -5,7 +5,7 @@ description: >
   Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.
 source_repo: ShenSeanChen/waku-agent
 source_url: https://github.com/ShenSeanChen/waku-agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2537

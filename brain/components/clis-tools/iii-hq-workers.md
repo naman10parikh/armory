@@ -2,10 +2,10 @@
 name: iii-hq-workers
 type: clis-tools
 description: >
-  iii workers: cited by 1 practitioner note in the Sentinel brain.
+  Workers for the iii engine. Each top-level directory is a self-contained worker module: a process that connects to the engine over WebSocket, registers functions, observes the functions it reacts to, and does something...
 source_repo: iii-hq/workers
 source_url: https://github.com/iii-hq/workers
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 121
@@ -18,7 +18,7 @@ forks: 37
 pushed_at: "2026-12-28T17:31:36Z"
 ---
 ## What it is
-iii workers: cited by 1 practitioner note in the Sentinel brain.
+Workers for the iii engine. Each top-level directory is a self-contained worker module: a process that connects to the engine over WebSocket, registers functions, observes the functions it reacts to, and does something...
 
 ## When to use it
 See the source: https://github.com/iii-hq/workers

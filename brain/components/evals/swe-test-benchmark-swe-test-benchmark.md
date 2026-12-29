@@ -5,7 +5,7 @@ description: >
   SWE-Test: cited by 1 practitioner note in the Sentinel brain.
 source_repo: SWE-Test-Benchmark/SWE-Test-Benchmark
 source_url: https://github.com/SWE-Test-Benchmark/SWE-Test-Benchmark
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -3,7 +3,7 @@ name: manimcommunity-manim
 type: clis-tools
 source_repo: ManimCommunity/manim
 source_url: https://github.com/ManimCommunity/manim
-license: unknown
+license: MIT
 ---
 # manimcommunity-manim
 

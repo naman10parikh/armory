@@ -5,7 +5,7 @@ description: >
   JiuwenSwarm is an intelligent AI Agent built on openJiuwen. It extends the powerful capabilities of large language models directly to your fingertips through various communication apps you use daily.
 source_repo: openJiuwen-ai/jiuwenswarm
 source_url: https://github.com/openJiuwen-ai/jiuwenswarm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6499

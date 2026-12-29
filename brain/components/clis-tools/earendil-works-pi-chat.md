@@ -2,10 +2,10 @@
 name: earendil-works-pi-chat
 type: clis-tools
 description: >
-  pi-chat: cited by 1 practitioner note in the Sentinel brain.
+  A pi extension that bridges Discord and Telegram channels to a sandboxed pi session. Each connected channel gets its own Gondolin micro-VM with persistent workspace, shared storage, memory, and skills.
 source_repo: earendil-works/pi-chat
 source_url: https://github.com/earendil-works/pi-chat
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 445
@@ -18,7 +18,7 @@ forks: 66
 pushed_at: "2026-06-05T10:26:51Z"
 ---
 ## What it is
-pi-chat: cited by 1 practitioner note in the Sentinel brain.
+A pi extension that bridges Discord and Telegram channels to a sandboxed pi session. Each connected channel gets its own Gondolin micro-VM with persistent workspace, shared storage, memory, and skills.
 
 ## When to use it
 See the source: https://github.com/earendil-works/pi-chat

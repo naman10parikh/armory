@@ -5,7 +5,7 @@ description: >
   A benchmark for agent harnesses on investigative knowledge work
 source_repo: GSequist/kw-bench
 source_url: https://github.com/GSequist/kw-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

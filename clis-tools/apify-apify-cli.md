@@ -3,7 +3,7 @@ name: apify-apify-cli
 type: clis-tools
 source_repo: apify/apify-cli
 source_url: https://github.com/apify/apify-cli
-license: unknown
+license: Apache-2.0
 ---
 # apify-apify-cli
 

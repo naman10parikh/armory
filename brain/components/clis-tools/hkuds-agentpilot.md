@@ -5,7 +5,7 @@ description: >
   AgentPilot: Make Your Agents Move Better and Faster
 source_repo: HKUDS/AgentPilot
 source_url: https://github.com/HKUDS/AgentPilot
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8221

@@ -3,7 +3,7 @@ name: google-pprof
 type: clis-tools
 source_repo: google/pprof
 source_url: https://github.com/google/pprof
-license: unknown
+license: Apache-2.0
 ---
 # google-pprof
 

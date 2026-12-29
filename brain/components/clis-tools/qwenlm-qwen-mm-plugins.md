@@ -5,7 +5,7 @@ description: >
   Make any agent harness multimodal-native.
 source_repo: QwenLM/Qwen-MM-Plugins
 source_url: https://github.com/QwenLM/Qwen-MM-Plugins
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3255

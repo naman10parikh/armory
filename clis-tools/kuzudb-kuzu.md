@@ -3,7 +3,7 @@ name: kuzudb-kuzu
 type: clis-tools
 source_repo: kuzudb/kuzu
 source_url: https://github.com/kuzudb/kuzu
-license: unknown
+license: MIT
 ---
 # kuzudb-kuzu
 

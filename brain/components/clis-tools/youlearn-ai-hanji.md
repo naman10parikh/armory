@@ -5,7 +5,7 @@ description: >
   Hanji hosted API: cited by 1 practitioner note in the Sentinel brain.
 source_repo: YouLearn-AI/hanji
 source_url: https://github.com/YouLearn-AI/hanji
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6

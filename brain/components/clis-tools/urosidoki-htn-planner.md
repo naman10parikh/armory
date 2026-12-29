@@ -5,7 +5,7 @@ description: >
   Ahead-of-time compiled HTN planner and C++ SDK for game AI.
 source_repo: urosidoki/htn_planner
 source_url: https://github.com/urosidoki/htn_planner
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 397

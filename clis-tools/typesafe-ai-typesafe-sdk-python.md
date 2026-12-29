@@ -3,7 +3,7 @@ name: typesafe-ai-typesafe-sdk-python
 type: clis-tools
 source_repo: typesafe-ai/typesafe-sdk-python
 source_url: https://github.com/typesafe-ai/typesafe-sdk-python
-license: unknown
+license: MIT
 ---
 # typesafe-ai-typesafe-sdk-python
 

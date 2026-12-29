@@ -5,7 +5,7 @@ description: >
   The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI gateway to ship full-stack apps end-to-end.
 source_repo: InsForge/InsForge
 source_url: https://github.com/InsForge/InsForge
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13410

@@ -3,7 +3,7 @@ name: featherless-ai-simple-jev
 type: clis-tools
 source_repo: featherless-ai/simple-jev
 source_url: https://github.com/featherless-ai/simple-jev
-license: unknown
+license: Apache-2.0
 ---
 # featherless-ai-simple-jev
 

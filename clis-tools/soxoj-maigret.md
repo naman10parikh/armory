@@ -3,7 +3,7 @@ name: soxoj-maigret
 type: clis-tools
 source_repo: soxoj/maigret
 source_url: https://github.com/soxoj/maigret
-license: unknown
+license: MIT
 ---
 # soxoj-maigret
 

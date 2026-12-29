@@ -3,7 +3,7 @@ name: flohoeller-affectui
 type: clis-tools
 source_repo: flohoeller/affectui
 source_url: https://github.com/flohoeller/affectui
-license: unknown
+license: MIT
 ---
 # flohoeller-affectui
 

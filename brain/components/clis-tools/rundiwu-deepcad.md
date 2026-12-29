@@ -5,7 +5,7 @@ description: >
   code for our ICCV 2021 paper "DeepCAD: A Deep Generative Network for Computer-Aided Design Models"
 source_repo: rundiwu/DeepCAD
 source_url: https://github.com/rundiwu/DeepCAD
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 848

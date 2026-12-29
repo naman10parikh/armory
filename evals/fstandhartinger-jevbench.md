@@ -3,7 +3,7 @@ name: fstandhartinger-jevbench
 type: evals
 source_repo: fstandhartinger/jevbench
 source_url: https://github.com/fstandhartinger/jevbench
-license: unknown
+license: MIT
 ---
 # fstandhartinger-jevbench
 

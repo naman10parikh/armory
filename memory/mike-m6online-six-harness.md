@@ -3,7 +3,7 @@ name: mike-m6online-six-harness
 type: memory
 source_repo: mike-m6online/SIx_Harness
 source_url: https://github.com/mike-m6online/SIx_Harness
-license: unknown
+license: MIT
 ---
 # mike-m6online-six-harness
 

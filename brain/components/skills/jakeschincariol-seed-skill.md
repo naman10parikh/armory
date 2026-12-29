@@ -5,7 +5,7 @@ description: >
   11 Claude skills that take your startup from idea to funded: competitor research, investor matching, a business plan, a pitch deck and a closer that books your investor calls.
 source_repo: Jakeschincariol/seed-skill
 source_url: https://github.com/Jakeschincariol/seed-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 527

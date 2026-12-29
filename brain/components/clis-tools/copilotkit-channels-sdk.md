@@ -5,7 +5,7 @@ description: >
   The open-source SDK for bringing any agent into any chat platform: Slack, Microsoft Teams, Discord, Telegram - with native, Interactive UI.
 source_repo: CopilotKit/channels-sdk
 source_url: https://github.com/CopilotKit/channels-sdk
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 964

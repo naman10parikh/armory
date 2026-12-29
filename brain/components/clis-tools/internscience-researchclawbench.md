@@ -5,7 +5,7 @@ description: >
   🦞 ResearchClawBench: Evaluating AI Agents for Automated Research from Re-Discovery to New-Discovery
 source_repo: InternScience/ResearchClawBench
 source_url: https://github.com/InternScience/ResearchClawBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 292

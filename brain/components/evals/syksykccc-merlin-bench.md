@@ -5,7 +5,7 @@ description: >
   Interactive Proofs as a Unified Framework for Evaluating and Leveraging Verifiable Proof Generation by LLM Agents
 source_repo: syksykCCC/Merlin-Bench
 source_url: https://github.com/syksykCCC/Merlin-Bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

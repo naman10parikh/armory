@@ -3,7 +3,7 @@ name: nygmeta-openlabai
 type: clis-tools
 source_repo: nygmeta/OpenLabAI
 source_url: https://github.com/nygmeta/OpenLabAI
-license: unknown
+license: custom, see the repository
 ---
 # nygmeta-openlabai
 

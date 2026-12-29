@@ -5,7 +5,7 @@ description: >
   📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative)
 source_repo: inovector/mixpost
 source_url: https://github.com/inovector/mixpost
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4086

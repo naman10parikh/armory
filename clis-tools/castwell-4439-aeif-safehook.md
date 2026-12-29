@@ -3,7 +3,7 @@ name: castwell-4439-aeif-safehook
 type: clis-tools
 source_repo: CastWell-4439/aeif-safehook
 source_url: https://github.com/CastWell-4439/aeif-safehook
-license: unknown
+license: MIT
 ---
 # castwell-4439-aeif-safehook
 

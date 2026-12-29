@@ -5,7 +5,7 @@ description: >
   You.com skills and plugins for web search, content extraction, research, finance, and integration discovery, helping AI agents build with up-to-date web context.
 source_repo: youdotcom-oss/agent-skills
 source_url: https://github.com/youdotcom-oss/agent-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 116

@@ -3,7 +3,7 @@ name: firecracker-microvm-firecracker
 type: clis-tools
 source_repo: firecracker-microvm/firecracker
 source_url: https://github.com/firecracker-microvm/firecracker
-license: unknown
+license: Apache-2.0
 ---
 # firecracker-microvm-firecracker
 

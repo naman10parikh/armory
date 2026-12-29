@@ -3,7 +3,7 @@ name: copilotkit-openbot
 type: clis-tools
 source_repo: CopilotKit/OpenBot
 source_url: https://github.com/CopilotKit/OpenBot
-license: unknown
+license: MIT
 ---
 # copilotkit-openbot
 

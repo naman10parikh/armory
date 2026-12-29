@@ -5,7 +5,7 @@ description: >
   Find and fix problems in your JavaScript code.
 source_repo: eslint/eslint
 source_url: https://github.com/eslint/eslint
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 27837

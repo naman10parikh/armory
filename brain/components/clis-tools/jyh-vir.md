@@ -5,7 +5,7 @@ description: >
   A Verification IR measured in two logics (Lean 4 and MetaPRL), against predictions preregistered before either arm's first proof
 source_repo: jyh/vir
 source_url: https://github.com/jyh/vir
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

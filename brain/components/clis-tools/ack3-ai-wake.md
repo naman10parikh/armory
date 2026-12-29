@@ -5,7 +5,7 @@ description: >
   Wake is a Python-based Solidity development and fuzz testing framework with built-in vulnerability detectors.
 source_repo: ack3-ai/wake
 source_url: https://github.com/ack3-ai/wake
-license: unknown
+license: ISC
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 23

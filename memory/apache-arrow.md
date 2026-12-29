@@ -3,7 +3,7 @@ name: apache-arrow
 type: memory
 source_repo: apache/arrow
 source_url: https://github.com/apache/arrow
-license: unknown
+license: Apache-2.0
 ---
 # apache-arrow
 

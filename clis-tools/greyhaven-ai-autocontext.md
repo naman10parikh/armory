@@ -3,7 +3,7 @@ name: greyhaven-ai-autocontext
 type: clis-tools
 source_repo: greyhaven-ai/autocontext
 source_url: https://github.com/greyhaven-ai/autocontext
-license: unknown
+license: Apache-2.0
 ---
 # greyhaven-ai-autocontext
 

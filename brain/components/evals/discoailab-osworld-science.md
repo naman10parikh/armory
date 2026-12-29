@@ -5,7 +5,7 @@ description: >
   OSWorld-Science: A Benchmark of Computer Use Agents for Learning and Using Scientific Software
 source_repo: DiscoAILab/OSWorld-Science
 source_url: https://github.com/DiscoAILab/OSWorld-Science
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19

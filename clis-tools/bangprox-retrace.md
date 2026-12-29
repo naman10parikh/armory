@@ -7,7 +7,7 @@ license: unknown
 ---
 # bangprox-retrace
 
-ReTrace: cited by 1 practitioner note in the Sentinel brain.
+ReTRACE systematically analyzes the recovery behavior of computer-use agents by introducing Transition-Consistent Recovery and goal-oriented action replay, enabling reliable characterization of agents' ability to...
 
 **Source:** https://github.com/BangProx/ReTRACE
 

@@ -5,7 +5,7 @@ description: >
   "ClawTeam: Agent Swarm Intelligence" (One Command → Full Automation)
 source_repo: HKUDS/ClawTeam
 source_url: https://github.com/HKUDS/ClawTeam
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5566

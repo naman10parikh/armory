@@ -5,7 +5,7 @@ description: >
   A WebDriver server for iOS, tvOS and watchOS
 source_repo: appium/WebDriverAgent
 source_url: https://github.com/appium/WebDriverAgent
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2044

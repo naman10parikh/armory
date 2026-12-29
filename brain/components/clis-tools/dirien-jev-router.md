@@ -5,7 +5,7 @@ description: >
   Pass-through model router for Claude Code and Codex CLI that picks a model tier per human turn with Jev, TypeSafe AI's decision model
 source_repo: dirien/jev-router
 source_url: https://github.com/dirien/jev-router
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20

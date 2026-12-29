@@ -5,7 +5,7 @@ description: >
   Corrective agentic RAG over accelerator facility multimodal documents. Deployed at Advanced Photon Source, Argonne National Laboratory.
 source_repo: rajatsainju2025/aps-rag
 source_url: https://github.com/rajatsainju2025/aps-rag
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

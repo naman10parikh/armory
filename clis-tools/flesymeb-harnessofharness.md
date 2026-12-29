@@ -3,7 +3,7 @@ name: flesymeb-harnessofharness
 type: clis-tools
 source_repo: Flesymeb/HarnessOfHarness
 source_url: https://github.com/Flesymeb/HarnessOfHarness
-license: unknown
+license: MIT
 ---
 # flesymeb-harnessofharness
 

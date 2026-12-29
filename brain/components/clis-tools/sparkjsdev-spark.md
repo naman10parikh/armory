@@ -5,7 +5,7 @@ description: >
   :sparkles: An advanced 3D Gaussian Splatting renderer for THREE.js
 source_repo: sparkjsdev/spark
 source_url: https://github.com/sparkjsdev/spark
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4221

@@ -3,7 +3,7 @@ name: alibaba-open-code-review
 type: clis-tools
 source_repo: alibaba/open-code-review
 source_url: https://github.com/alibaba/open-code-review
-license: unknown
+license: Apache-2.0
 ---
 # alibaba-open-code-review
 

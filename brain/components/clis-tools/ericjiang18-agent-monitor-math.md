@@ -2,7 +2,7 @@
 name: ericjiang18-agent-monitor-math
 type: clis-tools
 description: >
-  Ansätze: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the code behind ansatze.ai, the website's bounded CGM runner, and the complete standalone CGM research framework. The two implementations have separate runtimes and configuration.
 source_repo: ericjiang18/agent_monitor_math
 source_url: https://github.com/ericjiang18/agent_monitor_math
 license: unknown
@@ -18,7 +18,7 @@ forks: 2
 pushed_at: "2026-11-13T17:19:41Z"
 ---
 ## What it is
-Ansätze: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the code behind ansatze.ai, the website's bounded CGM runner, and the complete standalone CGM research framework. The two implementations have separate runtimes and configuration.
 
 ## When to use it
 See the source: https://github.com/ericjiang18/agent_monitor_math

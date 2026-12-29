@@ -5,7 +5,7 @@ description: >
   Open-source benchmark of real-world cloud operations tasks for evaluating AI agents: decommissions, migrations, config changes and incident fixes, each with seeded state, a grader and a reference solution.
 source_repo: CloudOpsBench/CloudOpsBench
 source_url: https://github.com/CloudOpsBench/CloudOpsBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 99

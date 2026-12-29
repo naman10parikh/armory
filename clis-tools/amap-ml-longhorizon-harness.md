@@ -3,7 +3,7 @@ name: amap-ml-longhorizon-harness
 type: clis-tools
 source_repo: AMAP-ML/LongHorizon-Harness
 source_url: https://github.com/AMAP-ML/LongHorizon-Harness
-license: unknown
+license: MIT
 ---
 # amap-ml-longhorizon-harness
 

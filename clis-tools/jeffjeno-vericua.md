@@ -3,11 +3,11 @@ name: jeffjeno-vericua
 type: clis-tools
 source_repo: Jeffjeno/VeriCUA
 source_url: https://github.com/Jeffjeno/VeriCUA
-license: unknown
+license: Apache-2.0
 ---
 # jeffjeno-vericua
 
-VeriCUA (the other paper, 2610.26469): cited by 1 practitioner note in the Sentinel brain.
+VeriCUA is a proactive reward agent for GUI tasks. A trainable Judge formulates task-success checks and predicts success, failure, or uncertain.
 
 **Source:** https://github.com/Jeffjeno/VeriCUA
 

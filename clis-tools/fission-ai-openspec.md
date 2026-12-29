@@ -3,7 +3,7 @@ name: fission-ai-openspec
 type: clis-tools
 source_repo: Fission-AI/OpenSpec
 source_url: https://github.com/Fission-AI/OpenSpec
-license: unknown
+license: MIT
 ---
 # fission-ai-openspec
 

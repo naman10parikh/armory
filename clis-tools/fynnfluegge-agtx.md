@@ -3,7 +3,7 @@ name: fynnfluegge-agtx
 type: clis-tools
 source_repo: fynnfluegge/agtx
 source_url: https://github.com/fynnfluegge/agtx
-license: unknown
+license: Apache-2.0
 ---
 # fynnfluegge-agtx
 

@@ -7,7 +7,7 @@ license: unknown
 ---
 # cyberai-lab-runi-lsabre
 
-LSABRE: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the implementation and adversarial dataset for the paper "Breaking and Defending LLM-Powered Social Media Bot Detection Systems".
 
 **Source:** https://github.com/cyberai-lab-runi/LSABRE
 

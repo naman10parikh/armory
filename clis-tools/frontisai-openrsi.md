@@ -3,7 +3,7 @@ name: frontisai-openrsi
 type: clis-tools
 source_repo: FrontisAI/OpenRSI
 source_url: https://github.com/FrontisAI/OpenRSI
-license: unknown
+license: custom, see the repository
 ---
 # frontisai-openrsi
 

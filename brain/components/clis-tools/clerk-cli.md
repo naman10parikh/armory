@@ -5,7 +5,7 @@ description: >
   Put your agent in control with the Clerk CLI
 source_repo: clerk/cli
 source_url: https://github.com/clerk/cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 57

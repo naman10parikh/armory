@@ -3,7 +3,7 @@ name: bennyjo-phil
 type: clis-tools
 source_repo: bennyjo/phil
 source_url: https://github.com/bennyjo/phil
-license: unknown
+license: Apache-2.0
 ---
 # bennyjo-phil
 

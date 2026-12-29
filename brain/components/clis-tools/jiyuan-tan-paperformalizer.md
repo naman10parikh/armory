@@ -5,7 +5,7 @@ description: >
   Author-in-the-Loop Autoformalization of Research Papers in Lean
 source_repo: Jiyuan-Tan/PaperFormalizer
 source_url: https://github.com/Jiyuan-Tan/PaperFormalizer
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 18

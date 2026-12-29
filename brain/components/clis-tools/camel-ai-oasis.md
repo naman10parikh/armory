@@ -5,7 +5,7 @@ description: >
   🏝️ OASIS: Open Agent Social Interaction Simulations with One Million Agents.
 source_repo: camel-ai/oasis
 source_url: https://github.com/camel-ai/oasis
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5569

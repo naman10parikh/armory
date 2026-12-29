@@ -3,7 +3,7 @@ name: argilla-io-distilabel
 type: clis-tools
 source_repo: argilla-io/distilabel
 source_url: https://github.com/argilla-io/distilabel
-license: unknown
+license: Apache-2.0
 ---
 # argilla-io-distilabel
 

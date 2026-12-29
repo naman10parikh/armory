@@ -5,7 +5,7 @@ description: >
   An open standard for AI registries
 source_repo: atlanai/ai-registry
 source_url: https://github.com/atlanai/ai-registry
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 201

@@ -2,10 +2,10 @@
 name: windskyyx-cua-sandbox
 type: clis-tools
 description: >
-  CUA-Sandbox: cited by 1 practitioner note in the Sentinel brain.
+  TL;DR. CUA-Sandbox separates an initialized web application runtime from the mutable state of each computer-use agent.
 source_repo: windskyyx/Cua-Sandbox
 source_url: https://github.com/windskyyx/Cua-Sandbox
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 28
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-01T08:48:21Z"
 ---
 ## What it is
-CUA-Sandbox: cited by 1 practitioner note in the Sentinel brain.
+TL;DR. CUA-Sandbox separates an initialized web application runtime from the mutable state of each computer-use agent.
 
 ## When to use it
 See the source: https://github.com/windskyyx/Cua-Sandbox

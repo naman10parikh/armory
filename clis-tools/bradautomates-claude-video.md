@@ -3,7 +3,7 @@ name: bradautomates-claude-video
 type: clis-tools
 source_repo: bradautomates/claude-video
 source_url: https://github.com/bradautomates/claude-video
-license: unknown
+license: MIT
 ---
 # bradautomates-claude-video
 

@@ -3,7 +3,7 @@ name: hashlips-hashlips-art-engine
 type: clis-tools
 source_repo: HashLips/hashlips_art_engine
 source_url: https://github.com/HashLips/hashlips_art_engine
-license: unknown
+license: MIT
 ---
 # hashlips-hashlips-art-engine
 

@@ -5,7 +5,7 @@ description: >
   DuplexCUA-Bench evaluates how full-duplex voice agents handle interruptions, corrections and side conversations across 1,116 items on the web and macOS.
 source_repo: cybopal/full-duplex-cua-bench
 source_url: https://github.com/cybopal/full-duplex-cua-bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10

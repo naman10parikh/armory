@@ -5,7 +5,7 @@ description: >
   Property based testing framework for JavaScript (like QuickCheck) written in TypeScript
 source_repo: dubzzz/fast-check
 source_url: https://github.com/dubzzz/fast-check
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5500

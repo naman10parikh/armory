@@ -5,7 +5,7 @@ description: >
   Open-source, self-hosted waitlist with built-in referrals — refer friends to skip the line. Next.js + Supabase.
 source_repo: alinearonsky/refqueue
 source_url: https://github.com/alinearonsky/refqueue
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

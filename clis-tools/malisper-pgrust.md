@@ -3,7 +3,7 @@ name: malisper-pgrust
 type: clis-tools
 source_repo: malisper/pgrust
 source_url: https://github.com/malisper/pgrust
-license: unknown
+license: AGPL-3.0
 ---
 # malisper-pgrust
 

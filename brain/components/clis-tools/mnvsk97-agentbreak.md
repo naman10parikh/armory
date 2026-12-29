@@ -5,7 +5,7 @@ description: >
   infrastructure chaos to test the resilience of ai agents
 source_repo: mnvsk97/agentbreak
 source_url: https://github.com/mnvsk97/agentbreak
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20

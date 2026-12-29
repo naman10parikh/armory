@@ -3,7 +3,7 @@ name: davidhdev-canvas-ui
 type: clis-tools
 source_repo: DavidHDev/canvas-ui
 source_url: https://github.com/DavidHDev/canvas-ui
-license: unknown
+license: custom, see the repository
 ---
 # davidhdev-canvas-ui
 

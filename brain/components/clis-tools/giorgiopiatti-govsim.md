@@ -5,7 +5,7 @@ description: >
   Governance of the Commons Simulation (GovSim)
 source_repo: giorgiopiatti/GovSim
 source_url: https://github.com/giorgiopiatti/GovSim
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 96

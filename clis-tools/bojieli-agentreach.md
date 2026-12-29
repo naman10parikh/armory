@@ -3,7 +3,7 @@ name: bojieli-agentreach
 type: clis-tools
 source_repo: bojieli/agentreach
 source_url: https://github.com/bojieli/agentreach
-license: unknown
+license: MIT
 ---
 # bojieli-agentreach
 

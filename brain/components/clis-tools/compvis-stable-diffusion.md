@@ -5,7 +5,7 @@ description: >
   A latent text-to-image diffusion model
 source_repo: CompVis/stable-diffusion
 source_url: https://github.com/CompVis/stable-diffusion
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 73638

@@ -3,7 +3,7 @@ name: better-auth-agent-auth
 type: clis-tools
 source_repo: better-auth/agent-auth
 source_url: https://github.com/better-auth/agent-auth
-license: unknown
+license: MIT
 ---
 # better-auth-agent-auth
 

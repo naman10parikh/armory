@@ -5,7 +5,7 @@ description: >
   The era of self-driving development is here
 source_repo: PostHog/code
 source_url: https://github.com/PostHog/code
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 176

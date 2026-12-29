@@ -3,7 +3,7 @@ name: statelyai-agent
 type: clis-tools
 source_repo: statelyai/agent
 source_url: https://github.com/statelyai/agent
-license: unknown
+license: MIT
 ---
 # statelyai-agent
 

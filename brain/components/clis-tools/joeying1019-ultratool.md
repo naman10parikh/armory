@@ -5,7 +5,7 @@ description: >
   [ACL2024] Planning, Creation, Usage: Benchmarking LLMs for Comprehensive Tool Utilization in Real-World Complex Scenarios
 source_repo: JoeYing1019/UltraTool
 source_url: https://github.com/JoeYing1019/UltraTool
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 70
