@@ -19,7 +19,7 @@ armory install <name>              # auto-detects this harness + wires it in
 armory install <name> --cli cursor # …or target Cursor / Codex / OpenCode / Gemini
 ```
 
-`armory install` detects the harness (`.claude/`, `.cursor/`, `.codex/`, `.opencode/`, `.gemini/`), fetches the **real** component, and installs it the right way for that CLI — MCPs into the MCP config, skills into the skills dir, sub-agents / hooks / rules / commands into their slots.
+`armory install` detects the harness (`.claude/`, `.cursor/`, `.codex/`, `.opencode/`, `.gemini/`), fetches the **real** component, and installs it the right way for that CLI — MCPs into the MCP config, skills into the skills dir, sub-agents / hooks / rules / commands into their slots. When several components share the name, it takes the one with the most stars and names the others: check that it is the one you mean, or ask for `<type>/<name>` (`armory install skills/playwright`).
 
 Before you install a skill, list the ones the harness already has. Replace a skill that does the same job; do not add a second. In one test, pass rates fell about 21 points with 202 skills installed. Agents more often picked [no skill or the wrong one](https://arxiv.org/html/2605.24050).
 

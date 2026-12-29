@@ -1,4 +1,4 @@
-// A name two types share installs one row (cli/src/install.ts resolveComponent), so only that row may offer the
+// A name two types share installs one row (cli/src/install.ts componentsNamed), so only that row may offer the
 // command. Node strips the TypeScript: run with Node 22.6 or newer and --experimental-strip-types, or plain node
 // from 23.6.
 import { test } from "node:test";

@@ -7,7 +7,7 @@ import { Command } from "commander";
 import chalk from "chalk";
 import { engineUrl, loadCatalog, readComponentBody, type Component } from "./catalog.js";
 import { validateAndCopy, type SubmitResult } from "./submit.js";
-import { installedSomething, resolveComponent, runInstall, type InstallReport } from "./install.js";
+import { componentsNamed, installedSomething, runInstall, sharedName, type InstallReport } from "./install.js";
 import { harnessFromFlags, runInit } from "./init.js";
 import { searchMemory } from "./memory.js";
 import { readRuns, recordRun, runsLogPath } from "./runlog.js";
@@ -21,9 +21,14 @@ program
   .version("0.1.0");
 
 // The same row `armory install` takes when two shelves hold the name, so what is read or vetted is what installs.
-function findByName(name: string): Component | undefined {
-  return resolveComponent(name) ?? undefined;
+// That there are others is said on stderr: stdout is the component's page, or JSON.
+function findByName(name: string, command: string): Component | undefined {
+  const named = componentsNamed(name);
+  for (const line of sharedName(named, command)) console.error(chalk.yellow(line));
+  return named[0];
 }
+
+const NAME = "component name, exactly as `armory search` prints it, or <type>/<name> (skills/playwright) when several components share the name";
 
 function typeBadge(type: string): string {
   return chalk.cyan(`[${type}]`);
@@ -134,9 +139,9 @@ program
 program
   .command("get")
   .description("Print the full component markdown.")
-  .argument("<name>", "component name")
+  .argument("<name>", NAME)
   .action((name: string) => {
-    const component = findByName(name);
+    const component = findByName(name, "get");
     if (!component) {
       console.error(chalk.red(`Component "${name}" not found.`));
       process.exitCode = 1;
@@ -148,7 +153,7 @@ program
 program
   .command("install")
   .description("Fetch a component and install it into your coding harness (claude/cursor/codex/opencode/gemini).")
-  .argument("<name>", "component name, exactly as `armory search` prints it")
+  .argument("<name>", NAME)
   .option("-c, --cli <cli>", "target CLI: claude|cursor|codex|opencode|gemini (auto-detected if omitted)")
   .option("--to <dir>", "install root (defaults to the current directory)")
   .option("-f, --force", "overwrite existing files / MCP entries", false)
@@ -362,11 +367,11 @@ program
 program
   .command("sandbox-run")
   .description("Vet a component inside an isolated E2B sandbox before you install it (needs E2B_API_KEY).")
-  .argument("<name>", "component name")
+  .argument("<name>", NAME)
   .option("--json", "emit JSON (for agents)", false)
   .action(async (name: string, opts: { json: boolean }) => {
     const start = Date.now();
-    const component = findByName(name);
+    const component = findByName(name, "sandbox-run");
     if (!component) {
       console.error(chalk.red(`No component named "${name}". Try: armory search "${name}"`));
       process.exitCode = 1;
@@ -379,7 +384,9 @@ program
       console.log(`${chalk.bold(report.component)} ${chalk.dim(report.repo)}`);
       console.log(`  files ${report.files} · manifests ${report.manifests.join(", ") || "none"} · tests ${report.hasTests ? "yes" : "no"}`);
       console.log(`  install-time scripts: ${report.installScripts.join(", ") || "none"}`);
-      console.log(`  ${report.installScripts.length ? chalk.yellow(report.verdict) : chalk.green(report.verdict)}`);
+      if (report.otherFolders.length) console.log(`  in its other packages: ${report.otherFolders.join(", ")}`);
+      console.log(`  ${report.installScripts.length || report.otherFolders.length ? chalk.yellow(report.verdict) : chalk.green(report.verdict)}`);
+      console.log(chalk.dim(`  not read: ${report.notRead}`));
     } catch (err) {
       recordRun({ ts: new Date().toISOString(), command: "sandbox-run", args: [name], durationMs: Date.now() - start, outcome: "error", error: (err as Error).message });
       console.error(chalk.red(`sandbox-run failed: ${(err as Error).message}`));

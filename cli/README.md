@@ -40,6 +40,21 @@ that was already there; `--force` replaces those.
 For anything else it says "Not installed", why, and where the source is, and exits 1. A memory system
 or a CLI installs with its own tool.
 
+## When several components share a name
+
+A name can belong to components of several types. `get`, `install` and `sandbox-run` then take the one with the
+most stars. They say so and name the others with their repositories. Put the type before the name to choose:
+`armory install skills/playwright`.
+
+## What `armory sandbox-run` reads
+
+It reads every package in the component's repository, at the branch the listing links to. It lists the code there
+that npm, pnpm, Yarn, pip or Cargo would run on install, and runs none of it.
+
+"No install-time code found" speaks only for what it read. It does not read the packages the component depends
+on, its git submodules, or its Makefile, Dockerfile and shell scripts. The package that npm, PyPI or ghcr.io serves
+under its name can also differ from the repository. The report repeats this under every verdict.
+
 ## Running it
 
 Not yet on npm. From a clone of the repository:

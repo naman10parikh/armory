@@ -55,13 +55,24 @@ export interface InstallReport {
   followUp: string[];
 }
 
-// Resolve the component by its exact name, and by nothing else: the best match for a mistyped name is a stranger's
+// Every component with this exact name, and none with another: the best match for a mistyped name is a stranger's
 // component. `armory install playwrigth-mcp` took mcp-deploy-mcp, as any name with the word "mcp" in it took some server.
-export function resolveComponent(name: string): Component | null {
-  // Two shelves can hold the same name: a project and someone's wrapper of it. Take the one more people
-  // use, so `armory install mempalace` means MemPalace, never a bridge to it (CP143).
-  const named = loadCatalog().components.filter((e) => e.name === name.trim());
-  return named.sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))[0] ?? null;
+// Two shelves can hold the same name: a project and someone's wrapper of it. The one more people use comes first,
+// so `armory install mempalace` means MemPalace, never a bridge to it (CP143). A shelf holds a name once, so
+// `<type>/<name>` is always one component.
+export function componentsNamed(name: string): Component[] {
+  const asked = name.trim();
+  return loadCatalog()
+    .components.filter((e) => e.name === asked || `${e.type}/${e.name}` === asked)
+    .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0));
+}
+
+/** What to say when others have the taken component's name: whose it is, and how to get each of the others. */
+export function sharedName([taken, ...others]: Component[], command: string): string[] {
+  if (others.length === 0) return [];
+  const owner = (c: Component): string => c.source_repo || c.source_url;
+  const choices = others.map((c) => `\`armory ${command} ${c.type}/${c.name}\` (${owner(c)})`).join(", ");
+  return [`${taken.name} is the name of ${others.length + 1} components. This is ${taken.type}/${taken.name} (${owner(taken)}): no other has more stars. For another: ${choices}.`];
 }
 
 // Pick the target CLI: explicit --cli wins, else auto-detect from the root,
@@ -132,7 +143,8 @@ function noteOf(component: Component): string {
 
 /**
  * The repository, branch and path a component's files come from, or null without a GitHub source. `sandbox-run` looks
- * at this same place (sandbox.ts), so what it clears is what installs.
+ * at this same place (sandbox.ts), so what it reads is what installs, except for an MCP server: that starts a package
+ * from npm, PyPI or ghcr.io (installMcp), which can differ from its repository.
  */
 export function sourceOf(component: Component, body = noteOf(component)): RepoRef | null {
   const ref = parseGitHubUrl(component.source_url, component.source_repo);
@@ -334,13 +346,15 @@ function installPrintOnly(report: InstallReport): void {
 // --- orchestrator -----------------------------------------------------------
 
 export function runInstall(name: string, opts: InstallOptions): InstallReport {
-  const component = resolveComponent(name);
+  const named = componentsNamed(name);
+  const [component] = named;
   if (!component) {
     throw new Error(`No component matched "${name}". Try \`armory search ${name}\`.`);
   }
+  const shared = sharedName(named, "install");
   // A row for known malware stays listed as a warning, because the nightly crawl would add a removed one again.
   if (/^\s*do not install\b/i.test(component.description)) {
-    throw new Error(`"${component.name}" is not installed. ${component.description.split(" Its own page said:")[0].trim()}`);
+    throw new Error([`"${component.name}" is not installed. ${component.description.split(" Its own page said:")[0].trim()}`, ...shared].join(" "));
   }
   const root = opts.to ? opts.to : process.cwd();
   const cli = chooseCli(root, opts.cli);
@@ -349,7 +363,7 @@ export function runInstall(name: string, opts: InstallOptions): InstallReport {
     cli,
     root,
     steps: [],
-    followUp: [],
+    followUp: shared,
   };
 
   const body = noteOf(component);

@@ -11,7 +11,8 @@ Armory ranks components on public evidence, but a stranger's code is still a str
 ## Steps
 
 1. **Read the record.** `armory get <name>` prints the component's page: `source_repo`, `source_url`, `license`,
-   `stars`, `verified_at`, `maturity` and how to install it.
+   `stars`, `verified_at`, `maturity` and how to install it. If it says that other components share the name, check that
+   `source_repo` is the one you mean. Use `<type>/<name>` for another, here and in steps 5 and 6.
 2. **Check the ranking.** `armory search "<name>" --json` shows its Universal score and primary signal beside
    similar components. Prefer the higher-ranked one when two do the same job. If the user already has a skill for
    that job, replace it or merge the two. With both loaded, agents
@@ -29,8 +30,9 @@ Armory ranks components on public evidence, but a stranger's code is still a str
    [Clean scans can miss this](https://blog.trailofbits.com/2026/06/03/the-sorry-state-of-skill-distribution/).
 5. **Look inside a sandbox (optional, needs `E2B_API_KEY`).** `armory sandbox-run <name>` clones the source in an
    isolated E2B microVM, at the branch the listing links to, and reports its manifests, what would run at install time
-   (npm's install scripts, `setup.py`, build hooks, `build.rs`) and whether it has tests. It reads the top folder, its npm
-   workspaces and the component's own folder. Nothing runs on your machine.
+   (npm's install scripts, `setup.py`, build hooks, `build.rs`) and whether it has tests. It reads every package in the
+   repository. Nothing runs on your machine. "No install-time code found" is not a clean bill: the last line says what
+   it did not read, such as the packages it depends on and the package that npm, PyPI or ghcr.io serves.
 6. **Decide.** Install with `armory install <name>` (add `--dry-run` first to see what it writes), or pick the
    next-ranked alternative.
 

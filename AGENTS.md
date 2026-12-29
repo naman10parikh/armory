@@ -27,9 +27,12 @@ from GitHub with `npx -y -p github:naman10parikh/armory armory <command>`. Every
 | `init` | Add the Armory MCP server to this harness's MCP config |
 | `submit --file <path>` | Validate a component file and stage it in `incoming/` |
 | `list` | Counts and names, by type |
-| `sandbox-run <name>` | Vet a component's source inside an isolated E2B sandbox (needs `E2B_API_KEY`) |
+| `sandbox-run <name>` | Look for install-time code in a component's repository, inside an isolated E2B sandbox; it also says what it did not read (needs `E2B_API_KEY`) |
 | `memory-search <query>` | BM25 over Armory's own memory: `MEMORY.md`, `SOUL.md`, the operating docs |
 | `runs` | The audit trail of install, submit and sandbox-run (`logs/runs.jsonl` in a clone) |
+
+Components of several types can share a name. `get`, `install`, `sandbox-run` and the MCP tool `get_component` then take
+the one with the most stars, say so, and name the others. Ask for one of those as `<type>/<name>` (`skills/playwright`).
 
 **MCP server** (`armory-mcp`, stdio): `npx -y armory-mcp`. Tools: `search_components`, `get_component`,
 `rank_components`, `submit_component`.
@@ -85,6 +88,7 @@ pnpm validate             # schema + integrity checks (ingest/validate.mjs)
 pnpm build                # pnpm catalog && pnpm -r build (workspaces, incl. web/)
 pnpm test                 # the zero-dependency unit, contract and integration tests (node:test)
 pnpm eval                 # schema validate + the Hamel test-gate + the catalog lint
+pnpm -C cli test          # the CLI's own tests; those of sandbox-run need python3 3.11 or newer
 node ingest/test-gate.mjs # Hamel functional+behavioral gate a component must pass to enter
 node scripts/lint-catalog.mjs          # one row per repository, labels on their lists, one timestamp
 git config core.hooksPath .githooks    # once per clone: the lint runs before a commit that can change it
