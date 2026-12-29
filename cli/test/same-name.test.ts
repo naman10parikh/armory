@@ -2,7 +2,7 @@ import { afterEach, expect, it, vi } from "vitest";
 import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
-import { resolveComponent } from "../src/install.js";
+import { componentsNamed } from "../src/install.js";
 
 const argv = process.argv;
 let root = "";
@@ -27,7 +27,7 @@ it("armory get reads the same component armory install takes when two types shar
   }
   writeFileSync(join(root, "catalog.json"), JSON.stringify({ generated_at: "", counts: { total: 2, by_type: {} }, components }));
   vi.stubEnv("ENGRAM_ROOT", root);
-  expect(resolveComponent("dup")?.source_repo).toBe("acme/dup");
+  expect(componentsNamed("dup")[0].source_repo).toBe("acme/dup");
 
   const log = vi.spyOn(console, "log").mockImplementation(() => {});
   process.argv = ["node", "armory", "get", "dup"];

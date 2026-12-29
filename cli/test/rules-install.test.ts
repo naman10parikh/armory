@@ -161,13 +161,15 @@ it("sandbox-run looks at the place install takes the files from: the same reposi
     sandbox.ran = [];
     await sandboxVet(component);
     const clone = words(sandbox.ran[0]);
-    const looked = words(sandbox.ran.at(-1)!.split("\n").find((l) => l.startsWith("cd "))!)[1];
+    const looked = sandbox.ran.slice(1).map((cmd) => words(cmd.split("\n").find((l) => l.startsWith("cd "))!)[1]);
+    // Every folder from the top one down to the component's own, because the package it belongs to can sit in any.
+    const down = folder.split("/").filter(Boolean).map((_, n, parts) => ["/home/user/c", ...parts.slice(0, n + 1)].join("/"));
     expect([clone.find((w) => w.startsWith("https:")), clone[clone.indexOf("--branch") + 1], looked], input)
-      .toEqual([`https://github.com/${repo}`, branch, ["/home/user/c", folder].filter(Boolean).join("/")]);
+      .toEqual([`https://github.com/${repo}`, branch, ["/home/user/c", ...down]]);
   }
 }, 60_000); // it takes about two seconds: the limit is for a busy machine
 
-it("install takes only the component that was named: a name the catalog does not hold installs nothing", () => {
+it("install takes only the component that was named, and names the others of that name: a name the catalog does not hold installs nothing", () => {
   const PARTS = ["playwright", "github", "pdf", "mcp", "server", "review"];
   const components = Array.from({ length: 60 }, (_, n) => ({
     name: [pick(PARTS), ...some(2, () => pick(PARTS))].join("-"), type: pick(["workflows", "subagents"]), description: some(4, () => pick(PARTS)).join(" "), tags: some(2, () => pick(PARTS)),
@@ -179,14 +181,20 @@ it("install takes only the component that was named: a name the catalog does not
   for (let i = 0; i < 2000; i += 1) {
     const [name, slip] = [pick(components).name, random()];
     const at = Math.floor(slip * name.length);
-    const asked = pick([name, name, ` ${name} `, name.slice(0, at) + name.slice(at + 1), `${name.slice(0, at)}x${name.slice(at)}`, name.toUpperCase(), `${name}-official`, name.replaceAll("-", " "), name.split("-").reverse().join("-"), "zebra", ""]);
-    // Of two rows with one name, the one more people use; on a tie, the first.
-    const rows = components.map((c, n) => ({ ...c, n })).filter((c) => c.name === asked.trim());
-    const wanted = rows.sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))[0];
+    const asked = pick([name, name, ` ${name} `, `${pick(["workflows", "subagents", "skills"])}/${name}`, name.slice(0, at) + name.slice(at + 1), `${name.slice(0, at)}x${name.slice(at)}`, name.toUpperCase(), `${name}-official`, name.replaceAll("-", " "), name.split("-").reverse().join("-"), "zebra", ""]);
+    // Of two rows with one name, the one more people use; on a tie, the first. With its type, only a row of that type.
+    const rows = components.map((c, n) => ({ ...c, n })).filter((c) => [c.name, `${c.type}/${c.name}`].includes(asked.trim()));
+    const [wanted, ...others] = rows.sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0));
     rmSync(project, { recursive: true, force: true });
-    let said = "refused";
-    try { if (installedSomething(runInstall(asked, { cli: "claude", to: project, force: false, dryRun: false }))) said = "installed"; } catch { /* refused */ }
+    let [said, told] = ["refused", ""];
+    try {
+      const report = runInstall(asked, { cli: "claude", to: project, force: false, dryRun: false });
+      if (installedSomething(report)) [said, told] = ["installed", report.followUp.join()];
+    } catch { /* refused */ }
     expect([said, Object.values(read(project))], `asked for "${asked}"`).toEqual(wanted ? ["installed", [`row ${wanted.n}`]] : ["refused", []]);
+    // Whoever gets one of several is told of each of the others and how to ask for it, and nobody else is told anything.
+    expect(others.filter((c) => !told.includes(`\`armory install ${c.type}/${c.name}\``)), `asked for "${asked}", told "${told}"`).toEqual([]);
+    expect(told === "", `asked for "${asked}", told "${told}"`).toBe(others.length === 0);
   }
 });
 

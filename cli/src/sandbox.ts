@@ -13,38 +13,107 @@ export interface SandboxReport {
   files: number;
   manifests: string[];
   installScripts: string[];
+  /** Install-time code in the other packages of the repository, which the top folder may install too. */
+  otherFolders: string[];
+  notRead: string;
   hasTests: boolean;
   verdict: "no install-time code found" | "review install-time code before installing";
 }
+// Said beside every verdict, so that "no install-time code found" is not taken for more than it is.
+const NOT_READ = "the packages it depends on, its git submodules, its Makefile, Dockerfile and shell scripts, and the package that npm, PyPI or ghcr.io serves under its name";
 
-// Runs inside the VM. Prints one JSON line; it only reads the cloned tree.
+// Runs inside the VM, whose image has Python 3.11. Prints one JSON line; it only reads the cloned tree, and -I keeps
+// Python from importing a json.py of that tree. It reads every package there, whatever way the top folder names it.
 const INSPECT = String.raw`
 set -e
 cd /home/user/c
 files=$(git ls-files | wc -l | tr -d ' ')
 manifests=$(ls package.json pyproject.toml setup.py Cargo.toml go.mod requirements.txt 2>/dev/null | tr '\n' ',' || true)
-scripts=""
-if [ -f package.json ]; then
-  # Every script npm runs on install, in the package and in the workspaces a root installs with it.
-  scripts=$(git ls-files -z '*/package.json' | node -e '
-    const { existsSync, readFileSync } = require("fs");
-    const on = ["preinstall", "install", "postinstall", "prepublish", "preprepare", "prepare", "postprepare", "dependencies"];
-    const found = (file) => on.filter((k) => (require("./" + file).scripts || {})[k]).map((k) => file.replace("package.json", k));
-    const inside = (file) => { try { return found(file); } catch { return []; } };
-    const others = readFileSync(0, "utf8").split("\0").filter(Boolean);
-    const workspaces = require("./package.json").workspaces || existsSync("pnpm-workspace.yaml") ? others : [];
-    const all = [...found("package.json"), ...workspaces.flatMap(inside)].join(",");
-    console.log(JSON.stringify(all).slice(1, -1)); // printed inside a JSON string below, whatever a folder is called
-  ')
-fi
-# npm builds a binding.gyp with node-gyp when it installs, and cargo runs build.rs: neither is named as a script.
-if [ -f package.json ] && [ -f binding.gyp ]; then scripts="$scripts,binding.gyp"; fi
-if [ -f Cargo.toml ] && [ -f build.rs ]; then scripts="$scripts,build.rs"; fi
-if [ -f Cargo.toml ] && grep -qE '^ *build *= *"' Cargo.toml; then scripts="$scripts,Cargo.toml"; fi
-# pip builds what pyproject.toml describes, and that can name code of the repository's own: a backend or a build hook.
-if [ -f pyproject.toml ] && grep -qE 'backend-path|hooks\.custom|cmdclass|^ *(build|script) *= *"[^" ]*\.py"' pyproject.toml; then scripts="$scripts,pyproject.toml"; fi
+scripts=$(python3 -I -c '
+import configparser, json, os, re, sys, tomllib
+
+# A file as one line for each setting, such as .package.build="gen.rs". pip and Cargo read these files with a parser, so a
+# setting is the same however it is written. What cannot be read is not cleared.
+def settings(path, plain):
+    def walk(node, name):
+        if isinstance(node, dict): return [name] + [line for key in node for line in walk(node[key], name + "." + key)]
+        if isinstance(node, list): return [line for item in node for line in walk(item, name)]
+        return [name + "=" + json.dumps(node, default=str)]
+    try:
+        with open(path, encoding="utf-8-sig") as file: text = file.read()
+        if plain.endswith(".json"): return walk(json.loads(text), "")
+        if plain.endswith(".toml") or plain == ".cargo/config": return walk(tomllib.loads(text), "")
+        if plain.endswith(".cfg"):
+            ini = configparser.RawConfigParser()
+            ini.read_string(text)
+            return walk({name: dict(ini[name]) for name in ini}, "")
+        return text.splitlines()
+    except Exception: return ["unreadable"]
+
+CODE = re.compile(r"""^unreadable$
+    # npm: every script it runs on install (pnpm has one more), and a packed package, which this does not open.
+    | ^\.scripts\.(?P<script>(pre|post)?install|prepublish|(pre|post)?(prepare|dependencies)|pnpm:devPreinstall)="[^"]
+    | ="(file:|[.~/])[^"]*\.(?i:tgz|tar|tar\.gz)"
+    # Cargo: a build script, a macro that runs inside the compiler, a file of the repository as the compiler or the linker.
+    | ^\.(package|project)\.build=" | ^\.lib\..*proc.macro(=true|") | (\.rustc[\w-]*|linker|credential-provider)="?[^"]*/
+    | ^\.env\..*(\.relative=true|="\.\.?/)
+    # pip builds with a backend. These five run code of the repository only through a setting below; any other one may.
+    | ^\.build-system\.(backend-path|build-backend="(?!(hatchling\.build|setuptools\.build_meta|poetry\.core\.masonry\.api|pdm\.backend|uv_build)"))
+    | ^(\.tool\.hatch)?\.(build|metadata)\b.*\.hooks\.(?!(vcs|version)([.=]|$)) | \.custom-hook= | \.cmdclass | \.command.packages= | ^\.tool\.poetry\.build(\.script)?="
+    # A version that is read by running the package, and what Poetry, PDM and Hatch run when they install.
+    | \.dynamic\..*\.attr= | ="attr: | \.version\.source="(code|call)" | \.version.format= | describe_command=
+    | ^\.tool\.(poetry\.requires-plugins|pdm\.scripts\.(pre|post)_(install|lock|build)) | \.(pre|post)-install-commands= | \.env\.collectors\.custom
+    # bun runs its security scanner before it installs.
+    | ^\.install\.security\.scanner="[^"]
+""", re.X)
+# Settings of npm, pnpm and Yarn that name a program or a file to run, or another file of settings, and the scripts in the other
+# forms of package.json. npm fills in the environment in a name too, so one with a $ can become any of them.
+RUNS = re.compile(r"""^unreadable$ | pnpmfile | yarn-?path | plugins | script-?shell | node-?options.*(require|import|loader)
+    | constraintschecks(?!["\x27]?\s*:\s*(false|0)\s*$) | injectenvironment | pnpshebang | ^(?!["\x27\s]*[/@])[^=:]*\$\{
+    | (^|[^\w-])(git|scripts|executable|node-gyp|(user|global)config)["\x27]?\s*[:=] | \\[ux]""", re.X | re.I)
+READ = dict.fromkeys([".npmrc", ".yarnrc", ".yarnrc.yml", "pnpm-workspace.yaml", "package.yaml", "package.json5"], RUNS)
+READ.update(dict.fromkeys(["package.json", "package-lock.json", "npm-shrinkwrap.json", "bunfig.toml", "pyproject.toml", "hatch.toml", "setup.cfg",
+    "cargo.toml", ".cargo/config.toml", ".cargo/config"], CODE))
+# Files that run because they are there, each with the file that has to be beside it (Yarn gives the variables in .env.yarn to
+# every program it starts), and the folders from which PDM and Poetry load plugins.
+THERE = {"setup.py": "", ".pnpmfile.cjs": "", ".pnpmfile.mjs": "", ".env.yarn": "", "binding.gyp": "package.json", "build.rs": "cargo.toml", "pdm_build.py": "pyproject.toml"}
+PLUGINS = {".pdm-plugins": "", ".poetry": "plugins"}
+# pip builds a pyproject.toml that names no backend with an older one, which puts the folder first on the path of Python. It then
+# imports a csv.py or a Cython folder from there, and runs the entry points of an .egg-info folder.
+def early(folder, item):
+    path, (stem, _, kind) = os.path.join(folder, item), item.partition(".")
+    inside = os.listdir(path) if os.path.isdir(path) else []
+    module = stem in sys.stdlib_module_names or stem in ("Cython", "trove_classifiers", "wheel")
+    return "entry_points.txt" in inside or module and (kind.endswith(("py", "pyc", "pyd", "so")) or stem == "Cython" or any(name.startswith("__init__.") for name in inside))
+# A top folder with none of these packages installs with one of the programs after them.
+PACKAGES = ["package.json", "package.yaml", "package.json5", "pyproject.toml", "setup.py", "requirements.txt", "cargo.toml", "go.mod"]
+PROGRAMS = re.compile(r"(gnu)?makefile|dockerfile|configure|cmakelists\.txt|meson\.build|build\.(gradle|gradle\.kts|sh|zig)|pom\.xml|gemfile"
+    r"|.*\.gemspec|composer\.json|mix\.exs|package\.swift|(install|setup)\.(sh|ps1)")
+
+# Names are compared without capitals: on a Mac or a Windows disk pip runs Setup.py as setup.py.
+top = {name.casefold(): name for name in os.listdir(".")}
+workspace = "pnpm-workspace.yaml" in top or any(
+    re.match(r"\.(tool\.uv\.)?workspaces?\b", line) for name in top if name in READ for line in settings(top[name], name))
+own = [] if any(name in top for name in PACKAGES) else [top[name] for name in sorted(top) if PROGRAMS.fullmatch(name)]
+others = []
+for folder, inner, names in os.walk("."):
+    inner[:] = sorted(name for name in inner if name != ".git")
+    beside = {name.casefold() for name in names} | {""}
+    code = [item for item in inner if item.casefold() in PLUGINS and os.path.isdir(os.path.join(folder, item, PLUGINS[item.casefold()]))]
+    for name in sorted(names):
+        plain = (".cargo/" if folder.endswith("/.cargo") else "") + name.casefold()
+        if plain in READ:
+            lines = settings(os.path.join(folder, name), plain)
+            hits = [READ[plain].search(line) for line in lines]
+            code += [hit.groupdict().get("script") or name for hit in hits if hit]
+            if plain == "pyproject.toml" and not any(line.startswith(".build-system.build-backend=") for line in lines):
+                code += [item for item in inner + names if early(folder, item)]
+        elif plain in THERE and THERE[plain] in beside: code.append(name)
+    (own if workspace or folder in (".", "./.cargo") else others).extend(os.path.join(folder, item)[2:] for item in code)
+print(json.dumps({"scripts": ",".join(dict.fromkeys(own)), "others": ",".join(dict.fromkeys(others))})[1:-1])
+')
 tests=$( (ls -d test tests __tests__ spec 2>/dev/null || true) | head -1)
-printf '{"files":%s,"manifests":"%s","scripts":"%s","tests":"%s"}\n' "$files" "$manifests" "$scripts" "$tests"
+printf '{"files":%s,"manifests":"%s",%s,"tests":"%s"}\n' "$files" "$manifests" "$scripts" "$tests"
 `;
 
 // The slice of the e2b SDK this file uses, typed here so the CLI compiles without the optional package.
@@ -91,28 +160,37 @@ export async function sandboxVet(component: Component): Promise<SandboxReport> {
       const out = await sandbox.commands.run(script, { timeoutMs: 60_000 });
       if (out.exitCode !== 0) throw new Error(`could not inspect ${folder || "the repository"} inside the sandbox: ${out.stderr.slice(0, 200)}`);
       const raw = JSON.parse(out.stdout.trim().split("\n").pop() || "{}") as {
-        files: number; manifests: string; scripts: string; tests: string;
+        files: number; manifests: string; scripts: string; others?: string; tests: string;
       };
       const manifests = raw.manifests ? raw.manifests.split(",").filter(Boolean) : [];
       const scripts = raw.scripts ? raw.scripts.split(",").filter(Boolean) : [];
       // pip runs setup.py when it installs from source, so the file is itself install-time code.
       if (manifests.includes("setup.py")) scripts.push("setup.py");
+      const others = raw.others ? raw.others.split(",").filter(Boolean) : [];
       const inFolder = (name: string): string => (folder ? `${folder}/${name}` : name);
-      return { files: raw.files, tests: raw.tests, manifests: manifests.map(inFolder), scripts: scripts.map(inFolder) };
+      return { files: raw.files, tests: raw.tests, manifests: manifests.map(inFolder), scripts: scripts.map(inFolder), others };
     };
     const root = await inspect("");
-    const own = folder ? await inspect(folder) : null;
-    const manifests = [...root.manifests, ...(own?.manifests ?? [])];
-    const installScripts = [...root.scripts, ...(own?.scripts ?? [])];
+    // The component's own folder and those between it and the top one: the package it belongs to can sit in any of them.
+    const parts = folder.split("/").filter(Boolean);
+    const below = [];
+    for (let depth = 1; depth <= parts.length; depth += 1) below.push(await inspect(parts.slice(0, depth).join("/")));
+    const all = [root, ...below];
+    const installScripts = [...new Set(all.flatMap((f) => f.scripts))];
+    // A component that is only files, such as a skill, belongs to no package, so the others are not installed with it.
+    const isPackage = !folder || below.some((f) => f.manifests.length > 0);
+    const otherFolders = isPackage ? root.others.filter((name) => !installScripts.includes(name)) : [];
     return {
       component: component.name,
       repo: url,
       sandboxId: sandbox.sandboxId,
       files: Number(root.files) || 0,
-      manifests,
+      manifests: all.flatMap((f) => f.manifests),
       installScripts,
-      hasTests: Boolean(root.tests || own?.tests),
-      verdict: installScripts.length ? "review install-time code before installing" : "no install-time code found",
+      otherFolders,
+      notRead: NOT_READ,
+      hasTests: all.some((f) => f.tests),
+      verdict: installScripts.length || otherFolders.length ? "review install-time code before installing" : "no install-time code found",
     };
   } finally {
     await sandbox.kill();

@@ -10,7 +10,7 @@ read how to set it up.
 |---|---|
 | `search_components` | Find components by name, description and tags, each with its score and strongest signal |
 | `rank_components` | The top of one shelf or domain, ordered by the 0 to 100 score |
-| `get_component` | One component in full: source, license, how to install it, related components |
+| `get_component` | One component in full: source, license, how to install it, related components. When several share the name, it says so and names the others; `<type>/<name>` picks one |
 | `submit_component` | Propose a new component; it lands in `incoming/` for review |
 
 Installing is not a tool here. Use the CLI's `armory install`.

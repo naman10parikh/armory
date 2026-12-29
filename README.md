@@ -29,7 +29,7 @@ _Armory is part of an agent-native play for agent-native systems that can eventu
 
 ![components](https://img.shields.io/badge/components-60%2C000%2B-e0a458) ![categories](https://img.shields.io/badge/categories-12-e0a458)
 
-**Last updated:** 2026-12-29T01:42:06.843Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-29T04:37:55.547Z (UTC), when `catalog.json` was last generated.
 
 </div>
 
@@ -162,8 +162,9 @@ components than any single registry:
 | **CLIs & Tools · Evals · Observability · Infrastructure** | the four categories every other list under-covers, first-class here |
 | **Identity · Memory · Workflows** | SOUL and persona specs, memory layers, command and composition recipes |
 
-Every entry is de-duplicated by name, carries provenance (`source_repo`, `license`, `stars`, `verified_at`), and is
-wired into a knowledge graph through `related:` links, so following one component leads you to the next.
+Every entry is de-duplicated by name within its type, carries provenance (`source_repo`, `license`, `stars`,
+`verified_at`), and is wired into a knowledge graph through `related:` links, so following one component leads you to
+the next.
 
 ### Not an aggregator for humans: a brain for agents
 
@@ -184,11 +185,14 @@ Curated lists get starred and forgotten in a browser tab. Armory is built to be 
 `armory install` detects your harness (`.claude/`, `.cursor/`, `.codex/`, `.opencode/`, `.gemini/`), fetches the
 component from its source repository, and installs it the right way for that CLI: MCP servers into the MCP config,
 skills into the skills folder, sub-agents, hooks, rules and commands into their slots. One command, any harness, any
-component type. Target another harness with `--cli cursor` (or `codex`, `opencode`, `gemini`).
+component type. Target another harness with `--cli cursor` (or `codex`, `opencode`, `gemini`). When components of
+several types share a name, it takes the one with the most stars, says so, and names the others: put the type before
+the name to choose, as in `armory install skills/playwright`.
 
 Before you install a stranger's code, `armory sandbox-run <name>` clones it inside an isolated E2B sandbox and reports
-its manifests, install-time scripts and tests (it needs `E2B_API_KEY`). `armory runs` shows every install, submit and
-sandbox run, and `armory memory-search` searches Armory's own notes.
+its manifests, its own install-time code and its tests (it needs `E2B_API_KEY`). It also says what it did not read,
+such as the packages it depends on. `armory runs` shows every install, submit and sandbox run, and
+`armory memory-search` searches Armory's own notes.
 
 ### Install Armory in other harnesses
 

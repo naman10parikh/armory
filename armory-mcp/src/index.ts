@@ -48,24 +48,31 @@ export function createServer(): McpServer {
     {
       title: "Get component",
       description:
-        "Fetch the full markdown of a single Armory component by exact name (frontmatter + body, including its install/invoke block).",
+        "Fetch the full markdown of a single Armory component by exact name (frontmatter + body, including its install/invoke block). When several components share the name, it returns one of them, most stars first, and says how to ask for the others.",
       annotations: { readOnlyHint: true },
       inputSchema: z.object({
-        name: z.string().min(1).describe("exact component name (kebab-case)"),
+        name: z.string().min(1).describe("exact component name (kebab-case), or <type>/<name> (skills/playwright) when several components share the name"),
       }),
     },
     async ({ name }) => {
-      // Two shelves can hold the name: take the one more people use, the row `armory get` and `armory install` take.
-      const component = loadCatalog()
-        .components.filter((e: Component) => e.name === name.trim())
-        .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0))[0];
+      // Two shelves can hold the name: take the one more people use, the row `armory get` and `armory install` take, and
+      // say that there are others. A shelf holds a name once, so `<type>/<name>` is always one component.
+      const asked = name.trim();
+      const [component, ...others] = loadCatalog()
+        .components.filter((e: Component) => e.name === asked || `${e.type}/${e.name}` === asked)
+        .sort((a, b) => (b.stars ?? 0) - (a.stars ?? 0));
       if (!component) {
         return {
           isError: true,
           content: [{ type: "text" as const, text: `Component "${name}" not found.` }],
         };
       }
-      return { content: [{ type: "text" as const, text: await fetchComponentBody(component) }] };
+      const texts = [await fetchComponentBody(component)];
+      if (others.length > 0) {
+        const owner = (c: Component): string => `${c.type}/${c.name} (${c.source_repo || c.source_url})`;
+        texts.push(`${component.name} is the name of ${others.length + 1} components. This is ${owner(component)}: no other has more stars. For another, call this tool with its type before the name: ${others.map(owner).join(", ")}.`);
+      }
+      return { content: texts.map((text) => ({ type: "text" as const, text })) };
     }
   );
 

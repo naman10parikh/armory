@@ -33,13 +33,30 @@ describe("get_component when two shelves hold the name", () => {
     rmSync(root, { recursive: true, force: true });
   });
 
-  it("returns the row more people use, as armory install does", async () => {
+  const get = async (name: string): Promise<{ isError?: unknown; texts: string[] }> => {
     const [clientSide, serverSide] = InMemoryTransport.createLinkedPair();
     const client = new Client({ name: "test", version: "0.0.0" });
     await createServer().connect(serverSide);
     await client.connect(clientSide);
-    const res = await client.callTool({ name: "get_component", arguments: { name: "mempalace" } });
-    expect((res.content as { text: string }[])[0].text).toBe("the memory note");
+    const res = await client.callTool({ name: "get_component", arguments: { name } });
     await client.close();
+    return { isError: res.isError, texts: (res.content as { text: string }[]).map((c) => c.text) };
+  };
+
+  it("returns the row more people use, as armory install does", async () => {
+    expect((await get("mempalace")).texts[0]).toBe("the memory note");
+  });
+
+  it("says that another component has the name, whose it is and how to ask for it", async () => {
+    const { texts } = await get(" mempalace ");
+    expect(texts).toHaveLength(2);
+    expect(texts[1]).toContain("This is memory/mempalace (https://github.com/memory/mempalace)");
+    expect(texts[1]).toContain("mcps/mempalace (https://github.com/mcps/mempalace)");
+  });
+
+  it("takes <type>/<name> as exactly that component, and then has nothing more to say", async () => {
+    expect((await get("mcps/mempalace")).texts).toEqual(["the mcps note"]);
+    expect((await get("memory/mempalace")).texts).toEqual(["the memory note"]);
+    expect((await get("skills/mempalace")).isError).toBe(true);
   });
 });

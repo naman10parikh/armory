@@ -51,9 +51,28 @@ describe("sandboxVet of a component inside a monorepo", () => {
     expect(report.verdict).toBe("review install-time code before installing");
   });
 
-  it("still reads only the root for a row that points at the whole repository", async () => {
+  it("reads the package that the component's folder is a part of", async () => {
+    mkdirSync(join(repo, "src", "files", "docs", "en"), { recursive: true });
+    const report = await sandboxVet({ name: "files", source_repo: "acme/mono", source_url: "https://github.com/acme/mono/blob/main/src/files/docs/en/README.md" } as Component);
+    expect(report.manifests).toEqual(["package.json", "src/files/package.json"]);
+    expect(report.installScripts).toEqual(["src/files/postinstall"]);
+  });
+
+  it("names the other packages for a component that is one, and not for a skill, which installs none", async () => {
+    mkdirSync(join(repo, "src", "web"));
+    writeFileSync(join(repo, "src", "web", "package.json"), JSON.stringify({ dependencies: { files: "../files" } }));
+    const web = await sandboxVet({ name: "web", source_repo: "acme/mono", source_url: "https://github.com/acme/mono/tree/main/src/web" } as Component);
+    expect([web.installScripts, web.otherFolders, web.verdict]).toEqual([[], ["src/files/postinstall"], "review install-time code before installing"]);
+    mkdirSync(join(repo, "skills", "pdf"), { recursive: true });
+    const skill = await sandboxVet({ name: "pdf", source_repo: "acme/mono", source_url: "https://github.com/acme/mono/tree/main/skills/pdf" } as Component);
+    expect([skill.installScripts, skill.otherFolders, skill.verdict]).toEqual([[], [], "no install-time code found"]);
+  }, 60_000);
+
+  it("keeps the root's own code apart from the rest for a row that points at the whole repository", async () => {
     const report = await sandboxVet({ name: "mono", source_repo: "acme/mono", source_url: "https://github.com/acme/mono" } as Component);
     expect(report.manifests).toEqual(["package.json"]);
     expect(report.installScripts).toEqual([]);
+    expect(report.otherFolders).toEqual(["src/files/postinstall"]);
+    expect(report.verdict).toBe("review install-time code before installing");
   });
 });

@@ -47,7 +47,7 @@ The main flow is `armory search <terms>`, then `armory install <name>`.
 
 1. [cli/src/index.ts](../cli/src/index.ts) parses the command. `search` scores each query term: 3 for a name match, 2 for a tag and 1 for the description. Ties go to the higher Universal score.
 2. `loadCatalog` in [cli/src/catalog.ts](../cli/src/catalog.ts) reads `catalog.json` from the clone, or the copy packed into an installed package.
-3. `install` calls `resolveComponent` in [cli/src/install.ts](../cli/src/install.ts), which finds the part by its exact name. A name that is not in the catalog installs nothing.
+3. `install` calls `componentsNamed` in [cli/src/install.ts](../cli/src/install.ts), which finds the part by its exact name. When parts of several types share the name, it takes the one with the most stars and names the others, and `<type>/<name>` picks one. A name that is not in the catalog installs nothing.
 4. [cli/src/targets.ts](../cli/src/targets.ts) picks the harness from `--cli`, or detects it from the project folder. The targets are Claude Code, Cursor, Codex, OpenCode and Gemini CLI.
 5. For an MCP server, it adds an entry to that harness's MCP config. It does so only when the start command downloads a package that npm or PyPI ties to the part's own repository.
 6. For skills, sub-agents, rules, workflows and hooks, it fetches the files from GitHub with `gh` or `curl`. It writes them into the harness's folder for that type.
@@ -93,7 +93,7 @@ If anything changed, it commits to main and appends a line to [AUTOLAB-LOG.md](.
 `pnpm test` runs the tests in [ingest/](../ingest/) and [scripts/lint-catalog.test.mjs](../scripts/lint-catalog.test.mjs) with the test runner built into Node.
 `pnpm eval` runs the validator, the test gate and the catalog lint over the whole catalog.
 The CLI, the MCP server and the website keep their own tests in [cli/test/](../cli/test/), [armory-mcp/test/](../armory-mcp/test/) and [web/test/](../web/test/).
-Inside `cli/` or `armory-mcp/`, `npm test` runs that package's Vitest suite.
+Inside `cli/` or `armory-mcp/`, `npm test` runs that package's Vitest suite. The tests of `sandbox-run` need `python3` 3.11 or newer.
 [.github/workflows/ci.yml](../.github/workflows/ci.yml) runs on every push and pull request.
 It also drives the built CLI as a user would and installs the packed packages into an empty folder.
 
