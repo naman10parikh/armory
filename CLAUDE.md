@@ -19,6 +19,8 @@ what is specific to Claude Code.
 
 ## Working here
 
+- Put each answer whole in the last message of the turn. A note longer than two short sentences before a tool call
+  reaches the reader as one line, and the rest is lost.
 - Never delete a folder you did not make. Put scratch files in a new folder from `mktemp -d`, because other sessions
   share `$TMPDIR`.
 - Never put a cataloged component in `.claude/`. Until 25 December 2026 it held 2,956 of them, and every chat here
