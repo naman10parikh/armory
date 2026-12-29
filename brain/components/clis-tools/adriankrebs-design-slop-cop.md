@@ -5,7 +5,7 @@ description: >
   A tool to score websites for AI design patterns.
 source_repo: AdrianKrebs/design-slop-cop
 source_url: https://github.com/AdrianKrebs/design-slop-cop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25

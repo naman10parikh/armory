@@ -3,7 +3,7 @@ name: cordiverse-cordis
 type: clis-tools
 source_repo: cordiverse/cordis
 source_url: https://github.com/cordiverse/cordis
-license: unknown
+license: MIT
 ---
 # cordiverse-cordis
 

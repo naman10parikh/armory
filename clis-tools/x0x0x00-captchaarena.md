@@ -3,7 +3,7 @@ name: x0x0x00-captchaarena
 type: clis-tools
 source_repo: X0X0X00/CaptchaArena
 source_url: https://github.com/X0X0X00/CaptchaArena
-license: unknown
+license: MIT
 ---
 # x0x0x00-captchaarena
 

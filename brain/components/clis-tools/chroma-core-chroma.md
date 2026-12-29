@@ -5,7 +5,7 @@ description: >
   Search infrastructure for AI
 source_repo: chroma-core/chroma
 source_url: https://github.com/chroma-core/chroma
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29937

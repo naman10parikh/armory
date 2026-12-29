@@ -3,7 +3,7 @@ name: warpdotdev-warp-factory-examples
 type: clis-tools
 source_repo: warpdotdev/warp-factory-examples
 source_url: https://github.com/warpdotdev/warp-factory-examples
-license: unknown
+license: MIT
 ---
 # warpdotdev-warp-factory-examples
 

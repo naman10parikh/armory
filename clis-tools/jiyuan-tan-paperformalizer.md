@@ -3,7 +3,7 @@ name: jiyuan-tan-paperformalizer
 type: clis-tools
 source_repo: Jiyuan-Tan/PaperFormalizer
 source_url: https://github.com/Jiyuan-Tan/PaperFormalizer
-license: unknown
+license: custom, see the repository
 ---
 # jiyuan-tan-paperformalizer
 

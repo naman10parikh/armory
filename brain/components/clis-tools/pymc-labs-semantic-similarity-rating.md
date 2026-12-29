@@ -5,7 +5,7 @@ description: >
   Implementation of the SSR algorithm of the paper "LLMs Reproduce Human Purchase Intent via Semantic Similarity Elicitation of Likert Ratings"
 source_repo: pymc-labs/semantic-similarity-rating
 source_url: https://github.com/pymc-labs/semantic-similarity-rating
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 282

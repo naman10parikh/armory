@@ -5,7 +5,7 @@ description: >
   "ClawWork: OpenClaw as Your AI Coworker - 💰 $15K earned in 11 Hours"
 source_repo: HKUDS/ClawWork
 source_url: https://github.com/HKUDS/ClawWork
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8570

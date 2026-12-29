@@ -3,7 +3,7 @@ name: thudm-slime
 type: clis-tools
 source_repo: THUDM/slime
 source_url: https://github.com/THUDM/slime
-license: unknown
+license: Apache-2.0
 ---
 # thudm-slime
 

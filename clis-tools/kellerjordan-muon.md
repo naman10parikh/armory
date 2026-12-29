@@ -3,7 +3,7 @@ name: kellerjordan-muon
 type: clis-tools
 source_repo: KellerJordan/Muon
 source_url: https://github.com/KellerJordan/Muon
-license: unknown
+license: MIT
 ---
 # kellerjordan-muon
 

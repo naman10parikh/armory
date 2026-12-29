@@ -3,7 +3,7 @@ name: k9i-0-sozoro
 type: clis-tools
 source_repo: K9i-0/sozoro
 source_url: https://github.com/K9i-0/sozoro
-license: unknown
+license: MIT
 ---
 # k9i-0-sozoro
 

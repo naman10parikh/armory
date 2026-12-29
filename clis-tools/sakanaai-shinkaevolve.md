@@ -3,7 +3,7 @@ name: sakanaai-shinkaevolve
 type: clis-tools
 source_repo: SakanaAI/ShinkaEvolve
 source_url: https://github.com/SakanaAI/ShinkaEvolve
-license: unknown
+license: Apache-2.0
 ---
 # sakanaai-shinkaevolve
 

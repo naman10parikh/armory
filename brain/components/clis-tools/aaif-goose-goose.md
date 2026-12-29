@@ -5,7 +5,7 @@ description: >
   an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM
 source_repo: aaif-goose/goose
 source_url: https://github.com/aaif-goose/goose
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 58295

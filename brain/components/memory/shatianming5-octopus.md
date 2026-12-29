@@ -5,7 +5,7 @@ description: >
   Octopus: One Brain, Many Branches—Learning Multi-Agent Collaboration through Shared KV Memory
 source_repo: shatianming5/octopus
 source_url: https://github.com/shatianming5/octopus
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8

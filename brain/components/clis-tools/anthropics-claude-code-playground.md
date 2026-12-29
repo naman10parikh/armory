@@ -2,10 +2,10 @@
 name: anthropics-claude-code-playground
 type: clis-tools
 description: >
-  token-weather: cited by 1 practitioner note in the Sentinel brain.
+  A playground of Claude Code setups, skills and demos from Anthropic DevRel. Maintained by the Anthropic DevRel team; not accepting external contributions.
 source_repo: anthropics/claude-code-playground
 source_url: https://github.com/anthropics/claude-code-playground
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1788
@@ -18,7 +18,7 @@ forks: 308
 pushed_at: "2026-11-30T23:58:12Z"
 ---
 ## What it is
-token-weather: cited by 1 practitioner note in the Sentinel brain.
+A playground of Claude Code setups, skills and demos from Anthropic DevRel. Maintained by the Anthropic DevRel team; not accepting external contributions.
 
 ## When to use it
 See the source: https://github.com/anthropics/claude-code-playground

@@ -5,7 +5,7 @@ description: >
   "CatchMe: Make Your AI Agents Truly Personal"
 source_repo: HKUDS/CatchMe
 source_url: https://github.com/HKUDS/CatchMe
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 532

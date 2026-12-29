@@ -3,11 +3,11 @@ name: wooseongyang-xbridge
 type: clis-tools
 source_repo: WooseongYang/XBridge
 source_url: https://github.com/WooseongYang/XBridge
-license: unknown
+license: Apache-2.0
 ---
 # wooseongyang-xbridge
 
-XBridge: cited by 1 practitioner note in the Sentinel brain.
+XBridge is a decode-free communication protocol for heterogeneous multi-agent LLM systems.
 
 **Source:** https://github.com/WooseongYang/XBridge
 

@@ -3,7 +3,7 @@ name: openart-ai-cli
 type: clis-tools
 source_repo: OpenArt-AI/cli
 source_url: https://github.com/OpenArt-AI/cli
-license: unknown
+license: MIT
 ---
 # openart-ai-cli
 

@@ -5,7 +5,7 @@ description: >
   Bring your own agent and build a self-improving agentic system. Automatically mine failures, optimize the agent harness, and gate against regressions.
 source_repo: neosigmaai/auto-harness
 source_url: https://github.com/neosigmaai/auto-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 575

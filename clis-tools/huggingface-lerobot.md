@@ -3,7 +3,7 @@ name: huggingface-lerobot
 type: clis-tools
 source_repo: huggingface/lerobot
 source_url: https://github.com/huggingface/lerobot
-license: unknown
+license: Apache-2.0
 ---
 # huggingface-lerobot
 

@@ -5,7 +5,7 @@ description: >
   An in-the-wild benchmark for AI agents in the production harness.
 source_repo: InternLM/WildClawBench
 source_url: https://github.com/InternLM/WildClawBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 541

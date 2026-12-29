@@ -5,7 +5,7 @@ description: >
   Storing long contexts in tiny caches with self-study
 source_repo: HazyResearch/cartridges
 source_url: https://github.com/HazyResearch/cartridges
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 356

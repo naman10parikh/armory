@@ -5,7 +5,7 @@ description: >
   all of the workflows of n8n i could find (also from the site itself)
 source_repo: Zie619/n8n-workflows
 source_url: https://github.com/Zie619/n8n-workflows
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 57691

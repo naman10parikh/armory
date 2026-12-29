@@ -3,7 +3,7 @@ name: playcanvas-splat-transform
 type: clis-tools
 source_repo: playcanvas/splat-transform
 source_url: https://github.com/playcanvas/splat-transform
-license: unknown
+license: MIT
 ---
 # playcanvas-splat-transform
 

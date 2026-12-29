@@ -5,7 +5,7 @@ description: >
   What are the principles we can use to build LLM-powered software that is actually good enough to put in the hands of production customers?
 source_repo: humanlayer/12-factor-agents
 source_url: https://github.com/humanlayer/12-factor-agents
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 27816

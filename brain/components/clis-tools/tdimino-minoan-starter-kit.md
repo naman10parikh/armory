@@ -5,7 +5,7 @@ description: >
   A curated ~/.claude/ configuration for professional development workflows — 90+ skills, 46 hooks, and CLI tools
 source_repo: tdimino/minoan-starter-kit
 source_url: https://github.com/tdimino/minoan-starter-kit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 42

@@ -5,7 +5,7 @@ description: >
   Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.
 source_repo: FailproofAI/failproofai
 source_url: https://github.com/FailproofAI/failproofai
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10562

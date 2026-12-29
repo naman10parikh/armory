@@ -3,7 +3,7 @@ name: diegosouzapw-omniroute
 type: infrastructure
 source_repo: diegosouzapw/OmniRoute
 source_url: https://github.com/diegosouzapw/OmniRoute
-license: unknown
+license: MIT
 ---
 # diegosouzapw-omniroute
 

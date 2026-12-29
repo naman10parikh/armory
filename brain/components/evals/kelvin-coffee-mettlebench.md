@@ -5,7 +5,7 @@ description: >
   A benchmark of 82 long-horizon engineering tasks for evaluating LLM agents
 source_repo: Kelvin-Coffee/MettleBench
 source_url: https://github.com/Kelvin-Coffee/MettleBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

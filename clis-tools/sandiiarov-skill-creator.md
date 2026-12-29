@@ -3,7 +3,7 @@ name: sandiiarov-skill-creator
 type: clis-tools
 source_repo: sandiiarov/skill-creator
 source_url: https://github.com/sandiiarov/skill-creator
-license: unknown
+license: custom, see the repository
 ---
 # sandiiarov-skill-creator
 

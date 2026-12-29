@@ -3,7 +3,7 @@ name: lightricks-ltx-video
 type: clis-tools
 source_repo: Lightricks/LTX-Video
 source_url: https://github.com/Lightricks/LTX-Video
-license: unknown
+license: Apache-2.0
 ---
 # lightricks-ltx-video
 

@@ -3,7 +3,7 @@ name: nangohq-nango
 type: clis-tools
 source_repo: NangoHQ/nango
 source_url: https://github.com/NangoHQ/nango
-license: unknown
+license: custom, see the repository
 ---
 # nangohq-nango
 

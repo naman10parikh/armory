@@ -5,7 +5,7 @@ description: >
   Lossless Claw — LCM (Lossless Context Management) plugin for OpenClaw
 source_repo: martian-engineering/lossless-claw
 source_url: https://github.com/martian-engineering/lossless-claw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4930

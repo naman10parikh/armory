@@ -3,7 +3,7 @@ name: weave-os-router
 type: clis-tools
 source_repo: weave-os/router
 source_url: https://github.com/weave-os/router
-license: unknown
+license: Apache-2.0
 ---
 # weave-os-router
 

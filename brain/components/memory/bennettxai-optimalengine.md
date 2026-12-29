@@ -5,7 +5,7 @@ description: >
   Self-hosted second brain and operating engine for human and AI workspaces: topology, source evidence, memory, retrieval, agents, tools, workflows, and projections.
 source_repo: Bennettxai/OptimalEngine
 source_url: https://github.com/Bennettxai/OptimalEngine
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25

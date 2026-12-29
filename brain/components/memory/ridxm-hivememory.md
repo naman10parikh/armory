@@ -5,7 +5,7 @@ description: >
   A shared reasoning memory layer for multi-agent systems. Agents write structured knowledge artifacts, build on each other's research, and catch contradictions automatically.
 source_repo: ridxm/hivememory
 source_url: https://github.com/ridxm/hivememory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

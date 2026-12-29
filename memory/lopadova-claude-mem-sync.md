@@ -3,7 +3,7 @@ name: lopadova-claude-mem-sync
 type: memory
 source_repo: lopadova/claude-mem-sync
 source_url: https://github.com/lopadova/claude-mem-sync
-license: unknown
+license: MIT
 ---
 # lopadova-claude-mem-sync
 

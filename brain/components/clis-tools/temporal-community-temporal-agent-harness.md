@@ -5,7 +5,7 @@ description: >
   Temporal-native Durable Multi Agent Kit
 source_repo: temporal-community/temporal-agent-harness
 source_url: https://github.com/temporal-community/temporal-agent-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 191

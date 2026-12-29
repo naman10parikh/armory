@@ -5,7 +5,7 @@ description: >
   The open source notification orchestration layer
 source_repo: buzzkit-dev/buzzkit
 source_url: https://github.com/buzzkit-dev/buzzkit
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 397

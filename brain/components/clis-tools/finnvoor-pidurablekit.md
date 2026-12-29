@@ -5,7 +5,7 @@ description: >
   Durable AI agents for Apple platforms: pi-durable on JavaScriptCore with a Swift API
 source_repo: finnvoor/PiDurableKit
 source_url: https://github.com/finnvoor/PiDurableKit
-license: unknown
+license: CC0-1.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 310

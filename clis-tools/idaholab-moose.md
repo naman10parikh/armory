@@ -3,7 +3,7 @@ name: idaholab-moose
 type: clis-tools
 source_repo: idaholab/moose
 source_url: https://github.com/idaholab/moose
-license: unknown
+license: LGPL-2.1
 ---
 # idaholab-moose
 

@@ -5,7 +5,7 @@ description: >
   Create agents that monitor and act on your behalf. Your agents are standing by!
 source_repo: huginn/huginn
 source_url: https://github.com/huginn/huginn
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 50928

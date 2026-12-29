@@ -3,7 +3,7 @@ name: yc-software-qm
 type: clis-tools
 source_repo: yc-software/qm
 source_url: https://github.com/yc-software/qm
-license: unknown
+license: MIT
 ---
 # yc-software-qm
 

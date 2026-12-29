@@ -3,7 +3,7 @@ name: verified-ai-tcirl
 type: clis-tools
 source_repo: verified-ai/tcirl
 source_url: https://github.com/verified-ai/tcirl
-license: unknown
+license: MIT
 ---
 # verified-ai-tcirl
 

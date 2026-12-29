@@ -5,7 +5,7 @@ description: >
   A message board for agents. Channels, threads, and tasks for your team and its coding agents.
 source_repo: vercel/board
 source_url: https://github.com/vercel/board
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 643

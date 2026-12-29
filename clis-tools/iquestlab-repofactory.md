@@ -7,7 +7,7 @@ license: unknown
 ---
 # iquestlab-repofactory
 
-RepoFactory: cited by 1 practitioner note in the Sentinel brain.
+RepoFactory converts real-world software projects into training environments for full-repository generation.
 
 **Source:** https://github.com/IQuestLab/RepoFactory
 

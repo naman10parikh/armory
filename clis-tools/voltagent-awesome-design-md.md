@@ -3,7 +3,7 @@ name: voltagent-awesome-design-md
 type: clis-tools
 source_repo: VoltAgent/awesome-design-md
 source_url: https://github.com/VoltAgent/awesome-design-md
-license: unknown
+license: MIT
 ---
 # voltagent-awesome-design-md
 

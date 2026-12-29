@@ -2,7 +2,7 @@
 name: iquestlab-repofactory
 type: clis-tools
 description: >
-  RepoFactory: cited by 1 practitioner note in the Sentinel brain.
+  RepoFactory converts real-world software projects into training environments for full-repository generation.
 source_repo: IQuestLab/RepoFactory
 source_url: https://github.com/IQuestLab/RepoFactory
 license: unknown
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-11-17T05:16:52Z"
 ---
 ## What it is
-RepoFactory: cited by 1 practitioner note in the Sentinel brain.
+RepoFactory converts real-world software projects into training environments for full-repository generation.
 
 ## When to use it
 See the source: https://github.com/IQuestLab/RepoFactory

@@ -5,7 +5,7 @@ description: >
   Benchmark and code for "Auditing AI peer reviewers: a benchmark on real scientific papers" (NeurIPS 2026)
 source_repo: inigozubeldia/skepthical-benchmark
 source_url: https://github.com/inigozubeldia/skepthical-benchmark
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

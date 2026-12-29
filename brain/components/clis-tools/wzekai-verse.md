@@ -5,7 +5,7 @@ description: >
   Code for the paper "VERSE: Verified Self-Evolving Optimizer for Agent Harnesses"
 source_repo: wzekai/VERSE
 source_url: https://github.com/wzekai/VERSE
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

@@ -5,7 +5,7 @@ description: >
   Mutation testing for JavaScript and friends
 source_repo: stryker-mutator/stryker-js
 source_url: https://github.com/stryker-mutator/stryker-js
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3553

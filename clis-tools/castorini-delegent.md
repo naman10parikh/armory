@@ -3,7 +3,7 @@ name: castorini-delegent
 type: clis-tools
 source_repo: castorini/delegent
 source_url: https://github.com/castorini/delegent
-license: unknown
+license: Apache-2.0
 ---
 # castorini-delegent
 

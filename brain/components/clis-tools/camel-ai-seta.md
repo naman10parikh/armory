@@ -5,7 +5,7 @@ description: >
   💻 SETA: Scaling Environments for Terminal Agents
 source_repo: camel-ai/seta
 source_url: https://github.com/camel-ai/seta
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 206

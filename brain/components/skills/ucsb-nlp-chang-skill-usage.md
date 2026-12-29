@@ -2,7 +2,7 @@
 name: ucsb-nlp-chang-skill-usage
 type: skills
 description: >
-  Skill-Usage: cited by 2 practitioner notes in the Sentinel brain.
+  This repository provides a framework for evaluating skill utility under progressively realistic conditions: from hand-curated skills to retrieval from a noisy pool of 34k real-world skills.
 source_repo: UCSB-NLP-Chang/Skill-Usage
 source_url: https://github.com/UCSB-NLP-Chang/Skill-Usage
 license: unknown
@@ -18,7 +18,7 @@ forks: 5
 pushed_at: "2026-04-08T03:53:08Z"
 ---
 ## What it is
-Skill-Usage: cited by 2 practitioner notes in the Sentinel brain.
+This repository provides a framework for evaluating skill utility under progressively realistic conditions: from hand-curated skills to retrieval from a noisy pool of 34k real-world skills.
 
 ## When to use it
 See the source: https://github.com/UCSB-NLP-Chang/Skill-Usage

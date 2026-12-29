@@ -5,7 +5,7 @@ description: >
   🌍 AppWorld: A Controllable World of Apps and People for Benchmarking Function Calling and Interactive Coding Agent, ACL'24 Best Resource Paper.
 source_repo: StonyBrookNLP/appworld
 source_url: https://github.com/StonyBrookNLP/appworld
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 576

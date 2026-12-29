@@ -5,7 +5,7 @@ description: >
   World2Agent(W2A) is an open protocol that standardizes how Al agents perceive the real world.
 source_repo: machinepulse-ai/world2agent
 source_url: https://github.com/machinepulse-ai/world2agent
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1081

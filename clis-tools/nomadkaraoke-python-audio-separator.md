@@ -3,7 +3,7 @@ name: nomadkaraoke-python-audio-separator
 type: clis-tools
 source_repo: nomadkaraoke/python-audio-separator
 source_url: https://github.com/nomadkaraoke/python-audio-separator
-license: unknown
+license: MIT
 ---
 # nomadkaraoke-python-audio-separator
 

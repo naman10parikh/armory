@@ -5,7 +5,7 @@ description: >
   The open-source collaboration system for people and AI agents. Share context, coordinate tasks, and work in parallel with your team, cloud agents, Codex, Claude Code, Grok, Grok Bot, OpenCode, Antigravity, and Cursor.
 source_repo: amplifthq/openmeld
 source_url: https://github.com/amplifthq/openmeld
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1429

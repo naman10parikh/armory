@@ -5,7 +5,7 @@ description: >
   InferX: Inference as a Service Platform
 source_repo: inferx-net/inferx
 source_url: https://github.com/inferx-net/inferx
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

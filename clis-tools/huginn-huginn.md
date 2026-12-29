@@ -3,7 +3,7 @@ name: huginn-huginn
 type: clis-tools
 source_repo: huginn/huginn
 source_url: https://github.com/huginn/huginn
-license: unknown
+license: MIT
 ---
 # huginn-huginn
 

@@ -5,7 +5,7 @@ description: >
   The Inter font family
 source_repo: rsms/inter
 source_url: https://github.com/rsms/inter
-license: unknown
+license: OFL-1.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20238

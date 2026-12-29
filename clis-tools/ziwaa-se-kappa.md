@@ -3,7 +3,7 @@ name: ziwaa-se-kappa
 type: clis-tools
 source_repo: ziwaa-se/kappa
 source_url: https://github.com/ziwaa-se/kappa
-license: unknown
+license: MIT
 ---
 # ziwaa-se-kappa
 

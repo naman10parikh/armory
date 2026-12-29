@@ -5,7 +5,7 @@ description: >
   Train the smallest LM you can that fits in 16MB. Best model wins!
 source_repo: openai/parameter-golf
 source_url: https://github.com/openai/parameter-golf
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5204

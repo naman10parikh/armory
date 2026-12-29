@@ -3,7 +3,7 @@ name: diwenne-openreply
 type: clis-tools
 source_repo: diwenne/openreply
 source_url: https://github.com/diwenne/openreply
-license: unknown
+license: MIT
 ---
 # diwenne-openreply
 

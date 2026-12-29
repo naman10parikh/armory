@@ -5,7 +5,7 @@ description: >
   AI agent skills for YouTube research. Outlier videos, niche finding & validation, competitor research, comment mining, title formulas, thumbnail concepts, script breakdowns, monetization gaps & sponsor prospecting. Powered by TubeLab. Works with Claude Code, Cursor, Codex, ChatGPT, Grok.
 source_repo: TubeLabHQ/youtube-research-skills
 source_url: https://github.com/TubeLabHQ/youtube-research-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1854

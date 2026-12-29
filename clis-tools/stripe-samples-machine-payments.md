@@ -3,7 +3,7 @@ name: stripe-samples-machine-payments
 type: clis-tools
 source_repo: stripe-samples/machine-payments
 source_url: https://github.com/stripe-samples/machine-payments
-license: unknown
+license: MIT
 ---
 # stripe-samples-machine-payments
 

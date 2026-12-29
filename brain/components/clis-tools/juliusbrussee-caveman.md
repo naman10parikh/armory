@@ -5,7 +5,7 @@ description: >
   🪨 why use many token when few token do trick. Viral skill + proxy for coding agents that cuts 65% of tokens by talking like a caveman.
 source_repo: JuliusBrussee/caveman
 source_url: https://github.com/JuliusBrussee/caveman
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 129070

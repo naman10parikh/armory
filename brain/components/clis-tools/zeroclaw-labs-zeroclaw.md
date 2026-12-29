@@ -5,7 +5,7 @@ description: >
   Fast, small, and fully autonomous AI personal assistant infrastructure, any OS, any platform — deploy anywhere, swap anything 🦀
 source_repo: zeroclaw-labs/zeroclaw
 source_url: https://github.com/zeroclaw-labs/zeroclaw
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33931

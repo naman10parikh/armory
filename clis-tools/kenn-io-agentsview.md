@@ -3,7 +3,7 @@ name: kenn-io-agentsview
 type: clis-tools
 source_repo: kenn-io/agentsview
 source_url: https://github.com/kenn-io/agentsview
-license: unknown
+license: MIT
 ---
 # kenn-io-agentsview
 

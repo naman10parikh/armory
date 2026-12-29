@@ -3,7 +3,7 @@ name: darl-genai-maskills
 type: clis-tools
 source_repo: DaRL-GenAI/MASkills
 source_url: https://github.com/DaRL-GenAI/MASkills
-license: unknown
+license: MIT
 ---
 # darl-genai-maskills
 

@@ -5,7 +5,7 @@ description: >
   SCOUT: cited by 1 practitioner note in the Sentinel brain.
 source_repo: jc-244/SCOUT
 source_url: https://github.com/jc-244/SCOUT
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

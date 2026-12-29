@@ -3,7 +3,7 @@ name: obadakraishan-accessibility-debt-agents
 type: clis-tools
 source_repo: obadaKraishan/accessibility-debt-agents
 source_url: https://github.com/obadaKraishan/accessibility-debt-agents
-license: unknown
+license: custom, see the repository
 ---
 # obadakraishan-accessibility-debt-agents
 

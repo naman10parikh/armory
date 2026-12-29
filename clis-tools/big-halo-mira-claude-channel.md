@@ -7,7 +7,7 @@ license: unknown
 ---
 # big-halo-mira-claude-channel
 
-MIRA Glasses and Ring: cited by 1 practitioner note in the Sentinel brain.
+A Claude Code channel plugin that bridges chat from the Mira iOS app into a local Claude Code session.
 
 **Source:** https://github.com/big-halo/mira-claude-channel
 

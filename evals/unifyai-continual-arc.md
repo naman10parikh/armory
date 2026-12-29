@@ -3,7 +3,7 @@ name: unifyai-continual-arc
 type: evals
 source_repo: unifyai/continual-arc
 source_url: https://github.com/unifyai/continual-arc
-license: unknown
+license: Apache-2.0
 ---
 # unifyai-continual-arc
 

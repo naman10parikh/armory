@@ -5,7 +5,7 @@ description: >
   End-to-end realtime stack for connecting humans and AI
 source_repo: livekit/livekit
 source_url: https://github.com/livekit/livekit
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22851

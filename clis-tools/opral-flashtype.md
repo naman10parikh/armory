@@ -3,7 +3,7 @@ name: opral-flashtype
 type: clis-tools
 source_repo: opral/flashtype
 source_url: https://github.com/opral/flashtype
-license: unknown
+license: MIT
 ---
 # opral-flashtype
 

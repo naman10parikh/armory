@@ -3,7 +3,7 @@ name: orgoai-bops
 type: clis-tools
 source_repo: OrgoAI/bops
 source_url: https://github.com/OrgoAI/bops
-license: unknown
+license: custom, see the repository
 ---
 # orgoai-bops
 

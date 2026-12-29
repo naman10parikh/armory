@@ -3,7 +3,7 @@ name: hust-ai-hyz-memoryagentbench
 type: memory
 source_repo: HUST-AI-HYZ/MemoryAgentBench
 source_url: https://github.com/HUST-AI-HYZ/MemoryAgentBench
-license: unknown
+license: MIT
 ---
 # hust-ai-hyz-memoryagentbench
 

@@ -3,7 +3,7 @@ name: bklit-bklit-ui
 type: clis-tools
 source_repo: bklit/bklit-ui
 source_url: https://github.com/bklit/bklit-ui
-license: unknown
+license: MIT
 ---
 # bklit-bklit-ui
 

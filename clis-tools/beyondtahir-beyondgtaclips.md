@@ -3,7 +3,7 @@ name: beyondtahir-beyondgtaclips
 type: clis-tools
 source_repo: beyondtahir/beyondgtaclips
 source_url: https://github.com/beyondtahir/beyondgtaclips
-license: unknown
+license: custom, see the repository
 ---
 # beyondtahir-beyondgtaclips
 

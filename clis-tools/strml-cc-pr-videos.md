@@ -3,7 +3,7 @@ name: strml-cc-pr-videos
 type: clis-tools
 source_repo: STRML/cc-pr-videos
 source_url: https://github.com/STRML/cc-pr-videos
-license: unknown
+license: MIT
 ---
 # strml-cc-pr-videos
 

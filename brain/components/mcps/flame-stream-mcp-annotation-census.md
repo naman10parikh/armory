@@ -2,10 +2,10 @@
 name: flame-stream-mcp-annotation-census
 type: mcps
 description: >
-  mcp-annotation-census: cited by 1 practitioner note in the Sentinel brain.
+  A small, single-file Python tool that measures how often the four standard MCP tool annotations are used by servers listed in the Official MCP Registry.
 source_repo: flame-stream/mcp-annotation-census
 source_url: https://github.com/flame-stream/mcp-annotation-census
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-08-29T11:11:58Z"
 ---
 ## What it is
-mcp-annotation-census: cited by 1 practitioner note in the Sentinel brain.
+A small, single-file Python tool that measures how often the four standard MCP tool annotations are used by servers listed in the Official MCP Registry.
 
 ## When to use it
 See the source: https://github.com/flame-stream/mcp-annotation-census

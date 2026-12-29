@@ -5,7 +5,7 @@ description: >
   A Claude skill for building furniture with a confusing manual. Finds the misprints and makes a 3D replay you can follow.
 source_repo: estebancortes/unflat
 source_url: https://github.com/estebancortes/unflat
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -3,7 +3,7 @@ name: aws-samples-amazon-elasticache-samples
 type: clis-tools
 source_repo: aws-samples/amazon-elasticache-samples
 source_url: https://github.com/aws-samples/amazon-elasticache-samples
-license: unknown
+license: MIT-0
 ---
 # aws-samples-amazon-elasticache-samples
 

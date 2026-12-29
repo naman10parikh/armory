@@ -5,7 +5,7 @@ description: >
   Desktop Companion for Hermes Agent
 source_repo: fathah/hermes-desktop
 source_url: https://github.com/fathah/hermes-desktop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14721

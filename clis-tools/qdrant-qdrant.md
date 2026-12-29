@@ -3,7 +3,7 @@ name: qdrant-qdrant
 type: clis-tools
 source_repo: qdrant/qdrant
 source_url: https://github.com/qdrant/qdrant
-license: unknown
+license: Apache-2.0
 ---
 # qdrant-qdrant
 

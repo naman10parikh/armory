@@ -5,7 +5,7 @@ description: >
   DAW MCP for prompting against Bitwig Studio and Ableton Live from Claude (and other AI agents)
 source_repo: ptaczek/daw-mcp
 source_url: https://github.com/ptaczek/daw-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 26

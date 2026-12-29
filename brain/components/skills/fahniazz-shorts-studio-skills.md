@@ -5,7 +5,7 @@ description: >
   Agent skills for Claude Code, Codex and Gemini CLI to create vertical shorts with 3D animation, Minecraft stories and word-synced captions using Remotion and three.js.
 source_repo: fahniazz/shorts-studio-skills
 source_url: https://github.com/fahniazz/shorts-studio-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1231

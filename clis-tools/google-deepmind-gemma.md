@@ -3,7 +3,7 @@ name: google-deepmind-gemma
 type: clis-tools
 source_repo: google-deepmind/gemma
 source_url: https://github.com/google-deepmind/gemma
-license: unknown
+license: Apache-2.0
 ---
 # google-deepmind-gemma
 

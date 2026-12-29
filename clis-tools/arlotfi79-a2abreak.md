@@ -3,7 +3,7 @@ name: arlotfi79-a2abreak
 type: clis-tools
 source_repo: arlotfi79/A2ABreak
 source_url: https://github.com/arlotfi79/A2ABreak
-license: unknown
+license: MIT
 ---
 # arlotfi79-a2abreak
 

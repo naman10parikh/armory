@@ -3,7 +3,7 @@ name: minitap-ai-mobile-use
 type: clis-tools
 source_repo: minitap-ai/mobile-use
 source_url: https://github.com/minitap-ai/mobile-use
-license: unknown
+license: Apache-2.0
 ---
 # minitap-ai-mobile-use
 

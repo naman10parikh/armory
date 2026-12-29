@@ -3,7 +3,7 @@ name: agno-agi-agno
 type: clis-tools
 source_repo: agno-agi/agno
 source_url: https://github.com/agno-agi/agno
-license: unknown
+license: Apache-2.0
 ---
 # agno-agi-agno
 

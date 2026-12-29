@@ -3,7 +3,7 @@ name: salt-nlp-swe-chat
 type: clis-tools
 source_repo: SALT-NLP/SWE-chat
 source_url: https://github.com/SALT-NLP/SWE-chat
-license: unknown
+license: MIT
 ---
 # salt-nlp-swe-chat
 

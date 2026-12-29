@@ -5,7 +5,7 @@ description: >
   docker mcp CLI plugin / MCP Gateway
 source_repo: docker/mcp-gateway
 source_url: https://github.com/docker/mcp-gateway
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1673

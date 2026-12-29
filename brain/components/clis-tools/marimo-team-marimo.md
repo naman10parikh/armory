@@ -5,7 +5,7 @@ description: >
   A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.
 source_repo: marimo-team/marimo
 source_url: https://github.com/marimo-team/marimo
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 24055

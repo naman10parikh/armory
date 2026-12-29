@@ -3,11 +3,11 @@ name: jiamingcheng-research-kv-relay-audit-paper
 type: clis-tools
 source_repo: jiamingcheng-research/kv-relay-audit-paper
 source_url: https://github.com/jiamingcheng-research/kv-relay-audit-paper
-license: unknown
+license: Apache-2.0
 ---
 # jiamingcheng-research-kv-relay-audit-paper
 
-kv-relay-audit-paper: cited by 1 practitioner note in the Sentinel brain.
+An experiment is what the paper calls a cell.
 
 **Source:** https://github.com/jiamingcheng-research/kv-relay-audit-paper
 

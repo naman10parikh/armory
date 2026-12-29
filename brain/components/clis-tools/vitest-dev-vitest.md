@@ -5,7 +5,7 @@ description: >
   Next generation testing framework powered by Vite.
 source_repo: vitest-dev/vitest
 source_url: https://github.com/vitest-dev/vitest
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17682

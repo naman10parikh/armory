@@ -3,7 +3,7 @@ name: layr-labs-d-inference
 type: clis-tools
 source_repo: Layr-Labs/d-inference
 source_url: https://github.com/Layr-Labs/d-inference
-license: unknown
+license: custom, see the repository
 ---
 # layr-labs-d-inference
 

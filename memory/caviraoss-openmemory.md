@@ -3,7 +3,7 @@ name: caviraoss-openmemory
 type: memory
 source_repo: caviraoss/openmemory
 source_url: https://github.com/caviraoss/openmemory
-license: unknown
+license: Apache-2.0
 ---
 # caviraoss-openmemory
 

@@ -3,7 +3,7 @@ name: rindig-interpretable-context-methodology
 type: clis-tools
 source_repo: RinDig/Interpretable-Context-Methodology
 source_url: https://github.com/RinDig/Interpretable-Context-Methodology
-license: unknown
+license: MIT
 ---
 # rindig-interpretable-context-methodology
 

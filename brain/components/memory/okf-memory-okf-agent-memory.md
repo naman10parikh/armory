@@ -5,7 +5,7 @@ description: >
   Git-native persistent memory for AI coding agents. Implements Google OKF v0.3 with sub-300µs in-memory BM25 search, embedded MCP server, and progressive disclosure. Slashes token bloat by 80% with zero external databases or dependencies. Built in pure Go.
 source_repo: okf-memory/okf-agent-memory
 source_url: https://github.com/okf-memory/okf-agent-memory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 912

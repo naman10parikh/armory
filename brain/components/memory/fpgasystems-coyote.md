@@ -5,7 +5,7 @@ description: >
   Framework providing operating system abstractions and a range of shared networking and memory services for common modern heterogeneous platforms.
 source_repo: fpgasystems/Coyote
 source_url: https://github.com/fpgasystems/Coyote
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 487

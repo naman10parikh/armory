@@ -5,7 +5,7 @@ description: >
   CliffCompaction — autocompaction for long-horizon coding agents
 source_repo: nguyenvuthientrang/cliffcompaction
 source_url: https://github.com/nguyenvuthientrang/cliffcompaction
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 85

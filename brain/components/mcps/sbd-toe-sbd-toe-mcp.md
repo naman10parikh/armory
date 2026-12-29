@@ -5,7 +5,7 @@ description: >
   PoC para um MCP sobre o knowledge base do SbD-ToE
 source_repo: SbD-ToE/sbd-toe-mcp
 source_url: https://github.com/SbD-ToE/sbd-toe-mcp
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

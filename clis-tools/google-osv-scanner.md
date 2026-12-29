@@ -3,7 +3,7 @@ name: google-osv-scanner
 type: clis-tools
 source_repo: google/osv-scanner
 source_url: https://github.com/google/osv-scanner
-license: unknown
+license: Apache-2.0
 ---
 # google-osv-scanner
 

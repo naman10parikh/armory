@@ -5,7 +5,7 @@ description: >
   Reinforcement Building: cited by 1 practitioner note in the Sentinel brain.
 source_repo: reinforcement-building/reinforcement-building
 source_url: https://github.com/reinforcement-building/reinforcement-building
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

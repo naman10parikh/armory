@@ -3,7 +3,7 @@ name: gastownhall-gastown
 type: clis-tools
 source_repo: gastownhall/gastown
 source_url: https://github.com/gastownhall/gastown
-license: unknown
+license: MIT
 ---
 # gastownhall-gastown
 

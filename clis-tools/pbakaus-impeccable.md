@@ -3,7 +3,7 @@ name: pbakaus-impeccable
 type: clis-tools
 source_repo: pbakaus/impeccable
 source_url: https://github.com/pbakaus/impeccable
-license: unknown
+license: Apache-2.0
 ---
 # pbakaus-impeccable
 

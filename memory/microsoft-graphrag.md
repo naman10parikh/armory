@@ -3,7 +3,7 @@ name: microsoft-graphrag
 type: memory
 source_repo: microsoft/graphrag
 source_url: https://github.com/microsoft/graphrag
-license: unknown
+license: MIT
 ---
 # microsoft-graphrag
 

@@ -5,7 +5,7 @@ description: >
   HelixDB is an OLTP graph database with native vector and full-text search built in Rust on Object Storage.
 source_repo: HelixDB/helix-db
 source_url: https://github.com/HelixDB/helix-db
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6409

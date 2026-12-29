@@ -3,7 +3,7 @@ name: google-artemis
 type: evals
 source_repo: google/artemis
 source_url: https://github.com/google/artemis
-license: unknown
+license: Apache-2.0
 ---
 # google-artemis
 

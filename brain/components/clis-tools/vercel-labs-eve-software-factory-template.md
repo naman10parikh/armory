@@ -5,7 +5,7 @@ description: >
   Meet Foreman, an eve Software Factory.
 source_repo: vercel-labs/eve-software-factory-template
 source_url: https://github.com/vercel-labs/eve-software-factory-template
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1228

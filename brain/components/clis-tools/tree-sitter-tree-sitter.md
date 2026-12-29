@@ -5,7 +5,7 @@ description: >
   An incremental parsing system for programming tools
 source_repo: tree-sitter/tree-sitter
 source_url: https://github.com/tree-sitter/tree-sitter
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 27842

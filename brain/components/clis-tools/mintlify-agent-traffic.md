@@ -5,7 +5,7 @@ description: >
   Tell agents, AI crawlers, search crawlers and bots apart from people
 source_repo: mintlify/agent-traffic
 source_url: https://github.com/mintlify/agent-traffic
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 94

@@ -5,7 +5,7 @@ description: >
   from vibe coding to agentic engineering - practice makes claude perfect
 source_repo: shanraisshan/claude-code-best-practice
 source_url: https://github.com/shanraisshan/claude-code-best-practice
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 76560

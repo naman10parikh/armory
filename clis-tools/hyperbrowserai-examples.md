@@ -3,7 +3,7 @@ name: hyperbrowserai-examples
 type: clis-tools
 source_repo: hyperbrowserai/examples
 source_url: https://github.com/hyperbrowserai/examples
-license: unknown
+license: MIT
 ---
 # hyperbrowserai-examples
 

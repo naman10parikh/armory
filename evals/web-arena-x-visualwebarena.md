@@ -3,7 +3,7 @@ name: web-arena-x-visualwebarena
 type: evals
 source_repo: web-arena-x/visualwebarena
 source_url: https://github.com/web-arena-x/visualwebarena
-license: unknown
+license: MIT
 ---
 # web-arena-x-visualwebarena
 

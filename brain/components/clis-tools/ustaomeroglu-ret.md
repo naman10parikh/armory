@@ -2,10 +2,10 @@
 name: ustaomeroglu-ret
 type: clis-tools
 description: >
-  RET: cited by 1 practitioner note in the Sentinel brain.
+  Representational Effective Theory (RET) describes the computation of a frozen LLM in terms of learned macrostates rather than microscopic activations.
 source_repo: ustaomeroglu/RET
 source_url: https://github.com/ustaomeroglu/RET
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-12-02T00:25:26Z"
 ---
 ## What it is
-RET: cited by 1 practitioner note in the Sentinel brain.
+Representational Effective Theory (RET) describes the computation of a frozen LLM in terms of learned macrostates rather than microscopic activations.
 
 ## When to use it
 See the source: https://github.com/ustaomeroglu/RET

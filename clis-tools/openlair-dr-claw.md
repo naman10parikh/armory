@@ -3,7 +3,7 @@ name: openlair-dr-claw
 type: clis-tools
 source_repo: OpenLAIR/dr-claw
 source_url: https://github.com/OpenLAIR/dr-claw
-license: unknown
+license: custom, see the repository
 ---
 # openlair-dr-claw
 

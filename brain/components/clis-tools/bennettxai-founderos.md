@@ -5,7 +5,7 @@ description: >
   An open-source, single-operator business command center: run a one-person operated company as AI-assisted departments (comms, funnel, social, finances, agents, and a knowledge graph) from one live dashboard.
 source_repo: Bennettxai/FounderOS
 source_url: https://github.com/Bennettxai/FounderOS
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2665

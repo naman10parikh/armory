@@ -3,7 +3,7 @@ name: vigozhao-ai-visual-prompt-cookbook
 type: clis-tools
 source_repo: vigozhao/ai-visual-prompt-cookbook
 source_url: https://github.com/vigozhao/ai-visual-prompt-cookbook
-license: unknown
+license: MIT
 ---
 # vigozhao-ai-visual-prompt-cookbook
 

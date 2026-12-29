@@ -5,7 +5,7 @@ description: >
   Code for running baseline models/experiments with the Fields of The World dataset
 source_repo: fieldsoftheworld/ftw-baselines
 source_url: https://github.com/fieldsoftheworld/ftw-baselines
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 167

@@ -2,7 +2,7 @@
 name: hulaboratory-the-mind
 type: clis-tools
 description: >
-  the-mind: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the code and analysis materials for the paper: Rational Use of Time for Social Coordination in Humans and AI
 source_repo: hulaboratory/the-mind
 source_url: https://github.com/hulaboratory/the-mind
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-10T18:09:40Z"
 ---
 ## What it is
-the-mind: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the code and analysis materials for the paper: Rational Use of Time for Social Coordination in Humans and AI
 
 ## When to use it
 See the source: https://github.com/hulaboratory/the-mind

@@ -5,7 +5,7 @@ description: >
   Task-CoEvolve: cited by 1 practitioner note in the Sentinel brain.
 source_repo: Agent4Science-UTokyo/Task-CoEvolve
 source_url: https://github.com/Agent4Science-UTokyo/Task-CoEvolve
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 28

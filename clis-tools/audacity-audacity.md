@@ -3,7 +3,7 @@ name: audacity-audacity
 type: clis-tools
 source_repo: audacity/audacity
 source_url: https://github.com/audacity/audacity
-license: unknown
+license: custom, see the repository
 ---
 # audacity-audacity
 

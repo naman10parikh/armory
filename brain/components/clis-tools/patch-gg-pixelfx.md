@@ -5,7 +5,7 @@ description: >
   244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.
 source_repo: patch-gg/pixelfx
 source_url: https://github.com/patch-gg/pixelfx
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14042

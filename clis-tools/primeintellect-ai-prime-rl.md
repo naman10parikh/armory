@@ -3,7 +3,7 @@ name: primeintellect-ai-prime-rl
 type: clis-tools
 source_repo: PrimeIntellect-ai/prime-rl
 source_url: https://github.com/PrimeIntellect-ai/prime-rl
-license: unknown
+license: Apache-2.0
 ---
 # primeintellect-ai-prime-rl
 

@@ -5,7 +5,7 @@ description: >
   Vulnerability scanner written in Go which uses the data provided by https://osv.dev
 source_repo: google/osv-scanner
 source_url: https://github.com/google/osv-scanner
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11894

@@ -5,7 +5,7 @@ description: >
   High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
 source_repo: 1jehuang/jcode
 source_url: https://github.com/1jehuang/jcode
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 24188

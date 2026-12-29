@@ -5,7 +5,7 @@ description: >
   Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.
 source_repo: lucide-icons/lucide
 source_url: https://github.com/lucide-icons/lucide
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 26807

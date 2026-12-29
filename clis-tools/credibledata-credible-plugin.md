@@ -3,7 +3,7 @@ name: credibledata-credible-plugin
 type: clis-tools
 source_repo: credibledata/credible-plugin
 source_url: https://github.com/credibledata/credible-plugin
-license: unknown
+license: custom, see the repository
 ---
 # credibledata-credible-plugin
 

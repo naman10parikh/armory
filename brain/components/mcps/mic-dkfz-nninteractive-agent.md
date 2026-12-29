@@ -5,7 +5,7 @@ description: >
   nnInteractive as a tool for AI agents: say what to segment, the agent does the rest (Claude Code, Codex, any MCP client)
 source_repo: MIC-DKFZ/nninteractive-agent
 source_url: https://github.com/MIC-DKFZ/nninteractive-agent
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 116

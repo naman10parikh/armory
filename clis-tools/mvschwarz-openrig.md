@@ -3,7 +3,7 @@ name: mvschwarz-openrig
 type: clis-tools
 source_repo: mvschwarz/openrig
 source_url: https://github.com/mvschwarz/openrig
-license: unknown
+license: Apache-2.0
 ---
 # mvschwarz-openrig
 

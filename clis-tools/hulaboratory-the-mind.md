@@ -7,7 +7,7 @@ license: unknown
 ---
 # hulaboratory-the-mind
 
-the-mind: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the code and analysis materials for the paper: Rational Use of Time for Social Coordination in Humans and AI
 
 **Source:** https://github.com/hulaboratory/the-mind
 

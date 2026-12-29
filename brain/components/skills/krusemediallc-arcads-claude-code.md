@@ -5,7 +5,7 @@ description: >
   Arcads external API: agent skills, prompting library, and Cursor/Claude workspace
 source_repo: krusemediallc/arcads-claude-code
 source_url: https://github.com/krusemediallc/arcads-claude-code
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1728

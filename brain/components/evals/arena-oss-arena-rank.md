@@ -5,7 +5,7 @@ description: >
   Source Code of Arena Leaderboard Methodology
 source_repo: Arena-OSS/arena-rank
 source_url: https://github.com/Arena-OSS/arena-rank
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 131

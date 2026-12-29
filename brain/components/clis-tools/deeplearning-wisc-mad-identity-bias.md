@@ -5,7 +5,7 @@ description: >
   MAD-identity-bias: cited by 1 practitioner note in the Sentinel brain.
 source_repo: deeplearning-wisc/MAD-identity-bias
 source_url: https://github.com/deeplearning-wisc/MAD-identity-bias
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

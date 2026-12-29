@@ -3,7 +3,7 @@ name: rfa-rodrigo-sdd-template
 type: clis-tools
 source_repo: rfa-rodrigo/SDD---Template
 source_url: https://github.com/rfa-rodrigo/SDD---Template
-license: unknown
+license: CC-BY-4.0
 ---
 # rfa-rodrigo-sdd-template
 

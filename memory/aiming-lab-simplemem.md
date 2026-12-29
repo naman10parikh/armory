@@ -3,7 +3,7 @@ name: aiming-lab-simplemem
 type: memory
 source_repo: aiming-lab/SimpleMem
 source_url: https://github.com/aiming-lab/SimpleMem
-license: unknown
+license: MIT
 ---
 # aiming-lab-simplemem
 

@@ -3,7 +3,7 @@ name: evomap-evolver
 type: clis-tools
 source_repo: EvoMap/evolver
 source_url: https://github.com/EvoMap/evolver
-license: unknown
+license: GPL-3.0
 ---
 # evomap-evolver
 

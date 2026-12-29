@@ -2,7 +2,7 @@
 name: melikasepidband-flowplan
 type: clis-tools
 description: >
-  FlowPlan: cited by 1 practitioner note in the Sentinel brain.
+  FlowPlan is attached to an otherwise vanilla Claude Code session through the Model Context Protocol (MCP). The agent keeps its standard file-reading, search, editing, and shell tools.
 source_repo: MelikaSepidband/FlowPlan
 source_url: https://github.com/MelikaSepidband/FlowPlan
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-19T01:30:48Z"
 ---
 ## What it is
-FlowPlan: cited by 1 practitioner note in the Sentinel brain.
+FlowPlan is attached to an otherwise vanilla Claude Code session through the Model Context Protocol (MCP). The agent keeps its standard file-reading, search, editing, and shell tools.
 
 ## When to use it
 See the source: https://github.com/MelikaSepidband/FlowPlan

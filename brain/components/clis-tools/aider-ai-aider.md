@@ -5,7 +5,7 @@ description: >
   aider is AI pair programming in your terminal
 source_repo: Aider-AI/aider
 source_url: https://github.com/Aider-AI/aider
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 50592

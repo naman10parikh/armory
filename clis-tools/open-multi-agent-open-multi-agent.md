@@ -3,7 +3,7 @@ name: open-multi-agent-open-multi-agent
 type: clis-tools
 source_repo: open-multi-agent/open-multi-agent
 source_url: https://github.com/open-multi-agent/open-multi-agent
-license: unknown
+license: MIT
 ---
 # open-multi-agent-open-multi-agent
 

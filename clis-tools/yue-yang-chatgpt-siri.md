@@ -3,7 +3,7 @@ name: yue-yang-chatgpt-siri
 type: clis-tools
 source_repo: yue-yang/chatgpt-siri
 source_url: https://github.com/yue-yang/chatgpt-siri
-license: unknown
+license: MIT
 ---
 # yue-yang-chatgpt-siri
 

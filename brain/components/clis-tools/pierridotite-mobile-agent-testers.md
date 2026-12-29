@@ -5,7 +5,7 @@ description: >
   AI testers that use your mobile app like real users. 20 Claude Code agents on 20 iOS and Android phones, in parallel, on GitHub Actions. They report broken flows, translation, layout and accessibility bugs.
 source_repo: pierridotite/mobile-agent-testers
 source_url: https://github.com/pierridotite/mobile-agent-testers
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5611

@@ -3,7 +3,7 @@ name: hsh754-pmpa
 type: clis-tools
 source_repo: hsh754/PMPA
 source_url: https://github.com/hsh754/PMPA
-license: unknown
+license: MIT
 ---
 # hsh754-pmpa
 

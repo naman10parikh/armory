@@ -5,7 +5,7 @@ description: >
   AI Operating System starter kit for Claude Code and Codex. Five skills: /onboard, /audit, /link, /level-up, and /3d-brain. Includes the Three Ms framework.
 source_repo: nateherkai/AIS-OS
 source_url: https://github.com/nateherkai/AIS-OS
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2086

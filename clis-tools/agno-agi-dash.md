@@ -3,7 +3,7 @@ name: agno-agi-dash
 type: clis-tools
 source_repo: agno-agi/dash
 source_url: https://github.com/agno-agi/dash
-license: unknown
+license: Apache-2.0
 ---
 # agno-agi-dash
 

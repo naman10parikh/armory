@@ -5,7 +5,7 @@ description: >
   Open-Source Generative UI Framework
 source_repo: CopilotKit/OpenIntelligentUI
 source_url: https://github.com/CopilotKit/OpenIntelligentUI
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4561

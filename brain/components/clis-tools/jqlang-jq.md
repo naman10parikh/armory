@@ -5,7 +5,7 @@ description: >
   Command-line JSON processor
 source_repo: jqlang/jq
 source_url: https://github.com/jqlang/jq
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 36563

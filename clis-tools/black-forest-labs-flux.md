@@ -3,7 +3,7 @@ name: black-forest-labs-flux
 type: clis-tools
 source_repo: black-forest-labs/flux
 source_url: https://github.com/black-forest-labs/flux
-license: unknown
+license: Apache-2.0
 ---
 # black-forest-labs-flux
 

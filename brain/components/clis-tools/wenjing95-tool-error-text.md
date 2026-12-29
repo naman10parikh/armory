@@ -5,7 +5,7 @@ description: >
   tool-error-text: cited by 2 practitioner notes in the Sentinel brain.
 source_repo: WenJing95/tool-error-text
 source_url: https://github.com/WenJing95/tool-error-text
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

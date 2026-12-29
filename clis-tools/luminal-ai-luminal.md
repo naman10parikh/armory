@@ -3,7 +3,7 @@ name: luminal-ai-luminal
 type: clis-tools
 source_repo: luminal-ai/luminal
 source_url: https://github.com/luminal-ai/luminal
-license: unknown
+license: Apache-2.0
 ---
 # luminal-ai-luminal
 

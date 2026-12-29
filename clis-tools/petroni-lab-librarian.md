@@ -3,7 +3,7 @@ name: petroni-lab-librarian
 type: clis-tools
 source_repo: petroni-lab/librarian
 source_url: https://github.com/petroni-lab/librarian
-license: unknown
+license: MIT
 ---
 # petroni-lab-librarian
 

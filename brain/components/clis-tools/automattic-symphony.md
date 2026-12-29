@@ -5,7 +5,7 @@ description: >
   Symphony turns project work into isolated, autonomous implementation runs, allowing teams to manage work instead of supervising coding agents.
 source_repo: Automattic/symphony
 source_url: https://github.com/Automattic/symphony
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

@@ -5,7 +5,7 @@ description: >
   Turn long GTA 6 streams into viral 9:16 reels automatically. Free, local, works in Claude and ChatGPT.
 source_repo: beyondtahir/beyondgtaclips
 source_url: https://github.com/beyondtahir/beyondgtaclips
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 185

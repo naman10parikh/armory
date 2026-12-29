@@ -5,7 +5,7 @@ description: >
   Linq TypeScript SDK
 source_repo: linq-team/linq-node
 source_url: https://github.com/linq-team/linq-node
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

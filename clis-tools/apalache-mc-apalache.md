@@ -3,7 +3,7 @@ name: apalache-mc-apalache
 type: clis-tools
 source_repo: apalache-mc/apalache
 source_url: https://github.com/apalache-mc/apalache
-license: unknown
+license: Apache-2.0
 ---
 # apalache-mc-apalache
 

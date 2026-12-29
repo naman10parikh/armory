@@ -5,7 +5,7 @@ description: >
   MedAutoBench — Medical AutoResearch Benchmark for Autonomous AI Agents
 source_repo: AutoMedBench/AutoMedBench
 source_url: https://github.com/AutoMedBench/AutoMedBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 67

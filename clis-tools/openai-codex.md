@@ -3,7 +3,7 @@ name: openai-codex
 type: clis-tools
 source_repo: openai/codex
 source_url: https://github.com/openai/codex
-license: unknown
+license: Apache-2.0
 ---
 # openai-codex
 

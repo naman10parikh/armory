@@ -5,7 +5,7 @@ description: >
   🛡️SCR-Bench evaluates security risks in LLM agent skill ecosystems: skills that appear benign in isolation can become harmful in composition. Three sub-benchmarks — 🔄SCR-CapFlow, 🪪SCR-TrustLift, 🔐SCR-AuthBlur — show composed paths expose risks invisible under isolated review.
 source_repo: saint-viperx/SCR_Bench
 source_url: https://github.com/saint-viperx/SCR_Bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17

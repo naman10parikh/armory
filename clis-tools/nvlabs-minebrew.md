@@ -3,7 +3,7 @@ name: nvlabs-minebrew
 type: clis-tools
 source_repo: NVlabs/MineBrew
 source_url: https://github.com/NVlabs/MineBrew
-license: unknown
+license: Apache-2.0
 ---
 # nvlabs-minebrew
 

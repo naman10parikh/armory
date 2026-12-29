@@ -5,7 +5,7 @@ description: >
   MCP server for social media — fetch tweets, transcribe videos, extract frames, download Instagram posts. 29 tools across Twitter/X, YouTube, Instagram, and any video URL. Local Whisper transcription.
 source_repo: woosal1337/media-mcp
 source_url: https://github.com/woosal1337/media-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

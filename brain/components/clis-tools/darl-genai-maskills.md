@@ -5,7 +5,7 @@ description: >
   [EMNLP'26 Findings] MASkills: Continual Skills Optimization for Multi-Agent LLM Systems
 source_repo: DaRL-GenAI/MASkills
 source_url: https://github.com/DaRL-GenAI/MASkills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6

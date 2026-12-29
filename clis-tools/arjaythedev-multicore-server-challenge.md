@@ -3,7 +3,7 @@ name: arjaythedev-multicore-server-challenge
 type: clis-tools
 source_repo: arjaythedev/multicore-server-challenge
 source_url: https://github.com/arjaythedev/multicore-server-challenge
-license: unknown
+license: MIT
 ---
 # arjaythedev-multicore-server-challenge
 

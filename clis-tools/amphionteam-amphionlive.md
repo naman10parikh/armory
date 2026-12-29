@@ -3,7 +3,7 @@ name: amphionteam-amphionlive
 type: clis-tools
 source_repo: AmphionTeam/AmphionLive
 source_url: https://github.com/AmphionTeam/AmphionLive
-license: unknown
+license: Apache-2.0
 ---
 # amphionteam-amphionlive
 

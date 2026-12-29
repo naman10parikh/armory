@@ -5,7 +5,7 @@ description: >
   The official CLI for the X API
 source_repo: xdevplatform/xurl
 source_url: https://github.com/xdevplatform/xurl
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1433

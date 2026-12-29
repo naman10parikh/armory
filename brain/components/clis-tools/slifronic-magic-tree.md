@@ -5,7 +5,7 @@ description: >
   An isometric 3D tree whose plot is a scannable QR code. React + three.js.
 source_repo: Slifronic/magic-tree
 source_url: https://github.com/Slifronic/magic-tree
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15

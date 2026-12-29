@@ -3,7 +3,7 @@ name: omshiv-assay-research
 type: clis-tools
 source_repo: OmShiv/assay-research
 source_url: https://github.com/OmShiv/assay-research
-license: unknown
+license: Apache-2.0
 ---
 # omshiv-assay-research
 

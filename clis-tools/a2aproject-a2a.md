@@ -3,7 +3,7 @@ name: a2aproject-a2a
 type: clis-tools
 source_repo: a2aproject/A2A
 source_url: https://github.com/a2aproject/A2A
-license: unknown
+license: Apache-2.0
 ---
 # a2aproject-a2a
 

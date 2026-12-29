@@ -5,7 +5,7 @@ description: >
   Grounded Policy Learning for Computer Use Agents
 source_repo: yanghyeonseo/GPL
 source_url: https://github.com/yanghyeonseo/GPL
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

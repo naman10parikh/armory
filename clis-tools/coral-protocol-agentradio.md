@@ -3,7 +3,7 @@ name: coral-protocol-agentradio
 type: clis-tools
 source_repo: Coral-Protocol/AgentRadio
 source_url: https://github.com/Coral-Protocol/AgentRadio
-license: unknown
+license: Apache-2.0
 ---
 # coral-protocol-agentradio
 

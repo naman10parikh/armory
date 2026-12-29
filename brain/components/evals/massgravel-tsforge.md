@@ -5,7 +5,7 @@ description: >
   A collection of activation/evaluation extension methods for Windows Vista through 11.
 source_repo: massgravel/TSforge
 source_url: https://github.com/massgravel/TSforge
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2740

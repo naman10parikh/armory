@@ -5,7 +5,7 @@ description: >
   Online-Mind2Web benchmark results — Aside browser agent (297/300, 99.0%)
 source_repo: at-inc/aside-benchmarks
 source_url: https://github.com/at-inc/aside-benchmarks
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 65

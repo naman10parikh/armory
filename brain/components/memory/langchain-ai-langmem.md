@@ -5,7 +5,7 @@ description: >
   Long-term memory for agents: tools that extract what matters from conversations, refine prompts from feedback and keep memory across sessions, with LangGraph's store built in.
 source_repo: langchain-ai/langmem
 source_url: https://github.com/langchain-ai/langmem
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1834

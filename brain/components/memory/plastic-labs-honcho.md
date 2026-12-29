@@ -5,7 +5,7 @@ description: >
   Memory library for building stateful agents
 source_repo: plastic-labs/honcho
 source_url: https://github.com/plastic-labs/honcho
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8602

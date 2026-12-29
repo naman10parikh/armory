@@ -5,7 +5,7 @@ description: >
   3D Gaussian Splat Editor
 source_repo: playcanvas/supersplat
 source_url: https://github.com/playcanvas/supersplat
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10896

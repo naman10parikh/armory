@@ -5,7 +5,7 @@ description: >
   gstack-evals: cited by 2 practitioner notes in the Sentinel brain.
 source_repo: garrytan/gstack-evals
 source_url: https://github.com/garrytan/gstack-evals
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 45

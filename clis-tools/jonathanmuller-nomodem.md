@@ -3,7 +3,7 @@ name: jonathanmuller-nomodem
 type: clis-tools
 source_repo: jonathanmuller/NoModem
 source_url: https://github.com/jonathanmuller/NoModem
-license: unknown
+license: AGPL-3.0
 ---
 # jonathanmuller-nomodem
 

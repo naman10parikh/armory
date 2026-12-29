@@ -3,7 +3,7 @@ name: hkust-nlp-toolathlon
 type: clis-tools
 source_repo: hkust-nlp/Toolathlon
 source_url: https://github.com/hkust-nlp/Toolathlon
-license: unknown
+license: MIT
 ---
 # hkust-nlp-toolathlon
 

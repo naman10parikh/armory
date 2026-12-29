@@ -5,7 +5,7 @@ description: >
   MindEye2: cited by 1 practitioner note in the Sentinel brain.
 source_repo: MedARC-AI/MindEyeV2
 source_url: https://github.com/MedARC-AI/MindEyeV2
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 236

@@ -3,7 +3,7 @@ name: liuautomationlab-loom
 type: clis-tools
 source_repo: LiUAutomationLab/LOOM
 source_url: https://github.com/LiUAutomationLab/LOOM
-license: unknown
+license: Apache-2.0
 ---
 # liuautomationlab-loom
 

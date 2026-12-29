@@ -5,7 +5,7 @@ description: >
   Unified benchmark for evaluating conversational memory and RAG across multiple datasets
 source_repo: supermemoryai/memorybench
 source_url: https://github.com/supermemoryai/memorybench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 347

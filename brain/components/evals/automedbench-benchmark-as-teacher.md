@@ -5,7 +5,7 @@ description: >
   Benchmark-as-Teacher: self-evolving post-training for medical agents
 source_repo: AutoMedBench/Benchmark-as-Teacher
 source_url: https://github.com/AutoMedBench/Benchmark-as-Teacher
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13

@@ -5,7 +5,7 @@ description: >
   Para detalhes consulte: https://unlucas-br.github.io/noisecloud/
 source_repo: unlucas-br/noisecloud
 source_url: https://github.com/unlucas-br/noisecloud
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 77

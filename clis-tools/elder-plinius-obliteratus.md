@@ -3,7 +3,7 @@ name: elder-plinius-obliteratus
 type: clis-tools
 source_repo: elder-plinius/OBLITERATUS
 source_url: https://github.com/elder-plinius/OBLITERATUS
-license: unknown
+license: AGPL-3.0
 ---
 # elder-plinius-obliteratus
 

@@ -5,7 +5,7 @@ description: >
   Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.
 source_repo: FreeCAD/FreeCAD
 source_url: https://github.com/FreeCAD/FreeCAD
-license: unknown
+license: LGPL-2.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 36948

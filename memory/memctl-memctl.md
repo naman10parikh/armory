@@ -3,7 +3,7 @@ name: memctl-memctl
 type: memory
 source_repo: memctl/memctl
 source_url: https://github.com/memctl/memctl
-license: unknown
+license: Apache-2.0
 ---
 # memctl-memctl
 

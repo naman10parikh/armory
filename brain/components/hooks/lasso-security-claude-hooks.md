@@ -5,7 +5,7 @@ description: >
   Lasso security integrations for Claude Code, including prompt-injection defenses
 source_repo: lasso-security/claude-hooks
 source_url: https://github.com/lasso-security/claude-hooks
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 273

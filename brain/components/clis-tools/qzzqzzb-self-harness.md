@@ -2,7 +2,7 @@
 name: qzzqzzb-self-harness
 type: clis-tools
 description: >
-  Self-Harness: cited by 2 practitioner notes in the Sentinel brain.
+  Self-Harness keeps the model weights and evaluator fixed while improving the surrounding harness.
 source_repo: qzzqzzb/Self-Harness
 source_url: https://github.com/qzzqzzb/Self-Harness
 license: unknown
@@ -18,7 +18,7 @@ forks: 12
 pushed_at: "2026-07-02T06:10:43Z"
 ---
 ## What it is
-Self-Harness: cited by 2 practitioner notes in the Sentinel brain.
+Self-Harness keeps the model weights and evaluator fixed while improving the surrounding harness.
 
 ## When to use it
 See the source: https://github.com/qzzqzzb/Self-Harness

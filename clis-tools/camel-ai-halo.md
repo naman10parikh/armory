@@ -3,7 +3,7 @@ name: camel-ai-halo
 type: clis-tools
 source_repo: camel-ai/halo
 source_url: https://github.com/camel-ai/halo
-license: unknown
+license: Apache-2.0
 ---
 # camel-ai-halo
 

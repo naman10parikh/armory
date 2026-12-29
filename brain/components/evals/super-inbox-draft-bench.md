@@ -5,7 +5,7 @@ description: >
   Open benchmark for evaluating AI agents that transform ambiguous requests into production-ready visual assets.
 source_repo: super-inbox/DRAFT-Bench
 source_url: https://github.com/super-inbox/DRAFT-Bench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

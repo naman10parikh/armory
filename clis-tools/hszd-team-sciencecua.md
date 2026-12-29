@@ -3,7 +3,7 @@ name: hszd-team-sciencecua
 type: clis-tools
 source_repo: HSZD-Team/ScienceCUA
 source_url: https://github.com/HSZD-Team/ScienceCUA
-license: unknown
+license: MIT
 ---
 # hszd-team-sciencecua
 

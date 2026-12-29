@@ -3,7 +3,7 @@ name: capsoftware-cap
 type: clis-tools
 source_repo: CapSoftware/Cap
 source_url: https://github.com/CapSoftware/Cap
-license: unknown
+license: custom, see the repository
 ---
 # capsoftware-cap
 

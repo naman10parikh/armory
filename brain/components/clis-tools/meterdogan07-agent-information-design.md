@@ -2,10 +2,10 @@
 name: meterdogan07-agent-information-design
 type: clis-tools
 description: >
-  agent-information-design: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the experiment code, prompts, market inputs, generators, and evaluation tools used in the paper.
 source_repo: meterdogan07/agent-information-design
 source_url: https://github.com/meterdogan07/agent-information-design
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-13T06:16:01Z"
 ---
 ## What it is
-agent-information-design: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the experiment code, prompts, market inputs, generators, and evaluation tools used in the paper.
 
 ## When to use it
 See the source: https://github.com/meterdogan07/agent-information-design

@@ -7,7 +7,7 @@ license: unknown
 ---
 # melikasepidband-flowplan
 
-FlowPlan: cited by 1 practitioner note in the Sentinel brain.
+FlowPlan is attached to an otherwise vanilla Claude Code session through the Model Context Protocol (MCP). The agent keeps its standard file-reading, search, editing, and shell tools.
 
 **Source:** https://github.com/MelikaSepidband/FlowPlan
 

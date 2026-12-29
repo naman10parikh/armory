@@ -5,7 +5,7 @@ description: >
   Hundreds of models & providers. One command to find what runs on your hardware.
 source_repo: AlexsJones/llmfit
 source_url: https://github.com/AlexsJones/llmfit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 42057

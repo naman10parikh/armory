@@ -3,7 +3,7 @@ name: bennettxai-optimalengine
 type: memory
 source_repo: Bennettxai/OptimalEngine
 source_url: https://github.com/Bennettxai/OptimalEngine
-license: unknown
+license: Apache-2.0
 ---
 # bennettxai-optimalengine
 

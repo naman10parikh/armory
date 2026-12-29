@@ -5,7 +5,7 @@ description: >
   Workflows and skills to help people and agents collaborate on open-source software with the power of Oz!
 source_repo: warpdotdev/oz-for-oss
 source_url: https://github.com/warpdotdev/oz-for-oss
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 326

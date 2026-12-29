@@ -5,7 +5,7 @@ description: >
   Resource-to-Skill construction for scientific software
 source_repo: HSZD-Team/ScienceCUA
 source_url: https://github.com/HSZD-Team/ScienceCUA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

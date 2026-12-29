@@ -5,7 +5,7 @@ description: >
   Fast, private, on-device dictation for Apple silicon Macs
 source_repo: codejunkie99/LocalFlow
 source_url: https://github.com/codejunkie99/LocalFlow
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 28

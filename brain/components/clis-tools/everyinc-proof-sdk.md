@@ -5,7 +5,7 @@ description: >
   Proof SDK: open-source collaborative editor, provenance model, and agent HTTP bridge
 source_repo: EveryInc/proof-sdk
 source_url: https://github.com/EveryInc/proof-sdk
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1134

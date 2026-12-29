@@ -3,7 +3,7 @@ name: ethanplusai-jarvis
 type: clis-tools
 source_repo: ethanplusai/jarvis
 source_url: https://github.com/ethanplusai/jarvis
-license: unknown
+license: custom, see the repository
 ---
 # ethanplusai-jarvis
 

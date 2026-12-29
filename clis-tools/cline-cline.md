@@ -3,7 +3,7 @@ name: cline-cline
 type: clis-tools
 source_repo: cline/cline
 source_url: https://github.com/cline/cline
-license: unknown
+license: Apache-2.0
 ---
 # cline-cline
 

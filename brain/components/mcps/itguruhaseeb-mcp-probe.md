@@ -5,7 +5,7 @@ description: >
   Lint and health-check any Model Context Protocol (MCP) server over stdio — handshake, tools/list, JSON Schema validation, latency, safe round-trips.
 source_repo: itguruhaseeb/mcp-probe
 source_url: https://github.com/itguruhaseeb/mcp-probe
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

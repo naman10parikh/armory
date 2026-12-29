@@ -3,7 +3,7 @@ name: elizaos-eliza
 type: clis-tools
 source_repo: elizaOS/eliza
 source_url: https://github.com/elizaOS/eliza
-license: unknown
+license: MIT
 ---
 # elizaos-eliza
 

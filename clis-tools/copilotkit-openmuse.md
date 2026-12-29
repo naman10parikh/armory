@@ -3,7 +3,7 @@ name: copilotkit-openmuse
 type: clis-tools
 source_repo: CopilotKit/openmuse
 source_url: https://github.com/CopilotKit/openmuse
-license: unknown
+license: MIT
 ---
 # copilotkit-openmuse
 

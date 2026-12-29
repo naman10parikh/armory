@@ -3,7 +3,7 @@ name: livekit-livekit
 type: clis-tools
 source_repo: livekit/livekit
 source_url: https://github.com/livekit/livekit
-license: unknown
+license: Apache-2.0
 ---
 # livekit-livekit
 

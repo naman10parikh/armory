@@ -5,7 +5,7 @@ description: >
   KAPPA: Kit of Agents for Proof-checking Papers with a proof Assistant. Checks the proofs in LaTeX papers with Lean 4 and Claude Code agents.
 source_repo: ziwaa-se/kappa
 source_url: https://github.com/ziwaa-se/kappa
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14

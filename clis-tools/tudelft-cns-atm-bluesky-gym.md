@@ -3,7 +3,7 @@ name: tudelft-cns-atm-bluesky-gym
 type: clis-tools
 source_repo: TUDelft-CNS-ATM/bluesky-gym
 source_url: https://github.com/TUDelft-CNS-ATM/bluesky-gym
-license: unknown
+license: MIT
 ---
 # tudelft-cns-atm-bluesky-gym
 

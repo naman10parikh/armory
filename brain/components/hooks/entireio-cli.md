@@ -5,7 +5,7 @@ description: >
   📜 Entire CLI hooks into your Git workflow to capture AI agent sessions as you work. Sessions are indexed alongside commits, creating a searchable record of how code was written in your repo.
 source_repo: entireio/cli
 source_url: https://github.com/entireio/cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5435

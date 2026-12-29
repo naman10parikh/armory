@@ -3,7 +3,7 @@ name: ferreirafabio-autoresearch-automl
 type: evals
 source_repo: ferreirafabio/autoresearch-automl
 source_url: https://github.com/ferreirafabio/autoresearch-automl
-license: unknown
+license: MIT
 ---
 # ferreirafabio-autoresearch-automl
 

@@ -3,7 +3,7 @@ name: transformerlab-transformerlab-app
 type: clis-tools
 source_repo: transformerlab/transformerlab-app
 source_url: https://github.com/transformerlab/transformerlab-app
-license: unknown
+license: AGPL-3.0
 ---
 # transformerlab-transformerlab-app
 

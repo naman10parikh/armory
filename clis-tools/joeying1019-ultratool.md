@@ -3,7 +3,7 @@ name: joeying1019-ultratool
 type: clis-tools
 source_repo: JoeYing1019/UltraTool
 source_url: https://github.com/JoeYing1019/UltraTool
-license: unknown
+license: Apache-2.0
 ---
 # joeying1019-ultratool
 

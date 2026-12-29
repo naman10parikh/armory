@@ -5,7 +5,7 @@ description: >
   Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search, self-rewriting notes, key-less research, scheduled agents.
 source_repo: eugeniughelbur/obsidian-second-brain
 source_url: https://github.com/eugeniughelbur/obsidian-second-brain
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5815

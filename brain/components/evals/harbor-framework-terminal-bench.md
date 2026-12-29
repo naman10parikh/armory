@@ -5,7 +5,7 @@ description: >
   Measuring and evolving with the frontier of agent work
 source_repo: harbor-framework/terminal-bench
 source_url: https://github.com/harbor-framework/terminal-bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1356

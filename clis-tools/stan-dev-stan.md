@@ -3,7 +3,7 @@ name: stan-dev-stan
 type: clis-tools
 source_repo: stan-dev/stan
 source_url: https://github.com/stan-dev/stan
-license: unknown
+license: BSD-3-Clause
 ---
 # stan-dev-stan
 

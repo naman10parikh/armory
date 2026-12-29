@@ -3,7 +3,7 @@ name: resharma-ajar
 type: clis-tools
 source_repo: reSHARMA/Ajar
 source_url: https://github.com/reSHARMA/Ajar
-license: unknown
+license: MIT
 ---
 # resharma-ajar
 

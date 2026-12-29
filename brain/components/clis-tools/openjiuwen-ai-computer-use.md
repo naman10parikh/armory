@@ -5,7 +5,7 @@ description: >
   openJiuwen's cross-platform desktop assistant, Give your agent hands for real desktop work.
 source_repo: openJiuwen-ai/computer-use
 source_url: https://github.com/openJiuwen-ai/computer-use
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 168

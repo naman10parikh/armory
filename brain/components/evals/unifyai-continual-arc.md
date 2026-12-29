@@ -5,7 +5,7 @@ description: >
   A continual learning benchmark built on the three ARC-AGI editions
 source_repo: unifyai/continual-arc
 source_url: https://github.com/unifyai/continual-arc
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43

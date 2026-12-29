@@ -3,7 +3,7 @@ name: upload-post-upload-post-larry-marketing-skill
 type: clis-tools
 source_repo: Upload-Post/upload-post-larry-marketing-skill
 source_url: https://github.com/Upload-Post/upload-post-larry-marketing-skill
-license: unknown
+license: MIT
 ---
 # upload-post-upload-post-larry-marketing-skill
 

@@ -3,7 +3,7 @@ name: vercel-labs-ui
 type: clis-tools
 source_repo: vercel-labs/ui
 source_url: https://github.com/vercel-labs/ui
-license: unknown
+license: Apache-2.0
 ---
 # vercel-labs-ui
 

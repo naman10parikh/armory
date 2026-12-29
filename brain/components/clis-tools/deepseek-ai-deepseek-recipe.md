@@ -2,10 +2,10 @@
 name: deepseek-ai-deepseek-recipe
 type: clis-tools
 description: >
-  deepseek-recipe: cited by 1 practitioner note in the Sentinel brain.
+  deepseek-recipe is a collection of Rust libraries and Python bindings that uniformly convert API requests in different formats into the Conversation format, render conversations into prompts for DeepSeek models, encode...
 source_repo: deepseek-ai/deepseek-recipe
 source_url: https://github.com/deepseek-ai/deepseek-recipe
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3067
@@ -18,7 +18,7 @@ forks: 509
 pushed_at: "2026-10-19T17:51:18Z"
 ---
 ## What it is
-deepseek-recipe: cited by 1 practitioner note in the Sentinel brain.
+deepseek-recipe is a collection of Rust libraries and Python bindings that uniformly convert API requests in different formats into the Conversation format, render conversations into prompts for DeepSeek models, encode...
 
 ## When to use it
 See the source: https://github.com/deepseek-ai/deepseek-recipe

@@ -5,7 +5,7 @@ description: >
   Install files for Pilot, the hosted MCP server: MCP Registry, Claude, Cursor, Grok Build, Gemini CLI, Kiro, Cline
 source_repo: pilot-protocol/pilot-connectors
 source_url: https://github.com/pilot-protocol/pilot-connectors
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

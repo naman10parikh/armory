@@ -3,11 +3,11 @@ name: jyh-salt
 type: clis-tools
 source_repo: jyh/salt
 source_url: https://github.com/jyh/salt
-license: unknown
+license: Apache-2.0
 ---
 # jyh-salt
 
-salt: cited by 1 practitioner note in the Sentinel brain.
+A formal mathematics project in Lean 4 / mathlib. Objective: a machine-checked proof of the Twin Prime Conjecture.
 
 **Source:** https://github.com/jyh/salt
 

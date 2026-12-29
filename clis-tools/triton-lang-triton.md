@@ -3,7 +3,7 @@ name: triton-lang-triton
 type: clis-tools
 source_repo: triton-lang/triton
 source_url: https://github.com/triton-lang/triton
-license: unknown
+license: MIT
 ---
 # triton-lang-triton
 

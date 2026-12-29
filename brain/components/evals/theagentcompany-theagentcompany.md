@@ -5,7 +5,7 @@ description: >
   An agent benchmark with tasks in a simulated software company.
 source_repo: TheAgentCompany/TheAgentCompany
 source_url: https://github.com/TheAgentCompany/TheAgentCompany
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 845

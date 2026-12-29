@@ -5,7 +5,7 @@ description: >
   Official Code of Bilevel Coordinated Reflection: A Game-Theoretic Approach to Multi-Agent LLM Systems
 source_repo: YihangChen9/Bilevel-Coordinated-Reflection
 source_url: https://github.com/YihangChen9/Bilevel-Coordinated-Reflection
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13

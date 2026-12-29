@@ -5,7 +5,7 @@ description: >
   A skill file for removing AI tells from prose
 source_repo: hardikpandya/stop-slop
 source_url: https://github.com/hardikpandya/stop-slop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19864

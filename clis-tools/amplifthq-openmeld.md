@@ -3,7 +3,7 @@ name: amplifthq-openmeld
 type: clis-tools
 source_repo: amplifthq/openmeld
 source_url: https://github.com/amplifthq/openmeld
-license: unknown
+license: MIT
 ---
 # amplifthq-openmeld
 

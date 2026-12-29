@@ -5,7 +5,7 @@ description: >
   PMPA: cited by 1 practitioner note in the Sentinel brain.
 source_repo: hsh754/PMPA
 source_url: https://github.com/hsh754/PMPA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

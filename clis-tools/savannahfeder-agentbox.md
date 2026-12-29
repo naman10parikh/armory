@@ -3,7 +3,7 @@ name: savannahfeder-agentbox
 type: clis-tools
 source_repo: SavannahFeder/agentbox
 source_url: https://github.com/SavannahFeder/agentbox
-license: unknown
+license: GPL-3.0
 ---
 # savannahfeder-agentbox
 

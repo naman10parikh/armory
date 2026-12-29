@@ -5,7 +5,7 @@ description: >
   Wifite but USB-only & cross-platform.
 source_repo: derv82/wifit3
 source_url: https://github.com/derv82/wifit3
-license: unknown
+license: GPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4372

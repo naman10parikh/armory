@@ -5,7 +5,7 @@ description: >
   Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors
 source_repo: akitaonrails/ai-memory
 source_url: https://github.com/akitaonrails/ai-memory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17314

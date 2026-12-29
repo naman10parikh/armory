@@ -3,7 +3,7 @@ name: purduedb-limo-bench
 type: evals
 source_repo: purduedb/limo-bench
 source_url: https://github.com/purduedb/limo-bench
-license: unknown
+license: Apache-2.0
 ---
 # purduedb-limo-bench
 

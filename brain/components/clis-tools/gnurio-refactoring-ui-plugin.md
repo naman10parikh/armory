@@ -5,7 +5,7 @@ description: >
   10 applied skills for Claude Code and Cursor that turn the principles of Refactoring UI into structured AI-assisted design reviews | not affiliated, big fan, get their book here:
 source_repo: gnurio/refactoring-ui-plugin
 source_url: https://github.com/gnurio/refactoring-ui-plugin
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 467

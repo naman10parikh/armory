@@ -3,7 +3,7 @@ name: openai-mle-bench
 type: evals
 source_repo: openai/mle-bench
 source_url: https://github.com/openai/mle-bench
-license: unknown
+license: custom, see the repository
 ---
 # openai-mle-bench
 

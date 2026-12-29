@@ -3,7 +3,7 @@ name: twentyhq-twenty
 type: clis-tools
 source_repo: twentyhq/twenty
 source_url: https://github.com/twentyhq/twenty
-license: unknown
+license: custom, see the repository
 ---
 # twentyhq-twenty
 

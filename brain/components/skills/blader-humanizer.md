@@ -5,7 +5,7 @@ description: >
   Agent skill that removes signs of AI-generated writing from text
 source_repo: blader/humanizer
 source_url: https://github.com/blader/humanizer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 84105

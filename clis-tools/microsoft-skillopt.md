@@ -3,7 +3,7 @@ name: microsoft-skillopt
 type: clis-tools
 source_repo: microsoft/SkillOpt
 source_url: https://github.com/microsoft/SkillOpt
-license: unknown
+license: MIT
 ---
 # microsoft-skillopt
 

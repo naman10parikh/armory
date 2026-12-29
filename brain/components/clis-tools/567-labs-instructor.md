@@ -5,7 +5,7 @@ description: >
   structured outputs for llms
 source_repo: 567-labs/instructor
 source_url: https://github.com/567-labs/instructor
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14230

@@ -3,7 +3,7 @@ name: kalil0321-reverse-api-engineer
 type: clis-tools
 source_repo: kalil0321/reverse-api-engineer
 source_url: https://github.com/kalil0321/reverse-api-engineer
-license: unknown
+license: MIT
 ---
 # kalil0321-reverse-api-engineer
 

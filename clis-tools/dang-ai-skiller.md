@@ -3,7 +3,7 @@ name: dang-ai-skiller
 type: clis-tools
 source_repo: DANG-ai/SKILLER
 source_url: https://github.com/DANG-ai/SKILLER
-license: unknown
+license: custom, see the repository
 ---
 # dang-ai-skiller
 

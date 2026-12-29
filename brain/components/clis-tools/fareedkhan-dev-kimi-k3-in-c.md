@@ -5,7 +5,7 @@ description: >
   A 2.78-trillion-parameter Kimi K3 running inference on a single CPU in 8.24 GB of RAM. Portable C99: no BLAS, no framework, no GPU.
 source_repo: FareedKhan-dev/kimi-k3-in-c
 source_url: https://github.com/FareedKhan-dev/kimi-k3-in-c
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13611

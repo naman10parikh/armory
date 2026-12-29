@@ -5,7 +5,7 @@ description: >
   Meta-research lab for domain chip R&D, methodology improvement, and recursive self-improvement
 source_repo: vibeforge1111/spark-domain-chip-labs
 source_url: https://github.com/vibeforge1111/spark-domain-chip-labs
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21

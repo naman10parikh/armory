@@ -3,7 +3,7 @@ name: roadtoagi-muse
 type: clis-tools
 source_repo: RoadtoAGI/MUSE
 source_url: https://github.com/RoadtoAGI/MUSE
-license: unknown
+license: custom, see the repository
 ---
 # roadtoagi-muse
 

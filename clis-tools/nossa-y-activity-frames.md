@@ -3,7 +3,7 @@ name: nossa-y-activity-frames
 type: clis-tools
 source_repo: nossa-y/activity-frames
 source_url: https://github.com/nossa-y/activity-frames
-license: unknown
+license: MIT
 ---
 # nossa-y-activity-frames
 

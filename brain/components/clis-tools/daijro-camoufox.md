@@ -5,7 +5,7 @@ description: >
   🦊 Anti-detect browser
 source_repo: daijro/camoufox
 source_url: https://github.com/daijro/camoufox
-license: unknown
+license: MPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15119

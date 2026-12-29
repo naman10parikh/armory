@@ -3,7 +3,7 @@ name: modal-labs-modal-client
 type: infrastructure
 source_repo: modal-labs/modal-client
 source_url: https://github.com/modal-labs/modal-client
-license: unknown
+license: Apache-2.0
 ---
 # modal-labs-modal-client
 

@@ -3,7 +3,7 @@ name: ad3002-gram
 type: clis-tools
 source_repo: ad3002/gram
 source_url: https://github.com/ad3002/gram
-license: unknown
+license: MIT
 ---
 # ad3002-gram
 

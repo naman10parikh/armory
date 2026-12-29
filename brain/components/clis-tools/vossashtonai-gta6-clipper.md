@@ -5,7 +5,7 @@ description: >
   Free Claude Code skills that clip GTA 6 streams into ready-to-post vertical clips (finished + live). Mac only.
 source_repo: vossashtonai/gta6-clipper
 source_url: https://github.com/vossashtonai/gta6-clipper
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 110

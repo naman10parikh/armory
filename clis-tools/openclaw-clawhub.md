@@ -3,7 +3,7 @@ name: openclaw-clawhub
 type: clis-tools
 source_repo: openclaw/clawhub
 source_url: https://github.com/openclaw/clawhub
-license: unknown
+license: MIT
 ---
 # openclaw-clawhub
 

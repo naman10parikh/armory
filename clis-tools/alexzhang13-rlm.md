@@ -3,7 +3,7 @@ name: alexzhang13-rlm
 type: clis-tools
 source_repo: alexzhang13/rlm
 source_url: https://github.com/alexzhang13/rlm
-license: unknown
+license: MIT
 ---
 # alexzhang13-rlm
 

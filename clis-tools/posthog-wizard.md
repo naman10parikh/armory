@@ -3,7 +3,7 @@ name: posthog-wizard
 type: clis-tools
 source_repo: PostHog/wizard
 source_url: https://github.com/PostHog/wizard
-license: unknown
+license: MIT
 ---
 # posthog-wizard
 

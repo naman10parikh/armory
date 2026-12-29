@@ -5,7 +5,7 @@ description: >
   Browse media content with your own rules on Android TV
 source_repo: yuliskov/SmartTube
 source_url: https://github.com/yuliskov/SmartTube
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 37645

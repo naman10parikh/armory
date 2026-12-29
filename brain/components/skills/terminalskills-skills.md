@@ -5,7 +5,7 @@ description: >
   Open-source library of AI agent skills — SKILL.md files for Claude Code, Codex, Gemini CLI, Cursor
 source_repo: TerminalSkills/skills
 source_url: https://github.com/TerminalSkills/skills
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 247

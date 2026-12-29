@@ -3,7 +3,7 @@ name: li-jinsong-comate
 type: memory
 source_repo: Li-Jinsong/CoMATE
 source_url: https://github.com/Li-Jinsong/CoMATE
-license: unknown
+license: MIT
 ---
 # li-jinsong-comate
 

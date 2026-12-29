@@ -3,7 +3,7 @@ name: xingangpan-draggan
 type: clis-tools
 source_repo: XingangPan/DragGAN
 source_url: https://github.com/XingangPan/DragGAN
-license: unknown
+license: custom, see the repository
 ---
 # xingangpan-draggan
 

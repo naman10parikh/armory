@@ -5,7 +5,7 @@ description: >
   Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.
 source_repo: reason-machines/reason-network
 source_url: https://github.com/reason-machines/reason-network
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1934

@@ -3,7 +3,7 @@ name: droidrun-mobile-harness
 type: clis-tools
 source_repo: droidrun/mobile-harness
 source_url: https://github.com/droidrun/mobile-harness
-license: unknown
+license: MIT
 ---
 # droidrun-mobile-harness
 

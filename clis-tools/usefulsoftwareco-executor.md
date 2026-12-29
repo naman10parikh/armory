@@ -3,7 +3,7 @@ name: usefulsoftwareco-executor
 type: clis-tools
 source_repo: UsefulSoftwareCo/executor
 source_url: https://github.com/UsefulSoftwareCo/executor
-license: unknown
+license: MIT
 ---
 # usefulsoftwareco-executor
 

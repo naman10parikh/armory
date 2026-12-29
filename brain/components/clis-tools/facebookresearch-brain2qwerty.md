@@ -5,7 +5,7 @@ description: >
   Non-invasive decoding of typed sentences from MEG and EEG brain recordings using a convolutional encoder, transformer, and character-level language model.
 source_repo: facebookresearch/brain2qwerty
 source_url: https://github.com/facebookresearch/brain2qwerty
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1312

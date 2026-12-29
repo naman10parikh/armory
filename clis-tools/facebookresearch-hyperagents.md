@@ -3,7 +3,7 @@ name: facebookresearch-hyperagents
 type: clis-tools
 source_repo: facebookresearch/Hyperagents
 source_url: https://github.com/facebookresearch/Hyperagents
-license: unknown
+license: custom, see the repository
 ---
 # facebookresearch-hyperagents
 

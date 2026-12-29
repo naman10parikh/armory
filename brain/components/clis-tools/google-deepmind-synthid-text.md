@@ -2,10 +2,10 @@
 name: google-deepmind-synthid-text
 type: clis-tools
 description: >
-  SynthID Text: cited by 1 practitioner note in the Sentinel brain.
+  This repository provides a reference implementation of the SynthID Text watermarking and detection capabilities for the [research paper][nature-paper] published in Nature. It is not intended for production use.
 source_repo: google-deepmind/synthid-text
 source_url: https://github.com/google-deepmind/synthid-text
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1286
@@ -18,7 +18,7 @@ forks: 118
 pushed_at: "2026-12-12T02:36:39Z"
 ---
 ## What it is
-SynthID Text: cited by 1 practitioner note in the Sentinel brain.
+This repository provides a reference implementation of the SynthID Text watermarking and detection capabilities for the [research paper][nature-paper] published in Nature. It is not intended for production use.
 
 ## When to use it
 See the source: https://github.com/google-deepmind/synthid-text

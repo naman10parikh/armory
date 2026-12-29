@@ -5,7 +5,7 @@ description: >
   Main library of the COMPAS framework and CAD integrations for Rhino/GH and Blender.
 source_repo: compas-dev/compas
 source_url: https://github.com/compas-dev/compas
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 395

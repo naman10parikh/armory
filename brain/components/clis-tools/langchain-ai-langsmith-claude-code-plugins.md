@@ -5,7 +5,7 @@ description: >
   LangSmith plugins for Claude Code
 source_repo: langchain-ai/langsmith-claude-code-plugins
 source_url: https://github.com/langchain-ai/langsmith-claude-code-plugins
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 74

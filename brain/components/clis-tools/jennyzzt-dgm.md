@@ -5,7 +5,7 @@ description: >
   Darwin Gödel Machine: Open-Ended Evolution of Self-Improving Agents
 source_repo: jennyzzt/dgm
 source_url: https://github.com/jennyzzt/dgm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2648

@@ -5,7 +5,7 @@ description: >
   Hardening TLA+ model checkers through differential, fuzz, and regression testing
 source_repo: tlaplus/fuzztla
 source_url: https://github.com/tlaplus/fuzztla
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22

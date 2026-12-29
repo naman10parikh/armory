@@ -5,7 +5,7 @@ description: >
   Harness of Harness: Multi-Day Autonomous Software Development with Continual Improvement
 source_repo: Flesymeb/HarnessOfHarness
 source_url: https://github.com/Flesymeb/HarnessOfHarness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 208

@@ -5,7 +5,7 @@ description: >
   A runtime, client-side security gateway for the Model Context Protocol (MCP). Blocks indirect prompt injection, tool poisoning, rug-pulls, and tool shadowing via output tainting, provenance tracking, and a configurable policy engine, no server trust required.
 source_repo: khs28/taintmcp
 source_url: https://github.com/khs28/taintmcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

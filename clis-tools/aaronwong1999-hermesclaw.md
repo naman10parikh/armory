@@ -3,7 +3,7 @@ name: aaronwong1999-hermesclaw
 type: clis-tools
 source_repo: AaronWong1999/hermesclaw
 source_url: https://github.com/AaronWong1999/hermesclaw
-license: unknown
+license: MIT
 ---
 # aaronwong1999-hermesclaw
 

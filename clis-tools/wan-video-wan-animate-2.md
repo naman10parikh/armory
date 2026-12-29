@@ -3,11 +3,11 @@ name: wan-video-wan-animate-2
 type: clis-tools
 source_repo: Wan-Video/Wan-Animate-2
 source_url: https://github.com/Wan-Video/Wan-Animate-2
-license: unknown
+license: Apache-2.0
 ---
 # wan-video-wan-animate-2
 
-Wan-Animate-2: cited by 1 practitioner note in the Sentinel brain.
+We present Wan-Animate-2, a novel end-to-end character animation framework that directly consumes driving videos in a redesigned Diffusion Transformer, which achieves high-fidelity motion generation and strong identity...
 
 **Source:** https://github.com/Wan-Video/Wan-Animate-2
 

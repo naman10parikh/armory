@@ -3,7 +3,7 @@ name: sujq0722-nightwatch
 type: clis-tools
 source_repo: SuJQ0722/NightWatch
 source_url: https://github.com/SuJQ0722/NightWatch
-license: unknown
+license: Apache-2.0
 ---
 # sujq0722-nightwatch
 

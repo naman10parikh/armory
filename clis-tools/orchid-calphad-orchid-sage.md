@@ -3,7 +3,7 @@ name: orchid-calphad-orchid-sage
 type: clis-tools
 source_repo: orchid-calphad/orchid-sage
 source_url: https://github.com/orchid-calphad/orchid-sage
-license: unknown
+license: MIT
 ---
 # orchid-calphad-orchid-sage
 

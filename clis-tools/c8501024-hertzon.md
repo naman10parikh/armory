@@ -3,7 +3,7 @@ name: c8501024-hertzon
 type: clis-tools
 source_repo: c8501024/Hertzon
 source_url: https://github.com/c8501024/Hertzon
-license: unknown
+license: custom, see the repository
 ---
 # c8501024-hertzon
 

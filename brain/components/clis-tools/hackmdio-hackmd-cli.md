@@ -5,7 +5,7 @@ description: >
   The HackMD Command Line Tool
 source_repo: hackmdio/hackmd-cli
 source_url: https://github.com/hackmdio/hackmd-cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 180

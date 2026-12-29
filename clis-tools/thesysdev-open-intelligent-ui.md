@@ -3,7 +3,7 @@ name: thesysdev-open-intelligent-ui
 type: clis-tools
 source_repo: thesysdev/open-intelligent-ui
 source_url: https://github.com/thesysdev/open-intelligent-ui
-license: unknown
+license: MIT
 ---
 # thesysdev-open-intelligent-ui
 

@@ -5,7 +5,7 @@ description: >
   Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption
 source_repo: lsdefine/GenericAgent
 source_url: https://github.com/lsdefine/GenericAgent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14614

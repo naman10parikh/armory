@@ -5,7 +5,7 @@ description: >
   Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring.
 source_repo: microsoft/promptflow
 source_url: https://github.com/microsoft/promptflow
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11300

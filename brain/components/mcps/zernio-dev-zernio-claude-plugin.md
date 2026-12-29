@@ -5,7 +5,7 @@ description: >
   Official Zernio plugin for Claude Code: posting, inbox, ads, analytics, SMS/WhatsApp/calls and conversions via hosted MCP
 source_repo: zernio-dev/zernio-claude-plugin
 source_url: https://github.com/zernio-dev/zernio-claude-plugin
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

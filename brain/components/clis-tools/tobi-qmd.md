@@ -5,7 +5,7 @@ description: >
   mini cli search engine for your docs, knowledge bases, meeting notes, whatever. Tracking current sota approaches while being all local
 source_repo: tobi/qmd
 source_url: https://github.com/tobi/qmd
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32334

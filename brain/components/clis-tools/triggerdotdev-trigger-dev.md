@@ -5,7 +5,7 @@ description: >
   Trigger.dev – build and deploy durable AI agents and workflows
 source_repo: triggerdotdev/trigger.dev
 source_url: https://github.com/triggerdotdev/trigger.dev
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17028

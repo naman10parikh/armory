@@ -3,7 +3,7 @@ name: inigozubeldia-skepthical-benchmark
 type: evals
 source_repo: inigozubeldia/skepthical-benchmark
 source_url: https://github.com/inigozubeldia/skepthical-benchmark
-license: unknown
+license: custom, see the repository
 ---
 # inigozubeldia-skepthical-benchmark
 

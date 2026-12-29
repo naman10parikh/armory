@@ -3,7 +3,7 @@ name: dietrichgebert-ponytail
 type: clis-tools
 source_repo: DietrichGebert/ponytail
 source_url: https://github.com/DietrichGebert/ponytail
-license: unknown
+license: MIT
 ---
 # dietrichgebert-ponytail
 

@@ -2,10 +2,10 @@
 name: naturalpay-agent-plugins
 type: clis-tools
 description: >
-  Natural: cited by 1 practitioner note in the Sentinel brain.
+  Official Natural plugin marketplace for AI coding agents.
 source_repo: naturalpay/agent-plugins
 source_url: https://github.com/naturalpay/agent-plugins
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-12-11T19:45:46Z"
 ---
 ## What it is
-Natural: cited by 1 practitioner note in the Sentinel brain.
+Official Natural plugin marketplace for AI coding agents.
 
 ## When to use it
 See the source: https://github.com/naturalpay/agent-plugins

@@ -5,7 +5,7 @@ description: >
   Paradev is an open-source Codex App and Conductor alternative. Orchestrate an army coding agents in parallel with your own subscriptions.
 source_repo: ParadevAI/Paradev
 source_url: https://github.com/ParadevAI/Paradev
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17758

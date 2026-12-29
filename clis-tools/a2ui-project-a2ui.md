@@ -3,7 +3,7 @@ name: a2ui-project-a2ui
 type: clis-tools
 source_repo: a2ui-project/a2ui
 source_url: https://github.com/a2ui-project/a2ui
-license: unknown
+license: Apache-2.0
 ---
 # a2ui-project-a2ui
 

@@ -3,7 +3,7 @@ name: esphome-esphome
 type: clis-tools
 source_repo: esphome/esphome
 source_url: https://github.com/esphome/esphome
-license: unknown
+license: custom, see the repository
 ---
 # esphome-esphome
 

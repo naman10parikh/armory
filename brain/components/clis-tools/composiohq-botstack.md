@@ -5,7 +5,7 @@ description: >
   Deploy your own always-on AI bots to Vercel with one command.
 source_repo: composiohq/botstack
 source_url: https://github.com/composiohq/botstack
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 330

@@ -3,7 +3,7 @@ name: palmier-io-palmier-pro
 type: clis-tools
 source_repo: palmier-io/palmier-pro
 source_url: https://github.com/palmier-io/palmier-pro
-license: unknown
+license: GPL-3.0
 ---
 # palmier-io-palmier-pro
 

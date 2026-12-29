@@ -5,7 +5,7 @@ description: >
   AI-powered sales team for Claude Code. Research prospects, qualify leads (BANT + MEDDIC), find decision makers, generate outreach sequences, prepare for meetings, write proposals, and produce PDF pipeline reports — 14 skills, 5 parallel agents.
 source_repo: zubair-trabzada/ai-sales-team-claude
 source_url: https://github.com/zubair-trabzada/ai-sales-team-claude
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1675

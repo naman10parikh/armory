@@ -5,7 +5,7 @@ description: >
   SkillsBench evaluates how well skills work and how effective agents are at using them.
 source_repo: benchflow-ai/skillsbench
 source_url: https://github.com/benchflow-ai/skillsbench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1988

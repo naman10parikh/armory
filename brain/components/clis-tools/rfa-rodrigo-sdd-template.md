@@ -5,7 +5,7 @@ description: >
   SDD Template: cited by 1 practitioner note in the Sentinel brain.
 source_repo: rfa-rodrigo/SDD---Template
 source_url: https://github.com/rfa-rodrigo/SDD---Template
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

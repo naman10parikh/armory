@@ -3,7 +3,7 @@ name: block-builderbot
 type: clis-tools
 source_repo: block/builderbot
 source_url: https://github.com/block/builderbot
-license: unknown
+license: Apache-2.0
 ---
 # block-builderbot
 

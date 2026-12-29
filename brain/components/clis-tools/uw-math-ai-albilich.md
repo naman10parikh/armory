@@ -5,7 +5,7 @@ description: >
   A proof-state workflow that runs LLM agents on research-level theorems with adversarial roles and strict verification.
 source_repo: uw-math-ai/albilich
 source_url: https://github.com/uw-math-ai/albilich
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17

@@ -5,7 +5,7 @@ description: >
   ISG lets you use YouTube as cloud storage for ANY files, not just video
 source_repo: KristianAskS/Infinite-Storage-Glitch
 source_url: https://github.com/KristianAskS/Infinite-Storage-Glitch
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 52

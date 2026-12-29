@@ -5,7 +5,7 @@ description: >
   Self-hosted, mobile-first ADE (Agentic Development Environment) for Codex, Claude, and Antigravity — run agents on your machine and work from iPhone, Android, iPad, and Mac
 source_repo: K9i-0/sozoro
 source_url: https://github.com/K9i-0/sozoro
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1144

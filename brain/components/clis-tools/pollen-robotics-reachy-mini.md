@@ -5,7 +5,7 @@ description: >
   Reachy Mini's SDK
 source_repo: pollen-robotics/reachy_mini
 source_url: https://github.com/pollen-robotics/reachy_mini
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1739

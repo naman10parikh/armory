@@ -5,7 +5,7 @@ description: >
   A game theoretic approach to explain the output of any machine learning model.
 source_repo: shap/shap
 source_url: https://github.com/shap/shap
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25950

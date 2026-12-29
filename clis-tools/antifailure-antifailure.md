@@ -3,7 +3,7 @@ name: antifailure-antifailure
 type: clis-tools
 source_repo: antifailure/antifailure
 source_url: https://github.com/antifailure/antifailure
-license: unknown
+license: MIT
 ---
 # antifailure-antifailure
 

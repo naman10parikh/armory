@@ -5,7 +5,7 @@ description: >
   GitHub Agentic Workflows
 source_repo: github/gh-aw
 source_url: https://github.com/github/gh-aw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5898

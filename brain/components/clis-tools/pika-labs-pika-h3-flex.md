@@ -5,7 +5,7 @@ description: >
   Pika H3 Flex: video and audio generation inference
 source_repo: Pika-Labs/Pika-H3-Flex
 source_url: https://github.com/Pika-Labs/Pika-H3-Flex
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1253

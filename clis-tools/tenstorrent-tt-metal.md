@@ -3,7 +3,7 @@ name: tenstorrent-tt-metal
 type: clis-tools
 source_repo: tenstorrent/tt-metal
 source_url: https://github.com/tenstorrent/tt-metal
-license: unknown
+license: Apache-2.0
 ---
 # tenstorrent-tt-metal
 

@@ -3,7 +3,7 @@ name: openclaw-wacli
 type: clis-tools
 source_repo: openclaw/wacli
 source_url: https://github.com/openclaw/wacli
-license: unknown
+license: MIT
 ---
 # openclaw-wacli
 

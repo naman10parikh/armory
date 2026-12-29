@@ -3,7 +3,7 @@ name: run-llama-extractbench
 type: evals
 source_repo: run-llama/ExtractBench
 source_url: https://github.com/run-llama/ExtractBench
-license: unknown
+license: Apache-2.0
 ---
 # run-llama-extractbench
 

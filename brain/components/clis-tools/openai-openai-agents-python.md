@@ -5,7 +5,7 @@ description: >
   A lightweight, powerful framework for multi-agent workflows
 source_repo: openai/openai-agents-python
 source_url: https://github.com/openai/openai-agents-python
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31552

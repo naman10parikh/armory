@@ -5,7 +5,7 @@ description: >
   A free, open source, and extensible speech-to-text application that works completely offline.
 source_repo: cjpais/Handy
 source_url: https://github.com/cjpais/Handy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 44100

@@ -3,7 +3,7 @@ name: infisical-agent-vault
 type: identity
 source_repo: Infisical/agent-vault
 source_url: https://github.com/Infisical/agent-vault
-license: unknown
+license: custom, see the repository
 ---
 # infisical-agent-vault
 

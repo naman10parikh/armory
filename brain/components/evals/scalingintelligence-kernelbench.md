@@ -5,7 +5,7 @@ description: >
   KernelBench: Can LLMs Write GPU Kernels? - Benchmark + Toolkit with Torch -> CUDA (+ more DSLs)
 source_repo: ScalingIntelligence/KernelBench
 source_url: https://github.com/ScalingIntelligence/KernelBench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1374

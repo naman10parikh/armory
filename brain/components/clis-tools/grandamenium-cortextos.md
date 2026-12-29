@@ -5,7 +5,7 @@ description: >
   cortextOS (first version): cited by 2 practitioner notes in the Sentinel brain.
 source_repo: grandamenium/cortextos
 source_url: https://github.com/grandamenium/cortextos
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 113

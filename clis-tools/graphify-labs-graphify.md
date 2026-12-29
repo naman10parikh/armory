@@ -3,7 +3,7 @@ name: graphify-labs-graphify
 type: clis-tools
 source_repo: Graphify-Labs/graphify
 source_url: https://github.com/Graphify-Labs/graphify
-license: unknown
+license: Apache-2.0
 ---
 # graphify-labs-graphify
 

@@ -3,7 +3,7 @@ name: patterai-patter
 type: clis-tools
 source_repo: PatterAI/Patter
 source_url: https://github.com/PatterAI/Patter
-license: unknown
+license: MIT
 ---
 # patterai-patter
 

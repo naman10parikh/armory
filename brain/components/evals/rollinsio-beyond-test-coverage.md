@@ -5,7 +5,7 @@ description: >
   Benchmark for the quality of LLM-generated test suites — anti-fragility, rigor, mocking discipline, reuse — scored against human baselines, not coverage. Python, JS/TS, Go.
 source_repo: rollinsio/beyond-test-coverage
 source_url: https://github.com/rollinsio/beyond-test-coverage
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 55

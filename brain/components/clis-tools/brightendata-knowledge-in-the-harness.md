@@ -2,10 +2,10 @@
 name: brightendata-knowledge-in-the-harness
 type: clis-tools
 description: >
-  knowledge-in-the-harness: cited by 1 practitioner note in the Sentinel brain.
+  The official τ²-bench tasks are never used for rule editing, training, or version selection; validation and training tasks come from an LLM-free generator included here.
 source_repo: Brightendata/knowledge-in-the-harness
 source_url: https://github.com/Brightendata/knowledge-in-the-harness
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-11T08:13:18Z"
 ---
 ## What it is
-knowledge-in-the-harness: cited by 1 practitioner note in the Sentinel brain.
+The official τ²-bench tasks are never used for rule editing, training, or version selection; validation and training tasks come from an LLM-free generator included here.
 
 ## When to use it
 See the source: https://github.com/Brightendata/knowledge-in-the-harness

@@ -3,7 +3,7 @@ name: tldraw-tldraw
 type: clis-tools
 source_repo: tldraw/tldraw
 source_url: https://github.com/tldraw/tldraw
-license: unknown
+license: custom, see the repository
 ---
 # tldraw-tldraw
 

@@ -3,7 +3,7 @@ name: knowifylab-understand-anything
 type: clis-tools
 source_repo: KnowifyLab/Understand-Anything
 source_url: https://github.com/KnowifyLab/Understand-Anything
-license: unknown
+license: MIT
 ---
 # knowifylab-understand-anything
 

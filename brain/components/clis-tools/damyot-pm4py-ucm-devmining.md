@@ -5,7 +5,7 @@ description: >
   pm4py-ucm-devmining: cited by 1 practitioner note in the Sentinel brain.
 source_repo: damyot/pm4py-ucm-devmining
 source_url: https://github.com/damyot/pm4py-ucm-devmining
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -3,7 +3,7 @@ name: browser-use-bux
 type: clis-tools
 source_repo: browser-use/bux
 source_url: https://github.com/browser-use/bux
-license: unknown
+license: MIT
 ---
 # browser-use-bux
 

@@ -2,10 +2,10 @@
 name: huiminzeng-how-do-ai-agents-waste-your-money
 type: clis-tools
 description: >
-  How_Do_AI_Agents_Waste_Your_Money: cited by 1 practitioner note in the Sentinel brain.
+  A framework for measuring token waste in AI agents: tracing proxy, patched benchmarks, and an LLM-as-a-Judge.
 source_repo: huiminzeng/How_Do_AI_Agents_Waste_Your_Money
 source_url: https://github.com/huiminzeng/How_Do_AI_Agents_Waste_Your_Money
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-11-19T22:02:28Z"
 ---
 ## What it is
-How_Do_AI_Agents_Waste_Your_Money: cited by 1 practitioner note in the Sentinel brain.
+A framework for measuring token waste in AI agents: tracing proxy, patched benchmarks, and an LLM-as-a-Judge.
 
 ## When to use it
 See the source: https://github.com/huiminzeng/How_Do_AI_Agents_Waste_Your_Money

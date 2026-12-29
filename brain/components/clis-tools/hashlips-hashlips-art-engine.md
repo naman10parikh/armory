@@ -5,7 +5,7 @@ description: >
   HashLips Art Engine is a tool used to create multiple different instances of artworks based on provided layers.
 source_repo: HashLips/hashlips_art_engine
 source_url: https://github.com/HashLips/hashlips_art_engine
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7190

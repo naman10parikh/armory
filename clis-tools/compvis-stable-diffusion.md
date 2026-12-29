@@ -3,7 +3,7 @@ name: compvis-stable-diffusion
 type: clis-tools
 source_repo: CompVis/stable-diffusion
 source_url: https://github.com/CompVis/stable-diffusion
-license: unknown
+license: custom, see the repository
 ---
 # compvis-stable-diffusion
 

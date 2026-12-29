@@ -3,7 +3,7 @@ name: alexgill321-knows-benchmark
 type: evals
 source_repo: alexgill321/KNOWS-benchmark
 source_url: https://github.com/alexgill321/KNOWS-benchmark
-license: unknown
+license: Apache-2.0
 ---
 # alexgill321-knows-benchmark
 

@@ -3,7 +3,7 @@ name: vercel-next-js
 type: clis-tools
 source_repo: vercel/next.js
 source_url: https://github.com/vercel/next.js
-license: unknown
+license: MIT
 ---
 # vercel-next-js
 

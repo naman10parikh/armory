@@ -5,7 +5,7 @@ description: >
   Run controlled experiments with coding agents and record their behavior
 source_repo: NHagar/trace
 source_url: https://github.com/NHagar/trace
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

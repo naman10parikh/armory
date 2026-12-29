@@ -3,7 +3,7 @@ name: workos-auth-md
 type: clis-tools
 source_repo: workos/auth.md
 source_url: https://github.com/workos/auth.md
-license: unknown
+license: MIT
 ---
 # workos-auth-md
 

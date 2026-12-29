@@ -3,7 +3,7 @@ name: mifi-editly
 type: clis-tools
 source_repo: mifi/editly
 source_url: https://github.com/mifi/editly
-license: unknown
+license: MIT
 ---
 # mifi-editly
 

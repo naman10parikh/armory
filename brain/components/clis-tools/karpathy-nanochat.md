@@ -5,7 +5,7 @@ description: >
   The best ChatGPT that $100 can buy.
 source_repo: karpathy/nanochat
 source_url: https://github.com/karpathy/nanochat
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 61607

@@ -2,10 +2,10 @@
 name: prmbiy-specguard
 type: clis-tools
 description: >
-  SpecGuard: cited by 1 practitioner note in the Sentinel brain.
+  SpecGuard checks whether a coding task's description and its tests can both be satisfied, before any agent works on the task. When they cannot, it produces a machine-checked Lean 4 certificate of the conflict.
 source_repo: prmbiy/specguard
 source_url: https://github.com/prmbiy/specguard
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-09T07:41:43Z"
 ---
 ## What it is
-SpecGuard: cited by 1 practitioner note in the Sentinel brain.
+SpecGuard checks whether a coding task's description and its tests can both be satisfied, before any agent works on the task. When they cannot, it produces a machine-checked Lean 4 certificate of the conflict.
 
 ## When to use it
 See the source: https://github.com/prmbiy/specguard

@@ -3,7 +3,7 @@ name: swe-test-benchmark-swe-test-benchmark
 type: evals
 source_repo: SWE-Test-Benchmark/SWE-Test-Benchmark
 source_url: https://github.com/SWE-Test-Benchmark/SWE-Test-Benchmark
-license: unknown
+license: Apache-2.0
 ---
 # swe-test-benchmark-swe-test-benchmark
 

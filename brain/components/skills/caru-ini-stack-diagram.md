@@ -5,7 +5,7 @@ description: >
   Agent skill: describe your stack in a sentence, get an architecture diagram with official logos
 source_repo: caru-ini/stack-diagram
 source_url: https://github.com/caru-ini/stack-diagram
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3406

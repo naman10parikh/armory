@@ -3,7 +3,7 @@ name: hkuds-nanobot
 type: clis-tools
 source_repo: HKUDS/nanobot
 source_url: https://github.com/HKUDS/nanobot
-license: unknown
+license: MIT
 ---
 # hkuds-nanobot
 

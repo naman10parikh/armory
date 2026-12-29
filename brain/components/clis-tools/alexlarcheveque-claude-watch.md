@@ -5,7 +5,7 @@ description: >
   A Claude Code skill that watches videos for you — frames + transcript together. Tuned for creators reverse-engineering what makes hooks and retention beats actually work.
 source_repo: alexlarcheveque/claude-watch
 source_url: https://github.com/alexlarcheveque/claude-watch
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

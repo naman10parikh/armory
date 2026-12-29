@@ -3,7 +3,7 @@ name: sgl-project-sglang
 type: infrastructure
 source_repo: sgl-project/sglang
 source_url: https://github.com/sgl-project/sglang
-license: unknown
+license: Apache-2.0
 ---
 # sgl-project-sglang
 

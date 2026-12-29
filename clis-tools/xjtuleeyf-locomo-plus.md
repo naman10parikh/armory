@@ -7,7 +7,7 @@ license: unknown
 ---
 # xjtuleeyf-locomo-plus
 
-LoCoMo-Plus: cited by 1 practitioner note in the Sentinel brain.
+Locomo-Plus extends the LoCoMo dialogue benchmark with a sixth task category Cognitive, which evaluates long-context memory and implicit recall: whether a model can connect a later trigger query to an earlier cue...
 
 **Source:** https://github.com/xjtuleeyf/Locomo-Plus
 

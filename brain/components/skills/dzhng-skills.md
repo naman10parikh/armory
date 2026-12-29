@@ -5,7 +5,7 @@ description: >
   Reusable AI agent skills for software factories: explore ideas, write specs, implement, review, and run autonomous research. Works with Claude Code, Codex, and other skill-compatible agents.
 source_repo: dzhng/skills
 source_url: https://github.com/dzhng/skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1555

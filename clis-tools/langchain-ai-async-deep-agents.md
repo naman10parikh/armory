@@ -7,7 +7,7 @@ license: unknown
 ---
 # langchain-ai-async-deep-agents
 
-async-deep-agents: cited by 1 practitioner note in the Sentinel brain.
+A reference implementation for non-blocking, background agent orchestration on LangSmith Deployments using Deep Agents.
 
 **Source:** https://github.com/langchain-ai/async-deep-agents
 

@@ -5,7 +5,7 @@ description: >
   Tracing the supply chain of agent skills on GitHub. The interactive constellation viewer and the dated copy network of 2.1M skill adoptions.
 source_repo: FahdSeddik/Skill-Constellations
 source_url: https://github.com/FahdSeddik/Skill-Constellations
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

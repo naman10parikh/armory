@@ -5,7 +5,7 @@ description: >
   Code for 'Test-Time Compute Scales Better with Parallel Agent Teams' (arXiv:2611.09798)
 source_repo: modal-projects/parallel-agent-teams-scaling
 source_url: https://github.com/modal-projects/parallel-agent-teams-scaling
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 18

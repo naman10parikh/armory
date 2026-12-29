@@ -3,7 +3,7 @@ name: hesreallyhim-awesome-claude-code
 type: clis-tools
 source_repo: hesreallyhim/awesome-claude-code
 source_url: https://github.com/hesreallyhim/awesome-claude-code
-license: unknown
+license: custom, see the repository
 ---
 # hesreallyhim-awesome-claude-code
 

@@ -5,7 +5,7 @@ description: >
   [ICLR 2026] Code, benchmark and environment for "ScienceBoard: Evaluating Multimodal Autonomous Agents in Realistic Scientific Workflows"
 source_repo: OS-Copilot/ScienceBoard
 source_url: https://github.com/OS-Copilot/ScienceBoard
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 145

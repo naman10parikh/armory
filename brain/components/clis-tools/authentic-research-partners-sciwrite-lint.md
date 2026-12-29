@@ -5,7 +5,7 @@ description: >
   A linter for scientific manuscripts
 source_repo: authentic-research-partners/sciwrite-lint
 source_url: https://github.com/authentic-research-partners/sciwrite-lint
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29

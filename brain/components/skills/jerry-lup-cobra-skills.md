@@ -5,7 +5,7 @@ description: >
   COBRA-Skills: Contextual Bandit-Guided Evolution for Agent Skill Optimization
 source_repo: Jerry-LuP/COBRA-Skills
 source_url: https://github.com/Jerry-LuP/COBRA-Skills
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20

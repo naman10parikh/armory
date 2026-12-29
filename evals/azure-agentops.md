@@ -3,7 +3,7 @@ name: azure-agentops
 type: evals
 source_repo: Azure/agentops
 source_url: https://github.com/Azure/agentops
-license: unknown
+license: MIT
 ---
 # azure-agentops
 

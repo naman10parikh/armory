@@ -5,7 +5,7 @@ description: >
   Unified Efficient Fine-Tuning of 100+ LLMs & VLMs (ACL 2024)
 source_repo: hiyouga/LlamaFactory
 source_url: https://github.com/hiyouga/LlamaFactory
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 76729

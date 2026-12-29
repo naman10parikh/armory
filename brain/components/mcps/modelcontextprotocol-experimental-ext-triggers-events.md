@@ -5,7 +5,7 @@ description: >
   Incubation space for the MCP Triggers & Events Working Group
 source_repo: modelcontextprotocol/experimental-ext-triggers-events
 source_url: https://github.com/modelcontextprotocol/experimental-ext-triggers-events
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 145

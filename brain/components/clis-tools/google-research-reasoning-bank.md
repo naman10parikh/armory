@@ -2,10 +2,10 @@
 name: google-research-reasoning-bank
 type: clis-tools
 description: >
-  ReasoningBank: cited by 1 practitioner note in the Sentinel brain.
+  We introduce ReasoningBank, a memory mechanism for agents that learns from both successful and failed trajectories, with reasoning stored as memory content.
 source_repo: google-research/reasoning-bank
 source_url: https://github.com/google-research/reasoning-bank
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 669
@@ -18,7 +18,7 @@ forks: 83
 pushed_at: "2026-08-05T01:02:17Z"
 ---
 ## What it is
-ReasoningBank: cited by 1 practitioner note in the Sentinel brain.
+We introduce ReasoningBank, a memory mechanism for agents that learns from both successful and failed trajectories, with reasoning stored as memory content.
 
 ## When to use it
 See the source: https://github.com/google-research/reasoning-bank

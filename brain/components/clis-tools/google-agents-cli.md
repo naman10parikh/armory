@@ -5,7 +5,7 @@ description: >
   The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
 source_repo: google/agents-cli
 source_url: https://github.com/google/agents-cli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6655

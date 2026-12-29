@@ -3,7 +3,7 @@ name: nhagar-trace
 type: clis-tools
 source_repo: NHagar/trace
 source_url: https://github.com/NHagar/trace
-license: unknown
+license: MIT
 ---
 # nhagar-trace
 

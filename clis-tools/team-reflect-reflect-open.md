@@ -3,7 +3,7 @@ name: team-reflect-reflect-open
 type: clis-tools
 source_repo: team-reflect/reflect-open
 source_url: https://github.com/team-reflect/reflect-open
-license: unknown
+license: MIT
 ---
 # team-reflect-reflect-open
 

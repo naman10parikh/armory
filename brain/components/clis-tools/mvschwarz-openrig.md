@@ -5,7 +5,7 @@ description: >
   Build your own network of agents from Claude Code, Codex and Pi: persistent teams with roles, shared context and owned work.
 source_repo: mvschwarz/openrig
 source_url: https://github.com/mvschwarz/openrig
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9196

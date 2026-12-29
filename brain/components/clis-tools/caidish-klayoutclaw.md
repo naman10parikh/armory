@@ -2,10 +2,10 @@
 name: caidish-klayoutclaw
 type: clis-tools
 description: >
-  KlayoutClaw: cited by 1 practitioner note in the Sentinel brain.
+  KlayoutClaw plugs KLayout into the Model Context Protocol so Claude, Codex, Cline, or your own agent can create layouts, run pya scripts, autoroute pins, and drive full nanodevice fabrication pipelines — all in your...
 source_repo: caidish/KlayoutClaw
 source_url: https://github.com/caidish/KlayoutClaw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43
@@ -18,7 +18,7 @@ forks: 9
 pushed_at: "2026-11-13T17:49:47Z"
 ---
 ## What it is
-KlayoutClaw: cited by 1 practitioner note in the Sentinel brain.
+KlayoutClaw plugs KLayout into the Model Context Protocol so Claude, Codex, Cline, or your own agent can create layouts, run pya scripts, autoroute pins, and drive full nanodevice fabrication pipelines — all in your...
 
 ## When to use it
 See the source: https://github.com/caidish/KlayoutClaw

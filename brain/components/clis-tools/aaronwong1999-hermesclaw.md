@@ -5,7 +5,7 @@ description: >
   Run Hermes Agent and OpenClaw on the same WeChat account
 source_repo: AaronWong1999/hermesclaw
 source_url: https://github.com/AaronWong1999/hermesclaw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 772

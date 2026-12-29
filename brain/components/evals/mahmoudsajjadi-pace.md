@@ -5,7 +5,7 @@ description: >
   PACE (Parity-Aware Compute Evaluation): open-source machine learning evaluation protocol and Python toolkit for compute-matched multi-agent LLM comparisons, test-time compute and reproducibility.
 source_repo: mahmoudsajjadi/pace
 source_url: https://github.com/mahmoudsajjadi/pace
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

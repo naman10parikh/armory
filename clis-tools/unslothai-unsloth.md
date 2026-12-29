@@ -3,7 +3,7 @@ name: unslothai-unsloth
 type: clis-tools
 source_repo: unslothai/unsloth
 source_url: https://github.com/unslothai/unsloth
-license: unknown
+license: Apache-2.0
 ---
 # unslothai-unsloth
 

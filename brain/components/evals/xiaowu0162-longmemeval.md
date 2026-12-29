@@ -5,7 +5,7 @@ description: >
   Benchmarking Chat Assistants on Long-Term Interactive Memory (ICLR 2025)
 source_repo: xiaowu0162/LongMemEval
 source_url: https://github.com/xiaowu0162/LongMemEval
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1296

@@ -5,7 +5,7 @@ description: >
   Examples for using Hyperbrowser
 source_repo: hyperbrowserai/examples
 source_url: https://github.com/hyperbrowserai/examples
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 241

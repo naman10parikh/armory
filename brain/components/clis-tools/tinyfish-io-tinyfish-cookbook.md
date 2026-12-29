@@ -5,7 +5,7 @@ description: >
   A collection of sample apps and recipes built with the TinyFish web agent. Open-source examples for you to learn & build!
 source_repo: tinyfish-io/tinyfish-cookbook
 source_url: https://github.com/tinyfish-io/tinyfish-cookbook
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2376

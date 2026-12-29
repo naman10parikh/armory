@@ -5,7 +5,7 @@ description: >
   Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 source_repo: ollama/ollama
 source_url: https://github.com/ollama/ollama
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 191692

@@ -5,7 +5,7 @@ description: >
   A curated list of papers and resources based on the survey "Code as Agent Harness"
 source_repo: YennNing/Awesome-Code-as-Agent-Harness-Papers
 source_url: https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 788

@@ -5,7 +5,7 @@ description: >
   AI skills for product designers — guidance through the seven layers of product design.
 source_repo: jamiemill/layers-skills
 source_url: https://github.com/jamiemill/layers-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 325

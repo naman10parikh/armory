@@ -5,7 +5,7 @@ description: >
   Kernels, of the mega variety :)
 source_repo: HazyResearch/Megakernels
 source_url: https://github.com/HazyResearch/Megakernels
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 908

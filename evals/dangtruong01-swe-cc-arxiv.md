@@ -3,7 +3,7 @@ name: dangtruong01-swe-cc-arxiv
 type: evals
 source_repo: dangtruong01/swe-cc-arxiv
 source_url: https://github.com/dangtruong01/swe-cc-arxiv
-license: unknown
+license: MIT
 ---
 # dangtruong01-swe-cc-arxiv
 

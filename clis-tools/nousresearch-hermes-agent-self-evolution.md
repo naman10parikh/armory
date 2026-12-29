@@ -3,7 +3,7 @@ name: nousresearch-hermes-agent-self-evolution
 type: clis-tools
 source_repo: NousResearch/hermes-agent-self-evolution
 source_url: https://github.com/NousResearch/hermes-agent-self-evolution
-license: unknown
+license: MIT
 ---
 # nousresearch-hermes-agent-self-evolution
 

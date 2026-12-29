@@ -5,7 +5,7 @@ description: >
   Infrastructure for Machine Learning Guided Optimization (MLGO) in LLVM.
 source_repo: google/ml-compiler-opt
 source_url: https://github.com/google/ml-compiler-opt
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 811

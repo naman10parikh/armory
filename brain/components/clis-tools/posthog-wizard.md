@@ -5,7 +5,7 @@ description: >
   Quickly add PostHog to your project using the setup wizard ✨
 source_repo: PostHog/wizard
 source_url: https://github.com/PostHog/wizard
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 213

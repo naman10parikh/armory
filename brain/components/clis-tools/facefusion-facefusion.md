@@ -5,7 +5,7 @@ description: >
   Industry leading face manipulation platform
 source_repo: facefusion/facefusion
 source_url: https://github.com/facefusion/facefusion
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31288

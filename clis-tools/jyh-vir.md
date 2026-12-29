@@ -3,7 +3,7 @@ name: jyh-vir
 type: clis-tools
 source_repo: jyh/vir
 source_url: https://github.com/jyh/vir
-license: unknown
+license: Apache-2.0
 ---
 # jyh-vir
 

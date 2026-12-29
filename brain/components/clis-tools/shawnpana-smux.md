@@ -5,7 +5,7 @@ description: >
   tmux config with built-in terminal automation and agent-to-agent communication.
 source_repo: ShawnPana/smux
 source_url: https://github.com/ShawnPana/smux
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1526

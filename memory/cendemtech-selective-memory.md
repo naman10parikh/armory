@@ -3,7 +3,7 @@ name: cendemtech-selective-memory
 type: memory
 source_repo: CenDemTech/selective-memory
 source_url: https://github.com/CenDemTech/selective-memory
-license: unknown
+license: MIT
 ---
 # cendemtech-selective-memory
 

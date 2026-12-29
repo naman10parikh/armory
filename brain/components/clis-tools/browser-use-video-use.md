@@ -5,7 +5,7 @@ description: >
   Edit videos with coding agents
 source_repo: browser-use/video-use
 source_url: https://github.com/browser-use/video-use
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32822

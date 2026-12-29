@@ -5,7 +5,7 @@ description: >
   Phosphor Icons: cited by 1 practitioner note in the Sentinel brain.
 source_repo: phosphor-icons/core
 source_url: https://github.com/phosphor-icons/core
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 438

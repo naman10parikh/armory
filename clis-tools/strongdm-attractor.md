@@ -3,7 +3,7 @@ name: strongdm-attractor
 type: clis-tools
 source_repo: strongdm/attractor
 source_url: https://github.com/strongdm/attractor
-license: unknown
+license: Apache-2.0
 ---
 # strongdm-attractor
 

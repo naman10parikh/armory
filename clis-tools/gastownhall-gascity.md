@@ -3,7 +3,7 @@ name: gastownhall-gascity
 type: clis-tools
 source_repo: gastownhall/gascity
 source_url: https://github.com/gastownhall/gascity
-license: unknown
+license: MIT
 ---
 # gastownhall-gascity
 

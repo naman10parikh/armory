@@ -5,7 +5,7 @@ description: >
   Bops: a team of AI bots that run your business ops, each with its own computer, email and phone number. bops.bot
 source_repo: OrgoAI/bops
 source_url: https://github.com/OrgoAI/bops
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 649

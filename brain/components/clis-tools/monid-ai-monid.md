@@ -5,7 +5,7 @@ description: >
   Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8
 source_repo: monid-ai/monid
 source_url: https://github.com/monid-ai/monid
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5483

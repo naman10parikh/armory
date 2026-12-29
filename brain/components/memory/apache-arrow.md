@@ -5,7 +5,7 @@ description: >
   Apache Arrow is the universal columnar format and multi-language toolbox for fast data interchange and in-memory analytics
 source_repo: apache/arrow
 source_url: https://github.com/apache/arrow
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17477

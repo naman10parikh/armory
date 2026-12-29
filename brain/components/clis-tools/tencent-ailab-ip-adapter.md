@@ -5,7 +5,7 @@ description: >
   The image prompt adapter is designed to enable a pretrained text-to-image diffusion model to generate images with image prompt.
 source_repo: tencent-ailab/IP-Adapter
 source_url: https://github.com/tencent-ailab/IP-Adapter
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6738

@@ -3,7 +3,7 @@ name: dbt-labs-metricflow
 type: clis-tools
 source_repo: dbt-labs/metricflow
 source_url: https://github.com/dbt-labs/metricflow
-license: unknown
+license: Apache-2.0
 ---
 # dbt-labs-metricflow
 

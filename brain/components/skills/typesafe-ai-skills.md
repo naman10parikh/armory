@@ -5,7 +5,7 @@ description: >
   Agent skills for building with TypeSafe's System One API
 source_repo: typesafe-ai/skills
 source_url: https://github.com/typesafe-ai/skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2957

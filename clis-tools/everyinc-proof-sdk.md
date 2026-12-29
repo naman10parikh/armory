@@ -3,7 +3,7 @@ name: everyinc-proof-sdk
 type: clis-tools
 source_repo: EveryInc/proof-sdk
 source_url: https://github.com/EveryInc/proof-sdk
-license: unknown
+license: MIT
 ---
 # everyinc-proof-sdk
 

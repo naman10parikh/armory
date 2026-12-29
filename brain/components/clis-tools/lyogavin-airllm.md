@@ -5,7 +5,7 @@ description: >
   AirLLM 70B inference with single 4GB GPU
 source_repo: lyogavin/airllm
 source_url: https://github.com/lyogavin/airllm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 44627

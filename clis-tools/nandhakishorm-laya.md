@@ -3,7 +3,7 @@ name: nandhakishorm-laya
 type: clis-tools
 source_repo: NandhaKishorM/laya
 source_url: https://github.com/NandhaKishorM/laya
-license: unknown
+license: Apache-2.0
 ---
 # nandhakishorm-laya
 

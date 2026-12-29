@@ -3,7 +3,7 @@ name: stanfordnlp-dspy
 type: clis-tools
 source_repo: stanfordnlp/dspy
 source_url: https://github.com/stanfordnlp/dspy
-license: unknown
+license: MIT
 ---
 # stanfordnlp-dspy
 

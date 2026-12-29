@@ -3,7 +3,7 @@ name: reason-machines-benchmark
 type: evals
 source_repo: reason-machines/benchmark
 source_url: https://github.com/reason-machines/benchmark
-license: unknown
+license: Apache-2.0
 ---
 # reason-machines-benchmark
 

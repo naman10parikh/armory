@@ -5,7 +5,7 @@ description: >
   RHO: Evolving Agents in the Dark — Retrospective Harness Optimization via Self-Preference. Improving LLM agents from unlabeled past trajectories (arXiv:2606.05922).
 source_repo: wbopan/retro-harness
 source_url: https://github.com/wbopan/retro-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 72

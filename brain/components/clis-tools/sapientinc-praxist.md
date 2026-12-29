@@ -5,7 +5,7 @@ description: >
   Autonomous research system for measurable, computer-executable research.
 source_repo: sapientinc/PRAXIST
 source_url: https://github.com/sapientinc/PRAXIST
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3650

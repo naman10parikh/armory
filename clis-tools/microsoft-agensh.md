@@ -3,7 +3,7 @@ name: microsoft-agensh
 type: clis-tools
 source_repo: microsoft/Agensh
 source_url: https://github.com/microsoft/Agensh
-license: unknown
+license: MIT
 ---
 # microsoft-agensh
 

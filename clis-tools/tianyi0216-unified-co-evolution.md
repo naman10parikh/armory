@@ -3,7 +3,7 @@ name: tianyi0216-unified-co-evolution
 type: clis-tools
 source_repo: tianyi0216/Unified-Co-Evolution
 source_url: https://github.com/tianyi0216/Unified-Co-Evolution
-license: unknown
+license: MIT
 ---
 # tianyi0216-unified-co-evolution
 

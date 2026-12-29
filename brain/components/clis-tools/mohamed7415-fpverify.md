@@ -5,7 +5,7 @@ description: >
   Which model is really behind your API relay or agent IDE? Behavioral fingerprinting + anytime-valid sequential tests (FPR<=1%). LLMs can't be random - measured on 9 frontier models.
 source_repo: Mohamed7415/fpverify
 source_url: https://github.com/Mohamed7415/fpverify
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8

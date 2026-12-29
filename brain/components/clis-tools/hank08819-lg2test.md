@@ -5,7 +5,7 @@ description: >
   lgfid (LG2Test): cited by 1 practitioner note in the Sentinel brain.
 source_repo: hank08819/LG2Test
 source_url: https://github.com/hank08819/LG2Test
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

@@ -3,7 +3,7 @@ name: steven1518-vex-bench
 type: evals
 source_repo: steven1518/vex-bench
 source_url: https://github.com/steven1518/vex-bench
-license: unknown
+license: MIT
 ---
 # steven1518-vex-bench
 

@@ -5,7 +5,7 @@ description: >
   Deterministic testing tools for MCP servers
 source_repo: modelcontextprotocol/inspector
 source_url: https://github.com/modelcontextprotocol/inspector
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11565

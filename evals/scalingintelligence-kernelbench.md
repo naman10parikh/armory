@@ -3,7 +3,7 @@ name: scalingintelligence-kernelbench
 type: evals
 source_repo: ScalingIntelligence/KernelBench
 source_url: https://github.com/ScalingIntelligence/KernelBench
-license: unknown
+license: custom, see the repository
 ---
 # scalingintelligence-kernelbench
 

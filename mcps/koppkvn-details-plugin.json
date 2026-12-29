@@ -1,6 +1,6 @@
 {
   "name": "koppkvn-details-plugin",
-  "description": "Details MCP: cited by 1 practitioner note in the Sentinel brain.",
+  "description": "A Details account with eligible access is required. Pro includes inspiration search and reference inspection. Max, Team, and Lifetime also include the Vault tools. See the MCP guide for current access.",
   "source_repo": "koppkvn/details-plugin",
   "source_url": "https://github.com/koppkvn/details-plugin",
   "install": "# git clone --depth 1 https://github.com/koppkvn/details-plugin\n# See source for mcpServers config block"

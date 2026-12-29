@@ -3,7 +3,7 @@ name: storytold-artcraft
 type: clis-tools
 source_repo: storytold/artcraft
 source_url: https://github.com/storytold/artcraft
-license: unknown
+license: Apache-2.0
 ---
 # storytold-artcraft
 

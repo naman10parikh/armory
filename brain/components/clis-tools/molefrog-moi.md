@@ -5,7 +5,7 @@ description: >
   💾 Moi: agent-agnostic generative UI workspace. Give your agent a skill and let it build software around itself.
 source_repo: molefrog/moi
 source_url: https://github.com/molefrog/moi
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 231

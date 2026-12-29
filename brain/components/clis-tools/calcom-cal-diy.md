@@ -5,7 +5,7 @@ description: >
   Scheduling infrastructure for absolutely everyone.
 source_repo: calcom/cal.diy
 source_url: https://github.com/calcom/cal.diy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 51092

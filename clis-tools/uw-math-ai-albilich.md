@@ -3,7 +3,7 @@ name: uw-math-ai-albilich
 type: clis-tools
 source_repo: uw-math-ai/albilich
 source_url: https://github.com/uw-math-ai/albilich
-license: unknown
+license: Apache-2.0
 ---
 # uw-math-ai-albilich
 

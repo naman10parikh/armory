@@ -3,7 +3,7 @@ name: daijro-camoufox
 type: clis-tools
 source_repo: daijro/camoufox
 source_url: https://github.com/daijro/camoufox
-license: unknown
+license: MPL-2.0
 ---
 # daijro-camoufox
 

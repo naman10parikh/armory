@@ -5,7 +5,7 @@ description: >
   Progent: Securing AI Agents with Privilege Control
 source_repo: sunblaze-ucb/progent
 source_url: https://github.com/sunblaze-ucb/progent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 64

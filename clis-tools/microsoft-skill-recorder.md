@@ -3,7 +3,7 @@ name: microsoft-skill-recorder
 type: clis-tools
 source_repo: microsoft/skill-recorder
 source_url: https://github.com/microsoft/skill-recorder
-license: unknown
+license: MIT
 ---
 # microsoft-skill-recorder
 

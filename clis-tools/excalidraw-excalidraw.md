@@ -3,7 +3,7 @@ name: excalidraw-excalidraw
 type: clis-tools
 source_repo: excalidraw/excalidraw
 source_url: https://github.com/excalidraw/excalidraw
-license: unknown
+license: MIT
 ---
 # excalidraw-excalidraw
 

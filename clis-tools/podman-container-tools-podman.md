@@ -3,7 +3,7 @@ name: podman-container-tools-podman
 type: clis-tools
 source_repo: podman-container-tools/podman
 source_url: https://github.com/podman-container-tools/podman
-license: unknown
+license: Apache-2.0
 ---
 # podman-container-tools-podman
 

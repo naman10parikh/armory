@@ -3,7 +3,7 @@ name: buildgreatproducts-builder-os
 type: clis-tools
 source_repo: buildgreatproducts/builder-os
 source_url: https://github.com/buildgreatproducts/builder-os
-license: unknown
+license: MIT
 ---
 # buildgreatproducts-builder-os
 

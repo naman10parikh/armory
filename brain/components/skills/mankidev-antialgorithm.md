@@ -5,7 +5,7 @@ description: >
   Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.
 source_repo: mankidev/antialgorithm
 source_url: https://github.com/mankidev/antialgorithm
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2270

@@ -3,7 +3,7 @@ name: sentient-os-labs-sentient-os
 type: clis-tools
 source_repo: Sentient-OS-Labs/sentient-os
 source_url: https://github.com/Sentient-OS-Labs/sentient-os
-license: unknown
+license: AGPL-3.0
 ---
 # sentient-os-labs-sentient-os
 

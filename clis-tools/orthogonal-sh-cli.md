@@ -3,7 +3,7 @@ name: orthogonal-sh-cli
 type: clis-tools
 source_repo: orthogonal-sh/cli
 source_url: https://github.com/orthogonal-sh/cli
-license: unknown
+license: MIT
 ---
 # orthogonal-sh-cli
 

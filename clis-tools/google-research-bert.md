@@ -3,7 +3,7 @@ name: google-research-bert
 type: clis-tools
 source_repo: google-research/bert
 source_url: https://github.com/google-research/bert
-license: unknown
+license: Apache-2.0
 ---
 # google-research-bert
 

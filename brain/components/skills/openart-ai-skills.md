@@ -5,7 +5,7 @@ description: >
   Official OpenArt plugin and agent skills for Claude and other AI agents. Generate AI images and videos through the OpenArt MCP server.
 source_repo: OpenArt-AI/skills
 source_url: https://github.com/OpenArt-AI/skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19

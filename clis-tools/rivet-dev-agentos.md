@@ -3,7 +3,7 @@ name: rivet-dev-agentos
 type: clis-tools
 source_repo: rivet-dev/agentos
 source_url: https://github.com/rivet-dev/agentos
-license: unknown
+license: Apache-2.0
 ---
 # rivet-dev-agentos
 

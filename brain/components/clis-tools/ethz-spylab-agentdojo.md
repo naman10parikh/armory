@@ -5,7 +5,7 @@ description: >
   A Dynamic Environment to Evaluate Attacks and Defenses for LLM Agents.
 source_repo: ethz-spylab/agentdojo
 source_url: https://github.com/ethz-spylab/agentdojo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1175

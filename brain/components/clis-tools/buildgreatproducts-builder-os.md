@@ -5,7 +5,7 @@ description: >
   BuilderOS is your operating system for building with AI
 source_repo: buildgreatproducts/builder-os
 source_url: https://github.com/buildgreatproducts/builder-os
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 237

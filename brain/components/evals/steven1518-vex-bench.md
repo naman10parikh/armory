@@ -5,7 +5,7 @@ description: >
   [EMNLP 2026] VEX-Bench: Benchmarking LLM Agents for Assessing Exploitability of Software Supply Chain Vulnerabilities
 source_repo: steven1518/vex-bench
 source_url: https://github.com/steven1518/vex-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19

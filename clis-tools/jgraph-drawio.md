@@ -3,7 +3,7 @@ name: jgraph-drawio
 type: clis-tools
 source_repo: jgraph/drawio
 source_url: https://github.com/jgraph/drawio
-license: unknown
+license: Apache-2.0
 ---
 # jgraph-drawio
 

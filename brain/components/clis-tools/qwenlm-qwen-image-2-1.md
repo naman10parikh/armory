@@ -5,7 +5,7 @@ description: >
   Qwen's most powerful open-source image generation model
 source_repo: QwenLM/Qwen-Image-2.1
 source_url: https://github.com/QwenLM/Qwen-Image-2.1
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2410

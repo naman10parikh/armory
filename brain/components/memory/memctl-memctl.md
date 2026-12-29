@@ -5,7 +5,7 @@ description: >
   Shared, persistent memory for AI coding agents. One project brain across machines and IDEs. Perfect for projects and teams.
 source_repo: memctl/memctl
 source_url: https://github.com/memctl/memctl
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15

@@ -3,7 +3,7 @@ name: generalaction-emdash
 type: clis-tools
 source_repo: generalaction/emdash
 source_url: https://github.com/generalaction/emdash
-license: unknown
+license: Apache-2.0
 ---
 # generalaction-emdash
 

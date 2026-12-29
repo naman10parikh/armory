@@ -5,7 +5,7 @@ description: >
   This repository contains the code to train and evaluate TRIBE v2, a multimodal model for brain response prediction
 source_repo: facebookresearch/tribev2
 source_url: https://github.com/facebookresearch/tribev2
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3415

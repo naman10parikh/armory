@@ -5,7 +5,7 @@ description: >
   JanSetu-Graph (जनसेतु): Zero-LLM Graph-Routed MCP & 5,640-Record Multilingual Civic/Legal Knowledge Graph in Pure-Rust Samyama Graph (arXiv:2612.29724)
 source_repo: samyama-ai/jansetu-graph-bharatgen-2026
 source_url: https://github.com/samyama-ai/jansetu-graph-bharatgen-2026
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

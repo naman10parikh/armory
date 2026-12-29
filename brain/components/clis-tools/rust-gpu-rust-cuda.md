@@ -5,7 +5,7 @@ description: >
   Ecosystem of libraries and tools for writing and executing fast GPU code fully in Rust.
 source_repo: Rust-GPU/rust-cuda
 source_url: https://github.com/Rust-GPU/rust-cuda
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5447

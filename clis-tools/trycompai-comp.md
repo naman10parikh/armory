@@ -3,7 +3,7 @@ name: trycompai-comp
 type: clis-tools
 source_repo: trycompai/comp
 source_url: https://github.com/trycompai/comp
-license: unknown
+license: AGPL-3.0
 ---
 # trycompai-comp
 

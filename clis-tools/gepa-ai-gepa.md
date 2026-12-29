@@ -3,7 +3,7 @@ name: gepa-ai-gepa
 type: clis-tools
 source_repo: gepa-ai/gepa
 source_url: https://github.com/gepa-ai/gepa
-license: unknown
+license: MIT
 ---
 # gepa-ai-gepa
 

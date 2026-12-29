@@ -5,7 +5,7 @@ description: >
   :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
 source_repo: vale-cli/vale
 source_url: https://github.com/vale-cli/vale
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6580

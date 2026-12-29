@@ -3,7 +3,7 @@ name: bigggfatttrabittt-evogroup
 type: clis-tools
 source_repo: BigggFatttRabittt/EvoGroup
 source_url: https://github.com/BigggFatttRabittt/EvoGroup
-license: unknown
+license: MIT
 ---
 # bigggfatttrabittt-evogroup
 

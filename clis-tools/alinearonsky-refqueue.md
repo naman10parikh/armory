@@ -3,7 +3,7 @@ name: alinearonsky-refqueue
 type: clis-tools
 source_repo: alinearonsky/refqueue
 source_url: https://github.com/alinearonsky/refqueue
-license: unknown
+license: MIT
 ---
 # alinearonsky-refqueue
 

@@ -5,7 +5,7 @@ description: >
   Agent Skills-compatible LLM wiki for Claude Code, Cursor, and Codex. Build a Karpathy-style knowledge base from raw sources, citations, and linting.
 source_repo: Astro-Han/karpathy-llm-wiki
 source_url: https://github.com/Astro-Han/karpathy-llm-wiki
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2983

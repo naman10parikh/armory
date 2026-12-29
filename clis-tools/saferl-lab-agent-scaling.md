@@ -3,7 +3,7 @@ name: saferl-lab-agent-scaling
 type: clis-tools
 source_repo: SafeRL-Lab/Agent-Scaling
 source_url: https://github.com/SafeRL-Lab/Agent-Scaling
-license: unknown
+license: MIT
 ---
 # saferl-lab-agent-scaling
 

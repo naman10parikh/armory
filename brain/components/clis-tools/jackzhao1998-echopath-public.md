@@ -5,7 +5,7 @@ description: >
   Joint work of JHU Applied Mathematics & Statistics and Amazon AGI. Local-first desktop automation through MCP, CLI, and a browser Control Room. macOS on main; Windows on windows-version.
 source_repo: JackZhao1998/EchoPath-Public
 source_url: https://github.com/JackZhao1998/EchoPath-Public
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

@@ -3,7 +3,7 @@ name: imms-ewha-mof-verify-benchmark
 type: evals
 source_repo: IMMS-Ewha/MOF-Verify-Benchmark
 source_url: https://github.com/IMMS-Ewha/MOF-Verify-Benchmark
-license: unknown
+license: custom, see the repository
 ---
 # imms-ewha-mof-verify-benchmark
 

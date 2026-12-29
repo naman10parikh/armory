@@ -3,7 +3,7 @@ name: marimo-team-marimo
 type: clis-tools
 source_repo: marimo-team/marimo
 source_url: https://github.com/marimo-team/marimo
-license: unknown
+license: Apache-2.0
 ---
 # marimo-team-marimo
 

@@ -5,7 +5,7 @@ description: >
   cut Claude Code token usage by rendering text context as images
 source_repo: teamchong/pxpipe
 source_url: https://github.com/teamchong/pxpipe
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8092

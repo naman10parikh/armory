@@ -5,7 +5,7 @@ description: >
   [ICML'26] SimpleMem: Efficient Lifelong Memory for LLM Agents — Text & Multimodal
 source_repo: aiming-lab/SimpleMem
 source_url: https://github.com/aiming-lab/SimpleMem
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3898

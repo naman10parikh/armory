@@ -3,7 +3,7 @@ name: thesysdev-opendashboards
 type: clis-tools
 source_repo: thesysdev/opendashboards
 source_url: https://github.com/thesysdev/opendashboards
-license: unknown
+license: MIT
 ---
 # thesysdev-opendashboards
 

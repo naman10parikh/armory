@@ -24,7 +24,7 @@ import { dirname, join } from "node:path";
 import { slugify, toMarkdown } from "../ingest/crawl.mjs";
 import { parseFrontmatter } from "../ingest/catalog.mjs";
 import { planTested, fieldUpdates, setField, latestTrials, vouches } from "../ingest/tested.mjs";
-import { typeOf, freeSlug, titleFor } from "../ingest/shelf.mjs";
+import { typeOf, freeSlug, titleFor, licenceOf, readmeLine } from "../ingest/shelf.mjs";
 import { creditRows } from "../ingest/credit.mjs";
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -134,7 +134,7 @@ const fetched = new Map();
 // "cited by N notes" as its description.
 for (let i = 0; i < unknown.length; i += 50) {
   const slice = unknown.slice(i, i + 50);
-  const q = `{\n${slice.map((k, j) => { const [o, n] = k.split("/"); return `a${j}: repository(owner:${JSON.stringify(o)}, name:${JSON.stringify(n)}) { stargazerCount description }`; }).join("\n")}\n}`;
+  const q = `{\n${slice.map((k, j) => { const [o, n] = k.split("/"); return `a${j}: repository(owner:${JSON.stringify(o)}, name:${JSON.stringify(n)}) { stargazerCount description licenseInfo { spdxId } readme: object(expression:"HEAD:README.md") { ... on Blob { text } } }`; }).join("\n")}\n}`;
   let out = "";
   try { out = execFileSync("gh", ["api", "graphql", "-f", `query=${q}`], { encoding: "utf-8", maxBuffer: 16 * 1024 * 1024 }); }
   catch (e) { out = e && typeof e.stdout === "string" ? e.stdout : ""; }
@@ -154,11 +154,13 @@ for (const r of feed.new || []) {
   // null: a row of this repository holds the slug already. Another repository's row holding it gives -2, -3.
   const slug = freeSlug(own, url, cat.components);
   if (!slug) { skipped++; continue; }
-  const type = typeOf(r.name, url, fetched.get(repoKey(url))?.description || "");
+  const repo = fetched.get(repoKey(url));
+  const about = (repo?.description || "").trim() || readmeLine(repo?.readme?.text, repoKey(url));
+  const type = typeOf(r.name, url, repo?.description || ""); // never on the README: a paper's first line names what it studies
   const frontmatter = {
     name: slug, ...(titleFor(own, slug) ? { title: titleFor(own, slug) } : {}), type,
-    description: (fetched.get(repoKey(url))?.description || "").trim() || `${r.name}: cited by ${r.mentions} practitioner note${r.mentions === 1 ? "" : "s"} in the Sentinel brain.`,
-    source_repo: repoKey(url), source_url: url, license: "unknown", cli_compat: CLI_COMPAT,
+    description: about || `${r.name}: cited by ${r.mentions} practitioner note${r.mentions === 1 ? "" : "s"} in the Sentinel brain.`,
+    source_repo: repoKey(url), source_url: url, license: licenceOf(repo?.licenseInfo?.spdxId), cli_compat: CLI_COMPAT,
     maturity: "experimental", stars: typeof r.stars === "number" ? r.stars : null, eval_score: trial ? trial.eval_score : null, mentions: r.mentions, verified_at: today,
     related: [], tags: [`${SOURCE}-feed`, type],
   };

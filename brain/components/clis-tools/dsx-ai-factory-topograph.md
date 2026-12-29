@@ -5,7 +5,7 @@ description: >
   A toolkit for discovering cluster network topology.
 source_repo: dsx-ai-factory/topograph
 source_url: https://github.com/dsx-ai-factory/topograph
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 218

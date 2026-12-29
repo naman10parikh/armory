@@ -3,7 +3,7 @@ name: legox-lego-rl
 type: clis-tools
 source_repo: LegoX/Lego-RL
 source_url: https://github.com/LegoX/Lego-RL
-license: unknown
+license: Apache-2.0
 ---
 # legox-lego-rl
 

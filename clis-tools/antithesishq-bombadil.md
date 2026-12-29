@@ -3,7 +3,7 @@ name: antithesishq-bombadil
 type: clis-tools
 source_repo: antithesishq/bombadil
 source_url: https://github.com/antithesishq/bombadil
-license: unknown
+license: MIT
 ---
 # antithesishq-bombadil
 

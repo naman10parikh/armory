@@ -5,7 +5,7 @@ description: >
   The design language that makes your AI harness better at design.
 source_repo: pbakaus/impeccable
 source_url: https://github.com/pbakaus/impeccable
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 131979

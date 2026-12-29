@@ -3,7 +3,7 @@ name: google-research-ple
 type: clis-tools
 source_repo: google-research/ple
 source_url: https://github.com/google-research/ple
-license: unknown
+license: Apache-2.0
 ---
 # google-research-ple
 

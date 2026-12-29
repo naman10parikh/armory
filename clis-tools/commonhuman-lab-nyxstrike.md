@@ -3,7 +3,7 @@ name: commonhuman-lab-nyxstrike
 type: clis-tools
 source_repo: CommonHuman-Lab/nyxstrike
 source_url: https://github.com/CommonHuman-Lab/nyxstrike
-license: unknown
+license: custom, see the repository
 ---
 # commonhuman-lab-nyxstrike
 

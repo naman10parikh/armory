@@ -5,7 +5,7 @@ description: >
   Experience-Driven Black-Box Cost Control for Coding Agents
 source_repo: microsoft/TokenEconomizer
 source_url: https://github.com/microsoft/TokenEconomizer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9743

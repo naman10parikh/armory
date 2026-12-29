@@ -5,7 +5,7 @@ description: >
   agent-recovery-harm: cited by 1 practitioner note in the Sentinel brain.
 source_repo: flame-stream/agent-recovery-harm
 source_url: https://github.com/flame-stream/agent-recovery-harm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

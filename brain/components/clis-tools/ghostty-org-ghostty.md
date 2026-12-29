@@ -5,7 +5,7 @@ description: >
   👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 source_repo: ghostty-org/ghostty
 source_url: https://github.com/ghostty-org/ghostty
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 65520

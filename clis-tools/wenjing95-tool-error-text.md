@@ -3,7 +3,7 @@ name: wenjing95-tool-error-text
 type: clis-tools
 source_repo: WenJing95/tool-error-text
 source_url: https://github.com/WenJing95/tool-error-text
-license: unknown
+license: custom, see the repository
 ---
 # wenjing95-tool-error-text
 

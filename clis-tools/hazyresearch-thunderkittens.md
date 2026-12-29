@@ -3,7 +3,7 @@ name: hazyresearch-thunderkittens
 type: clis-tools
 source_repo: HazyResearch/ThunderKittens
 source_url: https://github.com/HazyResearch/ThunderKittens
-license: unknown
+license: MIT
 ---
 # hazyresearch-thunderkittens
 

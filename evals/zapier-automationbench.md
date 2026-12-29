@@ -3,7 +3,7 @@ name: zapier-automationbench
 type: evals
 source_repo: zapier/AutomationBench
 source_url: https://github.com/zapier/AutomationBench
-license: unknown
+license: custom, see the repository
 ---
 # zapier-automationbench
 

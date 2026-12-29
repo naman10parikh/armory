@@ -5,7 +5,7 @@ description: >
   Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.
 source_repo: ethanplusai/sellbird
 source_url: https://github.com/ethanplusai/sellbird
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12637

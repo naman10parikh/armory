@@ -5,7 +5,7 @@ description: >
   StepJack: cited by 1 practitioner note in the Sentinel brain.
 source_repo: BorealisAI/StepJack
 source_url: https://github.com/BorealisAI/StepJack
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

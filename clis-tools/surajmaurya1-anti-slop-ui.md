@@ -3,7 +3,7 @@ name: surajmaurya1-anti-slop-ui
 type: clis-tools
 source_repo: Surajmaurya1/anti-slop-ui
 source_url: https://github.com/Surajmaurya1/anti-slop-ui
-license: unknown
+license: MIT
 ---
 # surajmaurya1-anti-slop-ui
 

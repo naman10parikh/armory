@@ -3,7 +3,7 @@ name: cognizant-ai-lab-terralingua
 type: clis-tools
 source_repo: cognizant-ai-lab/terralingua
 source_url: https://github.com/cognizant-ai-lab/terralingua
-license: unknown
+license: Apache-2.0
 ---
 # cognizant-ai-lab-terralingua
 

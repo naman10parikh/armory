@@ -5,7 +5,7 @@ description: >
   User Profile-Based Long-Term Memory for AI Chatbot Applications.
 source_repo: memodb-io/memobase
 source_url: https://github.com/memodb-io/memobase
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2991

@@ -5,7 +5,7 @@ description: >
   An AI Hedge Fund Team
 source_repo: virattt/ai-hedge-fund
 source_url: https://github.com/virattt/ai-hedge-fund
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 65308

@@ -3,7 +3,7 @@ name: geneontology-go-jupyter
 type: clis-tools
 source_repo: geneontology/go-jupyter
 source_url: https://github.com/geneontology/go-jupyter
-license: unknown
+license: BSD-3-Clause
 ---
 # geneontology-go-jupyter
 

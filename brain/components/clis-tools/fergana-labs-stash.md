@@ -5,7 +5,7 @@ description: >
   Open-source infrastructure for agents that learn from experience. Capture production traces and turn lessons into reusable knowledge and skills.
 source_repo: Fergana-Labs/stash
 source_url: https://github.com/Fergana-Labs/stash
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 348

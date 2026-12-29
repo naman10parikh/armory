@@ -5,7 +5,7 @@ description: >
   Claude Code plugin: run the Antigravity CLI (Gemini) as a collaborating sub-agent with intelligent model routing across the SDLC. Community project; not affiliated with Google/Anthropic.
 source_repo: yuting0624/antigravity-for-claude-code
 source_url: https://github.com/yuting0624/antigravity-for-claude-code
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 609

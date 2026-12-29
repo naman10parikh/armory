@@ -3,7 +3,7 @@ name: obsidianmd-obsidian-api
 type: clis-tools
 source_repo: obsidianmd/obsidian-api
 source_url: https://github.com/obsidianmd/obsidian-api
-license: unknown
+license: MIT
 ---
 # obsidianmd-obsidian-api
 

@@ -3,7 +3,7 @@ name: tamarin-prover-tamarin-prover
 type: clis-tools
 source_repo: tamarin-prover/tamarin-prover
 source_url: https://github.com/tamarin-prover/tamarin-prover
-license: unknown
+license: GPL-3.0
 ---
 # tamarin-prover-tamarin-prover
 

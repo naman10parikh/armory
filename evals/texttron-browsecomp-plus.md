@@ -3,7 +3,7 @@ name: texttron-browsecomp-plus
 type: evals
 source_repo: texttron/BrowseComp-Plus
 source_url: https://github.com/texttron/BrowseComp-Plus
-license: unknown
+license: MIT
 ---
 # texttron-browsecomp-plus
 

@@ -3,7 +3,7 @@ name: aristoapp-awesome-second-brain
 type: clis-tools
 source_repo: aristoapp/awesome-second-brain
 source_url: https://github.com/aristoapp/awesome-second-brain
-license: unknown
+license: Apache-2.0
 ---
 # aristoapp-awesome-second-brain
 

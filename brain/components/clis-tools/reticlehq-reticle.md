@@ -5,7 +5,7 @@ description: >
   AI agents can generate code, but still struggle to understand what they build. Reticle brings Jev-style machine-native runtime perception to web & desktop applications.
 source_repo: reticlehq/reticle
 source_url: https://github.com/reticlehq/reticle
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1377

@@ -5,7 +5,7 @@ description: >
   [ICLR 2026] The Tool Decathlon: Benchmarking Language Agents for Diverse, Realistic, and Long-Horizon Task Execution
 source_repo: hkust-nlp/Toolathlon
 source_url: https://github.com/hkust-nlp/Toolathlon
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 525

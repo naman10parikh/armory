@@ -3,7 +3,7 @@ name: lyramakesmusic-neuron-explorer
 type: clis-tools
 source_repo: lyramakesmusic/neuron-explorer
 source_url: https://github.com/lyramakesmusic/neuron-explorer
-license: unknown
+license: MIT
 ---
 # lyramakesmusic-neuron-explorer
 

@@ -5,7 +5,7 @@ description: >
   Tile primitives for speedy kernels
 source_repo: HazyResearch/ThunderKittens
 source_url: https://github.com/HazyResearch/ThunderKittens
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3846

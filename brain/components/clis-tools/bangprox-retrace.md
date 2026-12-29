@@ -2,7 +2,7 @@
 name: bangprox-retrace
 type: clis-tools
 description: >
-  ReTrace: cited by 1 practitioner note in the Sentinel brain.
+  ReTRACE systematically analyzes the recovery behavior of computer-use agents by introducing Transition-Consistent Recovery and goal-oriented action replay, enabling reliable characterization of agents' ability to...
 source_repo: BangProx/ReTRACE
 source_url: https://github.com/BangProx/ReTRACE
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-23T09:57:14Z"
 ---
 ## What it is
-ReTrace: cited by 1 practitioner note in the Sentinel brain.
+ReTRACE systematically analyzes the recovery behavior of computer-use agents by introducing Transition-Consistent Recovery and goal-oriented action replay, enabling reliable characterization of agents' ability to...
 
 ## When to use it
 See the source: https://github.com/BangProx/ReTRACE

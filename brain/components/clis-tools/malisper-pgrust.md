@@ -5,7 +5,7 @@ description: >
   Postgres rewritten in Rust, now faster than Postgres and Clickhouse
 source_repo: malisper/pgrust
 source_url: https://github.com/malisper/pgrust
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6946

@@ -5,7 +5,7 @@ description: >
   Agent S: the state-of-the-art open source computer use agents
 source_repo: simular-ai/agent-s
 source_url: https://github.com/simular-ai/agent-s
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13329

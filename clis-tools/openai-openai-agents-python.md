@@ -3,7 +3,7 @@ name: openai-openai-agents-python
 type: clis-tools
 source_repo: openai/openai-agents-python
 source_url: https://github.com/openai/openai-agents-python
-license: unknown
+license: MIT
 ---
 # openai-openai-agents-python
 

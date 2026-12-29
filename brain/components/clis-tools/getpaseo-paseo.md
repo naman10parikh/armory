@@ -5,7 +5,7 @@ description: >
   Orchestrate multiple coding agents from desktop and mobile
 source_repo: getpaseo/paseo
 source_url: https://github.com/getpaseo/paseo
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29106

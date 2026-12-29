@@ -3,7 +3,7 @@ name: trufflesecurity-trufflehog
 type: clis-tools
 source_repo: trufflesecurity/trufflehog
 source_url: https://github.com/trufflesecurity/trufflehog
-license: unknown
+license: AGPL-3.0
 ---
 # trufflesecurity-trufflehog
 

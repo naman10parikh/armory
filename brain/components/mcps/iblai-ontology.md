@@ -5,7 +5,7 @@ description: >
   On-premise knowledge layer that makes an organization's existing systems (PeopleSoft, Snowflake, Canvas, Salesforce, …) queryable by AI agents over MCP — no data extraction, your data stays in your network.
 source_repo: iblai/ontology
 source_url: https://github.com/iblai/ontology
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 23

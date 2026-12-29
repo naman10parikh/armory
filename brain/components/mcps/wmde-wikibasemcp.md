@@ -5,7 +5,7 @@ description: >
   An MCP server for Wikibase instances.
 source_repo: wmde/WikibaseMCP
 source_url: https://github.com/wmde/WikibaseMCP
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

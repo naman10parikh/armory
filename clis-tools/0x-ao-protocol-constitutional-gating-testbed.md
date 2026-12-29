@@ -3,7 +3,7 @@ name: 0x-ao-protocol-constitutional-gating-testbed
 type: clis-tools
 source_repo: 0x-AO-Protocol/constitutional-gating-testbed
 source_url: https://github.com/0x-AO-Protocol/constitutional-gating-testbed
-license: unknown
+license: MIT
 ---
 # 0x-ao-protocol-constitutional-gating-testbed
 

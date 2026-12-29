@@ -3,7 +3,7 @@ name: michael-denyer-agent-formal-verify
 type: clis-tools
 source_repo: michael-denyer/agent-formal-verify
 source_url: https://github.com/michael-denyer/agent-formal-verify
-license: unknown
+license: GPL-3.0
 ---
 # michael-denyer-agent-formal-verify
 

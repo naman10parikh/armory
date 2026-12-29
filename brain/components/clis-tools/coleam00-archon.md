@@ -5,7 +5,7 @@ description: >
   The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
 source_repo: coleam00/Archon
 source_url: https://github.com/coleam00/Archon
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 24224

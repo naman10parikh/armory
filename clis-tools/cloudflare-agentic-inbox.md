@@ -3,7 +3,7 @@ name: cloudflare-agentic-inbox
 type: clis-tools
 source_repo: cloudflare/agentic-inbox
 source_url: https://github.com/cloudflare/agentic-inbox
-license: unknown
+license: Apache-2.0
 ---
 # cloudflare-agentic-inbox
 

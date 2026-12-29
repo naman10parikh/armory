@@ -3,7 +3,7 @@ name: tryghost-ghost
 type: clis-tools
 source_repo: TryGhost/Ghost
 source_url: https://github.com/TryGhost/Ghost
-license: unknown
+license: MIT
 ---
 # tryghost-ghost
 

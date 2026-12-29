@@ -3,7 +3,7 @@ name: corespeed-io-lore
 type: memory
 source_repo: corespeed-io/lore
 source_url: https://github.com/corespeed-io/lore
-license: unknown
+license: MIT
 ---
 # corespeed-io-lore
 

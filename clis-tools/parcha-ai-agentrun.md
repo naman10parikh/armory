@@ -3,7 +3,7 @@ name: parcha-ai-agentrun
 type: clis-tools
 source_repo: parcha-ai/agentrun
 source_url: https://github.com/parcha-ai/agentrun
-license: unknown
+license: Apache-2.0
 ---
 # parcha-ai-agentrun
 

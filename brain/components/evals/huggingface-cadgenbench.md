@@ -5,7 +5,7 @@ description: >
   A benchmark for AI-driven CAD generation and editing
 source_repo: huggingface/cadgenbench
 source_url: https://github.com/huggingface/cadgenbench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 166

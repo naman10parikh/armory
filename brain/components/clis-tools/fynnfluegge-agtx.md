@@ -5,7 +5,7 @@ description: >
   🏄🏼‍♂️ The blackboard for coding agents - agentic development environment for claude code, codex, cursor, opencode, grok and more.
 source_repo: fynnfluegge/agtx
 source_url: https://github.com/fynnfluegge/agtx
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1771

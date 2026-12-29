@@ -5,7 +5,7 @@ description: >
   Turn expensive prompts into cheap fine-tuned models
 source_repo: OpenPipe/OpenPipe
 source_url: https://github.com/OpenPipe/OpenPipe
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2840

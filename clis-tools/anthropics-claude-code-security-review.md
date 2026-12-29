@@ -3,7 +3,7 @@ name: anthropics-claude-code-security-review
 type: clis-tools
 source_repo: anthropics/claude-code-security-review
 source_url: https://github.com/anthropics/claude-code-security-review
-license: unknown
+license: MIT
 ---
 # anthropics-claude-code-security-review
 

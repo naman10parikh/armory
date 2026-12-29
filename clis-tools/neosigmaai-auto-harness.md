@@ -3,7 +3,7 @@ name: neosigmaai-auto-harness
 type: clis-tools
 source_repo: neosigmaai/auto-harness
 source_url: https://github.com/neosigmaai/auto-harness
-license: unknown
+license: MIT
 ---
 # neosigmaai-auto-harness
 

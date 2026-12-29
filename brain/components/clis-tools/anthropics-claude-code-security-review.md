@@ -5,7 +5,7 @@ description: >
   An AI-powered security review GitHub Action using Claude to analyze code changes for security vulnerabilities.
 source_repo: anthropics/claude-code-security-review
 source_url: https://github.com/anthropics/claude-code-security-review
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7516

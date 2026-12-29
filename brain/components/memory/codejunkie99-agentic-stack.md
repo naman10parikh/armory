@@ -5,7 +5,7 @@ description: >
   One brain, many harnesses. Portable .agent/ folder (memory + skills + protocols) that plugs into Claude Code, Cursor, Windsurf, OpenCode, OpenClaw, Hermes, or DIY Python — and keeps its knowledge when you switch.
 source_repo: codejunkie99/agentic-stack
 source_url: https://github.com/codejunkie99/agentic-stack
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2333

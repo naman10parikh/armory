@@ -3,7 +3,7 @@ name: rsms-inter
 type: clis-tools
 source_repo: rsms/inter
 source_url: https://github.com/rsms/inter
-license: unknown
+license: OFL-1.1
 ---
 # rsms-inter
 

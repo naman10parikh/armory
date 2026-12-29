@@ -5,7 +5,7 @@ description: >
   Mini Amusement Parks (MAPs) is a challenging amusement park business simulator designed for AI research. MAPs tests a player's ability to plan across long horizons, actively learn the dynamics of the enviornment, be adaptable to stochastic outcomes, and reason about spatial relationships.
 source_repo: Skyfall-Research/MAPs
 source_url: https://github.com/Skyfall-Research/MAPs
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17

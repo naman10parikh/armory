@@ -3,7 +3,7 @@ name: openclaw-imsgcrawl
 type: clis-tools
 source_repo: openclaw/imsgcrawl
 source_url: https://github.com/openclaw/imsgcrawl
-license: unknown
+license: MIT
 ---
 # openclaw-imsgcrawl
 

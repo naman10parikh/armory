@@ -3,7 +3,7 @@ name: pizza-bot-app-pizza-bot
 type: clis-tools
 source_repo: pizza-bot-app/pizza-bot
 source_url: https://github.com/pizza-bot-app/pizza-bot
-license: unknown
+license: Apache-2.0
 ---
 # pizza-bot-app-pizza-bot
 

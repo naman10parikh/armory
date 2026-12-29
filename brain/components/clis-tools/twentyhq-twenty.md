@@ -5,7 +5,7 @@ description: >
   The open alternative to Salesforce, designed for AI.
 source_repo: twentyhq/twenty
 source_url: https://github.com/twentyhq/twenty
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 62670

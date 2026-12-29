@@ -5,7 +5,7 @@ description: >
   Specification and documentation for the Model Context Protocol
 source_repo: modelcontextprotocol/modelcontextprotocol
 source_url: https://github.com/modelcontextprotocol/modelcontextprotocol
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10030

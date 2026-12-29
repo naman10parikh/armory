@@ -5,7 +5,7 @@ description: >
   MetricFlow allows you to define, build, and maintain metrics in code.
 source_repo: dbt-labs/metricflow
 source_url: https://github.com/dbt-labs/metricflow
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1964

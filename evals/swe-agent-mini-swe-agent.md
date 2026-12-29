@@ -3,7 +3,7 @@ name: swe-agent-mini-swe-agent
 type: evals
 source_repo: SWE-agent/mini-swe-agent
 source_url: https://github.com/SWE-agent/mini-swe-agent
-license: unknown
+license: MIT
 ---
 # swe-agent-mini-swe-agent
 

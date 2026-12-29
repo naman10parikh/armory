@@ -3,7 +3,7 @@ name: cjpais-handy
 type: clis-tools
 source_repo: cjpais/Handy
 source_url: https://github.com/cjpais/Handy
-license: unknown
+license: MIT
 ---
 # cjpais-handy
 

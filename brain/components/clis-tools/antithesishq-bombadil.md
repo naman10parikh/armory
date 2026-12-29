@@ -5,7 +5,7 @@ description: >
   Property-based testing for web and terminal UIs
 source_repo: antithesishq/bombadil
 source_url: https://github.com/antithesishq/bombadil
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4419

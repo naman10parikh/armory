@@ -5,7 +5,7 @@ description: >
   Checks what an AI agent says it did against signed records of what its tools did, and flags the claims the records don't support.
 source_repo: AlienatedAliens/epistemic-guard
 source_url: https://github.com/AlienatedAliens/epistemic-guard
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

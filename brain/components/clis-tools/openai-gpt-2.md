@@ -5,7 +5,7 @@ description: >
   Code for the paper "Language Models are Unsupervised Multitask Learners"
 source_repo: openai/gpt-2
 source_url: https://github.com/openai/gpt-2
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25013

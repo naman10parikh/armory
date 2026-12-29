@@ -3,7 +3,7 @@ name: tencent-weviscut
 type: clis-tools
 source_repo: Tencent/WeVisCut
 source_url: https://github.com/Tencent/WeVisCut
-license: unknown
+license: custom, see the repository
 ---
 # tencent-weviscut
 

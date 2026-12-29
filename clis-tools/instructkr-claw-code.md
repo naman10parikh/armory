@@ -3,7 +3,7 @@ name: instructkr-claw-code
 type: clis-tools
 source_repo: instructkr/claw-code
 source_url: https://github.com/instructkr/claw-code
-license: unknown
+license: MIT
 ---
 # instructkr-claw-code
 

@@ -3,7 +3,7 @@ name: nutlope-roomgpt
 type: clis-tools
 source_repo: Nutlope/roomGPT
 source_url: https://github.com/Nutlope/roomGPT
-license: unknown
+license: MIT
 ---
 # nutlope-roomgpt
 

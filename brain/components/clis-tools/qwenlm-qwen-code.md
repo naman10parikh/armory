@@ -5,7 +5,7 @@ description: >
   An open-source AI coding agent that lives in your terminal.
 source_repo: QwenLM/qwen-code
 source_url: https://github.com/QwenLM/qwen-code
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31557

@@ -3,7 +3,7 @@ name: agricidaniel-claude-shorts
 type: clis-tools
 source_repo: AgriciDaniel/claude-shorts
 source_url: https://github.com/AgriciDaniel/claude-shorts
-license: unknown
+license: MIT
 ---
 # agricidaniel-claude-shorts
 

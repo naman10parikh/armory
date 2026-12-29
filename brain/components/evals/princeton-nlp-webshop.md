@@ -5,7 +5,7 @@ description: >
   [NeurIPS 2022] 🛒WebShop: Towards Scalable Real-World Web Interaction with Grounded Language Agents
 source_repo: princeton-nlp/WebShop
 source_url: https://github.com/princeton-nlp/WebShop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 623

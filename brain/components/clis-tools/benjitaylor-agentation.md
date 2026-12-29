@@ -5,7 +5,7 @@ description: >
   The visual feedback tool for agents.
 source_repo: benjitaylor/agentation
 source_url: https://github.com/benjitaylor/agentation
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5740

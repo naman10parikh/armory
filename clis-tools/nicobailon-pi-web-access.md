@@ -3,7 +3,7 @@ name: nicobailon-pi-web-access
 type: clis-tools
 source_repo: nicobailon/pi-web-access
 source_url: https://github.com/nicobailon/pi-web-access
-license: unknown
+license: MIT
 ---
 # nicobailon-pi-web-access
 

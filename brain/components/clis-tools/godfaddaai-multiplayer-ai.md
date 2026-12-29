@@ -5,7 +5,7 @@ description: >
   Make Codex and Claude Code sessions multiplayer from the terminal.
 source_repo: godfaddaai/multiplayer-ai
 source_url: https://github.com/godfaddaai/multiplayer-ai
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21

@@ -3,7 +3,7 @@ name: getpaseo-paseo
 type: clis-tools
 source_repo: getpaseo/paseo
 source_url: https://github.com/getpaseo/paseo
-license: unknown
+license: custom, see the repository
 ---
 # getpaseo-paseo
 

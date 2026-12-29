@@ -5,7 +5,7 @@ description: >
   Muon is an optimizer for hidden layers in neural networks
 source_repo: KellerJordan/Muon
 source_url: https://github.com/KellerJordan/Muon
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2990

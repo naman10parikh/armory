@@ -5,7 +5,7 @@ description: >
   Sun et al. Distributed AI agents enable comprehensive discovery of biological insights at scale
 source_repo: jinlabneurogenomics/distributed_agent
 source_url: https://github.com/jinlabneurogenomics/distributed_agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 47

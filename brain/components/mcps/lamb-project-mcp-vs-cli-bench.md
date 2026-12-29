@@ -5,7 +5,7 @@ description: >
   An open benchmark comparing MCP tool use against CLI tool use across agent scaffoldings and models.
 source_repo: Lamb-Project/mcp-vs-cli-bench
 source_url: https://github.com/Lamb-Project/mcp-vs-cli-bench
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

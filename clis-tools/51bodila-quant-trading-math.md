@@ -3,7 +3,7 @@ name: 51bodila-quant-trading-math
 type: clis-tools
 source_repo: 51bodila/quant-trading-math
 source_url: https://github.com/51bodila/quant-trading-math
-license: unknown
+license: MIT
 ---
 # 51bodila-quant-trading-math
 

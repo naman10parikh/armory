@@ -3,7 +3,7 @@ name: tauricresearch-tradingagents
 type: clis-tools
 source_repo: TauricResearch/TradingAgents
 source_url: https://github.com/TauricResearch/TradingAgents
-license: unknown
+license: Apache-2.0
 ---
 # tauricresearch-tradingagents
 

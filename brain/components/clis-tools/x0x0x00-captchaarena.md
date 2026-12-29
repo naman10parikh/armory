@@ -5,7 +5,7 @@ description: >
   Code for CaptchaArena: a live dataset server for 20 interactive CAPTCHA types, a screenshot-only computer-use agent, and tools for browsing the 50K-puzzle dataset and agent trajectories.
 source_repo: X0X0X00/CaptchaArena
 source_url: https://github.com/X0X0X00/CaptchaArena
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14

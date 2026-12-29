@@ -5,7 +5,7 @@ description: >
   LimoBench: cited by 1 practitioner note in the Sentinel brain.
 source_repo: purduedb/limo-bench
 source_url: https://github.com/purduedb/limo-bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

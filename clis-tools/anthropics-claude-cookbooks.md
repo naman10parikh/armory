@@ -3,7 +3,7 @@ name: anthropics-claude-cookbooks
 type: clis-tools
 source_repo: anthropics/claude-cookbooks
 source_url: https://github.com/anthropics/claude-cookbooks
-license: unknown
+license: MIT
 ---
 # anthropics-claude-cookbooks
 

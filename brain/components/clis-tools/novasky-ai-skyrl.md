@@ -5,7 +5,7 @@ description: >
   SkyRL: A Modular Full-stack RL Library for LLMs
 source_repo: NovaSky-AI/SkyRL
 source_url: https://github.com/NovaSky-AI/SkyRL
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2642

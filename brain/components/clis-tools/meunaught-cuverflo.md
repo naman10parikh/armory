@@ -2,7 +2,7 @@
 name: meunaught-cuverflo
 type: clis-tools
 description: >
-  CuVerFlo: cited by 1 practitioner note in the Sentinel brain.
+  An agentic harness for generating formally verified Rust CUDA kernels: a coding agent writes a Rust kernel and a Verus proof that it meets a task's specification, and every answer is graded by the same pipeline.
 source_repo: meunaught/CuVerFlo
 source_url: https://github.com/meunaught/CuVerFlo
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-19T17:49:43Z"
 ---
 ## What it is
-CuVerFlo: cited by 1 practitioner note in the Sentinel brain.
+An agentic harness for generating formally verified Rust CUDA kernels: a coding agent writes a Rust kernel and a Verus proof that it meets a task's specification, and every answer is graded by the same pipeline.
 
 ## When to use it
 See the source: https://github.com/meunaught/CuVerFlo

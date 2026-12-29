@@ -3,7 +3,7 @@ name: hkust-nlp-loca-bench
 type: evals
 source_repo: hkust-nlp/LOCA-bench
 source_url: https://github.com/hkust-nlp/LOCA-bench
-license: unknown
+license: MIT
 ---
 # hkust-nlp-loca-bench
 

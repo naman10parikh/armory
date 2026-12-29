@@ -5,7 +5,7 @@ description: >
   The open source coding agent.
 source_repo: anomalyco/opencode
 source_url: https://github.com/anomalyco/opencode
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 236299

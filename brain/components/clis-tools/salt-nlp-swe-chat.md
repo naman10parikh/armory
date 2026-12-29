@@ -5,7 +5,7 @@ description: >
   SWE-chat: Coding Agent Interactions From Real Users in the Wild
 source_repo: SALT-NLP/SWE-chat
 source_url: https://github.com/SALT-NLP/SWE-chat
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 48

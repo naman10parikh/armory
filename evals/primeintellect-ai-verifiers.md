@@ -3,7 +3,7 @@ name: primeintellect-ai-verifiers
 type: evals
 source_repo: PrimeIntellect-ai/verifiers
 source_url: https://github.com/PrimeIntellect-ai/verifiers
-license: unknown
+license: MIT
 ---
 # primeintellect-ai-verifiers
 

@@ -5,7 +5,7 @@ description: >
   Multi-harness agentic plugin marketplace for Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, and Google Antigravity
 source_repo: wshobson/agents
 source_url: https://github.com/wshobson/agents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 44188

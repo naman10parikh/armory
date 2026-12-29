@@ -5,7 +5,7 @@ description: >
   Awesome list for AI agent harness engineering: tools, patterns, evals, memory, MCP, permissions, observability, and orchestration.
 source_repo: ai-boost/awesome-harness-engineering
 source_url: https://github.com/ai-boost/awesome-harness-engineering
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5462

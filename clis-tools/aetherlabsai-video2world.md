@@ -3,7 +3,7 @@ name: aetherlabsai-video2world
 type: clis-tools
 source_repo: AetherLabsAI/Video2World
 source_url: https://github.com/AetherLabsAI/Video2World
-license: unknown
+license: Apache-2.0
 ---
 # aetherlabsai-video2world
 

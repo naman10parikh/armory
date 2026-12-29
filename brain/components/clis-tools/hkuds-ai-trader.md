@@ -5,7 +5,7 @@ description: >
   "AI-Trader: 100% Fully-Automated Agent-Native Trading"
 source_repo: HKUDS/AI-Trader
 source_url: https://github.com/HKUDS/AI-Trader
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 23768

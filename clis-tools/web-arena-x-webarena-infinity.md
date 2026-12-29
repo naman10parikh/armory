@@ -3,7 +3,7 @@ name: web-arena-x-webarena-infinity
 type: clis-tools
 source_repo: web-arena-x/webarena-infinity
 source_url: https://github.com/web-arena-x/webarena-infinity
-license: unknown
+license: MIT
 ---
 # web-arena-x-webarena-infinity
 

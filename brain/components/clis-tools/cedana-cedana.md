@@ -5,7 +5,7 @@ description: >
   Orchestrated process and container checkpointing
 source_repo: cedana/cedana
 source_url: https://github.com/cedana/cedana
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 140

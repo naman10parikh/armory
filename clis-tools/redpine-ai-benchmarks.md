@@ -3,7 +3,7 @@ name: redpine-ai-benchmarks
 type: clis-tools
 source_repo: redpine-ai/benchmarks
 source_url: https://github.com/redpine-ai/benchmarks
-license: unknown
+license: MIT
 ---
 # redpine-ai-benchmarks
 

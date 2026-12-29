@@ -3,7 +3,7 @@ name: uber-research-page-benchmark
 type: evals
 source_repo: uber-research/page-benchmark
 source_url: https://github.com/uber-research/page-benchmark
-license: unknown
+license: custom, see the repository
 ---
 # uber-research-page-benchmark
 

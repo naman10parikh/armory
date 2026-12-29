@@ -3,7 +3,7 @@ name: mohamed7415-fpverify
 type: clis-tools
 source_repo: Mohamed7415/fpverify
 source_url: https://github.com/Mohamed7415/fpverify
-license: unknown
+license: MIT
 ---
 # mohamed7415-fpverify
 

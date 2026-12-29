@@ -5,7 +5,7 @@ description: >
   Kata Containers is an open source project and community working to build a standard implementation of lightweight Virtual Machines (VMs) that feel and perform like containers, but provide the workload isolation and security advantages of VMs. https://katacontainers.io/
 source_repo: kata-containers/kata-containers
 source_url: https://github.com/kata-containers/kata-containers
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9410

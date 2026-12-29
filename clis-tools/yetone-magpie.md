@@ -3,7 +3,7 @@ name: yetone-magpie
 type: clis-tools
 source_repo: yetone/magpie
 source_url: https://github.com/yetone/magpie
-license: unknown
+license: MIT
 ---
 # yetone-magpie
 

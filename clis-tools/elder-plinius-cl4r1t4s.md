@@ -3,7 +3,7 @@ name: elder-plinius-cl4r1t4s
 type: clis-tools
 source_repo: elder-plinius/CL4R1T4S
 source_url: https://github.com/elder-plinius/CL4R1T4S
-license: unknown
+license: AGPL-3.0
 ---
 # elder-plinius-cl4r1t4s
 

@@ -5,7 +5,7 @@ description: >
   Open Source Company Brain
 source_repo: agno-agi/scout
 source_url: https://github.com/agno-agi/scout
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 762

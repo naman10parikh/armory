@@ -3,7 +3,7 @@ name: droidrun-mobilerun
 type: clis-tools
 source_repo: droidrun/mobilerun
 source_url: https://github.com/droidrun/mobilerun
-license: unknown
+license: MIT
 ---
 # droidrun-mobilerun
 

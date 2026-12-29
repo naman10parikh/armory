@@ -5,7 +5,7 @@ description: >
   Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 source_repo: unslothai/unsloth
 source_url: https://github.com/unslothai/unsloth
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 85205

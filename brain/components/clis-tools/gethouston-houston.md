@@ -5,7 +5,7 @@ description: >
   Open source platform for AI-native products. Pre-built AI agents with real tools and 1000+ integrations, in a Rust engine + Tauri desktop app. Free forever.
 source_repo: gethouston/houston
 source_url: https://github.com/gethouston/houston
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 128

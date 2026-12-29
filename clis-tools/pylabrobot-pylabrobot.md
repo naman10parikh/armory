@@ -3,7 +3,7 @@ name: pylabrobot-pylabrobot
 type: clis-tools
 source_repo: PyLabRobot/pylabrobot
 source_url: https://github.com/PyLabRobot/pylabrobot
-license: unknown
+license: MIT
 ---
 # pylabrobot-pylabrobot
 

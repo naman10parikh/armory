@@ -5,7 +5,7 @@ description: >
   Frame-accurate video review for agents: point at a frame, region or time range in Lavish and hand the note to your coding agent
 source_repo: Kitlee0252/dailies-axi
 source_url: https://github.com/Kitlee0252/dailies-axi
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

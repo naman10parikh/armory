@@ -3,7 +3,7 @@ name: mindcraft-bots-mindcraft
 type: clis-tools
 source_repo: mindcraft-bots/mindcraft
 source_url: https://github.com/mindcraft-bots/mindcraft
-license: unknown
+license: MIT
 ---
 # mindcraft-bots-mindcraft
 

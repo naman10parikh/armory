@@ -5,7 +5,7 @@ description: >
   AI agent security scanner. Detect vulnerabilities in agent configurations, MCP servers, and tool permissions. Available as CLI, GitHub Action, ECC plugin, and GitHub App integration. 🛡️
 source_repo: affaan-m/agentshield
 source_url: https://github.com/affaan-m/agentshield
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1570

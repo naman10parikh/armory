@@ -5,7 +5,7 @@ description: >
   Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 source_repo: KnowifyLab/Understand-Anything
 source_url: https://github.com/KnowifyLab/Understand-Anything
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 98060

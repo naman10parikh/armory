@@ -5,7 +5,7 @@ description: >
   Official Python inference and LoRA trainer package for the LTX-2 audio–video generative model.
 source_repo: Lightricks/LTX-2
 source_url: https://github.com/Lightricks/LTX-2
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10847

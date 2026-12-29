@@ -5,7 +5,7 @@ description: >
   The Open Framework for Building Agents
 source_repo: vercel/eve
 source_url: https://github.com/vercel/eve
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6332

@@ -5,7 +5,7 @@ description: >
   RSI-Audit: Forty Harbor tasks evaluating whether coding agents can detect unfair tests in software-engineering RL environments.
 source_repo: Scalable-Worlds/rsi-audit
 source_url: https://github.com/Scalable-Worlds/rsi-audit
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

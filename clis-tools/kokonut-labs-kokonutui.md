@@ -3,7 +3,7 @@ name: kokonut-labs-kokonutui
 type: clis-tools
 source_repo: kokonut-labs/kokonutui
 source_url: https://github.com/kokonut-labs/kokonutui
-license: unknown
+license: MIT
 ---
 # kokonut-labs-kokonutui
 

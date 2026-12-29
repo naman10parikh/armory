@@ -3,7 +3,7 @@ name: ethanplusai-sellbird
 type: clis-tools
 source_repo: ethanplusai/sellbird
 source_url: https://github.com/ethanplusai/sellbird
-license: unknown
+license: AGPL-3.0
 ---
 # ethanplusai-sellbird
 

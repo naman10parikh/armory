@@ -3,7 +3,7 @@ name: eslint-eslint
 type: clis-tools
 source_repo: eslint/eslint
 source_url: https://github.com/eslint/eslint
-license: unknown
+license: MIT
 ---
 # eslint-eslint
 

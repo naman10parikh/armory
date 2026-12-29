@@ -3,11 +3,11 @@ name: tinyrolls-finpanel
 type: clis-tools
 source_repo: tinyrolls/FinPanel
 source_url: https://github.com/tinyrolls/FinPanel
-license: unknown
+license: MIT
 ---
 # tinyrolls-finpanel
 
-FinPanel: cited by 1 practitioner note in the Sentinel brain.
+FinPanel is an LLM multi-agent trading system that staffs a panel of named trader personas for each stock the way a trading desk does.
 
 **Source:** https://github.com/tinyrolls/FinPanel
 

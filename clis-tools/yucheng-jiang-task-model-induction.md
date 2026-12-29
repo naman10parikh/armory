@@ -3,7 +3,7 @@ name: yucheng-jiang-task-model-induction
 type: clis-tools
 source_repo: Yucheng-Jiang/task-model-induction
 source_url: https://github.com/Yucheng-Jiang/task-model-induction
-license: unknown
+license: Apache-2.0
 ---
 # yucheng-jiang-task-model-induction
 

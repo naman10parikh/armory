@@ -3,7 +3,7 @@ name: stackblitz-bolt-new
 type: clis-tools
 source_repo: stackblitz/bolt.new
 source_url: https://github.com/stackblitz/bolt.new
-license: unknown
+license: MIT
 ---
 # stackblitz-bolt-new
 

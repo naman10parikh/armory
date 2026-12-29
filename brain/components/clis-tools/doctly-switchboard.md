@@ -5,7 +5,7 @@ description: >
   A desktop app for browsing, searching, and managing CLI coding sessions
 source_repo: doctly/switchboard
 source_url: https://github.com/doctly/switchboard
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 380

@@ -3,7 +3,7 @@ name: bingreeky-jit
 type: clis-tools
 source_repo: bingreeky/JIT
 source_url: https://github.com/bingreeky/JIT
-license: unknown
+license: custom, see the repository
 ---
 # bingreeky-jit
 

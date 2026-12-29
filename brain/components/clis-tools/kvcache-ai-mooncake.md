@@ -5,7 +5,7 @@ description: >
   Mooncake is the serving platform for Kimi, a leading LLM service provided by Moonshot AI.
 source_repo: kvcache-ai/Mooncake
 source_url: https://github.com/kvcache-ai/Mooncake
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7364

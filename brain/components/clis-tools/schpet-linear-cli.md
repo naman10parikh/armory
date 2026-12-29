@@ -5,7 +5,7 @@ description: >
   linear without leaving the command line: list, start, and create PRs for linear issues. agent friendly.
 source_repo: schpet/linear-cli
 source_url: https://github.com/schpet/linear-cli
-license: unknown
+license: ISC
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1101

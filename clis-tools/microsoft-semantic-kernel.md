@@ -3,7 +3,7 @@ name: microsoft-semantic-kernel
 type: clis-tools
 source_repo: microsoft/semantic-kernel
 source_url: https://github.com/microsoft/semantic-kernel
-license: unknown
+license: MIT
 ---
 # microsoft-semantic-kernel
 

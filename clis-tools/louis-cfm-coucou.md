@@ -3,7 +3,7 @@ name: louis-cfm-coucou
 type: clis-tools
 source_repo: Louis-CFM/coucou
 source_url: https://github.com/Louis-CFM/coucou
-license: unknown
+license: MIT
 ---
 # louis-cfm-coucou
 

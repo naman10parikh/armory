@@ -3,7 +3,7 @@ name: gnucleus-ai-freecad-validator
 type: evals
 source_repo: gNucleus-AI/freecad-validator
 source_url: https://github.com/gNucleus-AI/freecad-validator
-license: unknown
+license: Apache-2.0
 ---
 # gnucleus-ai-freecad-validator
 

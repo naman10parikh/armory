@@ -3,7 +3,7 @@ name: macpaw-portable-memory
 type: memory
 source_repo: MacPaw/portable-memory
 source_url: https://github.com/MacPaw/portable-memory
-license: unknown
+license: MIT
 ---
 # macpaw-portable-memory
 

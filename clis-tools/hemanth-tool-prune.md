@@ -3,7 +3,7 @@ name: hemanth-tool-prune
 type: clis-tools
 source_repo: hemanth/tool-prune
 source_url: https://github.com/hemanth/tool-prune
-license: unknown
+license: MIT
 ---
 # hemanth-tool-prune
 

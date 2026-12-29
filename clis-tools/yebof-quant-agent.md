@@ -3,7 +3,7 @@ name: yebof-quant-agent
 type: clis-tools
 source_repo: yebof/quant-agent
 source_url: https://github.com/yebof/quant-agent
-license: unknown
+license: MIT
 ---
 # yebof-quant-agent
 

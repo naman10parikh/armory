@@ -5,7 +5,7 @@ description: >
   Social media content research and marketing skills for Claude Code and Cowork
 source_repo: bradautomates/head-of-content
 source_url: https://github.com/bradautomates/head-of-content
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 354

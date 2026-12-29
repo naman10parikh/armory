@@ -3,11 +3,11 @@ name: scalable-worlds-falselead
 type: clis-tools
 source_repo: Scalable-Worlds/falselead
 source_url: https://github.com/Scalable-Worlds/falselead
-license: unknown
+license: custom, see the repository
 ---
 # scalable-worlds-falselead
 
-FalseLead: cited by 1 practitioner note in the Sentinel brain.
+FalseLead tests whether an AI agent can audit a research record.
 
 **Source:** https://github.com/Scalable-Worlds/falselead
 

@@ -5,7 +5,7 @@ description: >
   Electromagnetic AI Design Suite
 source_repo: c8501024/Hertzon
 source_url: https://github.com/c8501024/Hertzon
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 101

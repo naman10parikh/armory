@@ -3,7 +3,7 @@ name: joonspk-research-genagents
 type: clis-tools
 source_repo: joonspk-research/genagents
 source_url: https://github.com/joonspk-research/genagents
-license: unknown
+license: MIT
 ---
 # joonspk-research-genagents
 

@@ -3,7 +3,7 @@ name: cnblogs-identityserver4
 type: clis-tools
 source_repo: cnblogs/IdentityServer4
 source_url: https://github.com/cnblogs/IdentityServer4
-license: unknown
+license: Apache-2.0
 ---
 # cnblogs-identityserver4
 

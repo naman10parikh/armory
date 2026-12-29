@@ -3,7 +3,7 @@ name: slifronic-magic-tree
 type: clis-tools
 source_repo: Slifronic/magic-tree
 source_url: https://github.com/Slifronic/magic-tree
-license: unknown
+license: MIT
 ---
 # slifronic-magic-tree
 

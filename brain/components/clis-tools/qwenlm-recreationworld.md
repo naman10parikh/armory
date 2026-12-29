@@ -5,7 +5,7 @@ description: >
   RecreationWorld: Scalable and Verifiable Environments for Hybrid Computer-Use Agents
 source_repo: QwenLM/RecreationWorld
 source_url: https://github.com/QwenLM/RecreationWorld
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 128

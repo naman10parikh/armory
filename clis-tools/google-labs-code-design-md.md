@@ -3,7 +3,7 @@ name: google-labs-code-design-md
 type: clis-tools
 source_repo: google-labs-code/design.md
 source_url: https://github.com/google-labs-code/design.md
-license: unknown
+license: Apache-2.0
 ---
 # google-labs-code-design-md
 

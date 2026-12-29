@@ -3,7 +3,7 @@ name: traderalice-openalice
 type: clis-tools
 source_repo: TraderAlice/OpenAlice
 source_url: https://github.com/TraderAlice/OpenAlice
-license: unknown
+license: AGPL-3.0
 ---
 # traderalice-openalice
 

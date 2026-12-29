@@ -5,7 +5,7 @@ description: >
   Open Frontier Intelligence
 source_repo: MoonshotAI/Kimi-K3
 source_url: https://github.com/MoonshotAI/Kimi-K3
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9219

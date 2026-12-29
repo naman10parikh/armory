@@ -5,7 +5,7 @@ description: >
   Go ahead and axolotl questions
 source_repo: axolotl-ai-cloud/axolotl
 source_url: https://github.com/axolotl-ai-cloud/axolotl
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12828

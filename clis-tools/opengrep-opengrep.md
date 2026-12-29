@@ -3,7 +3,7 @@ name: opengrep-opengrep
 type: clis-tools
 source_repo: opengrep/opengrep
 source_url: https://github.com/opengrep/opengrep
-license: unknown
+license: LGPL-2.1
 ---
 # opengrep-opengrep
 

@@ -5,7 +5,7 @@ description: >
   ACE Platform for Agentic Context Engineering
 source_repo: DannyMac180/ace-platform
 source_url: https://github.com/DannyMac180/ace-platform
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 156

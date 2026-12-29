@@ -3,7 +3,7 @@ name: rollinsio-beyond-test-coverage
 type: evals
 source_repo: rollinsio/beyond-test-coverage
 source_url: https://github.com/rollinsio/beyond-test-coverage
-license: unknown
+license: MIT
 ---
 # rollinsio-beyond-test-coverage
 

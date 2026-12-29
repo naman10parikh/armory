@@ -3,7 +3,7 @@ name: backnotprop-pstack
 type: clis-tools
 source_repo: backnotprop/pstack
 source_url: https://github.com/backnotprop/pstack
-license: unknown
+license: MIT
 ---
 # backnotprop-pstack
 

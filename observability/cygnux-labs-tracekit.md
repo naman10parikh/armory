@@ -3,7 +3,7 @@ name: cygnux-labs-tracekit
 type: observability
 source_repo: Cygnux-Labs/Tracekit
 source_url: https://github.com/Cygnux-Labs/Tracekit
-license: unknown
+license: MIT
 ---
 # cygnux-labs-tracekit
 

@@ -3,7 +3,7 @@ name: robertguss-claude-code-toolkit
 type: clis-tools
 source_repo: robertguss/claude-code-toolkit
 source_url: https://github.com/robertguss/claude-code-toolkit
-license: unknown
+license: MIT
 ---
 # robertguss-claude-code-toolkit
 

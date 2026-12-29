@@ -5,7 +5,7 @@ description: >
   ToolHive is an enterprise-grade platform for running and managing Model Context Protocol (MCP) servers.
 source_repo: stacklok/toolhive
 source_url: https://github.com/stacklok/toolhive
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2410

@@ -3,7 +3,7 @@ name: sunblaze-ucb-cybergym
 type: evals
 source_repo: sunblaze-ucb/cybergym
 source_url: https://github.com/sunblaze-ucb/cybergym
-license: unknown
+license: Apache-2.0
 ---
 # sunblaze-ucb-cybergym
 

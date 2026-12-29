@@ -5,7 +5,7 @@ description: >
   ⚡ Fastest way to serve open source ML models to millions
 source_repo: fal-ai/fal
 source_url: https://github.com/fal-ai/fal
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1013

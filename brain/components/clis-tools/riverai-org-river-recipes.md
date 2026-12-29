@@ -5,7 +5,7 @@ description: >
   River Recipes: cited by 1 practitioner note in the Sentinel brain.
 source_repo: riverai-org/river-recipes
 source_url: https://github.com/riverai-org/river-recipes
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 32

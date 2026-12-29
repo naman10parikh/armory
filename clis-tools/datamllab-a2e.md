@@ -3,11 +3,11 @@ name: datamllab-a2e
 type: clis-tools
 source_repo: datamllab/A2E
 source_url: https://github.com/datamllab/A2E
-license: unknown
+license: MIT
 ---
 # datamllab-a2e
 
-A2E: cited by 1 practitioner note in the Sentinel brain.
+A 2 E (Agent Auditing Engine) is an open-source platform for auditing agent harnesses end to end.
 
 **Source:** https://github.com/datamllab/A2E
 

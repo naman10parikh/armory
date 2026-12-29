@@ -3,7 +3,7 @@ name: hindsightai-hindsight
 type: memory
 source_repo: hindsightai/hindsight
 source_url: https://github.com/hindsightai/hindsight
-license: unknown
+license: MIT
 ---
 # hindsightai-hindsight
 

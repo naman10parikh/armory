@@ -5,7 +5,7 @@ description: >
   Example configurations for Warp Factories, defined as files
 source_repo: warpdotdev/warp-factory-examples
 source_url: https://github.com/warpdotdev/warp-factory-examples
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 197

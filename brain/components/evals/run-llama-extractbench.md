@@ -5,7 +5,7 @@ description: >
   ExtractBench - A Benchmark for Schema-Guided Enterprise Document Extraction
 source_repo: run-llama/ExtractBench
 source_url: https://github.com/run-llama/ExtractBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 137

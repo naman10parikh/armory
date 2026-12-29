@@ -5,7 +5,7 @@ description: >
   Code and data for MedQA
 source_repo: jind11/MedQA
 source_url: https://github.com/jind11/MedQA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 414

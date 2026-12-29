@@ -2,10 +2,10 @@
 name: modalitydance-mica
 type: clis-tools
 description: >
-  MICA (includes DART): cited by 1 practitioner note in the Sentinel brain.
+  MICA (Matched Interface Comparison and Analysis) studies how Model Context Protocol (MCP) and command-line (CLI) interfaces shape language-agent behavior when their executable capabilities are matched.
 source_repo: ModalityDance/MICA
 source_url: https://github.com/ModalityDance/MICA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-30T04:47:06Z"
 ---
 ## What it is
-MICA (includes DART): cited by 1 practitioner note in the Sentinel brain.
+MICA (Matched Interface Comparison and Analysis) studies how Model Context Protocol (MCP) and command-line (CLI) interfaces shape language-agent behavior when their executable capabilities are matched.
 
 ## When to use it
 See the source: https://github.com/ModalityDance/MICA

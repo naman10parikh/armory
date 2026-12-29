@@ -3,7 +3,7 @@ name: qrak-llm-trader
 type: memory
 source_repo: qrak/LLM_trader
 source_url: https://github.com/qrak/LLM_trader
-license: unknown
+license: MIT
 ---
 # qrak-llm-trader
 

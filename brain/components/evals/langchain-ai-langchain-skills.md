@@ -5,7 +5,7 @@ description: >
   langchain-eval-engineering: cited by 2 practitioner notes in the Sentinel brain.
 source_repo: langchain-ai/langchain-skills
 source_url: https://github.com/langchain-ai/langchain-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1414

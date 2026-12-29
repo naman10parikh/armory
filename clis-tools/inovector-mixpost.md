@@ -3,7 +3,7 @@ name: inovector-mixpost
 type: clis-tools
 source_repo: inovector/mixpost
 source_url: https://github.com/inovector/mixpost
-license: unknown
+license: AGPL-3.0
 ---
 # inovector-mixpost
 

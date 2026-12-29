@@ -5,7 +5,7 @@ description: >
   The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
 source_repo: Comfy-Org/ComfyUI
 source_url: https://github.com/Comfy-Org/ComfyUI
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 153035

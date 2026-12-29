@@ -5,7 +5,7 @@ description: >
   GenMedia Creative Studio is a generative media user experience highlighting the use of Gemini, Gemini Omni, Veo, Gemini Image 🍌, Gemini TTS, Chirp 3, Lyria and other generative media APIs on Google Cloud.
 source_repo: GoogleCloudPlatform/vertex-ai-creative-studio
 source_url: https://github.com/GoogleCloudPlatform/vertex-ai-creative-studio
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1272

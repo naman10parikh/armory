@@ -3,7 +3,7 @@ name: xiaowu0162-longmemeval
 type: evals
 source_repo: xiaowu0162/LongMemEval
 source_url: https://github.com/xiaowu0162/LongMemEval
-license: unknown
+license: MIT
 ---
 # xiaowu0162-longmemeval
 

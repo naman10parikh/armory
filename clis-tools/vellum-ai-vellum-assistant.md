@@ -3,7 +3,7 @@ name: vellum-ai-vellum-assistant
 type: clis-tools
 source_repo: vellum-ai/vellum-assistant
 source_url: https://github.com/vellum-ai/vellum-assistant
-license: unknown
+license: MIT
 ---
 # vellum-ai-vellum-assistant
 

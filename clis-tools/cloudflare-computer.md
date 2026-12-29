@@ -3,7 +3,7 @@ name: cloudflare-computer
 type: clis-tools
 source_repo: cloudflare/computer
 source_url: https://github.com/cloudflare/computer
-license: unknown
+license: MIT
 ---
 # cloudflare-computer
 

@@ -3,7 +3,7 @@ name: microsoft-openrca
 type: clis-tools
 source_repo: microsoft/OpenRCA
 source_url: https://github.com/microsoft/OpenRCA
-license: unknown
+license: MIT
 ---
 # microsoft-openrca
 

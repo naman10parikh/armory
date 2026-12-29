@@ -3,7 +3,7 @@ name: codebuffai-codebuff
 type: clis-tools
 source_repo: CodebuffAI/codebuff
 source_url: https://github.com/CodebuffAI/codebuff
-license: unknown
+license: Apache-2.0
 ---
 # codebuffai-codebuff
 

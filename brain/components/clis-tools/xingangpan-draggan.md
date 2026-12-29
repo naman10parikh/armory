@@ -5,7 +5,7 @@ description: >
   Official Code for DragGAN (SIGGRAPH 2023)
 source_repo: XingangPan/DragGAN
 source_url: https://github.com/XingangPan/DragGAN
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 35798

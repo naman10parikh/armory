@@ -2,10 +2,10 @@
 name: koppkvn-details-plugin
 type: mcps
 description: >
-  Details MCP: cited by 1 practitioner note in the Sentinel brain.
+  A Details account with eligible access is required. Pro includes inspiration search and reference inspection. Max, Team, and Lifetime also include the Vault tools. See the MCP guide for current access.
 source_repo: koppkvn/details-plugin
 source_url: https://github.com/koppkvn/details-plugin
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-11-21T17:26:07Z"
 ---
 ## What it is
-Details MCP: cited by 1 practitioner note in the Sentinel brain.
+A Details account with eligible access is required. Pro includes inspiration search and reference inspection. Max, Team, and Lifetime also include the Vault tools. See the MCP guide for current access.
 
 ## When to use it
 See the source: https://github.com/koppkvn/details-plugin

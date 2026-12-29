@@ -5,7 +5,7 @@ description: >
   anthropics/formal-math: cited by 1 practitioner note in the Sentinel brain.
 source_repo: anthropics/formal-math
 source_url: https://github.com/anthropics/formal-math
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2613

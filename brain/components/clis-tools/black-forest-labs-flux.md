@@ -5,7 +5,7 @@ description: >
   Official inference repo for FLUX.1 models
 source_repo: black-forest-labs/flux
 source_url: https://github.com/black-forest-labs/flux
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 26116

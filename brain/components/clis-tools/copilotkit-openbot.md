@@ -5,7 +5,7 @@ description: >
   Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.
 source_repo: CopilotKit/OpenBot
 source_url: https://github.com/CopilotKit/OpenBot
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16915

@@ -5,7 +5,7 @@ description: >
   genagents: cited by 1 practitioner note in the Sentinel brain.
 source_repo: joonspk-research/genagents
 source_url: https://github.com/joonspk-research/genagents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 651

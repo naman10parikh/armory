@@ -5,7 +5,7 @@ description: >
   JavaScript 3D Library.
 source_repo: mrdoob/three.js
 source_url: https://github.com/mrdoob/three.js
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 123083

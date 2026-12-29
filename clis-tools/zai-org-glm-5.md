@@ -3,7 +3,7 @@ name: zai-org-glm-5
 type: clis-tools
 source_repo: zai-org/GLM-5
 source_url: https://github.com/zai-org/GLM-5
-license: unknown
+license: Apache-2.0
 ---
 # zai-org-glm-5
 

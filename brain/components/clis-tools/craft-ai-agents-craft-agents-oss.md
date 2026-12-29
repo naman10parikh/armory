@@ -5,7 +5,7 @@ description: >
   Craft Agents: cited by 1 practitioner note in the Sentinel brain.
 source_repo: craft-ai-agents/craft-agents-oss
 source_url: https://github.com/craft-ai-agents/craft-agents-oss
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7363

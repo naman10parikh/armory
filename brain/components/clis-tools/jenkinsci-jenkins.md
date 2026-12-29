@@ -5,7 +5,7 @@ description: >
   Jenkins automation server
 source_repo: jenkinsci/jenkins
 source_url: https://github.com/jenkinsci/jenkins
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 26871

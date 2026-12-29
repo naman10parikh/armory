@@ -3,7 +3,7 @@ name: harry0703-moneyprinterturbo
 type: clis-tools
 source_repo: harry0703/MoneyPrinterTurbo
 source_url: https://github.com/harry0703/MoneyPrinterTurbo
-license: unknown
+license: MIT
 ---
 # harry0703-moneyprinterturbo
 

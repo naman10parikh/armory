@@ -5,7 +5,7 @@ description: >
   NEEDLE. A live search and retrieval benchmark from Keenable.ai
 source_repo: keenableai/needle
 source_url: https://github.com/keenableai/needle
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 54

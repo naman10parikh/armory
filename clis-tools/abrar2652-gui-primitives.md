@@ -3,7 +3,7 @@ name: abrar2652-gui-primitives
 type: clis-tools
 source_repo: Abrar2652/gui-primitives
 source_url: https://github.com/Abrar2652/gui-primitives
-license: unknown
+license: custom, see the repository
 ---
 # abrar2652-gui-primitives
 

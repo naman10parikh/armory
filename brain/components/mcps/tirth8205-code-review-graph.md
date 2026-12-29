@@ -5,7 +5,7 @@ description: >
   Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked context reductions on reviews and large-repo workflows.
 source_repo: tirth8205/code-review-graph
 source_url: https://github.com/tirth8205/code-review-graph
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33313

@@ -2,7 +2,7 @@
 name: lilaizhen-a2m
 type: clis-tools
 description: >
-  A2M: cited by 1 practitioner note in the Sentinel brain.
+  A LangGraph/LangChain–based benchmark that runs multi-tool MCP agents on curated tasks, with optional adversarial tools to stress-test safety and robustness.
 source_repo: Lilaizhen/A2M
 source_url: https://github.com/Lilaizhen/A2M
 license: unknown
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-09-16T14:15:22Z"
 ---
 ## What it is
-A2M: cited by 1 practitioner note in the Sentinel brain.
+A LangGraph/LangChain–based benchmark that runs multi-tool MCP agents on curated tasks, with optional adversarial tools to stress-test safety and robustness.
 
 ## When to use it
 See the source: https://github.com/Lilaizhen/A2M

@@ -5,7 +5,7 @@ description: >
   SEAM: a benchmark of cross-screen compositional harm for computer-use agents. Every screen is safe; the action is not.
 source_repo: Yuxuan2003/SEAM
 source_url: https://github.com/Yuxuan2003/SEAM
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

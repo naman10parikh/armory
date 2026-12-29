@@ -3,7 +3,7 @@ name: gitroomhq-postiz-app
 type: clis-tools
 source_repo: gitroomhq/postiz-app
 source_url: https://github.com/gitroomhq/postiz-app
-license: unknown
+license: AGPL-3.0
 ---
 # gitroomhq-postiz-app
 

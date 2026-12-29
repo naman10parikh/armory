@@ -3,11 +3,11 @@ name: aleph-alpha-aleph-alpha-inference
 type: clis-tools
 source_repo: Aleph-Alpha/aleph-alpha-inference
 source_url: https://github.com/Aleph-Alpha/aleph-alpha-inference
-license: unknown
+license: Apache-2.0
 ---
 # aleph-alpha-aleph-alpha-inference
 
-Bienenelfe 1 (the post calls it Kolibri): cited by 1 practitioner note in the Sentinel brain.
+A vLLM plugin that serves Aleph Alpha models.
 
 **Source:** https://github.com/Aleph-Alpha/aleph-alpha-inference
 

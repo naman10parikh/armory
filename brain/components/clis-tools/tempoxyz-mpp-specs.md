@@ -5,7 +5,7 @@ description: >
   Specifications for the Machine Payments Protocol - powered by the "Payment" HTTP authentication scheme
 source_repo: tempoxyz/mpp-specs
 source_url: https://github.com/tempoxyz/mpp-specs
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 98

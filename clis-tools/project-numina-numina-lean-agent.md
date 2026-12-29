@@ -7,7 +7,7 @@ license: unknown
 ---
 # project-numina-numina-lean-agent
 
-Numina-Lean-Agent: cited by 2 practitioner notes in the Sentinel brain.
+An agent built on Claude Code for formal theorem proving tasks. We used this system to prove all 12 problems from Putnam 2025, and completed a paper-level formalization of Effective Brascamp-Lieb inequalities.
 
 **Source:** https://github.com/project-numina/numina-lean-agent
 

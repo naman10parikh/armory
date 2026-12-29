@@ -3,11 +3,11 @@ name: google-research-reasoning-bank
 type: clis-tools
 source_repo: google-research/reasoning-bank
 source_url: https://github.com/google-research/reasoning-bank
-license: unknown
+license: Apache-2.0
 ---
 # google-research-reasoning-bank
 
-ReasoningBank: cited by 1 practitioner note in the Sentinel brain.
+We introduce ReasoningBank, a memory mechanism for agents that learns from both successful and failed trajectories, with reasoning stored as memory content.
 
 **Source:** https://github.com/google-research/reasoning-bank
 

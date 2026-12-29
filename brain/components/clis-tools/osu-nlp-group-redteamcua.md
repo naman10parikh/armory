@@ -5,7 +5,7 @@ description: >
   [ICLR'26 Oral] RedTeamCUA: Realistic Adversarial Testing of Computer-Use Agents in Hybrid Web-OS Environments
 source_repo: OSU-NLP-Group/RedTeamCUA
 source_url: https://github.com/OSU-NLP-Group/RedTeamCUA
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 69

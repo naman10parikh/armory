@@ -2,10 +2,10 @@
 name: axiomfab-weavemx
 type: clis-tools
 description: >
-  WeaveMX: cited by 1 practitioner note in the Sentinel brain.
+  WeaveMX (Multi-agent eXecution) is a declarative orchestration layer for Google Antigravity (agy) that lets you define, rapidly prototype, and run structured multi-agent systems in plain Markdown, with zero code.
 source_repo: axiomfab/weavemx
 source_url: https://github.com/axiomfab/weavemx
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-15T08:42:44Z"
 ---
 ## What it is
-WeaveMX: cited by 1 practitioner note in the Sentinel brain.
+WeaveMX (Multi-agent eXecution) is a declarative orchestration layer for Google Antigravity (agy) that lets you define, rapidly prototype, and run structured multi-agent systems in plain Markdown, with zero code.
 
 ## When to use it
 See the source: https://github.com/axiomfab/weavemx

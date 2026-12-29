@@ -5,7 +5,7 @@ description: >
   Senior-grade Google Search Console + Indexing API CLI with MCP support, batch URL Inspection, paging past 25k.
 source_repo: nalyk/gsccli
 source_url: https://github.com/nalyk/gsccli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

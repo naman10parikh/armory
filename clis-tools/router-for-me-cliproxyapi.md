@@ -3,7 +3,7 @@ name: router-for-me-cliproxyapi
 type: clis-tools
 source_repo: router-for-me/CLIProxyAPI
 source_url: https://github.com/router-for-me/CLIProxyAPI
-license: unknown
+license: MIT
 ---
 # router-for-me-cliproxyapi
 

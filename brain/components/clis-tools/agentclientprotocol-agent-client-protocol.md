@@ -5,7 +5,7 @@ description: >
   A protocol for connecting any editor to any agent
 source_repo: agentclientprotocol/agent-client-protocol
 source_url: https://github.com/agentclientprotocol/agent-client-protocol
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4954

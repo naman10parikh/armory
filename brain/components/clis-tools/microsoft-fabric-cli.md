@@ -5,7 +5,7 @@ description: >
   ⚡ Microsoft Fabric CLI
 source_repo: microsoft/fabric-cli
 source_url: https://github.com/microsoft/fabric-cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 177

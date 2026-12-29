@@ -5,7 +5,7 @@ description: >
   Learn AI Engineering! Learn it. Build it. Ship it for others.
 source_repo: rohitg00/ai-engineering-from-scratch
 source_url: https://github.com/rohitg00/ai-engineering-from-scratch
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 84447

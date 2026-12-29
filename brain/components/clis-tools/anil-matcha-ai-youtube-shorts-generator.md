@@ -5,7 +5,7 @@ description: >
   Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credits.
 source_repo: Anil-matcha/AI-Youtube-Shorts-Generator
 source_url: https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6872

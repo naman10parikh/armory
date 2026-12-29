@@ -5,7 +5,7 @@ description: >
   [Archived] Legacy Python Kimi CLI, no longer maintained. Please use Kimi Code CLI: https://github.com/MoonshotAI/kimi-code
 source_repo: MoonshotAI/kimi-cli
 source_url: https://github.com/MoonshotAI/kimi-cli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11371

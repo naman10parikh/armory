@@ -5,7 +5,7 @@ description: >
   Development repository for the Triton language and compiler
 source_repo: triton-lang/triton
 source_url: https://github.com/triton-lang/triton
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20820

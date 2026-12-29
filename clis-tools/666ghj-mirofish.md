@@ -3,7 +3,7 @@ name: 666ghj-mirofish
 type: clis-tools
 source_repo: 666ghj/MiroFish
 source_url: https://github.com/666ghj/MiroFish
-license: unknown
+license: AGPL-3.0
 ---
 # 666ghj-mirofish
 

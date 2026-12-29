@@ -3,7 +3,7 @@ name: d3lm-pr-stats
 type: clis-tools
 source_repo: d3lm/pr-stats
 source_url: https://github.com/d3lm/pr-stats
-license: unknown
+license: MIT
 ---
 # d3lm-pr-stats
 

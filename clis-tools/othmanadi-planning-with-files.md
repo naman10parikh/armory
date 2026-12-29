@@ -3,7 +3,7 @@ name: othmanadi-planning-with-files
 type: clis-tools
 source_repo: OthmanAdi/planning-with-files
 source_url: https://github.com/OthmanAdi/planning-with-files
-license: unknown
+license: MIT
 ---
 # othmanadi-planning-with-files
 

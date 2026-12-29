@@ -5,7 +5,7 @@ description: >
   Collab with OpenAI. A benchmark and harness for finding and exploiting smart contract bugs
 source_repo: paradigmxyz/evmbench
 source_url: https://github.com/paradigmxyz/evmbench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 475

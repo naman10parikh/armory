@@ -5,7 +5,7 @@ description: >
   Shared memory for your team's claude code so that you break things only once
 source_repo: lak7/teamlore
 source_url: https://github.com/lak7/teamlore
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 74

@@ -3,7 +3,7 @@ name: digitalsamba-claude-code-video-toolkit
 type: clis-tools
 source_repo: digitalsamba/claude-code-video-toolkit
 source_url: https://github.com/digitalsamba/claude-code-video-toolkit
-license: unknown
+license: MIT
 ---
 # digitalsamba-claude-code-video-toolkit
 

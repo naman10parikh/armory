@@ -5,7 +5,7 @@ description: >
   Perplexity open source garden for inference technology
 source_repo: perplexityai/pplx-garden
 source_url: https://github.com/perplexityai/pplx-garden
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 962

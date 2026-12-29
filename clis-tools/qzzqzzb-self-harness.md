@@ -7,7 +7,7 @@ license: unknown
 ---
 # qzzqzzb-self-harness
 
-Self-Harness: cited by 2 practitioner notes in the Sentinel brain.
+Self-Harness keeps the model weights and evaluator fixed while improving the surrounding harness.
 
 **Source:** https://github.com/qzzqzzb/Self-Harness
 

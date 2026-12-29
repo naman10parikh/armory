@@ -5,7 +5,7 @@ description: >
   RecHarness: A Bandit-Routed Agentic Harness for Self-Evolving Recommender Systems
 source_repo: 6lyc/RecHarness
 source_url: https://github.com/6lyc/RecHarness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22

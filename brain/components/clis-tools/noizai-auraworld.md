@@ -5,7 +5,7 @@ description: >
   🌍 AuraWorld: An Agent Harness for Self-Evolving Code to World
 source_repo: NoizAI/AuraWorld
 source_url: https://github.com/NoizAI/AuraWorld
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 362

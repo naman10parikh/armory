@@ -3,7 +3,7 @@ name: posthog-code
 type: clis-tools
 source_repo: PostHog/code
 source_url: https://github.com/PostHog/code
-license: unknown
+license: MIT
 ---
 # posthog-code
 

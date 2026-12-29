@@ -3,7 +3,7 @@ name: karpathy-nanochat
 type: clis-tools
 source_repo: karpathy/nanochat
 source_url: https://github.com/karpathy/nanochat
-license: unknown
+license: MIT
 ---
 # karpathy-nanochat
 

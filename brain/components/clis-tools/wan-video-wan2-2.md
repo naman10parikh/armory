@@ -5,7 +5,7 @@ description: >
   Wan: Open and Advanced Large-Scale Video Generative Models
 source_repo: Wan-Video/Wan2.2
 source_url: https://github.com/Wan-Video/Wan2.2
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20816

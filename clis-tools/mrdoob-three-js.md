@@ -3,7 +3,7 @@ name: mrdoob-three-js
 type: clis-tools
 source_repo: mrdoob/three.js
 source_url: https://github.com/mrdoob/three.js
-license: unknown
+license: MIT
 ---
 # mrdoob-three-js
 

@@ -3,7 +3,7 @@ name: hao-ai-lab-ora
 type: clis-tools
 source_repo: hao-ai-lab/ORA
 source_url: https://github.com/hao-ai-lab/ORA
-license: unknown
+license: Apache-2.0
 ---
 # hao-ai-lab-ora
 

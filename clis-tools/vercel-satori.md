@@ -3,7 +3,7 @@ name: vercel-satori
 type: clis-tools
 source_repo: vercel/satori
 source_url: https://github.com/vercel/satori
-license: unknown
+license: MPL-2.0
 ---
 # vercel-satori
 

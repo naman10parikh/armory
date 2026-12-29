@@ -3,7 +3,7 @@ name: openai-php2shell-checker
 type: clis-tools
 source_repo: openai/php2shell-checker
 source_url: https://github.com/openai/php2shell-checker
-license: unknown
+license: Apache-2.0
 ---
 # openai-php2shell-checker
 

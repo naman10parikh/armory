@@ -3,7 +3,7 @@ name: vincentwei1021-anything2explainer
 type: clis-tools
 source_repo: Vincentwei1021/anything2explainer
 source_url: https://github.com/Vincentwei1021/anything2explainer
-license: unknown
+license: custom, see the repository
 ---
 # vincentwei1021-anything2explainer
 

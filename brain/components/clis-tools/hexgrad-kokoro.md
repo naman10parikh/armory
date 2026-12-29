@@ -5,7 +5,7 @@ description: >
   https://hf.co/hexgrad/Kokoro-82M
 source_repo: hexgrad/kokoro
 source_url: https://github.com/hexgrad/kokoro
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11138

@@ -3,7 +3,7 @@ name: facebookresearch-programbench
 type: clis-tools
 source_repo: facebookresearch/ProgramBench
 source_url: https://github.com/facebookresearch/ProgramBench
-license: unknown
+license: MIT
 ---
 # facebookresearch-programbench
 

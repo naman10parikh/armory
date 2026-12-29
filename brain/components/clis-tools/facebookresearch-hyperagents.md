@@ -5,7 +5,7 @@ description: >
   Self-referential self-improving agents that can optimize for any computable task
 source_repo: facebookresearch/Hyperagents
 source_url: https://github.com/facebookresearch/Hyperagents
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3008

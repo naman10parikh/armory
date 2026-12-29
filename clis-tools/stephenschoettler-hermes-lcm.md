@@ -3,7 +3,7 @@ name: stephenschoettler-hermes-lcm
 type: clis-tools
 source_repo: stephenschoettler/hermes-lcm
 source_url: https://github.com/stephenschoettler/hermes-lcm
-license: unknown
+license: MIT
 ---
 # stephenschoettler-hermes-lcm
 

@@ -5,7 +5,7 @@ description: >
   Claude Code plugin: automatically record browser demo videos of pull requests using agent-browser
 source_repo: STRML/cc-pr-videos
 source_url: https://github.com/STRML/cc-pr-videos
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

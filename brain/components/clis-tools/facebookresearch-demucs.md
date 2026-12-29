@@ -5,7 +5,7 @@ description: >
   Code for the paper Hybrid Spectrogram and Waveform Source Separation
 source_repo: facebookresearch/demucs
 source_url: https://github.com/facebookresearch/demucs
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10460

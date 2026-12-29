@@ -3,7 +3,7 @@ name: hardbeat920-monocode
 type: clis-tools
 source_repo: hardbeat920/monocode
 source_url: https://github.com/hardbeat920/monocode
-license: unknown
+license: MIT
 ---
 # hardbeat920-monocode
 

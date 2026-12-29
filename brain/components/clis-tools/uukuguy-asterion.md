@@ -5,7 +5,7 @@ description: >
   Composable multi-runtime agent application framework for deterministic capability assembly, controlled execution, and verifiable AI applications.
 source_repo: uukuguy/asterion
 source_url: https://github.com/uukuguy/asterion
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

@@ -5,7 +5,7 @@ description: >
   LLM agent that runs zero-knowledge proofs in plain English, with skeptical MCP tools that check, fill in or override the model's tool arguments. +23 points task completion across 3 model families. Code, data, paper.
 source_repo: disys-lab/Skeptical-MCP-For-zkSNARKs
 source_url: https://github.com/disys-lab/Skeptical-MCP-For-zkSNARKs
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

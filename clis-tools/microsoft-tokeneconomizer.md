@@ -3,7 +3,7 @@ name: microsoft-tokeneconomizer
 type: clis-tools
 source_repo: microsoft/TokenEconomizer
 source_url: https://github.com/microsoft/TokenEconomizer
-license: unknown
+license: MIT
 ---
 # microsoft-tokeneconomizer
 

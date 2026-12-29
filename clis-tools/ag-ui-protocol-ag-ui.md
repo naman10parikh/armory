@@ -3,7 +3,7 @@ name: ag-ui-protocol-ag-ui
 type: clis-tools
 source_repo: ag-ui-protocol/ag-ui
 source_url: https://github.com/ag-ui-protocol/ag-ui
-license: unknown
+license: MIT
 ---
 # ag-ui-protocol-ag-ui
 

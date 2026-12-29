@@ -5,7 +5,7 @@ description: >
   the runtime your coding agents live on
 source_repo: ogulcancelik/herdr
 source_url: https://github.com/ogulcancelik/herdr
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 56669

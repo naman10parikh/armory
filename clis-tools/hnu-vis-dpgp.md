@@ -3,11 +3,11 @@ name: hnu-vis-dpgp
 type: clis-tools
 source_repo: hnu-vis/DPGP
 source_url: https://github.com/hnu-vis/DPGP
-license: unknown
+license: custom, see the repository
 ---
 # hnu-vis-dpgp
 
-DPGP: cited by 1 practitioner note in the Sentinel brain.
+This repository provides HiddenCoop, a benchmark built on C-WAH and TDW-MAT, and Discovery-Probability Graph Planning (DPGP) for coordinating exploration and transport under hidden cooperation requirements.
 
 **Source:** https://github.com/hnu-vis/DPGP
 

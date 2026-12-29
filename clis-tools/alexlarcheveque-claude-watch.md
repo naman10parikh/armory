@@ -3,7 +3,7 @@ name: alexlarcheveque-claude-watch
 type: clis-tools
 source_repo: alexlarcheveque/claude-watch
 source_url: https://github.com/alexlarcheveque/claude-watch
-license: unknown
+license: MIT
 ---
 # alexlarcheveque-claude-watch
 

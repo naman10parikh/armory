@@ -3,7 +3,7 @@ name: deepseek-ai-deepseek-harness
 type: clis-tools
 source_repo: deepseek-ai/deepseek-harness
 source_url: https://github.com/deepseek-ai/deepseek-harness
-license: unknown
+license: MIT
 ---
 # deepseek-ai-deepseek-harness
 

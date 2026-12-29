@@ -5,7 +5,7 @@ description: >
   OpenID Connect and OAuth 2.0 Framework for ASP.NET Core.
 source_repo: cnblogs/IdentityServer4
 source_url: https://github.com/cnblogs/IdentityServer4
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29

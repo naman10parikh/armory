@@ -2,10 +2,10 @@
 name: jhxu5214-harnesslens
 type: clis-tools
 description: >
-  HarnessLens: cited by 1 practitioner note in the Sentinel brain.
+  This repository provides the paper implementation for OpenCode, Codex CLI, and Pi Coding Agent, including the full TRAIN evolution loop and separate blind-TEST evaluation entrypoints.
 source_repo: jhxu5214/HarnessLens
 source_url: https://github.com/jhxu5214/HarnessLens
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-08-27T14:25:13Z"
 ---
 ## What it is
-HarnessLens: cited by 1 practitioner note in the Sentinel brain.
+This repository provides the paper implementation for OpenCode, Codex CLI, and Pi Coding Agent, including the full TRAIN evolution loop and separate blind-TEST evaluation entrypoints.
 
 ## When to use it
 See the source: https://github.com/jhxu5214/HarnessLens

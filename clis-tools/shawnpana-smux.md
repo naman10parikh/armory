@@ -3,7 +3,7 @@ name: shawnpana-smux
 type: clis-tools
 source_repo: ShawnPana/smux
 source_url: https://github.com/ShawnPana/smux
-license: unknown
+license: MIT
 ---
 # shawnpana-smux
 

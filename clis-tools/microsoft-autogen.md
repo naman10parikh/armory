@@ -3,7 +3,7 @@ name: microsoft-autogen
 type: clis-tools
 source_repo: microsoft/autogen
 source_url: https://github.com/microsoft/autogen
-license: unknown
+license: CC-BY-4.0
 ---
 # microsoft-autogen
 

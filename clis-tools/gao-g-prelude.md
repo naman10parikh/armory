@@ -3,7 +3,7 @@ name: gao-g-prelude
 type: clis-tools
 source_repo: gao-g/prelude
 source_url: https://github.com/gao-g/prelude
-license: unknown
+license: MIT
 ---
 # gao-g-prelude
 

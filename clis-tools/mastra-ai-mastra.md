@@ -3,7 +3,7 @@ name: mastra-ai-mastra
 type: clis-tools
 source_repo: mastra-ai/mastra
 source_url: https://github.com/mastra-ai/mastra
-license: unknown
+license: custom, see the repository
 ---
 # mastra-ai-mastra
 

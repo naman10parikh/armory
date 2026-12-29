@@ -5,7 +5,7 @@ description: >
   Induce structured task models from naturalistic computer-use traces
 source_repo: Yucheng-Jiang/task-model-induction
 source_url: https://github.com/Yucheng-Jiang/task-model-induction
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14

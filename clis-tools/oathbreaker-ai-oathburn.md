@@ -3,7 +3,7 @@ name: oathbreaker-ai-oathburn
 type: clis-tools
 source_repo: Oathbreaker-AI/oathburn
 source_url: https://github.com/Oathbreaker-AI/oathburn
-license: unknown
+license: AGPL-3.0
 ---
 # oathbreaker-ai-oathburn
 

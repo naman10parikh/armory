@@ -3,7 +3,7 @@ name: elroyper-clawsentry
 type: clis-tools
 source_repo: Elroyper/ClawSentry
 source_url: https://github.com/Elroyper/ClawSentry
-license: unknown
+license: MIT
 ---
 # elroyper-clawsentry
 

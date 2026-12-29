@@ -5,7 +5,7 @@ description: >
   A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.
 source_repo: kaankiziltug/logo-design-skill
 source_url: https://github.com/kaankiziltug/logo-design-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9930

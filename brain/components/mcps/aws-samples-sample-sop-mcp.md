@@ -5,7 +5,7 @@ description: >
   Turn repeatable processes into SOPs your AI agent works through one auditable step at a time.
 source_repo: aws-samples/sample-sop-mcp
 source_url: https://github.com/aws-samples/sample-sop-mcp
-license: unknown
+license: MIT-0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10

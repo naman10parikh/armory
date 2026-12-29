@@ -3,7 +3,7 @@ name: marp-team-marp-cli
 type: clis-tools
 source_repo: marp-team/marp-cli
 source_url: https://github.com/marp-team/marp-cli
-license: unknown
+license: MIT
 ---
 # marp-team-marp-cli
 

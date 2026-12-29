@@ -5,7 +5,7 @@ description: >
   The missing GUI for personal agents. Television gives you and your agent a visual space for creating and working with artifacts.
 source_repo: telepath-computer/television
 source_url: https://github.com/telepath-computer/television
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 315

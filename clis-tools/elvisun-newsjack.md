@@ -3,7 +3,7 @@ name: elvisun-newsjack
 type: clis-tools
 source_repo: elvisun/newsjack
 source_url: https://github.com/elvisun/newsjack
-license: unknown
+license: MIT
 ---
 # elvisun-newsjack
 

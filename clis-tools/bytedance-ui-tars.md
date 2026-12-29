@@ -3,7 +3,7 @@ name: bytedance-ui-tars
 type: clis-tools
 source_repo: bytedance/UI-TARS
 source_url: https://github.com/bytedance/UI-TARS
-license: unknown
+license: Apache-2.0
 ---
 # bytedance-ui-tars
 

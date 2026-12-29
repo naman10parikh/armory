@@ -5,7 +5,7 @@ description: >
   Code of the paper Temporal-Causal Inference for Reinforcement Learning via Automata Learning, accepted at the 65th IEEE Conference on Decision and Control (CDC 2026).
 source_repo: verified-ai/tcirl
 source_url: https://github.com/verified-ai/tcirl
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

@@ -5,7 +5,7 @@ description: >
   The most powerful local music generation model that outperforms almost all commercial alternatives, supporting Mac, AMD, Intel, and CUDA devices.
 source_repo: ace-step/ACE-Step-1.5
 source_url: https://github.com/ace-step/ACE-Step-1.5
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16635

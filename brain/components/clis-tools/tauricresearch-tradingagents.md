@@ -5,7 +5,7 @@ description: >
   TradingAgents: Multi-Agents LLM Financial Trading Framework
 source_repo: TauricResearch/TradingAgents
 source_url: https://github.com/TauricResearch/TradingAgents
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 127299

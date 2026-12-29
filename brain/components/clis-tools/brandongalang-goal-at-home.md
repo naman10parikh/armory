@@ -5,7 +5,7 @@ description: >
   Session goal enforcement for coding agents (CLI + hooks + skills)
 source_repo: brandongalang/goal-at-home
 source_url: https://github.com/brandongalang/goal-at-home
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

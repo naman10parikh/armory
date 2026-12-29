@@ -3,7 +3,7 @@ name: rohitg00-ai-engineering-from-scratch
 type: clis-tools
 source_repo: rohitg00/ai-engineering-from-scratch
 source_url: https://github.com/rohitg00/ai-engineering-from-scratch
-license: unknown
+license: MIT
 ---
 # rohitg00-ai-engineering-from-scratch
 

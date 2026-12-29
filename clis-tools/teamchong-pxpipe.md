@@ -3,7 +3,7 @@ name: teamchong-pxpipe
 type: clis-tools
 source_repo: teamchong/pxpipe
 source_url: https://github.com/teamchong/pxpipe
-license: unknown
+license: MIT
 ---
 # teamchong-pxpipe
 

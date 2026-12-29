@@ -3,7 +3,7 @@ name: fareedkhan-dev-kimi-k3-in-c
 type: clis-tools
 source_repo: FareedKhan-dev/kimi-k3-in-c
 source_url: https://github.com/FareedKhan-dev/kimi-k3-in-c
-license: unknown
+license: Apache-2.0
 ---
 # fareedkhan-dev-kimi-k3-in-c
 

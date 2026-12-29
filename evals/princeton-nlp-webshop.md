@@ -3,7 +3,7 @@ name: princeton-nlp-webshop
 type: evals
 source_repo: princeton-nlp/WebShop
 source_url: https://github.com/princeton-nlp/WebShop
-license: unknown
+license: MIT
 ---
 # princeton-nlp-webshop
 

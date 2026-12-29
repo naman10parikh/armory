@@ -5,7 +5,7 @@ description: >
   Build and deploy AI Agents on Cloudflare
 source_repo: cloudflare/agents
 source_url: https://github.com/cloudflare/agents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6321

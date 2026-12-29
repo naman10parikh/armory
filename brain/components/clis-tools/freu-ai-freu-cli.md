@@ -5,7 +5,7 @@ description: >
   Cut AI agent token usage by up to 90%: record a browser session once with freu-cli and it compiles into a reusable skill command. Constellation-based DOM targeting survives class renames and page reshuffles, so skills keep working. Drops into Claude Code, Codex CLI, Cursor, OpenClaw, and Hermes skills directories.
 source_repo: freu-ai/freu-cli
 source_url: https://github.com/freu-ai/freu-cli
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31

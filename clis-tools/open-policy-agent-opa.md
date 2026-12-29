@@ -3,7 +3,7 @@ name: open-policy-agent-opa
 type: clis-tools
 source_repo: open-policy-agent/opa
 source_url: https://github.com/open-policy-agent/opa
-license: unknown
+license: Apache-2.0
 ---
 # open-policy-agent-opa
 

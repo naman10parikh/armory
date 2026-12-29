@@ -5,7 +5,7 @@ description: >
   Stripe machine payments: cited by 1 practitioner note in the Sentinel brain.
 source_repo: stripe-samples/machine-payments
 source_url: https://github.com/stripe-samples/machine-payments
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 59

@@ -3,7 +3,7 @@ name: camel-ai-camel
 type: clis-tools
 source_repo: camel-ai/camel
 source_url: https://github.com/camel-ai/camel
-license: unknown
+license: Apache-2.0
 ---
 # camel-ai-camel
 

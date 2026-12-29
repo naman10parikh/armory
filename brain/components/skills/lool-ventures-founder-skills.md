@@ -5,7 +5,7 @@ description: >
   AI agent skills for high-velocity startup founders
 source_repo: lool-ventures/founder-skills
 source_url: https://github.com/lool-ventures/founder-skills
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 63

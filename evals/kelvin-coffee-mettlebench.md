@@ -3,7 +3,7 @@ name: kelvin-coffee-mettlebench
 type: evals
 source_repo: Kelvin-Coffee/MettleBench
 source_url: https://github.com/Kelvin-Coffee/MettleBench
-license: unknown
+license: Apache-2.0
 ---
 # kelvin-coffee-mettlebench
 

@@ -5,7 +5,7 @@ description: >
   A python parametric CAD scripting framework based on OCCT
 source_repo: CadQuery/cadquery
 source_url: https://github.com/CadQuery/cadquery
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6482

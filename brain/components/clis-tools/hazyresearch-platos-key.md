@@ -5,7 +5,7 @@ description: >
   Plato's Key: cited by 1 practitioner note in the Sentinel brain.
 source_repo: HazyResearch/platos-key
 source_url: https://github.com/HazyResearch/platos-key
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 40

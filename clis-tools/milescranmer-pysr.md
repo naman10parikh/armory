@@ -3,7 +3,7 @@ name: milescranmer-pysr
 type: clis-tools
 source_repo: MilesCranmer/PySR
 source_url: https://github.com/MilesCranmer/PySR
-license: unknown
+license: Apache-2.0
 ---
 # milescranmer-pysr
 

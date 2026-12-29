@@ -5,7 +5,7 @@ description: >
   Fastest and cheapest web agent
 source_repo: browser-use/jev-ultrafast
 source_url: https://github.com/browser-use/jev-ultrafast
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25147

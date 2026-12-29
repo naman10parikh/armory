@@ -3,7 +3,7 @@ name: tomz1412-videocua
 type: clis-tools
 source_repo: TomZ1412/VideoCUA
 source_url: https://github.com/TomZ1412/VideoCUA
-license: unknown
+license: Apache-2.0
 ---
 # tomz1412-videocua
 

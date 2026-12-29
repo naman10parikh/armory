@@ -3,7 +3,7 @@ name: facebookresearch-brain2qwerty
 type: clis-tools
 source_repo: facebookresearch/brain2qwerty
 source_url: https://github.com/facebookresearch/brain2qwerty
-license: unknown
+license: custom, see the repository
 ---
 # facebookresearch-brain2qwerty
 

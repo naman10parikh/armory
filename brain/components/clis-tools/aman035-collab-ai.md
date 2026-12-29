@@ -5,7 +5,7 @@ description: >
   Two developers, two AI agents, one session. Peer-to-peer. No platform.
 source_repo: Aman035/collab-ai
 source_url: https://github.com/Aman035/collab-ai
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

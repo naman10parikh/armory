@@ -5,7 +5,7 @@ description: >
   An Alibaba open-source multi-language benchmark for evaluating LLMs in repository-level automatic code review, featuring an AI-assisted and expert-verified dataset.
 source_repo: alibaba/aacr-bench
 source_url: https://github.com/alibaba/aacr-bench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 282

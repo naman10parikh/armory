@@ -3,7 +3,7 @@ name: mermaid-js-mermaid
 type: clis-tools
 source_repo: mermaid-js/mermaid
 source_url: https://github.com/mermaid-js/mermaid
-license: unknown
+license: MIT
 ---
 # mermaid-js-mermaid
 

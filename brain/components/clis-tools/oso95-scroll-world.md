@@ -5,7 +5,7 @@ description: >
   A skill that turn any brand into a scrollable 3D world landing page
 source_repo: oso95/scroll-world
 source_url: https://github.com/oso95/scroll-world
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12039

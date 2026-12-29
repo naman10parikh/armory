@@ -3,7 +3,7 @@ name: xlang-ai-osworld
 type: evals
 source_repo: xlang-ai/OSWorld
 source_url: https://github.com/xlang-ai/OSWorld
-license: unknown
+license: Apache-2.0
 ---
 # xlang-ai-osworld
 

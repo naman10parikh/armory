@@ -5,7 +5,7 @@ description: >
   This repository is the official implementation of Current Computer-Use Agents Gain Little Benefit from World Models Beyond Tutorials (arXiv:2611.04073).
 source_repo: realjoenguyen/RAGPJ-official
 source_url: https://github.com/realjoenguyen/RAGPJ-official
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

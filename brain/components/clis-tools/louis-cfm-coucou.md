@@ -5,7 +5,7 @@ description: >
   A tiny friend in your Mac's notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen.
 source_repo: Louis-CFM/coucou
 source_url: https://github.com/Louis-CFM/coucou
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7766

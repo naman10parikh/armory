@@ -5,7 +5,7 @@ description: >
   Gemma open-weight LLM library, from Google DeepMind
 source_repo: google-deepmind/gemma
 source_url: https://github.com/google-deepmind/gemma
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5966

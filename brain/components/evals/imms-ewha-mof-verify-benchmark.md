@@ -5,7 +5,7 @@ description: >
   Anonymous review package for the MOF-Verify benchmark
 source_repo: IMMS-Ewha/MOF-Verify-Benchmark
 source_url: https://github.com/IMMS-Ewha/MOF-Verify-Benchmark
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

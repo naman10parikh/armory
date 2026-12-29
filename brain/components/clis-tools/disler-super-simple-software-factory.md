@@ -5,7 +5,7 @@ description: >
   Repeatable agents-plus-code workflows, packaged as one skill, stamped into any repo. Deterministic Python owns the graph; coding agents are bounded nodes inside it.
 source_repo: disler/super-simple-software-factory
 source_url: https://github.com/disler/super-simple-software-factory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1129

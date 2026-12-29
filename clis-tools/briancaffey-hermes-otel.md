@@ -3,7 +3,7 @@ name: briancaffey-hermes-otel
 type: clis-tools
 source_repo: briancaffey/hermes-otel
 source_url: https://github.com/briancaffey/hermes-otel
-license: unknown
+license: Apache-2.0
 ---
 # briancaffey-hermes-otel
 

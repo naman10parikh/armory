@@ -3,7 +3,7 @@ name: grassyhilltop-pupavision
 type: clis-tools
 source_repo: grassyhilltop/pupavision
 source_url: https://github.com/grassyhilltop/pupavision
-license: unknown
+license: MIT
 ---
 # grassyhilltop-pupavision
 

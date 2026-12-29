@@ -5,7 +5,7 @@ description: >
   An open-source Python SDK for analyzing, evaluating, and curating agent traces stored in BigQuery. Built on top of the BigQuery Agent Analytics, it provides a consumption-layer toolkit for agent observability, analysis, evaluation, and advanced capabilities like context graph at scale.
 source_repo: GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK
 source_url: https://github.com/GoogleCloudPlatform/BigQuery-Agent-Analytics-SDK
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 85

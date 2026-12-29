@@ -3,7 +3,7 @@ name: playcanvas-supersplat-viewer
 type: clis-tools
 source_repo: playcanvas/supersplat-viewer
 source_url: https://github.com/playcanvas/supersplat-viewer
-license: unknown
+license: MIT
 ---
 # playcanvas-supersplat-viewer
 

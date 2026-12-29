@@ -3,7 +3,7 @@ name: nathanbolda-visionclaude-glasses
 type: clis-tools
 source_repo: nathanbolda/visionclaude-glasses
 source_url: https://github.com/nathanbolda/visionclaude-glasses
-license: unknown
+license: MIT
 ---
 # nathanbolda-visionclaude-glasses
 

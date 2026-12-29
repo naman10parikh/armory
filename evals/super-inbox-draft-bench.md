@@ -3,7 +3,7 @@ name: super-inbox-draft-bench
 type: evals
 source_repo: super-inbox/DRAFT-Bench
 source_url: https://github.com/super-inbox/DRAFT-Bench
-license: unknown
+license: custom, see the repository
 ---
 # super-inbox-draft-bench
 

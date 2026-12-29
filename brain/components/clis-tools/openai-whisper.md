@@ -5,7 +5,7 @@ description: >
   Robust Speech Recognition via Large-Scale Weak Supervision
 source_repo: openai/whisper
 source_url: https://github.com/openai/whisper
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 116661

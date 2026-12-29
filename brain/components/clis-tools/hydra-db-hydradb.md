@@ -5,7 +5,7 @@ description: >
   HydraDB - fast graph database on object storage
 source_repo: hydra-db/hydradb
 source_url: https://github.com/hydra-db/hydradb
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13150

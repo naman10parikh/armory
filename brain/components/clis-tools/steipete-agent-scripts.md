@@ -5,7 +5,7 @@ description: >
   Scripts for agents, shared between my repositories.
 source_repo: steipete/agent-scripts
 source_url: https://github.com/steipete/agent-scripts
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7770

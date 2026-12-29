@@ -3,7 +3,7 @@ name: jesdga95-basalt
 type: clis-tools
 source_repo: jesdga95/basalt
 source_url: https://github.com/jesdga95/basalt
-license: unknown
+license: MIT
 ---
 # jesdga95-basalt
 

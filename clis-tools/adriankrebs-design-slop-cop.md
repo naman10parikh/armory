@@ -3,7 +3,7 @@ name: adriankrebs-design-slop-cop
 type: clis-tools
 source_repo: AdrianKrebs/design-slop-cop
 source_url: https://github.com/AdrianKrebs/design-slop-cop
-license: unknown
+license: MIT
 ---
 # adriankrebs-design-slop-cop
 

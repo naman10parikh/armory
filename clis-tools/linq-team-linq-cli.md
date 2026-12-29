@@ -3,7 +3,7 @@ name: linq-team-linq-cli
 type: clis-tools
 source_repo: linq-team/linq-cli
 source_url: https://github.com/linq-team/linq-cli
-license: unknown
+license: Apache-2.0
 ---
 # linq-team-linq-cli
 

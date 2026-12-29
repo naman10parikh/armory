@@ -3,7 +3,7 @@ name: laude-institute-headlong
 type: clis-tools
 source_repo: laude-institute/headlong
 source_url: https://github.com/laude-institute/headlong
-license: unknown
+license: Apache-2.0
 ---
 # laude-institute-headlong
 

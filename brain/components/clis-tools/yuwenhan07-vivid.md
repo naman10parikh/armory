@@ -5,7 +5,7 @@ description: >
   VIVID, a visual harness that supports multiple native coding agents in video post-production without addi- tional model training.
 source_repo: yuwenhan07/VIVID
 source_url: https://github.com/yuwenhan07/VIVID
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11

@@ -3,7 +3,7 @@ name: infisical-infisical
 type: clis-tools
 source_repo: Infisical/infisical
 source_url: https://github.com/Infisical/infisical
-license: unknown
+license: custom, see the repository
 ---
 # infisical-infisical
 

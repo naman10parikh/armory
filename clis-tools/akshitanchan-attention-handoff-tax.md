@@ -3,7 +3,7 @@ name: akshitanchan-attention-handoff-tax
 type: clis-tools
 source_repo: akshitanchan/attention-handoff-tax
 source_url: https://github.com/akshitanchan/attention-handoff-tax
-license: unknown
+license: custom, see the repository
 ---
 # akshitanchan-attention-handoff-tax
 

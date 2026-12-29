@@ -2,10 +2,10 @@
 name: thu-cst-sast-aaarena
 type: clis-tools
 description: >
-  AAArena: cited by 1 practitioner note in the Sentinel brain.
+  AAArena (Agents for Agents Arena) is a benchmark for Adversarial Heuristic Learning: a coding agent reads game rules, writes an executable game-playing policy, plays against archived human opponents, and improves its...
 source_repo: THU-CST-SAST/AAArena
 source_url: https://github.com/THU-CST-SAST/AAArena
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 46
@@ -18,7 +18,7 @@ forks: 2
 pushed_at: "2026-12-18T17:43:41Z"
 ---
 ## What it is
-AAArena: cited by 1 practitioner note in the Sentinel brain.
+AAArena (Agents for Agents Arena) is a benchmark for Adversarial Heuristic Learning: a coding agent reads game rules, writes an executable game-playing policy, plays against archived human opponents, and improves its...
 
 ## When to use it
 See the source: https://github.com/THU-CST-SAST/AAArena

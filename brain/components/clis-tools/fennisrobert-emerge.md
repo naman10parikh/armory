@@ -5,7 +5,7 @@ description: >
   An electromagnetic field computation program
 source_repo: FennisRobert/EMerge
 source_url: https://github.com/FennisRobert/EMerge
-license: unknown
+license: GPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 333

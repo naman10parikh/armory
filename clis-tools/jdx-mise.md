@@ -3,7 +3,7 @@ name: jdx-mise
 type: clis-tools
 source_repo: jdx/mise
 source_url: https://github.com/jdx/mise
-license: unknown
+license: MIT
 ---
 # jdx-mise
 

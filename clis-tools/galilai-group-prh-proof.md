@@ -3,7 +3,7 @@ name: galilai-group-prh-proof
 type: clis-tools
 source_repo: galilai-group/prh-proof
 source_url: https://github.com/galilai-group/prh-proof
-license: unknown
+license: MIT
 ---
 # galilai-group-prh-proof
 

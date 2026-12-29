@@ -5,7 +5,7 @@ description: >
   WorkArena: How Capable are Web Agents at Solving Common Knowledge Work Tasks?
 source_repo: ServiceNow/WorkArena
 source_url: https://github.com/ServiceNow/WorkArena
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 285

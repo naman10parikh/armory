@@ -3,7 +3,7 @@ name: webadderallorg-recordly
 type: clis-tools
 source_repo: webadderallorg/Recordly
 source_url: https://github.com/webadderallorg/Recordly
-license: unknown
+license: AGPL-3.0
 ---
 # webadderallorg-recordly
 

@@ -5,7 +5,7 @@ description: >
   High-performance browser automation bridge and multi-instance orchestrator with advanced stealth injection and real-time dashboard.
 source_repo: pinchtab/pinchtab
 source_url: https://github.com/pinchtab/pinchtab
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10670

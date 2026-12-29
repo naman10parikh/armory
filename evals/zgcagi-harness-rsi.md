@@ -3,7 +3,7 @@ name: zgcagi-harness-rsi
 type: evals
 source_repo: zgcagi/Harness-RSI
 source_url: https://github.com/zgcagi/Harness-RSI
-license: unknown
+license: CC-BY-4.0
 ---
 # zgcagi-harness-rsi
 

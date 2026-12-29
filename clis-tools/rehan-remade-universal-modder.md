@@ -3,7 +3,7 @@ name: rehan-remade-universal-modder
 type: clis-tools
 source_repo: rehan-remade/universal-modder
 source_url: https://github.com/rehan-remade/universal-modder
-license: unknown
+license: MIT
 ---
 # rehan-remade-universal-modder
 

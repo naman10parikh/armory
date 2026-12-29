@@ -3,7 +3,7 @@ name: significant-gravitas-autogpt
 type: clis-tools
 source_repo: Significant-Gravitas/AutoGPT
 source_url: https://github.com/Significant-Gravitas/AutoGPT
-license: unknown
+license: custom, see the repository
 ---
 # significant-gravitas-autogpt
 

@@ -3,7 +3,7 @@ name: lllyasviel-controlnet
 type: clis-tools
 source_repo: lllyasviel/ControlNet
 source_url: https://github.com/lllyasviel/ControlNet
-license: unknown
+license: Apache-2.0
 ---
 # lllyasviel-controlnet
 

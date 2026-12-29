@@ -5,7 +5,7 @@ description: >
   Sync AI agent configs, memory, and MCP servers across Claude Code, Cursor, Copilot, Gemini CLI, Windsurf, and OpenClaw
 source_repo: fz2000/apc-cli
 source_url: https://github.com/fz2000/apc-cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

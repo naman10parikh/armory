@@ -5,7 +5,7 @@ description: >
   Podman: A tool for managing OCI containers and pods.
 source_repo: podman-container-tools/podman
 source_url: https://github.com/podman-container-tools/podman
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33634

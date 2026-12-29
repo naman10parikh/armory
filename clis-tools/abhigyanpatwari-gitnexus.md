@@ -3,7 +3,7 @@ name: abhigyanpatwari-gitnexus
 type: clis-tools
 source_repo: abhigyanpatwari/GitNexus
 source_url: https://github.com/abhigyanpatwari/GitNexus
-license: unknown
+license: custom, see the repository
 ---
 # abhigyanpatwari-gitnexus
 

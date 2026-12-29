@@ -5,7 +5,7 @@ description: >
   Eleven free Claude skills that test a business before you launch it: a board trained on Hormozi, Thiel and Jobs, a marketing director, a CFO, and a consumer panel of 100 buyer agents. Free, MIT.
 source_repo: jakeschincariol/founder-skill
 source_url: https://github.com/jakeschincariol/founder-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7252

@@ -5,7 +5,7 @@ description: >
   Skill + Plugin Registry for OpenClaw
 source_repo: openclaw/clawhub
 source_url: https://github.com/openclaw/clawhub
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9604

@@ -3,7 +3,7 @@ name: plastic-labs-honcho
 type: memory
 source_repo: plastic-labs/honcho
 source_url: https://github.com/plastic-labs/honcho
-license: unknown
+license: AGPL-3.0
 ---
 # plastic-labs-honcho
 

@@ -3,7 +3,7 @@ name: yydc-communication
 type: clis-tools
 source_repo: Yydc/Communication
 source_url: https://github.com/Yydc/Communication
-license: unknown
+license: MIT
 ---
 # yydc-communication
 

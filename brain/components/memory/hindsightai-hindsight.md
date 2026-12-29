@@ -5,7 +5,7 @@ description: >
   Hindsight: Agent Memory That Learns
 source_repo: hindsightai/hindsight
 source_url: https://github.com/hindsightai/hindsight
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 76781

@@ -3,11 +3,11 @@ name: andrewgcodes-mochi
 type: clis-tools
 source_repo: andrewgcodes/mochi
 source_url: https://github.com/andrewgcodes/mochi
-license: unknown
+license: MIT
 ---
 # andrewgcodes-mochi
 
-Mochi Terminal: cited by 1 practitioner note in the Sentinel brain.
+A modern, customizable terminal emulator written in Rust with a focus on performance, compatibility, and developer experience.
 
 **Source:** https://github.com/andrewgcodes/mochi
 

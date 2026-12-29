@@ -3,7 +3,7 @@ name: benchflow-ai-awesome-evals
 type: evals
 source_repo: benchflow-ai/awesome-evals
 source_url: https://github.com/benchflow-ai/awesome-evals
-license: unknown
+license: custom, see the repository
 ---
 # benchflow-ai-awesome-evals
 

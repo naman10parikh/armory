@@ -5,7 +5,7 @@ description: >
   The missing integration layer for AI agents. Let them call any OpenAPI / MCP / GraphQL / custom js functions in secure environment.
 source_repo: UsefulSoftwareCo/executor
 source_url: https://github.com/UsefulSoftwareCo/executor
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4984

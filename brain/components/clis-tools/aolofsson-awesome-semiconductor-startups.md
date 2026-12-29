@@ -5,7 +5,7 @@ description: >
   Open database of awesome semiconductor startups
 source_repo: aolofsson/awesome-semiconductor-startups
 source_url: https://github.com/aolofsson/awesome-semiconductor-startups
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 806

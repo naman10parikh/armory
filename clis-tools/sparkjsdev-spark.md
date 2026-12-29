@@ -3,7 +3,7 @@ name: sparkjsdev-spark
 type: clis-tools
 source_repo: sparkjsdev/spark
 source_url: https://github.com/sparkjsdev/spark
-license: unknown
+license: MIT
 ---
 # sparkjsdev-spark
 

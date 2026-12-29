@@ -5,7 +5,7 @@ description: >
   Open source code for AlphaFold 2.
 source_repo: google-deepmind/alphafold
 source_url: https://github.com/google-deepmind/alphafold
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14999

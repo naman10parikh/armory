@@ -3,7 +3,7 @@ name: asymptote-labs-agent-beacon
 type: memory
 source_repo: Asymptote-Labs/agent-beacon
 source_url: https://github.com/Asymptote-Labs/agent-beacon
-license: unknown
+license: MIT
 ---
 # asymptote-labs-agent-beacon
 

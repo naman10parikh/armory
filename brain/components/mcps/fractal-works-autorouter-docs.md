@@ -5,7 +5,7 @@ description: >
   Docs, Claude Code plugin, public MCP server and setup skill for AutoRouter, the Mac app that brings every leading model into every coding agent you use and picks the model for each task.
 source_repo: fractal-works/autorouter-docs
 source_url: https://github.com/fractal-works/autorouter-docs
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

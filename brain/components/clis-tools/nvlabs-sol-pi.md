@@ -5,7 +5,7 @@ description: >
   SoL-Pi: Scaling Auto-Research Loops for Efficient Agent Harnesses
 source_repo: NVlabs/SoL-Pi
 source_url: https://github.com/NVlabs/SoL-Pi
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3778

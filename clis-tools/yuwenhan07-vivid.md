@@ -3,7 +3,7 @@ name: yuwenhan07-vivid
 type: clis-tools
 source_repo: yuwenhan07/VIVID
 source_url: https://github.com/yuwenhan07/VIVID
-license: unknown
+license: MIT
 ---
 # yuwenhan07-vivid
 

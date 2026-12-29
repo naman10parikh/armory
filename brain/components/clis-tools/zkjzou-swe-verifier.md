@@ -2,10 +2,10 @@
 name: zkjzou-swe-verifier
 type: clis-tools
 description: >
-  SWE-Verifier: cited by 1 practitioner note in the Sentinel brain.
+  SWE-Verifier is a lightweight verifier for coding agents built on Qwen3.5-4B.
 source_repo: zkjzou/SWE-Verifier
 source_url: https://github.com/zkjzou/SWE-Verifier
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-29T18:52:19Z"
 ---
 ## What it is
-SWE-Verifier: cited by 1 practitioner note in the Sentinel brain.
+SWE-Verifier is a lightweight verifier for coding agents built on Qwen3.5-4B.
 
 ## When to use it
 See the source: https://github.com/zkjzou/SWE-Verifier

@@ -3,7 +3,7 @@ name: batuhanzorbeyzengin-kvloom
 type: clis-tools
 source_repo: batuhanzorbeyzengin/kvloom
 source_url: https://github.com/batuhanzorbeyzengin/kvloom
-license: unknown
+license: Apache-2.0
 ---
 # batuhanzorbeyzengin-kvloom
 

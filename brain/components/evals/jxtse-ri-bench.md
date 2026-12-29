@@ -5,7 +5,7 @@ description: >
   RI-Bench: measuring role integrity of senior LLM agents in hierarchical multi-agent systems
 source_repo: jxtse/ri-bench
 source_url: https://github.com/jxtse/ri-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

@@ -3,7 +3,7 @@ name: gsd-build-get-shit-done
 type: clis-tools
 source_repo: gsd-build/get-shit-done
 source_url: https://github.com/gsd-build/get-shit-done
-license: unknown
+license: MIT
 ---
 # gsd-build-get-shit-done
 

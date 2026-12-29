@@ -5,7 +5,7 @@ description: >
   A survey on recursive self improvement，inlcuding harness evolution, environment engineering, co-evolution, and automated feedback.
 source_repo: DEEP-JLU/Awesome-RSI
 source_url: https://github.com/DEEP-JLU/Awesome-RSI
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

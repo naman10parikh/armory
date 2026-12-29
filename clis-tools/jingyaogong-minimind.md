@@ -3,7 +3,7 @@ name: jingyaogong-minimind
 type: clis-tools
 source_repo: jingyaogong/minimind
 source_url: https://github.com/jingyaogong/minimind
-license: unknown
+license: Apache-2.0
 ---
 # jingyaogong-minimind
 

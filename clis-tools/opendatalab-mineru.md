@@ -3,7 +3,7 @@ name: opendatalab-mineru
 type: clis-tools
 source_repo: opendatalab/MinerU
 source_url: https://github.com/opendatalab/MinerU
-license: unknown
+license: custom, see the repository
 ---
 # opendatalab-mineru
 

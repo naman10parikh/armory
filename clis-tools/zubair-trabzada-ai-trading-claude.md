@@ -3,7 +3,7 @@ name: zubair-trabzada-ai-trading-claude
 type: clis-tools
 source_repo: zubair-trabzada/ai-trading-claude
 source_url: https://github.com/zubair-trabzada/ai-trading-claude
-license: unknown
+license: MIT
 ---
 # zubair-trabzada-ai-trading-claude
 

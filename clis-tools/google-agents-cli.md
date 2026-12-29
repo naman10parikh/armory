@@ -3,7 +3,7 @@ name: google-agents-cli
 type: clis-tools
 source_repo: google/agents-cli
 source_url: https://github.com/google/agents-cli
-license: unknown
+license: Apache-2.0
 ---
 # google-agents-cli
 

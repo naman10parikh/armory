@@ -5,7 +5,7 @@ description: >
   Search-R1: An Efficient, Scalable RL Training Framework for Reasoning & Search Engine Calling interleaved LLM based on veRL
 source_repo: PeterGriffinJin/Search-R1
 source_url: https://github.com/PeterGriffinJin/Search-R1
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5639

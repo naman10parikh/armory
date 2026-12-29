@@ -3,7 +3,7 @@ name: prism-shadow-gdpevo
 type: evals
 source_repo: Prism-Shadow/GDPevo
 source_url: https://github.com/Prism-Shadow/GDPevo
-license: unknown
+license: Apache-2.0
 ---
 # prism-shadow-gdpevo
 

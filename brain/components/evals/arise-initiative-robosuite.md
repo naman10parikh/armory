@@ -5,7 +5,7 @@ description: >
   robosuite: A Modular Simulation Framework and Benchmark for Robot Learning
 source_repo: ARISE-Initiative/robosuite
 source_url: https://github.com/ARISE-Initiative/robosuite
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2769

@@ -5,7 +5,7 @@ description: >
   CUDA checkpoint and restore utility
 source_repo: NVIDIA/cuda-checkpoint
 source_url: https://github.com/NVIDIA/cuda-checkpoint
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 518

@@ -5,7 +5,7 @@ description: >
   eBPF-based security platform
 source_repo: shirudo-dev/shirudo
 source_url: https://github.com/shirudo-dev/shirudo
-license: unknown
+license: BSD-2-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2973

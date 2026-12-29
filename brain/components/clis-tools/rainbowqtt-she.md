@@ -5,7 +5,7 @@ description: >
   SHE: Trajectory-driven Safety Harness Evolution for LLM Agents
 source_repo: RainbowQTT/SHE
 source_url: https://github.com/RainbowQTT/SHE
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25

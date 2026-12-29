@@ -5,7 +5,7 @@ description: >
   Orbit: A framework for multi-agent safety and security evaluations
 source_repo: wlanderson0/orbit
 source_url: https://github.com/wlanderson0/orbit
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 62

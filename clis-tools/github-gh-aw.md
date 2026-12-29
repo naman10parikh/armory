@@ -3,7 +3,7 @@ name: github-gh-aw
 type: clis-tools
 source_repo: github/gh-aw
 source_url: https://github.com/github/gh-aw
-license: unknown
+license: MIT
 ---
 # github-gh-aw
 

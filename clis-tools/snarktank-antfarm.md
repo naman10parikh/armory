@@ -3,7 +3,7 @@ name: snarktank-antfarm
 type: clis-tools
 source_repo: snarktank/antfarm
 source_url: https://github.com/snarktank/antfarm
-license: unknown
+license: MIT
 ---
 # snarktank-antfarm
 

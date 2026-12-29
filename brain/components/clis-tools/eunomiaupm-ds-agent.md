@@ -5,7 +5,7 @@ description: >
   UPM Dataspace Agent
 source_repo: eunomiaupm/ds-agent
 source_url: https://github.com/eunomiaupm/ds-agent
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

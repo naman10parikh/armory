@@ -3,7 +3,7 @@ name: swombat-hearth
 type: memory
 source_repo: swombat/hearth
 source_url: https://github.com/swombat/hearth
-license: unknown
+license: CC-BY-4.0
 ---
 # swombat-hearth
 

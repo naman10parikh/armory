@@ -3,7 +3,7 @@ name: kellerjordan-modded-nanogpt
 type: clis-tools
 source_repo: KellerJordan/modded-nanogpt
 source_url: https://github.com/KellerJordan/modded-nanogpt
-license: unknown
+license: MIT
 ---
 # kellerjordan-modded-nanogpt
 

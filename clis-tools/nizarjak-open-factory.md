@@ -3,7 +3,7 @@ name: nizarjak-open-factory
 type: clis-tools
 source_repo: nizarjak/open-factory
 source_url: https://github.com/nizarjak/open-factory
-license: unknown
+license: MIT
 ---
 # nizarjak-open-factory
 

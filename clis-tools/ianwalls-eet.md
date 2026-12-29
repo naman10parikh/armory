@@ -3,11 +3,11 @@ name: ianwalls-eet
 type: clis-tools
 source_repo: IanWalls/EET
 source_url: https://github.com/IanWalls/EET
-license: unknown
+license: MIT
 ---
 # ianwalls-eet
 
-EET: cited by 1 practitioner note in the Sentinel brain.
+EET is a general experience-driven approach that reduces the cost of software engineering (SE) agents while preserving task performance.
 
 **Source:** https://github.com/IanWalls/EET
 

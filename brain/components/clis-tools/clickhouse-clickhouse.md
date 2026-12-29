@@ -5,7 +5,7 @@ description: >
   ClickHouse® is a real-time analytics database management system
 source_repo: ClickHouse/ClickHouse
 source_url: https://github.com/ClickHouse/ClickHouse
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 51810

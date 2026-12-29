@@ -3,7 +3,7 @@ name: santifer-career-ops
 type: clis-tools
 source_repo: santifer/career-ops
 source_url: https://github.com/santifer/career-ops
-license: unknown
+license: MIT
 ---
 # santifer-career-ops
 

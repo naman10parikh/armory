@@ -3,7 +3,7 @@ name: rivet-dev-rivet
 type: clis-tools
 source_repo: rivet-dev/rivet
 source_url: https://github.com/rivet-dev/rivet
-license: unknown
+license: Apache-2.0
 ---
 # rivet-dev-rivet
 

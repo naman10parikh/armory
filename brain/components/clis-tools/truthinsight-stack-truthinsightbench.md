@@ -5,7 +5,7 @@ description: >
   TruthInsightBench: 40 blind scientific-discovery tasks across 10 domains with an artifact-grounded evaluator.
 source_repo: TruthInsight-stack/TruthInsightBench
 source_url: https://github.com/TruthInsight-stack/TruthInsightBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6

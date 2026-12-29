@@ -3,7 +3,7 @@ name: mikahama-uralicnlp
 type: clis-tools
 source_repo: mikahama/uralicNLP
 source_url: https://github.com/mikahama/uralicNLP
-license: unknown
+license: Apache-2.0
 ---
 # mikahama-uralicnlp
 

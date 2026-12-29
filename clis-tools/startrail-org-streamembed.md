@@ -3,7 +3,7 @@ name: startrail-org-streamembed
 type: clis-tools
 source_repo: StarTrail-org/StreamEmbed
 source_url: https://github.com/StarTrail-org/StreamEmbed
-license: unknown
+license: Apache-2.0
 ---
 # startrail-org-streamembed
 

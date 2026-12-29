@@ -5,7 +5,7 @@ description: >
   OpenShell is the safe, private runtime for autonomous AI agents.
 source_repo: NVIDIA/OpenShell
 source_url: https://github.com/NVIDIA/OpenShell
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22760

@@ -3,7 +3,7 @@ name: richiemcilroy-tov
 type: clis-tools
 source_repo: richiemcilroy/Tov
 source_url: https://github.com/richiemcilroy/Tov
-license: unknown
+license: MIT
 ---
 # richiemcilroy-tov
 

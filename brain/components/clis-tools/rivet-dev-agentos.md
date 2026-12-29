@@ -5,7 +5,7 @@ description: >
   Tiny, fast, Linux-compatible sandboxes. Powered by WebAssembly.
 source_repo: rivet-dev/agentos
 source_url: https://github.com/rivet-dev/agentos
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4976

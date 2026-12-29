@@ -3,7 +3,7 @@ name: pika-labs-pika-h3-flex
 type: clis-tools
 source_repo: Pika-Labs/Pika-H3-Flex
 source_url: https://github.com/Pika-Labs/Pika-H3-Flex
-license: unknown
+license: custom, see the repository
 ---
 # pika-labs-pika-h3-flex
 

@@ -3,7 +3,7 @@ name: s0md3v-roop
 type: clis-tools
 source_repo: s0md3v/roop
 source_url: https://github.com/s0md3v/roop
-license: unknown
+license: AGPL-3.0
 ---
 # s0md3v-roop
 

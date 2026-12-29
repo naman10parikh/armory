@@ -3,7 +3,7 @@ name: traycerai-traycer
 type: clis-tools
 source_repo: traycerai/traycer
 source_url: https://github.com/traycerai/traycer
-license: unknown
+license: MIT
 ---
 # traycerai-traycer
 

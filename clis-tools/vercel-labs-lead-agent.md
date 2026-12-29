@@ -3,11 +3,11 @@ name: vercel-labs-lead-agent
 type: clis-tools
 source_repo: vercel-labs/lead-agent
 source_url: https://github.com/vercel-labs/lead-agent
-license: unknown
+license: MIT
 ---
 # vercel-labs-lead-agent
 
-Vercel Lead Agent: cited by 2 practitioner notes in the Sentinel brain.
+Lead agent app that captures a lead in a contact sales form and then kicks off a qualification workflow and deep research agent. It integrates with Slack to send and receive messages for human-in-the-loop feedback.
 
 **Source:** https://github.com/vercel-labs/lead-agent
 

@@ -3,7 +3,7 @@ name: mmccaff-placestopostyourstartup
 type: clis-tools
 source_repo: mmccaff/PlacesToPostYourStartup
 source_url: https://github.com/mmccaff/PlacesToPostYourStartup
-license: unknown
+license: CC0-1.0
 ---
 # mmccaff-placestopostyourstartup
 

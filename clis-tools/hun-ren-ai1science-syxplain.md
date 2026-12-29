@@ -3,7 +3,7 @@ name: hun-ren-ai1science-syxplain
 type: clis-tools
 source_repo: HUN-REN-AI1Science/syxplain
 source_url: https://github.com/HUN-REN-AI1Science/syxplain
-license: unknown
+license: MIT
 ---
 # hun-ren-ai1science-syxplain
 

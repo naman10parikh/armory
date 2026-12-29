@@ -5,7 +5,7 @@ description: >
   Understanding Agent Scaling in LLM-Based Multi-Agent Systems via Diversity
 source_repo: SafeRL-Lab/Agent-Scaling
 source_url: https://github.com/SafeRL-Lab/Agent-Scaling
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17

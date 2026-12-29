@@ -3,7 +3,7 @@ name: pinchtab-pinchtab
 type: clis-tools
 source_repo: pinchtab/pinchtab
 source_url: https://github.com/pinchtab/pinchtab
-license: unknown
+license: MIT
 ---
 # pinchtab-pinchtab
 

@@ -3,7 +3,7 @@ name: atlanai-ai-registry
 type: clis-tools
 source_repo: atlanai/ai-registry
 source_url: https://github.com/atlanai/ai-registry
-license: unknown
+license: Apache-2.0
 ---
 # atlanai-ai-registry
 

@@ -3,7 +3,7 @@ name: androoagi-starnet
 type: clis-tools
 source_repo: androoagi/starnet
 source_url: https://github.com/androoagi/starnet
-license: unknown
+license: MIT
 ---
 # androoagi-starnet
 

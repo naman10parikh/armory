@@ -3,7 +3,7 @@ name: microsoft-freehand
 type: clis-tools
 source_repo: microsoft/FreeHand
 source_url: https://github.com/microsoft/FreeHand
-license: unknown
+license: MIT
 ---
 # microsoft-freehand
 

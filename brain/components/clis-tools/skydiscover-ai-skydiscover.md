@@ -5,7 +5,7 @@ description: >
   AI-Driven Scientific, Algorithmic, and Systems Discovery
 source_repo: skydiscover-ai/skydiscover
 source_url: https://github.com/skydiscover-ai/skydiscover
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 802

@@ -5,7 +5,7 @@ description: >
   Boris Cherny's Claude Code configuration - commands, agents, and settings
 source_repo: 0xquinto/bcherny-claude
 source_url: https://github.com/0xquinto/bcherny-claude
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 369

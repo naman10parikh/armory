@@ -3,11 +3,11 @@ name: r0k1e-vendor-onboarding
 type: clis-tools
 source_repo: R0k1e/vendor-onboarding
 source_url: https://github.com/R0k1e/vendor-onboarding
-license: unknown
+license: MIT
 ---
 # r0k1e-vendor-onboarding
 
-Vendor Onboarding: cited by 1 practitioner note in the Sentinel brain.
+Vendor Onboarding is a controllable long-horizon testbed for LLM agents.
 
 **Source:** https://github.com/R0k1e/vendor-onboarding
 

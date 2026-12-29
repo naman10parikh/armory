@@ -5,7 +5,7 @@ description: >
   Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows.
 source_repo: NVIDIA/auto-ontology
 source_url: https://github.com/NVIDIA/auto-ontology
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21066

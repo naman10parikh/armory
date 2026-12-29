@@ -5,7 +5,7 @@ description: >
   Hivemind turns your traces into reusable skills across agents
 source_repo: activeloopai/hivemind
 source_url: https://github.com/activeloopai/hivemind
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1684

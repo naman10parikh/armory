@@ -3,7 +3,7 @@ name: jackzhao1998-echopath-public
 type: clis-tools
 source_repo: JackZhao1998/EchoPath-Public
 source_url: https://github.com/JackZhao1998/EchoPath-Public
-license: unknown
+license: MIT
 ---
 # jackzhao1998-echopath-public
 

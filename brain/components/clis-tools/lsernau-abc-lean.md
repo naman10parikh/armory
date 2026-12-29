@@ -5,7 +5,7 @@ description: >
   A Lean 4 proof of the ABC conjecture and several related conjectures
 source_repo: lsernau/abc-lean
 source_url: https://github.com/lsernau/abc-lean
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 47

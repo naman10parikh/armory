@@ -2,7 +2,7 @@
 name: dhevarghese-playsuite
 type: clis-tools
 description: >
-  PlaySuite: cited by 1 practitioner note in the Sentinel brain.
+  PlaySuite puts current models into thousands of real, human-made video games and measures how far they actually get.
 source_repo: dhevarghese/PlaySuite
 source_url: https://github.com/dhevarghese/PlaySuite
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-07T09:31:43Z"
 ---
 ## What it is
-PlaySuite: cited by 1 practitioner note in the Sentinel brain.
+PlaySuite puts current models into thousands of real, human-made video games and measures how far they actually get.
 
 ## When to use it
 See the source: https://github.com/dhevarghese/PlaySuite

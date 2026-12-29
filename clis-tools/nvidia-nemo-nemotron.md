@@ -3,7 +3,7 @@ name: nvidia-nemo-nemotron
 type: clis-tools
 source_repo: NVIDIA-NeMo/Nemotron
 source_url: https://github.com/NVIDIA-NeMo/Nemotron
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-nemo-nemotron
 

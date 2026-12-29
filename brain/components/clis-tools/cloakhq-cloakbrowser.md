@@ -5,7 +5,7 @@ description: >
   Stealth Chromium that passes every bot detection test. Drop-in Playwright replacement with source-level fingerprint patches. 50+ tests passed.
 source_repo: CloakHQ/CloakBrowser
 source_url: https://github.com/CloakHQ/CloakBrowser
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 36436

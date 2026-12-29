@@ -5,7 +5,7 @@ description: >
   An x86-64 user-level ISA semantics in Lean 4, differentially validated against ACL2 x86isa
 source_repo: jyh/x86lean
 source_url: https://github.com/jyh/x86lean
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

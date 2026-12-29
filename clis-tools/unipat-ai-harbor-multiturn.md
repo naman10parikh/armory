@@ -3,7 +3,7 @@ name: unipat-ai-harbor-multiturn
 type: clis-tools
 source_repo: UniPat-AI/harbor_multiturn
 source_url: https://github.com/UniPat-AI/harbor_multiturn
-license: unknown
+license: Apache-2.0
 ---
 # unipat-ai-harbor-multiturn
 

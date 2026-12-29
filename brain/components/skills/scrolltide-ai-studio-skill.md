@@ -5,7 +5,7 @@ description: >
   Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on desktop and phone.
 source_repo: scrolltide/ai-studio-skill
 source_url: https://github.com/scrolltide/ai-studio-skill
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2111

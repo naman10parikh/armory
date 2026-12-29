@@ -5,7 +5,7 @@ description: >
   HobbyLM-1B: sparse mixture-of-experts language model. Architecture, inference examples, GGUF converter and runtime patches.
 source_repo: fuellabs-ai/hobbylm-1b
 source_url: https://github.com/fuellabs-ai/hobbylm-1b
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8

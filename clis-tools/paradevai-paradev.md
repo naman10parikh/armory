@@ -3,7 +3,7 @@ name: paradevai-paradev
 type: clis-tools
 source_repo: ParadevAI/Paradev
 source_url: https://github.com/ParadevAI/Paradev
-license: unknown
+license: MIT
 ---
 # paradevai-paradev
 

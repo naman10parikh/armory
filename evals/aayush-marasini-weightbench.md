@@ -3,7 +3,7 @@ name: aayush-marasini-weightbench
 type: evals
 source_repo: Aayush-Marasini/WeightBench
 source_url: https://github.com/Aayush-Marasini/WeightBench
-license: unknown
+license: MIT
 ---
 # aayush-marasini-weightbench
 

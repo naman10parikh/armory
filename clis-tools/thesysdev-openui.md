@@ -3,7 +3,7 @@ name: thesysdev-openui
 type: clis-tools
 source_repo: thesysdev/openui
 source_url: https://github.com/thesysdev/openui
-license: unknown
+license: MIT
 ---
 # thesysdev-openui
 

@@ -3,7 +3,7 @@ name: xai-org-x-algorithm
 type: clis-tools
 source_repo: xai-org/x-algorithm
 source_url: https://github.com/xai-org/x-algorithm
-license: unknown
+license: Apache-2.0
 ---
 # xai-org-x-algorithm
 

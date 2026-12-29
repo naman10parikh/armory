@@ -5,7 +5,7 @@ description: >
   Artifact for 'HTN Planning as a Coordination Layer for Multi-Server MCP Tool Orchestration' (HPlan Workshop @ ICAPS 2026)
 source_repo: PCfVW/hplan26-artifact
 source_url: https://github.com/PCfVW/hplan26-artifact
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

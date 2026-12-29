@@ -5,7 +5,7 @@ description: >
   Integrate cutting-edge LLM technology quickly and easily into your apps
 source_repo: microsoft/semantic-kernel
 source_url: https://github.com/microsoft/semantic-kernel
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 28908

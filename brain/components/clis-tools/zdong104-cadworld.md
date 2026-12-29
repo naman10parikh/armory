@@ -2,7 +2,7 @@
 name: zdong104-cadworld
 type: clis-tools
 description: >
-  CADWorld: cited by 1 practitioner note in the Sentinel brain.
+  CADWorld is a computer-use benchmark for FreeCAD tasks. Agents interact with a prebuilt Ubuntu VM through screenshots and pyautogui actions, then CADWorld evaluates the saved FreeCAD result file on the host.
 source_repo: Zdong104/CADWORLD
 source_url: https://github.com/Zdong104/CADWORLD
 license: unknown
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-10-17T04:34:32Z"
 ---
 ## What it is
-CADWorld: cited by 1 practitioner note in the Sentinel brain.
+CADWorld is a computer-use benchmark for FreeCAD tasks. Agents interact with a prebuilt Ubuntu VM through screenshots and pyautogui actions, then CADWorld evaluates the saved FreeCAD result file on the host.
 
 ## When to use it
 See the source: https://github.com/Zdong104/CADWORLD

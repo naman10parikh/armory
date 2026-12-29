@@ -3,7 +3,7 @@ name: quarqlabs-argus
 type: memory
 source_repo: quarqlabs/argus
 source_url: https://github.com/quarqlabs/argus
-license: unknown
+license: Apache-2.0
 ---
 # quarqlabs-argus
 

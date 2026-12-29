@@ -5,7 +5,7 @@ description: >
   AI agent benchmark hackability scanner — find evaluation vulnerabilities before they undermine your results
 source_repo: benchjack/benchjack
 source_url: https://github.com/benchjack/benchjack
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 59

@@ -3,7 +3,7 @@ name: anthropics-formal-math
 type: clis-tools
 source_repo: anthropics/formal-math
 source_url: https://github.com/anthropics/formal-math
-license: unknown
+license: Apache-2.0
 ---
 # anthropics-formal-math
 

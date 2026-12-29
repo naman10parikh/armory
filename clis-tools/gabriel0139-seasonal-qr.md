@@ -3,7 +3,7 @@ name: gabriel0139-seasonal-qr
 type: clis-tools
 source_repo: gabriel0139/seasonal-qr
 source_url: https://github.com/gabriel0139/seasonal-qr
-license: unknown
+license: MIT
 ---
 # gabriel0139-seasonal-qr
 

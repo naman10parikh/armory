@@ -3,7 +3,7 @@ name: sregym-sregym
 type: clis-tools
 source_repo: SREGym/SREGym
 source_url: https://github.com/SREGym/SREGym
-license: unknown
+license: MIT
 ---
 # sregym-sregym
 

@@ -7,7 +7,7 @@ license: unknown
 ---
 # sahilhd-llm-leetcode
 
-llm-leetcode: cited by 1 practitioner note in the Sentinel brain.
+A LeetCode-style platform for practicing prompt engineering with LLMs. Users solve challenges by writing prompts that extract structured data from JSON datasets or unstructured text.
 
 **Source:** https://github.com/sahilhd/llm-leetcode
 

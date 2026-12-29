@@ -3,7 +3,7 @@ name: mattpocock-sandcastle
 type: clis-tools
 source_repo: mattpocock/sandcastle
 source_url: https://github.com/mattpocock/sandcastle
-license: unknown
+license: MIT
 ---
 # mattpocock-sandcastle
 

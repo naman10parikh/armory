@@ -5,7 +5,7 @@ description: >
   An open-source AI agent that brings the power of Gemini directly into your terminal.
 source_repo: google-gemini/gemini-cli
 source_url: https://github.com/google-gemini/gemini-cli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 110224

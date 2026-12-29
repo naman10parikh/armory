@@ -3,7 +3,7 @@ name: dicebear-dicebear
 type: clis-tools
 source_repo: dicebear/dicebear
 source_url: https://github.com/dicebear/dicebear
-license: unknown
+license: MIT
 ---
 # dicebear-dicebear
 

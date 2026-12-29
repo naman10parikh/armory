@@ -5,7 +5,7 @@ description: >
   Curated, community-vetted Claude Code plugin marketplace
 source_repo: trailofbits/skills-curated
 source_url: https://github.com/trailofbits/skills-curated
-license: unknown
+license: CC-BY-SA-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 562

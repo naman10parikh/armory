@@ -5,7 +5,7 @@ description: >
   Control-data flow separation for stable prompt optimization in multi-agent LLM systems
 source_repo: yuntian-group/cdsep
 source_url: https://github.com/yuntian-group/cdsep
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3

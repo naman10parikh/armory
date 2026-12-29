@@ -3,7 +3,7 @@ name: openhands-openhands
 type: clis-tools
 source_repo: OpenHands/OpenHands
 source_url: https://github.com/OpenHands/OpenHands
-license: unknown
+license: MIT
 ---
 # openhands-openhands
 

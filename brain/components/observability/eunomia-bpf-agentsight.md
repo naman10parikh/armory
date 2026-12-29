@@ -5,7 +5,7 @@ description: >
   lightweight system-level observability for AI Agents
 source_repo: eunomia-bpf/agentsight
 source_url: https://github.com/eunomia-bpf/agentsight
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 843

@@ -3,7 +3,7 @@ name: potassco-clingo
 type: clis-tools
 source_repo: potassco/clingo
 source_url: https://github.com/potassco/clingo
-license: unknown
+license: MIT
 ---
 # potassco-clingo
 

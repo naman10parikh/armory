@@ -5,7 +5,7 @@ description: >
   GEOS Simulation Framework
 source_repo: GEOS-DEV/GEOS
 source_url: https://github.com/GEOS-DEV/GEOS
-license: unknown
+license: LGPL-2.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 307

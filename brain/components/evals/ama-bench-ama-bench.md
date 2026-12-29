@@ -5,7 +5,7 @@ description: >
   [ICML 26] An evaluation framework assessing long-context retention and long-horizon memory performance for agentic applications (AMA-bench).
 source_repo: AMA-Bench/AMA-Bench
 source_url: https://github.com/AMA-Bench/AMA-Bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 87

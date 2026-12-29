@@ -5,7 +5,7 @@ description: >
   DAIR.AI Academy Plugins
 source_repo: dair-ai/dair-academy-plugins
 source_url: https://github.com/dair-ai/dair-academy-plugins
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 624

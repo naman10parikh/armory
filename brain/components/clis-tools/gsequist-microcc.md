@@ -5,7 +5,7 @@ description: >
   Minimal cc-like harness. Point it at any project directory and work. Use it as headless cron. Robust, durable, simple.
 source_repo: GSequist/microcc
 source_url: https://github.com/GSequist/microcc
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

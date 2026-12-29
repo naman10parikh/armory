@@ -5,7 +5,7 @@ description: >
   video-SALMONN 2 is a powerful audio-visual large language model (LLM) that generates high-quality audio-visual video captions, which is developed by the Department of Electronic Engineering at Tsinghua University and ByteDance.
 source_repo: bytedance/video-SALMONN-2
 source_url: https://github.com/bytedance/video-SALMONN-2
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 229

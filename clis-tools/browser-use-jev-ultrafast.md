@@ -3,7 +3,7 @@ name: browser-use-jev-ultrafast
 type: clis-tools
 source_repo: browser-use/jev-ultrafast
 source_url: https://github.com/browser-use/jev-ultrafast
-license: unknown
+license: MIT
 ---
 # browser-use-jev-ultrafast
 

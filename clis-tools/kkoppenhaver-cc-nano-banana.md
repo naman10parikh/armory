@@ -3,7 +3,7 @@ name: kkoppenhaver-cc-nano-banana
 type: clis-tools
 source_repo: kkoppenhaver/cc-nano-banana
 source_url: https://github.com/kkoppenhaver/cc-nano-banana
-license: unknown
+license: MIT
 ---
 # kkoppenhaver-cc-nano-banana
 

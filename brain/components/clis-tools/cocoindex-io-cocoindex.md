@@ -5,7 +5,7 @@ description: >
   Incremental engine for long horizon agents 🌟 Star if you like it!
 source_repo: cocoindex-io/cocoindex
 source_url: https://github.com/cocoindex-io/cocoindex
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12080

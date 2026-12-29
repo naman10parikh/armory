@@ -3,7 +3,7 @@ name: superdesigndev-treg
 type: clis-tools
 source_repo: superdesigndev/treg
 source_url: https://github.com/superdesigndev/treg
-license: unknown
+license: custom, see the repository
 ---
 # superdesigndev-treg
 

@@ -5,7 +5,7 @@ description: >
   Measurement framework for studying how coordination topology shapes LLM-call traffic in multi-agent systems. Open-source release for NAIC 2026
 source_repo: dlamagna/agentraffic
 source_url: https://github.com/dlamagna/agentraffic
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

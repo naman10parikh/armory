@@ -5,7 +5,7 @@ description: >
   Orchestration-builder SDK for multi-agent coding workflows
 source_repo: gastownhall/gascity
 source_url: https://github.com/gastownhall/gascity
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1708

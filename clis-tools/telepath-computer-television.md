@@ -3,7 +3,7 @@ name: telepath-computer-television
 type: clis-tools
 source_repo: telepath-computer/television
 source_url: https://github.com/telepath-computer/television
-license: unknown
+license: custom, see the repository
 ---
 # telepath-computer-television
 

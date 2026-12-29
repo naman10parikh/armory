@@ -5,7 +5,7 @@ description: >
   Agents for robot physical reasoning
 source_repo: tomsilver/robocode
 source_url: https://github.com/tomsilver/robocode
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 35

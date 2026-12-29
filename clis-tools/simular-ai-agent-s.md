@@ -3,7 +3,7 @@ name: simular-ai-agent-s
 type: clis-tools
 source_repo: simular-ai/agent-s
 source_url: https://github.com/simular-ai/agent-s
-license: unknown
+license: Apache-2.0
 ---
 # simular-ai-agent-s
 

@@ -5,7 +5,7 @@ description: >
   Official implementation of "Work2Skill: Capturing Human GUI Experience for Reusable Agent Skill Induction".
 source_repo: china-qijizhifeng/Work2Skill
 source_url: https://github.com/china-qijizhifeng/Work2Skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43

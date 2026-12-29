@@ -3,7 +3,7 @@ name: agent4science-utokyo-task-coevolve
 type: clis-tools
 source_repo: Agent4Science-UTokyo/Task-CoEvolve
 source_url: https://github.com/Agent4Science-UTokyo/Task-CoEvolve
-license: unknown
+license: custom, see the repository
 ---
 # agent4science-utokyo-task-coevolve
 

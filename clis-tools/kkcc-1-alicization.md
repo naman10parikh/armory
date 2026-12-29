@@ -3,7 +3,7 @@ name: kkcc-1-alicization
 type: clis-tools
 source_repo: kkcc-1/Alicization
 source_url: https://github.com/kkcc-1/Alicization
-license: unknown
+license: Apache-2.0
 ---
 # kkcc-1-alicization
 

@@ -5,7 +5,7 @@ description: >
   🧾 WhatsApp archaeology with encrypted receipts
 source_repo: openclaw/wacrawl
 source_url: https://github.com/openclaw/wacrawl
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 330

@@ -5,7 +5,7 @@ description: >
   Geist: cited by 1 practitioner note in the Sentinel brain.
 source_repo: vercel/geist-font
 source_url: https://github.com/vercel/geist-font
-license: unknown
+license: OFL-1.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3873

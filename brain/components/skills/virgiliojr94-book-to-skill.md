@@ -5,7 +5,7 @@ description: >
   Turn any technical book PDF into a Claude Code skill — ready to study, reference, and use while you work.
 source_repo: virgiliojr94/book-to-skill
 source_url: https://github.com/virgiliojr94/book-to-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 41138

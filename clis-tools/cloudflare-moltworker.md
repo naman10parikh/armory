@@ -3,7 +3,7 @@ name: cloudflare-moltworker
 type: clis-tools
 source_repo: cloudflare/moltworker
 source_url: https://github.com/cloudflare/moltworker
-license: unknown
+license: Apache-2.0
 ---
 # cloudflare-moltworker
 

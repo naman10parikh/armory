@@ -5,7 +5,7 @@ description: >
   🦉 A grounder and solver for logic programs.
 source_repo: potassco/clingo
 source_url: https://github.com/potassco/clingo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 880

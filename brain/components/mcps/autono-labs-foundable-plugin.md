@@ -5,7 +5,7 @@ description: >
   Official Foundable MCP server and plugin for ChatGPT, Claude, Grok, Muse, and Cursor. Connect to Ted, your AI employee who runs your business on its own.
 source_repo: Autono-Labs/foundable-plugin
 source_url: https://github.com/Autono-Labs/foundable-plugin
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

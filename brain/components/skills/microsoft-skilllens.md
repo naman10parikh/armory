@@ -5,7 +5,7 @@ description: >
   SkillLens: a framework for studying model-generated agent skills across the full raw experience generation → skill extraction → skill consumption lifecycle.
 source_repo: microsoft/SkillLens
 source_url: https://github.com/microsoft/SkillLens
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 278

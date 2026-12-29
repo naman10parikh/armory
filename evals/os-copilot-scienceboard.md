@@ -3,7 +3,7 @@ name: os-copilot-scienceboard
 type: evals
 source_repo: OS-Copilot/ScienceBoard
 source_url: https://github.com/OS-Copilot/ScienceBoard
-license: unknown
+license: MIT
 ---
 # os-copilot-scienceboard
 

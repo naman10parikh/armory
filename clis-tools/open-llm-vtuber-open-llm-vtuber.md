@@ -3,7 +3,7 @@ name: open-llm-vtuber-open-llm-vtuber
 type: clis-tools
 source_repo: Open-LLM-VTuber/Open-LLM-VTuber
 source_url: https://github.com/Open-LLM-VTuber/Open-LLM-VTuber
-license: unknown
+license: custom, see the repository
 ---
 # open-llm-vtuber-open-llm-vtuber
 

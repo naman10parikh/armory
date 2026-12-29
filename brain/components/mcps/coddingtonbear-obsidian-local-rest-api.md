@@ -5,7 +5,7 @@ description: >
   A secure REST API and Model Context Protocol (MCP) server for your vault.
 source_repo: coddingtonbear/obsidian-local-rest-api
 source_url: https://github.com/coddingtonbear/obsidian-local-rest-api
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3330

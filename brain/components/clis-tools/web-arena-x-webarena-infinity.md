@@ -5,7 +5,7 @@ description: >
   An approach to utomatically generating browser environment with verifiable tasks
 source_repo: web-arena-x/webarena-infinity
 source_url: https://github.com/web-arena-x/webarena-infinity
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 77

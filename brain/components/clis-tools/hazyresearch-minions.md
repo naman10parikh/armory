@@ -5,7 +5,7 @@ description: >
   Big & Small LLMs working together
 source_repo: HazyResearch/minions
 source_url: https://github.com/HazyResearch/minions
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1405

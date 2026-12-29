@@ -5,7 +5,7 @@ description: >
   Non-autoregressive System 1 decision engine. Typed choice, score and yes/no decisions over any text in a single forward pass, in 100+ languages, with a router that picks the right checkpoint per request.
 source_repo: NandhaKishorM/laya
 source_url: https://github.com/NandhaKishorM/laya
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 36556

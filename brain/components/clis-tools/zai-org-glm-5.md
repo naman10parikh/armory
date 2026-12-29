@@ -5,7 +5,7 @@ description: >
   GLM-5: From Vibe Coding to Agentic Engineering
 source_repo: zai-org/GLM-5
 source_url: https://github.com/zai-org/GLM-5
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7551

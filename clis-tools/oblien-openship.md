@@ -3,7 +3,7 @@ name: oblien-openship
 type: clis-tools
 source_repo: oblien/openship
 source_url: https://github.com/oblien/openship
-license: unknown
+license: Apache-2.0
 ---
 # oblien-openship
 

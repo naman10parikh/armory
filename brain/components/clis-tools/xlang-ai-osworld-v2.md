@@ -5,7 +5,7 @@ description: >
   OSWorld 2.0: Benchmarking Computer Use Agents on Long-Horizon Real-World Tasks
 source_repo: xlang-ai/OSWorld-V2
 source_url: https://github.com/xlang-ai/OSWorld-V2
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 500

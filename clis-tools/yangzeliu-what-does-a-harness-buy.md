@@ -3,7 +3,7 @@ name: yangzeliu-what-does-a-harness-buy
 type: clis-tools
 source_repo: YangzeLiu/what-does-a-harness-buy
 source_url: https://github.com/YangzeLiu/what-does-a-harness-buy
-license: unknown
+license: MIT
 ---
 # yangzeliu-what-does-a-harness-buy
 

@@ -5,7 +5,7 @@ description: >
   QuantJourney Backtester
 source_repo: QuantJourneyOrg/quantjourney-bt
 source_url: https://github.com/QuantJourneyOrg/quantjourney-bt
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 758

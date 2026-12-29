@@ -3,11 +3,11 @@ name: thariqs-html-effectiveness
 type: clis-tools
 source_repo: ThariqS/html-effectiveness
 source_url: https://github.com/ThariqS/html-effectiveness
-license: unknown
+license: Apache-2.0
 ---
 # thariqs-html-effectiveness
 
-html-effectiveness: cited by 1 practitioner note in the Sentinel brain.
+Sample code. Not maintained and not accepting contributions.
 
 **Source:** https://github.com/ThariqS/html-effectiveness
 

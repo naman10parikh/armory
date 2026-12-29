@@ -5,7 +5,7 @@ description: >
   Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.
 source_repo: semgrep/semgrep
 source_url: https://github.com/semgrep/semgrep
-license: unknown
+license: LGPL-2.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 18489

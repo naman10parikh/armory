@@ -3,7 +3,7 @@ name: multica-ai-multica
 type: clis-tools
 source_repo: multica-ai/multica
 source_url: https://github.com/multica-ai/multica
-license: unknown
+license: custom, see the repository
 ---
 # multica-ai-multica
 

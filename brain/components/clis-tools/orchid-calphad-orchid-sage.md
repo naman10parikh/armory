@@ -5,7 +5,7 @@ description: >
   ORCHID-SAGE: a standard and tools for reproducible CALPHAD assessments (Systematic Assessment of Gibbs Energies)
 source_repo: orchid-calphad/orchid-sage
 source_url: https://github.com/orchid-calphad/orchid-sage
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5

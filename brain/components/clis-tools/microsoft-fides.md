@@ -5,7 +5,7 @@ description: >
   Flow Integrity Deterministic Enforcement System. Mechanisms for securing AI agents with information-flow control.
 source_repo: microsoft/fides
 source_url: https://github.com/microsoft/fides
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 135

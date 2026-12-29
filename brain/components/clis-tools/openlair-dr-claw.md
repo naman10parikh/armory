@@ -5,7 +5,7 @@ description: >
   A Super AI Lab with massive AI Doctors as Assistants. Best IDE for Research via AI Power.
 source_repo: OpenLAIR/dr-claw
 source_url: https://github.com/OpenLAIR/dr-claw
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1219

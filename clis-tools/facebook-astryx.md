@@ -3,7 +3,7 @@ name: facebook-astryx
 type: clis-tools
 source_repo: facebook/astryx
 source_url: https://github.com/facebook/astryx
-license: unknown
+license: MIT
 ---
 # facebook-astryx
 

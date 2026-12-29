@@ -7,7 +7,7 @@ license: unknown
 ---
 # mrkiing-jin-softwaregym
 
-SoftwareGym: cited by 1 practitioner note in the Sentinel brain.
+SoftwareGym is an environment synthesis pipeline for computer-use agents (CUAs).
 
 **Source:** https://github.com/MrKiing-Jin/SoftwareGym
 

@@ -3,7 +3,7 @@ name: meshy-dev-threert
 type: observability
 source_repo: meshy-dev/ThreeRT
 source_url: https://github.com/meshy-dev/ThreeRT
-license: unknown
+license: MIT
 ---
 # meshy-dev-threert
 

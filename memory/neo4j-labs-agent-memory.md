@@ -3,7 +3,7 @@ name: neo4j-labs-agent-memory
 type: memory
 source_repo: neo4j-labs/agent-memory
 source_url: https://github.com/neo4j-labs/agent-memory
-license: unknown
+license: Apache-2.0
 ---
 # neo4j-labs-agent-memory
 

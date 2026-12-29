@@ -3,7 +3,7 @@ name: keenableai-needle
 type: evals
 source_repo: keenableai/needle
 source_url: https://github.com/keenableai/needle
-license: unknown
+license: MIT
 ---
 # keenableai-needle
 

@@ -5,7 +5,7 @@ description: >
   Open-source, local-first AI video clipper. Long video in, caption-burned speaker-tracked 9:16 clips out. Fully offline with Whisper + Ollama, or bring your own API key.
 source_repo: artbyjazi/autoclip
 source_url: https://github.com/artbyjazi/autoclip
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 694

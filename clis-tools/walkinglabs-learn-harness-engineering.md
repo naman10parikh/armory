@@ -3,7 +3,7 @@ name: walkinglabs-learn-harness-engineering
 type: clis-tools
 source_repo: walkinglabs/learn-harness-engineering
 source_url: https://github.com/walkinglabs/learn-harness-engineering
-license: unknown
+license: MIT
 ---
 # walkinglabs-learn-harness-engineering
 

@@ -3,7 +3,7 @@ name: openai-gpt-2
 type: clis-tools
 source_repo: openai/gpt-2
 source_url: https://github.com/openai/gpt-2
-license: unknown
+license: custom, see the repository
 ---
 # openai-gpt-2
 

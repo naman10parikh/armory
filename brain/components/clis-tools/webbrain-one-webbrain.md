@@ -5,7 +5,7 @@ description: >
   Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠
 source_repo: webbrain-one/webbrain
 source_url: https://github.com/webbrain-one/webbrain
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1958

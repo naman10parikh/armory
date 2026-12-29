@@ -2,10 +2,10 @@
 name: som-shahlab-screen2bench
 type: evals
 description: >
-  Screen2Bench (bench-clone plugin): cited by 1 practitioner note in the Sentinel brain.
+  A multi-agent orchestrator, packaged as the Claude Code plugin bench-clone, that reconstructs interactive environments and generates verifiable evaluation tasks from screen recordings.
 source_repo: som-shahlab/screen2bench
 source_url: https://github.com/som-shahlab/screen2bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2
@@ -18,7 +18,7 @@ forks: 1
 pushed_at: "2026-12-01T07:09:21Z"
 ---
 ## What it is
-Screen2Bench (bench-clone plugin): cited by 1 practitioner note in the Sentinel brain.
+A multi-agent orchestrator, packaged as the Claude Code plugin bench-clone, that reconstructs interactive environments and generates verifiable evaluation tasks from screen recordings.
 
 ## When to use it
 See the source: https://github.com/som-shahlab/screen2bench

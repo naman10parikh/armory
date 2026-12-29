@@ -5,7 +5,7 @@ description: >
   Official code for "Hybrid Computer Use: A Unified Programmatic, Semantic, and Visual Interface for General Agents"
 source_repo: microsoft/Hybrid-Computer-Use
 source_url: https://github.com/microsoft/Hybrid-Computer-Use
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 119

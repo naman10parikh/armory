@@ -5,7 +5,7 @@ description: >
   A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Python and .NET.
 source_repo: microsoft/agent-framework
 source_url: https://github.com/microsoft/agent-framework
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 525

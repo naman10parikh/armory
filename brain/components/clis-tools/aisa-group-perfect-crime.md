@@ -2,7 +2,7 @@
 name: aisa-group-perfect-crime
 type: clis-tools
 description: >
-  perfect-crime: cited by 1 practitioner note in the Sentinel brain.
+  This repository contains the experiment harness and tests for controlled studies of native coding-agent session traces.
 source_repo: aisa-group/perfect-crime
 source_url: https://github.com/aisa-group/perfect-crime
 license: unknown
@@ -18,7 +18,7 @@ forks: 5
 pushed_at: "2026-09-25T22:38:30Z"
 ---
 ## What it is
-perfect-crime: cited by 1 practitioner note in the Sentinel brain.
+This repository contains the experiment harness and tests for controlled studies of native coding-agent session traces.
 
 ## When to use it
 See the source: https://github.com/aisa-group/perfect-crime

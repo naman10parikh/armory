@@ -3,7 +3,7 @@ name: arindam200-awesome-ai-apps
 type: clis-tools
 source_repo: Arindam200/awesome-ai-apps
 source_url: https://github.com/Arindam200/awesome-ai-apps
-license: unknown
+license: MIT
 ---
 # arindam200-awesome-ai-apps
 

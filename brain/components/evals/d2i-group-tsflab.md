@@ -5,7 +5,7 @@ description: >
   Agent-first time-series forecasting platform: 190+ reproduced models, fair benchmarks, rolling real-time tracks, and a public leaderboard.
 source_repo: D2I-Group/TSFLab
 source_url: https://github.com/D2I-Group/TSFLab
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 74

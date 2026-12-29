@@ -2,7 +2,7 @@
 name: yitong-qiao-meduigym
 type: clis-tools
 description: >
-  MedUIGym: cited by 1 practitioner note in the Sentinel brain.
+  MedUIGym is an interactive electronic health record (EHR) environment for training and evaluating vision-language agents. Agents read screenshots and use a mouse and keyboard to complete clinical tasks.
 source_repo: yitong-qiao/MedUIGym
 source_url: https://github.com/yitong-qiao/MedUIGym
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-21T10:25:34Z"
 ---
 ## What it is
-MedUIGym: cited by 1 practitioner note in the Sentinel brain.
+MedUIGym is an interactive electronic health record (EHR) environment for training and evaluating vision-language agents. Agents read screenshots and use a mouse and keyboard to complete clinical tasks.
 
 ## When to use it
 See the source: https://github.com/yitong-qiao/MedUIGym

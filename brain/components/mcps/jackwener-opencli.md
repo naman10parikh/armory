@@ -5,7 +5,7 @@ description: >
   Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 source_repo: jackwener/opencli
 source_url: https://github.com/jackwener/opencli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33895

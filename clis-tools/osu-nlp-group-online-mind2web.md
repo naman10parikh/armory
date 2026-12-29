@@ -3,7 +3,7 @@ name: osu-nlp-group-online-mind2web
 type: clis-tools
 source_repo: OSU-NLP-Group/Online-Mind2Web
 source_url: https://github.com/OSU-NLP-Group/Online-Mind2Web
-license: unknown
+license: MIT
 ---
 # osu-nlp-group-online-mind2web
 

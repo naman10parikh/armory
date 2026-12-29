@@ -3,7 +3,7 @@ name: alibaba-aacr-bench
 type: evals
 source_repo: alibaba/aacr-bench
 source_url: https://github.com/alibaba/aacr-bench
-license: unknown
+license: Apache-2.0
 ---
 # alibaba-aacr-bench
 

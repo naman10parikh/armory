@@ -3,7 +3,7 @@ name: hkuds-deepcode
 type: clis-tools
 source_repo: HKUDS/DeepCode
 source_url: https://github.com/HKUDS/DeepCode
-license: unknown
+license: MIT
 ---
 # hkuds-deepcode
 

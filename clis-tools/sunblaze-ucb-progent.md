@@ -3,7 +3,7 @@ name: sunblaze-ucb-progent
 type: clis-tools
 source_repo: sunblaze-ucb/progent
 source_url: https://github.com/sunblaze-ucb/progent
-license: unknown
+license: MIT
 ---
 # sunblaze-ucb-progent
 

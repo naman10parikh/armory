@@ -3,7 +3,7 @@ name: openmoss-agenthpobench
 type: evals
 source_repo: OpenMOSS/AgentHPOBench
 source_url: https://github.com/OpenMOSS/AgentHPOBench
-license: unknown
+license: Apache-2.0
 ---
 # openmoss-agenthpobench
 

@@ -5,7 +5,7 @@ description: >
   Taste-Skill - gives your AI good taste. stops the AI from generating boring, generic slop
 source_repo: Leonxlnx/taste-skill
 source_url: https://github.com/Leonxlnx/taste-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 133362

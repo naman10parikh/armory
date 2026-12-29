@@ -5,7 +5,7 @@ description: >
   A collection of agent skills that help you build great interfaces.
 source_repo: jakubkrehel/skills
 source_url: https://github.com/jakubkrehel/skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14671

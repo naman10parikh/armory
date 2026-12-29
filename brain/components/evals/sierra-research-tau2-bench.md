@@ -5,7 +5,7 @@ description: >
   τ-Bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
 source_repo: sierra-research/tau2-bench
 source_url: https://github.com/sierra-research/tau2-bench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2702

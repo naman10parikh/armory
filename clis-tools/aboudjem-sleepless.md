@@ -3,7 +3,7 @@ name: aboudjem-sleepless
 type: clis-tools
 source_repo: Aboudjem/Sleepless
 source_url: https://github.com/Aboudjem/Sleepless
-license: unknown
+license: MIT
 ---
 # aboudjem-sleepless
 

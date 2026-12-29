@@ -5,7 +5,7 @@ description: >
   Infrastructure for continually self‑improving agents
 source_repo: Human-Agent-Society/reef
 source_url: https://github.com/Human-Agent-Society/reef
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7624

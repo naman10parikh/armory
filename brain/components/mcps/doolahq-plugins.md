@@ -5,7 +5,7 @@ description: >
   doola plugin marketplace for Claude Code and Grok Build -- connects to the doola MCP server (mcp.doola.com)
 source_repo: doolahq/plugins
 source_url: https://github.com/doolahq/plugins
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

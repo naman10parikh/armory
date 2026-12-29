@@ -2,10 +2,10 @@
 name: gtxygyzb-repotrace
 type: clis-tools
 description: >
-  RepoTrace: cited by 1 practitioner note in the Sentinel brain.
+  RepoTrace helps coding agents reason about an evolving repository as new requirements arrive.
 source_repo: gtxygyzb/RepoTrace
 source_url: https://github.com/gtxygyzb/RepoTrace
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-26T08:10:03Z"
 ---
 ## What it is
-RepoTrace: cited by 1 practitioner note in the Sentinel brain.
+RepoTrace helps coding agents reason about an evolving repository as new requirements arrive.
 
 ## When to use it
 See the source: https://github.com/gtxygyzb/RepoTrace

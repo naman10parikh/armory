@@ -5,7 +5,7 @@ description: >
   Temporal service
 source_repo: temporalio/temporal
 source_url: https://github.com/temporalio/temporal
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25319

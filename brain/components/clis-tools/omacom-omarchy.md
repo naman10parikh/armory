@@ -5,7 +5,7 @@ description: >
   Beautiful, Modern & Opinionated Linux
 source_repo: omacom/omarchy
 source_url: https://github.com/omacom/omarchy
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 49044

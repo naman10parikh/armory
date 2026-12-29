@@ -5,7 +5,7 @@ description: >
   Warp is an agentic development environment, born out of the terminal.
 source_repo: warpdotdev/warp
 source_url: https://github.com/warpdotdev/warp
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 66438

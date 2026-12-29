@@ -2,7 +2,7 @@
 name: jaimealruiz-mcp-dsp
 type: mcps
 description: >
-  mcp-dsp: cited by 1 practitioner note in the Sentinel brain.
+  A mediation layer server that exposes Eunomia Dataspace catalog and data services to LLMs through Model Context Protocol (MCP).
 source_repo: jaimealruiz/mcp-dsp
 source_url: https://github.com/jaimealruiz/mcp-dsp
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-02-24T09:30:43Z"
 ---
 ## What it is
-mcp-dsp: cited by 1 practitioner note in the Sentinel brain.
+A mediation layer server that exposes Eunomia Dataspace catalog and data services to LLMs through Model Context Protocol (MCP).
 
 ## When to use it
 See the source: https://github.com/jaimealruiz/mcp-dsp

@@ -5,7 +5,7 @@ description: >
   Benchmarking Legal Knowledge of Large Language Models
 source_repo: open-compass/LawBench
 source_url: https://github.com/open-compass/LawBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 465

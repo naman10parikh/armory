@@ -5,7 +5,7 @@ description: >
   The official CLI for Resend
 source_repo: resend/resend-cli
 source_url: https://github.com/resend/resend-cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 421

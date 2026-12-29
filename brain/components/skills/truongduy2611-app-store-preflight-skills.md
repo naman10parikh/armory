@@ -5,7 +5,7 @@ description: >
   AI agent skill to scan iOS/macOS projects for App Store rejection patterns before submission
 source_repo: truongduy2611/app-store-preflight-skills
 source_url: https://github.com/truongduy2611/app-store-preflight-skills
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1453

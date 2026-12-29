@@ -3,7 +3,7 @@ name: inkeep-open-knowledge
 type: clis-tools
 source_repo: inkeep/open-knowledge
 source_url: https://github.com/inkeep/open-knowledge
-license: unknown
+license: GPL-3.0
 ---
 # inkeep-open-knowledge
 

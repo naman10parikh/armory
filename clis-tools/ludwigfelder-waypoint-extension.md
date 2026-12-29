@@ -3,7 +3,7 @@ name: ludwigfelder-waypoint-extension
 type: clis-tools
 source_repo: ludwigfelder/waypoint_extension
 source_url: https://github.com/ludwigfelder/waypoint_extension
-license: unknown
+license: MIT
 ---
 # ludwigfelder-waypoint-extension
 

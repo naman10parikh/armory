@@ -5,7 +5,7 @@ description: >
   CatchBench: a benchmark for auditing agent failures across the full lifecycle.
 source_repo: yzhao062/catchbench
 source_url: https://github.com/yzhao062/catchbench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12

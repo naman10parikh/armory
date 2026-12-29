@@ -5,7 +5,7 @@ description: >
   The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 source_repo: walidboulanouar/freefall
 source_url: https://github.com/walidboulanouar/freefall
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43023

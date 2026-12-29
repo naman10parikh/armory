@@ -5,7 +5,7 @@ description: >
   Adding guardrails to large language models.
 source_repo: guardrails-ai/guardrails
 source_url: https://github.com/guardrails-ai/guardrails
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7725

@@ -5,7 +5,7 @@ description: >
   Puffing up reinforcement learning
 source_repo: PufferAI/PufferLib
 source_url: https://github.com/PufferAI/PufferLib
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7154

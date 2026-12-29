@@ -5,7 +5,7 @@ description: >
   🤗 LeRobot: Making AI for Robotics more accessible with end-to-end learning
 source_repo: huggingface/lerobot
 source_url: https://github.com/huggingface/lerobot
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29688

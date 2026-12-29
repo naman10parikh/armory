@@ -5,7 +5,7 @@ description: >
   TextGrad: Automatic ''Differentiation'' via Text -- using large language models to backpropagate textual gradients. Published in Nature.
 source_repo: zou-group/textgrad
 source_url: https://github.com/zou-group/textgrad
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3825

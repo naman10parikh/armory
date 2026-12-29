@@ -3,7 +3,7 @@ name: gooseworks-ai-gooseworks
 type: clis-tools
 source_repo: gooseworks-ai/gooseworks
 source_url: https://github.com/gooseworks-ai/gooseworks
-license: unknown
+license: MIT
 ---
 # gooseworks-ai-gooseworks
 

@@ -5,7 +5,7 @@ description: >
   Open source code for ICLR 2026 Paper: Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
 source_repo: HUST-AI-HYZ/MemoryAgentBench
 source_url: https://github.com/HUST-AI-HYZ/MemoryAgentBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 503

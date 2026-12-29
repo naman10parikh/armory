@@ -3,7 +3,7 @@ name: ai-evals-course-evals-skills
 type: evals
 source_repo: ai-evals-course/evals-skills
 source_url: https://github.com/ai-evals-course/evals-skills
-license: unknown
+license: Apache-2.0
 ---
 # ai-evals-course-evals-skills
 

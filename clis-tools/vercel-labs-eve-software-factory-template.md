@@ -3,7 +3,7 @@ name: vercel-labs-eve-software-factory-template
 type: clis-tools
 source_repo: vercel-labs/eve-software-factory-template
 source_url: https://github.com/vercel-labs/eve-software-factory-template
-license: unknown
+license: MIT
 ---
 # vercel-labs-eve-software-factory-template
 

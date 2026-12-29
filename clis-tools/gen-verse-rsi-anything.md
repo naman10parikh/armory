@@ -3,7 +3,7 @@ name: gen-verse-rsi-anything
 type: clis-tools
 source_repo: Gen-Verse/RSI-Anything
 source_url: https://github.com/Gen-Verse/RSI-Anything
-license: unknown
+license: Apache-2.0
 ---
 # gen-verse-rsi-anything
 

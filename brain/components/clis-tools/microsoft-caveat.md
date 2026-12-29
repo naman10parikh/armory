@@ -2,10 +2,10 @@
 name: microsoft-caveat
 type: clis-tools
 description: >
-  CAVEAT (includes CAVEAT-Harness): cited by 1 practitioner note in the Sentinel brain.
+  CAVEAT evaluates whether a web agent follows a user's stated preferences and ultimately makes an optimal selection.
 source_repo: microsoft/CAVEAT
 source_url: https://github.com/microsoft/CAVEAT
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4
@@ -18,7 +18,7 @@ forks: 3
 pushed_at: "2026-12-18T03:21:49Z"
 ---
 ## What it is
-CAVEAT (includes CAVEAT-Harness): cited by 1 practitioner note in the Sentinel brain.
+CAVEAT evaluates whether a web agent follows a user's stated preferences and ultimately makes an optimal selection.
 
 ## When to use it
 See the source: https://github.com/microsoft/CAVEAT

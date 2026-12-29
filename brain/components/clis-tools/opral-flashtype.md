@@ -5,7 +5,7 @@ description: >
   The markdown editor for Claude & Codex
 source_repo: opral/flashtype
 source_url: https://github.com/opral/flashtype
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 302

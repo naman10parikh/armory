@@ -3,7 +3,7 @@ name: verus-lang-verus
 type: clis-tools
 source_repo: verus-lang/verus
 source_url: https://github.com/verus-lang/verus
-license: unknown
+license: MIT
 ---
 # verus-lang-verus
 

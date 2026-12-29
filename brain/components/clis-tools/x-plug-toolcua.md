@@ -5,7 +5,7 @@ description: >
   ToolCUA: Towards Optimal GUI-Tool Path Orchestration for Computer Use Agents
 source_repo: x-plug/ToolCUA
 source_url: https://github.com/x-plug/ToolCUA
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 67

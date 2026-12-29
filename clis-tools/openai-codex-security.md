@@ -3,7 +3,7 @@ name: openai-codex-security
 type: clis-tools
 source_repo: openai/codex-security
 source_url: https://github.com/openai/codex-security
-license: unknown
+license: Apache-2.0
 ---
 # openai-codex-security
 

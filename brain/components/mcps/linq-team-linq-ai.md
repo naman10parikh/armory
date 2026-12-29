@@ -5,7 +5,7 @@ description: >
   Linq plugin for AI coding agents — rules, skills, and MCP for building iMessage, RCS, and SMS on Linq
 source_repo: linq-team/linq-ai
 source_url: https://github.com/linq-team/linq-ai
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

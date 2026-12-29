@@ -3,7 +3,7 @@ name: apple-ml-ssd
 type: clis-tools
 source_repo: apple/ml-ssd
 source_url: https://github.com/apple/ml-ssd
-license: unknown
+license: custom, see the repository
 ---
 # apple-ml-ssd
 

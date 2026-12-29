@@ -3,7 +3,7 @@ name: ai-dynamo-modelexpress
 type: clis-tools
 source_repo: ai-dynamo/modelexpress
 source_url: https://github.com/ai-dynamo/modelexpress
-license: unknown
+license: Apache-2.0
 ---
 # ai-dynamo-modelexpress
 

@@ -3,7 +3,7 @@ name: osmantic-ods
 type: clis-tools
 source_repo: Osmantic/ODS
 source_url: https://github.com/Osmantic/ODS
-license: unknown
+license: Apache-2.0
 ---
 # osmantic-ods
 

@@ -3,7 +3,7 @@ name: dsx-ai-factory-topograph
 type: clis-tools
 source_repo: dsx-ai-factory/topograph
 source_url: https://github.com/dsx-ai-factory/topograph
-license: unknown
+license: Apache-2.0
 ---
 # dsx-ai-factory-topograph
 

@@ -5,7 +5,7 @@ description: >
   Accurate but Not Humble: Evaluating Epistemic Humility in LLM Agents under Knowledge Conflict
 source_repo: KaiserWhoLearns/EpistemicHumilityLLMAgents
 source_url: https://github.com/KaiserWhoLearns/EpistemicHumilityLLMAgents
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

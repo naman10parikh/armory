@@ -3,7 +3,7 @@ name: novasky-ai-skyrl
 type: clis-tools
 source_repo: NovaSky-AI/SkyRL
 source_url: https://github.com/NovaSky-AI/SkyRL
-license: unknown
+license: Apache-2.0
 ---
 # novasky-ai-skyrl
 

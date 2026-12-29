@@ -3,7 +3,7 @@ name: elmohq-elmo
 type: clis-tools
 source_repo: elmohq/elmo
 source_url: https://github.com/elmohq/elmo
-license: unknown
+license: MIT
 ---
 # elmohq-elmo
 

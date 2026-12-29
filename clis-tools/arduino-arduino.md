@@ -3,7 +3,7 @@ name: arduino-arduino
 type: clis-tools
 source_repo: arduino/Arduino
 source_url: https://github.com/arduino/Arduino
-license: unknown
+license: custom, see the repository
 ---
 # arduino-arduino
 

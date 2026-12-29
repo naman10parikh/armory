@@ -3,7 +3,7 @@ name: monid-ai-monid
 type: clis-tools
 source_repo: monid-ai/monid
 source_url: https://github.com/monid-ai/monid
-license: unknown
+license: MIT
 ---
 # monid-ai-monid
 

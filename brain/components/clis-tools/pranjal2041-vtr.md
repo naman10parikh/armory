@@ -2,10 +2,10 @@
 name: pranjal2041-vtr
 type: clis-tools
 description: >
-  Visual Token Routing (VTR): cited by 1 practitioner note in the Sentinel brain.
+  VTR trains a small router together with a vision-language model. The router decides which visual tokens enter the language model.
 source_repo: Pranjal2041/vtr
 source_url: https://github.com/Pranjal2041/vtr
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-05T04:59:25Z"
 ---
 ## What it is
-Visual Token Routing (VTR): cited by 1 practitioner note in the Sentinel brain.
+VTR trains a small router together with a vision-language model. The router decides which visual tokens enter the language model.
 
 ## When to use it
 See the source: https://github.com/Pranjal2041/vtr

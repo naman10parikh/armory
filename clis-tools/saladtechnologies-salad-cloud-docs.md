@@ -3,7 +3,7 @@ name: saladtechnologies-salad-cloud-docs
 type: clis-tools
 source_repo: SaladTechnologies/salad-cloud-docs
 source_url: https://github.com/SaladTechnologies/salad-cloud-docs
-license: unknown
+license: CC-BY-4.0
 ---
 # saladtechnologies-salad-cloud-docs
 

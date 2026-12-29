@@ -3,7 +3,7 @@ name: anil-matcha-open-generative-ai
 type: clis-tools
 source_repo: Anil-matcha/Open-Generative-AI
 source_url: https://github.com/Anil-matcha/Open-Generative-AI
-license: unknown
+license: MIT
 ---
 # anil-matcha-open-generative-ai
 

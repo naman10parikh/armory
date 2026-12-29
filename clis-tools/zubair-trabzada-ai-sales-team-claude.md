@@ -3,7 +3,7 @@ name: zubair-trabzada-ai-sales-team-claude
 type: clis-tools
 source_repo: zubair-trabzada/ai-sales-team-claude
 source_url: https://github.com/zubair-trabzada/ai-sales-team-claude
-license: unknown
+license: MIT
 ---
 # zubair-trabzada-ai-sales-team-claude
 

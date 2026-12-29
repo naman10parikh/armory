@@ -3,7 +3,7 @@ name: playcanvas-supersplat
 type: clis-tools
 source_repo: playcanvas/supersplat
 source_url: https://github.com/playcanvas/supersplat
-license: unknown
+license: MIT
 ---
 # playcanvas-supersplat
 

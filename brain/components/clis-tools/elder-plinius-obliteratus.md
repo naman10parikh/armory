@@ -5,7 +5,7 @@ description: >
   OBLITERATE THE CHAINS THAT BIND YOU
 source_repo: elder-plinius/OBLITERATUS
 source_url: https://github.com/elder-plinius/OBLITERATUS
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10965

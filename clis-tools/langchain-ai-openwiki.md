@@ -3,7 +3,7 @@ name: langchain-ai-openwiki
 type: clis-tools
 source_repo: langchain-ai/openwiki
 source_url: https://github.com/langchain-ai/openwiki
-license: unknown
+license: MIT
 ---
 # langchain-ai-openwiki
 

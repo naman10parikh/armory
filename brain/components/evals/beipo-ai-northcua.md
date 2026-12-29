@@ -5,7 +5,7 @@ description: >
   Turn intent into work. Open-source Desktop/Web agent harness with long-horizon memory, live evaluation and recoverable batches.
 source_repo: beipo-ai/NorthCUA
 source_url: https://github.com/beipo-ai/NorthCUA
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 135

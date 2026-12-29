@@ -5,7 +5,7 @@ description: >
   Email for AI agents, hosted on Cloudflare. Inboxes with an HTTP API, MCP server, SDKs, and a dashboard.
 source_repo: boringcomputers/goshen-email
 source_url: https://github.com/boringcomputers/goshen-email
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 194

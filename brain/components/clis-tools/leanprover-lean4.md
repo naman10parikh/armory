@@ -5,7 +5,7 @@ description: >
   Lean 4 programming language and theorem prover
 source_repo: leanprover/lean4
 source_url: https://github.com/leanprover/lean4
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11205

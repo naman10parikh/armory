@@ -3,7 +3,7 @@ name: khancold-merchantbench
 type: evals
 source_repo: KhanCold/merchantbench
 source_url: https://github.com/KhanCold/merchantbench
-license: unknown
+license: Apache-2.0
 ---
 # khancold-merchantbench
 

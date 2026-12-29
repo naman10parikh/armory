@@ -3,7 +3,7 @@ name: nguyenvuthientrang-cliffcompaction
 type: clis-tools
 source_repo: nguyenvuthientrang/cliffcompaction
 source_url: https://github.com/nguyenvuthientrang/cliffcompaction
-license: unknown
+license: MIT
 ---
 # nguyenvuthientrang-cliffcompaction
 

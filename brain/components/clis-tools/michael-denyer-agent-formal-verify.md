@@ -5,7 +5,7 @@ description: >
   Find hidden bugs, prove critical rules and add lasting checks. Formal verification skills for coding agents with TLA+, Lean 4 and Kani.
 source_repo: michael-denyer/agent-formal-verify
 source_url: https://github.com/michael-denyer/agent-formal-verify
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 75

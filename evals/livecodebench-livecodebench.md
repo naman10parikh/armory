@@ -3,7 +3,7 @@ name: livecodebench-livecodebench
 type: evals
 source_repo: LiveCodeBench/LiveCodeBench
 source_url: https://github.com/LiveCodeBench/LiveCodeBench
-license: unknown
+license: MIT
 ---
 # livecodebench-livecodebench
 

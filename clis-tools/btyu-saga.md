@@ -3,11 +3,11 @@ name: btyu-saga
 type: clis-tools
 source_repo: btyu/SAGA
 source_url: https://github.com/btyu/SAGA
-license: unknown
+license: MIT
 ---
 # btyu-saga
 
-SAGA: cited by 1 practitioner note in the Sentinel brain.
+SAGA is a generalist agentic framework for scientific discovery that automates the iterative process of objective design and hypothesis optimization.
 
 **Source:** https://github.com/btyu/SAGA
 

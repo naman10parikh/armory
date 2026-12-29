@@ -5,7 +5,7 @@ description: >
   A feature-rich command-line audio/video downloader
 source_repo: yt-dlp/yt-dlp
 source_url: https://github.com/yt-dlp/yt-dlp
-license: unknown
+license: Unlicense
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 218343

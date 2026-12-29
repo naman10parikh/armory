@@ -5,7 +5,7 @@ description: >
   Code, data and pre-registration for the paper One Run Is Not Enough: a pre-registered test of finding re-injection in a small Gemma 4 coding agent.
 source_repo: renorai/gemma4-memory-study
 source_url: https://github.com/renorai/gemma4-memory-study
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

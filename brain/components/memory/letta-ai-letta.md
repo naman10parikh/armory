@@ -5,7 +5,7 @@ description: >
   Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
 source_repo: letta-ai/letta
 source_url: https://github.com/letta-ai/letta
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 25827

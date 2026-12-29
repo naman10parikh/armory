@@ -3,7 +3,7 @@ name: f-prompts-chat-2
 type: clis-tools
 source_repo: f/prompts.chat
 source_url: https://github.com/f/prompts.chat
-license: unknown
+license: custom, see the repository
 ---
 # f-prompts-chat-2
 

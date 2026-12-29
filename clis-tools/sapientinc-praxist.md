@@ -3,7 +3,7 @@ name: sapientinc-praxist
 type: clis-tools
 source_repo: sapientinc/PRAXIST
 source_url: https://github.com/sapientinc/PRAXIST
-license: unknown
+license: custom, see the repository
 ---
 # sapientinc-praxist
 

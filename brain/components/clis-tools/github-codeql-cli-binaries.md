@@ -5,7 +5,7 @@ description: >
   Binaries for the CodeQL CLI
 source_repo: github/codeql-cli-binaries
 source_url: https://github.com/github/codeql-cli-binaries
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1027

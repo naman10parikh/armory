@@ -3,7 +3,7 @@ name: openpipe-art
 type: clis-tools
 source_repo: OpenPipe/ART
 source_url: https://github.com/OpenPipe/ART
-license: unknown
+license: Apache-2.0
 ---
 # openpipe-art
 

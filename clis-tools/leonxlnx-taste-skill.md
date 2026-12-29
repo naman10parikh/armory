@@ -3,7 +3,7 @@ name: leonxlnx-taste-skill
 type: clis-tools
 source_repo: Leonxlnx/taste-skill
 source_url: https://github.com/Leonxlnx/taste-skill
-license: unknown
+license: MIT
 ---
 # leonxlnx-taste-skill
 

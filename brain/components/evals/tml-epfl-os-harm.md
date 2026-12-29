@@ -5,7 +5,7 @@ description: >
   OS-Harm: A Benchmark for Measuring Safety of Computer Use Agents [NeurIPS 2025 Spotlight]
 source_repo: tml-epfl/os-harm
 source_url: https://github.com/tml-epfl/os-harm
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 80

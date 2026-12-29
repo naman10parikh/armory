@@ -3,7 +3,7 @@ name: daniellin94144-full-duplex-bench
 type: evals
 source_repo: DanielLin94144/Full-Duplex-Bench
 source_url: https://github.com/DanielLin94144/Full-Duplex-Bench
-license: unknown
+license: custom, see the repository
 ---
 # daniellin94144-full-duplex-bench
 

@@ -3,7 +3,7 @@ name: deepseek-ai-deepinfer
 type: clis-tools
 source_repo: deepseek-ai/DeepInfer
 source_url: https://github.com/deepseek-ai/DeepInfer
-license: unknown
+license: Apache-2.0
 ---
 # deepseek-ai-deepinfer
 

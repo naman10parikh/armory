@@ -5,7 +5,7 @@ description: >
   🕵️‍♂️ Collect a dossier on a person by username from 6K websites
 source_repo: soxoj/maigret
 source_url: https://github.com/soxoj/maigret
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 42298

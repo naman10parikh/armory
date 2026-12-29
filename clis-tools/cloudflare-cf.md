@@ -3,7 +3,7 @@ name: cloudflare-cf
 type: clis-tools
 source_repo: cloudflare/cf
 source_url: https://github.com/cloudflare/cf
-license: unknown
+license: Apache-2.0
 ---
 # cloudflare-cf
 

@@ -5,7 +5,7 @@ description: >
   WebArena-Pro: A Heterogeneous, Multimodal, Reproducible Benchmark for Web Agents
 source_repo: McGill-NLP/webarena-pro
 source_url: https://github.com/McGill-NLP/webarena-pro
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19

@@ -3,7 +3,7 @@ name: inferx-net-inferx
 type: clis-tools
 source_repo: inferx-net/inferx
 source_url: https://github.com/inferx-net/inferx
-license: unknown
+license: Apache-2.0
 ---
 # inferx-net-inferx
 

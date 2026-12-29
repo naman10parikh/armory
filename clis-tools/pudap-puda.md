@@ -3,7 +3,7 @@ name: pudap-puda
 type: clis-tools
 source_repo: PUDAP/puda
 source_url: https://github.com/PUDAP/puda
-license: unknown
+license: MIT
 ---
 # pudap-puda
 

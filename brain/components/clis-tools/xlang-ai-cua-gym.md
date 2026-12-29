@@ -5,7 +5,7 @@ description: >
   Scalable pipeline for synthesizing verifiable RLVR training data for computer-use agents
 source_repo: xlang-ai/CUA-Gym
 source_url: https://github.com/xlang-ai/CUA-Gym
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 234

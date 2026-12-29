@@ -3,7 +3,7 @@ name: microsoft-promptflow
 type: clis-tools
 source_repo: microsoft/promptflow
 source_url: https://github.com/microsoft/promptflow
-license: unknown
+license: MIT
 ---
 # microsoft-promptflow
 

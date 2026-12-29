@@ -5,7 +5,7 @@ description: >
   Multiagent Intelligence at Scale
 source_repo: microsoft/Agensh
 source_url: https://github.com/microsoft/Agensh
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2209

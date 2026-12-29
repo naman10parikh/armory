@@ -5,7 +5,7 @@ description: >
   JevBench by Benchmark Heaven: benchmark and leaderboard for AI decision models, measuring typed decision accuracy, calibration, latency and cost.
 source_repo: fstandhartinger/jevbench
 source_url: https://github.com/fstandhartinger/jevbench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 371

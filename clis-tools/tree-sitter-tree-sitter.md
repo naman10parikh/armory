@@ -3,7 +3,7 @@ name: tree-sitter-tree-sitter
 type: clis-tools
 source_repo: tree-sitter/tree-sitter
 source_url: https://github.com/tree-sitter/tree-sitter
-license: unknown
+license: MIT
 ---
 # tree-sitter-tree-sitter
 

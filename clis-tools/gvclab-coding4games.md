@@ -3,7 +3,7 @@ name: gvclab-coding4games
 type: clis-tools
 source_repo: GVCLab/Coding4Games
 source_url: https://github.com/GVCLab/Coding4Games
-license: unknown
+license: Apache-2.0
 ---
 # gvclab-coding4games
 

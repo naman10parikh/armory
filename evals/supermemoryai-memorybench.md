@@ -3,7 +3,7 @@ name: supermemoryai-memorybench
 type: evals
 source_repo: supermemoryai/memorybench
 source_url: https://github.com/supermemoryai/memorybench
-license: unknown
+license: MIT
 ---
 # supermemoryai-memorybench
 

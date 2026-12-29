@@ -3,11 +3,11 @@ name: atahandokme-secondchance
 type: clis-tools
 source_repo: atahandokme/secondchance
 source_url: https://github.com/atahandokme/secondchance
-license: unknown
+license: Apache-2.0
 ---
 # atahandokme-secondchance
 
-SecondChance: cited by 1 practitioner note in the Sentinel brain.
+SecondChance is an error checkpoint dataset and evaluation harness for error recovery in AI agents.
 
 **Source:** https://github.com/atahandokme/secondchance
 

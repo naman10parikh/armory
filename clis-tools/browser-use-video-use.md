@@ -3,7 +3,7 @@ name: browser-use-video-use
 type: clis-tools
 source_repo: browser-use/video-use
 source_url: https://github.com/browser-use/video-use
-license: unknown
+license: MIT
 ---
 # browser-use-video-use
 

@@ -3,7 +3,7 @@ name: eonhao-certmem
 type: memory
 source_repo: EonHao/CertMem
 source_url: https://github.com/EonHao/CertMem
-license: unknown
+license: MIT
 ---
 # eonhao-certmem
 

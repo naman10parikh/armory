@@ -5,7 +5,7 @@ description: >
   The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/products/free-netbox-cloud/
 source_repo: netbox-community/netbox
 source_url: https://github.com/netbox-community/netbox
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 22210

@@ -5,7 +5,7 @@ description: >
   Your agent writes bad React. This catches it
 source_repo: millionco/react-doctor
 source_url: https://github.com/millionco/react-doctor
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15365

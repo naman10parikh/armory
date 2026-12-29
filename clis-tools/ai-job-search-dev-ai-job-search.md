@@ -3,7 +3,7 @@ name: ai-job-search-dev-ai-job-search
 type: clis-tools
 source_repo: ai-job-search-dev/ai-job-search
 source_url: https://github.com/ai-job-search-dev/ai-job-search
-license: unknown
+license: MIT
 ---
 # ai-job-search-dev-ai-job-search
 

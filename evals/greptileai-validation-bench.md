@@ -3,7 +3,7 @@ name: greptileai-validation-bench
 type: evals
 source_repo: greptileai/validation-bench
 source_url: https://github.com/greptileai/validation-bench
-license: unknown
+license: Apache-2.0
 ---
 # greptileai-validation-bench
 

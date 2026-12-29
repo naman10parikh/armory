@@ -3,7 +3,7 @@ name: neondatabase-neon
 type: clis-tools
 source_repo: neondatabase/neon
 source_url: https://github.com/neondatabase/neon
-license: unknown
+license: Apache-2.0
 ---
 # neondatabase-neon
 

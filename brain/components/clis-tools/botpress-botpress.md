@@ -5,7 +5,7 @@ description: >
   The open-source hub to build & deploy GPT/LLM Agents ⚡️
 source_repo: botpress/botpress
 source_url: https://github.com/botpress/botpress
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15035

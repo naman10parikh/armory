@@ -5,7 +5,7 @@ description: >
   Code for Paper: Training Software Engineering Agents and Verifiers with SWE-Gym [ICML 2025]
 source_repo: SWE-Gym/SWE-Gym
 source_url: https://github.com/SWE-Gym/SWE-Gym
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 783

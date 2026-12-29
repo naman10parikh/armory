@@ -3,7 +3,7 @@ name: builderio-agent-native
 type: clis-tools
 source_repo: BuilderIO/agent-native
 source_url: https://github.com/BuilderIO/agent-native
-license: unknown
+license: MIT
 ---
 # builderio-agent-native
 

@@ -5,7 +5,7 @@ description: >
   GUI Grounding for Professional High-Resolution Computer Use
 source_repo: likaixin2000/screenspot-pro-gui-grounding
 source_url: https://github.com/likaixin2000/screenspot-pro-gui-grounding
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 396

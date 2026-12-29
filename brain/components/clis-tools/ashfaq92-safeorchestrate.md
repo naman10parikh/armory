@@ -2,7 +2,7 @@
 name: ashfaq92-safeorchestrate
 type: clis-tools
 description: >
-  SafeOrchestrate: cited by 1 practitioner note in the Sentinel brain.
+  SafeOrchestrate is a research prototype for natural-language orchestration of Web of Things (WoT) cyber-physical systems through Model Context Protocol (MCP) tools.
 source_repo: ashfaq92/safeOrchestrate
 source_url: https://github.com/ashfaq92/safeOrchestrate
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-09-10T17:15:28Z"
 ---
 ## What it is
-SafeOrchestrate: cited by 1 practitioner note in the Sentinel brain.
+SafeOrchestrate is a research prototype for natural-language orchestration of Web of Things (WoT) cyber-physical systems through Model Context Protocol (MCP) tools.
 
 ## When to use it
 See the source: https://github.com/ashfaq92/safeOrchestrate

@@ -5,7 +5,7 @@ description: >
   Slidenaut remote MCP server: your AI agent plans, renders and posts TikTok and Instagram photo slideshows for your app.
 source_repo: tomoyaf/hookslides-mcp
 source_url: https://github.com/tomoyaf/hookslides-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

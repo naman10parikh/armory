@@ -3,7 +3,7 @@ name: bytedance-video-salmonn-2
 type: clis-tools
 source_repo: bytedance/video-SALMONN-2
 source_url: https://github.com/bytedance/video-SALMONN-2
-license: unknown
+license: Apache-2.0
 ---
 # bytedance-video-salmonn-2
 

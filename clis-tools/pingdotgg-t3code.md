@@ -3,7 +3,7 @@ name: pingdotgg-t3code
 type: clis-tools
 source_repo: pingdotgg/t3code
 source_url: https://github.com/pingdotgg/t3code
-license: unknown
+license: MIT
 ---
 # pingdotgg-t3code
 

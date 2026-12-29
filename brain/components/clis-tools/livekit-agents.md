@@ -5,7 +5,7 @@ description: >
   A framework for building realtime voice AI agents 🤖🎙️📹
 source_repo: livekit/agents
 source_url: https://github.com/livekit/agents
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16039

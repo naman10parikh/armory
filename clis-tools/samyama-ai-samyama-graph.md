@@ -3,7 +3,7 @@ name: samyama-ai-samyama-graph
 type: clis-tools
 source_repo: samyama-ai/samyama-graph
 source_url: https://github.com/samyama-ai/samyama-graph
-license: unknown
+license: Apache-2.0
 ---
 # samyama-ai-samyama-graph
 

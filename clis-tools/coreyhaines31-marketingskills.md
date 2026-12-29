@@ -3,7 +3,7 @@ name: coreyhaines31-marketingskills
 type: clis-tools
 source_repo: coreyhaines31/marketingskills
 source_url: https://github.com/coreyhaines31/marketingskills
-license: unknown
+license: MIT
 ---
 # coreyhaines31-marketingskills
 

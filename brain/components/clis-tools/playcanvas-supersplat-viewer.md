@@ -5,7 +5,7 @@ description: >
   User-friendly, high-performance viewer for 3D Gaussian splats
 source_repo: playcanvas/supersplat-viewer
 source_url: https://github.com/playcanvas/supersplat-viewer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 659

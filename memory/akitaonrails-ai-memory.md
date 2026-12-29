@@ -3,7 +3,7 @@ name: akitaonrails-ai-memory
 type: memory
 source_repo: akitaonrails/ai-memory
 source_url: https://github.com/akitaonrails/ai-memory
-license: unknown
+license: MIT
 ---
 # akitaonrails-ai-memory
 

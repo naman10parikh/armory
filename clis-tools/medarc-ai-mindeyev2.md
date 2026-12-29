@@ -3,7 +3,7 @@ name: medarc-ai-mindeyev2
 type: clis-tools
 source_repo: MedARC-AI/MindEyeV2
 source_url: https://github.com/MedARC-AI/MindEyeV2
-license: unknown
+license: MIT
 ---
 # medarc-ai-mindeyev2
 

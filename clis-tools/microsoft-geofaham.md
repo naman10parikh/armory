@@ -3,7 +3,7 @@ name: microsoft-geofaham
 type: clis-tools
 source_repo: microsoft/GeoFaham
 source_url: https://github.com/microsoft/GeoFaham
-license: unknown
+license: MIT
 ---
 # microsoft-geofaham
 

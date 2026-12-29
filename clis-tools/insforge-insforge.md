@@ -3,7 +3,7 @@ name: insforge-insforge
 type: clis-tools
 source_repo: InsForge/InsForge
 source_url: https://github.com/InsForge/InsForge
-license: unknown
+license: Apache-2.0
 ---
 # insforge-insforge
 

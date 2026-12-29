@@ -3,7 +3,7 @@ name: yuntian-group-cdsep
 type: clis-tools
 source_repo: yuntian-group/cdsep
 source_url: https://github.com/yuntian-group/cdsep
-license: unknown
+license: MIT
 ---
 # yuntian-group-cdsep
 

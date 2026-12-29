@@ -3,7 +3,7 @@ name: azure-azurepublicdataset
 type: clis-tools
 source_repo: Azure/AzurePublicDataset
 source_url: https://github.com/Azure/AzurePublicDataset
-license: unknown
+license: CC-BY-4.0
 ---
 # azure-azurepublicdataset
 

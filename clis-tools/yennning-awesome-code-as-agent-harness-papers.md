@@ -3,7 +3,7 @@ name: yennning-awesome-code-as-agent-harness-papers
 type: clis-tools
 source_repo: YennNing/Awesome-Code-as-Agent-Harness-Papers
 source_url: https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers
-license: unknown
+license: MIT
 ---
 # yennning-awesome-code-as-agent-harness-papers
 

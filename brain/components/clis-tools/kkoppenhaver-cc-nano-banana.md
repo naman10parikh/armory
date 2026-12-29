@@ -5,7 +5,7 @@ description: >
   A Claude Code skill to generate images with Nano Banana
 source_repo: kkoppenhaver/cc-nano-banana
 source_url: https://github.com/kkoppenhaver/cc-nano-banana
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 394

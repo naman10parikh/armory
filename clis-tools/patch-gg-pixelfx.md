@@ -3,7 +3,7 @@ name: patch-gg-pixelfx
 type: clis-tools
 source_repo: patch-gg/pixelfx
 source_url: https://github.com/patch-gg/pixelfx
-license: unknown
+license: MIT
 ---
 # patch-gg-pixelfx
 

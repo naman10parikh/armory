@@ -5,7 +5,7 @@ description: >
   MLE-bench is a benchmark for measuring how well AI agents perform at machine learning engineering
 source_repo: openai/mle-bench
 source_url: https://github.com/openai/mle-bench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1831

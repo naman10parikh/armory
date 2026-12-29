@@ -5,7 +5,7 @@ description: >
   Searchable catalog of Grok Bot share pages, with curated collections, field cases, and bilingual guides.
 source_repo: majiayu000/awesome-grok-bot
 source_url: https://github.com/majiayu000/awesome-grok-bot
-license: unknown
+license: CC0-1.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 232

@@ -3,7 +3,7 @@ name: coleam00-archon
 type: clis-tools
 source_repo: coleam00/Archon
 source_url: https://github.com/coleam00/Archon
-license: unknown
+license: MIT
 ---
 # coleam00-archon
 

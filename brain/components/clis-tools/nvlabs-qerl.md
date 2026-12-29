@@ -5,7 +5,7 @@ description: >
   [ICLR 2026]QeRL enables RL for 32B LLMs on a single H100 GPU.
 source_repo: NVlabs/QeRL
 source_url: https://github.com/NVlabs/QeRL
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 534

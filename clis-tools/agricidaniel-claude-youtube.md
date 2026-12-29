@@ -3,7 +3,7 @@ name: agricidaniel-claude-youtube
 type: clis-tools
 source_repo: AgriciDaniel/claude-youtube
 source_url: https://github.com/AgriciDaniel/claude-youtube
-license: unknown
+license: MIT
 ---
 # agricidaniel-claude-youtube
 

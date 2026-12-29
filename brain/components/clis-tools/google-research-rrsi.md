@@ -2,10 +2,10 @@
 name: google-research-rrsi
 type: clis-tools
 description: >
-  RRSI: cited by 1 practitioner note in the Sentinel brain.
+  An LLM agent's capability is largely set by its harness: the prompts, control flow, tools, memory and context management around a frozen model.
 source_repo: google-research/rrsi
 source_url: https://github.com/google-research/rrsi
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1913
@@ -18,7 +18,7 @@ forks: 184
 pushed_at: "2026-12-17T17:35:38Z"
 ---
 ## What it is
-RRSI: cited by 1 practitioner note in the Sentinel brain.
+An LLM agent's capability is largely set by its harness: the prompts, control flow, tools, memory and context management around a frozen model.
 
 ## When to use it
 See the source: https://github.com/google-research/rrsi

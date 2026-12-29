@@ -3,7 +3,7 @@ name: kyutai-labs-moshi
 type: clis-tools
 source_repo: kyutai-labs/moshi
 source_url: https://github.com/kyutai-labs/moshi
-license: unknown
+license: Apache-2.0
 ---
 # kyutai-labs-moshi
 

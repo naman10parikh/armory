@@ -3,7 +3,7 @@ name: moonshotai-kimi-code
 type: clis-tools
 source_repo: MoonshotAI/kimi-code
 source_url: https://github.com/MoonshotAI/kimi-code
-license: unknown
+license: MIT
 ---
 # moonshotai-kimi-code
 

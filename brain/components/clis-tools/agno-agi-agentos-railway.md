@@ -5,7 +5,7 @@ description: >
   AgentOS: The Agent Platform for Your Company
 source_repo: agno-agi/agentos-railway
 source_url: https://github.com/agno-agi/agentos-railway
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43

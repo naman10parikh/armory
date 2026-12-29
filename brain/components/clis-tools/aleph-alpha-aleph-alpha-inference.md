@@ -2,10 +2,10 @@
 name: aleph-alpha-aleph-alpha-inference
 type: clis-tools
 description: >
-  Bienenelfe 1 (the post calls it Kolibri): cited by 1 practitioner note in the Sentinel brain.
+  A vLLM plugin that serves Aleph Alpha models.
 source_repo: Aleph-Alpha/aleph-alpha-inference
 source_url: https://github.com/Aleph-Alpha/aleph-alpha-inference
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 41
@@ -18,7 +18,7 @@ forks: 9
 pushed_at: "2026-12-15T14:28:59Z"
 ---
 ## What it is
-Bienenelfe 1 (the post calls it Kolibri): cited by 1 practitioner note in the Sentinel brain.
+A vLLM plugin that serves Aleph Alpha models.
 
 ## When to use it
 See the source: https://github.com/Aleph-Alpha/aleph-alpha-inference

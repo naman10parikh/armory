@@ -5,7 +5,7 @@ description: >
   Papermark is the open-source DocSend alternative and secure data rooms with built-in analytics and custom domains.
 source_repo: mfts/papermark
 source_url: https://github.com/mfts/papermark
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9563

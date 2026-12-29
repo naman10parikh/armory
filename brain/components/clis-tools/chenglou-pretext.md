@@ -5,7 +5,7 @@ description: >
   Fast, accurate & comprehensive text measurement & layout
 source_repo: chenglou/pretext
 source_url: https://github.com/chenglou/pretext
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 51244

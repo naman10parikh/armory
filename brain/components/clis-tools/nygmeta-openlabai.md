@@ -5,7 +5,7 @@ description: >
   Natural language agents for lab robot control, with human approval. Public overview and demo.
 source_repo: nygmeta/OpenLabAI
 source_url: https://github.com/nygmeta/OpenLabAI
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

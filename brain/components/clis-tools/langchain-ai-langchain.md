@@ -5,7 +5,7 @@ description: >
   The agent engineering platform.
 source_repo: langchain-ai/langchain
 source_url: https://github.com/langchain-ai/langchain
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 151292

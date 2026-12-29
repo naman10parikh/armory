@@ -5,7 +5,7 @@ description: >
   An open-source agentic ML ecosystem with a clean Python API, MCP server for AI agents, and a community Hub
 source_repo: tuiml/tuiml
 source_url: https://github.com/tuiml/tuiml
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14

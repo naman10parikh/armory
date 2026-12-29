@@ -5,7 +5,7 @@ description: >
   Browser Harness | Self-healing harness that enables LLMs to complete any task.
 source_repo: browser-use/browser-harness
 source_url: https://github.com/browser-use/browser-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19573

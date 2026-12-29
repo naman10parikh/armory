@@ -5,7 +5,7 @@ description: >
   A2ABreak: Systematic Security Analysis of the A2A Protocol
 source_repo: arlotfi79/A2ABreak
 source_url: https://github.com/arlotfi79/A2ABreak
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

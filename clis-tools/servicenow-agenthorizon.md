@@ -7,7 +7,7 @@ license: unknown
 ---
 # servicenow-agenthorizon
 
-AgentHorizon: cited by 1 practitioner note in the Sentinel brain.
+A long-horizon benchmark for evaluating judges of computer-use agents.
 
 **Source:** https://github.com/ServiceNow/agenthorizon
 

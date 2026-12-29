@@ -3,7 +3,7 @@ name: openai-parameter-golf
 type: clis-tools
 source_repo: openai/parameter-golf
 source_url: https://github.com/openai/parameter-golf
-license: unknown
+license: MIT
 ---
 # openai-parameter-golf
 

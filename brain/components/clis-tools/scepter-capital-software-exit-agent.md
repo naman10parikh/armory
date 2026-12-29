@@ -5,7 +5,7 @@ description: >
   Open-source AI agent for software founders: what's my company worth, how to evaluate an unsolicited offer, what you'll take home, and how ready you are to sell.
 source_repo: Scepter-Capital/software-exit-agent
 source_url: https://github.com/Scepter-Capital/software-exit-agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

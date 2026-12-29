@@ -3,7 +3,7 @@ name: xingyaoww-code-act
 type: clis-tools
 source_repo: xingyaoww/code-act
 source_url: https://github.com/xingyaoww/code-act
-license: unknown
+license: MIT
 ---
 # xingyaoww-code-act
 

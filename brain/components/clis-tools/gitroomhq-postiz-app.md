@@ -5,7 +5,7 @@ description: >
   📨 The ultimate agentic social media scheduling tool 🤖
 source_repo: gitroomhq/postiz-app
 source_url: https://github.com/gitroomhq/postiz-app
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 44441

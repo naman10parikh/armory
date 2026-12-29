@@ -3,7 +3,7 @@ name: plausible-analytics
 type: clis-tools
 source_repo: plausible/analytics
 source_url: https://github.com/plausible/analytics
-license: unknown
+license: AGPL-3.0
 ---
 # plausible-analytics
 

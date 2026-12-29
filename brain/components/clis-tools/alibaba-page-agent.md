@@ -5,7 +5,7 @@ description: >
   JavaScript in-page GUI agent. Control web interfaces with natural language.
 source_repo: alibaba/page-agent
 source_url: https://github.com/alibaba/page-agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29823

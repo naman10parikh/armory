@@ -5,7 +5,7 @@ description: >
   Explain exactly why a Turborepo task missed the cache
 source_repo: lebyy/whycache
 source_url: https://github.com/lebyy/whycache
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

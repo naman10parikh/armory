@@ -5,7 +5,7 @@ description: >
   Model Context Protocol for Wikidata
 source_repo: wmde/WikidataMCP
 source_url: https://github.com/wmde/WikidataMCP
-license: unknown
+license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 37

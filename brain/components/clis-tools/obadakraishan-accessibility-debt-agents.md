@@ -5,7 +5,7 @@ description: >
   accessibility-debt-agents: cited by 1 practitioner note in the Sentinel brain.
 source_repo: obadaKraishan/accessibility-debt-agents
 source_url: https://github.com/obadaKraishan/accessibility-debt-agents
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

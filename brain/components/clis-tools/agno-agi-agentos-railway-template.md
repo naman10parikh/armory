@@ -5,7 +5,7 @@ description: >
   An agent platform you build, improve, and run using coding agents.
 source_repo: agno-agi/agentos-railway-template
 source_url: https://github.com/agno-agi/agentos-railway-template
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 46

@@ -5,7 +5,7 @@ description: >
   Specular: An agentic tool for finding deep bugs in system code using TLA+
 source_repo: specula-org/specula
 source_url: https://github.com/specula-org/specula
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1154

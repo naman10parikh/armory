@@ -3,7 +3,7 @@ name: grandamenium-cortextos
 type: clis-tools
 source_repo: grandamenium/cortextos
 source_url: https://github.com/grandamenium/cortextos
-license: unknown
+license: MIT
 ---
 # grandamenium-cortextos
 

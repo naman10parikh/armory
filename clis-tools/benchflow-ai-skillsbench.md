@@ -3,7 +3,7 @@ name: benchflow-ai-skillsbench
 type: clis-tools
 source_repo: benchflow-ai/skillsbench
 source_url: https://github.com/benchflow-ai/skillsbench
-license: unknown
+license: Apache-2.0
 ---
 # benchflow-ai-skillsbench
 

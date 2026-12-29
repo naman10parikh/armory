@@ -5,7 +5,7 @@ description: >
   Jaah Agent SDK: plug any agent into Jaah governance (Python + TypeScript)
 source_repo: jaah-ai/agent-sdk
 source_url: https://github.com/jaah-ai/agent-sdk
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

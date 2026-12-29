@@ -3,7 +3,7 @@ name: composiohq-composio
 type: clis-tools
 source_repo: ComposioHQ/composio
 source_url: https://github.com/ComposioHQ/composio
-license: unknown
+license: MIT
 ---
 # composiohq-composio
 

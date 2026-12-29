@@ -5,7 +5,7 @@ description: >
   Plan-Apply-Unify Loop — Structured AI-assisted development for Claude Code. Quality over speed-for-speed's-sake.
 source_repo: ChristopherKahler/paul
 source_url: https://github.com/ChristopherKahler/paul
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1287

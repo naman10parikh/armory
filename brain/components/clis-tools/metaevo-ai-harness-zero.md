@@ -5,7 +5,7 @@ description: >
   Harness-Zero: Harness Distillation via Agent-as-Harness
 source_repo: metaevo-ai/harness-zero
 source_url: https://github.com/metaevo-ai/harness-zero
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 164

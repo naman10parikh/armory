@@ -3,7 +3,7 @@ name: polymarket-py-sdk
 type: clis-tools
 source_repo: Polymarket/py-sdk
 source_url: https://github.com/Polymarket/py-sdk
-license: unknown
+license: MIT
 ---
 # polymarket-py-sdk
 

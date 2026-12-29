@@ -5,7 +5,7 @@ description: >
   Removes 20+ patterns of AI slop from any piece of writing.
 source_repo: petergyang/no-ai-slop
 source_url: https://github.com/petergyang/no-ai-slop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14437

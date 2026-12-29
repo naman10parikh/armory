@@ -5,7 +5,7 @@ description: >
   iMessage CLI - send and receive iMessages from your terminal via the Linq API
 source_repo: linq-team/linq-cli
 source_url: https://github.com/linq-team/linq-cli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 42

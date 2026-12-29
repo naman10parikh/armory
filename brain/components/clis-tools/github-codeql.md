@@ -5,7 +5,7 @@ description: >
   CodeQL: the libraries and queries that power security researchers around the world, as well as code scanning in GitHub Advanced Security
 source_repo: github/codeql
 source_url: https://github.com/github/codeql
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10566

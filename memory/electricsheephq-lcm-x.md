@@ -3,7 +3,7 @@ name: electricsheephq-lcm-x
 type: memory
 source_repo: electricsheephq/lcm-x
 source_url: https://github.com/electricsheephq/lcm-x
-license: unknown
+license: MIT
 ---
 # electricsheephq-lcm-x
 

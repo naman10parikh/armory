@@ -5,7 +5,7 @@ description: >
   The framework for evals and RL environments.
 source_repo: hud-evals/hud-python
 source_url: https://github.com/hud-evals/hud-python
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 346

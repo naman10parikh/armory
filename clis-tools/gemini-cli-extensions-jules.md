@@ -3,7 +3,7 @@ name: gemini-cli-extensions-jules
 type: clis-tools
 source_repo: gemini-cli-extensions/jules
 source_url: https://github.com/gemini-cli-extensions/jules
-license: unknown
+license: Apache-2.0
 ---
 # gemini-cli-extensions-jules
 

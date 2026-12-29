@@ -3,7 +3,7 @@ name: flame-stream-agent-recovery-harm
 type: clis-tools
 source_repo: flame-stream/agent-recovery-harm
 source_url: https://github.com/flame-stream/agent-recovery-harm
-license: unknown
+license: Apache-2.0
 ---
 # flame-stream-agent-recovery-harm
 

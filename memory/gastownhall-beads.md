@@ -3,7 +3,7 @@ name: gastownhall-beads
 type: memory
 source_repo: gastownhall/beads
 source_url: https://github.com/gastownhall/beads
-license: unknown
+license: MIT
 ---
 # gastownhall-beads
 

@@ -5,7 +5,7 @@ description: >
   Let us control diffusion models!
 source_repo: lllyasviel/ControlNet
 source_url: https://github.com/lllyasviel/ControlNet
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 34212

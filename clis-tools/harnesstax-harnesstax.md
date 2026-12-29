@@ -3,7 +3,7 @@ name: harnesstax-harnesstax
 type: clis-tools
 source_repo: HarnessTax/harnesstax
 source_url: https://github.com/HarnessTax/harnesstax
-license: unknown
+license: Apache-2.0
 ---
 # harnesstax-harnesstax
 

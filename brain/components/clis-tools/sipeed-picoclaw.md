@@ -5,7 +5,7 @@ description: >
   Tiny, Fast, and Deployable anywhere — automate the mundane, unleash your creativity
 source_repo: sipeed/picoclaw
 source_url: https://github.com/sipeed/picoclaw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 30227

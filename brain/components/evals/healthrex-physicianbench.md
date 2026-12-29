@@ -5,7 +5,7 @@ description: >
   The benchmark tasks and evaluation harness for "PhysicianBench: Evaluating LLM Agents in Real-World EHR Environments".
 source_repo: HealthRex/PhysicianBench
 source_url: https://github.com/HealthRex/PhysicianBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 79

@@ -5,7 +5,7 @@ description: >
   Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.
 source_repo: arcboxlabs/arcbox
 source_url: https://github.com/arcboxlabs/arcbox
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2586

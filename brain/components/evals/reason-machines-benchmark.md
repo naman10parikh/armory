@@ -5,7 +5,7 @@ description: >
   Run and reproduce Reason on DeepSWE v1.1, SWE-Atlas QnA and Terminal-Bench 4.0 (the Artificial Analysis Coding Agent Index) with Harbor
 source_repo: reason-machines/benchmark
 source_url: https://github.com/reason-machines/benchmark
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6

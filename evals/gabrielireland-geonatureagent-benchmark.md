@@ -3,7 +3,7 @@ name: gabrielireland-geonatureagent-benchmark
 type: evals
 source_repo: gabrielireland/GeoNatureAgent_Benchmark
 source_url: https://github.com/gabrielireland/GeoNatureAgent_Benchmark
-license: unknown
+license: Apache-2.0
 ---
 # gabrielireland-geonatureagent-benchmark
 

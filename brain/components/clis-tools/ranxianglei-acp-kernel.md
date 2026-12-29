@@ -5,7 +5,7 @@ description: >
   压缩内核ACP compression & state management engine — standalone, zero runtime dependencies
 source_repo: ranxianglei/acp-kernel
 source_url: https://github.com/ranxianglei/acp-kernel
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 61

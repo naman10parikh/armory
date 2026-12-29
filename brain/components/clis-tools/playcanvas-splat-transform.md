@@ -5,7 +5,7 @@ description: >
   CLI tool and library for 3D Gaussian splat processing and conversion
 source_repo: playcanvas/splat-transform
 source_url: https://github.com/playcanvas/splat-transform
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1480

@@ -5,7 +5,7 @@ description: >
   An MCP server that lets LLM agents play Civilization VI.
 source_repo: lmwilki/civ6-mcp
 source_url: https://github.com/lmwilki/civ6-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 269

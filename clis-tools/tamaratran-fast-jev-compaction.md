@@ -3,7 +3,7 @@ name: tamaratran-fast-jev-compaction
 type: clis-tools
 source_repo: tamaratran/fast-jev-compaction
 source_url: https://github.com/tamaratran/fast-jev-compaction
-license: unknown
+license: MIT
 ---
 # tamaratran-fast-jev-compaction
 

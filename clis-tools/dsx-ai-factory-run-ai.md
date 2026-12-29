@@ -3,7 +3,7 @@ name: dsx-ai-factory-run-ai
 type: clis-tools
 source_repo: dsx-ai-factory/run-ai
 source_url: https://github.com/dsx-ai-factory/run-ai
-license: unknown
+license: Apache-2.0
 ---
 # dsx-ai-factory-run-ai
 

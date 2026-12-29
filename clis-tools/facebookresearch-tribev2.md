@@ -3,7 +3,7 @@ name: facebookresearch-tribev2
 type: clis-tools
 source_repo: facebookresearch/tribev2
 source_url: https://github.com/facebookresearch/tribev2
-license: unknown
+license: custom, see the repository
 ---
 # facebookresearch-tribev2
 

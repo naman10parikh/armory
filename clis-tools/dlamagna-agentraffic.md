@@ -3,7 +3,7 @@ name: dlamagna-agentraffic
 type: clis-tools
 source_repo: dlamagna/agentraffic
 source_url: https://github.com/dlamagna/agentraffic
-license: unknown
+license: custom, see the repository
 ---
 # dlamagna-agentraffic
 

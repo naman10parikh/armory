@@ -3,7 +3,7 @@ name: growthenginenowoslawski-coldoutboundskills
 type: clis-tools
 source_repo: growthenginenowoslawski/coldoutboundskills
 source_url: https://github.com/growthenginenowoslawski/coldoutboundskills
-license: unknown
+license: MIT
 ---
 # growthenginenowoslawski-coldoutboundskills
 

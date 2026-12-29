@@ -5,7 +5,7 @@ description: >
   A graph-native memory system for AI agents and context graphs. Store conversations, build knowledge graphs, and let your agents learn from their own reasoning — all backed by Neo4j.
 source_repo: neo4j-labs/agent-memory
 source_url: https://github.com/neo4j-labs/agent-memory
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 632

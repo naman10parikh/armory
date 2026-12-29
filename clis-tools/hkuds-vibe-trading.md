@@ -3,7 +3,7 @@ name: hkuds-vibe-trading
 type: clis-tools
 source_repo: HKUDS/Vibe-Trading
 source_url: https://github.com/HKUDS/Vibe-Trading
-license: unknown
+license: MIT
 ---
 # hkuds-vibe-trading
 

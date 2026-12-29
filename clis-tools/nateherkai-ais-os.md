@@ -3,7 +3,7 @@ name: nateherkai-ais-os
 type: clis-tools
 source_repo: nateherkai/AIS-OS
 source_url: https://github.com/nateherkai/AIS-OS
-license: unknown
+license: custom, see the repository
 ---
 # nateherkai-ais-os
 

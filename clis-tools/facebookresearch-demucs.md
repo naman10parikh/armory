@@ -3,7 +3,7 @@ name: facebookresearch-demucs
 type: clis-tools
 source_repo: facebookresearch/demucs
 source_url: https://github.com/facebookresearch/demucs
-license: unknown
+license: MIT
 ---
 # facebookresearch-demucs
 

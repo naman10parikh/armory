@@ -5,7 +5,7 @@ description: >
   Embedded property graph database built for speed. Vector search and full-text search built in. Implements Cypher.
 source_repo: kuzudb/kuzu
 source_url: https://github.com/kuzudb/kuzu
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4027

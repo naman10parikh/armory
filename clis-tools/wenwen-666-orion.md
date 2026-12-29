@@ -7,7 +7,7 @@ license: unknown
 ---
 # wenwen-666-orion
 
-ORION: cited by 1 practitioner note in the Sentinel brain.
+ORION is a PR-level regression analysis pipeline for Python pull requests.
 
 **Source:** https://github.com/wenwen-666/ORION
 

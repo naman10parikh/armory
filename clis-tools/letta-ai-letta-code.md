@@ -3,7 +3,7 @@ name: letta-ai-letta-code
 type: clis-tools
 source_repo: letta-ai/letta-code
 source_url: https://github.com/letta-ai/letta-code
-license: unknown
+license: Apache-2.0
 ---
 # letta-ai-letta-code
 

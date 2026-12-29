@@ -3,7 +3,7 @@ name: llvm-llvm-project
 type: clis-tools
 source_repo: llvm/llvm-project
 source_url: https://github.com/llvm/llvm-project
-license: unknown
+license: custom, see the repository
 ---
 # llvm-llvm-project
 

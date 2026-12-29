@@ -5,7 +5,7 @@ description: >
   A benchmark for evaluating interactive agents in real-time and time-paused modes across 120 boss encounters in 20 game environments.
 source_repo: THUSI-Lab/GameDojo
 source_url: https://github.com/THUSI-Lab/GameDojo
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31

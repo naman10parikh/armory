@@ -5,7 +5,7 @@ description: >
   Emdash is the Open-Source Agentic Development Environment (🧡 YC W26). Run multiple coding agents in parallel. Use any provider.
 source_repo: generalaction/emdash
 source_url: https://github.com/generalaction/emdash
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6415

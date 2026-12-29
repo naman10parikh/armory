@@ -5,7 +5,7 @@ description: >
   Easy to use stem (e.g. instrumental/vocals) separation from CLI or as a python package, using a variety of amazing pre-trained models (primarily from UVR)
 source_repo: nomadkaraoke/python-audio-separator
 source_url: https://github.com/nomadkaraoke/python-audio-separator
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1593

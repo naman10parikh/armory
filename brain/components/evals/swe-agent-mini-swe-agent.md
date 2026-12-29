@@ -5,7 +5,7 @@ description: >
   The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!
 source_repo: SWE-agent/mini-swe-agent
 source_url: https://github.com/SWE-agent/mini-swe-agent
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10900

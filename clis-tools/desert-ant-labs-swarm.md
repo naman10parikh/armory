@@ -3,7 +3,7 @@ name: desert-ant-labs-swarm
 type: clis-tools
 source_repo: Desert-Ant-Labs/swarm
 source_url: https://github.com/Desert-Ant-Labs/swarm
-license: unknown
+license: MIT
 ---
 # desert-ant-labs-swarm
 

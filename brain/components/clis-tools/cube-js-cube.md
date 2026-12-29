@@ -5,7 +5,7 @@ description: >
   📊 Cube Core is open-source semantic layer for AI, BI and embedded analytics
 source_repo: cube-js/cube
 source_url: https://github.com/cube-js/cube
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 21802

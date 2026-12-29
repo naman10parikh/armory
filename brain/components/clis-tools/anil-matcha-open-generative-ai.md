@@ -5,7 +5,7 @@ description: >
   Uncensored AI Image & Video Generator — Free AI image & video generation studio with 1000+ models (Flux, Midjourney, Kling, Sora, Veo). No content filters. Self-hosted, MIT licensed.
 source_repo: Anil-matcha/Open-Generative-AI
 source_url: https://github.com/Anil-matcha/Open-Generative-AI
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 40162

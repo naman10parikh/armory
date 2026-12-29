@@ -5,7 +5,7 @@ description: >
   One workspace on Mac, iPhone and iPad for the coding agents on your machines. A harness to work with Antigravity, Claude Code, Codex and Pi. Switch between conversations and terminals, browse files, follow git changes, and share a Mac's screen, over SSH and tmux.
 source_repo: Desert-Ant-Labs/swarm
 source_url: https://github.com/Desert-Ant-Labs/swarm
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 12

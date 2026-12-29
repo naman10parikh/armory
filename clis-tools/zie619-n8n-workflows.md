@@ -3,7 +3,7 @@ name: zie619-n8n-workflows
 type: clis-tools
 source_repo: Zie619/n8n-workflows
 source_url: https://github.com/Zie619/n8n-workflows
-license: unknown
+license: MIT
 ---
 # zie619-n8n-workflows
 

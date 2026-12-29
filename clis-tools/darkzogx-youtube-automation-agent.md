@@ -3,7 +3,7 @@ name: darkzogx-youtube-automation-agent
 type: clis-tools
 source_repo: darkzOGx/youtube-automation-agent
 source_url: https://github.com/darkzOGx/youtube-automation-agent
-license: unknown
+license: MIT
 ---
 # darkzogx-youtube-automation-agent
 

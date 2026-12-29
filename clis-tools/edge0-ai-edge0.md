@@ -3,7 +3,7 @@ name: edge0-ai-edge0
 type: clis-tools
 source_repo: Edge0-AI/Edge0
 source_url: https://github.com/Edge0-AI/Edge0
-license: unknown
+license: Apache-2.0
 ---
 # edge0-ai-edge0
 

@@ -5,7 +5,7 @@ description: >
   Emergence World: A world designed to reveal what no benchmark can: emergent intelligence.
 source_repo: EmergenceAI/Emergence-World
 source_url: https://github.com/EmergenceAI/Emergence-World
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 697

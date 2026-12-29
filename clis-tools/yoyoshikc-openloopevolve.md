@@ -7,7 +7,7 @@ license: unknown
 ---
 # yoyoshikc-openloopevolve
 
-OpenLoopEvolve: cited by 1 practitioner note in the Sentinel brain.
+OpenLoopEvolve is a verifiable self-evolution framework designed to improve loop policies for long-horizon, complex tasks.
 
 **Source:** https://github.com/yoyoshikc/OpenLoopEvolve
 

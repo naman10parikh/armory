@@ -5,7 +5,7 @@ description: >
   HTTP load generator, ApacheBench (ab) replacement
 source_repo: rakyll/hey
 source_url: https://github.com/rakyll/hey
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 20847

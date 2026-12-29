@@ -3,7 +3,7 @@ name: blockresearchgroup-compas-model
 type: clis-tools
 source_repo: BlockResearchGroup/compas_model
 source_url: https://github.com/BlockResearchGroup/compas_model
-license: unknown
+license: custom, see the repository
 ---
 # blockresearchgroup-compas-model
 

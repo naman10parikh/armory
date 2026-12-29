@@ -5,7 +5,7 @@ description: >
   DeepSeek Harness: Everything is a Plugin.
 source_repo: deepseek-ai/deepseek-harness
 source_url: https://github.com/deepseek-ai/deepseek-harness
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 300309

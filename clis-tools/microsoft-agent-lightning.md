@@ -3,7 +3,7 @@ name: microsoft-agent-lightning
 type: clis-tools
 source_repo: microsoft/agent-lightning
 source_url: https://github.com/microsoft/agent-lightning
-license: unknown
+license: MIT
 ---
 # microsoft-agent-lightning
 

@@ -2,7 +2,7 @@
 name: harishsg993010-hobbylm
 type: clis-tools
 description: >
-  HobbyLM: cited by 1 practitioner note in the Sentinel brain.
+  HobbyLM is a small language-model family I built from scratch on a hobby budget — a 500M-parameter sparse Mixture-of-Experts model, the training code that produced it, a from-scratch Rust engine that runs it on a laptop...
 source_repo: harishsg993010/HobbyLM
 source_url: https://github.com/harishsg993010/HobbyLM
 license: unknown
@@ -18,7 +18,7 @@ forks: 4
 pushed_at: "2026-11-28T17:37:19Z"
 ---
 ## What it is
-HobbyLM: cited by 1 practitioner note in the Sentinel brain.
+HobbyLM is a small language-model family I built from scratch on a hobby budget — a 500M-parameter sparse Mixture-of-Experts model, the training code that produced it, a from-scratch Rust engine that runs it on a laptop...
 
 ## When to use it
 See the source: https://github.com/harishsg993010/HobbyLM

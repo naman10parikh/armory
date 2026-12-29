@@ -5,7 +5,7 @@ description: >
   A community-maintained Python framework for creating mathematical animations.
 source_repo: ManimCommunity/manim
 source_url: https://github.com/ManimCommunity/manim
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 45092

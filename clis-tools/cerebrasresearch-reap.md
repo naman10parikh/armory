@@ -3,7 +3,7 @@ name: cerebrasresearch-reap
 type: clis-tools
 source_repo: CerebrasResearch/reap
 source_url: https://github.com/CerebrasResearch/reap
-license: unknown
+license: Apache-2.0
 ---
 # cerebrasresearch-reap
 

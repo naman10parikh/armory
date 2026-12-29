@@ -3,7 +3,7 @@ name: dstackai-dstack
 type: clis-tools
 source_repo: dstackai/dstack
 source_url: https://github.com/dstackai/dstack
-license: unknown
+license: MPL-2.0
 ---
 # dstackai-dstack
 

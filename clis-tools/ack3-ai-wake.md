@@ -3,7 +3,7 @@ name: ack3-ai-wake
 type: clis-tools
 source_repo: ack3-ai/wake
 source_url: https://github.com/ack3-ai/wake
-license: unknown
+license: ISC
 ---
 # ack3-ai-wake
 

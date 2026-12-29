@@ -5,7 +5,7 @@ description: >
   Persistent, shared AI memory backed by Notion for MCP-compatible assistants.
 source_repo: makenotion/lore
 source_url: https://github.com/makenotion/lore
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 208

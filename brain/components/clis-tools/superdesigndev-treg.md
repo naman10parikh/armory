@@ -5,7 +5,7 @@ description: >
   Use when an agent needs paid data tools on one account, billed per call.
 source_repo: superdesigndev/treg
 source_url: https://github.com/superdesigndev/treg
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11340

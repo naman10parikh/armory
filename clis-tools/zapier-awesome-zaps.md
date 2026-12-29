@@ -3,7 +3,7 @@ name: zapier-awesome-zaps
 type: clis-tools
 source_repo: zapier/awesome-zaps
 source_url: https://github.com/zapier/awesome-zaps
-license: unknown
+license: MIT
 ---
 # zapier-awesome-zaps
 

@@ -5,7 +5,7 @@ description: >
   Your own personal AI assistant. Any OS. Any Platform. The lobster way. 🦞
 source_repo: openclaw/openclaw
 source_url: https://github.com/openclaw/openclaw
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 396963

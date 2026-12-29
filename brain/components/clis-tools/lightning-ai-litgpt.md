@@ -5,7 +5,7 @@ description: >
   20+ high-performance LLMs with recipes to pretrain, finetune and deploy at scale.
 source_repo: Lightning-AI/litgpt
 source_url: https://github.com/Lightning-AI/litgpt
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13806

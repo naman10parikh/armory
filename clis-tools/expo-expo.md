@@ -3,7 +3,7 @@ name: expo-expo
 type: clis-tools
 source_repo: expo/expo
 source_url: https://github.com/expo/expo
-license: unknown
+license: MIT
 ---
 # expo-expo
 

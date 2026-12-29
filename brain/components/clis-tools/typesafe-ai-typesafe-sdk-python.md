@@ -5,7 +5,7 @@ description: >
   The official Python library for the TypeSafe API
 source_repo: typesafe-ai/typesafe-sdk-python
 source_url: https://github.com/typesafe-ai/typesafe-sdk-python
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 321

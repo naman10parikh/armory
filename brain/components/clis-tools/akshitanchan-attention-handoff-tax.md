@@ -5,7 +5,7 @@ description: >
   Code and data for the Attention Tax, Handoff Tax paper on when multi-agent LLM systems help
 source_repo: akshitanchan/attention-handoff-tax
 source_url: https://github.com/akshitanchan/attention-handoff-tax
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

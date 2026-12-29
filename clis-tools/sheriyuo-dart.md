@@ -3,7 +3,7 @@ name: sheriyuo-dart
 type: clis-tools
 source_repo: sheriyuo/DART
 source_url: https://github.com/sheriyuo/DART
-license: unknown
+license: MIT
 ---
 # sheriyuo-dart
 

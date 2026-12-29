@@ -3,7 +3,7 @@ name: facefusion-facefusion
 type: clis-tools
 source_repo: facefusion/facefusion
 source_url: https://github.com/facefusion/facefusion
-license: unknown
+license: custom, see the repository
 ---
 # facefusion-facefusion
 

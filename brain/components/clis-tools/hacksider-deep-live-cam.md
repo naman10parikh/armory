@@ -5,7 +5,7 @@ description: >
   real time face swap and one-click video deepfake with only a single image
 source_repo: hacksider/Deep-Live-Cam
 source_url: https://github.com/hacksider/Deep-Live-Cam
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 102819

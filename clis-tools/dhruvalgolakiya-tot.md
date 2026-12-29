@@ -3,7 +3,7 @@ name: dhruvalgolakiya-tot
 type: clis-tools
 source_repo: dhruvalgolakiya/tot
 source_url: https://github.com/dhruvalgolakiya/tot
-license: unknown
+license: MIT
 ---
 # dhruvalgolakiya-tot
 

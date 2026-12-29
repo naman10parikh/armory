@@ -5,7 +5,7 @@ description: >
   A coding agent-first CLI for interacting with LangSmith.
 source_repo: langchain-ai/langsmith-cli
 source_url: https://github.com/langchain-ai/langsmith-cli
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 82

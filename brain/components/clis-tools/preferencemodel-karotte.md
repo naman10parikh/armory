@@ -5,7 +5,7 @@ description: >
   A framework for building robust RL environments to train aligned AI.
 source_repo: preferencemodel/karotte
 source_url: https://github.com/preferencemodel/karotte
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 200

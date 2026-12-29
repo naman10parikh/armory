@@ -5,7 +5,7 @@ description: >
   Reference MCP servers that are no longer maintained
 source_repo: modelcontextprotocol/servers-archived
 source_url: https://github.com/modelcontextprotocol/servers-archived
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 306

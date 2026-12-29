@@ -3,7 +3,7 @@ name: strukto-ai-mirage
 type: clis-tools
 source_repo: strukto-ai/mirage
 source_url: https://github.com/strukto-ai/mirage
-license: unknown
+license: Apache-2.0
 ---
 # strukto-ai-mirage
 

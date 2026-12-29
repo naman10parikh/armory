@@ -5,7 +5,7 @@ description: >
   The user infrastructure platform. You choose the frontend, backend, and database. Hexclave handles everything else.
 source_repo: hexclave/hexclave
 source_url: https://github.com/hexclave/hexclave
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6905

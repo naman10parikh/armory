@@ -5,7 +5,7 @@ description: >
   A self-evolving agentic OS. A new architecture for agent execution, built on operating-system principles, with the harness as a path toward superintelligence.
 source_repo: miuuyy/Octopus-SI-OS
 source_url: https://github.com/miuuyy/Octopus-SI-OS
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1660

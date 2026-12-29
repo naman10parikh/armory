@@ -5,7 +5,7 @@ description: >
   A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management.
 source_repo: muratcankoylan/Agent-Skills-for-Context-Engineering
 source_url: https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 18590

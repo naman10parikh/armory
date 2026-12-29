@@ -2,10 +2,10 @@
 name: fischesn-sdc-mcp-gateway
 type: mcps
 description: >
-  sdc-mcp-gateway: cited by 1 practitioner note in the Sentinel brain.
+  This repository is a research prototype. It is not a medical device, is not intended for clinical use, and must not be used for patient care.
 source_repo: fischesn/sdc-mcp-gateway
 source_url: https://github.com/fischesn/sdc-mcp-gateway
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-12-23T23:39:06Z"
 ---
 ## What it is
-sdc-mcp-gateway: cited by 1 practitioner note in the Sentinel brain.
+This repository is a research prototype. It is not a medical device, is not intended for clinical use, and must not be used for patient care.
 
 ## When to use it
 See the source: https://github.com/fischesn/sdc-mcp-gateway

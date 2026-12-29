@@ -5,7 +5,7 @@ description: >
   PAGE is a benchmark for evaluating function-specific runtime guardrails for agentic AI systems across benign, adversarial, and out-of-domain interactions.
 source_repo: uber-research/page-benchmark
 source_url: https://github.com/uber-research/page-benchmark
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

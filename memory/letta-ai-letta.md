@@ -3,7 +3,7 @@ name: letta-ai-letta
 type: memory
 source_repo: letta-ai/letta
 source_url: https://github.com/letta-ai/letta
-license: unknown
+license: Apache-2.0
 ---
 # letta-ai-letta
 

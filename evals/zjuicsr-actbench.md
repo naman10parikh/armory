@@ -3,7 +3,7 @@ name: zjuicsr-actbench
 type: evals
 source_repo: zjuicsr/ActBench
 source_url: https://github.com/zjuicsr/ActBench
-license: unknown
+license: MIT
 ---
 # zjuicsr-actbench
 

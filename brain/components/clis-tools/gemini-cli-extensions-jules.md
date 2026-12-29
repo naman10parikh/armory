@@ -5,7 +5,7 @@ description: >
   A Gemini CLI extension that allows you to use the Gemini CLI to orchestrate the Jules asynchronous agent to perform coding tasks like bug fixing, refactoring, and dependency updates.
 source_repo: gemini-cli-extensions/jules
 source_url: https://github.com/gemini-cli-extensions/jules
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 422

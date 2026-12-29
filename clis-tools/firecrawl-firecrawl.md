@@ -3,7 +3,7 @@ name: firecrawl-firecrawl
 type: clis-tools
 source_repo: firecrawl/firecrawl
 source_url: https://github.com/firecrawl/firecrawl
-license: unknown
+license: AGPL-3.0
 ---
 # firecrawl-firecrawl
 

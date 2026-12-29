@@ -3,7 +3,7 @@ name: colemurray-background-agents
 type: clis-tools
 source_repo: ColeMurray/background-agents
 source_url: https://github.com/ColeMurray/background-agents
-license: unknown
+license: MIT
 ---
 # colemurray-background-agents
 

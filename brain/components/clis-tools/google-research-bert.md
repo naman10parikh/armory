@@ -5,7 +5,7 @@ description: >
   TensorFlow code and pre-trained models for BERT
 source_repo: google-research/bert
 source_url: https://github.com/google-research/bert
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 39993

@@ -5,7 +5,7 @@ description: >
   JIT-Agent
 source_repo: bingreeky/JIT
 source_url: https://github.com/bingreeky/JIT
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 595

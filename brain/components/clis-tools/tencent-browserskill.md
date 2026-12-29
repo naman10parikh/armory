@@ -5,7 +5,7 @@ description: >
   Let AI agents use your real, logged-in browser without interrupting your work. CLI + extension for browser automation across any shell-capable AI agent.
 source_repo: Tencent/BrowserSkill
 source_url: https://github.com/Tencent/BrowserSkill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11267

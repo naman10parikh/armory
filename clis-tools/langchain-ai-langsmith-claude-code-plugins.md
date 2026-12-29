@@ -3,7 +3,7 @@ name: langchain-ai-langsmith-claude-code-plugins
 type: clis-tools
 source_repo: langchain-ai/langsmith-claude-code-plugins
 source_url: https://github.com/langchain-ai/langsmith-claude-code-plugins
-license: unknown
+license: MIT
 ---
 # langchain-ai-langsmith-claude-code-plugins
 

@@ -3,7 +3,7 @@ name: github-codeql
 type: clis-tools
 source_repo: github/codeql
 source_url: https://github.com/github/codeql
-license: unknown
+license: MIT
 ---
 # github-codeql
 

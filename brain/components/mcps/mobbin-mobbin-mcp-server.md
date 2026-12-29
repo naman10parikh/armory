@@ -5,7 +5,7 @@ description: >
   Official Mobbin MCP server repository
 source_repo: mobbin/mobbin-mcp-server
 source_url: https://github.com/mobbin/mobbin-mcp-server
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 83

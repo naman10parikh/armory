@@ -5,7 +5,7 @@ description: >
   Optimize prompts, code, and more with AI-powered Reflective Optimization
 source_repo: gepa-ai/gepa
 source_url: https://github.com/gepa-ai/gepa
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8031

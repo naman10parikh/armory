@@ -5,7 +5,7 @@ description: >
   Interactive longform-to-shortform video creator — Claude Code skill with Remotion-rendered animated captions, AI segment scoring, cursor tracking, and audio-aware boundary snapping
 source_repo: AgriciDaniel/claude-shorts
 source_url: https://github.com/AgriciDaniel/claude-shorts
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 974

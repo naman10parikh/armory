@@ -3,7 +3,7 @@ name: swe-agent-swe-agent
 type: clis-tools
 source_repo: SWE-agent/SWE-agent
 source_url: https://github.com/SWE-agent/SWE-agent
-license: unknown
+license: MIT
 ---
 # swe-agent-swe-agent
 

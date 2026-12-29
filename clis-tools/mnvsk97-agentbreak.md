@@ -3,7 +3,7 @@ name: mnvsk97-agentbreak
 type: clis-tools
 source_repo: mnvsk97/agentbreak
 source_url: https://github.com/mnvsk97/agentbreak
-license: unknown
+license: MIT
 ---
 # mnvsk97-agentbreak
 

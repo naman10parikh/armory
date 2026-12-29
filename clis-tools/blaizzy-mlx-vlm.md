@@ -3,7 +3,7 @@ name: blaizzy-mlx-vlm
 type: clis-tools
 source_repo: Blaizzy/mlx-vlm
 source_url: https://github.com/Blaizzy/mlx-vlm
-license: unknown
+license: MIT
 ---
 # blaizzy-mlx-vlm
 

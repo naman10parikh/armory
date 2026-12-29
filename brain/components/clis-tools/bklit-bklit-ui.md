@@ -5,7 +5,7 @@ description: >
   Open-source react charts library
 source_repo: bklit/bklit-ui
 source_url: https://github.com/bklit/bklit-ui
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2330

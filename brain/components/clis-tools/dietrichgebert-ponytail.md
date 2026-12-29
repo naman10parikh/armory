@@ -5,7 +5,7 @@ description: >
   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
 source_repo: DietrichGebert/ponytail
 source_url: https://github.com/DietrichGebert/ponytail
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 219668

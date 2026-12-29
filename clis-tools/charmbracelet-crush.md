@@ -3,7 +3,7 @@ name: charmbracelet-crush
 type: clis-tools
 source_repo: charmbracelet/crush
 source_url: https://github.com/charmbracelet/crush
-license: unknown
+license: custom, see the repository
 ---
 # charmbracelet-crush
 

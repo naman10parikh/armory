@@ -3,7 +3,7 @@ name: kata-containers-kata-containers
 type: clis-tools
 source_repo: kata-containers/kata-containers
 source_url: https://github.com/kata-containers/kata-containers
-license: unknown
+license: Apache-2.0
 ---
 # kata-containers-kata-containers
 

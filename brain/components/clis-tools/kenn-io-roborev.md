@@ -5,7 +5,7 @@ description: >
   Continuous background code review database for agents, work faster and smarter with accountability for every line of generated code.
 source_repo: kenn-io/roborev
 source_url: https://github.com/kenn-io/roborev
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1889

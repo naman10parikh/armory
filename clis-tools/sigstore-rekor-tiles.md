@@ -3,7 +3,7 @@ name: sigstore-rekor-tiles
 type: clis-tools
 source_repo: sigstore/rekor-tiles
 source_url: https://github.com/sigstore/rekor-tiles
-license: unknown
+license: Apache-2.0
 ---
 # sigstore-rekor-tiles
 

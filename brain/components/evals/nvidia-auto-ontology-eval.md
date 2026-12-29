@@ -5,7 +5,7 @@ description: >
   LLM-powered Text-to-SQL evaluation toolkit: schema ingestion, retrieval eval, and standalone SQL judge/re-scorer.
 source_repo: NVIDIA/auto-ontology-eval
 source_url: https://github.com/NVIDIA/auto-ontology-eval
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 270

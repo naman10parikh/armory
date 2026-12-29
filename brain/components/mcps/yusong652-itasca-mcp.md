@@ -5,7 +5,7 @@ description: >
   MCP server connecting AI agents to ITASCA engines (PFC, FLAC, 3DEC, MPoint, MassFlow) — run geotechnical & geomechanics simulations through natural conversation
 source_repo: yusong652/itasca-mcp
 source_url: https://github.com/yusong652/itasca-mcp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 256

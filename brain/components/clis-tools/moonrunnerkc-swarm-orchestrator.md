@@ -5,7 +5,7 @@ description: >
   A local coding agent: give it a task, it makes the change, checks each requirement with swarm-verify, and returns the patch with signed evidence of what is done.
 source_repo: moonrunnerkc/swarm-orchestrator
 source_url: https://github.com/moonrunnerkc/swarm-orchestrator
-license: unknown
+license: ISC
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 113

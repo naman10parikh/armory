@@ -3,7 +3,7 @@ name: simeydotme-pokemon-cards-css
 type: clis-tools
 source_repo: simeydotme/pokemon-cards-css
 source_url: https://github.com/simeydotme/pokemon-cards-css
-license: unknown
+license: GPL-3.0
 ---
 # simeydotme-pokemon-cards-css
 

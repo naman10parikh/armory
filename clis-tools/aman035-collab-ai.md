@@ -3,7 +3,7 @@ name: aman035-collab-ai
 type: clis-tools
 source_repo: Aman035/collab-ai
 source_url: https://github.com/Aman035/collab-ai
-license: unknown
+license: MIT
 ---
 # aman035-collab-ai
 

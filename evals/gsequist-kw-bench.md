@@ -3,7 +3,7 @@ name: gsequist-kw-bench
 type: evals
 source_repo: GSequist/kw-bench
 source_url: https://github.com/GSequist/kw-bench
-license: unknown
+license: MIT
 ---
 # gsequist-kw-bench
 

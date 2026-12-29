@@ -3,7 +3,7 @@ name: shatianming5-octopus
 type: memory
 source_repo: shatianming5/octopus
 source_url: https://github.com/shatianming5/octopus
-license: unknown
+license: Apache-2.0
 ---
 # shatianming5-octopus
 

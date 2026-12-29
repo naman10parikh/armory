@@ -3,7 +3,7 @@ name: tailscale-tailscale
 type: clis-tools
 source_repo: tailscale/tailscale
 source_url: https://github.com/tailscale/tailscale
-license: unknown
+license: BSD-3-Clause
 ---
 # tailscale-tailscale
 

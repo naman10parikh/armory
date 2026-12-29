@@ -5,7 +5,7 @@ description: >
   Agent skill: make LLMs write docs in ASD-STE100 Simplified Technical
 source_repo: AminBlg/SimpleEnglish
 source_url: https://github.com/AminBlg/SimpleEnglish
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4932

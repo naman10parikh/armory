@@ -5,7 +5,7 @@ description: >
   AI agents can now use real Android and iOS apps, just like a human.
 source_repo: minitap-ai/mobile-use
 source_url: https://github.com/minitap-ai/mobile-use
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3497

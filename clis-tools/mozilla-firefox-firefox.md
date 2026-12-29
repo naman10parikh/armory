@@ -3,7 +3,7 @@ name: mozilla-firefox-firefox
 type: clis-tools
 source_repo: mozilla-firefox/firefox
 source_url: https://github.com/mozilla-firefox/firefox
-license: unknown
+license: custom, see the repository
 ---
 # mozilla-firefox-firefox
 

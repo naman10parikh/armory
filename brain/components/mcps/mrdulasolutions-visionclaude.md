@@ -5,7 +5,7 @@ description: >
   Vision Claude allows users to connect phone or meta ray bans to claude cowork and chat via MCP server hosted locally.
 source_repo: mrdulasolutions/visionclaude
 source_url: https://github.com/mrdulasolutions/visionclaude
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 439

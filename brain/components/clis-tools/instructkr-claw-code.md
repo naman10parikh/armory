@@ -5,7 +5,7 @@ description: >
   An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.
 source_repo: instructkr/claw-code
 source_url: https://github.com/instructkr/claw-code
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 194005

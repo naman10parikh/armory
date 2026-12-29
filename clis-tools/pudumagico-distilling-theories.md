@@ -3,7 +3,7 @@ name: pudumagico-distilling-theories
 type: clis-tools
 source_repo: pudumagico/distilling-theories
 source_url: https://github.com/pudumagico/distilling-theories
-license: unknown
+license: MIT
 ---
 # pudumagico-distilling-theories
 

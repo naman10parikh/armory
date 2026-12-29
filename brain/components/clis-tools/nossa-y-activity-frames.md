@@ -5,7 +5,7 @@ description: >
   Turn your workday into structured workflows agents can execute. 100% local, served over MCP.
 source_repo: nossa-y/activity-frames
 source_url: https://github.com/nossa-y/activity-frames
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 523

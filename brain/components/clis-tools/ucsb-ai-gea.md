@@ -5,7 +5,7 @@ description: >
   Group Evolving Agents: Open-Ended Self-Improvement via Experience Sharing
 source_repo: UCSB-AI/GEA
 source_url: https://github.com/UCSB-AI/GEA
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 148

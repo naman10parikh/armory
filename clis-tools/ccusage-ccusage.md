@@ -3,7 +3,7 @@ name: ccusage-ccusage
 type: clis-tools
 source_repo: ccusage/ccusage
 source_url: https://github.com/ccusage/ccusage
-license: unknown
+license: MIT
 ---
 # ccusage-ccusage
 

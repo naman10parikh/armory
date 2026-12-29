@@ -3,7 +3,7 @@ name: video-db-director
 type: clis-tools
 source_repo: video-db/Director
 source_url: https://github.com/video-db/Director
-license: unknown
+license: MIT
 ---
 # video-db-director
 

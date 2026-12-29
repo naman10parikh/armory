@@ -3,7 +3,7 @@ name: midea-ai-semaplc
 type: clis-tools
 source_repo: midea-ai/SemaPLC
 source_url: https://github.com/midea-ai/SemaPLC
-license: unknown
+license: MIT
 ---
 # midea-ai-semaplc
 

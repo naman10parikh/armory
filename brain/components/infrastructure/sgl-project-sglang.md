@@ -5,7 +5,7 @@ description: >
   SGLang is a high-performance serving framework for large language models and multimodal models.
 source_repo: sgl-project/sglang
 source_url: https://github.com/sgl-project/sglang
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 40269

@@ -2,7 +2,7 @@
 name: eaminc-agentbug-smith
 type: clis-tools
 description: >
-  AgentBug-Smith: cited by 1 practitioner note in the Sentinel brain.
+  An agent is a backbone model plus a harness: context, tools, the control loop, and the client that talks to a model provider.
 source_repo: EaminC/AgentBug-Smith
 source_url: https://github.com/EaminC/AgentBug-Smith
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-24T06:03:37Z"
 ---
 ## What it is
-AgentBug-Smith: cited by 1 practitioner note in the Sentinel brain.
+An agent is a backbone model plus a harness: context, tools, the control loop, and the client that talks to a model provider.
 
 ## When to use it
 See the source: https://github.com/EaminC/AgentBug-Smith

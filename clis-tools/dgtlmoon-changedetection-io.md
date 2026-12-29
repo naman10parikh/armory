@@ -3,7 +3,7 @@ name: dgtlmoon-changedetection-io
 type: clis-tools
 source_repo: dgtlmoon/changedetection.io
 source_url: https://github.com/dgtlmoon/changedetection.io
-license: unknown
+license: Apache-2.0
 ---
 # dgtlmoon-changedetection-io
 

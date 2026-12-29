@@ -3,11 +3,11 @@ name: resharma-contextcov
 type: clis-tools
 source_repo: reSHARMA/ContextCov
 source_url: https://github.com/reSHARMA/ContextCov
-license: unknown
+license: MIT
 ---
 # resharma-contextcov
 
-ContextCov: cited by 1 practitioner note in the Sentinel brain.
+ContextCov compiles the rules in your agent instruction file into executable checks — static analyzers, import-graph queries, and command interceptors — so the constraints you wrote down actually hold.
 
 **Source:** https://github.com/reSHARMA/ContextCov
 

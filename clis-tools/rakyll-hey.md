@@ -3,7 +3,7 @@ name: rakyll-hey
 type: clis-tools
 source_repo: rakyll/hey
 source_url: https://github.com/rakyll/hey
-license: unknown
+license: Apache-2.0
 ---
 # rakyll-hey
 

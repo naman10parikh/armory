@@ -3,7 +3,7 @@ name: agentscope-ai-piccolo
 type: clis-tools
 source_repo: agentscope-ai/Piccolo
 source_url: https://github.com/agentscope-ai/Piccolo
-license: unknown
+license: Apache-2.0
 ---
 # agentscope-ai-piccolo
 

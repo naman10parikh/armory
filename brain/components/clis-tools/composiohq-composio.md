@@ -5,7 +5,7 @@ description: >
   Composio powers 1000+ toolkits, tool search, context management, authentication, and a sandboxed workbench to help you build AI agents that turn intent into action.
 source_repo: ComposioHQ/composio
 source_url: https://github.com/ComposioHQ/composio
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31778

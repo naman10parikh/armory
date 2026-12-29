@@ -3,7 +3,7 @@ name: paradigmxyz-evmbench
 type: evals
 source_repo: paradigmxyz/evmbench
 source_url: https://github.com/paradigmxyz/evmbench
-license: unknown
+license: Apache-2.0
 ---
 # paradigmxyz-evmbench
 

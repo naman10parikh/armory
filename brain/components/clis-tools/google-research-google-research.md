@@ -5,7 +5,7 @@ description: >
   Google Research
 source_repo: google-research/google-research
 source_url: https://github.com/google-research/google-research
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 39917

@@ -3,7 +3,7 @@ name: google-gemini-gemini-cli
 type: clis-tools
 source_repo: google-gemini/gemini-cli
 source_url: https://github.com/google-gemini/gemini-cli
-license: unknown
+license: Apache-2.0
 ---
 # google-gemini-gemini-cli
 

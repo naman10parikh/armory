@@ -5,7 +5,7 @@ description: >
   Local-first policy, evidence, memory, and recovery controls for Claude, Codex, Hermes, and other CLI coding agents.
 source_repo: 0xNyk/lacp
 source_url: https://github.com/0xNyk/lacp
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 311

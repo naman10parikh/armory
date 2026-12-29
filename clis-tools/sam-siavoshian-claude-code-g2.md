@@ -3,7 +3,7 @@ name: sam-siavoshian-claude-code-g2
 type: clis-tools
 source_repo: sam-siavoshian/claude-code-g2
 source_url: https://github.com/sam-siavoshian/claude-code-g2
-license: unknown
+license: MIT
 ---
 # sam-siavoshian-claude-code-g2
 

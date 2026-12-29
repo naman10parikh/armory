@@ -3,7 +3,7 @@ name: photon-hq-spectrum-ts
 type: clis-tools
 source_repo: photon-hq/spectrum-ts
 source_url: https://github.com/photon-hq/spectrum-ts
-license: unknown
+license: Apache-2.0
 ---
 # photon-hq-spectrum-ts
 

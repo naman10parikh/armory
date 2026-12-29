@@ -3,7 +3,7 @@ name: copilotkit-openfuse
 type: clis-tools
 source_repo: CopilotKit/openfuse
 source_url: https://github.com/CopilotKit/openfuse
-license: unknown
+license: MIT
 ---
 # copilotkit-openfuse
 

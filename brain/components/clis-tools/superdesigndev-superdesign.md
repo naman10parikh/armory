@@ -5,7 +5,7 @@ description: >
   AI Product Design Agent - Open Source
 source_repo: superdesigndev/superdesign
 source_url: https://github.com/superdesigndev/superdesign
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7750

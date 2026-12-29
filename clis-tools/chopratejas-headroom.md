@@ -3,7 +3,7 @@ name: chopratejas-headroom
 type: clis-tools
 source_repo: chopratejas/headroom
 source_url: https://github.com/chopratejas/headroom
-license: unknown
+license: Apache-2.0
 ---
 # chopratejas-headroom
 

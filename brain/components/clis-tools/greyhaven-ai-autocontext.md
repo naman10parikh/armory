@@ -5,7 +5,7 @@ description: >
   a recursive self-improving harness designed to help your agents (and future iterations of those agents) succeed on any task
 source_repo: greyhaven-ai/autocontext
 source_url: https://github.com/greyhaven-ai/autocontext
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1359

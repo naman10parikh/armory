@@ -3,7 +3,7 @@ name: gitroomhq-postiz-agent
 type: clis-tools
 source_repo: gitroomhq/postiz-agent
 source_url: https://github.com/gitroomhq/postiz-agent
-license: unknown
+license: custom, see the repository
 ---
 # gitroomhq-postiz-agent
 

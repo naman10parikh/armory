@@ -3,7 +3,7 @@ name: home-assistant-core
 type: clis-tools
 source_repo: home-assistant/core
 source_url: https://github.com/home-assistant/core
-license: unknown
+license: Apache-2.0
 ---
 # home-assistant-core
 

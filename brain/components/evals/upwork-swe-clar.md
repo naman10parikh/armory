@@ -5,7 +5,7 @@ description: >
   SWE-Clar is a benchmark for evaluating whether AI coding agents can clarify incomplete client requirements and deliver working software.
 source_repo: upwork/SWE-Clar
 source_url: https://github.com/upwork/SWE-Clar
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

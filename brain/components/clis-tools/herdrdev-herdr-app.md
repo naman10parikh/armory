@@ -5,7 +5,7 @@ description: >
   herdr desktop app
 source_repo: herdrdev/herdr-app
 source_url: https://github.com/herdrdev/herdr-app
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4361

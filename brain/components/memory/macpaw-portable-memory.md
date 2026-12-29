@@ -5,7 +5,7 @@ description: >
   An open, vendor-neutral AI memory format and protocol
 source_repo: MacPaw/portable-memory
 source_url: https://github.com/MacPaw/portable-memory
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 10

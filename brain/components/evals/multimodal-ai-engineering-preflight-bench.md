@@ -5,7 +5,7 @@ description: >
   Benchmark and checks for stale screenshots in computer-use agents
 source_repo: multimodal-ai-engineering/preflight-bench
 source_url: https://github.com/multimodal-ai-engineering/preflight-bench
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1

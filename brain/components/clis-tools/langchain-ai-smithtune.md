@@ -5,7 +5,7 @@ description: >
   LangSmith Post-Training CLI
 source_repo: langchain-ai/smithtune
 source_url: https://github.com/langchain-ai/smithtune
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 37

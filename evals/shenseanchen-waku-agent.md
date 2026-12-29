@@ -3,7 +3,7 @@ name: shenseanchen-waku-agent
 type: evals
 source_repo: ShenSeanChen/waku-agent
 source_url: https://github.com/ShenSeanChen/waku-agent
-license: unknown
+license: MIT
 ---
 # shenseanchen-waku-agent
 

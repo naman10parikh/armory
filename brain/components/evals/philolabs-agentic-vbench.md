@@ -5,7 +5,7 @@ description: >
   AgenticVBench Pro: a video editing and post-production benchmark for AI agents, in CapCut, DaVinci Resolve, Premiere Pro and Kdenlive
 source_repo: PhiloLabs/agentic-vbench
 source_url: https://github.com/PhiloLabs/agentic-vbench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 123

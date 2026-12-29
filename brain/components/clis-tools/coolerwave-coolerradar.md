@@ -5,7 +5,7 @@ description: >
   Check your posts' originality before you apply for X monetization. Text only for now. Local, no account.
 source_repo: Coolerwave/coolerradar
 source_url: https://github.com/Coolerwave/coolerradar
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7

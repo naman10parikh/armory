@@ -5,7 +5,7 @@ description: >
   ReviewBench is an open, reproducible benchmark for evaluating AI code review systems on real-world pull requests.
 source_repo: review-bench/ReviewBench
 source_url: https://github.com/review-bench/ReviewBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 143

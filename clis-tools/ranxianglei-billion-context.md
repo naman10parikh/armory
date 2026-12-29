@@ -3,7 +3,7 @@ name: ranxianglei-billion-context
 type: clis-tools
 source_repo: ranxianglei/billion-context
 source_url: https://github.com/ranxianglei/billion-context
-license: unknown
+license: custom, see the repository
 ---
 # ranxianglei-billion-context
 

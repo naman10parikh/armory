@@ -5,7 +5,7 @@ description: >
   🎬 AI-powered TikTok + Instagram slideshow marketing skill (Larry methodology). Generate → overlay → post → track → iterate. Powered by Upload-Post API.
 source_repo: Upload-Post/upload-post-larry-marketing-skill
 source_url: https://github.com/Upload-Post/upload-post-larry-marketing-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 51

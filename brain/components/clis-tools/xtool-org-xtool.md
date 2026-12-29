@@ -5,7 +5,7 @@ description: >
   Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.
 source_repo: xtool-org/xtool
 source_url: https://github.com/xtool-org/xtool
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19959

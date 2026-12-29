@@ -5,7 +5,7 @@ description: >
   Open-source AI computer builds, from 2-GPU desktops to 8-GPU servers: CAD, BOM, BIOS and build guides. Get the case kit with PCIe risers, or ask us for a free fit check.
 source_repo: autonomous-ai/Personal-AI-Computer
 source_url: https://github.com/autonomous-ai/Personal-AI-Computer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1640

@@ -3,7 +3,7 @@ name: xdevplatform-xurl
 type: clis-tools
 source_repo: xdevplatform/xurl
 source_url: https://github.com/xdevplatform/xurl
-license: unknown
+license: MIT
 ---
 # xdevplatform-xurl
 

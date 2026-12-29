@@ -3,7 +3,7 @@ name: nvidia-nemoclaw
 type: clis-tools
 source_repo: NVIDIA/NemoClaw
 source_url: https://github.com/NVIDIA/NemoClaw
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-nemoclaw
 

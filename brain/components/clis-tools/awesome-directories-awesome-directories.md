@@ -5,7 +5,7 @@ description: >
   A curated directory of directories, with backlinks, domain authority, and more.
 source_repo: awesome-directories/awesome-directories
 source_url: https://github.com/awesome-directories/awesome-directories
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16

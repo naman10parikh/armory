@@ -3,7 +3,7 @@ name: scientistcrew-paperanchor
 type: clis-tools
 source_repo: ScientistCrew/paperanchor
 source_url: https://github.com/ScientistCrew/paperanchor
-license: unknown
+license: MIT
 ---
 # scientistcrew-paperanchor
 

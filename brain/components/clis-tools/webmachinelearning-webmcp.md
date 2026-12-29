@@ -5,7 +5,7 @@ description: >
   🤖 WebMCP
 source_repo: webmachinelearning/webmcp
 source_url: https://github.com/webmachinelearning/webmcp
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 5196

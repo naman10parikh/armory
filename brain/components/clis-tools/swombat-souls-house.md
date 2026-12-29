@@ -5,7 +5,7 @@ description: >
   A platform for hosting persistent AI agents that live, rather than stateless assistants that wake, perform, and vanish.
 source_repo: swombat/souls-house
 source_url: https://github.com/swombat/souls-house
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 50

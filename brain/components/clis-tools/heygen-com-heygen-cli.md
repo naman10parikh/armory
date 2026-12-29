@@ -5,7 +5,7 @@ description: >
   Create AI videos from the terminal. Official CLI for the HeyGen video generation API.
 source_repo: heygen-com/heygen-cli
 source_url: https://github.com/heygen-com/heygen-cli
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 202

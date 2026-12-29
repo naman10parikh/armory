@@ -5,7 +5,7 @@ description: >
   Agentic RL Training at Scale
 source_repo: PrimeIntellect-ai/prime-rl
 source_url: https://github.com/PrimeIntellect-ai/prime-rl
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2384

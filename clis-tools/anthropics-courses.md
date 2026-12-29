@@ -3,7 +3,7 @@ name: anthropics-courses
 type: clis-tools
 source_repo: anthropics/courses
 source_url: https://github.com/anthropics/courses
-license: unknown
+license: custom, see the repository
 ---
 # anthropics-courses
 

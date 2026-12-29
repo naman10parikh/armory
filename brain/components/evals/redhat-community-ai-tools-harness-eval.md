@@ -5,7 +5,7 @@ description: >
   Evaluate (lint, review, and security-audit) your AI coding agent harness.
 source_repo: redhat-community-ai-tools/harness-eval
 source_url: https://github.com/redhat-community-ai-tools/harness-eval
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38

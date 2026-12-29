@@ -5,7 +5,7 @@ description: >
   A benchmark harness for measuring how AI coding agents find and fix security vulnerabilities.
 source_repo: snyk-labs/snyk-vulnbench
 source_url: https://github.com/snyk-labs/snyk-vulnbench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13

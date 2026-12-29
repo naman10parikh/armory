@@ -5,7 +5,7 @@ description: >
   The World's First Virtual Terminal for AI Agents
 source_repo: strukto-ai/mirage
 source_url: https://github.com/strukto-ai/mirage
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4085

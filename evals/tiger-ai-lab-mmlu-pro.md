@@ -3,7 +3,7 @@ name: tiger-ai-lab-mmlu-pro
 type: evals
 source_repo: TIGER-AI-Lab/MMLU-Pro
 source_url: https://github.com/TIGER-AI-Lab/MMLU-Pro
-license: unknown
+license: Apache-2.0
 ---
 # tiger-ai-lab-mmlu-pro
 

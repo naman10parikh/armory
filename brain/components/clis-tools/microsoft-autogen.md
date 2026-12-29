@@ -5,7 +5,7 @@ description: >
   A programming framework for agentic AI
 source_repo: microsoft/autogen
 source_url: https://github.com/microsoft/autogen
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 62048

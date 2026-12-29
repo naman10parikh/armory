@@ -5,7 +5,7 @@ description: >
   CLI for Apple's Messages.app so your agent can send and receive text messages/iMessages.
 source_repo: openclaw/imsg
 source_url: https://github.com/openclaw/imsg
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1452

@@ -5,7 +5,7 @@ description: >
   prh-proof: cited by 1 practitioner note in the Sentinel brain.
 source_repo: galilai-group/prh-proof
 source_url: https://github.com/galilai-group/prh-proof
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 357

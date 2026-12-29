@@ -5,7 +5,7 @@ description: >
   Compiled list of links from "Ask HN: Where can I post my startup to get beta users?"
 source_repo: mmccaff/PlacesToPostYourStartup
 source_url: https://github.com/mmccaff/PlacesToPostYourStartup
-license: unknown
+license: CC0-1.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8641

@@ -3,7 +3,7 @@ name: clerk-cli
 type: clis-tools
 source_repo: clerk/cli
 source_url: https://github.com/clerk/cli
-license: unknown
+license: MIT
 ---
 # clerk-cli
 

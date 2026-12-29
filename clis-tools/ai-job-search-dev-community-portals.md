@@ -3,7 +3,7 @@ name: ai-job-search-dev-community-portals
 type: clis-tools
 source_repo: ai-job-search-dev/community-portals
 source_url: https://github.com/ai-job-search-dev/community-portals
-license: unknown
+license: MIT
 ---
 # ai-job-search-dev-community-portals
 

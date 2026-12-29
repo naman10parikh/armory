@@ -5,7 +5,7 @@ description: >
   Calibrated tool selection and schema pruning for AI agents. Zero dependencies.
 source_repo: hemanth/tool-prune
 source_url: https://github.com/hemanth/tool-prune
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

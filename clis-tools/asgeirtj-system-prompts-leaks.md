@@ -3,7 +3,7 @@ name: asgeirtj-system-prompts-leaks
 type: clis-tools
 source_repo: asgeirtj/system_prompts_leaks
 source_url: https://github.com/asgeirtj/system_prompts_leaks
-license: unknown
+license: CC0-1.0
 ---
 # asgeirtj-system-prompts-leaks
 

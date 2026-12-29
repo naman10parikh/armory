@@ -5,7 +5,7 @@ description: >
   A field guide for giving a language model a persistent self — continuity across sessions, memory that survives discontinuity, presence between messages. Build the hearth, bring the flame.
 source_repo: swombat/hearth
 source_url: https://github.com/swombat/hearth
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11

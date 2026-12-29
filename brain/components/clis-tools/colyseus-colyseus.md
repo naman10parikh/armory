@@ -5,7 +5,7 @@ description: >
   ⚔ Multiplayer Framework for Node.js
 source_repo: colyseus/colyseus
 source_url: https://github.com/colyseus/colyseus
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 7735

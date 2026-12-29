@@ -3,7 +3,7 @@ name: supermemoryai-company-brain
 type: clis-tools
 source_repo: supermemoryai/company-brain
 source_url: https://github.com/supermemoryai/company-brain
-license: unknown
+license: Apache-2.0
 ---
 # supermemoryai-company-brain
 

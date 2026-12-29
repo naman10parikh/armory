@@ -5,7 +5,7 @@ description: >
   [NeurIPS 2023] Reflexion: Language Agents with Verbal Reinforcement Learning
 source_repo: noahshinn/reflexion
 source_url: https://github.com/noahshinn/reflexion
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3475

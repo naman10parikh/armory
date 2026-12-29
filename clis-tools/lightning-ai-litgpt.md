@@ -3,7 +3,7 @@ name: lightning-ai-litgpt
 type: clis-tools
 source_repo: Lightning-AI/litgpt
 source_url: https://github.com/Lightning-AI/litgpt
-license: unknown
+license: Apache-2.0
 ---
 # lightning-ai-litgpt
 

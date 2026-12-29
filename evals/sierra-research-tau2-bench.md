@@ -3,7 +3,7 @@ name: sierra-research-tau2-bench
 type: evals
 source_repo: sierra-research/tau2-bench
 source_url: https://github.com/sierra-research/tau2-bench
-license: unknown
+license: MIT
 ---
 # sierra-research-tau2-bench
 

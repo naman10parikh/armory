@@ -3,7 +3,7 @@ name: yjdy-eviweave
 type: clis-tools
 source_repo: yjdy/eviweave
 source_url: https://github.com/yjdy/eviweave
-license: unknown
+license: MIT
 ---
 # yjdy-eviweave
 

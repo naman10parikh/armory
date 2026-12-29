@@ -3,7 +3,7 @@ name: triggerdotdev-trigger-dev
 type: clis-tools
 source_repo: triggerdotdev/trigger.dev
 source_url: https://github.com/triggerdotdev/trigger.dev
-license: unknown
+license: Apache-2.0
 ---
 # triggerdotdev-trigger-dev
 

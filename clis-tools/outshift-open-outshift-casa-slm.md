@@ -3,7 +3,7 @@ name: outshift-open-outshift-casa-slm
 type: clis-tools
 source_repo: outshift-open/outshift-casa-slm
 source_url: https://github.com/outshift-open/outshift-casa-slm
-license: unknown
+license: Apache-2.0
 ---
 # outshift-open-outshift-casa-slm
 

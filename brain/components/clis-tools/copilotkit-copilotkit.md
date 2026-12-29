@@ -5,7 +5,7 @@ description: >
   The Frontend Stack for Agents & Generative UI. React, Angular, Mobile, Slack, and more. Makers of the AG-UI Protocol
 source_repo: CopilotKit/CopilotKit
 source_url: https://github.com/CopilotKit/CopilotKit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 39409

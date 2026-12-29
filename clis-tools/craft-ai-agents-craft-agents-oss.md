@@ -3,7 +3,7 @@ name: craft-ai-agents-craft-agents-oss
 type: clis-tools
 source_repo: craft-ai-agents/craft-agents-oss
 source_url: https://github.com/craft-ai-agents/craft-agents-oss
-license: unknown
+license: Apache-2.0
 ---
 # craft-ai-agents-craft-agents-oss
 

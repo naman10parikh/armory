@@ -3,7 +3,7 @@ name: crosstalk-solutions-project-nomad
 type: clis-tools
 source_repo: Crosstalk-Solutions/project-nomad
 source_url: https://github.com/Crosstalk-Solutions/project-nomad
-license: unknown
+license: Apache-2.0
 ---
 # crosstalk-solutions-project-nomad
 

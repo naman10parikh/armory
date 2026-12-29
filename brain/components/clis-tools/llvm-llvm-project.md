@@ -5,7 +5,7 @@ description: >
   The LLVM Project is a collection of modular and reusable compiler and toolchain technologies.
 source_repo: llvm/llvm-project
 source_url: https://github.com/llvm/llvm-project
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 41978

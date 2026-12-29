@@ -3,7 +3,7 @@ name: factnn-frompitch2board
 type: evals
 source_repo: factnn/FromPitch2Board
 source_url: https://github.com/factnn/FromPitch2Board
-license: unknown
+license: GPL-3.0
 ---
 # factnn-frompitch2board
 

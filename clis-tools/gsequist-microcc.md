@@ -3,7 +3,7 @@ name: gsequist-microcc
 type: clis-tools
 source_repo: GSequist/microcc
 source_url: https://github.com/GSequist/microcc
-license: unknown
+license: MIT
 ---
 # gsequist-microcc
 

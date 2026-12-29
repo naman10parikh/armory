@@ -5,7 +5,7 @@ description: >
   Project NOMAD is an offline-first knowledge and education server. Wikipedia, thousands of books, courses, maps, and optional local AI, all running on hardware you own with no internet required.
 source_repo: Crosstalk-Solutions/project-nomad
 source_url: https://github.com/Crosstalk-Solutions/project-nomad
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 46288

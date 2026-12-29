@@ -5,7 +5,7 @@ description: >
   pprof is a tool for visualization and analysis of profiling data
 source_repo: google/pprof
 source_url: https://github.com/google/pprof
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9346

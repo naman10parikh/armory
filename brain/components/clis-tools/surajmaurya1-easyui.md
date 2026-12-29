@@ -2,10 +2,10 @@
 name: surajmaurya1-easyui
 type: clis-tools
 description: >
-  EasyUI: cited by 1 practitioner note in the Sentinel brain.
+  EasyUI Beautiful UI. Made easy. A modern collection of micro-animated, physics-based React components distributed via the official shadcn GitHub Registry .
 source_repo: Surajmaurya1/easyui
 source_url: https://github.com/Surajmaurya1/easyui
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 400
@@ -18,7 +18,7 @@ forks: 32
 pushed_at: "2026-12-22T05:50:20Z"
 ---
 ## What it is
-EasyUI: cited by 1 practitioner note in the Sentinel brain.
+EasyUI Beautiful UI. Made easy. A modern collection of micro-animated, physics-based React components distributed via the official shadcn GitHub Registry .
 
 ## When to use it
 See the source: https://github.com/Surajmaurya1/easyui

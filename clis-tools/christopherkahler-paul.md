@@ -3,7 +3,7 @@ name: christopherkahler-paul
 type: clis-tools
 source_repo: ChristopherKahler/paul
 source_url: https://github.com/ChristopherKahler/paul
-license: unknown
+license: MIT
 ---
 # christopherkahler-paul
 

@@ -3,7 +3,7 @@ name: petergriffinjin-search-r1
 type: clis-tools
 source_repo: PeterGriffinJin/Search-R1
 source_url: https://github.com/PeterGriffinJin/Search-R1
-license: unknown
+license: Apache-2.0
 ---
 # petergriffinjin-search-r1
 

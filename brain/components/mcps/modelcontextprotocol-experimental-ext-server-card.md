@@ -2,10 +2,10 @@
 name: modelcontextprotocol-experimental-ext-server-card
 type: mcps
 description: >
-  MCP Server Cards: cited by 1 practitioner note in the Sentinel brain.
+  A prior attempt to land these types directly in the core spec (modelcontextprotocol#2652) is being relaunched here as an experimental extension while the SEP itself is still under review.
 source_repo: modelcontextprotocol/experimental-ext-server-card
 source_url: https://github.com/modelcontextprotocol/experimental-ext-server-card
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33
@@ -18,7 +18,7 @@ forks: 10
 pushed_at: "2026-12-23T23:54:06Z"
 ---
 ## What it is
-MCP Server Cards: cited by 1 practitioner note in the Sentinel brain.
+A prior attempt to land these types directly in the core spec (modelcontextprotocol#2652) is being relaunched here as an experimental extension while the SEP itself is still under review.
 
 ## When to use it
 See the source: https://github.com/modelcontextprotocol/experimental-ext-server-card

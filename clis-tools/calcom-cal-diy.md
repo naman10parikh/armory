@@ -3,7 +3,7 @@ name: calcom-cal-diy
 type: clis-tools
 source_repo: calcom/cal.diy
 source_url: https://github.com/calcom/cal.diy
-license: unknown
+license: MIT
 ---
 # calcom-cal-diy
 

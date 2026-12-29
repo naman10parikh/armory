@@ -5,7 +5,7 @@ description: >
   Simple and easily configurable grid world environments for reinforcement learning
 source_repo: Farama-Foundation/Minigrid
 source_url: https://github.com/Farama-Foundation/Minigrid
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2563

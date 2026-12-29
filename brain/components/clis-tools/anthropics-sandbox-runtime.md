@@ -5,7 +5,7 @@ description: >
   A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
 source_repo: anthropics/sandbox-runtime
 source_url: https://github.com/anthropics/sandbox-runtime
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8646

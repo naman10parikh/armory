@@ -5,7 +5,7 @@ description: >
   Turn any legacy application into a modern REST API, powered by AI
 source_repo: legacy-use/legacy-use
 source_url: https://github.com/legacy-use/legacy-use
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 116

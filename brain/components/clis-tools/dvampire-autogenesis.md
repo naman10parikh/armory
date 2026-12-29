@@ -2,10 +2,10 @@
 name: dvampire-autogenesis
 type: clis-tools
 description: >
-  Autogenesis: cited by 3 practitioner notes in the Sentinel brain.
+  A self-evolving multi-agent framework. A MetaAgent orchestrates sub-agents to complete user tasks, while optimizer / evaluator / generator agents continuously improve the tool, skill, and agent ecosystem.
 source_repo: DVampire/Autogenesis
 source_url: https://github.com/DVampire/Autogenesis
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 71
@@ -18,7 +18,7 @@ forks: 8
 pushed_at: "2026-07-31T06:14:31Z"
 ---
 ## What it is
-Autogenesis: cited by 3 practitioner notes in the Sentinel brain.
+A self-evolving multi-agent framework. A MetaAgent orchestrates sub-agents to complete user tasks, while optimizer / evaluator / generator agents continuously improve the tool, skill, and agent ecosystem.
 
 ## When to use it
 See the source: https://github.com/DVampire/Autogenesis

@@ -3,7 +3,7 @@ name: github-codeql-cli-binaries
 type: clis-tools
 source_repo: github/codeql-cli-binaries
 source_url: https://github.com/github/codeql-cli-binaries
-license: unknown
+license: custom, see the repository
 ---
 # github-codeql-cli-binaries
 

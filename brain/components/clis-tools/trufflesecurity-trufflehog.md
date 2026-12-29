@@ -5,7 +5,7 @@ description: >
   Find, verify, and analyze leaked credentials
 source_repo: trufflesecurity/trufflehog
 source_url: https://github.com/trufflesecurity/trufflehog
-license: unknown
+license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 30333

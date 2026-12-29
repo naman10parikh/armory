@@ -5,7 +5,7 @@ description: >
   Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz
 source_repo: stackblitz/bolt.new
 source_url: https://github.com/stackblitz/bolt.new
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 16636

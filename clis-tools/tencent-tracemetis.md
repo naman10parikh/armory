@@ -3,7 +3,7 @@ name: tencent-tracemetis
 type: clis-tools
 source_repo: Tencent/TraceMetis
 source_url: https://github.com/Tencent/TraceMetis
-license: unknown
+license: custom, see the repository
 ---
 # tencent-tracemetis
 

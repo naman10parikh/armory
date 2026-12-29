@@ -3,7 +3,7 @@ name: openai-whisper
 type: clis-tools
 source_repo: openai/whisper
 source_url: https://github.com/openai/whisper
-license: unknown
+license: MIT
 ---
 # openai-whisper
 

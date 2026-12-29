@@ -5,7 +5,7 @@ description: >
   LLM KV cache compression made easy
 source_repo: NVIDIA/kvpress
 source_url: https://github.com/NVIDIA/kvpress
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1290

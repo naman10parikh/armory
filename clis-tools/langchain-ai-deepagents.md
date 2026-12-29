@@ -3,7 +3,7 @@ name: langchain-ai-deepagents
 type: clis-tools
 source_repo: langchain-ai/deepagents
 source_url: https://github.com/langchain-ai/deepagents
-license: unknown
+license: MIT
 ---
 # langchain-ai-deepagents
 

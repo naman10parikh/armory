@@ -3,7 +3,7 @@ name: openclaw-openclaw
 type: clis-tools
 source_repo: openclaw/openclaw
 source_url: https://github.com/openclaw/openclaw
-license: unknown
+license: MIT
 ---
 # openclaw-openclaw
 

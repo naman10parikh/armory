@@ -5,7 +5,7 @@ description: >
   "Vibe-Trading: Your Personal Trading Agent"
 source_repo: HKUDS/Vibe-Trading
 source_url: https://github.com/HKUDS/Vibe-Trading
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 43321

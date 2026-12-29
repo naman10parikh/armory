@@ -5,7 +5,7 @@ description: >
   Open Source AI Platform - AI Chat with advanced features that works with every LLM
 source_repo: onyx-dot-app/onyx
 source_url: https://github.com/onyx-dot-app/onyx
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 33961

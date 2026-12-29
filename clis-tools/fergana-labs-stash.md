@@ -3,7 +3,7 @@ name: fergana-labs-stash
 type: clis-tools
 source_repo: Fergana-Labs/stash
 source_url: https://github.com/Fergana-Labs/stash
-license: unknown
+license: MIT
 ---
 # fergana-labs-stash
 

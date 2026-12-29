@@ -3,7 +3,7 @@ name: hackmdio-hackmd-cli
 type: clis-tools
 source_repo: hackmdio/hackmd-cli
 source_url: https://github.com/hackmdio/hackmd-cli
-license: unknown
+license: MIT
 ---
 # hackmdio-hackmd-cli
 

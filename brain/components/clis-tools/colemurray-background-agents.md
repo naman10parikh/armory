@@ -5,7 +5,7 @@ description: >
   An open-source background agents coding system
 source_repo: ColeMurray/background-agents
 source_url: https://github.com/ColeMurray/background-agents
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 3604

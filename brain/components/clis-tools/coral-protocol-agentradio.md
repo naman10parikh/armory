@@ -5,7 +5,7 @@ description: >
   AgentRadio: Passive Awareness for Long-Horizon Multi-Agent Collaboration
 source_repo: Coral-Protocol/AgentRadio
 source_url: https://github.com/Coral-Protocol/AgentRadio
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 129

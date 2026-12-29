@@ -3,7 +3,7 @@ name: internscience-mlevolve
 type: memory
 source_repo: InternScience/MLEvolve
 source_url: https://github.com/InternScience/MLEvolve
-license: unknown
+license: Apache-2.0
 ---
 # internscience-mlevolve
 

@@ -3,7 +3,7 @@ name: neywa-labs-nativ
 type: clis-tools
 source_repo: Neywa-Labs/nativ
 source_url: https://github.com/Neywa-Labs/nativ
-license: unknown
+license: MIT
 ---
 # neywa-labs-nativ
 

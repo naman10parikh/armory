@@ -2,10 +2,10 @@
 name: lamda-bbo-agentic-bbo
 type: evals
 description: >
-  AgenticBBO-Bench: cited by 1 practitioner note in the Sentinel brain.
+  An LLM agent can combine task semantics, search history, code execution, and optimization tools to decide what to evaluate next.
 source_repo: lamda-bbo/agentic-bbo
 source_url: https://github.com/lamda-bbo/agentic-bbo
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-10-12T11:05:35Z"
 ---
 ## What it is
-AgenticBBO-Bench: cited by 1 practitioner note in the Sentinel brain.
+An LLM agent can combine task semantics, search history, code execution, and optimization tools to decide what to evaluate next.
 
 ## When to use it
 See the source: https://github.com/lamda-bbo/agentic-bbo

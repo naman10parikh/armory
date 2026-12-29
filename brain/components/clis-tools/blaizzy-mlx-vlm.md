@@ -5,7 +5,7 @@ description: >
   MLX-VLM is a package for inference and fine-tuning of Vision Language Models (VLMs) on your Mac using MLX.
 source_repo: Blaizzy/mlx-vlm
 source_url: https://github.com/Blaizzy/mlx-vlm
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6048

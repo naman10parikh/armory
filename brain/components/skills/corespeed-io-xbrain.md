@@ -5,7 +5,7 @@ description: >
   Local-first X bookmark gallery and agent skill. Bring your own agent and CoreSpeed MCP.
 source_repo: corespeed-io/xbrain
 source_url: https://github.com/corespeed-io/xbrain
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

@@ -2,7 +2,7 @@
 name: big-halo-mira-claude-channel
 type: clis-tools
 description: >
-  MIRA Glasses and Ring: cited by 1 practitioner note in the Sentinel brain.
+  A Claude Code channel plugin that bridges chat from the Mira iOS app into a local Claude Code session.
 source_repo: big-halo/mira-claude-channel
 source_url: https://github.com/big-halo/mira-claude-channel
 license: unknown
@@ -18,7 +18,7 @@ forks: 0
 pushed_at: "2026-11-09T19:04:59Z"
 ---
 ## What it is
-MIRA Glasses and Ring: cited by 1 practitioner note in the Sentinel brain.
+A Claude Code channel plugin that bridges chat from the Mira iOS app into a local Claude Code session.
 
 ## When to use it
 See the source: https://github.com/big-halo/mira-claude-channel

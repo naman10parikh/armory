@@ -3,7 +3,7 @@ name: hazyresearch-megakernels
 type: clis-tools
 source_repo: HazyResearch/Megakernels
 source_url: https://github.com/HazyResearch/Megakernels
-license: unknown
+license: MIT
 ---
 # hazyresearch-megakernels
 

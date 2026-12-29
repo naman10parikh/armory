@@ -3,7 +3,7 @@ name: poloclub-transformer-explainer
 type: clis-tools
 source_repo: poloclub/transformer-explainer
 source_url: https://github.com/poloclub/transformer-explainer
-license: unknown
+license: MIT
 ---
 # poloclub-transformer-explainer
 

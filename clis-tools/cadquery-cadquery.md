@@ -3,7 +3,7 @@ name: cadquery-cadquery
 type: clis-tools
 source_repo: CadQuery/cadquery
 source_url: https://github.com/CadQuery/cadquery
-license: unknown
+license: custom, see the repository
 ---
 # cadquery-cadquery
 

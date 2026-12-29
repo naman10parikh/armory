@@ -3,7 +3,7 @@ name: memtensor-halumem
 type: evals
 source_repo: MemTensor/HaluMem
 source_url: https://github.com/MemTensor/HaluMem
-license: unknown
+license: custom, see the repository
 ---
 # memtensor-halumem
 

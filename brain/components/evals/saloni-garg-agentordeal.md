@@ -5,7 +5,7 @@ description: >
   Reference implementation of the AgentOrdeal benchmark for autonomous agent security. Runs battery 1.2.0 (91 adversarial scenarios), produces graded, version pinned scorecards. Specification 1.0. pip install agentordeal
 source_repo: saloni-garg/agentordeal
 source_url: https://github.com/saloni-garg/agentordeal
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

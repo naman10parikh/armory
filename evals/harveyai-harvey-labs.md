@@ -3,7 +3,7 @@ name: harveyai-harvey-labs
 type: evals
 source_repo: harveyai/harvey-labs
 source_url: https://github.com/harveyai/harvey-labs
-license: unknown
+license: MIT
 ---
 # harveyai-harvey-labs
 

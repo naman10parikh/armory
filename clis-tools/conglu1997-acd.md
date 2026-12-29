@@ -3,7 +3,7 @@ name: conglu1997-acd
 type: clis-tools
 source_repo: conglu1997/ACD
 source_url: https://github.com/conglu1997/ACD
-license: unknown
+license: MIT
 ---
 # conglu1997-acd
 

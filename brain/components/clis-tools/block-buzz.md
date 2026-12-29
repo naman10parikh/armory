@@ -5,7 +5,7 @@ description: >
   A hive mind communication platform
 source_repo: block/buzz
 source_url: https://github.com/block/buzz
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 38242

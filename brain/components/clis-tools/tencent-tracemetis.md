@@ -5,7 +5,7 @@ description: >
   TraceMetis is a framework for understanding what agents do from raw traces
 source_repo: Tencent/TraceMetis
 source_url: https://github.com/Tencent/TraceMetis
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 78

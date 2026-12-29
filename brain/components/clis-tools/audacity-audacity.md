@@ -5,7 +5,7 @@ description: >
   Audio Editor
 source_repo: audacity/audacity
 source_url: https://github.com/audacity/audacity
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19459

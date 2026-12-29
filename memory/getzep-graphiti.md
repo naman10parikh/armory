@@ -3,7 +3,7 @@ name: getzep-graphiti
 type: memory
 source_repo: getzep/graphiti
 source_url: https://github.com/getzep/graphiti
-license: unknown
+license: Apache-2.0
 ---
 # getzep-graphiti
 

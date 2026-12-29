@@ -5,7 +5,7 @@ description: >
   AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.
 source_repo: Vincentwei1021/video-shotcraft
 source_url: https://github.com/Vincentwei1021/video-shotcraft
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 29541

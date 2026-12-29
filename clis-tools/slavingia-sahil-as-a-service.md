@@ -3,7 +3,7 @@ name: slavingia-sahil-as-a-service
 type: clis-tools
 source_repo: slavingia/sahil-as-a-service
 source_url: https://github.com/slavingia/sahil-as-a-service
-license: unknown
+license: CC0-1.0
 ---
 # slavingia-sahil-as-a-service
 

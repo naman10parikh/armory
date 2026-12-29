@@ -3,11 +3,11 @@ name: aislab-hevs-erebots4-0
 type: clis-tools
 source_repo: aislab-hevs/erebots4.0
 source_url: https://github.com/aislab-hevs/erebots4.0
-license: unknown
+license: MIT
 ---
 # aislab-hevs-erebots4-0
 
-EREBOTS 4.0: cited by 1 practitioner note in the Sentinel brain.
+A protocol-first framework for building multi-agent AI systems.
 
 **Source:** https://github.com/aislab-hevs/erebots4.0
 

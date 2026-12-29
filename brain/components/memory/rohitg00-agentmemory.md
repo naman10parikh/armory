@@ -5,7 +5,7 @@ description: >
   #1 Persistent memory for AI coding agents based on real-world benchmarks
 source_repo: rohitg00/agentmemory
 source_url: https://github.com/rohitg00/agentmemory
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 31159

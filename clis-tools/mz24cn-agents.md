@@ -3,7 +3,7 @@ name: mz24cn-agents
 type: clis-tools
 source_repo: mz24cn/agents
 source_url: https://github.com/mz24cn/agents
-license: unknown
+license: MIT
 ---
 # mz24cn-agents
 

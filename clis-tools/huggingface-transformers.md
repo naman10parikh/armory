@@ -3,7 +3,7 @@ name: huggingface-transformers
 type: clis-tools
 source_repo: huggingface/transformers
 source_url: https://github.com/huggingface/transformers
-license: unknown
+license: Apache-2.0
 ---
 # huggingface-transformers
 

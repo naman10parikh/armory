@@ -3,7 +3,7 @@ name: bensenescu-downy
 type: clis-tools
 source_repo: bensenescu/downy
 source_url: https://github.com/bensenescu/downy
-license: unknown
+license: MIT
 ---
 # bensenescu-downy
 

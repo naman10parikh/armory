@@ -5,7 +5,7 @@ description: >
   Open source Loom alternative. Beautiful, shareable screen recordings.
 source_repo: CapSoftware/Cap
 source_url: https://github.com/CapSoftware/Cap
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 27198

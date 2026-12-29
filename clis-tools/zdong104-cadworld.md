@@ -7,7 +7,7 @@ license: unknown
 ---
 # zdong104-cadworld
 
-CADWorld: cited by 1 practitioner note in the Sentinel brain.
+CADWorld is a computer-use benchmark for FreeCAD tasks. Agents interact with a prebuilt Ubuntu VM through screenshots and pyautogui actions, then CADWorld evaluates the saved FreeCAD result file on the host.
 
 **Source:** https://github.com/Zdong104/CADWORLD
 

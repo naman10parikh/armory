@@ -3,7 +3,7 @@ name: theagent-net-webagent
 type: clis-tools
 source_repo: TheAgent-net/webagent
 source_url: https://github.com/TheAgent-net/webagent
-license: unknown
+license: Apache-2.0
 ---
 # theagent-net-webagent
 

@@ -3,7 +3,7 @@ name: open-gsd-gsd-core
 type: clis-tools
 source_repo: open-gsd/gsd-core
 source_url: https://github.com/open-gsd/gsd-core
-license: unknown
+license: MIT
 ---
 # open-gsd-gsd-core
 

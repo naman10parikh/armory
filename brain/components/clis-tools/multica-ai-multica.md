@@ -5,7 +5,7 @@ description: >
   Make humans and AI agents work as one team — open-source and self-hostable.
 source_repo: multica-ai/multica
 source_url: https://github.com/multica-ai/multica
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 61995

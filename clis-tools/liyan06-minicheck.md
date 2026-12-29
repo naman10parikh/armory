@@ -3,7 +3,7 @@ name: liyan06-minicheck
 type: clis-tools
 source_repo: Liyan06/MiniCheck
 source_url: https://github.com/Liyan06/MiniCheck
-license: unknown
+license: Apache-2.0
 ---
 # liyan06-minicheck
 

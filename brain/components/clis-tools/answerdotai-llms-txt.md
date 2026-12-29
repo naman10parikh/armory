@@ -5,7 +5,7 @@ description: >
   The /llms.txt file, helping language models use your website
 source_repo: AnswerDotAI/llms-txt
 source_url: https://github.com/AnswerDotAI/llms-txt
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2756

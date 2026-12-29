@@ -5,7 +5,7 @@ description: >
   dev tools, env vars, task runner
 source_repo: jdx/mise
 source_url: https://github.com/jdx/mise
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 37394

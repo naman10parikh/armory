@@ -3,7 +3,7 @@ name: shirudo-dev-shirudo
 type: clis-tools
 source_repo: shirudo-dev/shirudo
 source_url: https://github.com/shirudo-dev/shirudo
-license: unknown
+license: BSD-2-Clause
 ---
 # shirudo-dev-shirudo
 

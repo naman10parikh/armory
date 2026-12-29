@@ -3,7 +3,7 @@ name: superserve-ai-superserve
 type: clis-tools
 source_repo: superserve-ai/superserve
 source_url: https://github.com/superserve-ai/superserve
-license: unknown
+license: Apache-2.0
 ---
 # superserve-ai-superserve
 

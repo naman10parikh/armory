@@ -3,7 +3,7 @@ name: warpdotdev-open-factory-spec
 type: clis-tools
 source_repo: warpdotdev/open-factory-spec
 source_url: https://github.com/warpdotdev/open-factory-spec
-license: unknown
+license: MIT
 ---
 # warpdotdev-open-factory-spec
 

@@ -5,7 +5,7 @@ description: >
   FEM-Bench-v2: cited by 1 practitioner note in the Sentinel brain.
 source_repo: erfanhamdi/FEM-Bench-v2
 source_url: https://github.com/erfanhamdi/FEM-Bench-v2
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2

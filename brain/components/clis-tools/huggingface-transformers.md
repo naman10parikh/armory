@@ -5,7 +5,7 @@ description: >
   🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training.
 source_repo: huggingface/transformers
 source_url: https://github.com/huggingface/transformers
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 170431

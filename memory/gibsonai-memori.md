@@ -3,7 +3,7 @@ name: gibsonai-memori
 type: memory
 source_repo: GibsonAI/memori
 source_url: https://github.com/GibsonAI/memori
-license: unknown
+license: custom, see the repository
 ---
 # gibsonai-memori
 

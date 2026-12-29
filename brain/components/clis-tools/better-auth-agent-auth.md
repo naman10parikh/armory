@@ -5,7 +5,7 @@ description: >
   Agent Auth
 source_repo: better-auth/agent-auth
 source_url: https://github.com/better-auth/agent-auth
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 72

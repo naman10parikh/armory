@@ -5,7 +5,7 @@ description: >
   Claw-Eval is an evaluation harness for evaluating LLM as agents. All tasks verified by humans.
 source_repo: claw-eval/claw-eval
 source_url: https://github.com/claw-eval/claw-eval
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 981

@@ -3,7 +3,7 @@ name: kwhinnery-snappy
 type: clis-tools
 source_repo: kwhinnery/snappy
 source_url: https://github.com/kwhinnery/snappy
-license: unknown
+license: MIT
 ---
 # kwhinnery-snappy
 

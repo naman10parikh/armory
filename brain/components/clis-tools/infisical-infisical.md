@@ -5,7 +5,7 @@ description: >
   Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 source_repo: Infisical/infisical
 source_url: https://github.com/Infisical/infisical
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 34490

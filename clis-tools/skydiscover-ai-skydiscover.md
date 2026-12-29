@@ -3,7 +3,7 @@ name: skydiscover-ai-skydiscover
 type: clis-tools
 source_repo: skydiscover-ai/skydiscover
 source_url: https://github.com/skydiscover-ai/skydiscover
-license: unknown
+license: Apache-2.0
 ---
 # skydiscover-ai-skydiscover
 

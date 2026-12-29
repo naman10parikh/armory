@@ -3,7 +3,7 @@ name: nationalsecurityagency-ghidra
 type: clis-tools
 source_repo: NationalSecurityAgency/ghidra
 source_url: https://github.com/NationalSecurityAgency/ghidra
-license: unknown
+license: Apache-2.0
 ---
 # nationalsecurityagency-ghidra
 

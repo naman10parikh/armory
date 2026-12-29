@@ -5,7 +5,7 @@ description: >
   Epochal SDKs: Rust and Python clients, an MCP server and a CLI for the Epochal API and its Time Portal.
 source_repo: epochal-org/epochal
 source_url: https://github.com/epochal-org/epochal
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 13

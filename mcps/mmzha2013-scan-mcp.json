@@ -1,6 +1,6 @@
 {
   "name": "mmzha2013-scan-mcp",
-  "description": "SCAN-MCP: cited by 1 practitioner note in the Sentinel brain.",
+  "description": "SCAN-MCP combines static analysis with language-model-assisted review to study these risks in MCP server repositories. The paper reports an analysis of 10,121 repositories and a manual evaluation of selected findings.",
   "source_repo": "mmzha2013/scan-mcp",
   "source_url": "https://github.com/mmzha2013/scan-mcp",
   "install": "# git clone --depth 1 https://github.com/mmzha2013/scan-mcp\n# See source for mcpServers config block"

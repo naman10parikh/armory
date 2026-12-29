@@ -3,7 +3,7 @@ name: pandas-dev-pandas
 type: clis-tools
 source_repo: pandas-dev/pandas
 source_url: https://github.com/pandas-dev/pandas
-license: unknown
+license: BSD-3-Clause
 ---
 # pandas-dev-pandas
 

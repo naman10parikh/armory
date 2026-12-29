@@ -3,7 +3,7 @@ name: anil-matcha-open-dots
 type: memory
 source_repo: Anil-matcha/suparagent
 source_url: https://github.com/Anil-matcha/suparagent
-license: unknown
+license: Apache-2.0
 ---
 # anil-matcha-open-dots
 

@@ -5,7 +5,7 @@ description: >
   AI coworker with memory and collaboration
 source_repo: rowboatlabs/rowboat
 source_url: https://github.com/rowboatlabs/rowboat
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 18409

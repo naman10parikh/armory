@@ -5,7 +5,7 @@ description: >
   Transformer Explained Visually: Learn How LLM Transformer Models Work with Interactive Visualization
 source_repo: poloclub/transformer-explainer
 source_url: https://github.com/poloclub/transformer-explainer
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9335

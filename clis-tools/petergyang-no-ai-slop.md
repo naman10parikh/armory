@@ -3,7 +3,7 @@ name: petergyang-no-ai-slop
 type: clis-tools
 source_repo: petergyang/no-ai-slop
 source_url: https://github.com/petergyang/no-ai-slop
-license: unknown
+license: MIT
 ---
 # petergyang-no-ai-slop
 

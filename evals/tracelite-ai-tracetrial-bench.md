@@ -3,7 +3,7 @@ name: tracelite-ai-tracetrial-bench
 type: evals
 source_repo: TraceLite-AI/TraceTrial-Bench
 source_url: https://github.com/TraceLite-AI/TraceTrial-Bench
-license: unknown
+license: MIT
 ---
 # tracelite-ai-tracetrial-bench
 

@@ -5,7 +5,7 @@ description: >
   Facebook Open Switching System Software for controlling network switches.
 source_repo: facebook/fboss
 source_url: https://github.com/facebook/fboss
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1010

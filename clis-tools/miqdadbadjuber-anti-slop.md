@@ -3,7 +3,7 @@ name: miqdadbadjuber-anti-slop
 type: clis-tools
 source_repo: miqdadbadjuber/anti-slop
 source_url: https://github.com/miqdadbadjuber/anti-slop
-license: unknown
+license: MIT
 ---
 # miqdadbadjuber-anti-slop
 

@@ -5,7 +5,7 @@ description: >
   The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.
 source_repo: 51bodila/quant-trading-math
 source_url: https://github.com/51bodila/quant-trading-math
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4196

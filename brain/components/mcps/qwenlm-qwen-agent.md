@@ -5,7 +5,7 @@ description: >
   Agent framework and applications built upon Qwen>=3.0, featuring Function Calling, MCP, Code Interpreter, RAG, Chrome extension, etc.
 source_repo: QwenLM/Qwen-Agent
 source_url: https://github.com/QwenLM/Qwen-Agent
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 17346

@@ -5,7 +5,7 @@ description: >
   A benchmark for evaluating LLM agents as sequential hyperparameter optimizers across 30 executable machine learning tasks
 source_repo: OpenMOSS/AgentHPOBench
 source_url: https://github.com/OpenMOSS/AgentHPOBench
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 9

@@ -5,7 +5,7 @@ description: >
   A Claude skill that turns vibecoded, AI-looking UI into a designed interface
 source_repo: heydamir/unslop
 source_url: https://github.com/heydamir/unslop
-license: unknown
+license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 34502

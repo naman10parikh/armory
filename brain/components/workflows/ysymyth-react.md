@@ -5,7 +5,7 @@ description: >
   [ICLR 2023] ReAct: Synergizing Reasoning and Acting in Language Models
 source_repo: ysymyth/ReAct
 source_url: https://github.com/ysymyth/ReAct
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4337

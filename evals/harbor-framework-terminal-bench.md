@@ -3,7 +3,7 @@ name: harbor-framework-terminal-bench
 type: evals
 source_repo: harbor-framework/terminal-bench
 source_url: https://github.com/harbor-framework/terminal-bench
-license: unknown
+license: Apache-2.0
 ---
 # harbor-framework-terminal-bench
 

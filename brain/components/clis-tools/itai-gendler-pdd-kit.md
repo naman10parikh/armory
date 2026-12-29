@@ -5,7 +5,7 @@ description: >
   Product-Driven Development for coding agents
 source_repo: itai-gendler/pdd-kit
 source_url: https://github.com/itai-gendler/pdd-kit
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 115

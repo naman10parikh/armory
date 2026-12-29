@@ -2,7 +2,7 @@
 name: langchain-ai-async-deep-agents
 type: clis-tools
 description: >
-  async-deep-agents: cited by 1 practitioner note in the Sentinel brain.
+  A reference implementation for non-blocking, background agent orchestration on LangSmith Deployments using Deep Agents.
 source_repo: langchain-ai/async-deep-agents
 source_url: https://github.com/langchain-ai/async-deep-agents
 license: unknown
@@ -18,7 +18,7 @@ forks: 11
 pushed_at: "2026-10-19T12:05:13Z"
 ---
 ## What it is
-async-deep-agents: cited by 1 practitioner note in the Sentinel brain.
+A reference implementation for non-blocking, background agent orchestration on LangSmith Deployments using Deep Agents.
 
 ## When to use it
 See the source: https://github.com/langchain-ai/async-deep-agents

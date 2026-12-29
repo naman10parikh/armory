@@ -2,10 +2,10 @@
 name: a2aproject-a2a-tck
 type: clis-tools
 description: >
-  A2A Technology Compatibility Kit: cited by 1 practitioner note in the Sentinel brain.
+  A compatibility test suite that validates A2A (Agent-to-Agent) Protocol implementations across three transports: gRPC, JSON-RPC, and HTTP+JSON.
 source_repo: a2aproject/a2a-tck
 source_url: https://github.com/a2aproject/a2a-tck
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 67
@@ -18,7 +18,7 @@ forks: 60
 pushed_at: "2026-11-18T07:21:38Z"
 ---
 ## What it is
-A2A Technology Compatibility Kit: cited by 1 practitioner note in the Sentinel brain.
+A compatibility test suite that validates A2A (Agent-to-Agent) Protocol implementations across three transports: gRPC, JSON-RPC, and HTTP+JSON.
 
 ## When to use it
 See the source: https://github.com/a2aproject/a2a-tck

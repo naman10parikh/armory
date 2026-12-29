@@ -5,7 +5,7 @@ description: >
   AI-scientist agent for equation discovery: an LLM agent steers PySR symbolic regression to find interpretable equations in tabular data, checks them against the evidence and relates them to known science.
 source_repo: HUN-REN-AI1Science/syxplain
 source_url: https://github.com/HUN-REN-AI1Science/syxplain
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 0

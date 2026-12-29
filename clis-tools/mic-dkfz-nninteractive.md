@@ -3,7 +3,7 @@ name: mic-dkfz-nninteractive
 type: clis-tools
 source_repo: MIC-DKFZ/nnInteractive
 source_url: https://github.com/MIC-DKFZ/nnInteractive
-license: unknown
+license: Apache-2.0
 ---
 # mic-dkfz-nninteractive
 

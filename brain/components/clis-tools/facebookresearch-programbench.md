@@ -5,7 +5,7 @@ description: >
   Can Language Models Rebuild Programs From Scratch?
 source_repo: facebookresearch/ProgramBench
 source_url: https://github.com/facebookresearch/ProgramBench
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 1002

@@ -3,7 +3,7 @@ name: pipecat-ai-pipecat
 type: clis-tools
 source_repo: pipecat-ai/pipecat
 source_url: https://github.com/pipecat-ai/pipecat
-license: unknown
+license: BSD-2-Clause
 ---
 # pipecat-ai-pipecat
 

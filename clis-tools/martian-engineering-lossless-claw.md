@@ -3,7 +3,7 @@ name: martian-engineering-lossless-claw
 type: clis-tools
 source_repo: martian-engineering/lossless-claw
 source_url: https://github.com/martian-engineering/lossless-claw
-license: unknown
+license: MIT
 ---
 # martian-engineering-lossless-claw
 

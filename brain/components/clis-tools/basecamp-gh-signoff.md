@@ -5,7 +5,7 @@ description: >
   Local CI. Sign off on your own work.
 source_repo: basecamp/gh-signoff
 source_url: https://github.com/basecamp/gh-signoff
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 2178

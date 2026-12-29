@@ -5,7 +5,7 @@ description: >
   Gas Town - multi-agent workspace manager
 source_repo: gastownhall/gastown
 source_url: https://github.com/gastownhall/gastown
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 19210

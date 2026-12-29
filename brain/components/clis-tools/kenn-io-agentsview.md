@@ -5,7 +5,7 @@ description: >
   Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
 source_repo: kenn-io/agentsview
 source_url: https://github.com/kenn-io/agentsview
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 6813

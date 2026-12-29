@@ -5,7 +5,7 @@ description: >
   Trust the writing agent, recompute its numbers. A Claude Code plugin that reruns a recipe for every number an AI agent types into a paper, at the edit. CLI and git hook included.
 source_repo: ScientistCrew/paperanchor
 source_url: https://github.com/ScientistCrew/paperanchor
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 14

@@ -5,7 +5,7 @@ description: >
   Turn any open model into a classifier/jev endpoint
 source_repo: featherless-ai/simple-jev
 source_url: https://github.com/featherless-ai/simple-jev
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 670

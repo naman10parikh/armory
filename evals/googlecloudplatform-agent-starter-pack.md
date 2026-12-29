@@ -3,7 +3,7 @@ name: googlecloudplatform-agent-starter-pack
 type: evals
 source_repo: GoogleCloudPlatform/agent-starter-pack
 source_url: https://github.com/GoogleCloudPlatform/agent-starter-pack
-license: unknown
+license: Apache-2.0
 ---
 # googlecloudplatform-agent-starter-pack
 

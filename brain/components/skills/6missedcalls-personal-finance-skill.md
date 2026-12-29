@@ -5,7 +5,7 @@ description: >
   AI-powered personal finance skill — 75 tools across 7 extensions for banking (Plaid), trading (Alpaca), portfolio monitoring (IBKR), tax optimization, market intelligence, and social sentiment. Built for the Agent Skills Protocol, works with 40+ AI agents.
 source_repo: 6missedcalls/personal-finance-skill
 source_url: https://github.com/6missedcalls/personal-finance-skill
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 36

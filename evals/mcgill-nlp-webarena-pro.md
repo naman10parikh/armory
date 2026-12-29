@@ -3,7 +3,7 @@ name: mcgill-nlp-webarena-pro
 type: evals
 source_repo: McGill-NLP/webarena-pro
 source_url: https://github.com/McGill-NLP/webarena-pro
-license: unknown
+license: MIT
 ---
 # mcgill-nlp-webarena-pro
 

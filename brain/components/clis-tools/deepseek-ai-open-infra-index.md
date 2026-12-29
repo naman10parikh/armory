@@ -5,7 +5,7 @@ description: >
   Production-tested AI infrastructure tools for efficient AGI development and community-driven innovation
 source_repo: deepseek-ai/open-infra-index
 source_url: https://github.com/deepseek-ai/open-infra-index
-license: unknown
+license: CC0-1.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8148

@@ -5,7 +5,7 @@ description: >
   Embedded agents your customers use to automate work, build views, and connect their tools.
 source_repo: runvendo/vendo
 source_url: https://github.com/runvendo/vendo
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 648

@@ -5,7 +5,7 @@ description: >
   Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
 source_repo: RinDig/icm-architect
 source_url: https://github.com/RinDig/icm-architect
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 15388

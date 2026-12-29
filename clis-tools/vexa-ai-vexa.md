@@ -3,7 +3,7 @@ name: vexa-ai-vexa
 type: clis-tools
 source_repo: Vexa-ai/vexa
 source_url: https://github.com/Vexa-ai/vexa
-license: unknown
+license: Apache-2.0
 ---
 # vexa-ai-vexa
 

@@ -5,7 +5,7 @@ description: >
   AI Powered penetration testing Platform for offensive security research
 source_repo: CommonHuman-Lab/nyxstrike
 source_url: https://github.com/CommonHuman-Lab/nyxstrike
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 167

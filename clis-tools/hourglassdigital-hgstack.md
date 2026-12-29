@@ -3,7 +3,7 @@ name: hourglassdigital-hgstack
 type: clis-tools
 source_repo: HourglassDigital/hgstack
 source_url: https://github.com/HourglassDigital/hgstack
-license: unknown
+license: MIT
 ---
 # hourglassdigital-hgstack
 

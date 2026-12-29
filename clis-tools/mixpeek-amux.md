@@ -3,7 +3,7 @@ name: mixpeek-amux
 type: clis-tools
 source_repo: mixpeek/amux
 source_url: https://github.com/mixpeek/amux
-license: unknown
+license: custom, see the repository
 ---
 # mixpeek-amux
 

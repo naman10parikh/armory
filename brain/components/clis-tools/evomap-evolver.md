@@ -5,7 +5,7 @@ description: >
   The GEP-powered self-evolving engine for AI agents. Auditable evolution with Genes, Capsules, and Events. | evomap.ai
 source_repo: EvoMap/evolver
 source_url: https://github.com/EvoMap/evolver
-license: unknown
+license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 8727

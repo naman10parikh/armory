@@ -3,7 +3,7 @@ name: deepseek-ai-open-infra-index
 type: clis-tools
 source_repo: deepseek-ai/open-infra-index
 source_url: https://github.com/deepseek-ai/open-infra-index
-license: unknown
+license: CC0-1.0
 ---
 # deepseek-ai-open-infra-index
 

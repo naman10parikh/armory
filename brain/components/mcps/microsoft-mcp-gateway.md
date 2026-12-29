@@ -5,7 +5,7 @@ description: >
   MCP Gateway is a reverse proxy and management layer for MCP servers, enabling scalable, session-aware stateful routing and lifecycle management of MCP servers in Kubernetes environments.
 source_repo: microsoft/mcp-gateway
 source_url: https://github.com/microsoft/mcp-gateway
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 948

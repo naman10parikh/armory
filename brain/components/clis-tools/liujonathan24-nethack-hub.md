@@ -5,7 +5,7 @@ description: >
   NetHack+ (NetHack-Hub): cited by 1 practitioner note in the Sentinel brain.
 source_repo: liujonathan24/NetHack-hub
 source_url: https://github.com/liujonathan24/NetHack-hub
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

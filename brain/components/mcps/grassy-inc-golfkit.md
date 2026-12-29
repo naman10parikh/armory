@@ -5,7 +5,7 @@ description: >
   GolfKit by Grassy: golf API and MCP server for AI agents. Course data, GPS yardages, hole maps, 3D greens, handicaps, swing analysis. Pay per call.
 source_repo: Grassy-Inc/golfkit
 source_url: https://github.com/Grassy-Inc/golfkit
-license: unknown
+license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 4

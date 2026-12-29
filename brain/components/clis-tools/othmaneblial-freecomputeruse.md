@@ -5,7 +5,7 @@ description: >
   Teach a browser task once and replay it with 0 model calls. Open-source agent on your machine: when a page changes, a model repairs only that step, and you approve before anything is sent. Works from Claude Code, Codex and Cursor over MCP.
 source_repo: OthmaneBlial/FreeComputerUse
 source_url: https://github.com/OthmaneBlial/FreeComputerUse
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 79

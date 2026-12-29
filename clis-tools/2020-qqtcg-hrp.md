@@ -3,7 +3,7 @@ name: 2020-qqtcg-hrp
 type: clis-tools
 source_repo: 2020-qqtcg/HRP
 source_url: https://github.com/2020-qqtcg/HRP
-license: unknown
+license: MIT
 ---
 # 2020-qqtcg-hrp
 

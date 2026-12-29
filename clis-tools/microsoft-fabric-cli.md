@@ -3,7 +3,7 @@ name: microsoft-fabric-cli
 type: clis-tools
 source_repo: microsoft/fabric-cli
 source_url: https://github.com/microsoft/fabric-cli
-license: unknown
+license: MIT
 ---
 # microsoft-fabric-cli
 

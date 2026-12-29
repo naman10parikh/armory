@@ -3,7 +3,7 @@ name: canvas-org-meta-agent
 type: clis-tools
 source_repo: canvas-org/meta-agent
 source_url: https://github.com/canvas-org/meta-agent
-license: unknown
+license: MIT
 ---
 # canvas-org-meta-agent
 

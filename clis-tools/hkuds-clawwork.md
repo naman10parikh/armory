@@ -3,7 +3,7 @@ name: hkuds-clawwork
 type: clis-tools
 source_repo: HKUDS/ClawWork
 source_url: https://github.com/HKUDS/ClawWork
-license: unknown
+license: MIT
 ---
 # hkuds-clawwork
 

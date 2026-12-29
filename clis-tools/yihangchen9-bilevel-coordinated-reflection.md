@@ -3,7 +3,7 @@ name: yihangchen9-bilevel-coordinated-reflection
 type: clis-tools
 source_repo: YihangChen9/Bilevel-Coordinated-Reflection
 source_url: https://github.com/YihangChen9/Bilevel-Coordinated-Reflection
-license: unknown
+license: MIT
 ---
 # yihangchen9-bilevel-coordinated-reflection
 

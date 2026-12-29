@@ -7,7 +7,7 @@ license: unknown
 ---
 # lilaizhen-a2m
 
-A2M: cited by 1 practitioner note in the Sentinel brain.
+A LangGraph/LangChain–based benchmark that runs multi-tool MCP agents on curated tasks, with optional adversarial tools to stress-test safety and robustness.
 
 **Source:** https://github.com/Lilaizhen/A2M
 

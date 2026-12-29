@@ -5,7 +5,7 @@ description: >
   Agent Plugins for AWS equip AI coding agents with the skills to help you architect, deploy, and operate on AWS.
 source_repo: awslabs/agent-plugins
 source_url: https://github.com/awslabs/agent-plugins
-license: unknown
+license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 972

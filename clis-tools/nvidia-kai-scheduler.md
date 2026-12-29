@@ -3,7 +3,7 @@ name: nvidia-kai-scheduler
 type: clis-tools
 source_repo: NVIDIA/KAI-Scheduler
 source_url: https://github.com/NVIDIA/KAI-Scheduler
-license: unknown
+license: Apache-2.0
 ---
 # nvidia-kai-scheduler
 

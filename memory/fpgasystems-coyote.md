@@ -3,7 +3,7 @@ name: fpgasystems-coyote
 type: memory
 source_repo: fpgasystems/Coyote
 source_url: https://github.com/fpgasystems/Coyote
-license: unknown
+license: MIT
 ---
 # fpgasystems-coyote
 

@@ -3,7 +3,7 @@ name: answerdotai-llms-txt
 type: clis-tools
 source_repo: AnswerDotAI/llms-txt
 source_url: https://github.com/AnswerDotAI/llms-txt
-license: unknown
+license: Apache-2.0
 ---
 # answerdotai-llms-txt
 

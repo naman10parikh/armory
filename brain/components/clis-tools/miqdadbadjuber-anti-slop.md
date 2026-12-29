@@ -5,7 +5,7 @@ description: >
   Rules for an AI coding agent to filter out generic AI-generated UI designs, text, and code.
 source_repo: miqdadbadjuber/anti-slop
 source_url: https://github.com/miqdadbadjuber/anti-slop
-license: unknown
+license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
 stars: 11989

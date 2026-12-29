@@ -3,7 +3,7 @@ name: bennettxai-founderos
 type: clis-tools
 source_repo: Bennettxai/FounderOS
 source_url: https://github.com/Bennettxai/FounderOS
-license: unknown
+license: Apache-2.0
 ---
 # bennettxai-founderos
 

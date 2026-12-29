@@ -3,7 +3,7 @@ name: unbrowse-ai-unbrowse
 type: clis-tools
 source_repo: unbrowse-ai/unbrowse
 source_url: https://github.com/unbrowse-ai/unbrowse
-license: unknown
+license: Apache-2.0
 ---
 # unbrowse-ai-unbrowse
 
