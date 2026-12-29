@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T15:44:20.350Z",
+  "generated_at": "2026-12-29T21:15:13.473Z",
   "counts": {
-    "total": 63741,
+    "total": 63747,
     "by_type": {
       "mcps": 58509,
       "skills": 1234,
@@ -10,11 +10,11 @@
       "identity": 37,
       "memory": 86,
       "claudemd-rules": 461,
-      "clis-tools": 1503,
-      "evals": 230,
+      "clis-tools": 1505,
+      "evals": 231,
       "observability": 43,
       "infrastructure": 53,
-      "workflows": 719
+      "workflows": 722
     }
   },
   "github_read": {
@@ -28214,6 +28214,40 @@
       "path": "components/clis-tools/github-spec-kit.md"
     },
     {
+      "name": "gitleaks",
+      "type": "clis-tools",
+      "description": "Use when keys, tokens or passwords may have slipped into files or Git history: a command-line scan, also as a pre-commit check.",
+      "source_repo": "gitleaks/gitleaks",
+      "source_url": "https://github.com/gitleaks/gitleaks",
+      "license": "MIT",
+      "cli_compat": [
+        "claude",
+        "codex",
+        "cursor",
+        "gemini",
+        "opencode"
+      ],
+      "maturity": "stable",
+      "stars": 32220,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-28",
+      "related": [
+        "trufflesecurity-trufflehog",
+        "lychee"
+      ],
+      "tags": [
+        "security",
+        "secrets",
+        "git",
+        "pre-commit",
+        "ci"
+      ],
+      "path": "components/clis-tools/gitleaks.md"
+    },
+    {
       "name": "gitroomhq-postiz-agent",
       "type": "clis-tools",
       "description": "Postiz Agents CLI - connect it to Claude / OpenClaw / etc, to schedule social media posts 🤖",
@@ -35510,6 +35544,41 @@
         "clis-tools"
       ],
       "path": "components/clis-tools/luojiazhishu-masta.md"
+    },
+    {
+      "name": "lychee",
+      "type": "clis-tools",
+      "description": "Use when links in Markdown, HTML or a live website may be dead: a fast command-line checker for docs, CI and pre-commit.",
+      "source_repo": "lycheeverse/lychee",
+      "source_url": "https://github.com/lycheeverse/lychee",
+      "license": "Apache-2.0",
+      "cli_compat": [
+        "claude",
+        "codex",
+        "cursor",
+        "gemini",
+        "opencode"
+      ],
+      "maturity": "beta",
+      "stars": 4252,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-28",
+      "related": [
+        "gitleaks",
+        "linkinator-mcp"
+      ],
+      "tags": [
+        "links",
+        "markdown",
+        "html",
+        "docs",
+        "ci",
+        "pre-commit"
+      ],
+      "path": "components/clis-tools/lychee.md"
     },
     {
       "name": "lyogavin-airllm",
@@ -55301,6 +55370,41 @@
         "metrics"
       ],
       "path": "components/evals/agentbench.md"
+    },
+    {
+      "name": "agingbench",
+      "type": "evals",
+      "description": "Use when an agent will run for weeks: test how its memory decays over many simulated sessions, and at which stage it fails.",
+      "source_repo": "VITA-Group/AgingBench",
+      "source_url": "https://github.com/VITA-Group/AgingBench",
+      "license": "MIT",
+      "cli_compat": [
+        "claude",
+        "codex",
+        "cursor"
+      ],
+      "maturity": "experimental",
+      "stars": 18,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-28",
+      "related": [
+        "xiaowu0162-longmemeval",
+        "hust-ai-hyz-memoryagentbench",
+        "supermemoryai-memorybench",
+        "ama-bench-ama-bench",
+        "persistent-ai-agents-course"
+      ],
+      "tags": [
+        "memory",
+        "benchmark",
+        "long-running-agents",
+        "reliability",
+        "evals"
+      ],
+      "path": "components/evals/agingbench.md"
     },
     {
       "name": "ai-evals-course-evals-skills",
@@ -1767788,6 +1767892,46 @@
       "path": "components/workflows/llm-tutorials.md"
     },
     {
+      "name": "llm-wiki-idea-file",
+      "type": "workflows",
+      "description": "Use when an agent should keep what it reads: paste this short note, and it builds and maintains its own wiki of linked Markdown pages.",
+      "source_repo": "",
+      "source_url": "https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f",
+      "license": "unknown",
+      "cli_compat": [
+        "claude",
+        "codex",
+        "cursor",
+        "gemini",
+        "opencode"
+      ],
+      "maturity": "experimental",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-28",
+      "related": [
+        "agricidaniel-claude-obsidian",
+        "astro-han-karpathy-llm-wiki",
+        "crow-hq-llm-wiki-v2",
+        "shannhk-llm-wikid",
+        "sumitroajiprabowo-llm-wiki",
+        "llm-wiki-mcp",
+        "wadachi",
+        "tobi-qmd"
+      ],
+      "tags": [
+        "knowledge-base",
+        "wiki",
+        "markdown",
+        "memory",
+        "prompt"
+      ],
+      "path": "components/workflows/llm-wiki-idea-file.md"
+    },
+    {
       "name": "load-coo-context",
       "type": "workflows",
       "description": "References specific files for sparse matrix operations, explains transform usage, compares with previous approaches, and sets data formatting context for development.",
@@ -1769799,6 +1769943,37 @@
         "workflows"
       ],
       "path": "components/workflows/performance-optimization-2.md"
+    },
+    {
+      "name": "persistent-ai-agents-course",
+      "type": "workflows",
+      "description": "Use when you design an agent that must outlive one session: a free course on each mechanism it needs and the failure that each one prevents.",
+      "source_repo": "",
+      "source_url": "https://melboucierayane.com/courses/persistent-agents",
+      "license": "unknown",
+      "cli_compat": [],
+      "maturity": "beta",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-28",
+      "related": [
+        "walkinglabs-learn-harness-engineering",
+        "agingbench",
+        "letta-ai-letta",
+        "self-improvement-loops"
+      ],
+      "tags": [
+        "course",
+        "long-running-agents",
+        "harness",
+        "memory",
+        "durable-execution",
+        "approvals"
+      ],
+      "path": "components/workflows/persistent-ai-agents-course.md"
     },
     {
       "name": "persona-content-creator",
@@ -1773227,6 +1773402,45 @@
         "frameworks"
       ],
       "path": "components/workflows/selector-plus.md"
+    },
+    {
+      "name": "self-improvement-loops",
+      "type": "workflows",
+      "description": "Use when an agent repeats a mistake: turn it into a test, try one change at a time, keep or drop it, and pick the tool that runs the loop.",
+      "source_repo": "stanford-iris-lab/meta-harness",
+      "source_url": "https://github.com/stanford-iris-lab/meta-harness/tree/main/template",
+      "license": "MIT",
+      "cli_compat": [
+        "claude",
+        "codex",
+        "gemini",
+        "opencode"
+      ],
+      "maturity": "experimental",
+      "stars": null,
+      "eval_score": null,
+      "mentions": null,
+      "forks": null,
+      "pushed_at": "",
+      "verified_at": "2026-12-28",
+      "related": [
+        "microsoft-skillopt",
+        "google-research-rrsi",
+        "google-research-harness2",
+        "gepa-ai-gepa",
+        "stanford-iris-lab-meta-harness",
+        "karpathy-autoresearch",
+        "evo-hq-evo",
+        "promptfoo"
+      ],
+      "tags": [
+        "self-improvement",
+        "loop",
+        "harness",
+        "evals",
+        "optimization"
+      ],
+      "path": "components/workflows/self-improvement-loops.md"
     },
     {
       "name": "session-learning-capture",
