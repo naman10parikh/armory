@@ -8,12 +8,12 @@ source_url: https://github.com/metabase/metabase
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 51107
+stars: 51185
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 7174
-pushed_at: "2026-12-24T14:25:42Z"
+forks: 7184
+pushed_at: "2026-12-29T15:40:06Z"
 ---
 ## What it is
 MCP server `Metabase`, catalogued on PulseMCP. Official Metabase MCP server enabling AI agents to search, explore, query, and visualize data in a self-hosted Metabase instance.

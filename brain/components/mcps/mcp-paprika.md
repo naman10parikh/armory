@@ -8,13 +8,13 @@ source_url: https://github.com/bojanrajkovic/mcp-paprika
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-12-24T12:10:29Z"
+pushed_at: "2026-12-29T06:07:44Z"
 ---
 ## What it is
 MCP server for Paprika recipe manager enabling search, CRUD operations, grocery lists, meal planning, and menus via natural language, with semantic search and background sync.

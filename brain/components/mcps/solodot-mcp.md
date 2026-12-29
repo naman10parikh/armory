@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-07-21T14:41:46Z"
+pushed_at: "2026-12-26T13:27:16Z"
 ---
 ## What it is
 MCP server for solo business founders to route painpoints, generate execution assets, and maintain control through approval workflow.

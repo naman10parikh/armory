@@ -7,13 +7,13 @@ source_url: https://github.com/coinbase/agentkit
 license: unknown
 cli_compat: []
 maturity: stable
-stars: 1377
+stars: 1380
 eval_score: 1
 mentions: null
 verified_at: 2026-12-25
 related: []
 tags: [identity]
-forks: 979
+forks: 984
 pushed_at: "2026-12-07T21:13:50Z"
 ---
 

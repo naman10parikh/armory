@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 25191
-forks: 2182
-pushed_at: "2026-12-24T13:47:40Z"
+stars: 25232
+forks: 2189
+pushed_at: "2026-12-29T15:38:55Z"
 ---
 ## What it is
 Spawn and control multiple Claude Codes in parallel from your phone or desktop. Happy Coder runs Claude Code on your hardware, sends push notifications when Claude needs more input or permission, and costs nothing.

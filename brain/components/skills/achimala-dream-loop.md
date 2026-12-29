@@ -8,13 +8,13 @@ source_url: https://github.com/achimala/dream-loop
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2877
+stars: 2937
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 275
+forks: 279
 pushed_at: "2026-12-02T23:14:39Z"
 ---
 ## What it is

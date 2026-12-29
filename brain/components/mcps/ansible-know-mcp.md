@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-11T02:42:58Z"
+pushed_at: "2026-12-25T02:42:56Z"
 ---
 ## What it is
 Module discovery, documentation search, and skill generation for AI agents via the Model Context Protocol.

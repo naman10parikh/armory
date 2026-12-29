@@ -8,14 +8,14 @@ source_url: https://github.com/supermemoryai/smfs
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 496
+stars: 497
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
 forks: 35
-pushed_at: "2026-12-20T04:20:11Z"
+pushed_at: "2026-12-28T00:28:06Z"
 ---
 ## What it is
 A filesystem designed for agents, with SOTA retrieval, automatic memory profiles, sync engine. Drop any file type (pdf, images, videos), and grep through them.

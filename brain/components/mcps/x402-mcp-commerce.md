@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-23T06:03:40Z"
+pushed_at: "2026-12-26T18:03:19Z"
 ---
 ## What it is
 MCP server that gives Claude/GPT agents commerce tools — each tool call pays an upstream x402 endpoint and returns its artifact.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 47
-pushed_at: "2026-12-21T20:18:16Z"
+pushed_at: "2026-12-27T04:58:29Z"
 ---
 ## What it is
 Runs local MCP servers (filesystem, search, read-only shell) exposed via Tailscale Funnel with OAuth, enabling claude.ai to securely access local files and run shell commands through a custom connector.

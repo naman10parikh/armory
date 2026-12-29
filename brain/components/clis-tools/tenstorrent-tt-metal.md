@@ -8,14 +8,14 @@ source_url: https://github.com/tenstorrent/tt-metal
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 193
+stars: 197
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 891
-pushed_at: "2026-12-25T07:33:50Z"
+forks: 892
+pushed_at: "2026-12-29T15:38:22Z"
 ---
 ## What it is
 :metal: TT-NN operator library, and TT-Metalium low level kernel programming model.

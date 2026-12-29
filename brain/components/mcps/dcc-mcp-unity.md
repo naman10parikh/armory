@@ -8,13 +8,13 @@ source_url: https://github.com/dcc-mcp/dcc-mcp-unity
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T07:02:50Z"
+pushed_at: "2026-12-27T03:21:03Z"
 ---
 ## What it is
 Unity Editor adapter for the DCC MCP ecosystem, providing tools to inspect and modify Unity projects, scenes, builds, and diagnostics through a WebSocket bridge.

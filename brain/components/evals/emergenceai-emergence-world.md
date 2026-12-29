@@ -8,13 +8,13 @@ source_url: https://github.com/EmergenceAI/Emergence-World
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 697
+stars: 699
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 87
+forks: 88
 pushed_at: "2026-10-02T12:53:05Z"
 ---
 ## What it is

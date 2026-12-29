@@ -8,13 +8,13 @@ source_url: https://github.com/IlyasKhallouki/hypruse
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 95
+stars: 100
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 19
-pushed_at: "2026-12-24T12:13:34Z"
+pushed_at: "2026-12-28T10:18:18Z"
 ---
 ## What it is
 An MCP server for Hyprland that enables AI agents to control workspaces, windows, mouse, keyboard, and take screenshots on a Wayland desktop.

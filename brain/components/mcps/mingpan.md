@@ -8,13 +8,13 @@ source_url: https://github.com/ChesterRa/mingpan
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 148
+stars: 149
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 43
-pushed_at: "2026-11-22T17:30:02Z"
+pushed_at: "2026-12-28T11:57:26Z"
 ---
 ## What it is
 Provides traditional Chinese astrology (Bazi, Ziwei) and divination (Liuyao, Meihua, Qimen, etc.) calculations as MCP tools for AI assistants.

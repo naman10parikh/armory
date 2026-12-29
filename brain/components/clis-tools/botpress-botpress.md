@@ -8,14 +8,14 @@ source_url: https://github.com/botpress/botpress
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15035
+stars: 15042
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2287
-pushed_at: "2026-12-23T22:13:40Z"
+forks: 2286
+pushed_at: "2026-12-28T22:16:48Z"
 ---
 ## What it is
 The open-source hub to build & deploy GPT/LLM Agents ⚡️

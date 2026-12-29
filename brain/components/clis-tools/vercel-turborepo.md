@@ -8,14 +8,14 @@ source_url: https://github.com/vercel/turborepo
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31535
+stars: 31543
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2539
-pushed_at: "2026-12-25T20:40:08Z"
+forks: 2542
+pushed_at: "2026-12-29T12:58:48Z"
 ---
 ## What it is
 The build system for coding agents.

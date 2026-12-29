@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T02:35:54Z"
+pushed_at: "2026-12-27T06:11:19Z"
 ---
 ## What it is
 MCP server `Security Scanner AI`, catalogued on PulseMCP. Python MCP server for security scanning and vulnerability detection.

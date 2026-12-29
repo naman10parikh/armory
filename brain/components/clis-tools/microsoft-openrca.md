@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/OpenRCA
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 470
+stars: 471
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 62
+forks: 63
 pushed_at: "2026-12-22T13:11:17Z"
 ---
 ## What it is

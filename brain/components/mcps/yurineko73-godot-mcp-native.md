@@ -8,11 +8,11 @@ source_url: https://github.com/yurineko73/godot-mcp-native
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 915
+stars: 924
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 77
+forks: 78
 pushed_at: "2026-12-22T10:48:20Z"
 ---
 ## What it is

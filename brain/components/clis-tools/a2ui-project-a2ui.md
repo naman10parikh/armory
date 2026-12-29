@@ -8,14 +8,14 @@ source_url: https://github.com/a2ui-project/a2ui
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20415
+stars: 20594
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1615
-pushed_at: "2026-12-25T02:30:28Z"
+forks: 1640
+pushed_at: "2026-12-29T13:44:43Z"
 ---
 ## What it is
 Open-source generative UI framework: agents stream layout data, and apps render it with native components in React, Angular, Lit, Flutter, SwiftUI and Jetpack Compose.

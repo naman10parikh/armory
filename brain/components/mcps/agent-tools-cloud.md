@@ -8,13 +8,13 @@ source_url: https://github.com/AgentTools-Cloud/AgentToolsCollection
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-24T12:34:03Z"
+pushed_at: "2026-12-29T08:38:16Z"
 ---
 ## What it is
 An MCP server providing discovery of x402 paid services, MCP servers, and A2A agents, with safety scanning capabilities.

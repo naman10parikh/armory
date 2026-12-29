@@ -8,7 +8,7 @@ source_url: https://github.com/FoundationAgents/AFlow
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 646
+stars: 647
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

@@ -8,12 +8,12 @@ source_url: https://github.com/cy-s3c/burpmcp-ultra
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 338
+stars: 345
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 55
-pushed_at: "2026-09-28T03:59:31Z"
+pushed_at: "2026-12-25T22:53:10Z"
 ---
 ## What it is
 MCP server `BurpMCP Ultra`, catalogued on PulseMCP. Burp Suite extension with embedded MCP server exposing 137 tools for web security testing via SSE transport.

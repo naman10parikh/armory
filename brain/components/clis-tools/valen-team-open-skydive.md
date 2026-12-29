@@ -8,14 +8,14 @@ source_url: https://github.com/Valen-Team/open-skydive
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 737
+stars: 870
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 186
-pushed_at: "2026-12-25T00:26:19Z"
+forks: 207
+pushed_at: "2026-12-28T16:00:13Z"
 ---
 ## What it is
 Open-source, cross-platform alternative to OpenAI Skydive for macOS, Windows and Linux. Steer and annotate your desktop by voice or text with local ASR, OCR and click approval.

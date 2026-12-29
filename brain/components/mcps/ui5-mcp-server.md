@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 24
-pushed_at: "2026-12-23T06:21:15Z"
+pushed_at: "2026-12-29T14:33:06Z"
 ---
 ## What it is
 Enables AI agents to assist with UI5 application development by providing tools for project scaffolding, API reference lookup, code analysis, and validation.

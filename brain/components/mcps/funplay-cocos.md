@@ -8,12 +8,12 @@ source_url: https://github.com/FunplayAI/funplay-cocos-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 482
+stars: 489
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 59
+forks: 61
 pushed_at: "2026-12-22T13:43:24Z"
 ---
 ## What it is

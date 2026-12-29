@@ -8,13 +8,13 @@ source_url: https://github.com/HazyResearch/ThunderKittens
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3846
+stars: 3847
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 351
+forks: 350
 pushed_at: "2026-12-22T00:40:06Z"
 ---
 ## What it is

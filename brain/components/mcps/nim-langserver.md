@@ -12,8 +12,8 @@ stars: 320
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 55
-pushed_at: "2026-12-23T21:38:37Z"
+forks: 58
+pushed_at: "2026-12-24T22:42:05Z"
 ---
 ## What it is
 MCP server `Nim Language Server`, catalogued on PulseMCP. Official Nim language server with MCP support for symbol navigation, diagnostics, and type resolution in Nim projects.

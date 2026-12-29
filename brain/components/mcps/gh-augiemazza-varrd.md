@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-08T17:12:49Z"
+pushed_at: "2026-12-29T14:35:22Z"
 ---
 ## What it is
 MCP server `VARRD`, catalogued on PulseMCP. AI trading research with event studies, backtesting, and statistical validation across stocks, futures, and crypto.

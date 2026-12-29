@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-23T00:45:31Z"
+pushed_at: "2026-12-27T22:56:21Z"
 ---
 ## What it is
 MCP server `Mumo`, catalogued on PulseMCP. Run multi-model AI deliberations using Claude, GPT, Gemini, Grok, and others in parallel.

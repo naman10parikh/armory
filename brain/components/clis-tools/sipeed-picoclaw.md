@@ -8,13 +8,13 @@ source_url: https://github.com/sipeed/picoclaw
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 30227
+stars: 30238
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4319
+forks: 4314
 pushed_at: "2026-11-26T17:15:31Z"
 ---
 ## What it is

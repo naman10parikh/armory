@@ -8,11 +8,11 @@ source_url: https://github.com/mikechambers/adb-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 768
+stars: 770
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 108
+forks: 109
 pushed_at: "2026-07-08T18:25:54Z"
 ---
 ## What it is

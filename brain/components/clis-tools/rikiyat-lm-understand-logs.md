@@ -8,7 +8,7 @@ source_url: https://github.com/RikiyaT/lm_understand-logs
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1372
+stars: 1379
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

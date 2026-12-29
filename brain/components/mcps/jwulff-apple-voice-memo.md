@@ -8,12 +8,12 @@ source_url: https://github.com/jwulff/apple-voice-memo-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-10-20T05:29:56Z"
+pushed_at: "2026-12-28T23:20:02Z"
 ---
 ## What it is
 MCP server `Apple Voice Memo`, catalogued on PulseMCP. Access Apple Voice Memos on macOS with tools for listing, retrieving audio, and generating transcripts.

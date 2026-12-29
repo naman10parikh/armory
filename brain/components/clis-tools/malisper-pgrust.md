@@ -8,13 +8,13 @@ source_url: https://github.com/malisper/pgrust
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6946
+stars: 6971
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 297
+forks: 304
 pushed_at: "2026-11-18T06:05:18Z"
 ---
 ## What it is

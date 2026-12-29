@@ -8,14 +8,14 @@ source_url: https://github.com/langchain-ai/open-swe
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11356
+stars: 11375
 eval_score: null
 mentions: 7
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 1326
-pushed_at: "2026-12-25T20:19:04Z"
+pushed_at: "2026-12-29T14:17:39Z"
 ---
 ## What it is
 An Open-Source Asynchronous Coding Agent

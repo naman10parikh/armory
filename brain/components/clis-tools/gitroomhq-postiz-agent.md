@@ -8,14 +8,14 @@ source_url: https://github.com/gitroomhq/postiz-agent
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 633
+stars: 634
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 141
-pushed_at: "2026-12-22T13:32:38Z"
+forks: 143
+pushed_at: "2026-12-29T07:13:34Z"
 ---
 ## What it is
 Postiz Agents CLI - connect it to Claude / OpenClaw / etc, to schedule social media posts 🤖

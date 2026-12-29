@@ -8,13 +8,13 @@ source_url: https://github.com/facebookresearch/demucs
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10460
+stars: 10466
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1727
+forks: 1736
 pushed_at: "2024-04-24T20:25:19Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/joonspk-research/genagents
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 651
+stars: 653
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 171
+forks: 172
 pushed_at: "2024-11-18T14:36:12Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/monid-ai/monid
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5483
+stars: 5585
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 792
-pushed_at: "2026-12-25T01:50:18Z"
+forks: 814
+pushed_at: "2026-12-29T07:40:15Z"
 ---
 ## What it is
 Monid - OpenRouter for agent tools. Join our community at https://discord.gg/rQzztcgJV8

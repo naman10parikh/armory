@@ -8,13 +8,13 @@ source_url: https://github.com/sunblaze-ucb/cybergym
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1097
+stars: 1104
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 131
+forks: 130
 pushed_at: "2026-08-28T04:34:55Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/HazyResearch/Megakernels
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 908
+stars: 910
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 74
+forks: 75
 pushed_at: "2026-05-26T20:37:19Z"
 ---
 ## What it is

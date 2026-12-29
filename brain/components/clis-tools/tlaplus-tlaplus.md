@@ -8,14 +8,14 @@ source_url: https://github.com/tlaplus/tlaplus
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3523
+stars: 3556
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 314
-pushed_at: "2026-12-24T22:58:55Z"
+forks: 323
+pushed_at: "2026-12-27T02:29:56Z"
 ---
 ## What it is
 TLC is a model checker for specifications written in TLA+. The TLA+Toolbox is an IDE for TLA+.

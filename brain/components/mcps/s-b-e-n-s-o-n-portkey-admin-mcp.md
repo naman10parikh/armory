@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, cloud-platforms]
 stars: 6
-forks: 1
-pushed_at: "2026-12-23T17:46:09Z"
+forks: 2
+pushed_at: "2026-12-29T15:25:20Z"
 ---
 ## What it is
 MCP server for the Portkey AI Gateway Admin API — 150 tools for prompts, configs, analytics, keys, guardrails, integrations, and more.

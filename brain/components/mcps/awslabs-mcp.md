@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, cloud-platforms]
-stars: 10062
-forks: 1983
-pushed_at: "2026-12-24T01:55:17Z"
+stars: 10084
+forks: 1999
+pushed_at: "2026-12-29T12:47:35Z"
 ---
 ## What it is
 AWS MCP servers for seamless integration with AWS services and resources.

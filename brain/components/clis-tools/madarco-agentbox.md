@@ -8,7 +8,7 @@ source_url: https://github.com/madarco/agentbox
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 611
+stars: 619
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10

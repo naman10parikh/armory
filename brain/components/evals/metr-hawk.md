@@ -8,14 +8,14 @@ source_url: https://github.com/METR/hawk
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 177
+stars: 179
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, evals]
 forks: 90
-pushed_at: "2026-12-28T00:44:12Z"
+pushed_at: "2026-12-29T15:11:24Z"
 ---
 ## What it is
 Run Inspect AI evals in the cloud

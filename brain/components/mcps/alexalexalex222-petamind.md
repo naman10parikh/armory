@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-03-07T17:09:34Z"
+pushed_at: "2026-12-25T09:48:36Z"
 ---
 ## What it is
 MCP server `Petamind`, catalogued on PulseMCP. Agentic coding loop with multi-candidate patch generation, deterministic quality gates, and vision-based UI evaluation using Playwright screenshots.

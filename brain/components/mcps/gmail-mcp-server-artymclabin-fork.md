@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 68
-pushed_at: "2026-12-24T02:48:56Z"
+pushed_at: "2026-12-25T22:05:23Z"
 ---
 ## What it is
 Lean Gmail MCP server with auto authentication, attachments, thread operations, filter management, and configurable OAuth scopes. Actively maintained fork of GongRzhe/Gmail-MCP-Server.

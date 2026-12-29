@@ -8,13 +8,13 @@ source_url: https://github.com/open-multi-agent/open-multi-agent
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7199
+stars: 7208
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2453
+forks: 2456
 pushed_at: "2026-12-24T09:19:52Z"
 ---
 ## What it is

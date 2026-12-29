@@ -8,7 +8,7 @@ source_url: https://github.com/teamchong/pxpipe
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8092
+stars: 8100
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

@@ -8,12 +8,12 @@ source_url: https://github.com/KDunin/logto-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
+forks: 1
 pushed_at: "2026-11-18T16:00:08Z"
 ---
 ## What it is

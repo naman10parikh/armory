@@ -8,11 +8,11 @@ source_url: https://github.com/kukapay/crypto-indicators-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 132
+stars: 134
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 47
+forks: 46
 pushed_at: "2025-12-06T01:07:31Z"
 ---
 ## What it is

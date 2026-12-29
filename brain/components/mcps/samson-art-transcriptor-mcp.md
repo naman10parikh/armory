@@ -13,7 +13,7 @@ related: []
 tags: [mcp, browser-automation]
 stars: 30
 forks: 9
-pushed_at: "2026-12-12T23:22:16Z"
+pushed_at: "2026-12-26T23:22:27Z"
 ---
 ## What it is
 Transcriptor MCP is your choice when you need transcripts and metadata for AI, summarization, or content analysis

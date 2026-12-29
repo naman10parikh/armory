@@ -8,7 +8,7 @@ source_url: https://github.com/a2aproject/a2a-tck
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 67
+stars: 68
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

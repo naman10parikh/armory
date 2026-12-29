@@ -8,7 +8,7 @@ source_url: https://github.com/richiemcilroy/Tov
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 793
+stars: 792
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

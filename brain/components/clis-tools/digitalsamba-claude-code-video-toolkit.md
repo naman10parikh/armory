@@ -8,14 +8,14 @@ source_url: https://github.com/digitalsamba/claude-code-video-toolkit
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3152
+stars: 3212
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 547
-pushed_at: "2026-12-23T20:09:35Z"
+forks: 559
+pushed_at: "2026-12-29T12:02:10Z"
 ---
 ## What it is
 Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents

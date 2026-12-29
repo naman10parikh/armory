@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 59
 forks: 9
-pushed_at: "2026-12-21T03:19:20Z"
+pushed_at: "2026-12-28T03:19:21Z"
 ---
 ## What it is
 ClickUp API integration with 143 MCP tools covering all ~130 endpoints. Token-efficient compact responses (~98% smaller than raw JSON), flattening nested objects for minimal context usage. Also works as a standalone CLI.

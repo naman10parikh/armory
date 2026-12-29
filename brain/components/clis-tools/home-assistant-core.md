@@ -8,14 +8,14 @@ source_url: https://github.com/home-assistant/core
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 93250
+stars: 93438
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 39586
-pushed_at: "2026-12-25T20:38:37Z"
+forks: 39604
+pushed_at: "2026-12-29T15:38:33Z"
 ---
 ## What it is
 :house_with_garden: Open source home automation that puts local control and privacy first.

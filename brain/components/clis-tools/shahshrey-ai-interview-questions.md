@@ -8,13 +8,13 @@ source_url: https://github.com/shahshrey/ai-interview-questions
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 35
+stars: 48
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 14
+forks: 15
 pushed_at: "2026-12-23T05:08:18Z"
 ---
 ## What it is

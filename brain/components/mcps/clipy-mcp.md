@@ -8,13 +8,13 @@ source_url: https://github.com/manovagyanik1/clipy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 815
+stars: 1142
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 701
-pushed_at: "2026-12-23T15:37:58Z"
+forks: 994
+pushed_at: "2026-12-27T00:22:09Z"
 ---
 ## What it is
 Enables AI agents to search and read screen recordings from Clipy, including transcripts, AI summaries, and key moments with frames.

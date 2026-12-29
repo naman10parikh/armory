@@ -8,13 +8,13 @@ source_url: https://github.com/mromidev/claude-animated-shorts
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7716
+stars: 8016
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 1534
+forks: 1603
 pushed_at: "2026-11-01T05:57:14Z"
 ---
 ## What it is

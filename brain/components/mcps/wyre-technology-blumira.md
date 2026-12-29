@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-22T14:23:59Z"
+pushed_at: "2026-12-28T23:06:03Z"
 ---
 ## What it is
 MCP server `Blumira`, catalogued on PulseMCP. Blumira SIEM integration for querying findings, evidence, and detection data.

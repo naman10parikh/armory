@@ -8,7 +8,7 @@ source_url: https://github.com/supermemoryai/claude-supermemory
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2818
+stars: 2819
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25

@@ -1,6 +1,6 @@
 # memory/: 86 components (catalog view)
 
-**Last updated:** 2026-12-29T04:37:55.547Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-29T15:44:20.350Z (UTC), when `catalog.json` was last generated.
 
 Each `<slug>.md` is a slim install card generated from `brain/components/memory/`.
 

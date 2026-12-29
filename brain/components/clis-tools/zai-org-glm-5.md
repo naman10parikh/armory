@@ -8,13 +8,13 @@ source_url: https://github.com/zai-org/GLM-5
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7551
+stars: 7572
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1045
+forks: 1049
 pushed_at: "2026-12-24T03:59:54Z"
 ---
 ## What it is

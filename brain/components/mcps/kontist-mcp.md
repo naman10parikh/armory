@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T16:21:45Z"
+pushed_at: "2026-12-28T08:08:05Z"
 ---
 ## What it is
 MCP server that reads and annotates Kontist business banking data, including balances, transactions, and tax reserves.

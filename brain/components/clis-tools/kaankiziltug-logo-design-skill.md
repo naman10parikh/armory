@@ -8,13 +8,13 @@ source_url: https://github.com/kaankiziltug/logo-design-skill
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9930
+stars: 10280
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 767
+forks: 786
 pushed_at: "2026-12-07T13:44:54Z"
 ---
 ## What it is

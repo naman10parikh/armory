@@ -13,7 +13,7 @@ related: []
 tags: [mcp, communication]
 stars: 5
 forks: 10
-pushed_at: "2026-12-21T15:39:41Z"
+pushed_at: "2026-12-26T09:46:16Z"
 ---
 ## What it is
 WhatsApp MCP server over Streamable HTTP with web admin UI (QR/status/settings), bidirectional media upload/download, and SQLite persistence.

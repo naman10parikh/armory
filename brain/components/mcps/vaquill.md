@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-24T12:55:37Z"
+pushed_at: "2026-12-29T07:50:42Z"
 ---
 ## What it is
 MCP server `Vaquill`, catalogued on PulseMCP. Legal research over 8M+ US court opinions, 31M+ Indian judgments, and US statutes via Vaquill's API.

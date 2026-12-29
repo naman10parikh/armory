@@ -12,8 +12,8 @@ stars: 77
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
-pushed_at: "2026-12-23T10:02:53Z"
+forks: 4
+pushed_at: "2026-12-29T08:48:13Z"
 ---
 ## What it is
 MCP server `MDMA`, catalogued on PulseMCP. Extends Markdown with interactive components — forms, approval gates, tables, and webhooks — enabling AI assistants to produce structured, actionable documents instead of plain text.

@@ -8,14 +8,14 @@ source_url: https://github.com/mvanhorn/last30days-skill
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 87279
+stars: 88649
 eval_score: null
 mentions: 7
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, skills]
-forks: 7762
-pushed_at: "2026-12-24T06:27:57Z"
+forks: 7874
+pushed_at: "2026-12-29T14:29:01Z"
 ---
 ## What it is
 AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary

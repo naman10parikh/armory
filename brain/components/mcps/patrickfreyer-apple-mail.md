@@ -8,11 +8,11 @@ source_url: https://github.com/patrickfreyer/apple-mail-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 296
+stars: 303
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 70
+forks: 71
 pushed_at: "2026-12-23T16:44:10Z"
 ---
 ## What it is

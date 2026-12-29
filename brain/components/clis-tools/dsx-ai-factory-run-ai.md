@@ -8,14 +8,14 @@ source_url: https://github.com/dsx-ai-factory/run-ai
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 827
+stars: 835
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 174
-pushed_at: "2026-12-25T06:41:18Z"
+forks: 176
+pushed_at: "2026-12-29T15:40:26Z"
 ---
 ## What it is
 Run:ai is the AI workload orchestration platform for Kubernetes. This monorepo contains the control plane services, in-cluster Kubernetes operator/controllers, shared libraries and clients, the installer, and the local dev environment.

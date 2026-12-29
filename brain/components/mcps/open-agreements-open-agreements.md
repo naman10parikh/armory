@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, legal]
-stars: 71
-forks: 12
-pushed_at: "2026-12-23T07:27:36Z"
+stars: 73
+forks: 13
+pushed_at: "2026-12-29T12:01:07Z"
 ---
 ## What it is
 Fill standard legal agreement templates (NDAs, SAFEs, NVCA docs, employment, cloud terms) and produce signable DOCX files.

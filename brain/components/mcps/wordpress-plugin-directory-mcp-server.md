@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T16:06:55Z"
+pushed_at: "2026-12-26T11:11:24Z"
 ---
 ## What it is
 Enables searching, downloading, extracting, and comparing WordPress.org plugins with local plugins via natural language.

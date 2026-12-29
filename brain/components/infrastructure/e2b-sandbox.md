@@ -9,13 +9,13 @@ source_url: https://github.com/e2b-dev/E2B
 license: Apache-2.0
 cli_compat: [claude, codex]
 maturity: stable
-stars: 15361
+stars: 15418
 eval_score: 1
 verified_at: 2026-10-10
 related: [microsandbox, claude-managed-agents-selfhost, browserbase-bb]
 tags: [sandbox, runtime, firecracker, microvm, code-execution]
-forks: 1237
-pushed_at: "2026-12-24T07:14:48Z"
+forks: 1247
+pushed_at: "2026-12-28T07:25:18Z"
 mentions: 17
 ---
 

@@ -8,14 +8,14 @@ source_url: https://github.com/browser-use/browser-harness
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19573
+stars: 19619
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1942
-pushed_at: "2026-12-14T13:12:22Z"
+forks: 1945
+pushed_at: "2026-12-28T19:22:02Z"
 ---
 ## What it is
 Browser Harness | Self-healing harness that enables LLMs to complete any task.

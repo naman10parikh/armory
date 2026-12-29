@@ -8,13 +8,13 @@ source_url: https://github.com/browserbase/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3772
+stars: 3775
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 243
+forks: 244
 pushed_at: "2026-12-18T18:13:23Z"
 ---
 ## What it is

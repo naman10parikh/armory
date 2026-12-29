@@ -8,14 +8,14 @@ source_url: https://github.com/cloudflare/cf
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1307
+stars: 1320
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 106
-pushed_at: "2026-12-25T18:31:28Z"
+forks: 109
+pushed_at: "2026-12-29T15:27:28Z"
 ---
 ## What it is
 The agentic CLI for the entire Cloudflare API

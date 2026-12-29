@@ -8,14 +8,14 @@ source_url: https://github.com/QuantJourneyOrg/quantjourney-bt
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 758
+stars: 763
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 275
-pushed_at: "2026-12-22T23:23:24Z"
+pushed_at: "2026-12-28T14:36:42Z"
 ---
 ## What it is
 QuantJourney Backtester

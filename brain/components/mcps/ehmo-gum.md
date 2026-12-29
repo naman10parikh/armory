@@ -8,13 +8,13 @@ source_url: https://github.com/ehmo/gum
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 180
+stars: 181
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, mcps]
-forks: 34
+forks: 35
 pushed_at: "2026-12-23T07:50:59Z"
 ---
 ## What it is

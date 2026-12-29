@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, search-data-extraction]
-stars: 20
+stars: 21
 forks: 0
-pushed_at: "2026-12-24T13:12:17Z"
+pushed_at: "2026-12-29T15:12:33Z"
 ---
 ## What it is
 Ultra-fast web fetcher and MCP server with HTTP/3, JS rendering, anti-fingerprinting, browser cookie auth, and 1Password integration. Fetches any URL as clean Markdown for AI context.

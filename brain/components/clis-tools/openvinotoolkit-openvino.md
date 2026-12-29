@@ -8,14 +8,14 @@ source_url: https://github.com/openvinotoolkit/openvino
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13928
+stars: 13959
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3930
-pushed_at: "2026-12-25T06:59:59Z"
+forks: 3971
+pushed_at: "2026-12-29T14:33:43Z"
 ---
 ## What it is
 OpenVINO™ is an open source toolkit for optimizing and deploying AI inference

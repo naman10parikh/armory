@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 61
-pushed_at: "2026-12-04T07:57:15Z"
+pushed_at: "2026-12-27T08:05:15Z"
 ---
 ## What it is
 GUI Grounding for Professional High-Resolution Computer Use

@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
 forks: 25
-pushed_at: "2026-12-25T13:07:59Z"
+pushed_at: "2026-12-29T03:31:46Z"
 ---
 ## What it is
 A Network Arena for Benchmarking AI Agents on Network Troubleshooting

@@ -8,13 +8,13 @@ source_url: https://github.com/DigitalPlatDev/FreeDomain
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 212422
+stars: 212828
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4753
+forks: 4765
 pushed_at: "2026-08-12T10:36:46Z"
 ---
 ## What it is

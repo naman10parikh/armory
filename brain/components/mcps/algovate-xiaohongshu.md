@@ -8,11 +8,11 @@ source_url: https://github.com/algovate/xhs-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 60
+stars: 59
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
+forks: 14
 pushed_at: "2026-12-10T14:09:33Z"
 ---
 ## What it is

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, communication-services]
-forks: 50
-pushed_at: "2026-12-23T07:24:18Z"
+forks: 52
+pushed_at: "2026-12-28T07:51:11Z"
 ---
 ## What it is
 Chat application with multi-agents system supporting multiple models and MCP

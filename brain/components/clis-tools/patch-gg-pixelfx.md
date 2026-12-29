@@ -8,13 +8,13 @@ source_url: https://github.com/patch-gg/pixelfx
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14042
+stars: 14507
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1748
+forks: 1805
 pushed_at: "2026-11-13T08:43:39Z"
 ---
 ## What it is

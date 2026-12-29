@@ -13,7 +13,7 @@ related: []
 tags: [mcp, marketing]
 stars: 22
 forks: 10
-pushed_at: "2026-11-17T17:18:13Z"
+pushed_at: "2026-12-28T15:59:40Z"
 ---
 ## What it is
 This project implements an MCP (Model Context Protocol) server for the Stape platform. It allows interaction with the Stape API using AI assistants like Claude or AI-powered IDEs like Cursor.

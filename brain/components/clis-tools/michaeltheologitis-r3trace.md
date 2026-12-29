@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-24T07:07:35Z"
+pushed_at: "2026-12-28T22:46:39Z"
 ---
 ## What it is
 Organizing context (e.g., docs, logs) for inspectable reasoning. R3Trace enables users to trace back answers to the source context.

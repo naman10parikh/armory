@@ -8,13 +8,13 @@ source_url: https://github.com/phosphor-icons/core
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 438
+stars: 439
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 62
+forks: 63
 pushed_at: "2026-01-06T21:28:48Z"
 ---
 ## What it is

@@ -8,7 +8,7 @@ source_url: https://github.com/openai/mcpfs
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4287
+stars: 4302
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28

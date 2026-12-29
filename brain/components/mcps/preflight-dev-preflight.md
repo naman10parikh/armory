@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, coding-agents]
 stars: 14
-forks: 4
+forks: 5
 pushed_at: "2026-03-20T16:15:50Z"
 ---
 ## What it is

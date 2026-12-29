@@ -8,14 +8,14 @@ source_url: https://github.com/jonathanmuller/NoModem
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11420
+stars: 12312
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1529
-pushed_at: "2026-12-23T22:57:06Z"
+forks: 1681
+pushed_at: "2026-12-29T08:54:25Z"
 ---
 ## What it is
 LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.

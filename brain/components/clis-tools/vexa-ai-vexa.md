@@ -8,14 +8,14 @@ source_url: https://github.com/Vexa-ai/vexa
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3121
+stars: 3127
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 591
-pushed_at: "2026-12-27T17:42:59Z"
+forks: 592
+pushed_at: "2026-12-29T14:59:31Z"
 ---
 ## What it is
 Open-source meeting transcription API for Google Meet, Microsoft Teams & Zoom. Auto-join bots, real-time WebSocket transcripts, MCP server for AI agents. Self-host or use hosted SaaS.

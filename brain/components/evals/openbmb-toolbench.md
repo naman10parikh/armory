@@ -8,13 +8,13 @@ source_url: https://github.com/OpenBMB/ToolBench
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5784
+stars: 5785
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 496
+forks: 494
 pushed_at: "2025-05-21T15:46:59Z"
 ---
 ## What it is

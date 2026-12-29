@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, research]
 stars: 20
-forks: 5
-pushed_at: "2026-12-24T02:42:04Z"
+forks: 6
+pushed_at: "2026-12-27T11:08:48Z"
 ---
 ## What it is
 Cinema-quality science visualization MCP server for CFD/FEA/SPH. 22 tools for rendering, slicing, contouring, volume rendering, and animating OpenFOAM/VTK/CGNS data. Headless EGL/OSMesa.

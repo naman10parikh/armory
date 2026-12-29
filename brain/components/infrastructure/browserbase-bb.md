@@ -9,13 +9,13 @@ source_url: https://github.com/browserbase/stagehand
 license: MIT
 cli_compat: [claude, codex]
 maturity: stable
-stars: 26413
+stars: 26441
 eval_score: null
 verified_at: 2026-12-25
 related: [e2b-sandbox, firecrawl-mcp, browser-agent-security]
 tags: [browser, web-automation, stagehand, browserbase, act-extract-observe]
-forks: 1892
-pushed_at: "2026-12-23T21:04:38Z"
+forks: 1907
+pushed_at: "2026-12-24T23:56:15Z"
 mentions: 4
 ---
 

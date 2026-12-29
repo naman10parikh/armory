@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 31
-pushed_at: "2026-12-24T23:09:57Z"
+pushed_at: "2026-12-28T20:24:02Z"
 ---
 ## What it is
 cMCP: Confidential MCP Gateway. Hardware-attested policy enforcement for MCP tool calls.

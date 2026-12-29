@@ -8,13 +8,13 @@ source_url: https://github.com/promptfoo/promptfoo
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 28806
+stars: 29004
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, red-teaming, ci, cli]
-forks: 3130
-pushed_at: "2026-12-24T06:20:35Z"
+forks: 3203
+pushed_at: "2026-12-28T15:04:33Z"
 mentions: 1
 ---
 ## What it is

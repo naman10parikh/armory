@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-15T04:21:16Z"
+pushed_at: "2026-12-29T07:05:29Z"
 ---
 ## What it is
 MCP server `AceDataCloud Producer`, catalogued on PulseMCP. AI music generation through the Producer/Riffusion model on the AceDataCloud platform.

@@ -8,14 +8,14 @@ source_url: https://github.com/walidboulanouar/freefall
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 43023
+stars: 46807
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7177
-pushed_at: "2026-12-25T07:24:02Z"
+forks: 7668
+pushed_at: "2026-12-29T15:36:27Z"
 ---
 ## What it is
 The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T04:05:34Z"
+pushed_at: "2026-12-27T09:55:56Z"
 ---
 ## What it is
 Loomio tools for Claude. Local install via npx, org-wide via Custom Connectors. Read-only mode supported.

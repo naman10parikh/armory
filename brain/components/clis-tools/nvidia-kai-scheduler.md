@@ -8,14 +8,14 @@ source_url: https://github.com/NVIDIA/KAI-Scheduler
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1710
+stars: 1712
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 384
-pushed_at: "2026-12-25T07:07:51Z"
+forks: 389
+pushed_at: "2026-12-29T15:31:32Z"
 ---
 ## What it is
 KAI Scheduler is an open source Kubernetes Native scheduler for AI workloads at large scale

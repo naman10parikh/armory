@@ -8,13 +8,13 @@ source_url: https://github.com/andromanpro/1c-ai-connector-mcp-proxy
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-24T07:23:52Z"
+pushed_at: "2026-12-27T17:04:30Z"
 ---
 ## What it is
 Acts as a stdio-to-HTTP proxy for the 1C runtime-MCP service, enabling MCP clients like Claude Desktop to interact with 1C tools.

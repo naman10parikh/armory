@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T13:25:45Z"
+pushed_at: "2026-12-28T17:45:19Z"
 ---
 ## What it is
 Enables MCP clients to read, search, create, update, and share collaborative documentation pages on the AgentDocs platform.

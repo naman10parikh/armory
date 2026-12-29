@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-09T07:05:29Z"
+pushed_at: "2026-12-28T14:42:43Z"
 ---
 ## What it is
 MCP server `Kadam`, catalogued on PulseMCP. Manage Kadam advertising campaigns, creatives, audiences, and analytics via AI assistants.

@@ -8,14 +8,14 @@ source_url: https://github.com/ai-dynamo/modelexpress
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 231
+stars: 232
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 130
-pushed_at: "2026-12-24T01:36:20Z"
+forks: 133
+pushed_at: "2026-12-29T07:13:58Z"
 ---
 ## What it is
 Model Express is a Rust-based component meant to be placed next to existing model inference systems to speed up their startup times and improve overall performance.

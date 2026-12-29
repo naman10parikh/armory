@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T16:20:10Z"
+pushed_at: "2026-12-28T13:45:24Z"
 ---
 ## What it is
 Provides real estate data from homes.com via a browser session, enabling property search, details, history, and affordability calculations through natural language.

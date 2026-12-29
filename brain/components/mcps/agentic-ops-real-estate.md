@@ -8,11 +8,11 @@ source_url: https://github.com/agentic-ops/real-estate-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 77
+stars: 78
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 26
 pushed_at: "2026-08-26T08:02:55Z"
 ---
 ## What it is

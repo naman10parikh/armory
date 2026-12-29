@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, data-visualization]
-stars: 2722
-forks: 142
-pushed_at: "2026-12-23T14:32:20Z"
+stars: 2723
+forks: 143
+pushed_at: "2026-12-29T15:35:08Z"
 ---
 ## What it is
 React data visualization MCP server with 30+ chart types. 5 tools: suggest charts for a dataset, render validated React configs to SVG, diagnose configuration anti-patterns, get component schemas, and report issues.

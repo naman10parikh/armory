@@ -8,14 +8,14 @@ source_url: https://github.com/cli/cli
 license: MIT
 cli_compat: []
 maturity: stable
-stars: 47773
+stars: 47902
 eval_score: 1
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [vcs-github]
-forks: 9488
-pushed_at: "2026-12-24T14:02:30Z"
+forks: 9509
+pushed_at: "2026-12-28T14:40:19Z"
 ---
 
 # gh

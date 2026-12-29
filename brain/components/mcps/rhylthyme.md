@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-22T21:02:22Z"
+pushed_at: "2026-12-28T20:57:16Z"
 ---
 ## What it is
 MCP server `Rhylthyme`, catalogued on PulseMCP. Creates interactive schedule visualizations with parallel tracks, dependencies, and live timers.

@@ -8,14 +8,14 @@ source_url: https://github.com/backnotprop/pstack
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9113
+stars: 9925
 eval_score: null
 mentions: 3
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 622
-pushed_at: "2026-12-23T18:34:34Z"
+forks: 675
+pushed_at: "2026-12-29T13:36:06Z"
 ---
 ## What it is
 Skills and principles for rigorous AI-assisted engineering

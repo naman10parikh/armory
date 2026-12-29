@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T07:33:02Z"
+pushed_at: "2026-12-29T06:43:42Z"
 ---
 ## What it is
 Enables AI assistants to interact with bridge structural analysis software for modeling, construction stages, and code checking.

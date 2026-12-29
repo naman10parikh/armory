@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-19T09:56:40Z"
+pushed_at: "2026-12-26T04:27:13Z"
 ---
 ## What it is
 AI task planner for coding assistants that breaks goals into ordered steps, verifies each step with isolated test runs, learns from failures, and saves successful strategies as reusable recipes.

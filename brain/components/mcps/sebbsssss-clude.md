@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-24T12:17:21Z"
+pushed_at: "2026-12-28T12:44:05Z"
 ---
 ## What it is
 MCP server `Clude`, catalogued on PulseMCP. Cognitive memory system with typed memory categories, differential decay rates, and autonomous dream cycles for persistent AI agent memory.

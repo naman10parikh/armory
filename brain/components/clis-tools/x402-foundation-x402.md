@@ -8,14 +8,14 @@ source_url: https://github.com/x402-foundation/x402
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6890
+stars: 6892
 eval_score: null
 mentions: 2
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2439
-pushed_at: "2026-12-27T09:19:06Z"
+forks: 2446
+pushed_at: "2026-12-29T13:44:14Z"
 ---
 ## What it is
 A payments protocol for the internet. Built on HTTP.

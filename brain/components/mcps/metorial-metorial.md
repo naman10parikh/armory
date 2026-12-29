@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, other-tools-and-integrations]
 stars: 3398
-forks: 380
-pushed_at: "2026-12-23T13:26:29Z"
+forks: 381
+pushed_at: "2026-12-29T14:32:02Z"
 mentions: 1
 ---
 ## What it is

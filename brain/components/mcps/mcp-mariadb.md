@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-19T19:10:56Z"
+pushed_at: "2026-12-26T19:30:14Z"
 ---
 ## What it is
 A simple MCP server that executes SQL queries on a MariaDB database using a YAML config file.

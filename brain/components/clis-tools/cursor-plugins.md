@@ -8,14 +8,14 @@ source_url: https://github.com/cursor/plugins
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27642
+stars: 29614
 eval_score: null
 mentions: 10
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3034
-pushed_at: "2026-12-25T04:01:56Z"
+forks: 3202
+pushed_at: "2026-12-29T09:20:19Z"
 ---
 ## What it is
 Cursor plugin specification and official plugins

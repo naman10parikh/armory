@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-13T21:23:06Z"
+pushed_at: "2026-12-28T23:28:38Z"
 ---
 ## What it is
 MCP server `Thoth`, catalogued on PulseMCP. Runtime governance proxy that enforces enterprise security policies on MCP tool calls with sub-100ms enforcement and compliance policy packs.

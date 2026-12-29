@@ -8,7 +8,7 @@ source_url: https://github.com/modelcontextprotocol/ext-auth
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 194
+stars: 196
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

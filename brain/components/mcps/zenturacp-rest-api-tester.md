@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-04-06T22:25:43Z"
+pushed_at: "2026-12-27T22:17:10Z"
 ---
 ## What it is
 MCP server `REST API Tester`, catalogued on PulseMCP. Integrates with REST API's via Axios to provide a command-line tool for testing and debugging REST APIs with customizable requests and response analysis.

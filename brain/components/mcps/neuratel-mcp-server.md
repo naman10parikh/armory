@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-06-08T03:55:54Z"
+pushed_at: "2026-12-29T15:15:06Z"
 ---
 ## What it is
 Control your voice AI platform through natural language from any MCP-compatible assistant.

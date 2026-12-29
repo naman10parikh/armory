@@ -12,8 +12,8 @@ stars: 47
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 33
-pushed_at: "2026-12-23T20:20:40Z"
+forks: 32
+pushed_at: "2026-12-28T02:10:17Z"
 ---
 ## What it is
 MCP server `Meraki Magic`, catalogued on PulseMCP. Integrates with Cisco's Meraki Dashboard API to enable network discovery, device management, policy retrieval, and network creation/deletion operations without leaving your conversation context.

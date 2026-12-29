@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: [ccstatusline, claude-code-statusline]
 tags: [statusline, observability]
-stars: 29440
-forks: 1358
+stars: 29453
+forks: 1367
 pushed_at: "2026-12-17T14:23:40Z"
 ---
 ## What it is

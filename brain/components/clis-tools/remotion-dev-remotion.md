@@ -8,14 +8,14 @@ source_url: https://github.com/remotion-dev/remotion
 license: custom
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 81295
+stars: 82273
 eval_score: null
 mentions: 5
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7189
-pushed_at: "2026-12-24T13:41:39Z"
+forks: 7344
+pushed_at: "2026-12-29T14:54:28Z"
 ---
 ## What it is
 🎥      Make videos programmatically with React

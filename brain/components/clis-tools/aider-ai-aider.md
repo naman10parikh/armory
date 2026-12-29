@@ -8,13 +8,13 @@ source_url: https://github.com/Aider-AI/aider
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 50592
+stars: 50648
 eval_score: null
 mentions: 7
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 5204
+forks: 5222
 pushed_at: "2026-05-22T14:02:20Z"
 ---
 ## What it is

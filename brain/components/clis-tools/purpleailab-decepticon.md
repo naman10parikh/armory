@@ -8,14 +8,14 @@ source_url: https://github.com/PurpleAILAB/Decepticon
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23700
+stars: 29651
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: [usestrix-strix]
 tags: [sentinel-feed, clis-tools]
-forks: 4038
-pushed_at: "2026-12-25T06:59:25Z"
+forks: 5229
+pushed_at: "2026-12-29T15:40:08Z"
 ---
 ## What it is
 A red team agent that now lives at BitterSecurity/Decepticon.

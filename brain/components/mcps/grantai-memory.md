@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-18T15:22:07Z"
+pushed_at: "2026-12-28T16:24:57Z"
 ---
 ## What it is
 MCP server `GrantAi Memory`, catalogued on PulseMCP. Persistent shared memory layer for AI agents with sub-millisecond recall and AES-256 encryption.

@@ -8,13 +8,13 @@ source_url: https://github.com/bojieli/agentreach
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 257
+stars: 265
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 33
+forks: 37
 pushed_at: "2026-12-01T11:39:46Z"
 ---
 ## What it is

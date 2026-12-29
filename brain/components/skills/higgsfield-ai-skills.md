@@ -8,13 +8,13 @@ source_url: https://github.com/higgsfield-ai/skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2256
+stars: 2284
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 400
+forks: 405
 pushed_at: "2026-12-06T02:43:52Z"
 ---
 ## What it is

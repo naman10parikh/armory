@@ -8,14 +8,14 @@ source_url: https://github.com/reason-machines/reason-network
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1934
+stars: 1944
 eval_score: null
 mentions: 2
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 174
-pushed_at: "2026-12-24T08:08:33Z"
+forks: 173
+pushed_at: "2026-12-29T04:37:34Z"
 ---
 ## What it is
 Reason Network: your team's coding agents, talking to each other. The engine behind `reason network`.

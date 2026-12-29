@@ -12,8 +12,8 @@ stars: 0
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
-pushed_at: "2026-12-23T19:31:23Z"
+forks: 2
+pushed_at: "2026-12-29T09:01:32Z"
 ---
 ## What it is
 MCP server `Headless Oracle`, catalogued on PulseMCP. Cryptographically signed market status oracle for global stock exchanges.

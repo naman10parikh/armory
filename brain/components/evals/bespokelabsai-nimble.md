@@ -8,13 +8,13 @@ source_url: https://github.com/bespokelabsai/nimble
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2361
+stars: 2362
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 177
+forks: 176
 pushed_at: "2026-12-22T05:56:37Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/RikaiDev/yomi
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 24
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-12-23T02:17:23Z"
+forks: 8
+pushed_at: "2026-12-26T11:09:18Z"
 ---
 ## What it is
 Enables AI agents to read, reply, send images, and search LINE messages by logging in as a secondary device, without official API or browser.

@@ -8,12 +8,12 @@ source_url: https://github.com/mksglu/context-mode
 license: Elastic-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 44274
+stars: 45143
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2916
-pushed_at: "2026-12-24T07:37:58Z"
+forks: 2969
+pushed_at: "2026-12-29T03:33:18Z"
 mentions: 2
 ---
 ## What it is

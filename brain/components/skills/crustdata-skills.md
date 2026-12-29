@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
 forks: 3
-pushed_at: "2026-12-17T07:30:57Z"
+pushed_at: "2026-12-25T07:55:36Z"
 ---
 ## What it is
 Open-source Claude Code and Cowork skills for sales, recruiting, and growth — powered by Crustdata's real-time B2B data APIs

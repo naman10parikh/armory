@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T03:08:07Z"
+pushed_at: "2026-12-25T11:23:56Z"
 ---
 ## What it is
 Local-first air-quality MCP for AI agents: AirGradient, AirThings, PurpleAir, IQAir and Awair.

@@ -8,13 +8,13 @@ source_url: https://github.com/growthenginenowoslawski/coldoutboundskills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 904
+stars: 908
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 291
+forks: 293
 pushed_at: "2026-11-24T14:58:43Z"
 ---
 ## What it is

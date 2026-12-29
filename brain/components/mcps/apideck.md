@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-20T00:04:09Z"
+pushed_at: "2026-12-29T15:17:33Z"
 ---
 ## What it is
 MCP server `Apideck`, catalogued on PulseMCP. Unified API MCP — 229 tools across 200+ SaaS connectors for accounting, HRIS, CRM, and file storage.

@@ -8,13 +8,13 @@ source_url: https://github.com/elder-plinius/OBLITERATUS
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10965
+stars: 10981
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2040
+forks: 2042
 pushed_at: "2026-12-13T21:16:45Z"
 ---
 ## What it is

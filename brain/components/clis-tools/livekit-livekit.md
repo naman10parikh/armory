@@ -8,14 +8,14 @@ source_url: https://github.com/livekit/livekit
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 22851
+stars: 22923
 eval_score: 1
 mentions: 3
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2707
-pushed_at: "2026-12-24T13:21:11Z"
+forks: 2729
+pushed_at: "2026-12-29T14:12:07Z"
 ---
 ## What it is
 End-to-end realtime stack for connecting humans and AI

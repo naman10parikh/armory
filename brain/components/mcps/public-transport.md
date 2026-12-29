@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
-forks: 4
-pushed_at: "2026-12-22T21:36:57Z"
+forks: 6
+pushed_at: "2026-12-27T16:34:18Z"
 ---
 ## What it is
 Access real-time public transport across Europe with live departures, connections, and vehicle details. Plan door-to-door trips, search stations and places, and find nearby stops with up-to-the-minute results. Benefit from coverage in the UK, Switzerland, Belgium, and Norway.

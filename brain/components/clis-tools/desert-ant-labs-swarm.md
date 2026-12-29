@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 2
-pushed_at: "2026-12-25T19:44:12Z"
+pushed_at: "2026-12-28T07:54:42Z"
 ---
 ## What it is
 One workspace on Mac, iPhone and iPad for the coding agents on your machines. A harness to work with Antigravity, Claude Code, Codex and Pi. Switch between conversations and terminals, browse files, follow git changes, and share a Mac's screen, over SSH and tmux.

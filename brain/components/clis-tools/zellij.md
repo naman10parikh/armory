@@ -8,13 +8,13 @@ source_url: https://github.com/zellij-org/zellij
 license: MIT
 cli_compat: []
 maturity: stable
-stars: 36831
+stars: 36917
 eval_score: 1
 mentions: null
 verified_at: 2026-12-25
 related: []
 tags: [terminal]
-forks: 1663
+forks: 1676
 pushed_at: "2026-12-23T09:53:33Z"
 ---
 

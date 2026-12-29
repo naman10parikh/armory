@@ -8,14 +8,14 @@ source_url: https://github.com/mintlify/agent-traffic
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 94
+stars: 93
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 4
-pushed_at: "2026-11-10T18:43:20Z"
+pushed_at: "2026-12-27T23:33:13Z"
 ---
 ## What it is
 Tell agents, AI crawlers, search crawlers and bots apart from people

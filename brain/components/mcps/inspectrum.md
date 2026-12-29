@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-09-12T13:35:22Z"
+pushed_at: "2026-12-27T11:55:12Z"
 ---
 ## What it is
 Turn ad-hoc second opinions into a repeatable plan-review checkpoint. One local MCP tool returns attributed findings and one structured verdict on demand.

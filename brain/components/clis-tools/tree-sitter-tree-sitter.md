@@ -8,14 +8,14 @@ source_url: https://github.com/tree-sitter/tree-sitter
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27842
+stars: 27884
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3097
-pushed_at: "2026-12-24T05:19:31Z"
+forks: 3107
+pushed_at: "2026-12-29T07:10:32Z"
 ---
 ## What it is
 An incremental parsing system for programming tools

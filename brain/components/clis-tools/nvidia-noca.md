@@ -8,14 +8,14 @@ source_url: https://github.com/NVIDIA/NOCA
 license: Apache-2.0
 cli_compat: []
 maturity: experimental
-stars: 12589
+stars: 14330
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1076
-pushed_at: "2026-12-23T04:48:08Z"
+forks: 1291
+pushed_at: "2026-12-29T15:37:20Z"
 ---
 ## What it is
 NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.

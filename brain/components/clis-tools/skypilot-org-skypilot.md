@@ -8,14 +8,14 @@ source_url: https://github.com/skypilot-org/skypilot
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11010
+stars: 11022
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1435
-pushed_at: "2026-12-25T07:31:50Z"
+forks: 1444
+pushed_at: "2026-12-29T07:02:22Z"
 ---
 ## What it is
 Runs AI jobs on many clouds and on Kubernetes, and ships its own agent skill.

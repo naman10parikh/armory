@@ -8,7 +8,7 @@ source_url: https://github.com/agiresearch/A-mem
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1244
+stars: 1247
 eval_score: null
 mentions: 0
 verified_at: 2026-09-02

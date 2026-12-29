@@ -8,14 +8,14 @@ source_url: https://github.com/garrytan/gbrain
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 34638
+stars: 34992
 eval_score: null
 mentions: 19
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 5131
-pushed_at: "2026-12-24T14:16:20Z"
+forks: 5161
+pushed_at: "2026-12-29T15:43:30Z"
 ---
 ## What it is
 A memory system for agents. Notes stay as Markdown files, and a database indexes them.

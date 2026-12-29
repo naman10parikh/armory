@@ -8,13 +8,13 @@ source_url: https://github.com/CopilotKit/OpenTag
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1347
+stars: 1356
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 149
+forks: 152
 pushed_at: "2026-12-22T20:39:57Z"
 ---
 ## What it is

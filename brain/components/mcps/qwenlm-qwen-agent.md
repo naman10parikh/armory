@@ -8,13 +8,13 @@ source_url: https://github.com/QwenLM/Qwen-Agent
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17346
+stars: 17360
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, mcps]
-forks: 1810
+forks: 1826
 pushed_at: "2026-03-04T08:15:07Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/teng-lin/notebooklm-py
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20658
+stars: 20678
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2718
-pushed_at: "2026-12-20T23:26:41Z"
+forks: 2714
+pushed_at: "2026-12-27T22:03:22Z"
 ---
 ## What it is
 Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.

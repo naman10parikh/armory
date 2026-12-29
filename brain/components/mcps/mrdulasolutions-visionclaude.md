@@ -8,13 +8,13 @@ source_url: https://github.com/mrdulasolutions/visionclaude
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 439
+stars: 495
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 113
+forks: 119
 pushed_at: "2026-05-25T01:00:50Z"
 ---
 ## What it is

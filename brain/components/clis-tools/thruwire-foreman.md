@@ -8,7 +8,7 @@ source_url: https://github.com/thruwire/foreman
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 867
+stars: 871
 eval_score: null
 mentions: 5
 verified_at: 2026-10-10

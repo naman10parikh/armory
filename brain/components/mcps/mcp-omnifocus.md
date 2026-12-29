@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-01-18T19:11:03Z"
+pushed_at: "2026-12-25T10:05:13Z"
 ---
 ## What it is
 Enables task management in OmniFocus, including reading, creating, updating, and completing tasks, with automatic detection of Pro or Standard version.

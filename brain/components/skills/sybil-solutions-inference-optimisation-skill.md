@@ -8,13 +8,13 @@ source_url: https://github.com/sybil-solutions/inference-optimisation-skill
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3859
+stars: 3896
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 355
+forks: 363
 pushed_at: "2026-12-04T23:01:33Z"
 ---
 ## What it is

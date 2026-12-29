@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-24T12:27:22Z"
+pushed_at: "2026-12-24T16:55:20Z"
 ---
 ## What it is
 MCP server `GitLab by crunchtools`, catalogued on PulseMCP. Manages GitLab projects, merge requests, issues, pipelines, and search with multi-instance support.

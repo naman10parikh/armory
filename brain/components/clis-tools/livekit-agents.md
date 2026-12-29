@@ -8,14 +8,14 @@ source_url: https://github.com/livekit/agents
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16039
+stars: 16110
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4440
-pushed_at: "2026-12-25T19:52:59Z"
+forks: 4481
+pushed_at: "2026-12-29T15:34:43Z"
 ---
 ## What it is
 A framework for building realtime voice AI agents 🤖🎙️📹

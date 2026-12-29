@@ -8,14 +8,14 @@ source_url: https://github.com/agentclientprotocol/agent-client-protocol
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4954
+stars: 4966
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 603
-pushed_at: "2026-12-24T20:10:55Z"
+forks: 620
+pushed_at: "2026-12-28T14:05:31Z"
 ---
 ## What it is
 A protocol for connecting any editor to any agent

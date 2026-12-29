@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-24T03:06:28Z"
+pushed_at: "2026-12-29T15:28:06Z"
 ---
 ## What it is
 Enables AI assistants to search, analyze, and understand multi-language codebases by providing indexed code intelligence via MCP.

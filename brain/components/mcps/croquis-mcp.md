@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-09T05:39:26Z"
+pushed_at: "2026-12-28T10:31:29Z"
 ---
 ## What it is
 Enables AI agents to manage web production projects by providing tools for sitemap planning, content drafting, and review comment workflows.

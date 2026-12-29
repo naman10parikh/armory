@@ -8,14 +8,14 @@ source_url: https://github.com/hydra-db/hydradb
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13150
+stars: 13147
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5304
-pushed_at: "2026-12-25T08:13:10Z"
+forks: 5286
+pushed_at: "2026-12-29T07:58:58Z"
 ---
 ## What it is
 HydraDB - fast graph database on object storage

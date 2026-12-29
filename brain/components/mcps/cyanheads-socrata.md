@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-21T15:35:48Z"
+pushed_at: "2026-12-28T16:27:44Z"
 ---
 ## What it is
 MCP server `Socrata`, catalogued on PulseMCP. Searches and queries government open-data portals powered by Socrata using SoQL, with DuckDB integration for large dataset analysis.

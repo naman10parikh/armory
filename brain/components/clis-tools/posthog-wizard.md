@@ -14,8 +14,8 @@ mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 65
-pushed_at: "2026-12-25T06:43:35Z"
+forks: 66
+pushed_at: "2026-12-29T14:39:07Z"
 ---
 ## What it is
 Quickly add PostHog to your project using the setup wizard ✨

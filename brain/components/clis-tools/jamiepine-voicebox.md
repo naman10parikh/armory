@@ -8,13 +8,13 @@ source_url: https://github.com/jamiepine/voicebox
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 63621
+stars: 64037
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 8089
+forks: 8140
 pushed_at: "2026-12-16T05:30:15Z"
 ---
 ## What it is

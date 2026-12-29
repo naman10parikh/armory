@@ -8,13 +8,13 @@ source_url: https://github.com/townsendmerino/ken
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 35
+stars: 34
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-12-22T16:54:20Z"
+forks: 6
+pushed_at: "2026-12-27T16:26:04Z"
 ---
 ## What it is
 Fast hybrid code search for agents. Pure Go, single static binary, BM25 lexical + Model2Vec semantic embeddings + RRF fusion + a code-aware reranker, with the retrieval algorithm ported verbatim from semble

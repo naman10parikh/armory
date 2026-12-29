@@ -8,11 +8,11 @@ source_url: https://github.com/puran-water/autocad-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 789
+stars: 803
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 160
+forks: 165
 pushed_at: "2026-12-19T01:12:58Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T13:39:31Z"
+pushed_at: "2026-12-26T09:06:35Z"
 ---
 ## What it is
 MCP server `Pathmode`, catalogued on PulseMCP. Build structured intent specs through Socratic AI conversation and connect to the Pathmode intent layer.

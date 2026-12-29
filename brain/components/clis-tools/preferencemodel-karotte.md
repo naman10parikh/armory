@@ -8,13 +8,13 @@ source_url: https://github.com/preferencemodel/karotte
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 200
+stars: 201
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 29
+forks: 28
 pushed_at: "2026-12-23T01:41:44Z"
 ---
 ## What it is

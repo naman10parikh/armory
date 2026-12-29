@@ -15,7 +15,7 @@ verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 1
-pushed_at: "2026-12-19T02:57:29Z"
+pushed_at: "2026-12-28T05:04:20Z"
 ---
 ## What it is
 TraceLite compresses software engineering agent trajectories through optical compression and redundancy filtering.

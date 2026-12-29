@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-10T10:41:26Z"
+pushed_at: "2026-12-26T17:51:01Z"
 ---
 ## What it is
 A secure MCP server for Grafana that provides read-only access by default, with a separate write-capable command for mutations.

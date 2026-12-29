@@ -8,13 +8,13 @@ source_url: https://github.com/googleworkspace/cli
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 32932
+stars: 32961
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2065
+forks: 2068
 pushed_at: "2026-12-15T16:08:39Z"
 ---
 ## What it is

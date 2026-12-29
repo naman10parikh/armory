@@ -8,7 +8,7 @@ source_url: https://github.com/DanielLin94144/Full-Duplex-Bench
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 389
+stars: 402
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

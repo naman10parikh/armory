@@ -8,11 +8,11 @@ source_url: https://github.com/popcornspace/voice-call-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 67
+stars: 65
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 19
+forks: 18
 pushed_at: "2025-04-15T06:10:30Z"
 ---
 ## What it is

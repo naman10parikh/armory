@@ -13,7 +13,7 @@ related: []
 tags: [mcp, cloud-platforms]
 stars: 5
 forks: 0
-pushed_at: "2026-12-21T15:22:50Z"
+pushed_at: "2026-12-28T15:52:57Z"
 ---
 ## What it is
 The official NetLicensing MCP Server is a natural language interface that enables agentic applications to manage the full software licensing lifecycle in Labs64 NetLicensing without writing a single API call.

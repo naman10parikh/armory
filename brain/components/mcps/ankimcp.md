@@ -8,12 +8,12 @@ source_url: https://github.com/ankimcp/anki-mcp-server-addon
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 119
+stars: 122
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 15
-pushed_at: "2026-12-18T14:45:13Z"
+forks: 16
+pushed_at: "2026-12-24T20:44:04Z"
 ---
 ## What it is
 MCP server `AnkiMCP`, catalogued on PulseMCP. Anki addon that exposes your flashcard collection to AI assistants via a local MCP server.

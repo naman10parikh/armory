@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T02:36:02Z"
+pushed_at: "2026-12-27T06:11:38Z"
 ---
 ## What it is
 MCP server `SOC2 Compliance AI`, catalogued on PulseMCP. Python MCP server for SOC2 compliance automation and auditing.

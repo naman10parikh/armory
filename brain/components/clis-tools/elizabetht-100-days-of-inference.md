@@ -8,7 +8,7 @@ source_url: https://github.com/elizabetht/100-days-of-inference
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1984
+stars: 1990
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

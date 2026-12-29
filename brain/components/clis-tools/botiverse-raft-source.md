@@ -8,14 +8,14 @@ source_url: https://github.com/botiverse/raft-source
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 884
+stars: 895
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 171
-pushed_at: "2026-12-16T05:43:56Z"
+forks: 174
+pushed_at: "2026-12-28T07:47:25Z"
 ---
 ## What it is
 Raft source-available release mirror. One snapshot commit per release; pull requests are not accepted.

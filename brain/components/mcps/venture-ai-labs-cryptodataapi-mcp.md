@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
 stars: 1
-forks: 2
+forks: 3
 pushed_at: "2026-11-04T01:32:09Z"
 ---
 ## What it is

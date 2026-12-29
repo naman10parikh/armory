@@ -8,11 +8,11 @@ source_url: https://github.com/bcefghj/smart-cs-multi-agent
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 574
+stars: 573
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 65
+forks: 66
 pushed_at: "2026-04-05T20:16:55Z"
 ---
 ## What it is

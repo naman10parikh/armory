@@ -8,14 +8,14 @@ source_url: https://github.com/novuhq/novu
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 40542
+stars: 40558
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4606
-pushed_at: "2026-12-24T14:46:39Z"
+forks: 4609
+pushed_at: "2026-12-29T15:36:54Z"
 ---
 ## What it is
 The open-source communication infrastructure for agents and products

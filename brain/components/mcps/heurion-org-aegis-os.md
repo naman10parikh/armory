@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 0
-pushed_at: "2026-12-14T19:52:14Z"
+pushed_at: "2026-12-28T15:53:36Z"
 ---
 ## What it is
 Run Claude Code & Codex in --yolo mode safely: 9.9ms kernel sandbox (bwrap/Seatbelt), sub-ms CoW shadow workspaces, and Zero-Trust MCP firewall in Rust.

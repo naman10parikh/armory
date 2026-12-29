@@ -8,13 +8,13 @@ source_url: https://github.com/takashiishida/arxiv-latex-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 152
+stars: 153
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 20
-pushed_at: "2026-11-22T22:13:21Z"
+forks: 22
+pushed_at: "2026-12-25T08:24:15Z"
 ---
 ## What it is
 An MCP server that enables MCP clients to directly access and process arXiv papers by fetching the LaTeX source, improving mathematical content understanding.

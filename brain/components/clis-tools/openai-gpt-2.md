@@ -8,13 +8,13 @@ source_url: https://github.com/openai/gpt-2
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 25013
+stars: 25018
 eval_score: 0
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5969
+forks: 5971
 pushed_at: "2024-08-14T10:50:53Z"
 ---
 ## What it is

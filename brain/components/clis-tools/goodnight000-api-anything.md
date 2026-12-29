@@ -8,14 +8,14 @@ source_url: https://github.com/goodnight000/api-anything
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4681
+stars: 4781
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 615
-pushed_at: "2026-12-25T06:53:01Z"
+forks: 629
+pushed_at: "2026-12-28T16:04:44Z"
 ---
 ## What it is
 Turn any website into an API your agent can call. Learns from the site's own frontend, heals itself when the site changes.

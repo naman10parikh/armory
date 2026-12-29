@@ -8,14 +8,14 @@ source_url: https://github.com/different-ai/openwork
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 24881
+stars: 24920
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2557
-pushed_at: "2026-12-25T09:31:55Z"
+forks: 2566
+pushed_at: "2026-12-29T15:12:29Z"
 ---
 ## What it is
 The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)

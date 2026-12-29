@@ -8,12 +8,12 @@ source_url: https://github.com/vybenetwork/solana-mcp-vybe
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3718
+stars: 3788
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 104
+forks: 105
 pushed_at: "2026-12-17T19:19:17Z"
 ---
 ## What it is

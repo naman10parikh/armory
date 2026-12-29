@@ -8,13 +8,13 @@ source_url: https://github.com/Zie619/n8n-workflows
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 57691
+stars: 57713
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7766
+forks: 7765
 pushed_at: "2026-06-24T14:16:03Z"
 ---
 ## What it is
