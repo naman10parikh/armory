@@ -20,6 +20,12 @@ case "$#:${1:-}" in
 esac
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 ALIAS="armory-murex.vercel.app"
+# While the site is paused, it answers with this code and Vercel blocks every new deployment. Say so before 130,000 files
+# are copied: until 29 December 2026 the job of each weekday uploaded a blocked deployment and then polled it for hours.
+if [[ "${1:-}" != "--no-alias" ]]; then
+  paused="$(curl -s -m 20 -o /dev/null -D - "https://$ALIAS/" | grep -ic '^x-vercel-error: *DEPLOYMENT_PAUSED' || true)"
+  [[ "$paused" == 0 ]] || { echo "✗ not deployed: $ALIAS is paused on Vercel. Its owner can resume it at https://vercel.com/darwain"; exit 1; }
+fi
 PAGES=(/ /leaderboard /ask /formula /pipeline /status /browse /c /c/memory /stack /e/mcps/github-mcp /llms.txt)
 WT="$(mktemp -d)/armory-deploy"
 

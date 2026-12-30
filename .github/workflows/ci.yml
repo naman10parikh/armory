@@ -22,11 +22,10 @@ jobs:
         with:
           node-version: "24"
 
-      # L1 unit + contract + chaos + integration (zero-dep, fast, reliable). Enumerated,
-      # not `node --test ingest/` — directory-glob behavior varies across Node versions,
-      # and we must NOT auto-run test-gate.mjs here (it's the separate Hamel step below).
+      # L1 unit + contract + chaos + integration (zero-dep, fast, reliable): every *.test.mjs in ingest/ and scripts/,
+      # so a new test cannot be left out. test-gate.mjs is no test file; it is the separate Hamel step below.
       - name: Unit + contract + chaos + integration (node:test)
-        run: node --test ingest/test-pyramid.test.mjs ingest/integration.test.mjs ingest/tested.test.mjs ingest/shelf.test.mjs ingest/credit.test.mjs scripts/lint-catalog.test.mjs scripts/install-codex.test.mjs scripts/install-hermes.test.mjs scripts/install-opencode.test.mjs scripts/install-other-tools.test.mjs
+        run: npm test
 
       # The evals, as one blocking step. `npm run eval` runs these three gates in this order:
       #   1. Schema validate: every component honors the frontmatter contract.
@@ -85,6 +84,8 @@ jobs:
       # and the lists and replies print that title while links and install commands keep the slug. Alternatives
       # never match two rows on their own type or component (CP138 PR G). rules.test.mjs tries the intake gate, the
       # scores, the CSV export and the email webhook on thousands of generated inputs.
-      # The tests import the TypeScript directly; Node 24 strips the types by default.
-      - name: Site catalog step (node:test)
-        run: node --test web/test/normalize.test.mjs web/test/title.test.mjs web/test/alternatives.test.mjs web/test/note-body.test.mjs web/test/ask-core.test.mjs web/test/rules.test.mjs
+      # The tests import the TypeScript directly; Node 24 strips the types by default. Four of them need the site's packages.
+      - name: Site tests (node:test)
+        run: |
+          (cd web && npm install --no-audit --no-fund --ignore-scripts)
+          node --test "web/test/*.test.mjs"
