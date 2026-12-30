@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 6975
-forks: 737
-pushed_at: "2026-12-24T07:48:09Z"
+stars: 6996
+forks: 743
+pushed_at: "2026-12-29T11:54:30Z"
 ---
 ## What it is
 A desktop pet that reacts to your Claude Code sessions in real time: thinking, typing, juggling, sleeping and more.

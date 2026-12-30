@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-25T07:31:08Z"
+pushed_at: "2026-12-30T05:03:23Z"
 ---
 ## What it is
 MCP server `Che Word`, catalogued on PulseMCP. Microsoft Word document generation and template management.

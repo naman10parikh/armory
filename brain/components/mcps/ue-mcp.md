@@ -8,12 +8,12 @@ source_url: https://github.com/db-lyon/ue-mcp
 license: Business Source License 1.1
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 557
+stars: 567
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 89
+forks: 92
 pushed_at: "2026-12-16T20:12:11Z"
 ---
 ## What it is

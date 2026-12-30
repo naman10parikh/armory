@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-18T19:01:20Z"
+pushed_at: "2026-12-27T12:02:32Z"
 ---
 ## What it is
 Author rules from policy docs, then decide: a Rete engine gives the verdict, an LLM explains why.

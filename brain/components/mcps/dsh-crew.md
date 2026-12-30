@@ -8,13 +8,13 @@ source_url: https://github.com/ZSeven-W/dsh-crew
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 232
+stars: 233
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 25
-pushed_at: "2026-11-10T15:45:03Z"
+forks: 26
+pushed_at: "2026-12-27T16:39:02Z"
 ---
 ## What it is
 Enables dispatching work to DeepSeek Harness agents from Claude Code/Codex, with native progress UI, tier policy, and vision/image generation through MCP tools.

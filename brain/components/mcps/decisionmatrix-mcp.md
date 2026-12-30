@@ -8,13 +8,13 @@ source_url: https://github.com/inity13/decisionmatrix-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-10-20T08:37:07Z"
+pushed_at: "2026-12-30T14:18:51Z"
 ---
 ## What it is
 Provides a transparent, deterministic multi-criteria decision analysis engine that ranks options against weighted criteria with exact, explainable results.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-12T11:30:52Z"
+pushed_at: "2026-12-30T13:15:57Z"
 ---
 ## What it is
 MCP server `Game Industry Library`, catalogued on PulseMCP. Access comprehensive game industry data including company profiles, job listings, and industry trends.

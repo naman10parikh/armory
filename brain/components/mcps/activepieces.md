@@ -8,12 +8,12 @@ source_url: https://github.com/activepieces/activepieces
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 26294
+stars: 26395
 verified_at: 2026-05-26
 related: []
 tags: [knowledge, mcp, search]
-forks: 4744
-pushed_at: "2026-12-24T23:56:50Z"
+forks: 4766
+pushed_at: "2026-12-30T14:46:21Z"
 ---
 
 ## What it is

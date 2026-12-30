@@ -11,8 +11,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, marketing]
-stars: 259
-forks: 68
+stars: 261
+forks: 70
 pushed_at: "2026-12-23T02:43:53Z"
 ---
 ## What it is

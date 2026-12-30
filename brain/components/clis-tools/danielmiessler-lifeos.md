@@ -8,13 +8,13 @@ source_url: https://github.com/danielmiessler/LifeOS
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 21066
+stars: 21159
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2623
+forks: 2629
 pushed_at: "2026-12-13T23:07:55Z"
 ---
 ## What it is

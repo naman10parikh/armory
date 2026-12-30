@@ -8,13 +8,13 @@ source_url: https://github.com/craft-ai-agents/craft-agents-oss
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7363
+stars: 7370
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1039
+forks: 1043
 pushed_at: "2026-12-19T08:23:39Z"
 ---
 ## What it is

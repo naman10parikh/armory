@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-12-22T00:31:13Z"
+pushed_at: "2026-12-28T04:05:12Z"
 ---
 ## What it is
 Drive Elixir terminal UIs headlessly from an agent: start a TUI session, send keystrokes, take structured screenshots, and read TEA model state as MCP resources. Also exposes adaptive-UI recommendation tools and, when raxol_agent is loaded, read-only coding-agent session tools.

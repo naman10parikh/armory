@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-20T07:01:11Z"
+forks: 2
+pushed_at: "2026-12-26T06:55:54Z"
 ---
 ## What it is
 Enables Godot 4 editor interaction through MCP, including project/scene inspection, script writing, and a 2D roguelike skill for AI agents.

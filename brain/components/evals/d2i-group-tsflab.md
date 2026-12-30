@@ -8,7 +8,7 @@ source_url: https://github.com/D2I-Group/TSFLab
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 74
+stars: 75
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

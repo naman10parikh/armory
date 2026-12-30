@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, cloud-platforms]
-stars: 6
+stars: 7
 forks: 3
 pushed_at: "2026-03-08T17:58:49Z"
 ---

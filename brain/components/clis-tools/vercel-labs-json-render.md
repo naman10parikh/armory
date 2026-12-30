@@ -8,13 +8,13 @@ source_url: https://github.com/vercel-labs/json-render
 license: Apache-2.0
 cli_compat: []
 maturity: experimental
-stars: 20210
+stars: 20272
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1085
+forks: 1089
 pushed_at: "2026-12-24T19:39:51Z"
 ---
 ## What it is

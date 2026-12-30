@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-24T17:55:47Z"
+pushed_at: "2026-12-30T14:05:04Z"
 ---
 ## What it is
 MCP server `AgenticOrg`, catalogued on PulseMCP. Multi-agent platform with integrations for finance, HR, marketing, and operations workflows.

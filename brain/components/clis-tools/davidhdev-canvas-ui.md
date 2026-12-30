@@ -8,14 +8,14 @@ source_url: https://github.com/DavidHDev/canvas-ui
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6102
+stars: 6200
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 309
-pushed_at: "2026-12-02T11:34:59Z"
+forks: 314
+pushed_at: "2026-12-27T11:50:05Z"
 ---
 ## What it is
 A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.

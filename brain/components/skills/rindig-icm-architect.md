@@ -8,13 +8,13 @@ source_url: https://github.com/RinDig/icm-architect
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15388
+stars: 16239
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 1299
+forks: 1407
 pushed_at: "2026-10-24T02:19:43Z"
 ---
 ## What it is

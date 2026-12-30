@@ -8,12 +8,12 @@ source_url: https://github.com/cyberkaida/reverse-engineering-assistant
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1022
+stars: 1032
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 107
+forks: 108
 pushed_at: "2026-12-22T04:58:09Z"
 ---
 ## What it is

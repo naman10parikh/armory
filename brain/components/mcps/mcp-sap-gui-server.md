@@ -8,13 +8,13 @@ source_url: https://github.com/kts982/mcp-sap-gui
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 70
+stars: 73
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 26
-pushed_at: "2026-12-24T18:53:21Z"
+pushed_at: "2026-12-30T14:22:49Z"
 ---
 ## What it is
 An MCP server that enables AI assistants to interact with SAP GUI for Windows through the SAP GUI Scripting API.

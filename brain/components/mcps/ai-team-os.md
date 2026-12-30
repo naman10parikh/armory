@@ -8,12 +8,12 @@ source_url: https://github.com/CronusL-1141/AI-company
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 384
+stars: 385
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 71
+forks: 72
 pushed_at: "2026-12-21T02:59:44Z"
 ---
 ## What it is

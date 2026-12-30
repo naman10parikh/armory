@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-03T03:55:20Z"
+pushed_at: "2026-12-26T13:06:45Z"
 ---
 ## What it is
 Provides MCP server and CLI for querying Arknights game data, including operator skills, glossary, and resource updates.

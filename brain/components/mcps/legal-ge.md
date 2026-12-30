@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-21T20:22:08Z"
+pushed_at: "2026-12-29T11:43:11Z"
 ---
 ## What it is
 MCP server `Legal.ge`, catalogued on PulseMCP. Find verified legal specialists in Georgia from natural-language queries in Georgian, English, and Russian.

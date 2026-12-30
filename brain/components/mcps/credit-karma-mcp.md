@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-23T16:19:05Z"
+pushed_at: "2026-12-27T05:43:01Z"
 ---
 ## What it is
 Connects Claude to Credit Karma for natural-language access to transactions, spending patterns, and account summaries.

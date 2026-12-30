@@ -8,14 +8,14 @@ source_url: https://github.com/Oathbreaker-AI/oathburn
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 563
+stars: 586
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 147
-pushed_at: "2026-12-24T11:40:12Z"
+forks: 153
+pushed_at: "2026-12-30T13:29:20Z"
 ---
 ## What it is
 Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker.

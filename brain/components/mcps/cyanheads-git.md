@@ -8,12 +8,12 @@ source_url: https://github.com/cyanheads/git-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 249
+stars: 250
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 57
-pushed_at: "2026-12-22T19:07:52Z"
+pushed_at: "2026-12-26T17:47:12Z"
 ---
 ## What it is
 MCP server `Git`, catalogued on PulseMCP. Integrates with Git repositories using simple-git to enable core version control operations like cloning, committing, and branch management.

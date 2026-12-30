@@ -8,14 +8,14 @@ source_url: https://github.com/daijro/camoufox
 license: MPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15119
+stars: 15360
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1364
-pushed_at: "2026-12-25T06:15:52Z"
+forks: 1383
+pushed_at: "2026-12-30T04:43:11Z"
 ---
 ## What it is
 🦊 Anti-detect browser

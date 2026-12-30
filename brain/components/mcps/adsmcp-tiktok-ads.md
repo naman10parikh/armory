@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-12-06T14:49:23Z"
+pushed_at: "2026-12-30T05:52:26Z"
 ---
 ## What it is
 MCP server `TikTok Ads`, catalogued on PulseMCP. Integrates with TikTok's Business API to provide campaign management, performance analytics, creative asset handling, audience targeting, and automated report generation for advertising workflow automation across multiple advertiser accounts.

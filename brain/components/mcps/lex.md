@@ -8,13 +8,13 @@ source_url: https://github.com/i-dot-ai/lex
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 86
+stars: 87
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 36
-pushed_at: "2026-12-24T07:09:19Z"
+pushed_at: "2026-12-29T10:28:14Z"
 ---
 ## What it is
 Provides programmatic access to UK legal documents with hybrid semantic search and Model Context Protocol integration for AI assistants.

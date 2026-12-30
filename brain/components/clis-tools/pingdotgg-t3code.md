@@ -8,14 +8,14 @@ source_url: https://github.com/pingdotgg/t3code
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 111365
+stars: 117937
 eval_score: null
 mentions: 8
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 18402
-pushed_at: "2026-12-25T07:32:28Z"
+forks: 19204
+pushed_at: "2026-12-30T14:52:28Z"
 ---
 ## What it is
 The best way to control Claude Code, Codex and more from any computer or phone

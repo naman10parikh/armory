@@ -8,13 +8,13 @@ source_url: https://github.com/grafana/mcp-grafana
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3821
+stars: 3830
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 548
-pushed_at: "2026-12-25T06:26:09Z"
+forks: 557
+pushed_at: "2026-12-30T06:54:50Z"
 ---
 ## What it is
 MCP server `Grafana`, catalogued on PulseMCP. Integrates with Grafana to enable searching dashboards, fetching datasource information, querying Prometheus metrics, and managing incidents through both stdio and SSE transport modes.

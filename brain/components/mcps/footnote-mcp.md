@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-07T05:21:30Z"
+pushed_at: "2026-12-30T14:34:31Z"
 ---
 ## What it is
 An MCP server for source-grounded web research that verifies claims against their sources, with 42 tools for search, extraction, and verification.

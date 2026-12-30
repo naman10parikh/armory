@@ -8,14 +8,14 @@ source_url: https://github.com/tailscale/tailscale
 license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 41662
+stars: 42057
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3748
-pushed_at: "2026-12-25T16:58:42Z"
+forks: 3801
+pushed_at: "2026-12-28T15:01:59Z"
 ---
 ## What it is
 The easiest, most secure way to use WireGuard and 2FA.

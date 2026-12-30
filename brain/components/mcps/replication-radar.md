@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-24T21:06:08Z"
+pushed_at: "2026-12-26T09:08:52Z"
 ---
 ## What it is
 An MCP server that makes the OpenAIRE Graph more useful for replication by identifying high-impact work worth replicating, finding independent reusable tooling, and checking replication status with verdicts.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-24T10:59:12Z"
+pushed_at: "2026-12-29T00:49:16Z"
 ---
 ## What it is
 MCP server `Lore`, catalogued on PulseMCP. Semantic search across Claude Code conversations using hybrid vector and keyword search, fully local with no API keys required.

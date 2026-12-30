@@ -8,13 +8,13 @@ source_url: https://github.com/facebookresearch/eb_jepa
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 841
+stars: 846
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 121
+forks: 119
 pushed_at: "2026-07-17T22:33:32Z"
 ---
 ## What it is

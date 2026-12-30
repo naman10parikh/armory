@@ -15,7 +15,7 @@ related: []
 tags: [a2a, agent-to-agent, multiagent-systems]
 mentions: null
 forks: 1
-pushed_at: "2026-12-24T22:38:27Z"
+pushed_at: "2026-12-29T23:19:11Z"
 ---
 ## What it is
 Multi-agent system for guitar-related applications

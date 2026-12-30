@@ -8,14 +8,14 @@ source_url: https://github.com/yt-dlp/yt-dlp
 license: Unlicense
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 218343
+stars: 219568
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 19368
-pushed_at: "2026-12-22T19:44:16Z"
+forks: 19479
+pushed_at: "2026-12-26T23:39:35Z"
 ---
 ## What it is
 A feature-rich command-line audio/video downloader

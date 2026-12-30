@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 31
-pushed_at: "2026-12-19T09:03:49Z"
+pushed_at: "2026-12-26T22:29:37Z"
 ---
 ## What it is
 MCP server `TurboVault (Obsidian)`, catalogued on PulseMCP. Transforms Obsidian vaults into intelligent knowledge systems with advanced editing capabilities, full-text search, link graph analysis, and atomic batch operations for research workflows and automated vault maintenance.

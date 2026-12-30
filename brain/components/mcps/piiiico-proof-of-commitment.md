@@ -12,8 +12,8 @@ stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-11-29T06:25:21Z"
+forks: 1
+pushed_at: "2026-12-29T06:31:51Z"
 ---
 ## What it is
 MCP server `Proof of Commitment`, catalogued on PulseMCP. Supply chain risk scoring for npm, PyPI, Cargo, and Go. 9 tools. Behavioral signals.

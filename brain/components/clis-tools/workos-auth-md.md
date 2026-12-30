@@ -8,7 +8,7 @@ source_url: https://github.com/workos/auth.md
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 676
+stars: 680
 eval_score: 1
 mentions: 3
 verified_at: 2026-09-26

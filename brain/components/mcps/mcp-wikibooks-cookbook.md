@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T15:47:23Z"
+pushed_at: "2026-12-28T00:33:58Z"
 ---
 ## What it is
 Search and read recipes from the English Wikibooks Cookbook, with tools to rescale ingredient lists to a target number of servings.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-25T07:32:48Z"
+pushed_at: "2026-12-29T05:10:46Z"
 ---
 ## What it is
 Enables AI agents to analyze LookML repositories for dead code, PDT costs, schema drift, and migration impact, using offline-first analysis of Looker and BigQuery metadata.

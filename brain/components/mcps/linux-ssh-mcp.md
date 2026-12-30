@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T03:35:15Z"
+pushed_at: "2026-12-28T15:27:34Z"
 ---
 ## What it is
 A powerful Python-based Model Context Protocol (MCP) server that enables AI assistants to manage remote Linux machines over SSH directly from your chat interface.

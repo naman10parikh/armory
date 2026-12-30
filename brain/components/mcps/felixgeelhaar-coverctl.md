@@ -12,8 +12,8 @@ stars: 2
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-12-24T11:59:19Z"
+forks: 1
+pushed_at: "2026-12-29T08:17:11Z"
 ---
 ## What it is
 MCP server `Coverctl`, catalogued on PulseMCP. Provides domain-aware test coverage enforcement for Go projects.

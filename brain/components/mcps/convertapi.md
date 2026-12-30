@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-11-11T09:05:02Z"
+forks: 1
+pushed_at: "2026-12-29T11:28:23Z"
 ---
 ## What it is
 MCP server `ConvertAPI`, catalogued on PulseMCP. Integrates with ConvertAPI's cloud service to transform files between formats like PDF, DOCX, and images with automatic parameter validation against live OpenAPI specifications.

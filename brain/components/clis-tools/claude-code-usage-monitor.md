@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
-stars: 8839
-forks: 467
-pushed_at: "2026-12-16T13:38:58Z"
+stars: 8838
+forks: 474
+pushed_at: "2026-12-30T05:08:59Z"
 ---
 ## What it is
 A real-time terminal-based tool for monitoring Claude Code token usage. It shows live token consumption, burn rate, and predictions for token depletion. Features include visual progress bars, session-aware analytics, and support for multiple subscription plans.

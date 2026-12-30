@@ -8,13 +8,13 @@ source_url: https://github.com/nimbus-agent/Nimbus
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 18
-pushed_at: "2026-12-25T07:32:36Z"
+forks: 21
+pushed_at: "2026-12-30T14:46:41Z"
 ---
 ## What it is
 glama.json already carries one, so this may prefill

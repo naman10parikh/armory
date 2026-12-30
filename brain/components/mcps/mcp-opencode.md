@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T00:39:42Z"
+pushed_at: "2026-12-29T23:26:28Z"
 ---
 ## What it is
 MCP server for opencode that queries GitHub Copilot models via a persistent opencode server, requiring no API keys.

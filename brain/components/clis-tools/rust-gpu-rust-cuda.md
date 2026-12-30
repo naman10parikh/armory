@@ -8,7 +8,7 @@ source_url: https://github.com/Rust-GPU/rust-cuda
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5447
+stars: 5449
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

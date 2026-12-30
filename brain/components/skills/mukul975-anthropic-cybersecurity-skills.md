@@ -8,14 +8,14 @@ source_url: https://github.com/mukul975/Anthropic-Cybersecurity-Skills
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 38165
+stars: 38377
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 4719
-pushed_at: "2026-12-10T04:50:04Z"
+forks: 4755
+pushed_at: "2026-12-28T04:24:47Z"
 ---
 ## What it is
 817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0

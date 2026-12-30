@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-10-30T08:27:04Z"
+pushed_at: "2026-12-29T17:45:22Z"
 ---
 ## What it is
 MCP server `Vikunja`, catalogued on PulseMCP. Integrates with Vikunja self-hosted task management to enable project and task operations including kanban boards, labels, comments, assignees, and bulk operations with safety controls for destructive actions.

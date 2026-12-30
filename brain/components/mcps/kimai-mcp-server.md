@@ -8,13 +8,13 @@ source_url: https://github.com/glazperle/kimai_mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 50
+stars: 51
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-18T07:04:29Z"
+pushed_at: "2026-12-27T22:07:11Z"
 ---
 ## What it is
 Enables AI assistants to interact with Kimai time-tracking API for managing timesheets, projects, activities, customers, users, and more.

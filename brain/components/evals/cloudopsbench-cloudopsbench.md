@@ -8,13 +8,13 @@ source_url: https://github.com/CloudOpsBench/CloudOpsBench
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 99
+stars: 101
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 9
+forks: 10
 pushed_at: "2026-12-22T17:47:38Z"
 ---
 ## What it is

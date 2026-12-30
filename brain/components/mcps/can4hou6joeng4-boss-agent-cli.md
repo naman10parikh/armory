@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, workplace-productivity]
-stars: 2407
-forks: 215
-pushed_at: "2026-12-25T06:45:18Z"
+stars: 2436
+forks: 219
+pushed_at: "2026-12-30T12:31:31Z"
 ---
 ## What it is
 BOSS Zhipin recruitment workflow for AI agents. 49 MCP tools for job search, welfare filtering, recruiter messaging, pipeline tracking, and resume optimization.

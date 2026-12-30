@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 59
-pushed_at: "2026-12-25T06:05:09Z"
+forks: 58
+pushed_at: "2026-12-26T08:00:32Z"
 ---
 ## What it is
 MCP server providing persistent memory and context for AI tools, including semantic memory, knowledge graph, and session history to avoid starting from scratch in every conversation.

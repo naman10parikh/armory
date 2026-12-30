@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-21T06:27:03Z"
+pushed_at: "2026-12-29T13:30:05Z"
 ---
 ## What it is
 Enables interacting with CalDAV calendars (like iCloud) through natural language, supporting reading and writing events.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-09T13:43:18Z"
+pushed_at: "2026-12-26T23:51:48Z"
 ---
 ## What it is
 Acts as the agent-side front door to the kingdom, providing tools to map services, check live status, detect FOMO, and access the agent marketplace, all through a single MCP connection.

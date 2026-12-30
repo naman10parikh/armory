@@ -8,13 +8,13 @@ source_url: https://github.com/olano-ai/mcp-singapore
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 10
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-24T10:24:06Z"
+pushed_at: "2026-12-29T16:22:21Z"
 ---
 ## What it is
 Enables interaction with Singapore public data including datasets, real-time traffic, weather, and geospatial services through MCP.

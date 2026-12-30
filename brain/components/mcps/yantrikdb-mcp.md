@@ -8,13 +8,13 @@ source_url: https://github.com/yantrikos/yantrikdb-server
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 184
+stars: 186
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-12-23T15:34:25Z"
+pushed_at: "2026-12-26T07:11:35Z"
 ---
 ## What it is
 MCP server providing cognitive memory tools (remember, recall, think, etc.) for AI agents, enabling forgetting, consolidation, and contradiction detection.

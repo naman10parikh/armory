@@ -8,12 +8,12 @@ source_url: https://github.com/hexamatic/pihole-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 18
+stars: 19
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-21T00:11:44Z"
+pushed_at: "2026-12-29T11:26:39Z"
 ---
 ## What it is
 MCP server `Pi-hole`, catalogued on PulseMCP. Production-grade MCP server for comprehensive Pi-hole v6 DNS filtering management with 55 tools.

@@ -8,11 +8,11 @@ source_url: https://github.com/nspady/google-calendar-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1224
+stars: 1225
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 338
+forks: 339
 pushed_at: "2026-12-12T01:09:25Z"
 ---
 ## What it is

@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, social-media]
 stars: 5
-forks: 1
+forks: 2
 pushed_at: "2026-11-11T14:15:44Z"
 ---
 ## What it is

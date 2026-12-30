@@ -8,13 +8,13 @@ source_url: https://github.com/ghost-in-the-droid/android-agent
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 447
+stars: 450
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 55
-pushed_at: "2026-11-15T00:22:49Z"
+pushed_at: "2026-12-30T03:06:59Z"
 mentions: 1
 ---
 ## What it is

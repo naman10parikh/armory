@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 254
-pushed_at: "2026-12-24T06:37:31Z"
+forks: 257
+pushed_at: "2026-12-28T06:54:13Z"
 ---
 ## What it is
 Open-source LLM gateway in Rust. One endpoint for OpenAI, Anthropic, Gemini and every other vendor. Any SDK, any model, any tool.

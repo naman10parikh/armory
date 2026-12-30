@@ -8,14 +8,14 @@ source_url: https://github.com/PostHog/ai-plugin
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 110
+stars: 109
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 22
-pushed_at: "2026-12-23T21:13:32Z"
+forks: 23
+pushed_at: "2026-12-30T09:07:11Z"
 ---
 ## What it is
 Official PostHog plugin for Claude Code, Cursor, Gemini, Codex and other AI coding tools

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 87
-pushed_at: "2026-12-24T00:18:43Z"
+pushed_at: "2026-12-29T03:43:42Z"
 ---
 ## What it is
 An MCP server for tldx that allows AI agents to brainstorm brand names and instantly verify domain availability using lightning-fast, concurrent RDAP lookups.

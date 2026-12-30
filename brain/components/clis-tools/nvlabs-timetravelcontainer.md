@@ -8,14 +8,14 @@ source_url: https://github.com/NVlabs/TimeTravelContainer
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31
+stars: 34
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5
-pushed_at: "2026-12-17T03:26:41Z"
+forks: 7
+pushed_at: "2026-12-29T03:30:23Z"
 ---
 ## What it is
 Rootless Linux sandbox with live forking support

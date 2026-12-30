@@ -8,13 +8,13 @@ source_url: https://github.com/EveryInc/proof-sdk
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1134
+stars: 1136
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 197
+forks: 195
 pushed_at: "2026-08-27T21:34:51Z"
 ---
 ## What it is

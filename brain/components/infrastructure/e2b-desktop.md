@@ -8,13 +8,13 @@ source_url: https://github.com/e2b-dev/desktop
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 1591
+stars: 1594
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, e2b]
 forks: 195
-pushed_at: "2026-12-24T11:33:34Z"
+pushed_at: "2026-12-28T08:47:18Z"
 mentions: 1
 ---
 ## What it is

@@ -8,12 +8,12 @@ source_url: https://github.com/kubeflow/mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 71
+stars: 73
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 141
+forks: 157
 pushed_at: "2026-12-21T14:47:02Z"
 ---
 ## What it is

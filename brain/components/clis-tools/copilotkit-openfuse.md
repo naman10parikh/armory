@@ -8,14 +8,14 @@ source_url: https://github.com/CopilotKit/openfuse
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6730
+stars: 6733
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 990
-pushed_at: "2026-12-23T17:11:25Z"
+forks: 987
+pushed_at: "2026-12-29T19:49:28Z"
 ---
 ## What it is
 A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.

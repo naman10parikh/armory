@@ -8,12 +8,12 @@ source_url: https://github.com/mapleleavessssssss-wq/vivado-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 187
+stars: 189
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 42
-pushed_at: "2026-12-25T06:07:47Z"
+pushed_at: "2026-12-26T13:55:16Z"
 ---
 ## What it is
 MCP server `Vivado EDA`, catalogued on PulseMCP. Controls Xilinx Vivado for FPGA development with synthesis, implementation, bitstream generation, and automated diagnostic tools.

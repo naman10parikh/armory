@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-12-17T05:35:42Z"
+pushed_at: "2026-12-27T05:01:52Z"
 ---
 ## What it is
 Provides a standardized interface for accessing WaveSpeed's image and video generation capabilities through the MCP protocol.

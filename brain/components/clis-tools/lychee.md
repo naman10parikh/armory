@@ -13,6 +13,8 @@ eval_score: null
 verified_at: 2026-12-28
 related: [gitleaks, linkinator-mcp]
 tags: [links, markdown, html, docs, ci, pre-commit]
+forks: 266
+pushed_at: "2026-12-29T16:45:48Z"
 ---
 ## What it is
 A link checker written in Rust. It reads Markdown, HTML, CSS, XML and plain text, finds the links in them, and reports the ones that fail. It checks mail addresses only with `--include-mail`.

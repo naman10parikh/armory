@@ -8,14 +8,14 @@ source_url: https://github.com/ruvnet/RuView
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 110449
+stars: 110871
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 14212
-pushed_at: "2026-12-25T18:10:29Z"
+forks: 14264
+pushed_at: "2026-12-30T12:13:06Z"
 ---
 ## What it is
 π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.

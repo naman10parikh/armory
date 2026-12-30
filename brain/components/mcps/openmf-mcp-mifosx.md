@@ -12,8 +12,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
 stars: 34
-forks: 78
-pushed_at: "2026-12-14T18:33:21Z"
+forks: 84
+pushed_at: "2026-12-30T13:08:36Z"
 ---
 ## What it is
 A core banking integration for managing clients, loans, savings, shares, financial transactions and generating financial reports.

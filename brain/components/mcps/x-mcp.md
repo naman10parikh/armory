@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T07:04:46Z"
+pushed_at: "2026-12-28T20:46:31Z"
 ---
 ## What it is
 Read-only MCP server for Kan's FxTwitter API proxy, enabling public X/Twitter search and retrieval.

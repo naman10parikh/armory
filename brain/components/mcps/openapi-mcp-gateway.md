@@ -8,13 +8,13 @@ source_url: https://github.com/mroops0111/openapi-mcp-gateway
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 21
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-23T17:12:13Z"
+pushed_at: "2026-12-27T05:43:55Z"
 ---
 ## What it is
 Mount any OpenAPI spec as an MCP server, supporting multiple APIs with authentication and resource auto-promotion.

@@ -8,12 +8,12 @@ source_url: https://github.com/posit-dev/mcp-repl
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 91
+stars: 92
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-23T08:40:30Z"
+pushed_at: "2026-12-30T14:42:42Z"
 ---
 ## What it is
 MCP server `Interactive Console`, catalogued on PulseMCP. Exposes a long-lived interactive REPL for R or Python with stateful execution, plot visualization, and OS-level sandboxing.

@@ -8,12 +8,12 @@ source_url: https://github.com/microsoft/DebugMCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 599
+stars: 601
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 66
+forks: 65
 pushed_at: "2026-12-23T04:10:33Z"
 ---
 ## What it is

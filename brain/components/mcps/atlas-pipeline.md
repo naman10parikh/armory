@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-10T18:30:18Z"
+pushed_at: "2026-12-30T14:27:23Z"
 ---
 ## What it is
 MCP server `Atlas Pipeline`, catalogued on PulseMCP. AI development pipeline providing code analysis, refactoring, security scanning, and optimization tools.

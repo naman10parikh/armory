@@ -12,8 +12,8 @@ stars: 5
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-12-24T13:52:17Z"
+forks: 1
+pushed_at: "2026-12-30T05:27:09Z"
 ---
 ## What it is
 MCP server `BulkPublish`, catalogued on PulseMCP. Publish, schedule, and manage social media posts across 11 platforms via BulkPublish's API.

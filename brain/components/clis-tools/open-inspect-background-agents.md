@@ -8,14 +8,14 @@ source_url: https://github.com/open-inspect/background-agents
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3599
+stars: 3610
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 526
-pushed_at: "2026-12-24T18:12:39Z"
+forks: 530
+pushed_at: "2026-12-30T14:09:34Z"
 ---
 ## What it is
 An open-source background agents coding system

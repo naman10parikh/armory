@@ -8,14 +8,14 @@ source_url: https://github.com/NVlabs/MineBrew
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 21
+stars: 22
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 1
-pushed_at: "2026-12-20T21:32:00Z"
+pushed_at: "2026-12-30T06:34:37Z"
 ---
 ## What it is
 Your personal RL infra to train custom agents.

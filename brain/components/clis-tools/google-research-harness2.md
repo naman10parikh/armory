@@ -8,13 +8,13 @@ source_url: https://github.com/google-research/harness2
 license: Apache-2.0
 cli_compat: [codex, opencode]
 maturity: experimental
-stars: 33264
+stars: 34072
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3270
+forks: 3333
 pushed_at: "2026-11-02T02:17:27Z"
 ---
 ## What it is

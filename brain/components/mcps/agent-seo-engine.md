@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-02T17:48:35Z"
+pushed_at: "2026-12-30T12:28:55Z"
 ---
 ## What it is
 Agent-first local SEO quality, intent and opportunity engine with CLI and optional MCP server.

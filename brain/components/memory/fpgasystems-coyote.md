@@ -8,14 +8,14 @@ source_url: https://github.com/fpgasystems/Coyote
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 487
+stars: 488
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 143
-pushed_at: "2026-12-25T18:51:18Z"
+forks: 144
+pushed_at: "2026-12-29T18:50:06Z"
 ---
 ## What it is
 Framework providing operating system abstractions and a range of shared networking and memory services for common modern heterogeneous platforms.

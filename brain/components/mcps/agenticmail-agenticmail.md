@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, communication]
-stars: 275
+stars: 278
 forks: 41
-pushed_at: "2026-12-23T05:54:28Z"
+pushed_at: "2026-12-30T12:12:57Z"
 ---
 ## What it is
 Real email and SMS for AI agents. Run a local mail server with disposable inboxes, send/receive real email, fetch verification codes, and drive a real inbox — all from your machine, no third-party email API. Install with `npx @agenticmail/mcp`.

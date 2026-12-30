@@ -8,14 +8,14 @@ source_url: https://github.com/stanford-iris-lab/meta-harness
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1920
+stars: 1936
 eval_score: null
 mentions: 15
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 189
-pushed_at: "2026-12-20T21:16:16Z"
+pushed_at: "2026-12-26T06:53:04Z"
 ---
 ## What it is
 Official code for Meta-Harness (2603.28052)

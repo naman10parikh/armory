@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 25
-pushed_at: "2026-12-24T11:47:18Z"
+pushed_at: "2026-12-30T14:28:38Z"
 ---
 ## What it is
 This repository contains the stand-alone web interface of Chat AI. The implementation of the remaining components of the complete architecture can be found in two other repos: - Server components, incl.

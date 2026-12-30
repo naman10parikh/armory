@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-22T19:31:27Z"
+pushed_at: "2026-12-30T09:18:42Z"
 ---
 ## What it is
 MCP server `Biel`, catalogued on PulseMCP. Provides access to documentation and knowledge bases through a remote proxy architecture, enabling conversational queries of product documentation, API specifications, and troubleshooting guides without direct API integration.

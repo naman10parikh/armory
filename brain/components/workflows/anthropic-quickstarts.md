@@ -8,12 +8,12 @@ source_url: https://github.com/anthropics/claude-quickstarts
 license: MIT
 cli_compat: [claude]
 maturity: experimental
-stars: 22837
+stars: 22897
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [awesome-claude-code, official-documentation]
-forks: 3674
+forks: 3681
 pushed_at: "2026-12-21T16:52:11Z"
 mentions: 2
 ---

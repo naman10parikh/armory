@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T05:56:26Z"
+pushed_at: "2026-12-28T07:52:05Z"
 ---
 ## What it is
 MCP server to search and retrieve job postings from companies' Lever job boards, including reading full job details and filter vocabularies, with no API key required.

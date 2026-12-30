@@ -12,8 +12,8 @@ stars: 74
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 27
-pushed_at: "2026-12-22T00:48:42Z"
+forks: 26
+pushed_at: "2026-12-30T14:55:45Z"
 ---
 ## What it is
 MCP server `Schwab`, catalogued on PulseMCP. Bridges Claude with Schwab API for accessing financial account information, stock quotes, and transaction history through OAuth authentication and nine specialized tools for retrieving financial data.

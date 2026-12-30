@@ -8,11 +8,11 @@ source_url: https://github.com/beehiveinnovations/pal-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11936
+stars: 11940
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1040
+forks: 1042
 pushed_at: "2026-11-23T06:46:29Z"
 ---
 ## What it is

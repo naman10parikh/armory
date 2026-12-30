@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-22T16:29:55Z"
+pushed_at: "2026-12-30T06:21:18Z"
 ---
 ## What it is
 MCP server `LacyLights`, catalogued on PulseMCP. Integrates with LacyLights theatrical lighting systems to automate DMX fixture management, generate lighting designs from script analysis, and create cue sequences with intelligent color mixing and timing optimization.

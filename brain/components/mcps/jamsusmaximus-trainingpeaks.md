@@ -8,11 +8,11 @@ source_url: https://github.com/jamsusmaximus/trainingpeaks-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 221
+stars: 223
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 118
+forks: 119
 pushed_at: "2026-10-23T16:05:45Z"
 ---
 ## What it is

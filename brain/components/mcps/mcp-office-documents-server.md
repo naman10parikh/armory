@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 32
-pushed_at: "2026-12-17T16:31:02Z"
+forks: 33
+pushed_at: "2026-12-30T10:59:55Z"
 ---
 ## What it is
 Let your AI assistant create professional Office documents — PowerPoint, Word, Excel, emails & XML — with a single prompt.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-12-20T07:38:35Z"
+pushed_at: "2026-12-30T07:02:25Z"
 ---
 ## What it is
 MCP server `McpMux`, catalogued on PulseMCP. Local gateway that connects all AI clients to configured servers through one endpoint.

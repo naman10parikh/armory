@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-11-21T18:37:10Z"
+pushed_at: "2026-12-26T01:14:24Z"
 ---
 ## What it is
 Control macOS system settings, apps, windows, audio, displays, screenshots, and Focus mode via MCP.

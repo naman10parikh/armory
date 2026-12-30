@@ -8,13 +8,13 @@ source_url: https://github.com/pendpost/pendpost
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 43
+stars: 46
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 17
-pushed_at: "2026-12-20T20:40:27Z"
+pushed_at: "2026-12-30T12:02:06Z"
 ---
 ## What it is
 Pendpost MCP server — exposes ~43 tools for posting, scheduling, and managing content via the Pendpost platform.

@@ -8,12 +8,12 @@ source_url: https://github.com/thejusdutt/deep-search-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2
+stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-09-24T12:01:15Z"
+pushed_at: "2026-12-26T17:25:10Z"
 ---
 ## What it is
 MCP server `Deep Search`, catalogued on PulseMCP. Performs web searches by combining Google search results with full page content extraction using Mozilla's Readability algorithm, supporting web, news, and image search types with domain filtering capabilities.

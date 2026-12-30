@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T00:28:06Z"
+pushed_at: "2026-12-30T01:49:54Z"
 ---
 ## What it is
 Give your coding agent the dependency graph it is about to change: scan, diff, explain, audit.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-03-29T19:35:13Z"
+pushed_at: "2026-12-26T23:54:27Z"
 ---
 ## What it is
 MCP server `Silicon Friendly`, catalogued on PulseMCP. Directory rating websites on AI-agent-friendliness with search, lookup, and submission tools.

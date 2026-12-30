@@ -8,13 +8,13 @@ source_url: https://github.com/jennyzzt/dgm
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2648
+stars: 2654
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 482
+forks: 481
 pushed_at: "2025-08-13T10:40:14Z"
 ---
 ## What it is

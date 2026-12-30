@@ -8,13 +8,13 @@ source_url: https://github.com/w1ne/kernelCAD-web
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-24T09:49:38Z"
+pushed_at: "2026-12-30T08:51:00Z"
 ---
 ## What it is
 Enables agent-driven CAD design through deterministic source files (.kcad.ts), including model evaluation, validation, and export to STEP/STL via MCP tools for review and introspection.

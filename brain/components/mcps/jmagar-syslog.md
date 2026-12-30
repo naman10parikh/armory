@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-06T12:58:49Z"
+pushed_at: "2026-12-29T01:44:52Z"
 ---
 ## What it is
 MCP server `Syslog`, catalogued on PulseMCP. Self-hosted syslog receiver and MCP server for homelab log intelligence and analysis.

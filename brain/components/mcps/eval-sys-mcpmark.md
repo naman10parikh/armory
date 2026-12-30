@@ -8,13 +8,13 @@ source_url: https://github.com/eval-sys/mcpmark
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 480
+stars: 481
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 55
+forks: 56
 pushed_at: "2026-06-12T10:57:12Z"
 ---
 ## What it is

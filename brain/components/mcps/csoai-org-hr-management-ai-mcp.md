@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T02:34:32Z"
+pushed_at: "2026-12-27T06:06:12Z"
 ---
 ## What it is
 MCP server `HR Management AI`, catalogued on PulseMCP. Python MCP server providing HR management automation and workforce tools.

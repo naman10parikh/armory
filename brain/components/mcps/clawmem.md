@@ -8,13 +8,13 @@ source_url: https://github.com/yoloshii/ClawMem
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 215
+stars: 216
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 41
-pushed_at: "2026-12-24T21:25:08Z"
+pushed_at: "2026-12-30T14:33:01Z"
 ---
 ## What it is
 On-device memory layer with retrieval-augmented search, hooks, and MCP server for AI agents to persist and recall context across sessions without cloud dependencies.

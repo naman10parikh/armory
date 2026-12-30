@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-11T22:33:37Z"
+pushed_at: "2026-12-26T11:23:09Z"
 ---
 ## What it is
 Provides lead generation and enrichment tools for AI agents, including Romanian business registry lookups, company/director searches, website contact extraction, and domain WHOIS/DNS security audits.

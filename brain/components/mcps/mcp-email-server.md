@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-08-02T13:56:02Z"
+pushed_at: "2026-12-30T04:25:28Z"
 ---
 ## What it is
 Enables LLMs to read, send, and manage emails via POP3 and SMTP with TLS support.

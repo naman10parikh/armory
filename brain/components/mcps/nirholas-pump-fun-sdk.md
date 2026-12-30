@@ -8,12 +8,12 @@ source_url: https://github.com/nirholas/pump-fun-sdk
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 154
+stars: 156
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 43
-pushed_at: "2026-12-21T13:50:19Z"
+pushed_at: "2026-12-30T11:39:10Z"
 ---
 ## What it is
 MCP server `Pump.fun SDK`, catalogued on PulseMCP. Solana token operations on Pump.fun including creation, buying, selling, and migration.

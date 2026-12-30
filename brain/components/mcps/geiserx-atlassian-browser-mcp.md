@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 4
 forks: 3
-pushed_at: "2026-12-23T18:49:02Z"
+pushed_at: "2026-12-29T12:34:34Z"
 ---
 ## What it is
 Browser-backed MCP wrapper for mcp-atlassian with Playwright SSO auth. Enables AI tools to access Atlassian Server/Data Center instances behind corporate SSO (Okta, SAML, ADFS) where API tokens are not available.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-24T22:10:07Z"
+pushed_at: "2026-12-30T10:09:56Z"
 ---
 ## What it is
 MCP server `Obsidian Omnisearch`, catalogued on PulseMCP. Integrates Obsidian vaults to enable searching and retrieving notes, leveraging personal knowledge for various applications.

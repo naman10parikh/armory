@@ -12,8 +12,8 @@ stars: 455
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 131
-pushed_at: "2026-12-23T16:22:08Z"
+forks: 133
+pushed_at: "2026-12-30T11:40:45Z"
 ---
 ## What it is
 MCP server `Airtable`, catalogued on PulseMCP. Provides read and write access to Airtable databases.

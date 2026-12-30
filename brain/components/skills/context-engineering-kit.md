@@ -14,8 +14,8 @@ verified_at: 2026-05-26
 related: []
 tags: [skill]
 stars: 1915
-forks: 169
-pushed_at: "2026-12-24T21:10:09Z"
+forks: 167
+pushed_at: "2026-12-28T17:57:52Z"
 ---
 ## What it is
 A community agent skill by Vlad Goncharov, catalogued in awesome-claude-code. Hand-crafted collection of advanced context engineering techniques and patterns with minimal token footprint focused on improving agent result quality.

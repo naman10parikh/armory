@@ -8,13 +8,13 @@ source_url: https://github.com/pantalytics/odoo-mcp-pro
 license: Elastic License 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 100
+stars: 101
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 50
-pushed_at: "2026-12-25T00:50:02Z"
+pushed_at: "2026-12-27T09:34:59Z"
 ---
 ## What it is
 AI connector for Odoo ERP enabling natural language interaction to search, create, update, and manage business records.

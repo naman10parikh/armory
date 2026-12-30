@@ -8,12 +8,12 @@ source_url: https://github.com/8ensmith/mcp-open-library
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 105
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 29
-pushed_at: "2026-12-23T18:50:42Z"
+pushed_at: "2026-12-28T13:37:10Z"
 ---
 ## What it is
 MCP server `Open Library`, catalogued on PulseMCP. Search and retrieve book and author information from the Internet Archive's Open Library

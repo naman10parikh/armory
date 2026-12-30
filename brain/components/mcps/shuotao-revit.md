@@ -8,11 +8,11 @@ source_url: https://github.com/shuotao/revit_mcp_study
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 123
+stars: 128
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 153
+forks: 154
 pushed_at: "2026-12-22T08:55:55Z"
 ---
 ## What it is

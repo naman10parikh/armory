@@ -12,8 +12,8 @@ stars: 46
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
-pushed_at: "2026-12-25T07:05:46Z"
+forks: 8
+pushed_at: "2026-12-30T08:28:37Z"
 ---
 ## What it is
 MCP server `e-Arveldaja`, catalogued on PulseMCP. Interfaces with Estonian RIK e-Financials accounting API.

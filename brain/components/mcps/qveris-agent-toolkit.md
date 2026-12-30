@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 27
-pushed_at: "2026-12-25T02:34:42Z"
+pushed_at: "2026-12-29T05:05:55Z"
 ---
 ## What it is
 Capability routing network for AI agents to discover, inspect, and call 10,000+ real-world financial capabilities through one unified MCP protocol.

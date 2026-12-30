@@ -8,13 +8,13 @@ source_url: https://github.com/EvoMap/evolver
 license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8727
+stars: 8733
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 849
+forks: 851
 pushed_at: "2026-12-25T15:42:57Z"
 ---
 ## What it is

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-24T22:46:14Z"
+forks: 1
+pushed_at: "2026-12-29T08:13:36Z"
 ---
 ## What it is
 Enables semantic and literal code search across a codebase, returning results grouped by architectural layer and module, through an MCP interface.

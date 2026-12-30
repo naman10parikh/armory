@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T22:57:28Z"
+pushed_at: "2026-12-25T22:19:11Z"
 ---
 ## What it is
 Usage tracking and credit/quota access-gating for enlace MCP connectors, providing policy-based metering with ledger recording and fail-closed FastMCP middleware to enforce per-principal credit and call caps.

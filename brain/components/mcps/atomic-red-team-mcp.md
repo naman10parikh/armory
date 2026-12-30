@@ -8,12 +8,12 @@ source_url: https://github.com/cyberbuff/atomic-red-team-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 136
+stars: 137
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
+forks: 21
 pushed_at: "2026-11-14T03:45:21Z"
 ---
 ## What it is

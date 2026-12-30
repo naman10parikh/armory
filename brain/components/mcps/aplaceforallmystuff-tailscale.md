@@ -8,12 +8,12 @@ source_url: https://github.com/aplaceforallmystuff/mcp-tailscale
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 8
+stars: 9
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-08-12T20:20:54Z"
+pushed_at: "2026-12-29T15:28:25Z"
 ---
 ## What it is
 MCP server `Tailscale`, catalogued on PulseMCP. Provides read-only access to Tailscale network management for monitoring device status, tracking client updates, and generating network statistics across mesh networks.

@@ -8,13 +8,13 @@ source_url: https://github.com/deepseek-ai/deepseek-recipe
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3067
+stars: 3085
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 509
+forks: 519
 pushed_at: "2026-10-19T17:51:18Z"
 ---
 ## What it is

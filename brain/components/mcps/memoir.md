@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-11-19T03:40:37Z"
+pushed_at: "2026-12-26T23:27:53Z"
 ---
 ## What it is
 An MCP memory server that gives AI tools persistent memory across sessions, tools, and machines. It supports 11 AI coding tools, with features like sync, migrate, and consolidate.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T02:34:00Z"
+pushed_at: "2026-12-27T06:04:06Z"
 ---
 ## What it is
 MCP server `Education AI`, catalogued on PulseMCP. AI tools for creating educational content, quizzes, and learning pathways.

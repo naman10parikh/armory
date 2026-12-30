@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-01T09:32:55Z"
+pushed_at: "2026-12-27T07:52:35Z"
 ---
 ## What it is
 MCP server `Ladybug Tools`, catalogued on PulseMCP. Enables AI agents to access Ladybug Tools building simulation, energy analysis, and Radiance calculations without CAD software.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T18:54:06Z"
+pushed_at: "2026-12-27T15:24:51Z"
 ---
 ## What it is
 Enables AI assistants to generate PDFs, manage documents, and handle e-signatures via the PDFGate API.

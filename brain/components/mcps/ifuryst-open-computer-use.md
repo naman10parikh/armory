@@ -8,11 +8,11 @@ source_url: https://github.com/ifuryst/open-codex-computer-use
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3349
+stars: 3381
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 311
+forks: 313
 pushed_at: "2026-12-13T06:58:58Z"
 ---
 ## What it is

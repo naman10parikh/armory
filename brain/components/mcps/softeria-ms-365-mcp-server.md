@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, communication]
-stars: 1235
-forks: 444
-pushed_at: "2026-12-24T14:21:19Z"
+stars: 1245
+forks: 447
+pushed_at: "2026-12-30T00:00:24Z"
 ---
 ## What it is
 MCP server that connects to Microsoft Office and the whole Microsoft 365 suite using Graph API (including Outlook, mail, files, Excel, calendar)

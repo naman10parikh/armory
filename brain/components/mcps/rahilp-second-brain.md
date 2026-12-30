@@ -8,12 +8,12 @@ source_url: https://github.com/rahilp/second-brain-cloudflare
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 975
+stars: 1136
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 146
-pushed_at: "2026-12-25T04:34:02Z"
+forks: 160
+pushed_at: "2026-12-30T12:39:44Z"
 ---
 ## What it is
 MCP server `Second Brain`, catalogued on PulseMCP. Self-hosted semantic memory MCP server on Cloudflare Workers with vector embeddings for intelligent recall and 4 tools for personal knowledge management.

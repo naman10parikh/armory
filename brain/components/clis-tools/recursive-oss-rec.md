@@ -8,7 +8,7 @@ source_url: https://github.com/recursive-oss/rec
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 325
+stars: 327
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25

@@ -8,13 +8,13 @@ source_url: https://github.com/ju-li/claude-whatsapp-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 41
+stars: 44
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 15
-pushed_at: "2026-12-25T04:52:06Z"
+forks: 20
+pushed_at: "2026-12-30T00:07:17Z"
 ---
 ## What it is
 Enables Claude to manage WhatsApp instances through the Evolution API, including listing instances and sending text messages.

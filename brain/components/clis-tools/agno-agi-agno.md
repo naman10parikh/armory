@@ -8,14 +8,14 @@ source_url: https://github.com/agno-agi/agno
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 43619
+stars: 43657
 eval_score: null
 mentions: 10
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 6498
-pushed_at: "2026-12-24T16:10:03Z"
+forks: 6513
+pushed_at: "2026-12-30T12:59:45Z"
 ---
 ## What it is
 Build, run, and manage agent platforms.

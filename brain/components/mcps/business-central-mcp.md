@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 21
-pushed_at: "2026-12-25T00:36:29Z"
+pushed_at: "2026-12-25T18:53:09Z"
 ---
 ## What it is
 Give AI assistants direct access to Microsoft Dynamics 365 Business Central via native WebSocket protocol.

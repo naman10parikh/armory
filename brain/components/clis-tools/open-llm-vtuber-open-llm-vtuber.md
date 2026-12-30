@@ -8,13 +8,13 @@ source_url: https://github.com/Open-LLM-VTuber/Open-LLM-VTuber
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15441
+stars: 15512
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1909
+forks: 1916
 pushed_at: "2026-05-15T07:18:04Z"
 ---
 ## What it is

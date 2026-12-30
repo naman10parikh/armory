@@ -8,13 +8,13 @@ source_url: https://github.com/NVlabs/RoboLab
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 694
+stars: 696
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 117
+forks: 120
 pushed_at: "2026-12-11T21:29:03Z"
 ---
 ## What it is

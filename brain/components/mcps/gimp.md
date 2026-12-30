@@ -8,11 +8,11 @@ source_url: https://github.com/maorcc/gimp-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 360
+stars: 366
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 65
+forks: 63
 pushed_at: "2026-12-22T17:55:31Z"
 ---
 ## What it is

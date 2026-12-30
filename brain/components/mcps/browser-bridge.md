@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-06T09:24:12Z"
+pushed_at: "2026-12-30T13:04:03Z"
 ---
 ## What it is
 Bridges opencode into Firefox, letting you read pages, run JavaScript, and audit for security flaws from the terminal.

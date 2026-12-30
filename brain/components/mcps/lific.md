@@ -8,12 +8,12 @@ source_url: https://github.com/VoidNullable/lific
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 131
+stars: 138
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 38
+forks: 39
 pushed_at: "2026-12-24T19:27:46Z"
 ---
 ## What it is

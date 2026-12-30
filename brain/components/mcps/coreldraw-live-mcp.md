@@ -8,13 +8,13 @@ source_url: https://github.com/CubicDev1/corel-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 18
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-08-01T04:33:37Z"
+pushed_at: "2026-12-30T12:50:55Z"
 ---
 ## What it is
 Enables control of an already open CorelDRAW document via MCP, with live editing, atomic undo, and safe coordinate-based operations. Supports Windows-only COM automation and integrates with desktop AI clients like Claude Desktop.

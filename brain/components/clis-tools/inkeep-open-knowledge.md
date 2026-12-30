@@ -8,14 +8,14 @@ source_url: https://github.com/inkeep/open-knowledge
 license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5057
+stars: 5071
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 347
-pushed_at: "2026-12-25T20:34:40Z"
+forks: 351
+pushed_at: "2026-12-30T14:47:51Z"
 ---
 ## What it is
 Beautiful, AI-native markdown IDE and LLM wiki

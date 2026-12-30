@@ -8,7 +8,7 @@ source_url: https://github.com/CodeAbra/iai-personal-memory-engine
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 935
+stars: 940
 eval_score: null
 mentions: null
 verified_at: 2026-09-07

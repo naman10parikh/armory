@@ -8,12 +8,12 @@ source_url: https://github.com/perplexityai/modelcontextprotocol
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2715
+stars: 2724
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 405
+forks: 407
 pushed_at: "2026-12-22T23:29:18Z"
 ---
 ## What it is

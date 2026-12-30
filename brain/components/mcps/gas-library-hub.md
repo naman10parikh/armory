@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-01-26T12:47:30Z"
+pushed_at: "2026-12-29T09:08:36Z"
 ---
 ## What it is
 MCP server `GAS Library Hub`, catalogued on PulseMCP. Search and discover Google Apps Script libraries with AI-generated summaries

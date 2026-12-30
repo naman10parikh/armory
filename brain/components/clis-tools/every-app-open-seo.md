@@ -9,14 +9,14 @@ source_url: https://github.com/every-app/open-seo
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 31395
+stars: 31780
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: [dataforseo, seo-audit]
 tags: [sentinel-feed, clis-tools, seo, keyword-research, rank-tracking, backlinks, marketing]
-forks: 4615
-pushed_at: "2026-12-24T21:58:56Z"
+forks: 4665
+pushed_at: "2026-12-30T07:00:15Z"
 ---
 
 ## What it is

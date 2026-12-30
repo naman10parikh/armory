@@ -8,13 +8,13 @@ source_url: https://github.com/cyanheads/treasury-fiscaldata-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-23T21:42:50Z"
+pushed_at: "2026-12-29T18:14:13Z"
 ---
 ## What it is
 Query US Treasury national debt, interest rates, exchange rates, and fiscal datasets via MCP with STDIO or Streamable HTTP.

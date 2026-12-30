@@ -8,13 +8,13 @@ source_url: https://github.com/Anil-matcha/AI-Youtube-Shorts-Generator
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6872
+stars: 6909
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1285
+forks: 1292
 pushed_at: "2026-12-18T07:40:57Z"
 ---
 ## What it is

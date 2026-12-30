@@ -8,12 +8,12 @@ source_url: https://github.com/neozhehan/figma-edit-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 17
+stars: 18
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-20T05:54:27Z"
+pushed_at: "2026-12-26T08:45:05Z"
 ---
 ## What it is
 MCP server `Figma Edit`, catalogued on PulseMCP. Read, create, and modify Figma designs programmatically via the Figma API.

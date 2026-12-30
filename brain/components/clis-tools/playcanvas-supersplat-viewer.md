@@ -8,14 +8,14 @@ source_url: https://github.com/playcanvas/supersplat-viewer
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 659
+stars: 660
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 171
-pushed_at: "2026-12-23T16:45:05Z"
+forks: 172
+pushed_at: "2026-12-26T19:29:58Z"
 ---
 ## What it is
 User-friendly, high-performance viewer for 3D Gaussian splats

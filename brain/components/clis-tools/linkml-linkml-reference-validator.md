@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6
-pushed_at: "2026-12-24T00:59:09Z"
+forks: 7
+pushed_at: "2026-12-28T22:14:26Z"
 ---
 ## What it is
 Validate that supporting text quotes in your data actually appear in their cited references

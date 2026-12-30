@@ -8,13 +8,13 @@ source_url: https://github.com/slavingia/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11369
+stars: 11389
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 1137
+forks: 1135
 pushed_at: "2026-04-14T00:53:57Z"
 ---
 ## What it is

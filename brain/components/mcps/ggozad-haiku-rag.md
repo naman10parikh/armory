@@ -8,12 +8,12 @@ source_url: https://github.com/ggozad/haiku.rag
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 692
+stars: 695
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 65
-pushed_at: "2026-12-21T07:38:44Z"
+pushed_at: "2026-12-30T08:20:52Z"
 ---
 ## What it is
 MCP server `Haiku RAG`, catalogued on PulseMCP. Agentic RAG system powered by LanceDB, Pydantic AI, and Docling

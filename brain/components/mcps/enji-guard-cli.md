@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T22:16:26Z"
+pushed_at: "2026-12-30T00:38:52Z"
 ---
 ## What it is
 Exposes Enji Guard access and compact report metadata to local tools via an MCP server.

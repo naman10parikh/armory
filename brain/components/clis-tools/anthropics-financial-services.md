@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/financial-services
 license: Apache-2.0
 cli_compat: [claude]
 maturity: experimental
-stars: 42227
+stars: 42375
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5948
+forks: 5972
 pushed_at: "2026-11-30T17:11:37Z"
 ---
 ## What it is

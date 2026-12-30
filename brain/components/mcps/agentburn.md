@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-12-21T18:52:33Z"
+forks: 4
+pushed_at: "2026-12-28T19:58:10Z"
 ---
 ## What it is
 Enables AI agents to self-audit their token usage and costs, providing burn reports, forensics, and optimization recommendations via MCP.

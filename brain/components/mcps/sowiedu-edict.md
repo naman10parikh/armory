@@ -12,8 +12,8 @@ stars: 16
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-12-25T07:33:34Z"
+forks: 3
+pushed_at: "2026-12-30T06:20:38Z"
 ---
 ## What it is
 MCP server `Edict`, catalogued on PulseMCP. Programming language for AI agents with JSON AST input and WASM output.

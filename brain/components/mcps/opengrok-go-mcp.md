@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 4
-pushed_at: "2026-12-24T22:57:41Z"
+forks: 5
+pushed_at: "2026-12-26T22:59:54Z"
 ---
 ## What it is
 Source-code intelligence for agents, powered by OpenGrok and Go.

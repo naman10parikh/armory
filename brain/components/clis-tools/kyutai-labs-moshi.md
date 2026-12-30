@@ -8,13 +8,13 @@ source_url: https://github.com/kyutai-labs/moshi
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11752
+stars: 11766
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1091
+forks: 1094
 pushed_at: "2026-09-09T14:37:00Z"
 ---
 ## What it is

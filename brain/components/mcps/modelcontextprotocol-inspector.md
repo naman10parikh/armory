@@ -8,14 +8,14 @@ source_url: https://github.com/modelcontextprotocol/inspector
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 11565
+stars: 11597
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 1622
-pushed_at: "2026-12-25T19:33:59Z"
+forks: 1626
+pushed_at: "2026-12-26T06:43:36Z"
 ---
 ## What it is
 Deterministic testing tools for MCP servers

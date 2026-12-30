@@ -8,14 +8,14 @@ source_url: https://github.com/opena2a-org/agent-identity-management
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 73
+stars: 74
 eval_score: null
 mentions: null
 verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
-forks: 25
-pushed_at: "2026-12-25T06:32:21Z"
+forks: 26
+pushed_at: "2026-12-30T14:54:14Z"
 ---
 ## What it is
 Use when non-human identities need the same lifecycle a workforce IAM gives people — issue, authorize, audit, revoke.

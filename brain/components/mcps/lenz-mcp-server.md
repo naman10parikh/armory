@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T13:39:19Z"
+pushed_at: "2026-12-30T11:48:20Z"
 ---
 ## What it is
 Fact-check claims against independent sources via a multi-model pipeline, providing verdicts and confidence levels from any MCP client.

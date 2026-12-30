@@ -8,14 +8,14 @@ source_url: https://github.com/wondelai/skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3894
+stars: 4752
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 384
-pushed_at: "2026-12-25T01:22:27Z"
+forks: 435
+pushed_at: "2026-12-25T19:49:36Z"
 ---
 ## What it is
 Solve business, design and code problems with the methods of well-known books. 67 agent skills, 14 of them guided projects, for Claude, ChatGPT, Codex, Gemini, Grok, Cursor, Copilot and other AI agents.

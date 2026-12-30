@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T14:28:22Z"
+pushed_at: "2026-12-26T05:44:15Z"
 ---
 ## What it is
 MCP server exposing Z3 solver API for creating variables, adding constraints, and solving SMT problems with optimization support.

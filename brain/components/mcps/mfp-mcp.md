@@ -8,12 +8,12 @@ source_url: https://github.com/Mason-Levyy/myfitnesspal-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 50
+stars: 52
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 34
+forks: 36
 pushed_at: "2026-12-25T03:20:54Z"
 ---
 ## What it is

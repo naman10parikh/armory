@@ -8,13 +8,13 @@ source_url: https://github.com/loosephoto/tokyo-transit-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-23T08:38:55Z"
+forks: 1
+pushed_at: "2026-12-30T03:04:31Z"
 ---
 ## What it is
 Integrates ODPT and JMA APIs to provide comprehensive transit information, route search, weather, and AI advice for the Tokyo metropolitan area.

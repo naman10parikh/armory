@@ -8,13 +8,13 @@ source_url: "https://github.com/microsoft/playwright-cli"
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 16198
+stars: 16289
 eval_score: 1
 verified_at: 2026-10-10
 related: []
 tags: [browser, playwright]
-forks: 1029
-pushed_at: "2026-12-21T14:50:26Z"
+forks: 1040
+pushed_at: "2026-12-29T00:14:07Z"
 mentions: 5
 ---
 ## What it is

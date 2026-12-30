@@ -8,12 +8,12 @@ source_url: https://github.com/anzy-renlab-ai/pronounce
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 57
+stars: 58
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-25T06:07:31Z"
+pushed_at: "2026-12-29T09:18:01Z"
 ---
 ## What it is
 MCP server `Pronounce`, catalogued on PulseMCP. Developer pronunciation dictionary with 544+ entries for tech jargon (kubectl, nginx, GIF, JSON) providing audio pronunciations sourced from creator interviews and official documentation.

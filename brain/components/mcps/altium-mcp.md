@@ -8,13 +8,13 @@ source_url: https://github.com/coffeenmusic/altium-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 258
+stars: 264
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 80
-pushed_at: "2026-12-21T21:57:36Z"
+forks: 81
+pushed_at: "2026-12-30T00:47:35Z"
 ---
 ## What it is
 Use Claude to control or ask questions about your Altium project.

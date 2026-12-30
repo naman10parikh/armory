@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-15T08:42:44Z"
+pushed_at: "2026-12-27T08:47:39Z"
 ---
 ## What it is
 WeaveMX (Multi-agent eXecution) is a declarative orchestration layer for Google Antigravity (agy) that lets you define, rapidly prototype, and run structured multi-agent systems in plain Markdown, with zero code.

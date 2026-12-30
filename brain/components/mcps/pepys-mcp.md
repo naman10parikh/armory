@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-22T20:16:33Z"
+forks: 1
+pushed_at: "2026-12-30T10:45:14Z"
 ---
 ## What it is
 Enables AI agents to transcribe audio and video with speaker labels, timestamps, and captions via Pepys API.

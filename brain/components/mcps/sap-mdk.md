@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-24T00:31:59Z"
+pushed_at: "2026-12-28T17:35:48Z"
 ---
 ## What it is
 MCP server `SAP MDK`, catalogued on PulseMCP. MCP server for AI-assisted development of SAP Mobile Development Kit cross-platform mobile applications.

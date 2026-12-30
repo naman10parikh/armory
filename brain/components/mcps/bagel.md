@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 34
-pushed_at: "2026-12-22T22:58:46Z"
+pushed_at: "2026-12-30T04:17:00Z"
 ---
 ## What it is
 MCP server for chatting with physical-world data from robotics, drones, automotive, and IoT sources using natural language. It generates auditable SQL queries over Apache Arrow/DuckDB to let you analyze, summarize, and build data pipelines.

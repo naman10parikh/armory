@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-16T12:12:24Z"
+pushed_at: "2026-12-29T20:06:59Z"
 ---
 ## What it is
 MCP server `VirtualSMS`, catalogued on PulseMCP. Receive SMS verifications across 145+ countries using real physical SIM infrastructure.

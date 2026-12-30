@@ -8,14 +8,14 @@ source_url: https://github.com/open-policy-agent/opa
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12638
+stars: 12665
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1805
-pushed_at: "2026-12-24T03:37:16Z"
+forks: 1809
+pushed_at: "2026-12-30T09:10:34Z"
 ---
 ## What it is
 Open Policy Agent (OPA) is an open source, general-purpose policy engine.

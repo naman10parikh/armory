@@ -8,12 +8,12 @@ source_url: https://github.com/WaHaiLong/KingdeeMCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 174
+stars: 177
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 49
+forks: 51
 pushed_at: "2026-12-25T02:40:23Z"
 ---
 ## What it is

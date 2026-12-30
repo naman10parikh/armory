@@ -8,11 +8,11 @@ source_url: https://github.com/aantti/mcp-netbird
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 63
+stars: 64
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 9
+forks: 10
 pushed_at: "2025-04-16T13:27:19Z"
 ---
 ## What it is

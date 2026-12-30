@@ -8,13 +8,13 @@ source_url: https://github.com/FROWNINGdev/django-orm-lens
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 117
+stars: 119
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 79
-pushed_at: "2026-12-21T13:00:13Z"
+forks: 83
+pushed_at: "2026-12-30T09:40:24Z"
 ---
 ## What it is
 Static-analysis MCP server for Django models. 5 read-only tools for AI coding agents.

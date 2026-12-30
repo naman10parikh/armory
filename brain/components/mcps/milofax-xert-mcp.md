@@ -13,7 +13,7 @@ related: []
 tags: [mcp, sports]
 stars: 5
 forks: 4
-pushed_at: "2026-03-04T20:11:48Z"
+pushed_at: "2026-12-30T09:27:20Z"
 ---
 ## What it is
 MCP server for XERT cycling analytics — access fitness signature (FTP, HIE, PP), training status, workouts, activities with XSS metrics, and MPA analysis.

@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 3
-pushed_at: "2026-12-18T03:21:49Z"
+pushed_at: "2026-12-29T22:54:36Z"
 ---
 ## What it is
 CAVEAT evaluates whether a web agent follows a user's stated preferences and ultimately makes an optimal selection.

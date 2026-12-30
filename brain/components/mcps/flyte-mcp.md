@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-04-18T07:30:48Z"
+pushed_at: "2026-12-28T15:53:05Z"
 ---
 ## What it is
 Exposes Flyte V2 knowledge, patterns, plugins, and runtime to AI coding assistants via the Model Context Protocol.

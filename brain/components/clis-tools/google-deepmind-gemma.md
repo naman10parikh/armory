@@ -8,13 +8,13 @@ source_url: https://github.com/google-deepmind/gemma
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5966
+stars: 5981
 eval_score: 1
 mentions: 6
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1092
+forks: 1098
 pushed_at: "2026-12-24T09:51:30Z"
 ---
 ## What it is

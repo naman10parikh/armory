@@ -12,8 +12,8 @@ stars: 17
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 5
-pushed_at: "2026-12-21T13:35:41Z"
+forks: 6
+pushed_at: "2026-12-30T08:02:37Z"
 ---
 ## What it is
 MCP server `YouTrack`, catalogued on PulseMCP. Provides comprehensive access to YouTrack for issue tracking, agile boards, time tracking, and knowledge base management.

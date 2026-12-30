@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 40
-pushed_at: "2026-12-23T05:16:31Z"
+pushed_at: "2026-12-30T02:05:16Z"
 ---
 ## What it is
 MCP server `Buildkite`, catalogued on PulseMCP. Integrates with Buildkite's CI/CD platform, enabling access to pipeline details, build information, job logs, artifacts, and user data for monitoring workflows and troubleshooting builds.

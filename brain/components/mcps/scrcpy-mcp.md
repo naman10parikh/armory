@@ -8,12 +8,12 @@ source_url: https://github.com/JuanCF/scrcpy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 163
+stars: 166
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 27
+forks: 30
 pushed_at: "2026-12-23T09:27:00Z"
 ---
 ## What it is

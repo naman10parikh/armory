@@ -8,13 +8,13 @@ source_url: https://github.com/garethbeaumo/originlab-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 109
+stars: 110
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-11-02T04:46:37Z"
+pushed_at: "2026-12-26T16:43:08Z"
 ---
 ## What it is
 Bridge between AI assistants and OriginLab, enabling data import, plotting, analysis, and export through natural language commands.

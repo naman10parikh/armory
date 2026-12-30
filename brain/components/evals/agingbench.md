@@ -13,6 +13,8 @@ eval_score: null
 verified_at: 2026-12-28
 related: [xiaowu0162-longmemeval, hust-ai-hyz-memoryagentbench, supermemoryai-memorybench, ama-bench-ama-bench, persistent-ai-agents-course]
 tags: [memory, benchmark, long-running-agents, reliability, evals]
+forks: 0
+pushed_at: "2026-06-05T01:18:25Z"
 ---
 ## What it is
 A benchmark that feeds an agent's memory one simulated session after another and asks questions at checkpoints. The results show how much it forgets, and why. It names four causes:

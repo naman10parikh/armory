@@ -8,11 +8,11 @@ source_url: https://github.com/designcomputer/mysql_mcp_server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1432
+stars: 1430
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 262
+forks: 264
 pushed_at: "2026-12-23T22:42:28Z"
 ---
 ## What it is

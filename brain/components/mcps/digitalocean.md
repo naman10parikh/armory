@@ -8,12 +8,12 @@ source_url: https://github.com/digitalocean-labs/mcp-digitalocean
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 144
+stars: 145
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 109
+forks: 110
 pushed_at: "2026-12-22T08:28:05Z"
 ---
 ## What it is

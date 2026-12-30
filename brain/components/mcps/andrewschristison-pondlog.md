@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-10-09T21:11:48Z"
+pushed_at: "2026-12-29T22:30:36Z"
 ---
 ## What it is
 MCP server `Pondlog`, catalogued on PulseMCP. Unified nature and garden data briefing from 8 public APIs — iNaturalist, eBird, USGS, NPN, Mushroom Observer, Trefle, astronomy, and garden planner.

@@ -8,13 +8,13 @@ source_url: https://github.com/PatterAI/Patter
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1104
+stars: 1105
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 133
+forks: 134
 pushed_at: "2026-11-04T02:01:30Z"
 ---
 ## What it is

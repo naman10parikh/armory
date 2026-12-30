@@ -8,14 +8,14 @@ source_url: https://github.com/TauricResearch/TradingAgents
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 127299
+stars: 127955
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 24261
-pushed_at: "2026-12-23T21:09:35Z"
+forks: 24330
+pushed_at: "2026-12-29T21:46:53Z"
 ---
 ## What it is
 TradingAgents: Multi-Agents LLM Financial Trading Framework

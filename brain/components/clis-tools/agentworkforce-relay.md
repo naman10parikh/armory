@@ -8,14 +8,14 @@ source_url: https://github.com/AgentWorkforce/relay
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1216
+stars: 1229
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 123
-pushed_at: "2026-12-25T19:00:29Z"
+forks: 128
+pushed_at: "2026-12-30T14:31:26Z"
 ---
 ## What it is
 Infrastructure for coding agents

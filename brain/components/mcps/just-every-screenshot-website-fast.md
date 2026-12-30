@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-09-29T21:25:48Z"
+pushed_at: "2026-12-25T13:50:08Z"
 ---
 ## What it is
 MCP server `Screenshot Website Fast`, catalogued on PulseMCP. Captures full-page website screenshots using Puppeteer and automatically splits them into 1072x1072 pixel tiles optimized for vision model processing with robust error handling and retry logic.

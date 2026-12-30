@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-11-02T07:31:19Z"
+pushed_at: "2026-12-30T14:41:07Z"
 ---
 ## What it is
 MCP server `BitAtlas`, catalogued on PulseMCP. Zero-knowledge encrypted cloud storage for AI agents with client-side AES-256-GCM encryption.

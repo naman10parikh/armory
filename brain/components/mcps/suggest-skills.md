@@ -8,13 +8,13 @@ source_url: https://github.com/sator-imaging/suggest-skills
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-25T07:36:29Z"
+pushed_at: "2026-12-30T03:11:53Z"
 ---
 ## What it is
 An MCP server that generates skill manifests from GitHub skills directories and provides tools to recommend and download AI agent skills.

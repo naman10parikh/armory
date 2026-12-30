@@ -10,13 +10,13 @@ source_url: https://github.com/cloudflare/cloudflared
 license: Apache-2.0
 cli_compat: [claude]
 maturity: stable
-stars: 17100
+stars: 17152
 eval_score: null
 verified_at: 2026-05-26
 related: [claude-managed-agents-selfhost, github-mcp, server-memory]
 tags: [tunnel, mcp, private-data, cloudflared, networking, oauth]
-forks: 1602
-pushed_at: "2026-12-22T17:39:08Z"
+forks: 1615
+pushed_at: "2026-12-28T15:48:55Z"
 mentions: 2
 ---
 

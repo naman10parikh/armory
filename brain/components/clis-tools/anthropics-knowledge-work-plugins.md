@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/knowledge-work-plugins
 license: Apache-2.0
 cli_compat: [claude]
 maturity: experimental
-stars: 38599
+stars: 38803
 eval_score: null
 mentions: 7
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools, plugin, sales, marketing]
-forks: 4361
+forks: 4392
 pushed_at: "2026-12-18T19:16:27Z"
 ---
 ## What it is

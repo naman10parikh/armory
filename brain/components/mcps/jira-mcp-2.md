@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-09-13T18:01:19Z"
+pushed_at: "2026-12-27T08:03:46Z"
 ---
 ## What it is
 MCP server for Jira Cloud enabling issue tracking, comments, transitions, and attachments management through natural language.

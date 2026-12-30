@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T03:09:05Z"
+pushed_at: "2026-12-28T10:29:07Z"
 ---
 ## What it is
 Provides access to official 2022 French presidential election programs for five parties, retrieving exact passages with full references and without synthesis.

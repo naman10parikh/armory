@@ -8,14 +8,14 @@ source_url: https://github.com/openJiuwen-ai/agent-core
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 894
+stars: 903
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 171
-pushed_at: "2026-12-25T12:54:48Z"
+forks: 174
+pushed_at: "2026-12-30T13:55:43Z"
 ---
 ## What it is
 openJiuwen agent-core provides a complete set of SDK capabilities related to AI Agent development, running, optimization, and evolution.

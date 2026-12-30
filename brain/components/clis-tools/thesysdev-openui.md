@@ -8,14 +8,14 @@ source_url: https://github.com/thesysdev/openui
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 25376
+stars: 28674
 eval_score: null
 mentions: 3
 verified_at: 2026-10-18
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1674
-pushed_at: "2026-12-24T13:21:15Z"
+forks: 1851
+pushed_at: "2026-12-28T21:05:42Z"
 ---
 ## What it is
 The Open Standard for Generative UI

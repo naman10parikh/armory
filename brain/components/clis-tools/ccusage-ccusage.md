@@ -8,14 +8,14 @@ source_url: https://github.com/ccusage/ccusage
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20072
+stars: 20106
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 1000
-pushed_at: "2026-12-28T03:13:27Z"
+pushed_at: "2026-12-30T13:57:32Z"
 ---
 ## What it is
 npx ccusage

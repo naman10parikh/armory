@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 61
-pushed_at: "2026-12-20T20:46:00Z"
+pushed_at: "2026-12-28T12:10:14Z"
 ---
 ## What it is
 MCP server `Kubernetes`, catalogued on PulseMCP. Control and monitor K8s clusters for management and debugging.

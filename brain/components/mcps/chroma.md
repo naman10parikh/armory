@@ -8,7 +8,7 @@ source_url: https://github.com/chroma-core/chroma-mcp
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 606
+stars: 608
 verified_at: 2026-12-25
 related: []
 tags: [mcp, pulsemcp]

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-22T14:10:18Z"
+pushed_at: "2026-12-30T14:53:31Z"
 ---
 ## What it is
 MCP server for the Twitter/X read API, enabling search, user profiles, tweets, followers, and more via natural language.

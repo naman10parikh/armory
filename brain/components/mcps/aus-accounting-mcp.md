@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-25T06:43:11Z"
+forks: 1
+pushed_at: "2026-12-30T10:36:54Z"
 ---
 ## What it is
 Enables Australian computational accounting, including ATO small business benchmarks, Payday Super 2026 compliance, and Division 7A loan repayment calculations.

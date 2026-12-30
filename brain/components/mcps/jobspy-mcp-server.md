@@ -8,13 +8,13 @@ source_url: https://github.com/borgius/jobspy-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 137
+stars: 138
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 45
-pushed_at: "2026-03-13T14:56:08Z"
+pushed_at: "2026-12-27T12:51:25Z"
 ---
 ## What it is
 Enables AI assistants to search for jobs across multiple platforms (Indeed, LinkedIn, Glassdoor, etc.) using the JobSpy tool, with filtering and structured output.

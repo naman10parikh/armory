@@ -8,13 +8,13 @@ source_url: https://github.com/mariokernich/imgflip-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-01T18:36:57Z"
+pushed_at: "2026-12-27T18:35:09Z"
 ---
 ## What it is
 MCP server for generating memes via the Imgflip API. It allows AI assistants to browse meme templates, caption them, and return the resulting image directly in the conversation.

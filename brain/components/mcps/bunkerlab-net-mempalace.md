@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-12-19T09:15:46Z"
+pushed_at: "2026-12-26T08:45:02Z"
 ---
 ## What it is
 MCP server `Mempalace`, catalogued on PulseMCP. Local-first memory palace for AI assistants with structured memories, knowledge graphs, and diary entries.

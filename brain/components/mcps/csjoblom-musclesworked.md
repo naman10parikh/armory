@@ -8,11 +8,11 @@ source_url: https://github.com/csjoblom/musclesworked-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4
+stars: 24
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3
+forks: 5
 pushed_at: "2026-02-17T17:30:23Z"
 ---
 ## What it is

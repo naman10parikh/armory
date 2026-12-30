@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-21T19:45:24Z"
+pushed_at: "2026-12-29T00:15:38Z"
 ---
 ## What it is
 MCP server `Capital Equipment Network`, catalogued on PulseMCP. Search, book, and manage scientific research equipment across STEM core facilities.

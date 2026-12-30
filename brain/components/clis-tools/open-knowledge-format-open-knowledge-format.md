@@ -8,13 +8,13 @@ source_url: https://github.com/open-knowledge-format/open-knowledge-format
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 887
+stars: 955
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 50
+forks: 58
 pushed_at: "2026-12-15T17:09:59Z"
 ---
 ## What it is

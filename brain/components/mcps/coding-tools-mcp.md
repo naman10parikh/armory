@@ -8,12 +8,12 @@ source_url: https://github.com/xyTom/coding-tools-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1300
+stars: 1307
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 232
+forks: 234
 pushed_at: "2026-12-22T20:44:29Z"
 ---
 ## What it is

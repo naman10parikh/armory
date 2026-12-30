@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-23T04:58:09Z"
+pushed_at: "2026-12-30T11:40:02Z"
 ---
 ## What it is
 MCP server `Crypto Market Data`, catalogued on PulseMCP. Access real-time cryptocurrency prices, OHLCV charts, DeFi protocol TVL, and yield farming data from CoinGecko and DeFiLlama.

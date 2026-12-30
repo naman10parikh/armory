@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 26
-pushed_at: "2026-12-15T14:30:00Z"
+pushed_at: "2026-12-30T14:24:21Z"
 ---
 ## What it is
 MCP server `Gocode`, catalogued on PulseMCP. Claude Code reimplemented in Go as a fast AI coding agent runtime with MCP server support.

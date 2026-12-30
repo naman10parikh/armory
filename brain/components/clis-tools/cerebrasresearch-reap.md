@@ -8,13 +8,13 @@ source_url: https://github.com/CerebrasResearch/reap
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 561
+stars: 563
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 96
+forks: 98
 pushed_at: "2026-04-17T05:02:18Z"
 ---
 ## What it is

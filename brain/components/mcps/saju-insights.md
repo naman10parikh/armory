@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
-forks: 20
+forks: 21
 pushed_at: "2026-11-02T10:08:02Z"
 ---
 ## What it is

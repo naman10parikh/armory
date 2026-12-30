@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, tools]
-forks: 26
+forks: 25
 pushed_at: "2025-05-27T03:38:03Z"
 ---
 ## What it is

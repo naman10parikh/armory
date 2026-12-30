@@ -8,14 +8,14 @@ source_url: https://github.com/semgrep/semgrep
 license: LGPL-2.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 18489
+stars: 18601
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1263
-pushed_at: "2026-12-25T00:02:35Z"
+forks: 1278
+pushed_at: "2026-12-30T00:02:26Z"
 ---
 ## What it is
 Lightweight static analysis for many languages. Find bug variants with patterns that look like source code.

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, art-culture]
-stars: 17
+stars: 18
 forks: 2
-pushed_at: "2026-12-25T00:42:00Z"
+pushed_at: "2026-12-29T21:45:11Z"
 ---
 ## What it is
 Federated, license-verified search across The Met, Cleveland, AIC, Wikimedia Commons, and Europeana. Strict-default-deny rights gate accepts only CC0 / Public Domain Mark. Tools: search, get, cite (full / caption / short), dynasty/region discovery. `npx -y open-museum-mcp`

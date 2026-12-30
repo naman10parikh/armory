@@ -8,7 +8,7 @@ source_url: https://github.com/marp-team/marp-cli
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3979
+stars: 3987
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11

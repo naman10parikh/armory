@@ -8,13 +8,13 @@ source_url: https://github.com/webdriverio/webdriverio
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 9910
+stars: 9912
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, webdriver]
-forks: 2728
-pushed_at: "2026-12-24T18:35:43Z"
+forks: 2736
+pushed_at: "2026-12-30T14:41:13Z"
 ---
 ## What it is
 WebDriverIO-based MCP server enabling cross-browser automation (Chrome, Firefox, Safari) via the W3C WebDriver protocol, useful for enterprise test environments that mandate WebDriver over CDP.

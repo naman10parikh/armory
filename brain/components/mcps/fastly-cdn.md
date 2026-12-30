@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-12-16T15:33:01Z"
+pushed_at: "2026-12-28T12:34:59Z"
 ---
 ## What it is
 MCP server `Fastly CDN`, catalogued on PulseMCP. Integrates with Fastly CDN to enable direct management of services, domains, cache settings, and security configurations for streamlined DevOps automation and maintenance tasks.

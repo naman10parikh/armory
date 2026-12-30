@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/crabfleet
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 248
+stars: 249
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 40
-pushed_at: "2026-12-23T22:06:28Z"
+forks: 41
+pushed_at: "2026-12-30T05:35:08Z"
 ---
 ## What it is
 Mission control for agent runs.

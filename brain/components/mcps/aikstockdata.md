@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-22T06:10:22Z"
+pushed_at: "2026-12-27T04:38:19Z"
 ---
 ## What it is
 MCP server for Korean stock market data (KOSPI/KOSDAQ) and DART disclosures, providing tools to get today's market summary, search stocks, retrieve quotes, rankings, and data URLs. No authentication required.

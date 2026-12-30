@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-01T21:03:34Z"
+pushed_at: "2026-12-29T23:45:15Z"
 ---
 ## What it is
 Local round table enabling multiple agents and a user to share topics, history, and requests with @agent, with persistent conversations and task management.

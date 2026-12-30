@@ -12,8 +12,8 @@ stars: 307
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 59
-pushed_at: "2026-02-14T07:24:57Z"
+forks: 60
+pushed_at: "2026-12-30T14:31:32Z"
 ---
 ## What it is
 MCP server `Tmux MCP`, catalogued on PulseMCP. Interact with and view tmux session content.

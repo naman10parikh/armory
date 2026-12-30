@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 34
-pushed_at: "2026-12-24T05:06:04Z"
+pushed_at: "2026-12-28T19:30:48Z"
 ---
 ## What it is
 Enables AI agents to query live, human-approved rules before taking actions, ensuring compliance and reducing errors.

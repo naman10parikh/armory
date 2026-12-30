@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-04-09T03:48:45Z"
+pushed_at: "2026-12-27T04:39:00Z"
 ---
 ## What it is
 MCP server `Composer`, catalogued on PulseMCP. Visual software architecture canvas for AI coding agents.

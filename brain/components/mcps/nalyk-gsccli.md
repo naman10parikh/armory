@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
 forks: 1
-pushed_at: "2026-12-21T04:08:34Z"
+pushed_at: "2026-12-28T04:08:16Z"
 ---
 ## What it is
 Senior-grade Google Search Console + Indexing API CLI with MCP support, batch URL Inspection, paging past 25k.

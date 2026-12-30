@@ -8,11 +8,13 @@ source_url: https://github.com/pepitahq/pepita-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: null
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
+forks: 0
+pushed_at: "2026-12-30T14:35:00Z"
 ---
 ## What it is
 Lets a local Claude read and edit pepita sites, publish them, and manage shareable preview links.

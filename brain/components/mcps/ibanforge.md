@@ -12,8 +12,8 @@ stars: 3
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-12-24T12:48:26Z"
+forks: 5
+pushed_at: "2026-12-30T09:41:56Z"
 ---
 ## What it is
 MCP server `IBANforge`, catalogued on PulseMCP. IBAN validation and BIC/SWIFT lookup with x402 micropayments and MCP integration.

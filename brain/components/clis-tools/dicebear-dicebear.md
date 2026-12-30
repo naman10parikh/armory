@@ -8,14 +8,14 @@ source_url: https://github.com/dicebear/dicebear
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10355
+stars: 10404
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 456
-pushed_at: "2026-12-24T23:39:37Z"
+forks: 458
+pushed_at: "2026-12-30T08:39:26Z"
 ---
 ## What it is
 DiceBear is an avatar library for designers and developers. 🌍

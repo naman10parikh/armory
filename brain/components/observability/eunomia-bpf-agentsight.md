@@ -8,14 +8,14 @@ source_url: https://github.com/eunomia-bpf/agentsight
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 843
+stars: 848
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, observability]
-forks: 127
-pushed_at: "2026-12-24T04:26:37Z"
+forks: 129
+pushed_at: "2026-12-28T17:32:09Z"
 ---
 ## What it is
 lightweight system-level observability for AI Agents

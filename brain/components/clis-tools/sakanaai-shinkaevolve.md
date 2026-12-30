@@ -8,14 +8,14 @@ source_url: https://github.com/SakanaAI/ShinkaEvolve
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1633
+stars: 1644
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 314
-pushed_at: "2026-12-24T21:26:31Z"
+forks: 320
+pushed_at: "2026-12-28T10:52:29Z"
 ---
 ## What it is
 ShinkaEvolve: Towards Open-Ended and Sample-Efficient Program Evolution 🧬

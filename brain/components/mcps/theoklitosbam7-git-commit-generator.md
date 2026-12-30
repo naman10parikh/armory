@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-21T07:05:41Z"
+pushed_at: "2026-12-28T07:07:02Z"
 ---
 ## What it is
 MCP server `Git Commit Generator`, catalogued on PulseMCP. Generates conventional commit messages from staged git changes by analyzing diffs and file status to create properly formatted commits with optional type and scope parameters.

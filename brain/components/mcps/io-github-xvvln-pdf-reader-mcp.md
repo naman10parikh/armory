@@ -8,13 +8,13 @@ source_url: https://github.com/Xvvln/pdf-reader-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-11T15:04:25Z"
+pushed_at: "2026-12-26T09:32:59Z"
 ---
 ## What it is
 A PDF MCP server for extracting text, rendered pages, tables, links, annotations, outlines, metadata, and text statistics from PDF files.

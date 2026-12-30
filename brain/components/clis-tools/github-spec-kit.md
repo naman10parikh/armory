@@ -8,13 +8,13 @@ source_url: https://github.com/github/spec-kit
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 156858
+stars: 157642
 eval_score: null
 mentions: 7
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 14055
+forks: 14129
 pushed_at: "2026-12-24T21:53:14Z"
 ---
 ## What it is

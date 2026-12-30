@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-21T02:02:09Z"
+pushed_at: "2026-12-26T01:06:52Z"
 ---
 ## What it is
 Enables AI clients to perform bounded website Quick Audits via MCP tools, covering crawlability, indexability, and metadata.

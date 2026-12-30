@@ -8,11 +8,13 @@ source_url: https://github.com/gitleaks/gitleaks
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: stable
-stars: 32220
+stars: 32260
 eval_score: null
 verified_at: 2026-12-28
 related: [trufflesecurity-trufflehog, lychee]
 tags: [security, secrets, git, pre-commit, ci]
+forks: 2532
+pushed_at: "2026-12-09T04:11:55Z"
 ---
 ## What it is
 A scanner that finds passwords, API keys and tokens by pattern. It reads Git repositories, folders, single files and piped text.

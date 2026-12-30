@@ -8,12 +8,12 @@ source_url: https://github.com/jordanburke/joplin-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 10
+stars: 11
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-21T17:16:06Z"
+pushed_at: "2026-12-27T23:17:32Z"
 ---
 ## What it is
 MCP server `Joplin`, catalogued on PulseMCP. Integrates with Joplin's REST API to enable complete note and notebook management including search, read, create, edit, and delete operations with support for hierarchical structures and todo items.

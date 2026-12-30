@@ -8,14 +8,14 @@ source_url: https://github.com/IBM/mcp-context-forge
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5075
+stars: 5101
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 1068
-pushed_at: "2026-12-24T10:21:57Z"
+forks: 1077
+pushed_at: "2026-12-30T13:30:08Z"
 ---
 ## What it is
 An AI Gateway, registry, and proxy that sits in front of any MCP, A2A, or REST/gRPC APIs, exposing a unified endpoint with centralized discovery, guardrails and management. Optimizes Agent & Tool calling, and supports plugins.

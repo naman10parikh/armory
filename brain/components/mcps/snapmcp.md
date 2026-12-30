@@ -8,13 +8,13 @@ source_url: https://github.com/reeinharddd/snapmcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T08:22:16Z"
+pushed_at: "2026-12-28T08:21:23Z"
 ---
 ## What it is
 Visual documentation MCP server with 13 tools to capture terminal screenshots, syntax-highlighted code, visual diffs, PDFs, GIFs, and more for documentation workflows.

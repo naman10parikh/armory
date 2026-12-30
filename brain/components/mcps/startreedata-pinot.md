@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-12-25T03:57:20Z"
+pushed_at: "2026-12-29T18:04:59Z"
 ---
 ## What it is
 MCP server `Apache Pinot`, catalogued on PulseMCP. Integrates with Apache Pinot to enable real-time analytics queries through SQL execution, table schema inspection, segment analysis, and cluster metadata access for operational monitoring and business intelligence workflows.

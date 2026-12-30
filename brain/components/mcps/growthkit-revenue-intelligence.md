@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-30T19:58:04Z"
+pushed_at: "2026-12-30T10:15:37Z"
 ---
 ## What it is
 Sales intelligence for DACH & EU SMEs — lead scoring, ICP fit, CRM enrichment & writeback.

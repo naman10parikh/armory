@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-23T17:59:30Z"
+pushed_at: "2026-12-29T22:34:54Z"
 ---
 ## What it is
 MCP server `Insumer`, catalogued on PulseMCP. Read-first blockchain verification returning ECDSA-signed booleans across 32 chains without exposing wallet balances.

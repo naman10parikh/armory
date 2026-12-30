@@ -8,14 +8,14 @@ source_url: https://github.com/simular-ai/agent-s
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13329
+stars: 13382
 eval_score: null
 mentions: 2
 verified_at: 2026-10-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1565
-pushed_at: "2026-12-25T06:36:41Z"
+forks: 1576
+pushed_at: "2026-12-30T03:40:18Z"
 ---
 ## What it is
 Agent S: the state-of-the-art open source computer use agents

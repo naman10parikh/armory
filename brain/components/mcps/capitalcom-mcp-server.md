@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-24T14:03:27Z"
+pushed_at: "2026-12-28T20:04:02Z"
 ---
 ## What it is
 Unofficial Model Context Protocol server for the Capital.com Open API (built on capitalcom-cli)

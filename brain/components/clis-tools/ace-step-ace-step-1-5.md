@@ -8,13 +8,13 @@ source_url: https://github.com/ace-step/ACE-Step-1.5
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16635
+stars: 17007
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2225
+forks: 2274
 pushed_at: "2026-12-14T01:33:06Z"
 ---
 ## What it is

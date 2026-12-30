@@ -8,13 +8,13 @@ source_url: https://github.com/FareedKhan-dev/kimi-k3-in-c
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13611
+stars: 13789
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2118
+forks: 2140
 pushed_at: "2026-11-16T10:23:21Z"
 ---
 ## What it is

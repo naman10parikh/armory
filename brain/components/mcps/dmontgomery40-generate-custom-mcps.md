@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-03-23T19:56:56Z"
+pushed_at: "2026-12-30T00:27:54Z"
 ---
 ## What it is
 MCP server `Generate Custom MCPs`, catalogued on PulseMCP. Enables dynamic creation of customized MCP servers using the MCP SDK to automate setup and manage tools and resources for specialized AI applications.

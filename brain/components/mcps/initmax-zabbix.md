@@ -8,12 +8,12 @@ source_url: https://github.com/initmax/zabbix-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 268
+stars: 269
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 52
-pushed_at: "2026-12-19T19:42:09Z"
+pushed_at: "2026-12-25T22:27:57Z"
 ---
 ## What it is
 MCP server `Zabbix`, catalogued on PulseMCP. Exposes the complete Zabbix monitoring API as 220+ callable tools covering all 57 API groups.

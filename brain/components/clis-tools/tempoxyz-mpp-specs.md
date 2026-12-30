@@ -8,14 +8,14 @@ source_url: https://github.com/tempoxyz/mpp-specs
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 98
+stars: 100
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 75
-pushed_at: "2026-12-24T16:26:08Z"
+forks: 79
+pushed_at: "2026-12-29T19:03:36Z"
 ---
 ## What it is
 Specifications for the Machine Payments Protocol - powered by the "Payment" HTTP authentication scheme

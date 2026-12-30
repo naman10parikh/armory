@@ -8,12 +8,12 @@ source_url: https://github.com/socialneuron/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5
+stars: 6
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-12-24T00:38:17Z"
+forks: 1
+pushed_at: "2026-12-30T11:09:09Z"
 ---
 ## What it is
 MCP server `SocialNeuron`, catalogued on PulseMCP. Social media management suite with 52 tools for content creation, distribution, analysis, and optimization.

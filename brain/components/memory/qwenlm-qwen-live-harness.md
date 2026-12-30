@@ -8,13 +8,13 @@ source_url: https://github.com/QwenLM/Qwen-Live-Harness
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 365
+stars: 366
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, memory]
-forks: 32
+forks: 34
 pushed_at: "2026-11-23T06:35:32Z"
 ---
 ## What it is

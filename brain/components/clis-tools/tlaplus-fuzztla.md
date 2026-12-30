@@ -8,14 +8,14 @@ source_url: https://github.com/tlaplus/fuzztla
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 22
+stars: 23
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6
-pushed_at: "2026-12-25T19:34:08Z"
+forks: 8
+pushed_at: "2026-12-28T08:00:23Z"
 ---
 ## What it is
 Hardening TLA+ model checkers through differential, fuzz, and regression testing

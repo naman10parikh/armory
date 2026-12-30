@@ -8,14 +8,14 @@ source_url: https://github.com/expo/eas-cli
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1412
+stars: 1413
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 282
-pushed_at: "2026-12-25T20:28:58Z"
+forks: 283
+pushed_at: "2026-12-30T08:48:56Z"
 ---
 ## What it is
 The CLI for interacting with Expo Services. Build apps and agentic mobile workflows for Android, iOS, and web.

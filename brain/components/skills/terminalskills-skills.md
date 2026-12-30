@@ -8,13 +8,13 @@ source_url: https://github.com/TerminalSkills/skills
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 247
+stars: 250
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 47
+forks: 48
 pushed_at: "2026-12-12T14:46:55Z"
 ---
 ## What it is

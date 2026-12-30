@@ -8,13 +8,13 @@ source_url: https://github.com/snarktank/antfarm
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2499
+stars: 2500
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 455
+forks: 453
 pushed_at: "2026-02-26T17:39:07Z"
 ---
 ## What it is

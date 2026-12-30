@@ -8,14 +8,14 @@ source_url: https://github.com/pschanely/CrossHair
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1397
+stars: 1402
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 118
-pushed_at: "2026-12-25T02:27:42Z"
+forks: 138
+pushed_at: "2026-12-29T21:52:21Z"
 ---
 ## What it is
 An analysis tool for Python that blurs the line between testing and type systems.

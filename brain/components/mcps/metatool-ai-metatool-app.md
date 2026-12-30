@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
 stars: 2760
-forks: 456
+forks: 457
 pushed_at: "2026-11-12T03:16:39Z"
 ---
 ## What it is

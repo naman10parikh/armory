@@ -8,12 +8,12 @@ source_url: https://github.com/czlonkowski/n8n-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 23453
+stars: 23484
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3691
-pushed_at: "2026-12-23T11:09:49Z"
+forks: 3704
+pushed_at: "2026-12-28T09:39:56Z"
 mentions: 1
 ---
 ## What it is

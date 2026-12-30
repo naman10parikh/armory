@@ -8,12 +8,12 @@ source_url: https://github.com/hi-godot/godot-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4336
+stars: 4449
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 239
-pushed_at: "2026-12-24T13:57:54Z"
+forks: 250
+pushed_at: "2026-12-30T14:24:50Z"
 ---
 ## What it is
 MCP server `Godot Studio`, catalogued on PulseMCP. Control a live Godot editor with 120+ tools for creating scenes, editing scripts, wiring signals, and managing game assets.

@@ -8,13 +8,13 @@ source_url: https://github.com/Wan-Video/Wan-Animate-2
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 414
+stars: 418
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 53
+forks: 55
 pushed_at: "2026-08-08T06:27:43Z"
 ---
 ## What it is

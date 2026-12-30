@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-10-12T02:36:16Z"
+pushed_at: "2026-12-28T19:49:50Z"
 ---
 ## What it is
 Enables search and lookup of SolidWorks API documentation, including methods, interfaces, enums, and examples, via natural language queries.

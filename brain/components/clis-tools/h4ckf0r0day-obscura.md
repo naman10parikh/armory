@@ -8,14 +8,14 @@ source_url: https://github.com/h4ckf0r0day/obscura
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 43675
+stars: 46738
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3539
-pushed_at: "2026-12-23T18:29:48Z"
+forks: 3833
+pushed_at: "2026-12-28T11:16:20Z"
 ---
 ## What it is
 The headless browser for AI agents and web scraping

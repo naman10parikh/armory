@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, biology-medicine-and-bioinformatics]
-stars: 125
+stars: 127
 forks: 39
 pushed_at: "2026-10-15T22:49:42Z"
 ---

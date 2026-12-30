@@ -8,13 +8,13 @@ source_url: https://github.com/unclebob/swarm-forge
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4135
+stars: 4140
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 410
+forks: 409
 pushed_at: "2026-09-07T14:45:22Z"
 ---
 ## What it is

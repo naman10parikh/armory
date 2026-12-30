@@ -8,12 +8,12 @@ source_url: https://github.com/vlln/pdffigures-mcp-server
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 11
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
+forks: 3
 pushed_at: "2026-05-13T13:33:54Z"
 ---
 ## What it is

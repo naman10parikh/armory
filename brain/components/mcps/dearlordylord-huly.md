@@ -12,8 +12,8 @@ stars: 64
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 28
-pushed_at: "2026-12-19T18:01:43Z"
+forks: 29
+pushed_at: "2026-12-27T06:04:06Z"
 ---
 ## What it is
 MCP server `Huly`, catalogued on PulseMCP. Connects to the Huly project management platform for task and issue tracking.

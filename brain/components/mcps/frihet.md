@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-22T18:27:32Z"
+pushed_at: "2026-12-27T00:04:29Z"
 ---
 ## What it is
 MCP server `Frihet`, catalogued on PulseMCP. Manage invoices, expenses, clients, products, and quotes through Frihet ERP.
