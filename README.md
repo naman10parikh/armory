@@ -76,11 +76,7 @@ Cursor (`.cursor/mcp.json`), Gemini CLI (`.gemini/settings.json`) and most other
 }
 ```
 
-**Gemini CLI**: the extension brings the context and the MCP server.
-
-```bash
-gemini extensions install https://github.com/naman10parikh/armory
-```
+**Gemini CLI**: add the server with the JSON above and take the one skill below. Do not install this repository as a Gemini extension: Gemini loads every folder in `skills/`, and here that is the whole catalog.
 
 **One skill** (4 in all, in [skills/](skills/)), in any agent that reads Agent Skills:
 
