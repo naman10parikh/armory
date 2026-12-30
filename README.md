@@ -29,7 +29,7 @@ _Armory is part of an agent-native play for agent-native systems that can eventu
 
 ![components](https://img.shields.io/badge/components-60%2C000%2B-e0a458) ![categories](https://img.shields.io/badge/categories-12-e0a458)
 
-**Last updated:** 2026-12-29T21:15:13.473Z (UTC), when `catalog.json` was last generated.
+**Last updated:** 2026-12-30T06:59:24.402Z (UTC), when `catalog.json` was last generated.
 
 </div>
 
@@ -76,11 +76,7 @@ Cursor (`.cursor/mcp.json`), Gemini CLI (`.gemini/settings.json`) and most other
 }
 ```
 
-**Gemini CLI**: the extension brings the context and the MCP server.
-
-```bash
-gemini extensions install https://github.com/naman10parikh/armory
-```
+**Gemini CLI**: add the server with the JSON above and take the one skill below. Do not install this repository as a Gemini extension: Gemini loads every folder in `skills/`, and here that is the whole catalog.
 
 **One skill** (4 in all, in [skills/](skills/)), in any agent that reads Agent Skills:
 

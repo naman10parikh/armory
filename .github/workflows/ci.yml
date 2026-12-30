@@ -26,7 +26,7 @@ jobs:
       # not `node --test ingest/` — directory-glob behavior varies across Node versions,
       # and we must NOT auto-run test-gate.mjs here (it's the separate Hamel step below).
       - name: Unit + contract + chaos + integration (node:test)
-        run: node --test ingest/test-pyramid.test.mjs ingest/integration.test.mjs ingest/tested.test.mjs ingest/shelf.test.mjs ingest/credit.test.mjs scripts/lint-catalog.test.mjs
+        run: node --test ingest/test-pyramid.test.mjs ingest/integration.test.mjs ingest/tested.test.mjs ingest/shelf.test.mjs ingest/credit.test.mjs scripts/lint-catalog.test.mjs scripts/install-codex.test.mjs scripts/install-hermes.test.mjs scripts/install-opencode.test.mjs scripts/install-other-tools.test.mjs
 
       # The evals, as one blocking step. `npm run eval` runs these three gates in this order:
       #   1. Schema validate: every component honors the frontmatter contract.

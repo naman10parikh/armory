@@ -13,7 +13,7 @@
     "validate": "node ingest/validate.mjs",
     "build": "pnpm catalog && pnpm -r build",
     "prepare": "node scripts/prepare-npx.mjs",
-    "test": "node --test ingest/test-pyramid.test.mjs ingest/integration.test.mjs ingest/tested.test.mjs ingest/shelf.test.mjs ingest/credit.test.mjs scripts/lint-catalog.test.mjs",
+    "test": "node --test ingest/test-pyramid.test.mjs ingest/integration.test.mjs ingest/tested.test.mjs ingest/shelf.test.mjs ingest/credit.test.mjs scripts/lint-catalog.test.mjs scripts/install-codex.test.mjs scripts/install-hermes.test.mjs scripts/install-opencode.test.mjs scripts/install-other-tools.test.mjs",
     "eval": "node ingest/validate.mjs && node ingest/test-gate.mjs && node scripts/lint-catalog.mjs"
   },
   "keywords": ["ai", "agents", "claude", "mcp", "skills", "hooks", "harness", "registry", "agent-native"],

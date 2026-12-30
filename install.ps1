@@ -46,9 +46,7 @@ if ($Help) { Show-Help; exit 0 }
 
 # ── MCP JSON merge ─────────────────────────────────────────────────────────────
 function Inject-McpEntry {
-  param([string]$Target, [string]$Key)
-
-  $entry = @{ command = "npx"; args = @("-y", "armory-mcp") }
+  param([string]$Target, [string]$Key, [hashtable]$Entry = @{ command = "npx"; args = @("-y", "armory-mcp") })
 
   if (-not (Test-Path $Target)) {
     $cfg = @{ $Key = @{ armory = $entry } }
@@ -61,7 +59,7 @@ function Inject-McpEntry {
   try {
     $cfg = $raw | ConvertFrom-Json -AsHashtable
   } catch {
-    WARN "Could not parse $Target — add manually: `"armory`": { `"command`": `"npx`", `"args`": [`"-y`", `"armory-mcp`"] }"
+    WARN "Could not parse $Target — add this under `"$Key`" by hand: `"armory`": $($Entry | ConvertTo-Json -Compress)"
     return
   }
 
@@ -101,7 +99,14 @@ function Install-Claude {
 function Install-Codex {
   Write-Host "`nInstalling Armory for Codex" -ForegroundColor White
   if (-not (Test-Path ".codex")) { New-Item -ItemType Directory -Path ".codex" | Out-Null }
-  Inject-McpEntry ".codex\mcp.json" "mcpServers"
+  # Codex reads one TOML file, once you trust the project (same as install.sh).
+  $toml = ".codex/config.toml"
+  if ((Test-Path $toml) -and (Select-String -Path $toml -Pattern '^\s*\[mcp_servers\.armory\]' -Quiet)) {
+    WARN "armory entry already present in $toml — skipping"
+  } else {
+    Add-Content $toml "`n[mcp_servers.armory]`ncommand = `"npx`"`nargs = [`"-y`", `"armory-mcp`"]" -Encoding Ascii
+    OK "Added armory MCP entry to $toml"
+  }
   Write-Host "`nRun this to add the marketplace:" -ForegroundColor White
   Write-Host "  codex plugin marketplace add naman10parikh/armory`n"
   OK "MCP wired. Add the marketplace to complete install."
@@ -109,7 +114,8 @@ function Install-Codex {
 
 function Install-OpenCode {
   Write-Host "`nInstalling Armory for OpenCode" -ForegroundColor White
-  Inject-McpEntry "opencode.json" "mcp"
+  # OpenCode takes a typed entry with the command and its args in one array (same as install.sh and cli/src/targets.ts).
+  Inject-McpEntry "opencode.json" "mcp" @{ type = "local"; command = @("npx", "-y", "armory-mcp") }
   OK "Done. OpenCode auto-discovers opencode.json from the project root."
 }
 
@@ -122,10 +128,17 @@ function Install-Gemini {
 
 function Install-Hermes {
   Write-Host "`nInstalling Armory for Hermes" -ForegroundColor White
-  if (-not (Test-Path ".hermes")) { New-Item -ItemType Directory -Path ".hermes" | Out-Null }
-  Inject-McpEntry ".hermes\config.json" "mcpServers"
+  # Hermes reads one YAML file in the home folder. This script does not edit it: it checks the file and shows the block
+  # (same as install.sh).
+  $yaml = Join-Path $HOME ".hermes/config.yaml"
+  if ((Test-Path $yaml) -and ((Get-Content $yaml -Raw) -match '(?ms)^mcp_servers:(?:(?!^[^\s#]).)*?^[ \t]+armory:')) {
+    OK "armory is already in ~/.hermes/config.yaml. Restart Hermes to activate."
+    return
+  }
+  Write-Host "`nAdd this to ~/.hermes/config.yaml (if mcp_servers is already there, add only the armory part under it):`n" -ForegroundColor White
+  Write-Host "mcp_servers:`n  armory:`n    command: npx`n    args: [`"-y`", `"armory-mcp`"]"
   Write-Host "`nOptional: hermes plugin add naman10parikh/armory`n"
-  OK "MCP wired. Restart Hermes to activate."
+  DIE "Not wired yet: add the block above to ~/.hermes/config.yaml, then restart Hermes."
 }
 
 # ── main ───────────────────────────────────────────────────────────────────────
@@ -154,7 +167,8 @@ switch ($harness) {
 
 Write-Host "`nArmory install complete" -ForegroundColor White
 Write-Host "  MCP server : npx -y armory-mcp (starts on-demand)"
-Write-Host "  Skills     : $ScriptDir\components\skills\"
-Write-Host "  Agents     : $ScriptDir\components\agents\"
-Write-Host "  Commands   : $ScriptDir\components\commands\"
+Write-Host "  Skills     : $ScriptDir\skills\"
+Write-Host "  Subagents  : $ScriptDir\subagents\"
+Write-Host "  Workflows  : $ScriptDir\workflows\"
+Write-Host "  Rules      : $ScriptDir\claudemd-rules\"
 Write-Host "  Docs       : https://armory-murex.vercel.app`n"
