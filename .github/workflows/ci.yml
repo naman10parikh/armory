@@ -84,6 +84,8 @@ jobs:
       # and the lists and replies print that title while links and install commands keep the slug. Alternatives
       # never match two rows on their own type or component (CP138 PR G). rules.test.mjs tries the intake gate, the
       # scores, the CSV export and the email webhook on thousands of generated inputs.
-      # The tests import the TypeScript directly; Node 24 strips the types by default.
-      - name: Site catalog step (node:test)
-        run: node --test "web/test/*.test.mjs"
+      # The tests import the TypeScript directly; Node 24 strips the types by default. Four of them need the site's packages.
+      - name: Site tests (node:test)
+        run: |
+          (cd web && npm install --no-audit --no-fund --ignore-scripts)
+          node --test "web/test/*.test.mjs"
