@@ -14,7 +14,7 @@ related: []
 tags: [knowledge, mcp]
 mentions: null
 forks: 45
-pushed_at: "2026-12-25T11:47:54Z"
+pushed_at: "2026-12-30T23:18:41Z"
 ---
 
 ## What it is

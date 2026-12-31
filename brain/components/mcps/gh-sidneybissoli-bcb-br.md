@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-21T21:45:13Z"
+pushed_at: "2026-12-30T17:28:28Z"
 ---
 ## What it is
 MCP server `Brazilian Central Bank (BCB)`, catalogued on PulseMCP. Brazilian Central Bank time series data — economic indicators, exchange rates, and financial data.

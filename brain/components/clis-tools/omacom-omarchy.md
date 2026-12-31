@@ -8,14 +8,14 @@ source_url: https://github.com/omacom/omarchy
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 49044
+stars: 49251
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6827
-pushed_at: "2026-12-25T20:26:28Z"
+forks: 6905
+pushed_at: "2026-12-31T15:01:58Z"
 ---
 ## What it is
 Beautiful, Modern & Opinionated Linux

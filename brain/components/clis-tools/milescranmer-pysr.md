@@ -8,13 +8,13 @@ source_url: https://github.com/MilesCranmer/PySR
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4355
+stars: 4441
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 411
+forks: 415
 pushed_at: "2026-12-21T20:52:39Z"
 ---
 ## What it is

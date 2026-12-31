@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T13:58:53Z"
+pushed_at: "2026-12-27T16:19:56Z"
 ---
 ## What it is
 Enables AI agents to access academic citations, fetch metadata, and generate BibTeX entries directly from Google Scholar via MCP tools.

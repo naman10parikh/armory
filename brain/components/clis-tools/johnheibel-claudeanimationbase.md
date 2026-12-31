@@ -8,13 +8,13 @@ source_url: https://github.com/JohnHeibel/ClaudeAnimationBase
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3843
+stars: 3893
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 396
+forks: 406
 pushed_at: "2026-09-24T07:41:21Z"
 ---
 ## What it is

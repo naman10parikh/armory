@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-25T18:03:26Z"
+pushed_at: "2026-12-30T18:03:59Z"
 ---
 ## What it is
 Enables building AI-powered Slack apps using the Slack MCP server and OpenAI models for automated messaging and canvas creation.

@@ -8,13 +8,13 @@ source_url: https://github.com/nanobrowser/nanobrowser
 license: Apache-2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 14661
+stars: 14708
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, multi-agent]
-forks: 1586
-pushed_at: "2026-12-04T13:37:49Z"
+forks: 1596
+pushed_at: "2026-12-29T09:23:04Z"
 ---
 ## What it is
 Open-source Chrome extension that runs a multi-agent browser automation system locally. Planner, Navigator, and Validator agents collaborate inside the browser with no external API calls for web tasks.

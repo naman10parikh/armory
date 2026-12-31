@@ -8,14 +8,14 @@ source_url: https://github.com/herdrdev/herdr-app
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4361
+stars: 4498
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1084
-pushed_at: "2026-12-21T16:06:17Z"
+forks: 1128
+pushed_at: "2026-12-28T21:20:51Z"
 ---
 ## What it is
 herdr desktop app

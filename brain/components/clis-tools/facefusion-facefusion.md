@@ -8,14 +8,14 @@ source_url: https://github.com/facefusion/facefusion
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31288
+stars: 31371
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5132
-pushed_at: "2026-12-25T19:54:03Z"
+forks: 5146
+pushed_at: "2026-12-30T21:59:20Z"
 ---
 ## What it is
 Industry leading face manipulation platform

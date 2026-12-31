@@ -15,7 +15,7 @@ verified_at: 2026-09-07
 related: []
 tags: [cp138-seed, identity]
 forks: 75
-pushed_at: "2026-12-23T12:11:26Z"
+pushed_at: "2026-12-30T12:16:37Z"
 ---
 ## What it is
 Use when agents and multi-agent systems need to announce themselves and be found across organisations rather than hardcoded.

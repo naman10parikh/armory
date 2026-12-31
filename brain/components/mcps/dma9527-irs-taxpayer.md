@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-23T14:34:16Z"
+pushed_at: "2026-12-30T17:50:14Z"
 ---
 ## What it is
 MCP server `IRS Taxpayer`, catalogued on PulseMCP. 39 US tax calculation tools covering federal, state, credits, deductions, and retirement planning.

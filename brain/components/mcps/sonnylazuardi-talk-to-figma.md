@@ -8,11 +8,11 @@ source_url: https://github.com/grab/cursor-talk-to-figma-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 7183
+stars: 7188
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 815
+forks: 814
 pushed_at: "2026-07-26T07:14:26Z"
 ---
 ## What it is

@@ -12,8 +12,8 @@ stars: 40
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
-pushed_at: "2026-12-25T14:53:27Z"
+forks: 14
+pushed_at: "2026-12-30T15:02:26Z"
 ---
 ## What it is
 MCP server `OpenROAD`, catalogued on PulseMCP. Interactive electronic design automation sessions for the OpenROAD RTL-to-GDS toolchain.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-25T20:11:14Z"
+pushed_at: "2026-12-25T21:44:33Z"
 ---
 ## What it is
 MCP server `Scout`, catalogued on PulseMCP. AI-powered browser automation for Go with a 66-tool MCP server, CLI, and library using pure CDP over WebSocket.

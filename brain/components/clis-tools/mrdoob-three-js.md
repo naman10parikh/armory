@@ -8,14 +8,14 @@ source_url: https://github.com/mrdoob/three.js
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 123083
+stars: 123636
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 37567
-pushed_at: "2026-12-27T10:50:03Z"
+forks: 37665
+pushed_at: "2026-12-31T11:12:15Z"
 ---
 ## What it is
 JavaScript 3D Library.

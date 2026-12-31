@@ -12,8 +12,8 @@ stars: 67
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 72
-pushed_at: "2026-12-24T17:03:48Z"
+forks: 71
+pushed_at: "2026-12-31T14:39:50Z"
 ---
 ## What it is
 MCP server `Autotask PSA`, catalogued on PulseMCP. Gives AI assistants direct access to Kaseya Autotask PSA with 39 tools for tickets, time entries, companies, projects, and billing.

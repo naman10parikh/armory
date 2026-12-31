@@ -9,13 +9,13 @@ source_url: https://github.com/github/github-mcp-server
 license: MIT
 cli_compat: [claude, codex, cursor, gemini]
 maturity: stable
-stars: 35544
+stars: 35670
 eval_score: 1
 verified_at: 2026-05-26
 related: [slack-mcp, context7-mcp]
 tags: [github, vcs, issues, pull-requests, integration]
-forks: 5638
-pushed_at: "2026-12-24T16:24:22Z"
+forks: 5670
+pushed_at: "2026-12-31T05:51:50Z"
 mentions: 3
 ---
 

@@ -8,13 +8,13 @@ source_url: https://github.com/ltspace/dowse
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 54
+stars: 56
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-12-24T15:11:17Z"
+forks: 10
+pushed_at: "2026-12-31T10:21:00Z"
 ---
 ## What it is
 Windows-native full-disk search: file names, document contents, and text inside screenshots. Acrylic command palette on Alt+`. Rust · tantivy · Tauri. 本地全盘搜索：文件名、文档内容、截图文字。

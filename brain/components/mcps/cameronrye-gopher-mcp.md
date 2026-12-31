@@ -13,7 +13,7 @@ related: []
 tags: [mcp, search-data-extraction]
 stars: 16
 forks: 5
-pushed_at: "2026-12-22T05:05:27Z"
+pushed_at: "2026-12-29T02:26:07Z"
 ---
 ## What it is
 Modern, cross-platform MCP server enabling AI assistants to browse and interact with both Gopher protocol and Gemini protocol resources safely and efficiently. Features dual protocol support, TLS security, and structured content extraction.

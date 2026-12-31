@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 28
-pushed_at: "2026-12-23T04:58:42Z"
+pushed_at: "2026-12-30T11:31:10Z"
 ---
 ## What it is
 MCP server `OpenClaw`, catalogued on PulseMCP. Provides tools for interacting with the OpenClaw open-source game engine.

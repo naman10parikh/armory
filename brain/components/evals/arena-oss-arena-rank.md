@@ -8,7 +8,7 @@ source_url: https://github.com/Arena-OSS/arena-rank
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 131
+stars: 133
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

@@ -8,11 +8,11 @@ source_url: https://github.com/mbailey/voicemode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1546
+stars: 1555
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 224
+forks: 226
 pushed_at: "2026-12-22T04:28:33Z"
 ---
 ## What it is

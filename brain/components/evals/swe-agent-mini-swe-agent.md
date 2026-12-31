@@ -8,13 +8,13 @@ source_url: https://github.com/SWE-agent/mini-swe-agent
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10900
+stars: 11048
 eval_score: null
 mentions: 9
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 1511
+forks: 1545
 pushed_at: "2026-12-21T23:24:21Z"
 ---
 ## What it is

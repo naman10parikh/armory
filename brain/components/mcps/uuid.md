@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-21T08:42:18Z"
+pushed_at: "2026-12-28T09:04:07Z"
 ---
 ## What it is
 MCP server `UUID Generator`, catalogued on PulseMCP. Generates random UUID v4 strings on demand through a lightweight FastMCP server implementation.

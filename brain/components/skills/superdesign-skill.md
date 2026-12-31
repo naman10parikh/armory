@@ -8,8 +8,8 @@ source_url: https://github.com/superdesigndev/superdesign-skill
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1198
-forks: 96
+stars: 1233
+forks: 99
 eval_score: null
 mentions: null
 pushed_at: "2026-08-21T05:23:23Z"

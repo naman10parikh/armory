@@ -8,12 +8,12 @@ source_url: https://github.com/billy-enrizky/openbrowser-ai
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 460
+stars: 468
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
-pushed_at: "2026-12-25T08:23:23Z"
+forks: 45
+pushed_at: "2026-12-31T15:07:40Z"
 ---
 ## What it is
 MCP server `OpenBrowser`, catalogued on PulseMCP. AI-powered browser automation using CodeAgent and Chrome DevTools Protocol.

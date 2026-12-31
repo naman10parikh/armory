@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 13
-pushed_at: "2026-12-23T15:40:03Z"
+pushed_at: "2026-12-29T10:54:03Z"
 ---
 ## What it is
 MCP server `VMware AIops`, catalogued on PulseMCP. Full VMware vCenter and ESXi monitoring, operations, and VM lifecycle management.

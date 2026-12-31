@@ -8,13 +8,13 @@ source_url: https://github.com/ry-ops/starlink-enterprise-mcp-server
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T12:26:58Z"
+pushed_at: "2026-12-26T16:28:27Z"
 ---
 ## What it is
 Enables managing your Starlink terminal fleet through Claude AI using the Starlink Enterprise API, supporting terminal management, telemetry, data usage, and service line operations.

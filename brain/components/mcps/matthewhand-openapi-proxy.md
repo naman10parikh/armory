@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 42
+forks: 41
 pushed_at: "2026-12-12T20:28:00Z"
 ---
 ## What it is

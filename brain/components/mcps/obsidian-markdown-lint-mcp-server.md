@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T09:01:38Z"
+pushed_at: "2026-12-29T05:14:00Z"
 ---
 ## What it is
 An MCP server that lints, validates, and renders your Obsidian vault markdown — all inside Docker.

@@ -13,8 +13,8 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 mentions: null
-forks: 6
-pushed_at: "2026-12-25T11:05:57Z"
+forks: 7
+pushed_at: "2026-12-31T03:48:54Z"
 ---
 ## What it is
 MCP server `Longbridge`, catalogued on PulseMCP. Official Longbridge brokerage MCP for US and HK market data, trading, and portfolio analytics.

@@ -8,13 +8,13 @@ source_url: https://github.com/itallstartedwithaidea/ContextOS
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 30
+stars: 32
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-12-21T06:13:00Z"
+pushed_at: "2026-12-28T06:13:19Z"
 ---
 ## What it is
 Unified context intelligence layer for AI agents, enabling orchestration of memory, reasoning, and self-healing indexes with cognition primitives and churn-aware retrieval routing.

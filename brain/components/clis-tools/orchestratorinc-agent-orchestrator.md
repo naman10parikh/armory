@@ -8,14 +8,14 @@ source_url: https://github.com/OrchestratorInc/agent-orchestrator
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16197
+stars: 16356
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2204
-pushed_at: "2026-12-25T20:39:02Z"
+forks: 2235
+pushed_at: "2026-12-31T15:08:11Z"
 ---
 ## What it is
 Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.

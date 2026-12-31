@@ -15,7 +15,7 @@ verified_at: 2026-05-26
 related: [agentswarm, ceo-launch, ceo-launch-grid, recursive-grid]
 tags: [orchestration, grid, tmux, parallelism, dispatch]
 forks: 1
-pushed_at: "2026-12-25T13:54:53Z"
+pushed_at: "2026-12-31T07:22:58Z"
 ---
 
 ## What it is

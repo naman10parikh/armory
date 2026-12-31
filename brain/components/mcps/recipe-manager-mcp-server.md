@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-19T17:39:32Z"
+pushed_at: "2026-12-28T23:06:10Z"
 ---
 ## What it is
 Enables managing recipes via a web UI and MCP tools, allowing retrieval and saving of recipe data through natural language.

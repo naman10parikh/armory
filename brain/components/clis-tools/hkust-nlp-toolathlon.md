@@ -8,13 +8,13 @@ source_url: https://github.com/hkust-nlp/Toolathlon
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 525
+stars: 527
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 74
+forks: 75
 pushed_at: "2026-12-09T05:50:58Z"
 ---
 ## What it is

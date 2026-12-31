@@ -14,8 +14,8 @@ eval_score: null
 verified_at: 2026-05-26
 related: [obsidian-mcpvault, four-layer-memory, mem0-mcp]
 tags: [memory, knowledge-base, wiki, ingest, search, vault]
-forks: 5
-pushed_at: "2026-12-25T20:23:49Z"
+forks: 4
+pushed_at: "2026-12-31T07:34:07Z"
 ---
 
 ## What it is

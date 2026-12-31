@@ -8,12 +8,12 @@ source_url: https://github.com/obra/private-journal-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 498
+stars: 507
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 97
+forks: 99
 pushed_at: "2026-11-13T06:44:50Z"
 ---
 ## What it is

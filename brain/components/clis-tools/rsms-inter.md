@@ -8,13 +8,13 @@ source_url: https://github.com/rsms/inter
 license: OFL-1.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20238
+stars: 20250
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 503
+forks: 504
 pushed_at: "2024-11-19T03:16:13Z"
 ---
 ## What it is

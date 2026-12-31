@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T02:33:44Z"
+pushed_at: "2026-12-27T06:06:10Z"
 ---
 ## What it is
 MCP server `Customer Support AI`, catalogued on PulseMCP. Tools for building and operating AI-powered customer support workflows.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 16
-pushed_at: "2026-12-25T16:21:27Z"
+pushed_at: "2026-12-30T16:52:40Z"
 ---
 ## What it is
 Provides access to Unusual Whales market data including options flow, dark pool activity, congressional trades, and more via natural language queries.

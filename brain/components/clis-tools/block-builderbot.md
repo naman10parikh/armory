@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 27
-pushed_at: "2026-12-25T13:49:03Z"
+forks: 28
+pushed_at: "2026-12-31T04:46:50Z"
 ---
 ## What it is
 Incubating experimental AI projects to operate millions of lines of code

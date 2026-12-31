@@ -8,12 +8,12 @@ source_url: https://github.com/benseverndev-oss/goldenmatch
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 143
+stars: 144
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 21
-pushed_at: "2026-12-25T07:18:32Z"
+pushed_at: "2026-12-31T07:20:55Z"
 ---
 ## What it is
 MCP server `GoldenMatch`, catalogued on PulseMCP. Entity resolution toolkit for deduplication, record matching, golden records, and PPRL.

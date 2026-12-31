@@ -8,14 +8,14 @@ source_url: https://github.com/storytold/artcraft
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 44300
+stars: 44706
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6706
-pushed_at: "2026-12-24T11:11:43Z"
+forks: 6722
+pushed_at: "2026-12-30T20:10:34Z"
 ---
 ## What it is
 ArtCraft is an intentional crafting engine for artists, designers, and filmmakers

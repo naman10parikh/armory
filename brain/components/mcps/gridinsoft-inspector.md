@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-11-17T18:03:02Z"
+pushed_at: "2026-12-27T22:53:33Z"
 ---
 ## What it is
 MCP server `GridinSoft Website Inspector`, catalogued on PulseMCP. Website safety and trust analysis. Verify domain reputation and detect phishing.

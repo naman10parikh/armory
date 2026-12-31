@@ -8,11 +8,11 @@ source_url: https://github.com/raine/consult-llm
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 154
+stars: 155
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 22
+forks: 23
 pushed_at: "2026-12-22T20:56:05Z"
 ---
 ## What it is

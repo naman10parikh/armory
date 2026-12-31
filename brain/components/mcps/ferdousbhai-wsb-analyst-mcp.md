@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 32
 forks: 8
-pushed_at: "2026-12-25T05:53:33Z"
+pushed_at: "2026-12-30T06:37:03Z"
 ---
 ## What it is
 Reddit integration to analyze content on WallStreetBets community

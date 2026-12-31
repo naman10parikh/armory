@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-22T03:09:28Z"
+pushed_at: "2026-12-28T07:15:33Z"
 ---
 ## What it is
 MCP server `VastLint`, catalogued on PulseMCP. VAST XML validator MCP server that checks video ad tags against IAB VAST 2.0–4.3 specifications with 108 validation rules.

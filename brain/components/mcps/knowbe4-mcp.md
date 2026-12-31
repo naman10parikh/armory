@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-21T02:24:38Z"
+pushed_at: "2026-12-28T02:25:08Z"
 ---
 ## What it is
 MCP server for KnowBe4 — security awareness training, phishing simulation, and user risk management API integration

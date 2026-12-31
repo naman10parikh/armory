@@ -8,13 +8,13 @@ source_url: https://github.com/oomkapwn/enquire-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 37
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-12-25T12:30:20Z"
+pushed_at: "2026-12-31T14:52:59Z"
 ---
 ## What it is
 MCP server that exposes a local Obsidian vault as persistent, searchable memory for AI agents, with hybrid retrieval, reranker, and PDF support.

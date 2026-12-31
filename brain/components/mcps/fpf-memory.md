@@ -8,13 +8,13 @@ source_url: https://github.com/venikman/fpf-memory
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 12
+stars: 13
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-24T18:09:10Z"
+pushed_at: "2026-12-31T13:26:16Z"
 ---
 ## What it is
 This MCP server provides a deterministic index of the First Principles Framework (FPF) spec, enabling agents to query patterns, routes, and relations without vector databases.

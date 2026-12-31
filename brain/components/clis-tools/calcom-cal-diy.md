@@ -8,13 +8,13 @@ source_url: https://github.com/calcom/cal.diy
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 51092
+stars: 51193
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 16009
+forks: 16038
 pushed_at: "2026-12-25T12:21:41Z"
 ---
 ## What it is

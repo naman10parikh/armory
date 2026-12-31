@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-19T15:02:10Z"
+pushed_at: "2026-12-26T15:02:20Z"
 ---
 ## What it is
 MCP server `Telegram`, catalogued on PulseMCP. Integrates with Telegram through the MTProto API to send messages, retrieve chat histories, search conversations, manage notifications, and perform chat summarization using configurable LLM providers.

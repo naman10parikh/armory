@@ -8,13 +8,13 @@ source_url: https://github.com/Scormave/gramps-web-mcp
 license: AGPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 35
+stars: 38
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-24T14:59:27Z"
+pushed_at: "2026-12-31T14:24:44Z"
 ---
 ## What it is
 MCP server for Gramps Web. Gives AI agents structured, tool-based access to family trees through the Model Context Protocol. Built with .NET 8.

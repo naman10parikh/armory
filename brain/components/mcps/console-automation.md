@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 16
-pushed_at: "2026-12-24T04:38:26Z"
+pushed_at: "2026-12-31T06:48:15Z"
 ---
 ## What it is
 MCP server `Console Automation`, catalogued on PulseMCP. Enables interactive console sessions across multiple shell types (cmd, PowerShell, bash, zsh) with real-time output streaming, automatic error detection, and cross-platform process management for development workflows, system administration, and command-line automation.

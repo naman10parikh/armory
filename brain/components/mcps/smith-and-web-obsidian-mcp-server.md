@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 20
 forks: 3
-pushed_at: "2026-12-18T20:02:41Z"
+pushed_at: "2026-12-31T11:02:15Z"
 ---
 ## What it is
 SSE-enabled MCP server for remote Obsidian vault management with 29 tools for notes, directories, frontmatter, tags, search, and link operations. Docker-ready with health monitoring.

@@ -8,13 +8,13 @@ source_url: https://github.com/ihuzaifashoukat/x-use
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 192
+stars: 196
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 36
-pushed_at: "2026-12-22T15:24:40Z"
+pushed_at: "2026-12-28T04:29:19Z"
 ---
 ## What it is
 Multi-account X (Twitter) automation that drives a real Chrome session with your own cookies, so no X API key is needed. 32 tools for posting, replies, search, engagement, and media, with draft approval on by default.

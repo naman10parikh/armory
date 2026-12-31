@@ -8,7 +8,7 @@ source_url: https://github.com/YennNing/Awesome-Code-as-Agent-Harness-Papers
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 788
+stars: 789
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

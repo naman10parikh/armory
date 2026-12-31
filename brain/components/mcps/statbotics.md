@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-23T14:22:14Z"
+pushed_at: "2026-12-30T07:04:33Z"
 ---
 ## What it is
 MCP server `Statbotics`, catalogued on PulseMCP. Provides access to FIRST Robotics Competition statistical data including team EPA ratings, event predictions, and match analytics.

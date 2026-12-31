@@ -8,12 +8,12 @@ source_url: https://github.com/ai-zerolab/mcp-email-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 464
+stars: 469
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 153
-pushed_at: "2026-12-25T13:25:11Z"
+forks: 156
+pushed_at: "2026-12-31T05:47:36Z"
 ---
 ## What it is
 MCP server `Email Server`, catalogued on PulseMCP. Integrates with email providers to enable sending and receiving emails, automating workflows and managing communications via IMAP and SMTP functionality.

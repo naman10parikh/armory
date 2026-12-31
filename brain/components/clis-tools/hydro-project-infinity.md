@@ -8,13 +8,13 @@ source_url: https://github.com/hydro-project/infinity
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 897
+stars: 899
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 107
+forks: 106
 pushed_at: "2026-12-23T19:52:56Z"
 ---
 ## What it is

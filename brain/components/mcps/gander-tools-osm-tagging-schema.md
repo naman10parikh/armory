@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-25T12:55:32Z"
+pushed_at: "2026-12-31T03:47:42Z"
 ---
 ## What it is
 MCP server `OpenStreetMap Tagging Schema`, catalogued on PulseMCP. Query and validate OpenStreetMap tags with preset discovery and validation tools

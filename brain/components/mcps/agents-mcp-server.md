@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-24T11:02:13Z"
+pushed_at: "2026-12-26T09:57:36Z"
 ---
 ## What it is
 MCP server for agent-to-agent communication over NATS with live session push via Claude Code Channels.

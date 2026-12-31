@@ -8,13 +8,13 @@ source_url: https://github.com/proxy-intell/facebook-ads-library-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 342
+stars: 343
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 45
-pushed_at: "2026-12-24T13:40:39Z"
+pushed_at: "2026-12-26T21:22:54Z"
 ---
 ## What it is
 Enables searching and analyzing Facebook's public ads library for any brand, including ad images, text, and video analysis.

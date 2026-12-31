@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-22T16:42:13Z"
+pushed_at: "2026-12-31T13:04:43Z"
 ---
 ## What it is
 MCP server `GLEIF LEI`, catalogued on PulseMCP. Accesses the GLEIF LEI database for company verification, KYC, and ownership research.

@@ -8,13 +8,13 @@ source_url: https://github.com/AminBlg/SimpleEnglish
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4932
+stars: 4964
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 224
+forks: 223
 pushed_at: "2026-12-25T11:54:40Z"
 ---
 ## What it is

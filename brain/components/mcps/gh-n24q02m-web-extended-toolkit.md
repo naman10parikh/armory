@@ -8,12 +8,12 @@ source_url: https://github.com/n24q02m/wet-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 29
+stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-24T18:57:55Z"
+pushed_at: "2026-12-31T01:56:04Z"
 ---
 ## What it is
 MCP server `Web Extended Toolkit`, catalogued on PulseMCP. Web search, content extraction, academic research, and library documentation indexing.

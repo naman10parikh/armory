@@ -8,14 +8,14 @@ source_url: https://github.com/NousResearch/hermes-agent
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 276196
+stars: 278513
 eval_score: null
 mentions: 56
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 63386
-pushed_at: "2026-12-25T20:34:12Z"
+forks: 64007
+pushed_at: "2026-12-31T15:01:45Z"
 ---
 ## What it is
 The agent that grows with you

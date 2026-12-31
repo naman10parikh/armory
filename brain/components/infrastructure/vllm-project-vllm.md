@@ -8,14 +8,14 @@ source_url: https://github.com/vllm-project/vllm
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: stable
-stars: 99587
+stars: 99961
 eval_score: null
 mentions: 18
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 26823
-pushed_at: "2026-12-25T18:34:14Z"
+forks: 27105
+pushed_at: "2026-12-31T14:44:56Z"
 ---
 ## What it is
 A high-throughput and memory-efficient inference and serving engine for LLMs

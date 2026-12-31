@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-11-28T15:14:51Z"
+forks: 3
+pushed_at: "2026-12-31T12:13:33Z"
 ---
 ## What it is
 Will this AI model fit on your Mac?

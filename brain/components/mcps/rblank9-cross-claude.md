@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 21
-pushed_at: "2026-12-23T04:01:19Z"
+pushed_at: "2026-12-30T16:00:08Z"
 ---
 ## What it is
 MCP server `Cross-Claude`, catalogued on PulseMCP. Message bus enabling communication between AI instances across platforms through shared channels, threaded conversations, and data exchange with both local SQLite and cloud PostgreSQL modes.

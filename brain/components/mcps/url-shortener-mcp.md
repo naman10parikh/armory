@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T18:15:59Z"
+pushed_at: "2026-12-31T04:52:57Z"
 ---
 ## What it is
 Enables URL shortening and management through MCP, allowing creation of short links with optional tags and expiry, search, and stats.

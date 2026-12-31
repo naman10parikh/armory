@@ -8,12 +8,12 @@ source_url: https://github.com/pipeboard-co/meta-ads-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1418
+stars: 1420
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 296
-pushed_at: "2026-12-01T13:32:05Z"
+pushed_at: "2026-12-29T12:46:04Z"
 ---
 ## What it is
 MCP server `Meta Ads API`, catalogued on PulseMCP. Provides a bridge to Facebook's Marketing API for analyzing ad campaigns, reviewing creatives, and monitoring metrics through secure OAuth authentication

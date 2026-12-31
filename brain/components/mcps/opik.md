@@ -8,12 +8,12 @@ source_url: https://github.com/comet-ml/opik-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 226
+stars: 227
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 38
-pushed_at: "2026-12-25T06:45:17Z"
+forks: 39
+pushed_at: "2026-12-30T14:50:06Z"
 mentions: 1
 ---
 ## What it is

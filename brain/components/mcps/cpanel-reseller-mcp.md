@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T10:07:14Z"
+pushed_at: "2026-12-29T16:59:10Z"
 ---
 ## What it is
 Enables secure management of a cPanel reseller account, including account operations, diagnostics, and governance with RBAC and audit trails.

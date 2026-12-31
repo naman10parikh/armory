@@ -8,13 +8,13 @@ source_url: https://github.com/Vladimir-Human/ru-marketplace-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 259
+stars: 272
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 47
-pushed_at: "2026-12-24T04:16:28Z"
+forks: 50
+pushed_at: "2026-12-31T15:00:24Z"
 ---
 ## What it is
 MCP server that reads product data from Russian and Chinese marketplaces (Wildberries, Ozon, Yandex Market, Avito, etc.) — prices, availability, ratings, reviews, and seller details — with price comparison across sources. Requires no API keys; some sources use your Chrome session for anti-bot access

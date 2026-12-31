@@ -8,14 +8,14 @@ source_url: https://github.com/router-for-me/CLIProxyAPI
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 61304
+stars: 61576
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9384
-pushed_at: "2026-12-25T12:48:43Z"
+forks: 9414
+pushed_at: "2026-12-31T13:39:26Z"
 ---
 ## What it is
 Wrap Antigravity, ChatGPT Codex, Claude Code, Grok Build, Muse Code, Devin as an OpenAI/Gemini/Claude/Codex compatible API service, allowing you to enjoy the free Gemini Series, GPT Series, Grok Series, Claude model through API

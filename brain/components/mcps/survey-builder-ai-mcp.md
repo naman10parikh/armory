@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T02:36:12Z"
+pushed_at: "2026-12-27T06:12:43Z"
 ---
 ## What it is
 Enables creating surveys, validating questions, collecting responses, and generating analysis reports.

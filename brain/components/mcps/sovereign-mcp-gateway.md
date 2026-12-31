@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-25T01:08:50Z"
+pushed_at: "2026-12-29T01:50:40Z"
 ---
 ## What it is
 Acts as a gating proxy for MCP servers, merging tools and applying policy, verification, and audit layers.

@@ -8,11 +8,11 @@ source_url: https://github.com/googleapis/gcloud-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 972
+stars: 973
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 92
+forks: 93
 pushed_at: "2026-10-17T19:03:01Z"
 ---
 ## What it is

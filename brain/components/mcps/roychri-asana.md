@@ -8,11 +8,11 @@ source_url: https://github.com/roychri/mcp-server-asana
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 149
+stars: 150
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 71
+forks: 70
 pushed_at: "2026-05-10T14:47:21Z"
 ---
 ## What it is

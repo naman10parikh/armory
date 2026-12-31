@@ -8,13 +8,13 @@ source_url: https://github.com/ARISE-Initiative/robosuite
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2769
+stars: 2776
 eval_score: 0
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 828
+forks: 837
 pushed_at: "2026-12-14T21:33:23Z"
 ---
 ## What it is

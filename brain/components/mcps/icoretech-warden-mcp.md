@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, security]
-stars: 40
+stars: 41
 forks: 8
-pushed_at: "2026-12-24T02:00:26Z"
+pushed_at: "2026-12-31T08:43:08Z"
 ---
 ## What it is
 MCP server for Bitwarden and Vaultwarden vault management. Search, create, edit, and organize logins, notes, cards, identities, SSH keys, folders, collections, attachments, and Sends via the official `bw` CLI.

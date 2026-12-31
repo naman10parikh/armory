@@ -8,13 +8,13 @@ source_url: https://github.com/ryaker/outlook-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 469
+stars: 472
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 166
-pushed_at: "2026-03-30T19:25:20Z"
+forks: 167
+pushed_at: "2026-12-26T21:48:10Z"
 ---
 ## What it is
 Connects Claude with Microsoft 365 services including Outlook, OneDrive, and Power Automate, enabling email, calendar, files, and flow management through natural language.

@@ -8,13 +8,13 @@ source_url: https://github.com/karpathy/nanochat
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 61607
+stars: 61704
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 8655
+forks: 8680
 pushed_at: "2026-09-07T20:06:43Z"
 ---
 ## What it is

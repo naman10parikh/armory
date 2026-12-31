@@ -8,13 +8,13 @@ source_url: https://github.com/Bjern/jw-org-mcp
 license: GPL 3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-22T04:27:25Z"
+pushed_at: "2026-12-27T14:45:38Z"
 ---
 ## What it is
 An MCP server that provides controlled, verifiable access to official jw.org content, enabling AI applications to search articles, retrieve full articles, and lookup scriptures without hallucinations.

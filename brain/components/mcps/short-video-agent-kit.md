@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-25T11:23:51Z"
+pushed_at: "2026-12-30T16:08:29Z"
 ---
 ## What it is
 Provider-neutral short-form AI video toolkit for agents: Sora, Gemini Veo, xAI/Grok and Seedance.

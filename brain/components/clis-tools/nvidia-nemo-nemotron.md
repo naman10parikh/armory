@@ -8,13 +8,13 @@ source_url: https://github.com/NVIDIA-NeMo/Nemotron
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2784
+stars: 2924
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 590
+forks: 608
 pushed_at: "2026-12-22T15:25:05Z"
 ---
 ## What it is

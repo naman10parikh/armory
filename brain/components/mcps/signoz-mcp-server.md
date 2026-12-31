@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 58
-pushed_at: "2026-12-25T17:40:11Z"
+forks: 60
+pushed_at: "2026-12-30T06:26:13Z"
 ---
 ## What it is
 Enables AI assistants and LLMs to query SigNoz observability data (metrics, traces, logs, alerts, dashboards) using natural language.

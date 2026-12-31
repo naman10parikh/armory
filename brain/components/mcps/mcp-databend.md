@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 3
-pushed_at: "2026-05-08T12:59:48Z"
+forks: 5
+pushed_at: "2026-12-28T09:21:09Z"
 ---
 ## What it is
 Enables AI agents to connect to Databend databases safely with a session sandbox that keeps production read-only while agents experiment.

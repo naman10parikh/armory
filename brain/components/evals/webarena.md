@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, agents, browser, benchmark]
-forks: 256
+forks: 255
 pushed_at: "2025-11-26T21:16:00Z"
 mentions: 2
 ---

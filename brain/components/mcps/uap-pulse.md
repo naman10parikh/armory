@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-08-29T10:43:23Z"
+pushed_at: "2026-12-30T13:10:01Z"
 ---
 ## What it is
 Search and map declassified Pentagon UAP/UFO files from the PURSUE release.

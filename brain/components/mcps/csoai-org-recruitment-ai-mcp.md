@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T02:35:47Z"
+pushed_at: "2026-12-27T06:10:38Z"
 ---
 ## What it is
 MCP server `Recruitment AI`, catalogued on PulseMCP. Python MCP server for recruitment management and talent acquisition tools.

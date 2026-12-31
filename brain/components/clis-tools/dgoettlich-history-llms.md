@@ -8,7 +8,7 @@ source_url: https://github.com/DGoettlich/history-llms
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1810
+stars: 1808
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

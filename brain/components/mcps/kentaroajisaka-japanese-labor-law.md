@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-21T06:00:27Z"
+pushed_at: "2026-12-29T01:45:39Z"
 ---
 ## What it is
 MCP server `Japanese Labor Law`, catalogued on PulseMCP. Retrieves Japanese labor and social insurance laws, MHLW administrative notices, and JAISH safety regulations from government databases.

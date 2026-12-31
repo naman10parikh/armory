@@ -8,14 +8,14 @@ source_url: https://github.com/netbox-community/netbox
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 22210
+stars: 22237
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3222
-pushed_at: "2026-12-24T15:33:05Z"
+forks: 3228
+pushed_at: "2026-12-30T15:41:13Z"
 ---
 ## What it is
 The premier source of truth powering network automation. Open source under Apache 2. Try NetBox Cloud free: https://netboxlabs.com/products/free-netbox-cloud/

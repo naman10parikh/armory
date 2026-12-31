@@ -8,14 +8,14 @@ source_url: https://github.com/duckdb/duckdb
 license: MIT
 cli_compat: []
 maturity: stable
-stars: 44437
+stars: 44719
 eval_score: 1
 mentions: null
 verified_at: 2026-12-25
 related: []
 tags: [data-db]
-forks: 4416
-pushed_at: "2026-12-24T15:36:45Z"
+forks: 4461
+pushed_at: "2026-12-31T14:57:51Z"
 ---
 
 # duckdb

@@ -8,11 +8,11 @@ source_url: https://github.com/aipotheosis-labs/aci
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4947
+stars: 4948
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 493
+forks: 494
 pushed_at: "2026-12-01T19:12:31Z"
 ---
 ## What it is

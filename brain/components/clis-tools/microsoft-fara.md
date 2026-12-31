@@ -8,7 +8,7 @@ source_url: https://github.com/microsoft/fara
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6266
+stars: 6267
 eval_score: null
 mentions: 5
 verified_at: 2026-12-25

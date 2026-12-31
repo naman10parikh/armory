@@ -8,7 +8,7 @@ source_url: https://github.com/yebof/quant-agent
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16
+stars: 17
 eval_score: null
 mentions: 1
 verified_at: 2026-10-25

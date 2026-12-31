@@ -8,13 +8,13 @@ source_url: https://github.com/PufferAI/PufferLib
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7154
+stars: 7159
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 660
+forks: 661
 pushed_at: "2026-12-09T20:32:34Z"
 ---
 ## What it is

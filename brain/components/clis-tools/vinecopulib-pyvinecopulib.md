@@ -8,14 +8,14 @@ source_url: https://github.com/vinecopulib/pyvinecopulib
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 134
+stars: 135
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 26
-pushed_at: "2026-12-06T19:15:58Z"
+pushed_at: "2026-12-29T19:11:59Z"
 ---
 ## What it is
 A Python library for vine copula models

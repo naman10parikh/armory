@@ -8,13 +8,13 @@ source_url: https://github.com/rakyll/hey
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20847
+stars: 20853
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1328
+forks: 1331
 pushed_at: "2026-01-10T20:54:51Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-23T08:45:50Z"
+pushed_at: "2026-12-26T17:25:08Z"
 ---
 ## What it is
 MCP server `4get`, catalogued on PulseMCP. Integrates with the 4get meta search engine to provide privacy-focused web, image, and news searches through a search aggregator that maintains user privacy while accessing results from multiple sources with built-in rate limiting resilience and caching optimization.

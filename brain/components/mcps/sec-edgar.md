@@ -8,11 +8,11 @@ source_url: https://github.com/stefanoamorelli/sec-edgar-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 398
+stars: 400
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 103
+forks: 104
 pushed_at: "2026-11-01T10:09:28Z"
 ---
 ## What it is

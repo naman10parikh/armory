@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T02:36:19Z"
+pushed_at: "2026-12-27T06:13:06Z"
 ---
 ## What it is
 Translates text, detects languages, and compares translations across multiple languages using a built-in phrase dictionary.

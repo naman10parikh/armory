@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 27
-pushed_at: "2026-12-12T10:48:10Z"
+pushed_at: "2026-12-26T10:43:10Z"
 ---
 ## What it is
 Authenticated email service MCP for AI agents.

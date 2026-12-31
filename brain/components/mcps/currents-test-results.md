@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-12-24T17:15:53Z"
+pushed_at: "2026-12-27T18:30:42Z"
 ---
 ## What it is
 MCP server `Currents Test Results`, catalogued on PulseMCP. Provides a bridge to Currents test results platform, enabling AI to analyze failing tests, optimize test suites, and troubleshoot CI/CD pipeline issues through direct access to test execution data.

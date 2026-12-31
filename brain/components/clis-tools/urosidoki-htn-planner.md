@@ -8,14 +8,14 @@ source_url: https://github.com/urosidoki/htn_planner
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 397
+stars: 398
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 29
-pushed_at: "2026-12-06T20:48:13Z"
+pushed_at: "2026-12-29T22:21:13Z"
 ---
 ## What it is
 Ahead-of-time compiled HTN planner and C++ SDK for game AI.

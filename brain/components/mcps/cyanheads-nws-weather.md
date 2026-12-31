@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-15T14:37:06Z"
+pushed_at: "2026-12-29T19:53:14Z"
 ---
 ## What it is
 MCP server `NWS Weather`, catalogued on PulseMCP. Real-time US weather data via the National Weather Service API — forecasts, alerts, and observations.

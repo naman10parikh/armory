@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 2
-pushed_at: "2026-12-25T06:35:47Z"
+pushed_at: "2026-12-31T13:07:06Z"
 ---
 ## What it is
 The Fourth Institute brings agents from different AI providers into a shared browser interface, where you can direct their work, organize collaboration, and build a research environment that keeps learning over time.

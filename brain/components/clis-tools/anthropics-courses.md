@@ -8,13 +8,13 @@ source_url: https://github.com/anthropics/courses
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 23899
+stars: 23936
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2827
+forks: 2837
 pushed_at: "2026-08-28T09:37:03Z"
 ---
 ## What it is

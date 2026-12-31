@@ -8,13 +8,13 @@ source_url: https://github.com/CursorTouch/MacOS-MCP
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 277
+stars: 279
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 46
-pushed_at: "2026-12-21T09:57:26Z"
+forks: 47
+pushed_at: "2026-12-30T03:13:55Z"
 ---
 ## What it is
 A lightweight MCP server that bridges AI agents and macOS, enabling automation of file navigation, application control, UI interaction, browser automation, and system operations.

@@ -8,14 +8,14 @@ source_url: https://github.com/audacity/audacity
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19459
+stars: 19525
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2808
-pushed_at: "2026-12-25T09:08:28Z"
+forks: 2813
+pushed_at: "2026-12-31T13:39:44Z"
 ---
 ## What it is
 Audio Editor

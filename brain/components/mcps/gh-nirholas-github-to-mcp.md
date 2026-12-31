@@ -8,12 +8,12 @@ source_url: https://github.com/nirholas/github-to-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 36
+stars: 37
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-12-21T14:00:54Z"
+forks: 7
+pushed_at: "2026-12-26T00:57:14Z"
 ---
 ## What it is
 MCP server `GitHub to MCP Converter`, catalogued on PulseMCP. Convert any GitHub repository into an MCP server with automatic tool generation.

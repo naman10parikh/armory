@@ -8,14 +8,14 @@ source_url: https://github.com/microsoft/SkillOpt
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20300
+stars: 20419
 eval_score: null
 mentions: 14
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 1918
-pushed_at: "2026-12-25T02:11:53Z"
+forks: 1941
+pushed_at: "2026-12-31T02:12:51Z"
 ---
 ## What it is
 SkillOpt is a text-space optimizer that trains reusable natural-language skills for frozen LLM agents through trajectory-driven edits, validation-gated updates, and deployable best_skill.md artifacts.

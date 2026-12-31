@@ -8,12 +8,12 @@ source_url: https://github.com/dhamma-seeker/tripitaka-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 12
+stars: 13
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-20T07:25:15Z"
+pushed_at: "2026-12-31T08:41:28Z"
 ---
 ## What it is
 MCP server `Tripitaka`, catalogued on PulseMCP. Search and cite the full Pāli Canon across 444,000 segments with hybrid keyword and semantic search.

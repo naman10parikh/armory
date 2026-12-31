@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-25T06:08:51Z"
+pushed_at: "2026-12-31T03:21:07Z"
 ---
 ## What it is
 MCP server `Memo`, catalogued on PulseMCP. Persistent local semantic memory for AI agents using MLX on Apple Silicon, with Obsidian-compatible markdown storage.

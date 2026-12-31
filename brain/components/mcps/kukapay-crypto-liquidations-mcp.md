@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, finance-fintech]
-stars: 8
+stars: 9
 forks: 6
 pushed_at: "2025-05-06T08:53:13Z"
 ---

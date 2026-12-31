@@ -8,13 +8,13 @@ source_url: https://github.com/aisa-group/posttrainbench
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 649
+stars: 651
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 76
+forks: 77
 pushed_at: "2026-12-24T14:55:44Z"
 ---
 ## What it is

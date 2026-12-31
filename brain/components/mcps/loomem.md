@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-24T13:04:51Z"
+pushed_at: "2026-12-29T21:22:46Z"
 ---
 ## What it is
 { "mcpServers": { "loomem": { "command": "loomem-cli", "args": ["mcp-stdio", "--url", "http://127.0.0.1:3030"] } } }

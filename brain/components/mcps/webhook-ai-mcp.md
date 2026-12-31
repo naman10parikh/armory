@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T02:36:30Z"
+pushed_at: "2026-12-27T06:14:18Z"
 ---
 ## What it is
 Webhook management and debugging. Validate signatures, log events, replay, and analyze webhook traffic.

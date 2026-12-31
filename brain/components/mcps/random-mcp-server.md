@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T20:19:24Z"
+pushed_at: "2026-12-30T21:00:15Z"
 ---
 ## What it is
 An MCP server that returns random JSON things — people, words, values, coordinates, and an always-empty list.

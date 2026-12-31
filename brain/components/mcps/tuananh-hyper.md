@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 67
-pushed_at: "2026-12-24T17:36:35Z"
+pushed_at: "2026-12-29T05:00:08Z"
 ---
 ## What it is
 MCP server `Hyper`, catalogued on PulseMCP. Enhance this server with plugins written in any WebAssembly-compatible programming language.

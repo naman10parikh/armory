@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T20:38:13Z"
+pushed_at: "2026-12-25T21:16:10Z"
 ---
 ## What it is
 Provides tools to discover and summarize French open energy data from multiple public sources, including electricity mix helpers.

@@ -8,14 +8,14 @@ source_url: https://github.com/MiG-NJU/MiniSkydive
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1367
+stars: 1841
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 176
-pushed_at: "2026-12-25T09:37:33Z"
+forks: 258
+pushed_at: "2026-12-31T01:36:48Z"
 ---
 ## What it is
 ✨✨MiniSkydive: Exploring Open-Source Full-Duplex Agents for Real-Time Computer Use and Interaction

@@ -8,11 +8,11 @@ source_url: https://github.com/codergamester/mcp-unity
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2025
+stars: 2026
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 251
+forks: 252
 pushed_at: "2026-10-11T12:20:40Z"
 ---
 ## What it is

@@ -8,7 +8,7 @@ source_url: https://github.com/dmmulroy/anti-slop
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 6820
+stars: 6862
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

@@ -8,14 +8,14 @@ source_url: https://github.com/deepseek-ai/deepseek-harness
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 300309
+stars: 303295
 eval_score: null
 mentions: 15
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 37857
-pushed_at: "2026-12-23T13:48:56Z"
+forks: 38237
+pushed_at: "2026-12-29T13:05:22Z"
 ---
 ## What it is
 DeepSeek Harness: Everything is a Plugin.

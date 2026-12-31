@@ -8,13 +8,13 @@ source_url: https://github.com/disler/super-simple-software-factory
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1129
+stars: 1135
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 288
+forks: 290
 pushed_at: "2026-08-04T13:43:58Z"
 ---
 ## What it is

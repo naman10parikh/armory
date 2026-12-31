@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 28
 forks: 37
-pushed_at: "2026-12-18T14:04:26Z"
+pushed_at: "2026-12-29T13:31:49Z"
 ---
 ## What it is
 Cybersecurity reconnaissance server for Claude. WHOIS lookup, DNS enumeration with subdomain brute-forcing, Nmap port scanning with service detection, SSL/TLS certificate inspection, technology stack fingerprinting, CVE lookup, and IP reputation checking. Runs fully locally via FastMCP.

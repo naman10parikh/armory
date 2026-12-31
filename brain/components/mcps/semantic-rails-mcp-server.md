@@ -8,13 +8,13 @@ source_url: https://github.com/semantic-rails/semantic-rails
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T21:19:53Z"
+pushed_at: "2026-12-30T23:09:58Z"
 ---
 ## What it is
 Enables agents to interact with a governed semantic layer for querying and authoring metrics, providing tools for discovery, planning, validation, and execution of analytics queries.

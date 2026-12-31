@@ -12,8 +12,8 @@ stars: 192
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 37
-pushed_at: "2026-12-24T11:50:13Z"
+forks: 38
+pushed_at: "2026-12-31T02:13:08Z"
 ---
 ## What it is
 MCP server `Code Assistant`, catalogued on PulseMCP. Rust-based code exploration server that enables reading, writing, and understanding codebases through autonomous navigation, file summarization, and multi-provider LLM support.

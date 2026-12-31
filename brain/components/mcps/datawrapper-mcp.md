@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 13
-pushed_at: "2026-12-24T21:18:30Z"
+pushed_at: "2026-12-31T15:09:08Z"
 ---
 ## What it is
 Enables AI assistants to create, update, publish, and manage Datawrapper charts via the Model Context Protocol.

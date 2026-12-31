@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
 forks: 5
-pushed_at: "2026-12-08T09:58:20Z"
+pushed_at: "2026-12-29T09:53:31Z"
 ---
 ## What it is
 A continual learning benchmark built on the three ARC-AGI editions

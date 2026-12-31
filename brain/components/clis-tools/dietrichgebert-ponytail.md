@@ -8,13 +8,13 @@ source_url: https://github.com/DietrichGebert/ponytail
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 219668
+stars: 223067
 eval_score: null
 mentions: 5
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 13010
+forks: 13312
 pushed_at: "2026-12-14T17:44:57Z"
 ---
 ## What it is

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, monitoring]
-stars: 445
-forks: 31
-pushed_at: "2026-12-24T11:37:00Z"
+stars: 452
+forks: 32
+pushed_at: "2026-12-30T09:35:21Z"
 ---
 ## What it is
 All-in-one homelab management MCP server. Monitor system resources, manage Docker containers, Wake-on-LAN, scan networks, check open ports, and run alerts — across multiple servers via SSH. Single 10MB binary, zero dependencies.

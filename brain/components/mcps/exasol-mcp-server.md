@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-23T14:43:05Z"
+pushed_at: "2026-12-28T03:09:05Z"
 ---
 ## What it is
 Provides an LLM access to the Exasol database via MCP tools, enabling reading of database metadata and execution of data reading queries.

@@ -8,14 +8,14 @@ source_url: https://github.com/databricks-solutions/consort
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 44
+stars: 45
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 15
-pushed_at: "2026-12-25T15:30:10Z"
+forks: 16
+pushed_at: "2026-12-30T15:30:07Z"
 ---
 ## What it is
 Consort keeps AI-written code clean and correct: a coordinated ensemble of role agents, spec-first and test-driven, driven by a deterministic state machine against live branches of a real Lakebase database. Engineering discipline is no longer left to the whim of a model. Consort enforces it.

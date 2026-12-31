@@ -8,14 +8,14 @@ source_url: https://github.com/esphome/esphome
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 12354
+stars: 12408
 eval_score: 1
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5927
-pushed_at: "2026-12-25T19:40:24Z"
+forks: 5946
+pushed_at: "2026-12-31T14:40:33Z"
 ---
 ## What it is
 ESPHome is a system to control your ESP32, ESP8266, BK72xx, RP2040 by simple yet powerful configuration files and control them remotely through Home Automation systems.

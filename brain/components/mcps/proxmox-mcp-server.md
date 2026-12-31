@@ -8,13 +8,13 @@ source_url: https://github.com/ry-ops/proxmox-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 180
+stars: 196
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 26
-pushed_at: "2026-12-21T12:18:04Z"
+forks: 28
+pushed_at: "2026-12-28T15:18:30Z"
 ---
 ## What it is
 Enables interaction with Proxmox VE for managing VMs, containers, storage, and cluster resources via natural language through the Model Context Protocol.

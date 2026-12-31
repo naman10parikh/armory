@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-21T11:34:43Z"
+pushed_at: "2026-12-30T17:15:43Z"
 ---
 ## What it is
 MCP server `IBGE Brazil`, catalogued on PulseMCP. Brazilian IBGE statistical data — locations, census, demographics, and geographic boundaries.

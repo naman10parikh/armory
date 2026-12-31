@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 18
-pushed_at: "2026-12-18T20:52:36Z"
+pushed_at: "2026-12-30T06:42:03Z"
 ---
 ## What it is
 MCP server `LibSQL Memory`, catalogued on PulseMCP. Provides a LibSQL-based persistent memory database for storing and retrieving knowledge graph entities and relations across conversations.

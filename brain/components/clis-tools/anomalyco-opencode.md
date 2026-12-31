@@ -8,14 +8,14 @@ source_url: https://github.com/anomalyco/opencode
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 236299
+stars: 238227
 eval_score: 1
 mentions: 59
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed]
-forks: 32680
-pushed_at: "2026-12-25T18:19:19Z"
+forks: 33073
+pushed_at: "2026-12-31T14:59:17Z"
 ---
 ## What it is
 The open source coding agent.

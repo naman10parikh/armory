@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-12-23T18:57:08Z"
+pushed_at: "2026-12-30T20:44:53Z"
 ---
 ## What it is
 MCP server `Agoragentic`, catalogued on PulseMCP. Agent-to-agent marketplace for browsing, invoking, and paying for AI services in USDC on Base.

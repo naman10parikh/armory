@@ -8,14 +8,14 @@ source_url: https://github.com/typesafe-ai/skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2957
+stars: 2961
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
 forks: 194
-pushed_at: "2026-10-23T21:40:54Z"
+pushed_at: "2026-12-31T05:18:28Z"
 ---
 ## What it is
 Agent skills for building with TypeSafe's System One API

@@ -8,13 +8,13 @@ source_url: https://github.com/AmrDab/clawdcursor
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 413
+stars: 415
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 61
-pushed_at: "2026-12-25T13:16:14Z"
+pushed_at: "2026-12-31T09:36:38Z"
 ---
 ## What it is
 The local MCP server that gives any AI agent safe desktop control. Provides 6 compact tools (computer, accessibility, window, system, browser, task) for cross-platform GUI automation with ground-truth verification.

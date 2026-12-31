@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-25T15:18:27Z"
+pushed_at: "2026-12-29T07:07:32Z"
 ---
 ## What it is
 MCP server `RagCode`, catalogued on PulseMCP. Privacy-first semantic code search using local Ollama and Qdrant vector storage for multi-language repository understanding

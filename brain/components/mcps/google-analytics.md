@@ -8,11 +8,11 @@ source_url: https://github.com/googleanalytics/google-analytics-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4055
+stars: 4076
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 832
+forks: 840
 pushed_at: "2026-12-21T14:30:09Z"
 ---
 ## What it is

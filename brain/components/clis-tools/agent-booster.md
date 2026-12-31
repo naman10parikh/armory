@@ -9,13 +9,13 @@ source_url: https://github.com/naman10parikh/agent-booster
 license: MIT
 cli_compat: [claude, codex, cursor]
 maturity: beta
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-26
 related: [batch-operations, claude-harness]
 tags: [code-transform, deterministic, zero-llm, tooling, efficiency]
 forks: 0
-pushed_at: "2026-12-25T20:26:05Z"
+pushed_at: "2026-12-31T07:23:27Z"
 ---
 
 ## What it is

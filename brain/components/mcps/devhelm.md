@@ -12,8 +12,8 @@ stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 0
-pushed_at: "2026-12-24T12:39:13Z"
+forks: 1
+pushed_at: "2026-12-29T13:38:15Z"
 ---
 ## What it is
 MCP server `DevHelm`, catalogued on PulseMCP. AI coding assistant integration for DevHelm uptime monitoring, incident management, and alerting.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-18T17:47:05Z"
+pushed_at: "2026-12-31T12:07:35Z"
 ---
 ## What it is
 MCP server `PageBolt`, catalogued on PulseMCP. Take screenshots, generate PDFs, create OG images, inspect pages, and record demo videos via the PageBolt web capture API.

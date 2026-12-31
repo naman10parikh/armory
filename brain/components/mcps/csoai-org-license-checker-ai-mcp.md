@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T02:34:51Z"
+pushed_at: "2026-12-27T06:07:14Z"
 ---
 ## What it is
 MCP server `License Checker AI`, catalogued on PulseMCP. Python MCP server for software license compliance checking.

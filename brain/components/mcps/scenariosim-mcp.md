@@ -8,13 +8,13 @@ source_url: https://github.com/inity13/scenariosim-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-10-20T08:37:25Z"
+pushed_at: "2026-12-30T14:18:58Z"
 ---
 ## What it is
 A deterministic what-if scenario simulation MCP server that projects business metrics over time with exact decimal arithmetic, offering sensitivity analysis and break-even solving.

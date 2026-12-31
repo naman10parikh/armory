@@ -8,13 +8,13 @@ source_url: https://github.com/rbutera/harness-bridge
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-25T10:58:16Z"
+pushed_at: "2026-12-26T07:31:55Z"
 ---
 ## What it is
 Bridges Claude Code and OpenAI Codex through MCP, allowing cross-harness querying, code review, explanation, and implementation delegation.

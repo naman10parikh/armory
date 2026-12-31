@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-23T14:32:18Z"
+pushed_at: "2026-12-30T07:04:05Z"
 ---
 ## What it is
 MCP server `The Blue Alliance`, catalogued on PulseMCP. Access FIRST Robotics Competition team, event, and match data

@@ -8,13 +8,13 @@ source_url: https://github.com/brave/brave-search-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1662
+stars: 1675
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
-forks: 249
-pushed_at: "2026-12-20T01:10:00Z"
+forks: 254
+pushed_at: "2026-12-31T14:24:29Z"
 mentions: 1
 ---
 ## What it is

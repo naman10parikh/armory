@@ -8,13 +8,13 @@ source_url: https://github.com/githits-com/githits-cli
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 160
+stars: 161
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-12-25T14:59:52Z"
+forks: 17
+pushed_at: "2026-12-30T22:54:46Z"
 ---
 ## What it is
 Enables AI coding agents to search and access open-source code, documentation, and package information via a local MCP server.

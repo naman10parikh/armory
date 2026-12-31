@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-01T18:48:13Z"
+pushed_at: "2026-12-29T09:26:00Z"
 ---
 ## What it is
 Provides internationalization MCP tools enabling AI agents to perform translations, locale management, and i18n operations.

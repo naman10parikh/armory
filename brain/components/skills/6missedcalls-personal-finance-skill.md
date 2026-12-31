@@ -14,7 +14,7 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 9
+forks: 10
 pushed_at: "2026-02-27T17:21:55Z"
 ---
 ## What it is

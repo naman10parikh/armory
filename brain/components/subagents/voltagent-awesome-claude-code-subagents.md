@@ -8,14 +8,14 @@ source_url: https://github.com/VoltAgent/awesome-claude-code-subagents
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27524
+stars: 27624
 eval_score: null
 mentions: 2
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, subagent]
-forks: 3160
-pushed_at: "2026-12-21T14:07:32Z"
+forks: 3174
+pushed_at: "2026-12-31T11:52:49Z"
 ---
 ## What it is
 A collection of 100+ specialized Claude Code subagents covering a wide range of development use cases

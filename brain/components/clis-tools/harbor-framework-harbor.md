@@ -8,14 +8,14 @@ source_url: https://github.com/harbor-framework/harbor
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8409
+stars: 8550
 eval_score: null
 mentions: 18
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2516
-pushed_at: "2026-12-25T02:24:19Z"
+forks: 2571
+pushed_at: "2026-12-31T12:57:25Z"
 ---
 ## What it is
 Framework for evaluating and improving agents

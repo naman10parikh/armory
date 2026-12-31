@@ -12,7 +12,7 @@ verified_at: 2026-05-26
 related: [agnix, auto-claude]
 tags: [claude-code, tooling]
 stars: 1706
-forks: 127
+forks: 128
 pushed_at: "2026-11-20T17:03:29Z"
 ---
 ## What it is

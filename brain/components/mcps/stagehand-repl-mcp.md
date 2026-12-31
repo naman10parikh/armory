@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T12:49:31Z"
+pushed_at: "2026-12-26T16:02:36Z"
 ---
 ## What it is
 Provides LLM agents with a persistent, scriptable browser using Stagehand and Playwright, exposing a single stagehand_eval tool for running JavaScript snippets and AI-driven browser automation.

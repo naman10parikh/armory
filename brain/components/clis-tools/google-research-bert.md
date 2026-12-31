@@ -8,13 +8,13 @@ source_url: https://github.com/google-research/bert
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 39993
+stars: 39988
 eval_score: 0
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9617
+forks: 9612
 pushed_at: "2024-07-23T23:39:41Z"
 ---
 ## What it is

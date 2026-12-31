@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-12-25T17:53:56Z"
+pushed_at: "2026-12-31T14:33:38Z"
 ---
 ## What it is
 Expose Django admin models to MCP clients for CRUD, admin actions, model introspection, and more via HTTP with token authentication.

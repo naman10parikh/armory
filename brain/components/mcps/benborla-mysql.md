@@ -8,7 +8,7 @@ source_url: https://github.com/benborla/mcp-server-mysql
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2250
+stars: 2248
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

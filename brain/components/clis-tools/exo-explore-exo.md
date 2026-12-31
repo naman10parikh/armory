@@ -8,13 +8,13 @@ source_url: https://github.com/exo-explore/exo
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 48964
+stars: 49024
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3677
+forks: 3686
 pushed_at: "2026-11-06T22:00:57Z"
 ---
 ## What it is

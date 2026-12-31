@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 58
-pushed_at: "2026-12-25T11:51:14Z"
+pushed_at: "2026-12-30T06:37:01Z"
 ---
 ## What it is
 MCP server `Investor Agent (Financial Analysis)`, catalogued on PulseMCP. Provides real-time financial analysis tools leveraging market data from yfinance and CNN's Fear & Greed Index for investment research, portfolio analysis, and market sentiment evaluation.

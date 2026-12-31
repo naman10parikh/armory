@@ -8,13 +8,13 @@ source_url: https://github.com/SEI-Pro/mcp-seipro
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 29
+stars: 31
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
-pushed_at: "2026-12-22T20:05:23Z"
+forks: 11
+pushed_at: "2026-12-29T21:06:32Z"
 ---
 ## What it is
 MCP Server do SEI Pro para o SEI (Sistema Eletrônico de Informações) via API REST mod-wssei v2 + scraper do frontend web (modo híbrido).

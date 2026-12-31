@@ -7,14 +7,14 @@ source_url: https://github.com/resend/resend-node
 license: MIT
 cli_compat: []
 maturity: stable
-stars: 997
+stars: 998
 eval_score: 1
 mentions: null
 verified_at: 2026-12-25
 related: []
 tags: [comms]
 forks: 108
-pushed_at: "2026-12-24T03:34:38Z"
+pushed_at: "2026-12-30T21:54:18Z"
 ---
 
 # resend

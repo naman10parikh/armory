@@ -8,12 +8,12 @@ source_url: https://github.com/DmitriyGolub/threejs-devtools-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 159
+stars: 173
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 15
+forks: 17
 pushed_at: "2026-10-14T20:05:39Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-23T20:59:50Z"
+pushed_at: "2026-12-27T02:23:41Z"
 ---
 ## What it is
 Connects OpenXE ERP with AI assistants via MCP, enabling natural language queries to read and write ERP data locally.

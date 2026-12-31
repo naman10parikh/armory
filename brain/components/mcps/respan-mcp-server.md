@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 8
-pushed_at: "2026-12-21T23:41:54Z"
+pushed_at: "2026-12-30T00:52:32Z"
 ---
 ## What it is
 Enables AI assistants to access and manage Respan logs, traces, customers, and prompts for monitoring and management.

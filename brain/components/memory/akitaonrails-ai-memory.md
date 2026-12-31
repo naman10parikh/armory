@@ -8,14 +8,14 @@ source_url: https://github.com/akitaonrails/ai-memory
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17314
+stars: 17473
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, memory]
-forks: 1379
-pushed_at: "2026-12-25T05:03:56Z"
+forks: 1404
+pushed_at: "2026-12-31T02:42:58Z"
 ---
 ## What it is
 Solution for long term memory for agent coding CLIs and to facilitate handoff between different agent vendors

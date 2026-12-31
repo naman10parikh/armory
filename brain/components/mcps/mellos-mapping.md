@@ -8,12 +8,12 @@ source_url: https://github.com/GuangminJu/mellos-mapping
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 121
+stars: 122
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
+forks: 10
 pushed_at: "2026-12-04T22:41:57Z"
 ---
 ## What it is

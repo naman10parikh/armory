@@ -8,14 +8,14 @@ source_url: https://github.com/garrytan/gstack
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 145794
+stars: 146662
 eval_score: null
 mentions: 13
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 21525
-pushed_at: "2026-12-25T19:43:54Z"
+forks: 21585
+pushed_at: "2026-12-31T12:04:21Z"
 ---
 ## What it is
 Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA

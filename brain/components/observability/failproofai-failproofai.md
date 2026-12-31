@@ -8,14 +8,14 @@ source_url: https://github.com/FailproofAI/failproofai
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10562
+stars: 10553
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, observability]
-forks: 595
-pushed_at: "2026-12-25T07:40:55Z"
+forks: 597
+pushed_at: "2026-12-30T21:19:31Z"
 ---
 ## What it is
 Observability and enforcement for AI agent harnesses. Capture every run and runtime reliability with policy enforcement.

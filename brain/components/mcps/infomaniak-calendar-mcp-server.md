@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-23T12:52:01Z"
+pushed_at: "2026-12-29T10:41:25Z"
 ---
 ## What it is
 Enables calendar management via Infomaniak's API, allowing users to list calendars, search events, and create events.

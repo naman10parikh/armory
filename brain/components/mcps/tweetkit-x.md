@@ -8,12 +8,12 @@ source_url: https://github.com/nsozturk/tweetkit-x
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 25
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
+forks: 10
 pushed_at: "2026-11-21T00:45:22Z"
 ---
 ## What it is

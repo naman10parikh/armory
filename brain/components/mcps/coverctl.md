@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 0
-pushed_at: "2026-12-25T13:52:36Z"
+forks: 1
+pushed_at: "2026-12-29T08:17:11Z"
 ---
 ## What it is
 Agent-loop coverage governance that provides coverage feedback to AI coding agents before commit, preventing regressions from reaching CI.

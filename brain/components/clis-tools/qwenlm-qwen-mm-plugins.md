@@ -8,13 +8,13 @@ source_url: https://github.com/QwenLM/Qwen-MM-Plugins
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3255
+stars: 3261
 eval_score: 1
 mentions: 1
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 241
+forks: 243
 pushed_at: "2026-12-08T10:09:56Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/konippi/servo-fetch
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 170
+stars: 173
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 24
-pushed_at: "2026-12-19T11:33:16Z"
+pushed_at: "2026-12-26T11:34:07Z"
 ---
 ## What it is
 Servo-powered MCP server for JS-aware web fetching, content extraction, crawling, and software-rendered screenshots — Chromium-free single binary.

@@ -8,12 +8,12 @@ source_url: https://github.com/haris-musa/excel-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4440
+stars: 4455
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 525
-pushed_at: "2026-12-25T18:13:12Z"
+forks: 536
+pushed_at: "2026-12-30T14:23:16Z"
 ---
 ## What it is
 MCP server `Excel File Manipulation`, catalogued on PulseMCP. Enables Excel file manipulation without Microsoft Excel installation using openpyxl, providing workbook operations, data validation detection, formatting, formulas, charts, pivot tables, and native Excel table support for automating spreadsheet workflows and report generation.

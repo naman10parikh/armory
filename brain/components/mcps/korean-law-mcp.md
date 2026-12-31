@@ -8,13 +8,13 @@ source_url: https://github.com/chrisryugj/korean-law-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 3051
+stars: 3106
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 616
-pushed_at: "2026-12-25T13:27:30Z"
+forks: 622
+pushed_at: "2026-12-31T10:09:04Z"
 ---
 ## What it is
 MCP server for Korean law data (statutes, precedents, regulations) with citation verification, impact analysis, and time comparison tools.

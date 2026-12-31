@@ -8,13 +8,13 @@ source_url: https://github.com/millionco/react-doctor
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15365
+stars: 15384
 eval_score: null
 mentions: 1
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 511
+forks: 509
 pushed_at: "2026-12-21T16:28:39Z"
 ---
 ## What it is

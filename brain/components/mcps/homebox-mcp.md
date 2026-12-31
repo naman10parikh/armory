@@ -8,13 +8,13 @@ source_url: https://github.com/dgahagan/homebox-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-12-11T04:00:25Z"
+forks: 10
+pushed_at: "2026-12-28T07:37:43Z"
 ---
 ## What it is
 MCP server for Homebox home inventory, enabling natural language queries and management of items, locations, tags, warranties, maintenance, and attachments.

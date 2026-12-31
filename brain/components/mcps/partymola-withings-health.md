@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-24T01:39:29Z"
+pushed_at: "2026-12-28T14:50:35Z"
 ---
 ## What it is
 MCP server `Withings Health`, catalogued on PulseMCP. Integrates with Withings health devices for body metrics, sleep, activity, workouts, and ECG data with local SQLite caching.

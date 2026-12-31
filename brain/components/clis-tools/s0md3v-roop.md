@@ -8,7 +8,7 @@ source_url: https://github.com/s0md3v/roop
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3547
+stars: 3549
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

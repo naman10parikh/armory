@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-23T01:26:07Z"
+pushed_at: "2026-12-29T21:27:07Z"
 ---
 ## What it is
 MCP server `Trello`, catalogued on PulseMCP. Manages Trello boards, lists, cards, labels, checklists, and custom fields via hosted OAuth endpoint.

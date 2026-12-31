@@ -8,13 +8,13 @@ source_url: https://github.com/xlang-ai/OSWorld-V2
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 500
+stars: 505
 eval_score: null
 mentions: 3
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 78
+forks: 80
 pushed_at: "2026-12-20T11:26:38Z"
 ---
 ## What it is

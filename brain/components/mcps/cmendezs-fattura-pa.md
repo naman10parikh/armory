@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-08T13:03:30Z"
+pushed_at: "2026-12-31T13:23:36Z"
 ---
 ## What it is
 MCP server `FatturaPA`, catalogued on PulseMCP. Generate, validate, and analyze Italian FatturaPA XML electronic invoices using 21 MCP tools.

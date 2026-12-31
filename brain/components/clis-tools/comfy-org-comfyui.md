@@ -8,14 +8,14 @@ source_url: https://github.com/Comfy-Org/ComfyUI
 license: GPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 153035
+stars: 154099
 eval_score: null
 mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 18470
-pushed_at: "2026-12-25T18:41:49Z"
+forks: 18644
+pushed_at: "2026-12-31T09:47:48Z"
 ---
 ## What it is
 The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.

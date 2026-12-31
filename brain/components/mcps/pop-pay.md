@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-07-07T06:20:33Z"
+pushed_at: "2026-12-31T08:24:27Z"
 ---
 ## What it is
 MCP server `Pop Pay`, catalogued on PulseMCP. Local MCP server for secure AI agent payments — prevents card leaks and hallucinated purchases with configurable guardrails.

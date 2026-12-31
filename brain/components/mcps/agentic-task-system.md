@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-23T19:08:12Z"
+pushed_at: "2026-12-27T17:03:57Z"
 ---
 ## What it is
 About Your task manager is the best agent memory you're not using. An agent-native context layer over your existing task app.

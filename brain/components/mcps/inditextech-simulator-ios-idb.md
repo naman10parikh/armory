@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 34
-pushed_at: "2026-12-24T18:23:44Z"
+pushed_at: "2026-12-27T13:36:35Z"
 ---
 ## What it is
 MCP server `iOS Simulator Automation (IDB)`, catalogued on PulseMCP. Enables iOS simulator automation via Facebook's IDB tool, allowing control of simulators, app launching, screenshot capture, and UI interactions through natural language commands

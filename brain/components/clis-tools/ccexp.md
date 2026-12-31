@@ -13,7 +13,7 @@ related: [agnix, auto-claude]
 tags: [claude-code, tooling]
 stars: 270
 forks: 9
-pushed_at: "2026-12-22T04:31:50Z"
+pushed_at: "2026-12-29T19:45:27Z"
 ---
 ## What it is
 An interactive terminal tool for finding and managing Claude Code configuration files and slash commands.

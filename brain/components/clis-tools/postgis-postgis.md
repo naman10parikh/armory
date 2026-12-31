@@ -8,14 +8,14 @@ source_url: https://github.com/postgis/postgis
 license: GPL-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2292
+stars: 2295
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 457
-pushed_at: "2026-12-25T18:31:57Z"
+pushed_at: "2026-12-31T14:09:34Z"
 ---
 ## What it is
 PostGIS spatial database extension to PostgreSQL [mirror]

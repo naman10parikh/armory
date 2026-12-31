@@ -8,14 +8,14 @@ source_url: https://github.com/vercel/mcp-handler
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 720
+stars: 722
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 99
-pushed_at: "2026-12-24T17:34:46Z"
+forks: 101
+pushed_at: "2026-12-28T20:10:21Z"
 ---
 ## What it is
 Easily spin up an MCP Server on Next.js, Nuxt, Svelte, and more

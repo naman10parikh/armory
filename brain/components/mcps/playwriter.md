@@ -8,13 +8,13 @@ source_url: https://github.com/remorses/playwriter
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 4215
+stars: 4240
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 221
-pushed_at: "2026-12-24T20:42:27Z"
+forks: 224
+pushed_at: "2026-12-29T12:04:49Z"
 ---
 ## What it is
 Connects to your running Chrome browser, enabling AI agents to automate it via Playwright API with existing logins and extensions.

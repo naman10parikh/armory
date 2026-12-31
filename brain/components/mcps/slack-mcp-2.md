@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 56
-pushed_at: "2026-12-22T02:47:27Z"
+pushed_at: "2026-12-26T08:05:45Z"
 ---
 ## What it is
 Enables AI assistants to interact with Slack workspaces, providing tools for reading messages, posting content, managing channels, and more.

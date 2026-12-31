@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/imsgcrawl
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 125
+stars: 126
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 10
-pushed_at: "2026-12-23T22:39:23Z"
+forks: 11
+pushed_at: "2026-12-29T22:47:28Z"
 ---
 ## What it is
 it crawls your imessages. crawlkit-pilled repo

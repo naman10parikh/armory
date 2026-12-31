@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T11:54:18Z"
+pushed_at: "2026-12-29T11:46:53Z"
 ---
 ## What it is
 Enables access to live precious metals prices, historical data, market intelligence, and portfolio management with AI/LLM integration.

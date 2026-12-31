@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-23T03:53:55Z"
+pushed_at: "2026-12-29T03:09:41Z"
 ---
 ## What it is
 Integrates with Aha.io product management platform, enabling offline data synchronization, semantic search, and workflow automation via natural language.

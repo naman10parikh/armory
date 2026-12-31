@@ -8,14 +8,14 @@ source_url: https://github.com/thesysdev/opendashboards
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 588
+stars: 597
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 77
-pushed_at: "2026-12-22T17:55:30Z"
+pushed_at: "2026-12-30T15:34:23Z"
 ---
 ## What it is
 Open Source Claude Dashboards

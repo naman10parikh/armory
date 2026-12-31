@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T22:58:37Z"
+pushed_at: "2026-12-30T14:55:38Z"
 ---
 ## What it is
 MCP server `GitHub (adelaidasofia)`, catalogued on PulseMCP. Self-hosted GitHub MCP server for repository operations, issues, and pull requests.

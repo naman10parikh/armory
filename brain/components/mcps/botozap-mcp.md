@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T20:47:44Z"
+pushed_at: "2026-12-29T21:39:06Z"
 ---
 ## What it is
 MCP server exposing WhatsApp Cloud API operations as tools for AI agents like Claude Code, Cursor, and Codex.

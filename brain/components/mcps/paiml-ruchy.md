@@ -8,12 +8,12 @@ source_url: https://github.com/paiml/ruchy
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 62
+stars: 68
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 4
-pushed_at: "2026-12-25T17:52:14Z"
+forks: 5
+pushed_at: "2026-12-31T14:55:50Z"
 ---
 ## What it is
 MCP server `Ruchy`, catalogued on PulseMCP. Code analysis, scoring, linting, formatting, and transpilation tools for the Ruchy programming language

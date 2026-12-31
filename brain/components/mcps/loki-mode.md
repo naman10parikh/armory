@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 208
-pushed_at: "2026-12-25T16:11:03Z"
+forks: 209
+pushed_at: "2026-12-31T15:09:52Z"
 ---
 ## What it is
 Autonomous spec-to-product coding-agent CLI. Its MCP server exposes 34 tools over stdio: project state and task-queue ops, memory retrieve/store, code search, quality and verification reports, repo hotspots/co-changes, and structured findings/learnings.

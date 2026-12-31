@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 11
-pushed_at: "2026-12-24T21:33:00Z"
+pushed_at: "2026-12-30T19:54:06Z"
 ---
 ## What it is
 Give your Claude Code agent its own Inkbox identity: a mailbox, iMessage, a phone number for calls and SMS, and an internet address. Talk to it from anywhere.

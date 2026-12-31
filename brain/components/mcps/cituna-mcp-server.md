@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-16T13:01:13Z"
+pushed_at: "2026-12-29T07:19:32Z"
 ---
 ## What it is
 Brings Cituna's AI visibility tracking, audits, and Google Search Console data into Claude via MCP.

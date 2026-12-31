@@ -8,13 +8,13 @@ source_url: https://github.com/chenglou/pretext
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 51244
+stars: 51258
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2746
+forks: 2750
 pushed_at: "2026-11-25T07:02:18Z"
 ---
 ## What it is

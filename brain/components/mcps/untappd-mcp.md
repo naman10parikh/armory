@@ -8,13 +8,13 @@ source_url: https://github.com/chrischall/untappd-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T13:23:46Z"
+pushed_at: "2026-12-30T09:13:08Z"
 ---
 ## What it is
 An MCP server that interfaces with Untappd's mobile API to search beers, breweries, venues, and user data, and to post check-ins, toasts, and comments using your own account.

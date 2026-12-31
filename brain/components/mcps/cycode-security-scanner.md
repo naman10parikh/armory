@@ -12,8 +12,8 @@ stars: 101
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 71
-pushed_at: "2026-12-21T10:49:17Z"
+forks: 69
+pushed_at: "2026-12-31T12:29:49Z"
 ---
 ## What it is
 MCP server `Cycode Security Scanner`, catalogued on PulseMCP. Integrates with Cycode's security platform to perform automated SAST, SCA, IaC, and secrets scanning on local files, Git repositories, and commit ranges with detailed vulnerability reports and remediation guidance.

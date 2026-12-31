@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-02T09:16:30Z"
+pushed_at: "2026-12-30T14:50:50Z"
 ---
 ## What it is
 MCP server `KIP`, catalogued on PulseMCP. Knowledge graphs for memory persistence, knowledge evolution, and explainable AI agent interactions.

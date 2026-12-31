@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T12:32:31Z"
+pushed_at: "2026-12-30T23:52:23Z"
 ---
 ## What it is
 MCP server for OP3 podcast analytics: downloads, geography, app share. Read-only.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2025-05-08T21:37:50Z"
+pushed_at: "2026-12-28T13:48:50Z"
 ---
 ## What it is
 MCP server `Hive`, catalogued on PulseMCP. Integrates with the Hive blockchain to enable querying data, posting content, and managing accounts for content creation, social media automation, and blockchain analysis tasks.

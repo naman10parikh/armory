@@ -8,14 +8,14 @@ source_url: https://github.com/FreeCAD/FreeCAD
 license: LGPL-2.1
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 36948
+stars: 37208
 eval_score: 1
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6672
-pushed_at: "2026-12-25T14:19:53Z"
+forks: 6716
+pushed_at: "2026-12-31T13:36:00Z"
 ---
 ## What it is
 Official source code of FreeCAD, a free and opensource multiplatform 3D parametric modeler.

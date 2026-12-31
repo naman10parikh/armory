@@ -8,13 +8,13 @@ source_url: https://github.com/UKGovernmentBEIS/inspect_ai
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 3661
+stars: 3728
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [evals, safety, aisi, government]
-forks: 1182
-pushed_at: "2026-12-25T13:39:52Z"
+forks: 1233
+pushed_at: "2026-12-31T14:55:16Z"
 mentions: 2
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/alucardigo/fluig-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 6
+stars: 7
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-24T12:17:17Z"
+pushed_at: "2026-12-28T00:45:47Z"
 ---
 ## What it is
 Operates a TOTVS Fluig environment via AI agents or terminal, managing datasets, forms, global events, and BPM process definitions without Fluig Studio.

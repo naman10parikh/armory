@@ -8,7 +8,7 @@ source_url: https://github.com/LiixTT/BeyondDRC
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 54
+stars: 57
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28

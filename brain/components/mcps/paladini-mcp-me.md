@@ -11,7 +11,7 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, knowledge-memory]
-stars: 21
+stars: 23
 forks: 5
 pushed_at: "2026-11-14T14:48:48Z"
 ---

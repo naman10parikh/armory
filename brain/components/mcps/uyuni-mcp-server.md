@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 22
-pushed_at: "2026-12-25T07:43:05Z"
+forks: 23
+pushed_at: "2026-12-30T07:42:53Z"
 ---
 ## What it is
 Bridges LLMs with Uyuni infrastructure management, enabling natural language system administration such as inspecting systems, managing updates, and scheduling actions.

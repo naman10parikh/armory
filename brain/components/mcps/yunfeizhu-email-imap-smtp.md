@@ -8,11 +8,11 @@ source_url: https://github.com/yunfeizhu/mcp-mail-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 54
+stars: 55
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 29
+forks: 31
 pushed_at: "2026-12-10T09:19:28Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T08:44:16Z"
+pushed_at: "2026-12-28T15:21:49Z"
 ---
 ## What it is
 An MCP server that exposes token-optimization pipeline functions as tools, enabling MCP-compatible hosts to reduce token usage in requests before they are forwarded to an Anthropic-compatible backend.

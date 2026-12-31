@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2025-12-14T23:05:36Z"
+pushed_at: "2026-12-27T14:31:32Z"
 ---
 ## What it is
 MCP server `PMD`, catalogued on PulseMCP. Run PMD static code analysis and detect code duplicates

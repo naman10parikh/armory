@@ -8,13 +8,13 @@ source_url: https://github.com/GibsonAI/memori
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19015
+stars: 19386
 eval_score: null
 mentions: 0
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, memory]
-forks: 4828
+forks: 5088
 pushed_at: "2026-10-03T01:33:14Z"
 ---
 ## What it is

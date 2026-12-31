@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 89
-pushed_at: "2026-10-28T08:24:26Z"
+pushed_at: "2026-12-30T05:53:14Z"
 ---
 ## What it is
 UI-Venus is a general-purpose foundation GUI agent for mobile apps, web platforms, and desktop operating systems using only screenshots as input.

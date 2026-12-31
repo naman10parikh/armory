@@ -12,8 +12,8 @@ stars: 71
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 13
-pushed_at: "2026-12-23T19:02:28Z"
+forks: 14
+pushed_at: "2026-12-29T17:45:35Z"
 ---
 ## What it is
 MCP server `Sling`, catalogued on PulseMCP. Data integration tool for querying databases, running data pipelines, and managing replications across 30+ systems

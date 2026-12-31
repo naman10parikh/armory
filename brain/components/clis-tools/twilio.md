@@ -8,7 +8,7 @@ source_url: https://github.com/twilio/twilio-cli
 license: MIT
 cli_compat: []
 maturity: stable
-stars: 194
+stars: 195
 eval_score: 1
 mentions: null
 verified_at: 2026-12-25

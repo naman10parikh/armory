@@ -8,12 +8,12 @@ source_url: https://github.com/guangxiangdebizi/financemcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 886
+stars: 888
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 147
-pushed_at: "2026-12-25T00:32:00Z"
+forks: 150
+pushed_at: "2026-12-31T01:32:15Z"
 ---
 ## What it is
 MCP server `Finance Market Data`, catalogued on PulseMCP. Provides real-time financial data and news through tools for stock market information, market indices tracking, and financial news updates

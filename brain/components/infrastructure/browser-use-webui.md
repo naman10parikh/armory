@@ -8,12 +8,12 @@ source_url: https://github.com/browser-use/web-ui
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 16706
+stars: 16712
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, browser-use]
-forks: 2764
+forks: 2760
 pushed_at: "2026-12-11T17:40:59Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-19T12:51:21Z"
+pushed_at: "2026-12-29T12:04:14Z"
 ---
 ## What it is
 Provides LLM agents with a structured, queryable, local-first knowledge base with typed documents and full-text search via MCP.

@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 42
-pushed_at: "2026-12-23T10:02:24Z"
+pushed_at: "2026-12-28T13:27:58Z"
 ---
 ## What it is
 IPPL is a C++ library to develop performance portable code for fully Eulerian, Lagrangian or hybrid Eulerian-Lagrangian methods.

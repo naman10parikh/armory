@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/imsg
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1452
+stars: 1458
 eval_score: null
 mentions: 3
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 215
-pushed_at: "2026-12-25T15:43:58Z"
+forks: 214
+pushed_at: "2026-12-30T09:15:11Z"
 ---
 ## What it is
 CLI for Apple's Messages.app so your agent can send and receive text messages/iMessages.

@@ -8,14 +8,14 @@ source_url: https://github.com/Arindam200/awesome-ai-apps
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17338
+stars: 17357
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1973
-pushed_at: "2026-12-22T13:00:24Z"
+forks: 1982
+pushed_at: "2026-12-31T07:13:56Z"
 ---
 ## What it is
 A collection of projects showcasing RAG, agents, workflows, and other AI use cases

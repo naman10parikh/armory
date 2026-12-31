@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 28
-pushed_at: "2026-12-25T20:40:41Z"
+pushed_at: "2026-12-31T12:08:45Z"
 ---
 ## What it is
 MCP server `Cleo`, catalogued on PulseMCP. Task management protocol for solo developers and AI coding agents with CQRS pattern.

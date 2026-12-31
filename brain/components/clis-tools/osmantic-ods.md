@@ -8,13 +8,13 @@ source_url: https://github.com/Osmantic/ODS
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8327
+stars: 8356
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1180
+forks: 1181
 pushed_at: "2026-12-24T08:35:06Z"
 ---
 ## What it is

@@ -8,13 +8,13 @@ source_url: https://github.com/clay-good/OpenLore
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 378
+stars: 381
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 55
-pushed_at: "2026-12-23T04:15:40Z"
+pushed_at: "2026-12-31T15:09:09Z"
 ---
 ## What it is
 Provides persistent architectural memory and structural cognition for AI coding agents, enabling efficient orientation, graph-aware context, and drift detection across codebase evolution.

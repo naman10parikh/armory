@@ -8,14 +8,14 @@ source_url: https://github.com/TryGhost/Ghost
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 56101
+stars: 56120
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 12097
-pushed_at: "2026-12-25T02:55:26Z"
+forks: 12108
+pushed_at: "2026-12-31T07:05:59Z"
 ---
 ## What it is
 Independent technology for modern publishing, memberships, subscriptions and newsletters.

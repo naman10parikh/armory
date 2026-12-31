@@ -8,14 +8,14 @@ source_url: https://github.com/video-db/Director
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1620
+stars: 1625
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 258
-pushed_at: "2026-12-10T13:35:19Z"
+forks: 259
+pushed_at: "2026-12-29T05:40:00Z"
 ---
 ## What it is
 AI video agents framework for next-gen video interactions and workflows.

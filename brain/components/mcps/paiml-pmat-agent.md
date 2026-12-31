@@ -8,12 +8,12 @@ source_url: https://github.com/paiml/paiml-mcp-agent-toolkit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 176
+stars: 177
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 30
-pushed_at: "2026-12-25T20:02:54Z"
+forks: 31
+pushed_at: "2026-12-31T13:42:42Z"
 ---
 ## What it is
 MCP server `PMAT Agent`, catalogued on PulseMCP. Zero-config AI context generation and code quality toolkit

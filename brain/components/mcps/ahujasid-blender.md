@@ -8,12 +8,12 @@ source_url: https://github.com/ahujasid/blender-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 41361
+stars: 42845
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 3920
-pushed_at: "2026-12-21T11:01:24Z"
+forks: 4097
+pushed_at: "2026-12-29T05:59:55Z"
 mentions: 1
 ---
 ## What it is

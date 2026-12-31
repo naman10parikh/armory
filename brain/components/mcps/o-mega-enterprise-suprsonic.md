@@ -8,12 +8,12 @@ source_url: https://github.com/o-mega-enterprise/suprsonic-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 0
+stars: 1
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-23T22:00:38Z"
+pushed_at: "2026-12-31T05:11:09Z"
 ---
 ## What it is
 MCP server `Suprsonic`, catalogued on PulseMCP. Multi-capability API gateway — web search, scraping, email finding, image generation, and more with one key.

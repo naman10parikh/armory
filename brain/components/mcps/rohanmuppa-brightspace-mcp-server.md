@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, education]
-stars: 77
-forks: 35
-pushed_at: "2026-12-25T20:38:30Z"
+stars: 80
+forks: 37
+pushed_at: "2026-12-29T21:51:19Z"
 ---
 ## What it is
 MCP server for D2L Brightspace LMS. Check grades, due dates, assignments, announcements, syllabus, rosters, discussions, and course content. Works with any school that uses Brightspace. Install via `npx brightspace-mcp-server@latest`.

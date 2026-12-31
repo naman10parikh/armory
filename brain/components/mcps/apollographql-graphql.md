@@ -8,11 +8,11 @@ source_url: https://github.com/apollographql/apollo-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 323
+stars: 324
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 85
+forks: 84
 pushed_at: "2026-12-23T15:43:15Z"
 ---
 ## What it is

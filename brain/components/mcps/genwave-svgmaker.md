@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-12-23T08:25:31Z"
+pushed_at: "2026-12-30T12:09:14Z"
 ---
 ## What it is
 MCP server `SVGMaker`, catalogued on PulseMCP. Integrates with SVGMaker's API to generate SVGs from text descriptions, edit existing images, and convert bitmap images to vector format with customizable quality settings and real-time progress tracking.

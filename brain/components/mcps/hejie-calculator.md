@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 28
-pushed_at: "2026-12-11T09:20:59Z"
+pushed_at: "2026-12-31T08:07:32Z"
 ---
 ## What it is
 MCP server `Calculator`, catalogued on PulseMCP. Provides a secure mathematical expression evaluation service using Python's AST module for basic operations without relying on eval(), enabling quick calculations within conversations.

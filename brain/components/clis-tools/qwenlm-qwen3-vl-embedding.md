@@ -8,13 +8,13 @@ source_url: https://github.com/QwenLM/Qwen3-VL-Embedding
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1450
+stars: 1456
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 128
+forks: 129
 pushed_at: "2026-06-23T10:39:17Z"
 ---
 ## What it is

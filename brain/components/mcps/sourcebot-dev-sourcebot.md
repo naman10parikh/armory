@@ -8,11 +8,11 @@ source_url: https://github.com/sourcebot-dev/sourcebot
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4068
+stars: 4076
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 386
+forks: 389
 pushed_at: "2026-12-23T23:02:10Z"
 ---
 ## What it is

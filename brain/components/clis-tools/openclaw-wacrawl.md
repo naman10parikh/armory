@@ -8,14 +8,14 @@ source_url: https://github.com/openclaw/wacrawl
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 330
+stars: 332
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 42
-pushed_at: "2026-12-25T12:52:28Z"
+forks: 45
+pushed_at: "2026-12-27T00:30:59Z"
 ---
 ## What it is
 🧾 WhatsApp archaeology with encrypted receipts

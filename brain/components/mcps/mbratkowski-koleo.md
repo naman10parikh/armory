@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-03-01T16:45:57Z"
+pushed_at: "2026-12-30T10:42:23Z"
 ---
 ## What it is
 MCP server `Koleo`, catalogued on PulseMCP. Searches Polish train stations, departures, arrivals, connections, routes, and seat availability through the Koleo timetable API.

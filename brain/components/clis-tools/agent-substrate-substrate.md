@@ -8,14 +8,14 @@ source_url: https://github.com/agent-substrate/substrate
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9336
+stars: 9456
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1077
-pushed_at: "2026-12-23T21:40:27Z"
+forks: 1097
+pushed_at: "2026-12-30T00:24:31Z"
 ---
 ## What it is
 Agent Substrate: the core system

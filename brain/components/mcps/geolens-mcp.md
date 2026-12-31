@@ -8,13 +8,13 @@ source_url: https://github.com/geolens-io/geolens
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 335
+stars: 337
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 54
-pushed_at: "2026-12-25T20:40:35Z"
+forks: 56
+pushed_at: "2026-12-31T02:26:47Z"
 ---
 ## What it is
 Read-only access to a self-hosted GeoLens geospatial catalog: dataset search, schemas, GeoJSON features, saved maps, and sandboxed read-only SQL over PostGIS.

@@ -8,13 +8,13 @@ source_url: https://github.com/Seeed-Studio/kicad-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 256
+stars: 257
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 39
-pushed_at: "2026-12-16T03:47:48Z"
+forks: 41
+pushed_at: "2026-12-29T10:05:46Z"
 ---
 ## What it is
 An MCP server that enables AI assistants to analyze schematics, inspect PCBs, trace connections, validate designs, and generate embedded code for KiCad projects.

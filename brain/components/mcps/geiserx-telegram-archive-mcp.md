@@ -13,7 +13,7 @@ related: []
 tags: [mcp, communication]
 stars: 17
 forks: 2
-pushed_at: "2026-12-25T13:40:16Z"
+pushed_at: "2026-12-28T13:00:18Z"
 ---
 ## What it is
 Go-based MCP server for Telegram Archive. Search and browse Telegram chat history, list chats, and retrieve messages with full-text search. Docker image available.

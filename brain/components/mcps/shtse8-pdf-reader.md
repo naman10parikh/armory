@@ -8,12 +8,12 @@ source_url: https://github.com/sylphxai/pdf-reader-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1115
+stars: 1153
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 98
-pushed_at: "2026-12-25T20:38:25Z"
+forks: 100
+pushed_at: "2026-12-30T14:03:07Z"
 ---
 ## What it is
 MCP server `PDF Reader`, catalogued on PulseMCP. Securely extracts text, metadata, and page information from PDF files within a project directory using pdfjs-dist for both local files and remote URLs.

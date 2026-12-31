@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 6
-pushed_at: "2026-12-25T18:18:29Z"
+pushed_at: "2026-12-30T14:25:57Z"
 ---
 ## What it is
 MCP server `Pharo`, catalogued on PulseMCP. Enables MCP clients to interact with a Pharo Smalltalk programming environment.

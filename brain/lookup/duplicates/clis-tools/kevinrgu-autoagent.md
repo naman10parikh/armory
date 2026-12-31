@@ -16,6 +16,7 @@ related: []
 tags: [sentinel-feed, clis-tools]
 forks: 491
 pushed_at: "2026-11-25T18:48:41Z"
+renamed_to: thirdlayerinc/autoagent
 ---
 ## What it is
 autonomous harness engineering

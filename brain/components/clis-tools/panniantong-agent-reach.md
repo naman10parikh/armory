@@ -8,14 +8,14 @@ source_url: https://github.com/Panniantong/Agent-Reach
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 123623
+stars: 131651
 eval_score: 1
 mentions: 5
 verified_at: 2026-10-01
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11256
-pushed_at: "2026-12-24T13:38:02Z"
+forks: 11808
+pushed_at: "2026-12-28T09:25:09Z"
 ---
 ## What it is
 Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.

@@ -8,13 +8,13 @@ source_url: https://github.com/google-research/rrsi
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1913
+stars: 1929
 eval_score: null
 mentions: 4
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 184
+forks: 185
 pushed_at: "2026-12-17T17:35:38Z"
 ---
 ## What it is

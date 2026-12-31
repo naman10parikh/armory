@@ -8,13 +8,13 @@ source_url: https://github.com/bradautomates/claude-video
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 24386
+stars: 24786
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2719
+forks: 2790
 pushed_at: "2026-09-25T01:25:54Z"
 ---
 ## What it is

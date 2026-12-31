@@ -8,14 +8,14 @@ source_url: https://github.com/webmachinelearning/webmcp
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5196
+stars: 5211
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 364
-pushed_at: "2026-12-24T00:10:49Z"
+forks: 366
+pushed_at: "2026-12-29T22:55:56Z"
 ---
 ## What it is
 🤖 WebMCP

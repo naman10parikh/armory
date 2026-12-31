@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-25T07:07:22Z"
+pushed_at: "2026-12-30T19:28:01Z"
 ---
 ## What it is
 MCP server `Browser Gateway`, catalogued on PulseMCP. Browser infrastructure gateway with multi-provider failover, load balancing, and built-in Chrome CDP tools.

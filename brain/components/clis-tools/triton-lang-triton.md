@@ -8,14 +8,14 @@ source_url: https://github.com/triton-lang/triton
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20820
+stars: 20847
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3550
-pushed_at: "2026-12-25T18:30:49Z"
+forks: 3583
+pushed_at: "2026-12-31T11:05:53Z"
 ---
 ## What it is
 Development repository for the Triton language and compiler

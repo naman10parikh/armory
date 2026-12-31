@@ -8,12 +8,12 @@ source_url: https://github.com/gomarble-ai/facebook-ads-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 374
+stars: 376
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 114
-pushed_at: "2026-08-05T09:45:30Z"
+pushed_at: "2026-12-28T05:46:55Z"
 ---
 ## What it is
 MCP server `Facebook Ads`, catalogued on PulseMCP. Integrates with Facebook's advertising platform to retrieve and analyze ad account data, campaign metrics, ad sets, creatives, and performance insights using the Facebook Graph API.

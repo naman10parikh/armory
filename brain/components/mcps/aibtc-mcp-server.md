@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 73
-pushed_at: "2026-12-21T14:48:26Z"
+forks: 72
+pushed_at: "2026-12-31T06:10:26Z"
 ---
 ## What it is
 A Bitcoin-native MCP server for AI agents that provides 150+ tools for BTC and Stacks operations. Supports wallets, DeFi yield, sBTC peg, NFTs, and x402 payments.

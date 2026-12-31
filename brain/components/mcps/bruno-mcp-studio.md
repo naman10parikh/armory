@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-24T14:56:25Z"
+pushed_at: "2026-12-27T15:41:26Z"
 ---
 ## What it is
 Enables AI agents to create, edit, read, and run Bruno API collections (both .bru and .yml formats) with byte-parity to Bruno's own reader, without requiring the Bruno CLI.

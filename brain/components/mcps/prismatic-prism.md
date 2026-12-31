@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-22T16:17:59Z"
+pushed_at: "2026-12-29T23:51:46Z"
 ---
 ## What it is
 MCP server `Prismatic Prism`, catalogued on PulseMCP. Local MCP server that wraps Prismatic's Prism CLI tool for code-native integration and custom component development.

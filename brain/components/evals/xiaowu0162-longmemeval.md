@@ -8,13 +8,13 @@ source_url: https://github.com/xiaowu0162/LongMemEval
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1296
+stars: 1311
 eval_score: null
 mentions: 10
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 101
+forks: 102
 pushed_at: "2026-05-11T22:49:24Z"
 ---
 ## What it is

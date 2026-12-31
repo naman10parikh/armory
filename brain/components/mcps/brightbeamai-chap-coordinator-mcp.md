@@ -8,13 +8,13 @@ source_url: https://github.com/BrightbeamAI/chap
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 128
+stars: 129
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 13
-pushed_at: "2026-12-24T05:04:52Z"
+pushed_at: "2026-12-29T21:36:07Z"
 ---
 ## What it is
 Auditable records of human decisions over AI agent work. Approvals, edits, overrides, escalations.

@@ -8,11 +8,11 @@ source_url: https://github.com/antvis/mcp-server-chart
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4450
+stars: 4457
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 424
+forks: 427
 pushed_at: "2026-12-25T08:22:09Z"
 mentions: 1
 ---

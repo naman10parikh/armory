@@ -8,13 +8,13 @@ source_url: https://github.com/memtomem/memtomem
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26
+stars: 27
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 57
-pushed_at: "2026-12-25T20:05:32Z"
+forks: 56
+pushed_at: "2026-12-31T14:24:34Z"
 ---
 ## What it is
 Markdown-first long-term memory for AI coding agents, enabling hybrid search over local files via MCP tools.

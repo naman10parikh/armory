@@ -8,11 +8,11 @@ source_url: https://github.com/lekssays/codebadger
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 196
+stars: 198
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 26
+forks: 27
 pushed_at: "2026-12-13T09:37:48Z"
 ---
 ## What it is

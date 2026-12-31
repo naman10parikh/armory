@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
 forks: 0
-pushed_at: "2026-12-22T08:33:25Z"
+pushed_at: "2026-12-30T19:26:34Z"
 ---
 ## What it is
 Access to ADEME datasets (French ecological transition agency) - data on energy, environment, waste, transport, housing

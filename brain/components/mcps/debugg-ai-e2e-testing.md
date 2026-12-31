@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-24T19:58:45Z"
+pushed_at: "2026-12-31T15:07:19Z"
 ---
 ## What it is
 MCP server `DebuggAI`, catalogued on PulseMCP. Provides zero-configuration end-to-end testing for web applications by creating secure tunnels to local development servers and spawning testing agents that interact with web interfaces through natural language descriptions, returning detailed test results with execution recordings and screenshots.

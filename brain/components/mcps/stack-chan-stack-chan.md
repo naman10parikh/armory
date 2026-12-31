@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, embedded-system]
-stars: 1973
-forks: 265
-pushed_at: "2026-12-25T08:18:44Z"
+stars: 1987
+forks: 274
+pushed_at: "2026-12-31T05:41:23Z"
 ---
 ## What it is
 A JavaScript-driven M5Stack-embedded super-kawaii robot with MCP server functionality for AI-controlled interactions and emotions.

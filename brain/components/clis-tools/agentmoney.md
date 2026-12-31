@@ -15,7 +15,7 @@ verified_at: 2026-05-26
 related: [agentbench, agentmoney-cost, stripe-agent-toolkit]
 tags: [cost, budget, observability, metering, financial-rails]
 forks: 0
-pushed_at: "2026-12-25T20:18:10Z"
+pushed_at: "2026-12-31T07:23:18Z"
 ---
 
 ## What it is

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 3
 forks: 9
-pushed_at: "2026-12-23T20:39:53Z"
+pushed_at: "2026-12-30T18:24:42Z"
 ---
 ## What it is
 Permissionless wallet infrastructure for AI agents. 29 tools for wallet creation, transaction signing, token transfers, and x402 payments across all EVM chains and Solana. No KYC, no API keys — agents pay with USDC.

@@ -8,12 +8,12 @@ source_url: https://github.com/randomparity/rusty-imap-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 6
+stars: 7
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-24T17:23:12Z"
+pushed_at: "2026-12-29T18:05:14Z"
 ---
 ## What it is
 MCP server `Rusty IMAP`, catalogued on PulseMCP. Security-first IMAP email MCP server written in Rust with prompt-injection defenses.

@@ -8,13 +8,13 @@ source_url: https://github.com/AKzar1el/mcp-geo
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 72
+stars: 78
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-15T18:11:30Z"
+pushed_at: "2026-12-31T12:28:33Z"
 ---
 ## What it is
 AI visibility tracker MCP server. Track brand citations across ChatGPT, Claude, Perplexity, Gemini & Google AI Overviews. Self-host on Cloudflare Workers. GEO/AEO.

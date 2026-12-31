@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-25T15:33:27Z"
+pushed_at: "2026-12-30T15:53:38Z"
 ---
 ## What it is
 MCP server `World Cup 2026`, catalogued on PulseMCP. FIFA World Cup 2026 data and information.

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-09-06T09:22:22Z"
+forks: 4
+pushed_at: "2026-12-29T22:13:26Z"
 ---
 ## What it is
 Semantic codebase search + persistent working memory for AI code editors. Local, zero-config, MCP. No API key.

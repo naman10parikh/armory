@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, memory]
-forks: 119
-pushed_at: "2026-12-21T18:08:59Z"
+forks: 123
+pushed_at: "2026-12-28T18:09:05Z"
 ---
 ## What it is
 A graph-native memory system for AI agents and context graphs. Store conversations, build knowledge graphs, and let your agents learn from their own reasoning — all backed by Neo4j.

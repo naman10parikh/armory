@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T13:01:30Z"
+pushed_at: "2026-12-31T13:53:04Z"
 ---
 ## What it is
 Agent-native directory of healthcare conferences enabling AI agents and humans to search, list, and retrieve conference details via natural language commands.

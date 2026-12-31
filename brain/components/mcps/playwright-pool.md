@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T14:45:34Z"
+pushed_at: "2026-12-31T02:07:29Z"
 ---
 ## What it is
 MCP server for browser automation with shared authentication and built-in UI auditing.

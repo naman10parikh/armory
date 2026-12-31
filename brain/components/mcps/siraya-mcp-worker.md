@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-20T14:33:31Z"
+pushed_at: "2026-12-27T12:01:06Z"
 ---
 ## What it is
 A Cloudflare Worker MCP server that exposes SIRAYA model discovery and invocation tools to MCP-capable agents.

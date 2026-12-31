@@ -8,13 +8,13 @@ source_url: https://github.com/thesysdev/open-intelligent-ui
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1298
+stars: 1339
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 113
+forks: 121
 pushed_at: "2026-11-26T11:29:08Z"
 ---
 ## What it is

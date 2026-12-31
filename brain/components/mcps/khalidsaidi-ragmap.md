@@ -13,7 +13,7 @@ related: []
 tags: [mcp, aggregators]
 stars: 8
 forks: 3
-pushed_at: "2026-12-25T14:17:16Z"
+pushed_at: "2026-12-31T14:57:52Z"
 ---
 ## What it is
 MapRag: RAG-focused subregistry + MCP server to discover and route to retrieval-capable MCP servers using structured constraints and explainable ranking.

@@ -8,14 +8,14 @@ source_url: https://github.com/kyutai-labs/pocket-tts
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10740
+stars: 10794
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1160
-pushed_at: "2026-12-18T16:20:12Z"
+forks: 1177
+pushed_at: "2026-12-30T17:02:40Z"
 ---
 ## What it is
 A TTS that fits in your CPU (and pocket)

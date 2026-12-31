@@ -8,12 +8,12 @@ source_url: https://github.com/microsoft/powerbi-modeling-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1345
+stars: 1356
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 255
+forks: 257
 pushed_at: "2026-12-21T09:30:22Z"
 ---
 ## What it is

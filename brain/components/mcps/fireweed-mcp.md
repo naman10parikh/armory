@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-08-28T15:16:12Z"
+pushed_at: "2026-12-30T18:38:23Z"
 ---
 ## What it is
 An agent memory server that admits only evidence-backed claims, provides tamper-evident recall and verification, and issues signed certificates for erasure, enabling trustworthy and auditable agent memory.

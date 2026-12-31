@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-23T02:25:34Z"
+pushed_at: "2026-12-31T04:37:54Z"
 ---
 ## What it is
 MCP server for Google Ads API with built-in safeguards, MCC support, and 36 tools for campaign management, reporting, and optimization.

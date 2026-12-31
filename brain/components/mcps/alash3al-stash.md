@@ -8,11 +8,11 @@ source_url: https://github.com/alash3al/stash
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 773
+stars: 772
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 45
+forks: 46
 pushed_at: "2026-11-28T17:01:09Z"
 ---
 ## What it is

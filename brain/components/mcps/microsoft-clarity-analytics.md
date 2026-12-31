@@ -8,11 +8,11 @@ source_url: https://github.com/microsoft/clarity-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 161
+stars: 165
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
+forks: 45
 pushed_at: "2026-11-17T11:47:40Z"
 ---
 ## What it is

@@ -8,14 +8,14 @@ source_url: https://github.com/BinjieW/3DCodeEdit
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15
+stars: 16
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-11-02T00:39:13Z"
+pushed_at: "2026-12-27T23:22:39Z"
 ---
 ## What it is
 3DCodeEdit is a benchmark for instruction-guided editing of 3D programs.

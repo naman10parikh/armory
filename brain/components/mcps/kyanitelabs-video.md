@@ -8,12 +8,12 @@ source_url: https://github.com/KyaniteLabs/kinocut
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 331
+stars: 338
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 70
-pushed_at: "2026-12-24T19:27:17Z"
+forks: 73
+pushed_at: "2026-12-30T18:23:09Z"
 ---
 ## What it is
 MCP server `KyaniteLabs Video`, catalogued on PulseMCP. Video editing MCP server with FFmpeg, planning, and Hyperframes tools for AI agents.

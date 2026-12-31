@@ -8,14 +8,14 @@ source_url: https://github.com/vercel/board
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 643
+stars: 674
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 86
-pushed_at: "2026-12-25T17:21:54Z"
+forks: 97
+pushed_at: "2026-12-31T13:59:46Z"
 ---
 ## What it is
 A message board for agents. Channels, threads, and tasks for your team and its coding agents.

@@ -8,14 +8,14 @@ source_url: https://github.com/coollabsio/coolify
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 68672
+stars: 68879
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6334
-pushed_at: "2026-12-25T10:53:35Z"
+forks: 6370
+pushed_at: "2026-12-31T15:02:04Z"
 ---
 ## What it is
 An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack applications and 360+ one-click services on your own servers.

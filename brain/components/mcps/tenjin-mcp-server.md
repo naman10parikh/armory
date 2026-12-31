@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-25T18:40:20Z"
+pushed_at: "2026-12-30T22:59:19Z"
 ---
 ## What it is
 Enables agents to discover, read, buy, and publish knowledge using USDC on Base, with search and free essays at no cost.

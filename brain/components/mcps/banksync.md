@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-04-30T21:39:23Z"
+pushed_at: "2026-12-28T22:01:13Z"
 ---
 ## What it is
 MCP server `BankSync`, catalogued on PulseMCP. Connects AI agents to bank accounts, transactions, balances, investments, and loan data across 15,000+ financial institutions.

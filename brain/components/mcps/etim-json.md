@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T06:29:28Z"
+pushed_at: "2026-12-30T15:04:26Z"
 ---
 ## What it is
 Provides read-only MCP tools to query the ETIM classification model, enabling AI agents to search classes, retrieve feature/unit definitions, and look up ETIM codes.

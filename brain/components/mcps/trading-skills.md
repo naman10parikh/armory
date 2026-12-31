@@ -8,13 +8,13 @@ source_url: https://github.com/staskh/trading_skills
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 439
+stars: 445
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 94
-pushed_at: "2026-12-23T16:17:26Z"
+forks: 97
+pushed_at: "2026-12-30T11:30:58Z"
 ---
 ## What it is
 Provides 32 trading analysis tools for AI-powered market analysis, including real-time data, technical indicators, options Greeks, scanners, and Interactive Brokers portfolio management, all accessible via natural language in Claude Desktop.

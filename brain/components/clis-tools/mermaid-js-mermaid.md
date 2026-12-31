@@ -8,14 +8,14 @@ source_url: https://github.com/mermaid-js/mermaid
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 91639
+stars: 91726
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9672
-pushed_at: "2026-12-25T12:39:09Z"
+forks: 9735
+pushed_at: "2026-12-30T11:53:25Z"
 ---
 ## What it is
 Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-25T20:27:14Z"
+pushed_at: "2026-12-30T04:53:21Z"
 ---
 ## What it is
 MCP server `OpenFDA`, catalogued on PulseMCP. Query FDA data on drugs, food, devices, and recalls via the openFDA API — STDIO or Streamable HTTP.

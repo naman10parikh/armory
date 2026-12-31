@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 86
-pushed_at: "2026-12-23T06:09:20Z"
+pushed_at: "2026-12-31T14:52:07Z"
 ---
 ## What it is
 MCP server `YNAB`, catalogued on PulseMCP. Provides a bridge to the YNAB personal finance API for listing budgets, retrieving detailed budget information, and creating transactions without switching contexts

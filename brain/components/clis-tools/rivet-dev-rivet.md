@@ -8,14 +8,14 @@ source_url: https://github.com/rivet-dev/rivet
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 7101
+stars: 7115
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 351
-pushed_at: "2026-12-24T02:04:55Z"
+forks: 358
+pushed_at: "2026-12-29T04:32:29Z"
 ---
 ## What it is
 The orchestrator for agentic workloads. A fast, high-density and scalable orchestrator for every workload an agent needs.

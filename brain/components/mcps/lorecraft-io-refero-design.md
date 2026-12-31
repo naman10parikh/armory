@@ -8,11 +8,11 @@ source_url: https://github.com/fidgetcoding/refero-design-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 23
+stars: 25
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1
+forks: 0
 pushed_at: "2026-12-23T05:02:52Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, monitoring]
 stars: 112
 forks: 30
-pushed_at: "2026-12-25T13:16:24Z"
+pushed_at: "2026-12-28T13:52:22Z"
 ---
 ## What it is
 Query Langfuse traces, debug exceptions, analyze sessions, and manage prompts. Full observability toolkit for LLM applications.

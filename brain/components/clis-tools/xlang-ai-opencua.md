@@ -8,13 +8,13 @@ source_url: https://github.com/xlang-ai/OpenCUA
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 894
+stars: 897
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 113
+forks: 114
 pushed_at: "2026-05-25T01:46:42Z"
 ---
 ## What it is

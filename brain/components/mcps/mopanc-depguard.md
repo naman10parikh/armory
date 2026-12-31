@@ -13,7 +13,7 @@ related: []
 tags: [mcp, security]
 stars: 16
 forks: 1
-pushed_at: "2026-12-25T20:39:12Z"
+pushed_at: "2026-12-31T13:07:22Z"
 ---
 ## What it is
 Pre-install guardian for npm packages with static code analysis, supply-chain attack detection, vulnerability audit (npm + GitHub Advisory Database), AI hallucination guard, and CycloneDX 1.6 SBOM generation with VEX. 12 MCP tools. Zero runtime dependencies — the SBOM serializer is implemented natively against the public CycloneDX schema.
