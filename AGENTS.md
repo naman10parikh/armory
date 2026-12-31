@@ -16,7 +16,8 @@ is **Armiger** ([`SOUL.md`](./SOUL.md)).
 ## Its tools, and how to call them
 
 **Command line** (`armory`): `npm i -g @namanparikh/armory`, or `npx -y @namanparikh/armory <command>`, or straight
-from GitHub with `npx -y -p github:naman10parikh/armory armory <command>`. Every command takes `--help`.
+from GitHub with `npx -y -p github:naman10parikh/armory armory <command>`. Every command takes `--help`. Until the next npm
+release, `sandbox-run`, `memory-search` and `runs` are only in the GitHub form.
 
 | Command | What it does |
 | --- | --- |
@@ -59,7 +60,7 @@ plugin adds one SessionStart reminder to search before hand-rolling (`scripts/ho
 | | Armory's OWN harness (install it to use Armory) | The catalog (what Armory aggregates) |
 |---|---|---|
 | Paths | `armory-mcp/` · `armory-skill/` · `cli/` · `skills/armory-*` · `.claude/agents/armory-*` · `.claude-plugin/` etc. | `mcps/ skills/ subagents/ workflows/ hooks/ claudemd-rules/ clis-tools/ evals/ observability/ infrastructure/ memory/ identity/` + `brain/` + `catalog.json` |
-| What | one MCP server, one command line, four skills and two sub-agents, all named `armory-*` | **63,000+** components from many sources |
+| What | one MCP server (`armory-mcp`), one command line (`armory`), four skills (`armory` and three `armory-*`) and two sub-agents (`armory-*`) | **63,000+** components from many sources |
 | Edit by hand? | yes (it's our code) | **no** — it's generated/aggregated data |
 
 `armory-mcp/` (our one server) ≠ `brain/components/mcps/` (the tens of thousands we catalog). `armory-skill/` and
