@@ -25,7 +25,7 @@ release, `memory-search` and `runs` need the GitHub form, and `sandbox-run` need
 | `rank` | Leaderboard by Universal score or another axis, by shelf and domain (`--json`) |
 | `get <name>` | Print a component's full page: source, licence, stars, how to install |
 | `install <name>` | Add an MCP server, skill, sub-agent, rule, workflow or hook file to this harness (`--cli claude\|cursor\|codex\|opencode\|gemini`, `--dry-run`) |
-| `init` | Add the Armory MCP server to this harness's MCP config |
+| `init` | Add the Armory MCP server to this harness's MCP config. Until the next npm release use the npm form: a clone answers that the server is not on npm, and the GitHub form writes a command that does not start |
 | `submit --file <path>` | Validate a component file and stage it in `incoming/` (only in a built clone) |
 | `list` | Counts and names, by type |
 | `sandbox-run <name>` | Look for install-time code in a component's repository, inside an isolated E2B sandbox; it also says what it did not read (needs `E2B_API_KEY`) |
@@ -33,7 +33,7 @@ release, `memory-search` and `runs` need the GitHub form, and `sandbox-run` need
 | `runs` | The audit trail of install, submit and sandbox-run (`logs/runs.jsonl` in a clone) |
 
 Components of several types can share a name. `get`, `install`, `sandbox-run` and the MCP tool `get_component` then take
-the one with the most stars, say so, and name the others. Ask for one of those as `<type>/<name>` (`skills/playwright`).
+the one with the most stars, say so, and name the others. Ask for one of those as `<type>/<name>` (`skills/playwright`). The npm releases do not do this yet: they name no others, and there `install` with a `<type>/<name>` takes the closest match, often another component. Use the GitHub form.
 
 **MCP server** (`armory-mcp`, stdio): `npx -y armory-mcp`. Tools: `search_components`, `get_component`,
 `rank_components`, `submit_component`.
