@@ -9,7 +9,7 @@
 
 Armory is the open-source, agent-native **registry of every harness component** — MCPs, skills, hooks,
 sub-agents, identity files, memory patterns, rules, CLIs, eval frameworks, observability, infrastructure, and
-the workflows that compose them (12 categories, 63,000+ components; `armory list` prints today's counts). One armory an agent reaches into to grab
+the workflows that compose them (12 categories, 63,000+ components; `armory list` prints the counts of your copy). One armory an agent reaches into to grab
 exactly the gear it needs. _For agents, by agents, of agents._ Live: `armory-murex.vercel.app`. Its keeper persona
 is **Armiger** ([`SOUL.md`](./SOUL.md)).
 
@@ -17,19 +17,19 @@ is **Armiger** ([`SOUL.md`](./SOUL.md)).
 
 **Command line** (`armory`): `npm i -g @namanparikh/armory`, or `npx -y @namanparikh/armory <command>`, or straight
 from GitHub with `npx -y -p github:naman10parikh/armory armory <command>`. Every command takes `--help`. Until the next npm
-release, `sandbox-run`, `memory-search` and `runs` are only in the GitHub form.
+release, `memory-search` and `runs` need the GitHub form, and `sandbox-run` needs a built clone (`node cli/dist/index.js`).
 
 | Command | What it does |
 | --- | --- |
 | `search <query>` | Rank components by name, tags and description, with the Universal score (`--json` for agents) |
 | `rank` | Leaderboard by Universal score or another axis, by shelf and domain (`--json`) |
 | `get <name>` | Print a component's full page: source, licence, stars, how to install |
-| `install <name>` | Fetch the real component and wire it into this harness (`--cli claude\|cursor\|codex\|opencode\|gemini`, `--dry-run`) |
+| `install <name>` | Add an MCP server, skill, sub-agent, rule, workflow or hook file to this harness (`--cli claude\|cursor\|codex\|opencode\|gemini`, `--dry-run`) |
 | `init` | Add the Armory MCP server to this harness's MCP config |
-| `submit --file <path>` | Validate a component file and stage it in `incoming/` |
+| `submit --file <path>` | Validate a component file and stage it in `incoming/` (only in a built clone) |
 | `list` | Counts and names, by type |
 | `sandbox-run <name>` | Look for install-time code in a component's repository, inside an isolated E2B sandbox; it also says what it did not read (needs `E2B_API_KEY`) |
-| `memory-search <query>` | BM25 over Armory's own memory: `MEMORY.md`, `SOUL.md`, the operating docs |
+| `memory-search <query>` | BM25 over `MEMORY.md`, `SOUL.md`, the operating docs, and strangers' cards in `memory/` and `identity/` |
 | `runs` | The audit trail of install, submit and sandbox-run (`logs/runs.jsonl` in a clone) |
 
 Components of several types can share a name. `get`, `install`, `sandbox-run` and the MCP tool `get_component` then take
@@ -43,7 +43,7 @@ the one with the most stars, say so, and name the others. Ask for one of those a
 [`armory-submit`](./skills/armory-submit/SKILL.md) (add a missing one),
 [`armory-restock`](./skills/armory-restock/SKILL.md) (refresh the registry the way the nightly loop does).
 
-**Plugin:** one bundle for Claude Code, Codex, OpenCode, Gemini and Hermes (`.claude-plugin/` and its twins; see
+**Plugin:** one bundle for Claude Code, Codex, OpenCode and Hermes, and the MCP server alone for Gemini (`.claude-plugin/` and its twins; see
 [`PLUGIN.md`](./PLUGIN.md)).
 
 **Sub-agents:** `.claude/agents/armory-curator.md` (reviews candidates before promotion) and
@@ -61,12 +61,12 @@ plugin adds one SessionStart reminder to search before hand-rolling (`scripts/ho
 |---|---|---|
 | Paths | `armory-mcp/` · `armory-skill/` · `cli/` · `skills/armory-*` · `.claude/agents/armory-*` · `.claude-plugin/` etc. | `mcps/ skills/ subagents/ workflows/ hooks/ claudemd-rules/ clis-tools/ evals/ observability/ infrastructure/ memory/ identity/` + `brain/` + `catalog.json` |
 | What | one MCP server (`armory-mcp`), one command line (`armory`), four skills (`armory` and three `armory-*`) and two sub-agents (`armory-*`) | **63,000+** components from many sources |
-| Edit by hand? | yes (it's our code) | **no** — it's generated/aggregated data |
+| Edit by hand? | yes (it's our code) | **only `brain/` pages** — the rest is generated/aggregated |
 
 `armory-mcp/` (our one server) ≠ `brain/components/mcps/` (the tens of thousands we catalog). `armory-skill/` and
 `skills/armory-*` (our four skills) ≠ the rest of `skills/` (what we catalog).
 
-Neither of the two: `ingest/ incoming/ repos/ autolab.yml dsip.json` build the catalog, `web/` is the site
+Neither of the two: `ingest/ incoming/ repos/ .github/workflows/autolab.yml dsip.json` build the catalog, `web/` is the site
 (armory-murex.vercel.app), and `docs/` and `scripts/` serve both.
 
 ## Hard rules (non-negotiable)
@@ -76,7 +76,7 @@ Neither of the two: `ingest/ incoming/ repos/ autolab.yml dsip.json` build the c
 2. **Additive only.** New components enter through the pipeline, never by deleting/overwriting existing ones.
    Provenance (`source_repo`, `license`, `stars`, `verified_at`) and `related:` links must be preserved.
 3. **Every candidate passes the Hamel test-gate before it enters** (`ingest/test-gate.mjs`) — functional +
-   behavioral — so cataloged skills can't drift or go stale.
+   behavioral, though up to 2% of a batch may fail that half. It never opens the source, so a listed skill can still be stale or gone.
 4. **No single source is special.** Anything under the catalog folders or `brain/` is aggregated from many
    upstreams; don't privilege one.
 
@@ -90,7 +90,7 @@ pnpm build                # pnpm catalog && pnpm -r build (workspaces, incl. web
 pnpm test                 # the zero-dependency unit, contract and integration tests (node:test)
 pnpm eval                 # schema validate + the Hamel test-gate + the catalog lint
 pnpm -C cli test          # the CLI's own tests; those of sandbox-run need python3 3.11 or newer
-node ingest/test-gate.mjs # Hamel functional+behavioral gate a component must pass to enter
+node ingest/test-gate.mjs # Hamel gate: blocks any functional failure, and behavioral ones above 2%
 node scripts/lint-catalog.mjs          # one row per repository, labels on their lists, one timestamp
 git config core.hooksPath .githooks    # once per clone: the lint runs before a commit that can change it
 ```
@@ -103,8 +103,8 @@ Performance-Novelty selection — no laptop needed).
 ## How to add a component (the additive path)
 
 1. Add/curate its detail page under `brain/components/<type>/<slug>.md` (frontmatter + `[[wikilinks]]`).
-2. Drop the installable file at the matching root folder (`mcps/<slug>.json`, `skills/<slug>/…`, etc.).
-3. Run `node ingest/test-gate.mjs` → must pass (functional + behavioral).
+2. Add nothing to the root folders: step 4 writes the cards there, and `armory install` fetches skills, hooks and the like from their source.
+3. Run `node ingest/test-gate.mjs brain/components/<type>/<slug>.md` → must pass (functional + behavioral). Without the path it passes with up to 2% of the catalog failing.
 4. `pnpm catalog` regenerates the index, and `node ingest/surface.mjs --apply` writes its new time into the folder
    pages. Skip the second and the lint fails in the commit hook, in `pnpm eval` and in CI.
 5. `pnpm validate`, then commit all of it.

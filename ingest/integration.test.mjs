@@ -236,6 +236,9 @@ test("integration: test-gate reads an absolute folder and fails on a missing one
     const absolute = run(incoming);
     assert.match(absolute.stdout, /^test-gate: 1 components/);
     assert.equal(absolute.status, 2, "the husk is over the drift tolerance");
+    const page = run(join(incoming, "husk-mcp.md"));
+    assert.match(page.stdout, /^test-gate: 1 components/);
+    assert.equal(page.status, 2, "one page alone is graded too");
     const missing = run(join(root, "no-such-folder"));
     assert.equal(missing.status, 1, "a missing folder is not a pass");
     assert.match(missing.stderr, /does not exist/);
