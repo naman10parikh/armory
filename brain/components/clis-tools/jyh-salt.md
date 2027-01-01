@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 0
-pushed_at: "2026-12-27T18:59:10Z"
+pushed_at: "2026-12-29T19:12:11Z"
 ---
 ## What it is
 A formal mathematics project in Lean 4 / mathlib. Objective: a machine-checked proof of the Twin Prime Conjecture.

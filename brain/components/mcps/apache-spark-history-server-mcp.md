@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 105
-pushed_at: "2026-12-23T17:02:13Z"
+forks: 112
+pushed_at: "2026-12-30T19:53:26Z"
 ---
 ## What it is
 Exposes Spark History Server data as tools for AI agents, enabling natural language querying of Spark applications, jobs, stages, and performance metrics.

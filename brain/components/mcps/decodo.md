@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 19
-pushed_at: "2026-12-21T10:49:19Z"
+pushed_at: "2026-12-31T12:06:34Z"
 ---
 ## What it is
 MCP server `Decodo Web Scraper`, catalogued on PulseMCP. Professional web scraping with geo-targeting, anti-detection, and specialized tools for Google, Amazon, and Reddit

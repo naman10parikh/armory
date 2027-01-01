@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 4
-pushed_at: "2026-12-09T19:35:32Z"
+pushed_at: "2026-12-30T00:40:57Z"
 ---
 ## What it is
 MCP server `M-Pesa + Africa's Talking`, catalogued on PulseMCP. East African fintech APIs for M-Pesa payments and Africa's Talking SMS/airtime.

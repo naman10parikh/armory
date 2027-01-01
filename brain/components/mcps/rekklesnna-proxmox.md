@@ -8,12 +8,12 @@ source_url: https://github.com/rekklesna/proxmoxmcp-plus
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 717
+stars: 723
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 117
-pushed_at: "2026-12-27T23:05:40Z"
+forks: 118
+pushed_at: "2026-12-29T12:34:37Z"
 ---
 ## What it is
 MCP server `Proxmox`, catalogued on PulseMCP. Enables AI systems to manage Proxmox virtualization environments with tools for monitoring nodes, controlling virtual machines, tracking storage, and maintaining cluster health

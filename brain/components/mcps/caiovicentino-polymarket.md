@@ -8,11 +8,11 @@ source_url: https://github.com/caiovicentino/polymarket-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 787
+stars: 790
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 157
+forks: 156
 pushed_at: "2026-11-25T17:22:01Z"
 ---
 ## What it is

@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-12-21T19:14:27Z"
+forks: 9
+pushed_at: "2026-12-28T19:14:26Z"
 ---
 ## What it is
 Privacy-first email MCP server wrapping the himalaya CLI, providing 22 tools, 6 prompts, and 3 resources for email management with multi-account support.

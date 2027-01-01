@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-26T08:54:45Z"
+pushed_at: "2026-12-30T22:53:48Z"
 ---
 ## What it is
 MCP server `Prometheus Alertmanager`, catalogued on PulseMCP. Connects to Prometheus Alertmanager to list and filter alerts, manage silences with custom matchers, and support multi-tenant environments through flexible authentication options.

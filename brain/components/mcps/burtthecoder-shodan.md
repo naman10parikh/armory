@@ -8,12 +8,12 @@ source_url: https://github.com/burtthecoder/mcp-shodan
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 199
+stars: 201
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 31
-pushed_at: "2026-12-23T06:58:43Z"
+forks: 32
+pushed_at: "2026-12-28T06:08:16Z"
 ---
 ## What it is
 MCP server `Shodan`, catalogued on PulseMCP. Access Shodan API and CVEDB to query IoT device data and vulnerability information.

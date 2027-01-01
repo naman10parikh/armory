@@ -8,12 +8,12 @@ source_url: https://github.com/jgravelle/jcodemunch-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2931
+stars: 2937
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 379
-pushed_at: "2026-12-28T03:36:07Z"
+forks: 376
+pushed_at: "2027-01-01T06:42:39Z"
 ---
 ## What it is
 MCP server `jCodeMunch by jgravelle`, catalogued on PulseMCP. Token-efficient code exploration via tree-sitter AST parsing supporting 25+ programming languages.

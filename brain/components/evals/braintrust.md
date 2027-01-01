@@ -14,8 +14,8 @@ verified_at: 2026-05-27
 related: []
 tags: [evals, experiment-tracking, sdk]
 mentions: null
-forks: 40
-pushed_at: "2026-12-26T17:11:26Z"
+forks: 45
+pushed_at: "2026-12-31T03:05:55Z"
 ---
 ## What it is
 Developer platform for logging, evaluating, and comparing LLM experiments with dataset versioning and scoring functions.

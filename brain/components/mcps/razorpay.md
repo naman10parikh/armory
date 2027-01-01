@@ -8,11 +8,11 @@ source_url: https://github.com/razorpay/razorpay-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 234
+stars: 235
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 44
+forks: 45
 pushed_at: "2026-12-27T07:14:01Z"
 ---
 ## What it is

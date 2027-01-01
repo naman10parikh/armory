@@ -8,11 +8,11 @@ source_url: https://github.com/planexeorg/planexe
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 406
+stars: 407
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 63
+forks: 64
 pushed_at: "2026-12-22T02:00:54Z"
 ---
 ## What it is

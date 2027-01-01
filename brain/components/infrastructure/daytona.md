@@ -8,14 +8,14 @@ source_url: https://github.com/daytonaio/daytona
 license: AGPL-3.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 71045
+stars: 71013
 eval_score: 1
 verified_at: 2026-12-25
 related: []
 tags: [infrastructure, dev-environments]
 mentions: 12
-forks: 5622
-pushed_at: "2026-07-24T07:12:07Z"
+forks: 5614
+pushed_at: "2026-12-30T08:04:46Z"
 ---
 ## What it is
 Secure and elastic sandboxes for running AI-generated code. Development moved to a private codebase in June 2026. The public repository was archived on 3 October 2026; it stays readable under AGPL-3.0.

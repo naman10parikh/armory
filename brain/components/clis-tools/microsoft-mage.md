@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/Mage
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1826
+stars: 1827
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 188
+forks: 187
 pushed_at: "2026-11-02T16:02:14Z"
 ---
 ## What it is

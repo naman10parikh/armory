@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-26T16:43:45Z"
+pushed_at: "2026-12-29T15:32:20Z"
 ---
 ## What it is
 Enables AI to search and retrieve regulations from Dongguk University's integrated rule management system.

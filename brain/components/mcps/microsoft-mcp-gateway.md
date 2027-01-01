@@ -8,13 +8,13 @@ source_url: https://github.com/microsoft/mcp-gateway
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 948
+stars: 955
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 99
+forks: 101
 pushed_at: "2026-12-23T02:22:52Z"
 ---
 ## What it is

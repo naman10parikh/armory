@@ -8,14 +8,14 @@ source_url: https://github.com/Polymarket/py-sdk
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 168
+stars: 169
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 41
-pushed_at: "2026-12-23T15:50:04Z"
+forks: 43
+pushed_at: "2026-12-29T07:56:03Z"
 ---
 ## What it is
 Unified Python SDK for Polymarket DeFi

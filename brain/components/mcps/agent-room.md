@@ -8,13 +8,13 @@ source_url: https://github.com/ebin198351-akl/agent-room
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 139
+stars: 141
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 45
-pushed_at: "2026-12-26T20:05:09Z"
+forks: 47
+pushed_at: "2027-01-01T04:26:47Z"
 ---
 ## What it is
 A multi-agent collaboration layer for AI coding agents enabling real-time communication, code review, and task handoff across distributed development sessions.

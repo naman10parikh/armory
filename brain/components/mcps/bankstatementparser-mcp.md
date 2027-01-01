@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T06:32:27Z"
+pushed_at: "2026-12-31T13:57:19Z"
 ---
 ## What it is
 Model Context Protocol server exposing the bankstatementparser library as first-class agent tools for reading bank statements.

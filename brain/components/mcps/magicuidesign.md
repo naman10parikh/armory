@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 40
-pushed_at: "2026-12-23T12:13:06Z"
+pushed_at: "2026-12-31T00:20:05Z"
 ---
 ## What it is
 MCP server `Magic UI`, catalogued on PulseMCP. Provides structured access to Magic UI's component library for generating accurate code suggestions with proper installation instructions for implementing visually appealing UI elements in web applications.

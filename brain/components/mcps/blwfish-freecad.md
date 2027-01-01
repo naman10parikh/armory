@@ -12,8 +12,8 @@ stars: 76
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-12-21T06:00:31Z"
+forks: 19
+pushed_at: "2026-12-28T06:01:33Z"
 ---
 ## What it is
 MCP server `FreeCAD`, catalogued on PulseMCP. Control FreeCAD from AI agents — 3D modeling, PartDesign workflows, CNC toolpaths, mesh operations, and file export via 32 tools.

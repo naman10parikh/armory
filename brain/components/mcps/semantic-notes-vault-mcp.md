@@ -8,13 +8,13 @@ source_url: https://github.com/aaronsb/obsidian-mcp-plugin
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 473
+stars: 474
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 64
-pushed_at: "2026-12-24T06:35:24Z"
+pushed_at: "2026-12-31T22:36:41Z"
 ---
 ## What it is
 Connects AI assistants to an Obsidian vault as a semantic knowledge graph, enabling graph navigation, semantic search, and content operations through MCP.

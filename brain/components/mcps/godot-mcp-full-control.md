@@ -8,12 +8,12 @@ source_url: https://github.com/tugcantopaloglu/godot-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 575
+stars: 589
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 84
+forks: 89
 pushed_at: "2026-12-11T13:48:47Z"
 ---
 ## What it is

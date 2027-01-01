@@ -8,14 +8,14 @@ source_url: https://github.com/ag-ui-protocol/ag-ui
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 24035
+stars: 24159
 eval_score: null
 mentions: 6
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, cli]
-forks: 2036
-pushed_at: "2026-12-26T18:45:53Z"
+forks: 2054
+pushed_at: "2026-12-31T19:28:35Z"
 ---
 ## What it is
 AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.

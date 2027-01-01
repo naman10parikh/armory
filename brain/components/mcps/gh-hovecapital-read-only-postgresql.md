@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-24T18:54:04Z"
+pushed_at: "2026-12-31T18:53:53Z"
 ---
 ## What it is
 MCP server `Read-Only PostgreSQL by hovecapital`, catalogued on PulseMCP. Read-only PostgreSQL database queries for safe local database exploration.

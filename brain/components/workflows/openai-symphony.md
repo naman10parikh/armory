@@ -8,13 +8,13 @@ source_url: https://github.com/openai/symphony
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 28710
+stars: 28797
 eval_score: null
 mentions: 10
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2947
+forks: 2962
 pushed_at: "2026-09-15T22:14:59Z"
 ---
 ## What it is

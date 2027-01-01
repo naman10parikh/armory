@@ -13,7 +13,7 @@ related: []
 tags: [mcp, travel-transportation]
 stars: 6
 forks: 3
-pushed_at: "2026-12-23T04:37:49Z"
+pushed_at: "2026-12-31T07:08:45Z"
 ---
 ## What it is
 Provides tools from the TripGo API for multi-modal trip planning, transport locations, and public transport departures, including real-time information.

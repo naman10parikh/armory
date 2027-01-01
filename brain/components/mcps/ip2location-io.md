@@ -12,8 +12,8 @@ stars: 19
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 11
-pushed_at: "2026-12-24T06:35:19Z"
+forks: 12
+pushed_at: "2026-12-29T22:17:18Z"
 ---
 ## What it is
 MCP server `IP2Location.io`, catalogued on PulseMCP. Integrates with IP2Location.io API to retrieve geographic location, network details, security insights, and metadata for IPv4 and IPv6 addresses with support for both free and authenticated usage tiers.

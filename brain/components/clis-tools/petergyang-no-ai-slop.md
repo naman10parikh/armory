@@ -8,13 +8,13 @@ source_url: https://github.com/petergyang/no-ai-slop
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14437
+stars: 14517
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1028
+forks: 1035
 pushed_at: "2026-12-25T23:24:11Z"
 ---
 ## What it is

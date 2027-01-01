@@ -8,14 +8,14 @@ source_url: https://github.com/go-gitea/gitea
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 59888
+stars: 59978
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 7594
-pushed_at: "2026-12-28T02:31:40Z"
+forks: 7621
+pushed_at: "2027-01-01T15:44:12Z"
 ---
 ## What it is
 Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, package registry and CI/CD

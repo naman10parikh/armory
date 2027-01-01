@@ -8,13 +8,13 @@ source_url: https://github.com/Integuru-AI/Integuru
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4810
+stars: 4812
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 370
+forks: 371
 pushed_at: "2026-12-22T23:14:26Z"
 ---
 ## What it is

@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 5
-pushed_at: "2026-12-28T01:30:51Z"
+pushed_at: "2026-12-30T09:29:14Z"
 ---
 ## What it is
 Multi-UAV coordination console for manual and LLM-driven missions

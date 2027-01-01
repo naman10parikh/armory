@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-28T03:22:19Z"
+pushed_at: "2027-01-01T12:37:46Z"
 ---
 ## What it is
 MCP server `Pixelcheck`, catalogued on PulseMCP. Visual inspection and web interaction for AI agents: audit pages, extract data, and judge UI correctness.

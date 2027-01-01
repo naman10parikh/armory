@@ -8,12 +8,12 @@ source_url: https://github.com/stabgan/openrouter-mcp-multimodal
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 106
+stars: 107
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 30
-pushed_at: "2026-12-27T10:28:57Z"
+pushed_at: "2027-01-01T11:22:59Z"
 ---
 ## What it is
 MCP server `OpenRouter`, catalogued on PulseMCP. Provides seamless access to OpenRouter's diverse AI models, enabling multimodal interactions across vision and language models with intelligent model selection, caching, and robust error handling.

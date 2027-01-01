@@ -8,14 +8,14 @@ source_url: https://github.com/tt-a1i/archify
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 114725
+stars: 116625
 eval_score: 1
 mentions: 2
 verified_at: 2026-09-26
 related: []
 tags: [sentinel-feed, skills]
-forks: 7900
-pushed_at: "2026-12-27T16:48:14Z"
+forks: 8007
+pushed_at: "2027-01-01T13:43:56Z"
 ---
 ## What it is
 Agent skill for beautiful, verifiable architecture, workflow, sequence, data-flow, and lifecycle diagrams—self-contained HTML with motion and crisp export.

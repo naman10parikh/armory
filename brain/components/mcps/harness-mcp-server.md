@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 116
-pushed_at: "2026-12-27T20:36:50Z"
+forks: 121
+pushed_at: "2026-12-30T21:54:47Z"
 ---
 ## What it is
 An MCP server that gives AI agents full access to the Harness.io platform through 11 consolidated tools and 207 resource types.

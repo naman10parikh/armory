@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-26T10:54:11Z"
+pushed_at: "2027-01-01T08:05:11Z"
 ---
 ## What it is
 Public tri-channel AdsAgent plugin: Meta, Google Ads, and TikTok hosted MCP URLs via OAuth, plus agent skills for insights, templates, and prepare/confirm writes.

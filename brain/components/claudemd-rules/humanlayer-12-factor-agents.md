@@ -8,13 +8,13 @@ source_url: https://github.com/humanlayer/12-factor-agents
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27816
+stars: 27868
 eval_score: null
 mentions: 4
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2092
+forks: 2098
 pushed_at: "2025-09-21T14:37:40Z"
 ---
 ## What it is

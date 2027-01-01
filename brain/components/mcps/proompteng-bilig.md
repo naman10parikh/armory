@@ -13,7 +13,7 @@ related: []
 tags: [mcp, workplace-productivity]
 stars: 35
 forks: 18
-pushed_at: "2026-12-21T12:24:42Z"
+pushed_at: "2026-12-28T13:13:59Z"
 ---
 ## What it is
 Headless WorkPaper MCP server for spreadsheet formulas, workbook edits, JSON persistence, and verified readback from TypeScript services.

@@ -8,12 +8,12 @@ source_url: https://github.com/samuelgursky/davinci-resolve-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5001
+stars: 5063
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 580
-pushed_at: "2026-12-28T03:42:36Z"
+forks: 587
+pushed_at: "2026-12-31T05:45:34Z"
 ---
 ## What it is
 MCP server `DaVinci Resolve`, catalogued on PulseMCP. Enables developers and video editors to automate complex workflows in DaVinci Resolve by providing a flexible Python-based scripting interface for timeline manipulation, clip analysis, color correction, and media pool management.

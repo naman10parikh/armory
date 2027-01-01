@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T23:28:35Z"
+pushed_at: "2026-12-28T09:17:06Z"
 ---
 ## What it is
 Turn a PowerLab homelab/enterprise host into a structured, agent-driven surface for catalog browsing, app management, system observability, and compose-yaml authoring.

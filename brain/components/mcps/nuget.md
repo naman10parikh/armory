@@ -8,7 +8,7 @@ source_url: https://github.com/nuget/home
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 1555
+stars: 1556
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]

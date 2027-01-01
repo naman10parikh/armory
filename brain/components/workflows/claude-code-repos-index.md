@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [claude-code, workflows-knowledge-guides]
-stars: 600
+stars: 602
 forks: 73
-pushed_at: "2026-12-27T13:06:20Z"
+pushed_at: "2026-12-31T11:54:54Z"
 ---
 ## What it is
 An index of 75+ Claude Code repositories by one author, covering content management, system design, deep research, IoT, agentic workflows, server management and personal health.

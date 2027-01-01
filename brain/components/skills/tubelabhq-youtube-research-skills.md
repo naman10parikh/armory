@@ -8,13 +8,13 @@ source_url: https://github.com/TubeLabHQ/youtube-research-skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1854
+stars: 1915
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 222
+forks: 234
 pushed_at: "2026-12-28T00:09:25Z"
 ---
 ## What it is

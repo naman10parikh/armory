@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-24T19:51:50Z"
+pushed_at: "2027-01-01T13:18:49Z"
 ---
 ## What it is
 Enables AI assistants to scrape pages, batch-process URLs, and crawl entire websites with AI-powered extraction.

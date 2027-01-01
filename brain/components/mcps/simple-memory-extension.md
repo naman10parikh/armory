@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-27T22:04:24Z"
+pushed_at: "2026-12-31T18:17:23Z"
 ---
 ## What it is
 MCP server `Simple Memory Extension`, catalogued on PulseMCP. Persistent key-value memory store with semantic search using SQLite and E5 embeddings, enabling contextual information retrieval and long-term memory extension for complex multi-step tasks.

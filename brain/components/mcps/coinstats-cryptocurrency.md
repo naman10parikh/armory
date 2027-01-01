@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-12-25T12:10:21Z"
+pushed_at: "2027-01-01T07:17:28Z"
 ---
 ## What it is
 MCP server `CoinStats`, catalogued on PulseMCP. Provides real-time cryptocurrency market data, portfolio tracking, and news through direct access to the CoinStats API for retrieving coin information, market trends, wallet balances, and exchange integrations.

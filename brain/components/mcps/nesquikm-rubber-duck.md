@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 23
-pushed_at: "2026-12-23T07:34:36Z"
+pushed_at: "2026-12-28T17:21:23Z"
 ---
 ## What it is
 MCP server `Rubber Duck`, catalogued on PulseMCP. Bridge to multiple OpenAI-compatible LLMs with consensus voting and multi-provider querying

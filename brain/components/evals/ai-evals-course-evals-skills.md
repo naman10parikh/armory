@@ -8,14 +8,14 @@ source_url: https://github.com/ai-evals-course/evals-skills
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1991
+stars: 2010
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, evals]
-forks: 150
-pushed_at: "2026-10-24T19:45:19Z"
+forks: 152
+pushed_at: "2027-01-01T00:49:18Z"
 ---
 ## What it is
 Skills that guide AI coding agents to help you build product-specific AI evals.

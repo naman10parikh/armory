@@ -8,7 +8,7 @@ source_url: https://github.com/jeremy1392/LotAGuard
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2
+stars: 3
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

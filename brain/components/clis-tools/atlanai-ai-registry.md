@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 17
-pushed_at: "2026-12-27T09:16:51Z"
+forks: 18
+pushed_at: "2027-01-01T15:27:43Z"
 ---
 ## What it is
 An open standard for AI registries

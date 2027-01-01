@@ -8,13 +8,13 @@ source_url: https://github.com/trycua/cua
 license: MIT
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: beta
-stars: 37240
+stars: 37629
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [browser, computer-use]
-forks: 2839
-pushed_at: "2026-12-28T03:35:38Z"
+forks: 2880
+pushed_at: "2027-01-01T15:56:52Z"
 mentions: 6
 ---
 ## What it is

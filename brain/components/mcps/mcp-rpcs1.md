@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-07T22:40:44Z"
+pushed_at: "2026-12-28T15:22:41Z"
 ---
 ## What it is
 prevents llm from overload, freeze and oscillation

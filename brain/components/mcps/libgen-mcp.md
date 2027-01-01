@@ -8,13 +8,13 @@ source_url: https://github.com/jmrplens/libgen-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 60
+stars: 61
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-26T02:22:46Z"
+pushed_at: "2026-12-28T07:12:19Z"
 ---
 ## What it is
 MCP server in Go to search and download books, papers, comics and more from Library Genesis — three focused tools, one static binary, no account required.

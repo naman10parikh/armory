@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-24T01:13:35Z"
+pushed_at: "2026-12-30T21:34:46Z"
 ---
 ## What it is
 MCP server `Ideogram`, catalogued on PulseMCP. Wraps the Ideogram V3 API to generate, edit, remix, reframe, replace backgrounds, and upscale images.

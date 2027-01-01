@@ -8,14 +8,14 @@ source_url: https://github.com/ColeMurray/background-agents
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3604
+stars: 3615
 eval_score: null
 mentions: 6
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 526
-pushed_at: "2026-12-27T21:16:13Z"
+forks: 532
+pushed_at: "2026-12-31T23:07:45Z"
 ---
 ## What it is
 An open-source background agents coding system

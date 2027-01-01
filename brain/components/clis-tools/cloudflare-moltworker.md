@@ -8,13 +8,13 @@ source_url: https://github.com/cloudflare/moltworker
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 9934
+stars: 9928
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1682
+forks: 1680
 pushed_at: "2026-05-09T02:37:13Z"
 ---
 ## What it is

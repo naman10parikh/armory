@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 20
-pushed_at: "2026-12-23T20:30:06Z"
+pushed_at: "2027-01-01T09:28:44Z"
 ---
 ## What it is
 MCP server `Azure Containerization Assist`, catalogued on PulseMCP. AI-powered containerization workflows with Docker builds, security scanning, Kubernetes deployment, and OPA policy enforcement.

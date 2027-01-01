@@ -8,13 +8,13 @@ source_url: https://github.com/Polymarket/polymarket-cli
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2937
+stars: 2939
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 346
+forks: 344
 pushed_at: "2026-05-26T15:37:56Z"
 ---
 ## What it is

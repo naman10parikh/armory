@@ -8,14 +8,14 @@ source_url: https://github.com/NVIDIA/cluster-readiness-engine
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 102
+stars: 103
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 49
-pushed_at: "2026-12-28T03:36:21Z"
+pushed_at: "2026-12-30T02:19:58Z"
 ---
 ## What it is
 NVIDIA Cluster Readiness Engine

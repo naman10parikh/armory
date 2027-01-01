@@ -8,13 +8,13 @@ source_url: https://github.com/exa-labs/exa-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 5376
+stars: 5398
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 eval_score: 1
 mentions: 2
-forks: 429
+forks: 438
 pushed_at: "2026-12-19T03:34:34Z"
 ---
 ## What it is

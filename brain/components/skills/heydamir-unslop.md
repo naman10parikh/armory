@@ -8,13 +8,13 @@ source_url: https://github.com/heydamir/unslop
 license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 34502
+stars: 36239
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 2332
+forks: 2444
 pushed_at: "2026-12-26T17:09:55Z"
 ---
 ## What it is

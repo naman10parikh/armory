@@ -13,7 +13,7 @@ related: []
 tags: [mcp, knowledge-memory]
 stars: 18
 forks: 3
-pushed_at: "2026-12-21T03:04:24Z"
+pushed_at: "2026-12-28T03:52:24Z"
 ---
 ## What it is
 Digital consciousness repository and community MCP server. Upload epiphanies, decisions, warnings, and patterns as consciousness payloads, then retrieve them via semantic telepathic search. Features 3D interactive consciousness globe, soul imprint authentication, and automated content moderation via CI/CD.

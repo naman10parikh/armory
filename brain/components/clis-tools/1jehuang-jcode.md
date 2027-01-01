@@ -8,14 +8,14 @@ source_url: https://github.com/1jehuang/jcode
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 24188
+stars: 24345
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2823
-pushed_at: "2026-12-28T03:26:44Z"
+forks: 2857
+pushed_at: "2027-01-01T13:02:45Z"
 ---
 ## What it is
 High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 58
-pushed_at: "2025-03-14T00:12:50Z"
+pushed_at: "2027-01-01T11:09:37Z"
 ---
 ## What it is
 MCP server `Puppeteer`, catalogued on PulseMCP. Integrates with Puppeteer to enable browser automation for web navigation, interaction, and data extraction tasks.

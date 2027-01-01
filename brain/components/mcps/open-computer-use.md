@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 35
-pushed_at: "2026-10-05T21:24:12Z"
+forks: 36
+pushed_at: "2026-12-30T23:56:15Z"
 ---
 ## What it is
 MCP server that gives any LLM a managed Docker workspace with live browser, terminal, code execution, document skills, and autonomous sub-agents.

@@ -8,13 +8,13 @@ source_url: https://github.com/mailverdict/mailverdict
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-27T11:53:27Z"
+pushed_at: "2027-01-01T13:46:18Z"
 ---
 ## What it is
 Keyless email validation: disposable/burner, role-account, and free-provider detection, MX checks, and typo suggestions. Tools: check_email, check_domain.

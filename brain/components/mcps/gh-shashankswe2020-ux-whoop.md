@@ -8,11 +8,11 @@ source_url: https://github.com/shashankswe2020-ux/whoop-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 191
+stars: 193
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 72
+forks: 73
 pushed_at: "2026-12-18T14:14:04Z"
 ---
 ## What it is

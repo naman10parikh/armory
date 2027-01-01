@@ -8,13 +8,13 @@ source_url: https://github.com/DanielTomaro13/sportsdata-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 46
+stars: 47
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-12-20T22:22:34Z"
+forks: 17
+pushed_at: "2026-12-30T23:50:36Z"
 ---
 ## What it is
 An MCP server that exposes sports-data APIs from multiple providers (AFL, Sportsbet, Entain, NRL) as interchangeable tools, enabling cross-provider odds and stats comparison.

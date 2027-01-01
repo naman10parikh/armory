@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-26T13:32:50Z"
+pushed_at: "2026-12-31T17:49:19Z"
 ---
 ## What it is
 An MCP server that gives AI agents cited, review-gated grounding in EU regulation.

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 6
-pushed_at: "2026-11-29T23:14:28Z"
+pushed_at: "2026-12-29T13:50:38Z"
 ---
 ## What it is
 Enables managing Keyboard Maestro macros with natural language commands, including creation, editing, execution, and debugging.

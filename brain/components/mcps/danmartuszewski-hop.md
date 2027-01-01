@@ -8,12 +8,12 @@ source_url: https://github.com/danmartuszewski/hop
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 64
+stars: 63
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-27T17:52:45Z"
+pushed_at: "2026-12-29T18:38:03Z"
 ---
 ## What it is
 MCP server `Hop`, catalogued on PulseMCP. SSH connection manager with fuzzy matching, TUI dashboard, multi-exec, and jump host support.

@@ -8,7 +8,7 @@ source_url: https://github.com/THUSI-Lab/GameDojo
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 31
+stars: 32
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

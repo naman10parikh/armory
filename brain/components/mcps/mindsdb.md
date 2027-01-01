@@ -8,11 +8,11 @@ source_url: https://github.com/mindsdb/mindshub
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 39924
+stars: 39925
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6220
+forks: 6223
 pushed_at: "2026-12-18T17:21:10Z"
 ---
 ## What it is

@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, browser-automation]
-stars: 7554
-forks: 620
-pushed_at: "2026-12-28T02:42:58Z"
+stars: 7576
+forks: 622
+pushed_at: "2026-12-29T01:51:11Z"
 ---
 ## What it is
 Automate your local Chrome browser

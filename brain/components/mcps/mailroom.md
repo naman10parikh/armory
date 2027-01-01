@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-12-25T14:15:54Z"
+forks: 3
+pushed_at: "2027-01-01T14:40:06Z"
 ---
 ## What it is
 Enables AI agents to manage project email by listing, describing, and running bounded mailbox operations such as reading messages, searching, and sending drafts.

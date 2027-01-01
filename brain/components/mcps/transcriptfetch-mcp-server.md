@@ -8,13 +8,13 @@ source_url: https://github.com/TranscriptFetch/mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 19
+stars: 20
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 2
-pushed_at: "2026-12-27T20:45:58Z"
+forks: 3
+pushed_at: "2026-12-30T12:42:25Z"
 ---
 ## What it is
 Enables fetching YouTube transcripts, searching videos, and listing channel/playlist videos via the TranscriptFetch API.

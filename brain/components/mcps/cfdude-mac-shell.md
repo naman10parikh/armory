@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 14
-pushed_at: "2026-12-23T04:54:57Z"
+pushed_at: "2026-12-30T02:27:42Z"
 ---
 ## What it is
 MCP server `Mac Shell`, catalogued on PulseMCP. Enables secure execution of macOS terminal commands through a ZSH shell with a whitelist system that categorizes operations as safe, requiring approval, or forbidden.

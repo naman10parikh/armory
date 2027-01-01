@@ -8,14 +8,14 @@ source_url: https://github.com/rowboatlabs/rowboat
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 18409
+stars: 18418
 eval_score: null
 mentions: 2
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, memory]
-forks: 1849
-pushed_at: "2026-12-27T20:05:12Z"
+forks: 1858
+pushed_at: "2026-12-31T09:02:03Z"
 ---
 ## What it is
 AI coworker with memory and collaboration

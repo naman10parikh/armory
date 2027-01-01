@@ -8,13 +8,13 @@ source_url: https://github.com/stephenschoettler/hermes-lcm
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1355
+stars: 1360
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 202
+forks: 204
 pushed_at: "2026-12-09T03:28:14Z"
 ---
 ## What it is

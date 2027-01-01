@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T05:04:32Z"
+pushed_at: "2026-12-28T09:12:38Z"
 ---
 ## What it is
 A personal remote MCP server that lets Claude read and update Trello boards, with safety guards and access control.

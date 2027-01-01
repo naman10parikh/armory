@@ -8,12 +8,12 @@ source_url: https://github.com/johannespettersson80/codesys-mcp-toolkit
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 182
+stars: 191
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 51
-pushed_at: "2026-12-09T09:49:27Z"
+forks: 50
+pushed_at: "2026-12-28T11:44:51Z"
 ---
 ## What it is
 MCP server `CODESYS`, catalogued on PulseMCP. Integrates with CODESYS V3 automation programming environments through Python scripting to enable project management, POU creation and editing, code manipulation, and compilation tasks for PLC development workflows.

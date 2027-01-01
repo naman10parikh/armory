@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-22T07:38:27Z"
+pushed_at: "2026-12-30T05:57:43Z"
 ---
 ## What it is
 Read-only MCP server for KeePass databases that enables listing, searching, and retrieving entries while keeping passwords secure.

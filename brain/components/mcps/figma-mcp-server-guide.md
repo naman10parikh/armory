@@ -8,13 +8,13 @@ source_url: https://github.com/figma/mcp-server-guide
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2669
+stars: 2691
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 253
+forks: 256
 pushed_at: "2026-12-17T19:42:08Z"
 ---
 ## What it is

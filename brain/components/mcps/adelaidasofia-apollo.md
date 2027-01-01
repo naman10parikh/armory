@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-21T23:13:48Z"
+pushed_at: "2026-12-28T10:50:44Z"
 ---
 ## What it is
 MCP server `Apollo.io`, catalogued on PulseMCP. Integrates Apollo.io sales intelligence for contact search, email sequences, and CRM operations.

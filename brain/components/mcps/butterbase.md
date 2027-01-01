@@ -8,13 +8,13 @@ source_url: https://github.com/butterbase-ai/butterbase
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2707
+stars: 2708
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 162
-pushed_at: "2026-12-27T05:32:37Z"
+forks: 163
+pushed_at: "2026-12-31T23:43:52Z"
 ---
 ## What it is
 AI-native open-source backend-as-a-service. Manage Postgres with RLS, auth, file storage, serverless TypeScript functions, durable objects, realtime, KV, AI gateway, and RAG via MCP, either HTTP at /mcp on a self-hosted instance or stdio with npx @butterbase/mcp.

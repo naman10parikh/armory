@@ -8,14 +8,14 @@ source_url: https://github.com/ShenSeanChen/waku-agent
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2537
+stars: 2564
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, evals]
-forks: 502
-pushed_at: "2026-12-27T22:55:11Z"
+forks: 504
+pushed_at: "2026-12-29T06:13:20Z"
 ---
 ## What it is
 Waku Agent is an open-source AI agent harness you own: loop, memory, evals, and an always-on layer (event inbox, timers, approvals, outbox), in code that stays readable.

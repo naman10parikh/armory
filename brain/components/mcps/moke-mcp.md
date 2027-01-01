@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-09T11:45:48Z"
+pushed_at: "2026-12-31T03:27:32Z"
 ---
 ## What it is
 Brings Mockplus design data into AI coding assistants, enabling automated design-to-code workflows.

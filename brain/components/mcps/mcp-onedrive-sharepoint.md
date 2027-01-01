@@ -8,13 +8,13 @@ source_url: https://github.com/ftaricano/mcp-onedrive-sharepoint
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 9
+stars: 10
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 7
-pushed_at: "2026-12-28T02:28:08Z"
+forks: 6
+pushed_at: "2027-01-01T06:22:01Z"
 ---
 ## What it is
 Enables file and site management across OneDrive and SharePoint via Microsoft Graph API, with support for 33 tools and a CLI.

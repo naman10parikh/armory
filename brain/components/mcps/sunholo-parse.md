@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-23T08:18:16Z"
+pushed_at: "2027-01-01T15:42:25Z"
 ---
 ## What it is
 MCP server `Sunholo Parse`, catalogued on PulseMCP. Deterministic DOCX, PPTX, XLSX, and PDF parser with track changes, comments, and structure.

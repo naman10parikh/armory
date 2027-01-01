@@ -8,12 +8,12 @@ source_url: https://github.com/cameronrye/openzim-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 174
+stars: 176
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 18
-pushed_at: "2026-12-28T02:25:01Z"
+forks: 19
+pushed_at: "2026-12-28T22:33:39Z"
 ---
 ## What it is
 MCP server `OpenZIM`, catalogued on PulseMCP. Provides offline access to ZIM format knowledge bases with search capabilities, content retrieval, and smart fallback mechanisms for accessing Wikipedia dumps and educational archives without internet connectivity.

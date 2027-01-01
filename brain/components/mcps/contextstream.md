@@ -8,12 +8,12 @@ source_url: https://github.com/contextstream/mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 49
+stars: 50
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-28T02:40:52Z"
+pushed_at: "2027-01-01T01:22:44Z"
 ---
 ## What it is
 MCP server `ContextStream`, catalogued on PulseMCP. Persistent memory and semantic search for AI coding assistants

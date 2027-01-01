@@ -8,7 +8,7 @@ source_url: https://github.com/abhishek085/mcp-decision-layer
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

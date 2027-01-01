@@ -8,13 +8,13 @@ source_url: https://github.com/okx/onchainos-skills
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 361
+stars: 362
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 85
-pushed_at: "2026-12-25T10:14:28Z"
+pushed_at: "2026-12-29T12:50:10Z"
 ---
 ## What it is
 Enables on-chain operations including token search, market data, wallet management, swap execution, and DApp interactions across 20+ blockchains.

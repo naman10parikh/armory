@@ -8,14 +8,14 @@ source_url: https://github.com/Layr-Labs/d-inference
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 587
+stars: 589
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 132
-pushed_at: "2026-12-23T17:55:21Z"
+pushed_at: "2027-01-01T01:55:26Z"
 ---
 ## What it is
 Private Inference Network on Idle Macs

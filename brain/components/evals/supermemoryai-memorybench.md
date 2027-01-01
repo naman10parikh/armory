@@ -8,13 +8,13 @@ source_url: https://github.com/supermemoryai/memorybench
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 347
+stars: 350
 eval_score: null
 mentions: 2
 verified_at: 2026-10-29
 related: []
 tags: [sentinel-feed, evals]
-forks: 93
+forks: 94
 pushed_at: "2026-12-24T07:53:29Z"
 ---
 ## What it is

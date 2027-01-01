@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-06-12T15:31:15Z"
+pushed_at: "2026-12-31T01:50:17Z"
 ---
 ## What it is
 Enables publishing HTML, markdown, text, ZIP files, and static folders to Shippage, with tools for asset uploads, page listing, updating, and deleting.

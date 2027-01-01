@@ -8,12 +8,12 @@ source_url: https://github.com/chrischall/skylight-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 36
+stars: 37
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 31
+forks: 32
 pushed_at: "2026-12-26T00:03:12Z"
 ---
 ## What it is

@@ -8,11 +8,11 @@ source_url: https://github.com/mario-andreschak/mcp-abap-abap-adt-api
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 225
+stars: 227
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 77
+forks: 78
 pushed_at: "2026-09-16T22:23:28Z"
 ---
 ## What it is

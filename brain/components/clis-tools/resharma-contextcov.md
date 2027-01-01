@@ -8,13 +8,13 @@ source_url: https://github.com/reSHARMA/ContextCov
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 27
+stars: 28
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1
+forks: 2
 pushed_at: "2026-09-05T01:33:19Z"
 ---
 ## What it is

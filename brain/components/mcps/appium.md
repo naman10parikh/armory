@@ -8,12 +8,12 @@ source_url: https://github.com/appium/appium-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 530
+stars: 532
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 103
-pushed_at: "2026-12-28T00:31:40Z"
+forks: 104
+pushed_at: "2027-01-01T14:47:34Z"
 ---
 ## What it is
 MCP server `Appium`, catalogued on PulseMCP. Mobile automation testing for iOS and Android devices with intelligent test generation

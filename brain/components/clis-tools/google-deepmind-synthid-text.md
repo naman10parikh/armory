@@ -8,13 +8,13 @@ source_url: https://github.com/google-deepmind/synthid-text
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1286
+stars: 1289
 eval_score: null
 mentions: 1
 verified_at: 2026-12-28
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 118
+forks: 120
 pushed_at: "2026-12-12T02:36:39Z"
 ---
 ## What it is

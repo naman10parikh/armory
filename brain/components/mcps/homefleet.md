@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T16:27:03Z"
+pushed_at: "2026-12-28T16:26:57Z"
 ---
 ## What it is
 MCP server that turns multiple home computers into a fleet for AI coding agents, enabling task delegation and LAN-based execution with local models.

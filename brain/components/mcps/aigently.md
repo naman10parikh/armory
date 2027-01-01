@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-21T17:35:13Z"
+pushed_at: "2026-12-28T18:33:48Z"
 ---
 ## What it is
 Securely feeds summarized expert security rules into your coding assistance Claude Code, Cursor, etc — zero config, no API key.

@@ -8,14 +8,14 @@ source_url: https://github.com/MoonshotAI/kimi-code
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8505
+stars: 8538
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1472
-pushed_at: "2026-12-28T03:35:37Z"
+forks: 1479
+pushed_at: "2027-01-01T12:48:24Z"
 ---
 ## What it is
 Kimi Code CLI  —  The Starting Point for Next-Gen Agents

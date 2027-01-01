@@ -8,13 +8,13 @@ source_url: https://github.com/google/artemis
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19840
+stars: 19969
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 2250
+forks: 2270
 pushed_at: "2026-10-01T21:37:15Z"
 ---
 ## What it is

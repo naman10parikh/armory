@@ -8,11 +8,11 @@ source_url: https://github.com/shinpr/mcp-image
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 216
+stars: 222
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 50
+forks: 49
 pushed_at: "2026-12-25T04:53:42Z"
 ---
 ## What it is

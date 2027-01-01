@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-27T21:22:59Z"
+pushed_at: "2027-01-01T01:07:33Z"
 ---
 ## What it is
 MCP server `Package Version Check`, catalogued on PulseMCP. Returns the latest stable versions of packages and tools across Python, NPM, Go, Docker, Helm, and other ecosystems.

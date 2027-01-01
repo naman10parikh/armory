@@ -8,13 +8,13 @@ source_url: https://github.com/inity13/precisioncalc-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 0
+stars: 1
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-26T13:54:36Z"
+pushed_at: "2026-12-30T14:18:55Z"
 ---
 ## What it is
 An MCP server that provides deterministic, high-precision business, finance, and operational calculations such as SaaS metrics, currency conversion, business days, and financial formulas, returning structured JSON results.

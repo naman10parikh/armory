@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 9
-pushed_at: "2026-12-27T10:30:58Z"
+pushed_at: "2026-12-29T04:04:39Z"
 ---
 ## What it is
 An intelligent research assistant MCP server for AI agents, providing task-oriented literature search and analysis across multiple academic databases.

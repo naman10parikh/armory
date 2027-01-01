@@ -8,12 +8,12 @@ source_url: https://github.com/cswkim/discogs-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 140
+stars: 143
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 21
-pushed_at: "2026-12-27T15:33:58Z"
+pushed_at: "2026-12-28T20:09:23Z"
 ---
 ## What it is
 MCP server `Discogs`, catalogued on PulseMCP. Provides a bridge to the Discogs API for searching music databases, managing collections, and accessing marketplace listings with comprehensive artist and release information.

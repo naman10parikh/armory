@@ -8,12 +8,12 @@ source_url: https://github.com/davidmosiah/google-health-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 95
+stars: 98
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-12-25T11:23:27Z"
+pushed_at: "2026-12-30T17:49:01Z"
 ---
 ## What it is
 MCP server `Google Health`, catalogued on PulseMCP. Connects to the Google Health API v4 for Fitbit and Pixel Watch data with tools for connection status, data inventory, and daily summaries.

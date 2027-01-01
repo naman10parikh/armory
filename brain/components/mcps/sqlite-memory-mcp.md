@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-12-26T15:14:50Z"
+pushed_at: "2026-12-31T10:02:37Z"
 ---
 ## What it is
 Governed cross-agent memory for coding agents with hybrid retrieval, provenance tracking, and cross-machine sync.

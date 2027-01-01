@@ -8,14 +8,14 @@ source_url: https://github.com/xtool-org/xtool
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19959
+stars: 20298
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1455
-pushed_at: "2026-12-27T13:52:52Z"
+forks: 1486
+pushed_at: "2027-01-01T14:13:01Z"
 ---
 ## What it is
 Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.

@@ -8,7 +8,7 @@ source_url: https://github.com/stan-dev/stan
 license: BSD-3-Clause
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2803
+stars: 2805
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10

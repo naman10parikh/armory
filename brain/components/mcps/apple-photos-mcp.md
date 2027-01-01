@@ -8,13 +8,13 @@ source_url: https://github.com/sweetrb/apple-photos-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 77
+stars: 83
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 8
-pushed_at: "2026-12-27T12:44:29Z"
+forks: 9
+pushed_at: "2027-01-01T12:40:19Z"
 ---
 ## What it is
 Enables AI assistants to query and export from the macOS Apple Photos library using natural language, backed by osxphotos.

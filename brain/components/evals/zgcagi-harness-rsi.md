@@ -8,13 +8,13 @@ source_url: https://github.com/zgcagi/Harness-RSI
 license: CC-BY-4.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 452
+stars: 454
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 17
+forks: 18
 pushed_at: "2026-11-13T16:59:39Z"
 ---
 ## What it is

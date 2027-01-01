@@ -8,13 +8,13 @@ source_url: https://github.com/Dictation354/paper-fetch-skill
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 272
+stars: 271
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 31
-pushed_at: "2026-12-28T03:19:56Z"
+pushed_at: "2026-12-30T08:57:13Z"
 ---
 ## What it is
 MCP server that turns DOI, URL, or paper titles into structured Markdown full-text with metadata and assets, enabling AI agents to read beyond abstracts.

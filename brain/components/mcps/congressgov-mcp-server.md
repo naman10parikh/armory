@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [smithery, mcp]
 forks: 1
-pushed_at: "2026-12-26T06:28:10Z"
+pushed_at: "2026-12-28T21:29:26Z"
 ---
 ## What it is
 Access U.S. congressional data - bills, votes, members, committees - through MCP.

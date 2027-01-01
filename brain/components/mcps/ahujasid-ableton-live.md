@@ -8,11 +8,11 @@ source_url: https://github.com/ahujasid/ableton-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3645
+stars: 3671
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 498
+forks: 504
 pushed_at: "2026-11-28T11:22:47Z"
 ---
 ## What it is

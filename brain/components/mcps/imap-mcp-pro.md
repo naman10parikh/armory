@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T17:13:44Z"
+pushed_at: "2026-12-30T09:09:37Z"
 ---
 ## What it is
 An enterprise-grade MCP server that provides production-ready IMAP email integration with advanced reliability features, comprehensive monitoring, and secure account management.

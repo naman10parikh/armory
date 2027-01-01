@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-21T04:59:00Z"
+pushed_at: "2026-12-29T04:54:33Z"
 ---
 ## What it is
 MCP server `bioRxiv`, catalogued on PulseMCP. Searches and retrieves preprints from bioRxiv and medRxiv preprint servers for life sciences and health research.

@@ -15,7 +15,7 @@ verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 21
-pushed_at: "2026-12-24T21:04:31Z"
+pushed_at: "2026-12-31T21:04:49Z"
 ---
 ## What it is
 Email for AI agents, hosted on Cloudflare. Inboxes with an HTTP API, MCP server, SDKs, and a dashboard.

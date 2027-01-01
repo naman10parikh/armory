@@ -8,14 +8,14 @@ source_url: https://github.com/photon-hq/spectrum-ts
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2241
+stars: 2243
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 286
-pushed_at: "2026-12-28T03:36:11Z"
+pushed_at: "2026-12-31T00:43:38Z"
 ---
 ## What it is
 Bring agents to any interfaces

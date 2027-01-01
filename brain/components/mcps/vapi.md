@@ -14,7 +14,7 @@ related: []
 tags: [mcp, pulsemcp]
 mentions: null
 forks: 29
-pushed_at: "2026-12-23T18:27:31Z"
+pushed_at: "2026-12-30T23:30:02Z"
 ---
 ## What it is
 MCP server `Vapi`, catalogued on PulseMCP. Integrates with Vapi's AI voice calling platform to manage voice assistants, phone numbers, and outbound calls with scheduling support through eight core tools for automating voice workflows and building conversational agents.

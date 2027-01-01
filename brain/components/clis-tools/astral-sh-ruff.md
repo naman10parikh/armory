@@ -8,14 +8,14 @@ source_url: https://github.com/astral-sh/ruff
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 52263
+stars: 52406
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2879
-pushed_at: "2026-12-27T17:51:58Z"
+forks: 2894
+pushed_at: "2027-01-01T14:45:34Z"
 ---
 ## What it is
 An extremely fast Python linter and code formatter, written in Rust.

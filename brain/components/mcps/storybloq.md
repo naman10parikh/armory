@@ -8,7 +8,7 @@ source_url: https://github.com/Storybloq/storybloq
 license: PolyForm Noncommercial License 1.0.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 796
+stars: 798
 eval_score: null
 verified_at: 2026-05-27
 related: []

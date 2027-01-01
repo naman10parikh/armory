@@ -13,8 +13,8 @@ maturity: beta
 verified_at: 2026-05-26
 related: [claude-code-ide-el, claude-code-nvim]
 tags: [tooling, cli]
-stars: 24038
-forks: 1976
+stars: 24035
+forks: 1972
 pushed_at: "2026-12-18T14:35:50Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-27T03:01:57Z"
+pushed_at: "2027-01-01T01:21:11Z"
 ---
 ## What it is
 An MCP server that provides Photoshop-style layered image editing and AI-powered generation/editing via ComfyUI, including canvas management, filters, masks, and upscaling. Designed for use with Cline and other MCP clients.

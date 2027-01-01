@@ -8,13 +8,13 @@ source_url: https://github.com/transformerlab/transformerlab-app
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 5194
+stars: 5195
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 550
+forks: 549
 pushed_at: "2026-12-13T21:40:18Z"
 ---
 ## What it is

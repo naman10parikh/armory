@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 63
-pushed_at: "2026-12-21T15:53:17Z"
+forks: 64
+pushed_at: "2026-12-30T20:40:31Z"
 ---
 ## What it is
 A toolkit for discovering cluster network topology.

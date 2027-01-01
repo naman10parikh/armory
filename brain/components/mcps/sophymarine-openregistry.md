@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 3
-pushed_at: "2026-12-07T12:16:15Z"
+pushed_at: "2026-12-28T09:55:34Z"
 ---
 ## What it is
 MCP server `OpenRegistry`, catalogued on PulseMCP. Connects AI agents to official company registry data from 30 countries for due diligence, ownership analysis, and business verification.

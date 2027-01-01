@@ -12,8 +12,8 @@ stars: 61
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 58
-pushed_at: "2026-12-24T00:23:49Z"
+forks: 57
+pushed_at: "2027-01-01T00:38:01Z"
 ---
 ## What it is
 MCP server `Teradata Database`, catalogued on PulseMCP. Provides direct access to Teradata database systems with specialized tools for executing queries, exploring database structures, monitoring performance, and analyzing data quality without leaving your conversation context.

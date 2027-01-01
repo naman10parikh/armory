@@ -8,13 +8,13 @@ source_url: https://github.com/danijar/crafter
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 618
+stars: 621
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, evals]
-forks: 103
+forks: 104
 pushed_at: "2024-01-23T23:33:05Z"
 ---
 ## What it is

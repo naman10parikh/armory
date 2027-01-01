@@ -8,14 +8,14 @@ source_url: https://github.com/JustVugg/colibri
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 57831
+stars: 58203
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 6957
-pushed_at: "2026-12-28T01:44:32Z"
+forks: 7002
+pushed_at: "2027-01-01T09:11:00Z"
 ---
 ## What it is
 Run frontier MoE models on hardware you already own — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦

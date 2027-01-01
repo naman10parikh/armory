@@ -8,13 +8,13 @@ source_url: https://github.com/wshobson/agents
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 44188
+stars: 44332
 eval_score: null
 mentions: 1
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed, subagent]
-forks: 4682
+forks: 4703
 pushed_at: "2026-12-28T01:06:30Z"
 ---
 ## What it is

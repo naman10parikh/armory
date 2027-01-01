@@ -8,13 +8,13 @@ source_url: https://github.com/hardikpandya/stop-slop
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 19864
+stars: 19925
 eval_score: null
 mentions: 4
 verified_at: 2026-09-07
 related: []
 tags: [sentinel-feed, skills]
-forks: 1480
+forks: 1488
 pushed_at: "2026-03-17T18:50:39Z"
 ---
 ## What it is

@@ -12,8 +12,8 @@ stars: 30
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 2
-pushed_at: "2026-12-21T22:40:48Z"
+forks: 3
+pushed_at: "2026-12-30T09:15:33Z"
 ---
 ## What it is
 MCP server `CoinPaprika`, catalogued on PulseMCP. Provides real-time cryptocurrency market data, tickers, exchange information, OHLCV candles, and price conversions for 8,000+ coins.

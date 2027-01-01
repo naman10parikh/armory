@@ -8,13 +8,13 @@ source_url: https://github.com/PyModel/claude-agy-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 174
+stars: 177
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 16
-pushed_at: "2026-12-27T23:58:18Z"
+forks: 17
+pushed_at: "2026-12-31T08:16:43Z"
 ---
 ## What it is
 MCP server that lets Claude Code delegate heavy tasks (file analysis, deep search, web lookups, adversarial review, and general delegation) to the Antigravity CLI (agy), with model routing, session continuity, timeout controls, and quota-aware failover.

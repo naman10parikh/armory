@@ -8,14 +8,14 @@ source_url: https://github.com/webbrain-one/webbrain
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1958
+stars: 1981
 eval_score: null
 mentions: 1
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 285
-pushed_at: "2026-12-28T03:37:37Z"
+forks: 292
+pushed_at: "2027-01-01T11:33:08Z"
 ---
 ## What it is
 Open-source AI browser agent for Chrome and Firefox (monorepo) 🧠

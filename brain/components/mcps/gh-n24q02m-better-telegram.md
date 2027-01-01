@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-28T02:01:30Z"
+pushed_at: "2027-01-01T14:44:15Z"
 ---
 ## What it is
 MCP server `Better Telegram`, catalogued on PulseMCP. Production-grade Telegram integration with dual-mode Bot API and MTProto support for messaging, media, contacts, and chat management.

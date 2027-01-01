@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-26T13:42:56Z"
+pushed_at: "2027-01-01T14:07:09Z"
 ---
 ## What it is
 MCP server `Iris Eval`, catalogued on PulseMCP. Agent evaluation and observability with trace logging, quality scoring, and cost tracking.

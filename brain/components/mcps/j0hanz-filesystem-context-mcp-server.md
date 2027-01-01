@@ -13,7 +13,7 @@ related: []
 tags: [mcp, file-systems]
 stars: 36
 forks: 9
-pushed_at: "2026-12-22T06:10:49Z"
+pushed_at: "2026-12-29T06:09:39Z"
 ---
 ## What it is
 Read-only MCP server for secure filesystem exploration, searching, and analysis with symlink protection.

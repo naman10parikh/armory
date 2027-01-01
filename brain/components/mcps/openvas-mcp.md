@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-26T15:12:02Z"
+pushed_at: "2027-01-01T15:37:09Z"
 ---
 ## What it is
 Self-hosted MCP server that gives AI agents structured access to OpenVAS vulnerability scanning without sending data externally.

@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 5
-pushed_at: "2026-12-21T18:55:48Z"
+pushed_at: "2026-12-28T18:55:46Z"
 ---
 ## What it is
 MCP server `Simplenote`, catalogued on PulseMCP. MCP server for reading Simplenote notes across macOS, Linux, and Windows.

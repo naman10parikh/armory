@@ -8,14 +8,14 @@ source_url: https://github.com/ogulcancelik/herdr
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 56669
+stars: 57107
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 4555
-pushed_at: "2026-12-05T21:06:12Z"
+forks: 4586
+pushed_at: "2027-01-01T09:53:28Z"
 ---
 ## What it is
 the runtime your coding agents live on

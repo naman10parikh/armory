@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-11-02T08:13:21Z"
+pushed_at: "2026-12-28T08:10:30Z"
 ---
 ## What it is
 MCP server for reading and searching ZIM archives, optimized for single-user deployments with a persistent Wikipedia archive.

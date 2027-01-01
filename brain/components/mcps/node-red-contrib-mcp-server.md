@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-27T15:31:18Z"
+forks: 2
+pushed_at: "2027-01-01T15:47:39Z"
 ---
 ## What it is
 Exposes Node-RED flows as MCP tools for AI assistants, with OAuth protection and optional admin tools for flow management.

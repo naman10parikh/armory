@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-15T04:20:08Z"
+pushed_at: "2026-12-31T03:01:46Z"
 ---
 ## What it is
 Produce complete videos from a natural-language brief with Maestro through the Ace Data Cloud API.

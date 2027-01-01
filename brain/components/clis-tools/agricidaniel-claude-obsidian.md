@@ -8,13 +8,13 @@ source_url: https://github.com/AgriciDaniel/claude-obsidian
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 17363
+stars: 17432
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1689
+forks: 1691
 pushed_at: "2026-12-24T12:50:11Z"
 ---
 ## What it is

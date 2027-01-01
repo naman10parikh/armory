@@ -8,13 +8,13 @@ source_url: https://github.com/ilia-sokolov/OfficeAgent.NET
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 32
+stars: 33
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 9
-pushed_at: "2026-12-24T16:18:15Z"
+forks: 12
+pushed_at: "2026-12-31T16:26:03Z"
 ---
 ## What it is
 MCP server that lets agents edit real Microsoft Word (.docx) documents - tracked changes, tables, styles, comments, content controls, and document properties - with every edit validated and previewed before saving. Built on the Open XML SDK (no Word automation); reads and writes documents in place t

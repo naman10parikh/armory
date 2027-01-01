@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-27T13:46:02Z"
+pushed_at: "2026-12-31T02:36:59Z"
 ---
 ## What it is
 A unified MCP connector for Bangladeshi couriers, enabling parcel booking and tracking across multiple services through a single interface.

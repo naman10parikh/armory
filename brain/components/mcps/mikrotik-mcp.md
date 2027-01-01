@@ -8,12 +8,12 @@ source_url: https://github.com/jeff-nasseri/mikrotik-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 397
+stars: 400
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 91
+forks: 92
 pushed_at: "2026-12-27T16:25:47Z"
 ---
 ## What it is

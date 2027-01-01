@@ -8,14 +8,14 @@ source_url: https://github.com/c8501024/Hertzon
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 101
+stars: 121
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 20
-pushed_at: "2026-12-28T03:30:21Z"
+forks: 24
+pushed_at: "2027-01-01T15:22:59Z"
 ---
 ## What it is
 Electromagnetic AI Design Suite

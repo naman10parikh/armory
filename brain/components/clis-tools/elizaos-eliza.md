@@ -8,14 +8,14 @@ source_url: https://github.com/elizaOS/eliza
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20017
+stars: 20029
 eval_score: null
 mentions: 3
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5914
-pushed_at: "2026-12-26T02:40:03Z"
+forks: 5919
+pushed_at: "2027-01-01T00:17:39Z"
 ---
 ## What it is
 Open source agentic operating system

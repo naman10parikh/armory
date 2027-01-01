@@ -8,13 +8,13 @@ source_url: https://github.com/browser-use/video-use
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 32822
+stars: 32983
 eval_score: null
 mentions: 4
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 3770
+forks: 3802
 pushed_at: "2026-10-08T22:17:01Z"
 ---
 ## What it is

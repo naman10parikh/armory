@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, aggregators]
-stars: 1059
-forks: 114
-pushed_at: "2026-12-28T03:38:05Z"
+stars: 1058
+forks: 115
+pushed_at: "2026-12-28T05:09:29Z"
 ---
 ## What it is
 Plugin-based MCP server + Chrome extension that gives AI agents access to web applications through the user's authenticated browser session. 100+ plugins with a plugin SDK for building new ones.

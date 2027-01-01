@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-23T15:52:54Z"
+pushed_at: "2026-12-30T03:44:48Z"
 ---
 ## What it is
 A medical MCP server for agents that diagnoses tracebacks, provides exact fixes, and converts verified solutions into reusable prescriptions, plus a guard for destructive shell commands.

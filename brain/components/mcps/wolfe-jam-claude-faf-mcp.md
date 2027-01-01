@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 24
 forks: 8
-pushed_at: "2026-12-21T08:07:42Z"
+pushed_at: "2026-12-31T21:24:48Z"
 ---
 ## What it is
 First & only persistent project context MCP. Provides .faf (Foundational AI-context Format) Project DNA with 33+ tools, Podium scoring (0-100%), and format-driven architecture. Official Anthropic Registry. 10k+ npm downloads.

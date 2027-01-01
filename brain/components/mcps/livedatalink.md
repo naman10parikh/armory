@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 1
-pushed_at: "2026-12-27T18:24:29Z"
+pushed_at: "2026-12-31T15:53:28Z"
 ---
 ## What it is
 MCP server `LiveDataLink`, catalogued on PulseMCP. Unified MCP server providing AI agents access to government, market, regulatory, and risk data through a single endpoint.

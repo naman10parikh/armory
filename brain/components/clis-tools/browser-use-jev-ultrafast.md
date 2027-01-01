@@ -8,13 +8,13 @@ source_url: https://github.com/browser-use/jev-ultrafast
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 25147
+stars: 25170
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1926
+forks: 1924
 pushed_at: "2026-11-30T08:38:53Z"
 ---
 ## What it is

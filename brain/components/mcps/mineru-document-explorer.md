@@ -8,12 +8,12 @@ source_url: https://github.com/opendatalab/MinerU-Document-Explorer
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 656
+stars: 655
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 74
+forks: 75
 pushed_at: "2026-04-26T07:10:38Z"
 ---
 ## What it is

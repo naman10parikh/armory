@@ -8,11 +8,11 @@ source_url: https://github.com/fliptheweb/yazio-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 89
+stars: 91
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 25
+forks: 24
 pushed_at: "2026-12-28T00:34:27Z"
 ---
 ## What it is

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-06T07:14:11Z"
+pushed_at: "2026-12-28T22:55:55Z"
 ---
 ## What it is
 Enables MCP-compatible agents to manage Tomo Streaming rooms and runtimes, including creating, inspecting, controlling, and deleting rooms, as well as checking health and listing stream servers.

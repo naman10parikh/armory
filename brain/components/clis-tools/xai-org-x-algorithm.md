@@ -8,13 +8,13 @@ source_url: https://github.com/xai-org/x-algorithm
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 35013
+stars: 35072
 eval_score: null
 mentions: 8
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 5600
+forks: 5606
 pushed_at: "2026-12-24T08:15:17Z"
 ---
 ## What it is

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, developer-tools]
 stars: 123
 forks: 26
-pushed_at: "2026-12-14T22:33:26Z"
+pushed_at: "2026-12-30T15:01:27Z"
 ---
 ## What it is
 A JetBrains IDE plugin that exposes an MCP server, giving AI coding assistants full programmatic control over the debugger.

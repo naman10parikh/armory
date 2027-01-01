@@ -8,13 +8,13 @@ source_url: https://github.com/cisco-ai-defense/mcp-scanner
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1168
+stars: 1179
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 214
+forks: 228
 pushed_at: "2026-12-24T00:17:28Z"
 ---
 ## What it is

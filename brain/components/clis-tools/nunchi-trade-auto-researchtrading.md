@@ -8,7 +8,7 @@ source_url: https://github.com/Nunchi-trade/auto-researchtrading
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 730
+stars: 731
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

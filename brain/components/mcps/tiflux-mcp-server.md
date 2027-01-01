@@ -8,13 +8,13 @@ source_url: https://github.com/tiflux/tiflux-mcp
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1
+stars: 0
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-26T04:37:29Z"
+pushed_at: "2026-12-30T01:25:55Z"
 ---
 ## What it is
 MCP server for TiFlux that enables ticket, stage, communication, time tracking, chat, and desk management via natural language.

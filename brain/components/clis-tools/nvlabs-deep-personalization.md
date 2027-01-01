@@ -8,13 +8,13 @@ source_url: https://github.com/NVlabs/deep-personalization
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16
+stars: 19
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2
+forks: 3
 pushed_at: "2026-11-16T16:21:21Z"
 ---
 ## What it is

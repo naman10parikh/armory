@@ -8,13 +8,13 @@ source_url: https://github.com/modelcontextprotocol/experimental-ext-triggers-ev
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 145
+stars: 153
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 23
+forks: 24
 pushed_at: "2026-12-11T11:02:30Z"
 ---
 ## What it is

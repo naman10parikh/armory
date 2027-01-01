@@ -8,13 +8,13 @@ source_url: https://github.com/machina-exm/machinas-ugc-studio
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 307
+stars: 313
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 68
+forks: 69
 pushed_at: "2026-12-07T16:15:25Z"
 ---
 ## What it is

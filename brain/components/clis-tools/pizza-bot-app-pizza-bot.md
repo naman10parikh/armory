@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 82
-pushed_at: "2026-12-27T22:58:29Z"
+forks: 84
+pushed_at: "2027-01-01T03:23:54Z"
 ---
 ## What it is
 A local-first inbox for long-running AI work.

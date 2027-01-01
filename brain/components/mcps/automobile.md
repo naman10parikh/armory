@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 11
-pushed_at: "2026-12-27T11:49:28Z"
+pushed_at: "2027-01-01T13:41:46Z"
 ---
 ## What it is
 An MCP server that enables AI agents to control Android and iOS devices via natural language, using platform tools like adb and simctl.

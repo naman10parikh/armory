@@ -14,7 +14,7 @@ verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, frameworks]
 forks: 61
-pushed_at: "2025-10-18T07:18:40Z"
+pushed_at: "2026-12-31T15:33:40Z"
 ---
 ## What it is
 Claude Unified Model Context Interaction Protocol

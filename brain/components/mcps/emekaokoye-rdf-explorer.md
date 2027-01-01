@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 10
-pushed_at: "2026-10-30T01:39:13Z"
+pushed_at: "2026-12-31T08:54:21Z"
 ---
 ## What it is
 MCP server `RDF Explorer`, catalogued on PulseMCP. Enables conversational exploration and analysis of RDF Knowledge Graphs through SPARQL queries, full-text search, and visualization tools in both local file and endpoint modes.

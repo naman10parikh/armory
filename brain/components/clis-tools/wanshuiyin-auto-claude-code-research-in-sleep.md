@@ -8,14 +8,14 @@ source_url: https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 21391
+stars: 21606
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1691
-pushed_at: "2026-12-24T10:10:42Z"
+forks: 1705
+pushed_at: "2026-12-30T08:55:21Z"
 ---
 ## What it is
 ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.

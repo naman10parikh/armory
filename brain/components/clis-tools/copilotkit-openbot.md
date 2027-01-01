@@ -8,14 +8,14 @@ source_url: https://github.com/CopilotKit/OpenBot
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 16915
+stars: 17220
 eval_score: null
 mentions: 4
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 2170
-pushed_at: "2026-12-28T02:17:34Z"
+forks: 2214
+pushed_at: "2027-01-01T15:57:32Z"
 ---
 ## What it is
 Open-source AI coworkers that each get a computer of their own: a browser, files and tools, with every action decided before it happens and recorded after. Bring any AG-UI agent.

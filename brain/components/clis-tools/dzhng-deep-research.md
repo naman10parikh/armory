@@ -8,13 +8,13 @@ source_url: https://github.com/dzhng/deep-research
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 20014
+stars: 20030
 eval_score: null
 mentions: 7
 verified_at: 2026-09-02
 related: []
 tags: [sentinel-feed]
-forks: 2012
+forks: 2013
 pushed_at: "2026-12-24T17:02:37Z"
 ---
 ## What it is

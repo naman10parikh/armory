@@ -8,13 +8,13 @@ source_url: https://github.com/sv-number/mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 427
+stars: 428
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 7
-pushed_at: "2026-12-23T06:52:01Z"
+pushed_at: "2026-12-31T16:29:10Z"
 ---
 ## What it is
 MCP server that lets agents order temporary phone numbers, receive SMS verification codes, and manage activations via nine simple tools.

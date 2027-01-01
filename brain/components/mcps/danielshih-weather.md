@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 34
-pushed_at: "2026-12-18T08:59:58Z"
+pushed_at: "2026-12-30T03:13:51Z"
 ---
 ## What it is
 MCP server `Weather`, catalogued on PulseMCP. Provides real-time weather information for any city through the Open-Meteo API without requiring API keys or complex setup.

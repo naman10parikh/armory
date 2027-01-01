@@ -13,7 +13,7 @@ related: []
 tags: [mcp, cloud-platforms]
 stars: 150
 forks: 34
-pushed_at: "2026-09-29T00:01:34Z"
+pushed_at: "2026-12-31T17:50:27Z"
 ---
 ## What it is
 /🏠 - Provides MCP multi-cluster Kubernetes management and operations. It can be integrated as an SDK into your own project and includes nearly 50 built-in tools covering common DevOps and development scenarios. Supports both standard and CRD resources.

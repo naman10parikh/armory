@@ -8,13 +8,13 @@ source_url: https://github.com/Leonxlnx/imagegen-skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 182
+stars: 185
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 25
+forks: 27
 pushed_at: "2026-10-19T05:44:50Z"
 ---
 ## What it is

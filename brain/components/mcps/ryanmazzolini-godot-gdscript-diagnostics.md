@@ -12,8 +12,8 @@ stars: 46
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 6
-pushed_at: "2026-12-07T00:12:43Z"
+forks: 7
+pushed_at: "2027-01-01T03:47:36Z"
 ---
 ## What it is
 MCP server `Godot GDScript Diagnostics`, catalogued on PulseMCP. Connects directly to Godot's Language Server Protocol to provide real-time GDScript syntax validation and error detection without requiring a full Godot installation.

@@ -14,8 +14,8 @@ mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, observability]
-forks: 180
-pushed_at: "2026-12-11T19:45:05Z"
+forks: 181
+pushed_at: "2026-12-30T01:03:36Z"
 ---
 ## What it is
 Tracekit records what your AI agents do, decides each tool call before it runs, and gives you a signed record anyone can verify offline: tamper-evident tracing, policy gates and cross-checks for AI agents.

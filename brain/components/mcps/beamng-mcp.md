@@ -8,13 +8,13 @@ source_url: https://github.com/eric-rolph/beamng-mcp
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 5
+stars: 6
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 4
-pushed_at: "2026-12-23T17:37:03Z"
+pushed_at: "2026-12-28T15:10:42Z"
 ---
 ## What it is
 A local, safety-gated MCP server for controlling, inspecting, extending, and testing BeamNG simulations, combining BeamNGpy with a Lua WebSocket extension and real-time perception/control.

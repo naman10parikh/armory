@@ -8,13 +8,13 @@ source_url: https://github.com/p-e-w/heretic
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 50118
+stars: 50508
 eval_score: null
 mentions: 2
 verified_at: 2026-10-13
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 11461
+forks: 11707
 pushed_at: "2026-11-28T10:32:25Z"
 ---
 ## What it is

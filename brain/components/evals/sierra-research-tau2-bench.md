@@ -8,14 +8,14 @@ source_url: https://github.com/sierra-research/tau2-bench
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2702
+stars: 2726
 eval_score: 0
 mentions: 6
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, evals]
-forks: 744
-pushed_at: "2026-12-22T15:22:16Z"
+forks: 756
+pushed_at: "2026-12-30T23:46:13Z"
 ---
 ## What it is
 τ-Bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains

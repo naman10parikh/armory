@@ -8,12 +8,12 @@ source_url: https://github.com/mixelpixx/kicad-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 4171
+stars: 4226
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 546
-pushed_at: "2026-12-28T01:47:28Z"
+forks: 553
+pushed_at: "2026-12-31T02:34:41Z"
 ---
 ## What it is
 MCP server `KiCAD PCB Designer`, catalogued on PulseMCP. Enables LLMs to directly interact with KiCAD for printed circuit board design.

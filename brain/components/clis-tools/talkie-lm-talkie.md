@@ -8,7 +8,7 @@ source_url: https://github.com/talkie-lm/talkie
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1059
+stars: 1062
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25

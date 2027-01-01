@@ -8,14 +8,14 @@ source_url: https://github.com/apify/apify-cli
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 274
+stars: 275
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 70
-pushed_at: "2026-12-25T00:24:12Z"
+pushed_at: "2027-01-01T13:54:16Z"
 ---
 ## What it is
 Apify command-line interface helps you create, develop, build and run Apify Actors, and manage the Apify cloud platform.

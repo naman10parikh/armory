@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-24T04:36:21Z"
+pushed_at: "2026-12-31T18:54:45Z"
 ---
 ## What it is
 Enables AI agents to perform structured root cause analysis from clinical incidents and construct learner-ready lesson plans for medical education.

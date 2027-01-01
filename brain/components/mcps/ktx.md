@@ -8,13 +8,13 @@ source_url: https://github.com/Kaelio/ktx
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 1667
+stars: 1668
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 126
-pushed_at: "2026-12-28T01:09:19Z"
+forks: 138
+pushed_at: "2027-01-01T13:44:03Z"
 ---
 ## What it is
 ktx is an MCP server that provides agents with accurate warehouse querying by serving a self-improving context layer of approved metrics, joinable columns, and business knowledge through CLI and MCP tools.

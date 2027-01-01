@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-12-25T20:35:42Z"
+pushed_at: "2026-12-30T04:54:29Z"
 ---
 ## What it is
 MCP server `Crossref`, catalogued on PulseMCP. Searches and retrieves scholarly publication metadata, DOI records, citation counts, and funding information via the Crossref API.

@@ -8,13 +8,13 @@ source_url: https://github.com/RinDig/Interpretable-Context-Methodology
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1905
+stars: 1956
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 304
+forks: 316
 pushed_at: "2026-10-06T16:29:38Z"
 ---
 ## What it is

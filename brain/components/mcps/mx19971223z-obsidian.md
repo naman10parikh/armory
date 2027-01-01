@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 0
-pushed_at: "2026-11-02T04:49:48Z"
+pushed_at: "2026-12-29T14:16:29Z"
 ---
 ## What it is
 MCP server `MXManage Obsidian`, catalogued on PulseMCP. MCP server for Obsidian vault management with Git sync, semantic search, and AI interaction journaling.

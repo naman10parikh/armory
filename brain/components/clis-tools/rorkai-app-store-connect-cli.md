@@ -8,14 +8,14 @@ source_url: https://github.com/rorkai/App-Store-Connect-CLI
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 8722
+stars: 8748
 eval_score: null
 mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 779
-pushed_at: "2026-12-28T03:40:12Z"
+forks: 780
+pushed_at: "2027-01-01T05:02:36Z"
 ---
 ## What it is
 Fast, scriptable CLI for the App Store Connect API. Automate TestFlight, builds, submissions, signing, analytics, screenshots, subscriptions, and more

@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 89
 forks: 26
-pushed_at: "2026-12-25T11:51:26Z"
+pushed_at: "2026-12-31T04:10:03Z"
 ---
 ## What it is
 Tastyworks API integration to handle trading activities on Tastytrade

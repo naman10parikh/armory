@@ -8,12 +8,12 @@ source_url: https://github.com/sing1ee/a2a-directory
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 261
+stars: 262
 eval_score: null
 verified_at: 2026-05-28
 related: []
 tags: [a2a, agent-to-agent, knowledge-research]
-forks: 106
+forks: 107
 pushed_at: "2026-12-27T09:28:46Z"
 ---
 ## What it is

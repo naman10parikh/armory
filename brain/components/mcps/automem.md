@@ -8,12 +8,12 @@ source_url: https://github.com/verygoodplugins/mcp-automem
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 68
+stars: 69
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 17
-pushed_at: "2026-12-27T20:49:11Z"
+pushed_at: "2026-12-31T18:22:25Z"
 ---
 ## What it is
 MCP server `AutoMem`, catalogued on PulseMCP. Graph-vector memory service for AI assistants using FalkorDB and Qdrant.

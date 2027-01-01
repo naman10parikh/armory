@@ -13,7 +13,7 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 39
+forks: 41
 pushed_at: "2026-08-19T01:09:39Z"
 ---
 ## What it is

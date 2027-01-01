@@ -8,12 +8,12 @@ source_url: https://github.com/zcaceres/gtasks-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 181
+stars: 182
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 71
-pushed_at: "2026-12-21T21:57:59Z"
+pushed_at: "2026-12-30T15:33:10Z"
 ---
 ## What it is
 MCP server `Google Tasks`, catalogued on PulseMCP. Integrates with Google Tasks API to enable task management capabilities like listing, creating, and updating tasks.

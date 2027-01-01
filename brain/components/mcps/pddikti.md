@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 3
-pushed_at: "2026-12-26T12:42:43Z"
+pushed_at: "2027-01-01T13:11:33Z"
 ---
 ## What it is
 Enables AI agents to query structured Indonesia higher-education data, including universities, study programs, lecturers, students, and aggregate statistics.

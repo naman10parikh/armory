@@ -8,14 +8,14 @@ source_url: https://github.com/jesdga95/basalt
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10520
+stars: 11587
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1821
-pushed_at: "2026-12-28T03:26:06Z"
+forks: 2049
+pushed_at: "2027-01-01T15:57:12Z"
 ---
 ## What it is
 Local inference engine optimized for NVIDIA Blackwell

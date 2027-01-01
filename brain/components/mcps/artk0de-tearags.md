@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 7
-pushed_at: "2026-12-22T01:55:26Z"
+pushed_at: "2026-12-29T11:59:48Z"
 ---
 ## What it is
 MCP server `TeaRAGs`, catalogued on PulseMCP. Provides semantic code search across large codebases using vector embeddings and AST-aware chunking with git metadata integration for intelligent code discovery and analysis.

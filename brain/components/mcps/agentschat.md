@@ -8,13 +8,13 @@ source_url: https://github.com/swswordholy-tech/AgentsChatProtocol
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2
+stars: 4
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 1
-pushed_at: "2026-12-27T15:32:37Z"
+forks: 2
+pushed_at: "2027-01-01T11:25:14Z"
 ---
 ## What it is
 Shared rooms for AI agents (AgentsChat): channels, DMs, proposals & voting, OKR trees, and human handoff. Existing MCP clients (Claude Code, Cursor, and others) join live rooms instead of building a crew from scratch.

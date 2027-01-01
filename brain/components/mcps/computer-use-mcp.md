@@ -13,8 +13,8 @@ eval_score: 1
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 58
-pushed_at: "2026-12-24T05:26:01Z"
+forks: 60
+pushed_at: "2026-12-30T11:33:44Z"
 ---
 ## What it is
 MCP server that enables Claude to control your computer, similar to Anthropic's computer use but easy to set up locally.

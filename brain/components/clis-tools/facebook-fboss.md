@@ -15,7 +15,7 @@ verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 428
-pushed_at: "2026-12-28T00:48:49Z"
+pushed_at: "2026-12-30T22:49:00Z"
 ---
 ## What it is
 Facebook Open Switching System

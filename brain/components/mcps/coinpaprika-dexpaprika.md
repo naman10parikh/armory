@@ -8,12 +8,12 @@ source_url: https://github.com/coinpaprika/dexpaprika-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 123
+stars: 124
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 32
-pushed_at: "2026-12-21T22:40:38Z"
+pushed_at: "2026-12-30T09:15:26Z"
 ---
 ## What it is
 MCP server `DexPaprika`, catalogued on PulseMCP. Provides real-time cryptocurrency market data across multiple blockchain networks, including DEX listings, liquidity pools, token details, and price analytics without requiring API keys.

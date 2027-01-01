@@ -8,13 +8,13 @@ source_url: https://github.com/SupercmoHQ/superCMO-skills
 license: Apache 2.0
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 395
+stars: 405
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 54
-pushed_at: "2026-12-26T07:28:25Z"
+forks: 56
+pushed_at: "2026-12-30T15:50:00Z"
 ---
 ## What it is
 Open-source skills that empower any AI agent (Claude, Cursor, Codex, Hermes, etc.) to generate end-to-end marketing campaigns — UGC videos, ad videos, product photography and more. From a product photo and a brief it casts AI actors, picks the best models, and edits finished assets of any length wit

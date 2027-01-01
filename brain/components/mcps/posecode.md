@@ -13,8 +13,8 @@ eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 10
-pushed_at: "2026-12-23T20:01:25Z"
+forks: 11
+pushed_at: "2026-12-31T22:30:58Z"
 ---
 ## What it is
 MCP server for Posecode

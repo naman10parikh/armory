@@ -8,12 +8,12 @@ source_url: https://github.com/dimitar-grigorov/mcp-file-tools
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 32
+stars: 33
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 10
-pushed_at: "2026-12-23T22:15:33Z"
+forks: 11
+pushed_at: "2026-12-30T17:36:57Z"
 ---
 ## What it is
 MCP server `File Tools by dimitar-grigorov`, catalogued on PulseMCP. File operations with non-UTF-8 encoding support for 22 character sets including Cyrillic, Windows-125x, and ISO-8859.

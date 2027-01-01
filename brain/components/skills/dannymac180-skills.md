@@ -8,14 +8,14 @@ source_url: https://github.com/DannyMac180/skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1222
+stars: 1293
 eval_score: null
 mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 89
-pushed_at: "2026-12-26T19:56:38Z"
+forks: 103
+pushed_at: "2026-12-28T22:17:56Z"
 ---
 ## What it is
 AI agent skills created by me: Dan McAteer

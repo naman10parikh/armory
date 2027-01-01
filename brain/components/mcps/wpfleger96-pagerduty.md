@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 12
-pushed_at: "2026-12-23T02:56:38Z"
+pushed_at: "2027-01-01T15:38:17Z"
 ---
 ## What it is
 MCP server `PagerDuty`, catalogued on PulseMCP. Exposes PagerDuty API functionality to LLMs.

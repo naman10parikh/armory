@@ -8,7 +8,7 @@ source_url: https://github.com/ysymyth/ReAct
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 4337
+stars: 4340
 eval_score: null
 mentions: 16
 verified_at: 2026-09-02

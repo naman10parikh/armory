@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 11
-pushed_at: "2026-11-14T15:11:11Z"
+pushed_at: "2026-12-29T10:24:33Z"
 ---
 ## What it is
 MCP server `Note.com`, catalogued on PulseMCP. Integrates with note.com Japanese blogging platform for article search, user profiles, and engagement analytics

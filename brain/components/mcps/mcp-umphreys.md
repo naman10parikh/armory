@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 0
-pushed_at: "2026-12-25T02:53:47Z"
+pushed_at: "2027-01-01T00:59:43Z"
 ---
 ## What it is
 Enables querying Umphrey's McGee setlist data including shows, songs, jam charts, and guest appearances through natural language.

@@ -8,14 +8,14 @@ source_url: https://github.com/remotion-dev/skills
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 10441
+stars: 10737
 eval_score: null
 mentions: 4
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, skills]
-forks: 1192
-pushed_at: "2026-12-21T15:11:16Z"
+forks: 1239
+pushed_at: "2026-12-30T18:03:10Z"
 ---
 ## What it is
 Agent Skills

@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 57
-pushed_at: "2026-12-27T20:05:02Z"
+pushed_at: "2026-12-29T17:35:00Z"
 ---
 ## What it is
 Your sysadmin co-pilot — an AI that administers Linux through typed, approval-gated, Ed25519-audited actions instead of shell strings. Reference implementation of the LACS standard.

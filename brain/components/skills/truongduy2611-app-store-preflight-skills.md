@@ -8,7 +8,7 @@ source_url: https://github.com/truongduy2611/app-store-preflight-skills
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1453
+stars: 1454
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25

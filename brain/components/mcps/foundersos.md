@@ -8,13 +8,13 @@ source_url: https://github.com/OurThinkTank/founders-os
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 26
+stars: 28
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 5
-pushed_at: "2026-11-03T15:02:08Z"
+pushed_at: "2026-12-30T17:13:35Z"
 ---
 ## What it is
 Give your AI the full context of how your business runs: CRM, finances, tasks, and memory in one self-hosted MCP server." Short + long descriptions lead with cross-domain reasoning ("which customers are behind on payment and what did we last promise them" reads the ledger and CRM in one answer) and 

@@ -8,14 +8,14 @@ source_url: https://github.com/CodebuffAI/codebuff
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 15197
+stars: 15311
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1668
-pushed_at: "2026-12-28T01:55:36Z"
+forks: 1688
+pushed_at: "2027-01-01T12:30:33Z"
 ---
 ## What it is
 Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.

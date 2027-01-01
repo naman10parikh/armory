@@ -8,12 +8,12 @@ source_url: https://github.com/mobile-next/mobile-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 11630
+stars: 11747
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 1030
-pushed_at: "2026-12-26T20:14:50Z"
+forks: 1042
+pushed_at: "2026-12-30T11:49:37Z"
 mentions: 1
 ---
 ## What it is

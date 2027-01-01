@@ -8,13 +8,13 @@ source_url: https://github.com/openai/mcp-extensions
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1253
+stars: 1254
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 70
+forks: 73
 pushed_at: "2026-12-17T18:03:40Z"
 ---
 ## What it is

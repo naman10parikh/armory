@@ -8,13 +8,13 @@ source_url: https://github.com/zubair-trabzada/ai-sales-team-claude
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1675
+stars: 1687
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 415
+forks: 418
 pushed_at: "2026-03-27T02:55:21Z"
 ---
 ## What it is

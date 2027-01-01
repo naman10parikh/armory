@@ -11,9 +11,9 @@ maturity: beta
 verified_at: 2026-05-26
 related: []
 tags: [mcp, developer-tools]
-stars: 128
+stars: 129
 forks: 17
-pushed_at: "2026-12-27T22:32:23Z"
+pushed_at: "2027-01-01T11:11:00Z"
 ---
 ## What it is
 7 SQL tools (validate, format, parse, lint, security scan, metadata extraction, full analysis) over Streamable HTTP. Public remote server at mcp.gosqlx.dev - no install needed. 1.25M+ ops/sec, 6 SQL dialects.

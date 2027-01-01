@@ -8,14 +8,14 @@ source_url: https://github.com/ccxt/ccxt
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 45396
+stars: 45462
 eval_score: null
 mentions: 2
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 9084
-pushed_at: "2026-12-26T16:44:47Z"
+forks: 9104
+pushed_at: "2026-12-31T15:59:00Z"
 ---
 ## What it is
 A unified trading API with more than 100 crypto exchanges and prediction markets in JavaScript / TypeScript / Python / C# / PHP / Go / Java / Rust

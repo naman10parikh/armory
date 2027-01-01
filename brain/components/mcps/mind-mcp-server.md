@@ -8,13 +8,13 @@ source_url: https://github.com/theastraway/mind-mcp-server
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 8
+stars: 9
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 1
-pushed_at: "2026-12-28T00:15:21Z"
+pushed_at: "2026-12-28T12:00:36Z"
 ---
 ## What it is
 Enables AI agents to persist and retrieve memories via a personal knowledge graph, with tools for emotional intelligence, CRM, life management, social features, self-training, and autonomous insights.

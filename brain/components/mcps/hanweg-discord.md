@@ -8,11 +8,11 @@ source_url: https://github.com/hanweg/mcp-discord
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 169
+stars: 170
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 50
+forks: 49
 pushed_at: "2025-07-15T23:39:30Z"
 ---
 ## What it is

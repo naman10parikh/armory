@@ -8,13 +8,13 @@ source_url: https://github.com/andyluu98/vn-autocad-claude
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 17
+stars: 18
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 24
-pushed_at: "2026-10-21T12:04:48Z"
+forks: 25
+pushed_at: "2026-12-30T09:02:18Z"
 ---
 ## What it is
 Enables Claude to control AutoCAD—draw, edit, query, layers, blocks, annotations, screenshots, plot to PDF—using plain language.

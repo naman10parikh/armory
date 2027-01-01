@@ -8,12 +8,12 @@ source_url: https://github.com/jamjet-labs/jamjet
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 27
+stars: 28
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 8
-pushed_at: "2026-12-23T08:39:03Z"
+pushed_at: "2026-12-28T12:45:45Z"
 ---
 ## What it is
 MCP server `Engram`, catalogued on PulseMCP. Provides durable memory for AI agents with fact extraction, hybrid retrieval, and a temporal knowledge graph stored in SQLite.

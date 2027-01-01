@@ -14,7 +14,7 @@ verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
 forks: 2
-pushed_at: "2026-12-21T09:13:04Z"
+pushed_at: "2026-12-28T09:12:33Z"
 ---
 ## What it is
 See what's on your ports, then act on it. Diagnostic-first port viewer for Linux, MacOS and Windows.

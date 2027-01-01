@@ -8,12 +8,12 @@ source_url: https://github.com/giancarloerra/socraticode
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 3403
+stars: 3408
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 426
-pushed_at: "2026-12-27T19:04:55Z"
+forks: 428
+pushed_at: "2026-12-31T00:53:57Z"
 ---
 ## What it is
 MCP server `SocratiCode`, catalogued on PulseMCP. Local codebase indexing, semantic search, and code dependency graphs.

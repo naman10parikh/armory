@@ -8,12 +8,12 @@ source_url: https://github.com/enuno/unifi-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 451
+stars: 467
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 79
-pushed_at: "2026-12-27T22:18:00Z"
+forks: 81
+pushed_at: "2027-01-01T15:44:29Z"
 ---
 ## What it is
 MCP server `UniFi by enuno`, catalogued on PulseMCP. Manage UniFi network devices, clients, and settings through the official UniFi API.

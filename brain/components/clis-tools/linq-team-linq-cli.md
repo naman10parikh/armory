@@ -8,14 +8,14 @@ source_url: https://github.com/linq-team/linq-cli
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 42
+stars: 43
 eval_score: null
 mentions: 3
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
 forks: 6
-pushed_at: "2026-12-17T16:52:56Z"
+pushed_at: "2027-01-01T06:37:28Z"
 ---
 ## What it is
 iMessage CLI - send and receive iMessages from your terminal via the Linq API

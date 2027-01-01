@@ -8,12 +8,12 @@ source_url: https://github.com/dawncr0w/affine-mcp-server
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 357
+stars: 363
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 99
-pushed_at: "2026-12-25T01:43:08Z"
+forks: 98
+pushed_at: "2027-01-01T01:45:50Z"
 ---
 ## What it is
 MCP server `AFFiNE`, catalogued on PulseMCP. Integrates with AFFiNE workspaces through GraphQL and WebSocket connections to enable document operations, real-time collaboration, version control, user management, and blob storage with CRDT-based updates and workspace creation capabilities.

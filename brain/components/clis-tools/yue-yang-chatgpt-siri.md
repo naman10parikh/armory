@@ -8,13 +8,13 @@ source_url: https://github.com/yue-yang/chatgpt-siri
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3656
+stars: 3655
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 160
+forks: 159
 pushed_at: "2026-02-27T11:53:03Z"
 ---
 ## What it is

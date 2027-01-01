@@ -8,7 +8,7 @@ source_url: https://github.com/Knight60/ArcGIS-MCP
 license: unknown
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 118
+stars: 127
 eval_score: null
 verified_at: 2026-05-27
 related: []

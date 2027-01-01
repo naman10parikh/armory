@@ -14,8 +14,8 @@ mentions: 2
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 0
-pushed_at: "2026-12-24T03:13:20Z"
+forks: 1
+pushed_at: "2026-12-29T09:56:04Z"
 ---
 ## What it is
 JanSetu-Graph (जनसेतु): Zero-LLM Graph-Routed MCP & 5,640-Record Multilingual Civic/Legal Knowledge Graph in Pure-Rust Samyama Graph (arXiv:2612.29724)

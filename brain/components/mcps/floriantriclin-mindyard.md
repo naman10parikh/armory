@@ -8,13 +8,13 @@ source_url: https://github.com/floriantriclin/mindyard
 license: AGPL-3.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1
+stars: 2
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 0
+forks: 1
 pushed_at: "2026-12-06T09:47:23Z"
 ---
 ## What it is

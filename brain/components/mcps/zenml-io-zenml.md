@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 15
-pushed_at: "2026-12-22T09:13:18Z"
+pushed_at: "2026-12-29T09:13:27Z"
 ---
 ## What it is
 MCP server `ZenML`, catalogued on PulseMCP. Integrates with ZenML to enable querying pipeline metadata, triggering new runs, and analyzing ML workflow history through Python-based tools for machine learning pipeline management

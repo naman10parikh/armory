@@ -13,7 +13,7 @@ related: []
 tags: [mcp, communication]
 stars: 1
 forks: 2
-pushed_at: "2026-12-17T07:47:56Z"
+pushed_at: "2026-12-29T23:37:40Z"
 ---
 ## What it is
 Run AI agents in Zulip as @mentionable bots — or wire into any MCP client. Real-time listening, session management, file handling.

@@ -8,14 +8,14 @@ source_url: https://github.com/openai/codex-security
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 14915
+stars: 14969
 eval_score: null
 mentions: 1
 verified_at: 2026-11-01
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1256
-pushed_at: "2026-12-28T02:35:49Z"
+forks: 1277
+pushed_at: "2027-01-01T09:37:26Z"
 ---
 ## What it is
 OpenAI's Codex Security CLI and TypeScript SDK for finding, validating, and fixing security vulnerabilities. npm: https://www.npmjs.com/package/@openai/codex-security

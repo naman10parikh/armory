@@ -8,11 +8,11 @@ source_url: https://github.com/portainer/portainer-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 244
+stars: 245
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 52
+forks: 53
 pushed_at: "2026-12-16T05:32:07Z"
 ---
 ## What it is

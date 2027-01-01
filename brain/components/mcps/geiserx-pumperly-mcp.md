@@ -13,7 +13,7 @@ related: []
 tags: [mcp, location-services]
 stars: 2
 forks: 1
-pushed_at: "2026-12-23T11:10:38Z"
+pushed_at: "2027-01-01T11:07:39Z"
 ---
 ## What it is
 Go-based MCP server for Pumperly fuel price comparison. Query gas station prices, plan fuel-efficient routes, and find nearby EV charging stations. Docker image available.

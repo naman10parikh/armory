@@ -8,14 +8,14 @@ source_url: https://github.com/InsForge/InsForge
 license: Apache-2.0
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 13410
+stars: 13416
 eval_score: null
 mentions: 1
 verified_at: 2026-10-11
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 1260
-pushed_at: "2026-12-24T10:40:52Z"
+forks: 1264
+pushed_at: "2027-01-01T00:19:55Z"
 ---
 ## What it is
 The all-in-one, open-source backend platform for agentic coding. InsForge gives your coding agent database, auth, storage, compute, hosting, and AI gateway to ship full-stack apps end-to-end.

@@ -15,7 +15,7 @@ verified_at: 2026-05-26
 related: [harness-rubric, golden-tasks, autolab-nightly, harness-review]
 tags: [eval, benchmark, scoring, harness, metrics]
 forks: 0
-pushed_at: "2026-12-25T20:16:56Z"
+pushed_at: "2027-01-01T01:37:15Z"
 ---
 
 ## What it is

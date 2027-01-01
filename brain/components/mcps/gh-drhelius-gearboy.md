@@ -12,8 +12,8 @@ stars: 1253
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
-forks: 175
-pushed_at: "2026-12-26T23:42:28Z"
+forks: 174
+pushed_at: "2027-01-01T09:30:13Z"
 ---
 ## What it is
 MCP server `Gearboy`, catalogued on PulseMCP. Game Boy and Game Boy Color emulator with embedded MCP server for AI-assisted debugging and development.

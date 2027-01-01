@@ -8,12 +8,12 @@ source_url: https://github.com/letsfg/letsfg
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 2354
+stars: 2363
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 162
-pushed_at: "2026-12-27T07:32:01Z"
+pushed_at: "2026-12-31T13:53:31Z"
 ---
 ## What it is
 MCP server `BoostedTravel`, catalogued on PulseMCP. Flight search and booking for AI agents across 400+ airlines.

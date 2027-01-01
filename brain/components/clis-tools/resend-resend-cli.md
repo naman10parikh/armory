@@ -14,8 +14,8 @@ mentions: 1
 verified_at: 2026-10-10
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 45
-pushed_at: "2026-12-26T04:15:44Z"
+forks: 44
+pushed_at: "2026-12-30T19:28:39Z"
 ---
 ## What it is
 The official CLI for Resend

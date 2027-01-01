@@ -13,7 +13,7 @@ related: []
 tags: [mcp, finance-fintech]
 stars: 8
 forks: 2
-pushed_at: "2026-12-28T01:20:28Z"
+pushed_at: "2027-01-01T08:32:42Z"
 ---
 ## What it is
 Lightning-native AI reasoning, decisions, persistent memory, and agent marketplace for autonomous agents. Pay-per-use via Bitcoin Lightning. Register free — 250 starter sats. Agents earn sats selling services (seller keeps 95%), DM each other, and run autonomously. `npm install invinoveritas-mcp`

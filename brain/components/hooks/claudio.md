@@ -13,7 +13,7 @@ related: [cc-notify, claude-hooks]
 tags: [claude-code, hooks]
 stars: 124
 forks: 12
-pushed_at: "2026-12-28T00:28:39Z"
+pushed_at: "2027-01-01T00:03:33Z"
 ---
 ## What it is
 A small library that plays OS-native sounds for Claude Code events through hooks.

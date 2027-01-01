@@ -8,7 +8,7 @@ source_url: https://github.com/kingjulio8238/Memary
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 2673
+stars: 2670
 eval_score: null
 mentions: null
 verified_at: 2026-09-07

@@ -8,12 +8,12 @@ source_url: https://github.com/Shelpuk-AI-Technology-Consulting/kindly-web-searc
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 408
+stars: 409
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 37
+forks: 38
 pushed_at: "2026-12-18T16:27:57Z"
 ---
 ## What it is

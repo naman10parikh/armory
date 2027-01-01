@@ -13,7 +13,7 @@ verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 2
-pushed_at: "2026-12-22T09:21:50Z"
+pushed_at: "2026-12-31T23:58:31Z"
 ---
 ## What it is
 MCP server `FlashAlpha`, catalogued on PulseMCP. Real-time options analytics including gamma exposure, greeks, volatility, and variance risk premium for US equities.

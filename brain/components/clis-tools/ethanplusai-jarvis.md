@@ -8,13 +8,13 @@ source_url: https://github.com/ethanplusai/jarvis
 license: custom, see the repository
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 1118
+stars: 1128
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, clis-tools]
-forks: 412
+forks: 419
 pushed_at: "2026-09-10T07:44:02Z"
 ---
 ## What it is

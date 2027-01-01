@@ -8,13 +8,13 @@ source_url: https://github.com/HUANGCHIHHUNGLeo/claude-real-video
 license: MIT License
 cli_compat: [claude, cursor, codex, opencode, gemini]
 maturity: experimental
-stars: 2492
+stars: 2504
 eval_score: null
 verified_at: 2026-05-27
 related: []
 tags: [glama, mcp]
-forks: 220
-pushed_at: "2026-12-15T17:58:50Z"
+forks: 224
+pushed_at: "2027-01-01T15:12:20Z"
 ---
 ## What it is
 Lets any LLM agent actually watch videos: a watch_video tool takes a URL or local file and returns scene-aware keyframes fused with a timestamped transcript, processed 100% locally with per-source caching.

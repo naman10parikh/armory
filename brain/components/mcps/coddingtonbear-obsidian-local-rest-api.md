@@ -8,13 +8,13 @@ source_url: https://github.com/coddingtonbear/obsidian-local-rest-api
 license: MIT
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: experimental
-stars: 3330
+stars: 3342
 eval_score: null
 mentions: 1
 verified_at: 2026-12-25
 related: []
 tags: [sentinel-feed, mcps]
-forks: 371
+forks: 373
 pushed_at: "2026-11-27T02:37:36Z"
 ---
 ## What it is

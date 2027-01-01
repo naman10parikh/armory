@@ -8,12 +8,12 @@ source_url: https://github.com/anipotts/imessage-mcp
 license: unknown
 cli_compat: [claude, codex, cursor, gemini, opencode]
 maturity: beta
-stars: 37
+stars: 38
 verified_at: 2026-05-26
 related: []
 tags: [mcp, pulsemcp]
 forks: 9
-pushed_at: "2026-12-27T04:14:21Z"
+pushed_at: "2026-12-28T14:23:08Z"
 ---
 ## What it is
 MCP server `iMessage Reader`, catalogued on PulseMCP. Read-only access to macOS iMessage database with 26 tools for searching, analyzing, and exporting conversations.
