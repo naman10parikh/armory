@@ -18,7 +18,7 @@ added restocks the registry for every agent that searches it.
    `tags`. Then four short sections: what it is, when to use it, how to install it, notes.
 3. **Submit it.**
    - From any project: `armory submit --file <slug>.md` validates the frontmatter and copies it into `incoming/`.
-   - Inside a clone: put it at `brain/components/<type>/<slug>.md`, then run `node ingest/test-gate.mjs`,
+   - Inside a clone: put it at `brain/components/<type>/<slug>.md`, then run `node ingest/test-gate.mjs <that path>`,
      `pnpm catalog`, `pnpm validate` and `node scripts/lint-catalog.mjs`. All four must pass.
 4. **Open a pull request** with the file and the regenerated `catalog.json`. Never hand-edit `catalog.json`.
 

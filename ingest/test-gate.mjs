@@ -8,7 +8,7 @@
 //   /stack picks (full-catalog run only): every pick and runner-up in web/src/data/stack.json sits on
 //      its own shelf, and one below the shelf's top row carries a `reason`, so a re-rank cannot drop the why.
 //      One at the top carries none, because no page shows it there and a re-rank leaves it stale.
-// Deterministic, zero-dep, CI-safe. Run: node ingest/test-gate.mjs [dir]  (default brain/components).
+// Deterministic, zero-dep, CI-safe. Run: node ingest/test-gate.mjs [dir or page]  (default brain/components).
 // Exit 0 = PASS · 1 = functional failures or a /stack pick gap (hard block) · 2 = behavioral drift over tolerance.
 import { readdirSync, readFileSync, existsSync, statSync } from "node:fs";
 import { join, dirname, basename, resolve } from "node:path";
@@ -99,7 +99,7 @@ function stackPickGapsOnDisk() {
 function main(argv) {
   const dir = resolve(ROOT, argv[2] || "brain/components");
   if (!existsSync(dir)) { console.error(`::error:: ${dir} does not exist, so nothing was graded.`); process.exit(1); }
-  const files = walk(dir);
+  const files = statSync(dir).isDirectory() ? walk(dir) : [dir];
   let l1f = 0, l2f = 0;
   const sample = [];
   for (const f of files) {
